@@ -1,0 +1,54 @@
+[
+  {
+    "id": "5303182003",
+    "kode": "53.03.18.2003",
+    "kode_tanpa_titik": "5303182003",
+    "nama": "BAKITOLAS",
+    "nama_normal": "Bakitolas",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5303",
+    "kecamatan_id": "530318",
+    "pos_code": "85655"
+  },
+  {
+    "id": "5303182002",
+    "kode": "53.03.18.2002",
+    "kode_tanpa_titik": "5303182002",
+    "nama": "BENUS",
+    "nama_normal": "Benus",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5303",
+    "kecamatan_id": "530318",
+    "pos_code": "85655"
+  },
+  {
+    "id": "5303182001",
+    "kode": "53.03.18.2001",
+    "kode_tanpa_titik": "5303182001",
+    "nama": "MANAMAS",
+    "nama_normal": "Manamas",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5303",
+    "kecamatan_id": "530318",
+    "pos_code": "85655"
+  },
+  {
+    "id": "5303182004",
+    "kode": "53.03.18.2004",
+    "kode_tanpa_titik": "5303182004",
+    "nama": "SUNSEA",
+    "nama_normal": "Sunsea",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5303",
+    "kecamatan_id": "530318",
+    "pos_code": "85655"
+  }
+]

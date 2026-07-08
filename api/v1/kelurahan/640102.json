@@ -1,0 +1,93 @@
+[
+  {
+    "id": "6401022004",
+    "kode": "64.01.02.2004",
+    "kode_tanpa_titik": "6401022004",
+    "nama": "KELADEN",
+    "nama_normal": "Keladen",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6401",
+    "kecamatan_id": "640102",
+    "pos_code": "76260"
+  },
+  {
+    "id": "6401022007",
+    "kode": "64.01.02.2007",
+    "kode_tanpa_titik": "6401022007",
+    "nama": "LABUANGKALLO (LABUANGKALO)",
+    "nama_normal": "Labuangkallo (labuangkalo)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6401",
+    "kecamatan_id": "640102",
+    "pos_code": "76260"
+  },
+  {
+    "id": "6401022012",
+    "kode": "64.01.02.2012",
+    "kode_tanpa_titik": "6401022012",
+    "nama": "LORI",
+    "nama_normal": "Lori",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6401",
+    "kecamatan_id": "640102",
+    "pos_code": "76260"
+  },
+  {
+    "id": "6401022014",
+    "kode": "64.01.02.2014",
+    "kode_tanpa_titik": "6401022014",
+    "nama": "RANDOM",
+    "nama_normal": "Random",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6401",
+    "kecamatan_id": "640102",
+    "pos_code": "76260"
+  },
+  {
+    "id": "6401022013",
+    "kode": "64.01.02.2013",
+    "kode_tanpa_titik": "6401022013",
+    "nama": "SELENGOT",
+    "nama_normal": "Selengot",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6401",
+    "kecamatan_id": "640102",
+    "pos_code": "76260"
+  },
+  {
+    "id": "6401022015",
+    "kode": "64.01.02.2015",
+    "kode_tanpa_titik": "6401022015",
+    "nama": "SENIPAH",
+    "nama_normal": "Senipah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6401",
+    "kecamatan_id": "640102",
+    "pos_code": "76260"
+  },
+  {
+    "id": "6401022006",
+    "kode": "64.01.02.2006",
+    "kode_tanpa_titik": "6401022006",
+    "nama": "TANJUNG ARU",
+    "nama_normal": "Tanjung Aru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6401",
+    "kecamatan_id": "640102",
+    "pos_code": "76260"
+  }
+]

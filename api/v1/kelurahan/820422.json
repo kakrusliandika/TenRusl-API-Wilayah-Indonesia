@@ -1,0 +1,93 @@
+[
+  {
+    "id": "8204222005",
+    "kode": "82.04.22.2005",
+    "kode_tanpa_titik": "8204222005",
+    "nama": "BIBINOI",
+    "nama_normal": "Bibinoi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8204",
+    "kecamatan_id": "820422",
+    "pos_code": "97791"
+  },
+  {
+    "id": "8204222006",
+    "kode": "82.04.22.2006",
+    "kode_tanpa_titik": "8204222006",
+    "nama": "SONGA",
+    "nama_normal": "Songa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8204",
+    "kecamatan_id": "820422",
+    "pos_code": "97791"
+  },
+  {
+    "id": "8204222004",
+    "kode": "82.04.22.2004",
+    "kode_tanpa_titik": "8204222004",
+    "nama": "TABAPOMA",
+    "nama_normal": "Tabapoma",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8204",
+    "kecamatan_id": "820422",
+    "pos_code": "97791"
+  },
+  {
+    "id": "8204222007",
+    "kode": "82.04.22.2007",
+    "kode_tanpa_titik": "8204222007",
+    "nama": "TAWA",
+    "nama_normal": "Tawa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8204",
+    "kecamatan_id": "820422",
+    "pos_code": "97791"
+  },
+  {
+    "id": "8204222002",
+    "kode": "82.04.22.2002",
+    "kode_tanpa_titik": "8204222002",
+    "nama": "TOMARA",
+    "nama_normal": "Tomara",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8204",
+    "kecamatan_id": "820422",
+    "pos_code": "97791"
+  },
+  {
+    "id": "8204222003",
+    "kode": "82.04.22.2003",
+    "kode_tanpa_titik": "8204222003",
+    "nama": "TUTUPA",
+    "nama_normal": "Tutupa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8204",
+    "kecamatan_id": "820422",
+    "pos_code": "97791"
+  },
+  {
+    "id": "8204222001",
+    "kode": "82.04.22.2001",
+    "kode_tanpa_titik": "8204222001",
+    "nama": "WAYATIM",
+    "nama_normal": "Wayatim",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8204",
+    "kecamatan_id": "820422",
+    "pos_code": "97791"
+  }
+]

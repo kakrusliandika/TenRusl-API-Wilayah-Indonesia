@@ -1,0 +1,80 @@
+[
+  {
+    "id": "9403202005",
+    "kode": "94.03.20.2005",
+    "kode_tanpa_titik": "9403202005",
+    "nama": "DEIYAMO",
+    "nama_normal": "Deiyamo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9403",
+    "kecamatan_id": "940320",
+    "pos_code": "98725"
+  },
+  {
+    "id": "9403202002",
+    "kode": "94.03.20.2002",
+    "kode_tanpa_titik": "9403202002",
+    "nama": "EPOUTO",
+    "nama_normal": "Epouto",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9403",
+    "kecamatan_id": "940320",
+    "pos_code": "98725"
+  },
+  {
+    "id": "9403202006",
+    "kode": "94.03.20.2006",
+    "kode_tanpa_titik": "9403202006",
+    "nama": "MIYAMO",
+    "nama_normal": "Miyamo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9403",
+    "kecamatan_id": "940320",
+    "pos_code": "98725"
+  },
+  {
+    "id": "9403202004",
+    "kode": "94.03.20.2004",
+    "kode_tanpa_titik": "9403202004",
+    "nama": "TUGU KAGOMOMA",
+    "nama_normal": "Tugu Kagomoma",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9403",
+    "kecamatan_id": "940320",
+    "pos_code": "98725"
+  },
+  {
+    "id": "9403202003",
+    "kode": "94.03.20.2003",
+    "kode_tanpa_titik": "9403202003",
+    "nama": "TUGUMO",
+    "nama_normal": "Tugumo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9403",
+    "kecamatan_id": "940320",
+    "pos_code": "98725"
+  },
+  {
+    "id": "9403202001",
+    "kode": "94.03.20.2001",
+    "kode_tanpa_titik": "9403202001",
+    "nama": "UWEBUTU",
+    "nama_normal": "Uwebutu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9403",
+    "kecamatan_id": "940320",
+    "pos_code": "98725"
+  }
+]

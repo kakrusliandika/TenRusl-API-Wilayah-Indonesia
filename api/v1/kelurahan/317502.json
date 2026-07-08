@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3175021003",
+    "kode": "31.75.02.1003",
+    "kode_tanpa_titik": "3175021003",
+    "nama": "CIPINANG",
+    "nama_normal": "Cipinang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3175",
+    "kecamatan_id": "317502",
+    "pos_code": "13240"
+  },
+  {
+    "id": "3175021007",
+    "kode": "31.75.02.1007",
+    "kode_tanpa_titik": "3175021007",
+    "nama": "JATI",
+    "nama_normal": "Jati",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3175",
+    "kecamatan_id": "317502",
+    "pos_code": "13220"
+  },
+  {
+    "id": "3175021004",
+    "kode": "31.75.02.1004",
+    "kode_tanpa_titik": "3175021004",
+    "nama": "JATINEGARA KAUM",
+    "nama_normal": "Jatinegara Kaum",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3175",
+    "kecamatan_id": "317502",
+    "pos_code": "13250"
+  },
+  {
+    "id": "3175021006",
+    "kode": "31.75.02.1006",
+    "kode_tanpa_titik": "3175021006",
+    "nama": "KAYU PUTIH",
+    "nama_normal": "Kayu Putih",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3175",
+    "kecamatan_id": "317502",
+    "pos_code": "13210"
+  },
+  {
+    "id": "3175021002",
+    "kode": "31.75.02.1002",
+    "kode_tanpa_titik": "3175021002",
+    "nama": "PISANGAN TIMUR",
+    "nama_normal": "Pisangan Timur",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3175",
+    "kecamatan_id": "317502",
+    "pos_code": "13230"
+  },
+  {
+    "id": "3175021001",
+    "kode": "31.75.02.1001",
+    "kode_tanpa_titik": "3175021001",
+    "nama": "PULO GADUNG",
+    "nama_normal": "Pulo Gadung",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3175",
+    "kecamatan_id": "317502",
+    "pos_code": "13260"
+  },
+  {
+    "id": "3175021005",
+    "kode": "31.75.02.1005",
+    "kode_tanpa_titik": "3175021005",
+    "nama": "RAWAMANGUN",
+    "nama_normal": "Rawamangun",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3175",
+    "kecamatan_id": "317502",
+    "pos_code": "13220"
+  }
+]

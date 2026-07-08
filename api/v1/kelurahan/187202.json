@@ -1,0 +1,54 @@
+[
+  {
+    "id": "1872021001",
+    "kode": "18.72.02.1001",
+    "kode_tanpa_titik": "1872021001",
+    "nama": "BANJARSARI (BANJAR SARI)",
+    "nama_normal": "Banjarsari (banjar Sari)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1872",
+    "kecamatan_id": "187202",
+    "pos_code": "34117"
+  },
+  {
+    "id": "1872021003",
+    "kode": "18.72.02.1003",
+    "kode_tanpa_titik": "1872021003",
+    "nama": "KARANGREJO (KARANG REJO)",
+    "nama_normal": "Karangrejo (karang Rejo)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1872",
+    "kecamatan_id": "187202",
+    "pos_code": "34119"
+  },
+  {
+    "id": "1872021004",
+    "kode": "18.72.02.1004",
+    "kode_tanpa_titik": "1872021004",
+    "nama": "PURWOASRI (PURWO ASRI)",
+    "nama_normal": "Purwoasri (purwo Asri)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1872",
+    "kecamatan_id": "187202",
+    "pos_code": "34117"
+  },
+  {
+    "id": "1872021002",
+    "kode": "18.72.02.1002",
+    "kode_tanpa_titik": "1872021002",
+    "nama": "PURWOSARI (PURWO SARI)",
+    "nama_normal": "Purwosari (purwo Sari)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1872",
+    "kecamatan_id": "187202",
+    "pos_code": "34118"
+  }
+]

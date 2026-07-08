@@ -1,0 +1,54 @@
+[
+  {
+    "id": "9604242003",
+    "kode": "96.04.24.2003",
+    "kode_tanpa_titik": "9604242003",
+    "nama": "BEMUS",
+    "nama_normal": "Bemus",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9604",
+    "kecamatan_id": "960424",
+    "pos_code": "98231"
+  },
+  {
+    "id": "9604242001",
+    "kode": "96.04.24.2001",
+    "kode_tanpa_titik": "9604242001",
+    "nama": "PASIR PUTIH",
+    "nama_normal": "Pasir Putih",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9604",
+    "kecamatan_id": "960424",
+    "pos_code": "98231"
+  },
+  {
+    "id": "9604242002",
+    "kode": "96.04.24.2002",
+    "kode_tanpa_titik": "9604242002",
+    "nama": "WANDUM",
+    "nama_normal": "Wandum",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9604",
+    "kecamatan_id": "960424",
+    "pos_code": "98231"
+  },
+  {
+    "id": "9604242004",
+    "kode": "96.04.24.2004",
+    "kode_tanpa_titik": "9604242004",
+    "nama": "WELEK",
+    "nama_normal": "Welek",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9604",
+    "kecamatan_id": "960424",
+    "pos_code": "98231"
+  }
+]

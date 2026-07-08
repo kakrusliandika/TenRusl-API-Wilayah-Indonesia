@@ -1,0 +1,67 @@
+[
+  {
+    "id": "9501242002",
+    "kode": "95.01.24.2002",
+    "kode_tanpa_titik": "9501242002",
+    "nama": "AGULIMO",
+    "nama_normal": "Agulimo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950124",
+    "pos_code": "99525"
+  },
+  {
+    "id": "9501242005",
+    "kode": "95.01.24.2005",
+    "kode_tanpa_titik": "9501242005",
+    "nama": "LUKU-LUKU",
+    "nama_normal": "Luku-luku",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950124",
+    "pos_code": "99525"
+  },
+  {
+    "id": "9501242003",
+    "kode": "95.01.24.2003",
+    "kode_tanpa_titik": "9501242003",
+    "nama": "MUSIEM",
+    "nama_normal": "Musiem",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950124",
+    "pos_code": "99525"
+  },
+  {
+    "id": "9501242001",
+    "kode": "95.01.24.2001",
+    "kode_tanpa_titik": "9501242001",
+    "nama": "WADANGKU",
+    "nama_normal": "Wadangku",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950124",
+    "pos_code": "99525"
+  },
+  {
+    "id": "9501242004",
+    "kode": "95.01.24.2004",
+    "kode_tanpa_titik": "9501242004",
+    "nama": "YOMOSIMO",
+    "nama_normal": "Yomosimo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950124",
+    "pos_code": "99525"
+  }
+]

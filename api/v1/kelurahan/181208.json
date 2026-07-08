@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1812082004",
+    "kode": "18.12.08.2004",
+    "kode_tanpa_titik": "1812082004",
+    "nama": "BUJUNG DEWA",
+    "nama_normal": "Bujung Dewa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1812",
+    "kecamatan_id": "181208",
+    "pos_code": "34792"
+  },
+  {
+    "id": "1812082005",
+    "kode": "18.12.08.2005",
+    "kode_tanpa_titik": "1812082005",
+    "nama": "BUJUNG SARI MARGA",
+    "nama_normal": "Bujung Sari Marga",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1812",
+    "kecamatan_id": "181208",
+    "pos_code": "34792"
+  },
+  {
+    "id": "1812082003",
+    "kode": "18.12.08.2003",
+    "kode_tanpa_titik": "1812082003",
+    "nama": "CAHYOU/CAHYOW RANDU",
+    "nama_normal": "Cahyou/cahyow Randu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1812",
+    "kecamatan_id": "181208",
+    "pos_code": "34792"
+  },
+  {
+    "id": "1812082006",
+    "kode": "18.12.08.2006",
+    "kode_tanpa_titik": "1812082006",
+    "nama": "MARGA JAYA INDAH",
+    "nama_normal": "Marga Jaya Indah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1812",
+    "kecamatan_id": "181208",
+    "pos_code": "34792"
+  },
+  {
+    "id": "1812082001",
+    "kode": "18.12.08.2001",
+    "kode_tanpa_titik": "1812082001",
+    "nama": "PAGAR DEWA",
+    "nama_normal": "Pagar Dewa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1812",
+    "kecamatan_id": "181208",
+    "pos_code": "34792"
+  },
+  {
+    "id": "1812082002",
+    "kode": "18.12.08.2002",
+    "kode_tanpa_titik": "1812082002",
+    "nama": "PAGAR DEWA SUKA MULYA",
+    "nama_normal": "Pagar Dewa Suka Mulya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1812",
+    "kecamatan_id": "181208",
+    "pos_code": "34792"
+  }
+]

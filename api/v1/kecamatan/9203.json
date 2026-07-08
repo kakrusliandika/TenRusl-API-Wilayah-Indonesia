@@ -1,0 +1,172 @@
+[
+  {
+    "id": "920313",
+    "kode": "92.03.13",
+    "kode_tanpa_titik": "920313",
+    "nama": "ARGUNI",
+    "nama_normal": "Arguni",
+    "level": "kecamatan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9203"
+  },
+  {
+    "id": "920307",
+    "kode": "92.03.07",
+    "kode_tanpa_titik": "920307",
+    "nama": "BOMBERAY",
+    "nama_normal": "Bomberay",
+    "level": "kecamatan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9203"
+  },
+  {
+    "id": "920303",
+    "kode": "92.03.03",
+    "kode_tanpa_titik": "920303",
+    "nama": "FAK-FAK TIMUR (FAKFAK TIMUR)",
+    "nama_normal": "Fak-fak Timur (fakfak Timur)",
+    "level": "kecamatan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9203"
+  },
+  {
+    "id": "920312",
+    "kode": "92.03.12",
+    "kode_tanpa_titik": "920312",
+    "nama": "FAKFAK TIMUR TENGAH",
+    "nama_normal": "Fakfak Timur Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9203"
+  },
+  {
+    "id": "920316",
+    "kode": "92.03.16",
+    "kode_tanpa_titik": "920316",
+    "nama": "FURWAGI",
+    "nama_normal": "Furwagi",
+    "level": "kecamatan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9203"
+  },
+  {
+    "id": "920301",
+    "kode": "92.03.01",
+    "kode_tanpa_titik": "920301",
+    "nama": "FAK-FAK (FAKFAK)",
+    "nama_normal": "Fak-fak (fakfak)",
+    "level": "kecamatan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9203"
+  },
+  {
+    "id": "920302",
+    "kode": "92.03.02",
+    "kode_tanpa_titik": "920302",
+    "nama": "FAK-FAK BARAT (FAKFAK BARAT)",
+    "nama_normal": "Fak-fak Barat (fakfak Barat)",
+    "level": "kecamatan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9203"
+  },
+  {
+    "id": "920305",
+    "kode": "92.03.05",
+    "kode_tanpa_titik": "920305",
+    "nama": "FAK-FAK TENGAH (FAKFAK TENGAH)",
+    "nama_normal": "Fak-fak Tengah (fakfak Tengah)",
+    "level": "kecamatan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9203"
+  },
+  {
+    "id": "920306",
+    "kode": "92.03.06",
+    "kode_tanpa_titik": "920306",
+    "nama": "KARAS",
+    "nama_normal": "Karas",
+    "level": "kecamatan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9203"
+  },
+  {
+    "id": "920308",
+    "kode": "92.03.08",
+    "kode_tanpa_titik": "920308",
+    "nama": "KRAMONGMONGGA",
+    "nama_normal": "Kramongmongga",
+    "level": "kecamatan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9203"
+  },
+  {
+    "id": "920304",
+    "kode": "92.03.04",
+    "kode_tanpa_titik": "920304",
+    "nama": "KOKAS",
+    "nama_normal": "Kokas",
+    "level": "kecamatan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9203"
+  },
+  {
+    "id": "920315",
+    "kode": "92.03.15",
+    "kode_tanpa_titik": "920315",
+    "nama": "KAYAUNI",
+    "nama_normal": "Kayauni",
+    "level": "kecamatan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9203"
+  },
+  {
+    "id": "920314",
+    "kode": "92.03.14",
+    "kode_tanpa_titik": "920314",
+    "nama": "MBAHAMDANDARA",
+    "nama_normal": "Mbahamdandara",
+    "level": "kecamatan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9203"
+  },
+  {
+    "id": "920310",
+    "kode": "92.03.10",
+    "kode_tanpa_titik": "920310",
+    "nama": "PARIWARI",
+    "nama_normal": "Pariwari",
+    "level": "kecamatan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9203"
+  },
+  {
+    "id": "920309",
+    "kode": "92.03.09",
+    "kode_tanpa_titik": "920309",
+    "nama": "TELUK PATIPI",
+    "nama_normal": "Teluk Patipi",
+    "level": "kecamatan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9203"
+  },
+  {
+    "id": "920317",
+    "kode": "92.03.17",
+    "kode_tanpa_titik": "920317",
+    "nama": "TOMAGE",
+    "nama_normal": "Tomage",
+    "level": "kecamatan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9203"
+  },
+  {
+    "id": "920311",
+    "kode": "92.03.11",
+    "kode_tanpa_titik": "920311",
+    "nama": "WARTUTIN",
+    "nama_normal": "Wartutin",
+    "level": "kecamatan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9203"
+  }
+]

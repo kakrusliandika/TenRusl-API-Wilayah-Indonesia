@@ -1,0 +1,93 @@
+[
+  {
+    "id": "9503092011",
+    "kode": "95.03.09.2011",
+    "kode_tanpa_titik": "9503092011",
+    "nama": "YOSUA",
+    "nama_normal": "Yosua",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950309",
+    "pos_code": "99715"
+  },
+  {
+    "id": "9503092003",
+    "kode": "95.03.09.2003",
+    "kode_tanpa_titik": "9503092003",
+    "nama": "GOFA",
+    "nama_normal": "Gofa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950309",
+    "pos_code": "99715"
+  },
+  {
+    "id": "9503092006",
+    "kode": "95.03.09.2006",
+    "kode_tanpa_titik": "9503092006",
+    "nama": "JINUSUGU",
+    "nama_normal": "Jinusugu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950309",
+    "pos_code": "99715"
+  },
+  {
+    "id": "9503092012",
+    "kode": "95.03.09.2012",
+    "kode_tanpa_titik": "9503092012",
+    "nama": "RENTIS",
+    "nama_normal": "Rentis",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950309",
+    "pos_code": "99715"
+  },
+  {
+    "id": "9503092010",
+    "kode": "95.03.09.2010",
+    "kode_tanpa_titik": "9503092010",
+    "nama": "SENIPAN",
+    "nama_normal": "Senipan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950309",
+    "pos_code": "99715"
+  },
+  {
+    "id": "9503092013",
+    "kode": "95.03.09.2013",
+    "kode_tanpa_titik": "9503092013",
+    "nama": "SOLOK",
+    "nama_normal": "Solok",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950309",
+    "pos_code": "99715"
+  },
+  {
+    "id": "9503092009",
+    "kode": "95.03.09.2009",
+    "kode_tanpa_titik": "9503092009",
+    "nama": "WORAPI",
+    "nama_normal": "Worapi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950309",
+    "pos_code": "99715"
+  }
+]

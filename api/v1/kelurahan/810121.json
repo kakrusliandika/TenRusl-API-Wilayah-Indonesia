@@ -1,0 +1,54 @@
+[
+  {
+    "id": "8101212003",
+    "kode": "81.01.21.2003",
+    "kode_tanpa_titik": "8101212003",
+    "nama": "LIANG",
+    "nama_normal": "Liang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8101",
+    "kecamatan_id": "810121",
+    "pos_code": "97517"
+  },
+  {
+    "id": "8101212004",
+    "kode": "81.01.21.2004",
+    "kode_tanpa_titik": "8101212004",
+    "nama": "SAHULAUW (SAHULAU)",
+    "nama_normal": "Sahulauw (sahulau)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8101",
+    "kecamatan_id": "810121",
+    "pos_code": "97517"
+  },
+  {
+    "id": "8101212002",
+    "kode": "81.01.21.2002",
+    "kode_tanpa_titik": "8101212002",
+    "nama": "TANANAHU",
+    "nama_normal": "Tananahu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8101",
+    "kecamatan_id": "810121",
+    "pos_code": "97517"
+  },
+  {
+    "id": "8101212001",
+    "kode": "81.01.21.2001",
+    "kode_tanpa_titik": "8101212001",
+    "nama": "WARAKA",
+    "nama_normal": "Waraka",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8101",
+    "kecamatan_id": "810121",
+    "pos_code": "97517"
+  }
+]

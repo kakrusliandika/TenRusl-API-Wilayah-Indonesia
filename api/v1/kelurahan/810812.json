@@ -1,0 +1,67 @@
+[
+  {
+    "id": "8108122001",
+    "kode": "81.08.12.2001",
+    "kode_tanpa_titik": "8108122001",
+    "nama": "KETY (KETTY)",
+    "nama_normal": "Kety (ketty)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8108",
+    "kecamatan_id": "810812",
+    "pos_code": "97443"
+  },
+  {
+    "id": "8108122002",
+    "kode": "81.08.12.2002",
+    "kode_tanpa_titik": "8108122002",
+    "nama": "LETODA",
+    "nama_normal": "Letoda",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8108",
+    "kecamatan_id": "810812",
+    "pos_code": "97443"
+  },
+  {
+    "id": "8108122005",
+    "kode": "81.08.12.2005",
+    "kode_tanpa_titik": "8108122005",
+    "nama": "LOLOTWARA (LOLOTUARA)",
+    "nama_normal": "Lolotwara (lolotuara)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8108",
+    "kecamatan_id": "810812",
+    "pos_code": "97443"
+  },
+  {
+    "id": "8108122003",
+    "kode": "81.08.12.2003",
+    "kode_tanpa_titik": "8108122003",
+    "nama": "SERA",
+    "nama_normal": "Sera",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8108",
+    "kecamatan_id": "810812",
+    "pos_code": "97443"
+  },
+  {
+    "id": "8108122004",
+    "kode": "81.08.12.2004",
+    "kode_tanpa_titik": "8108122004",
+    "nama": "YAMLULI",
+    "nama_normal": "Yamluli",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8108",
+    "kecamatan_id": "810812",
+    "pos_code": "97443"
+  }
+]

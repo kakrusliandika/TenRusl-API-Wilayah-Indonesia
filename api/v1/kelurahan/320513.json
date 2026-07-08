@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3205132001",
+    "kode": "32.05.13.2001",
+    "kode_tanpa_titik": "3205132001",
+    "nama": "KERSAMANAH",
+    "nama_normal": "Kersamanah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3205",
+    "kecamatan_id": "320513",
+    "pos_code": "44189"
+  },
+  {
+    "id": "3205132006",
+    "kode": "32.05.13.2006",
+    "kode_tanpa_titik": "3205132006",
+    "nama": "MEKARRAYA",
+    "nama_normal": "Mekarraya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3205",
+    "kecamatan_id": "320513",
+    "pos_code": "44189"
+  },
+  {
+    "id": "3205132002",
+    "kode": "32.05.13.2002",
+    "kode_tanpa_titik": "3205132002",
+    "nama": "NANJUNGJAYA",
+    "nama_normal": "Nanjungjaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3205",
+    "kecamatan_id": "320513",
+    "pos_code": "44189"
+  },
+  {
+    "id": "3205132005",
+    "kode": "32.05.13.2005",
+    "kode_tanpa_titik": "3205132005",
+    "nama": "SUKAMAJU",
+    "nama_normal": "Sukamaju",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3205",
+    "kecamatan_id": "320513",
+    "pos_code": "44189"
+  },
+  {
+    "id": "3205132003",
+    "kode": "32.05.13.2003",
+    "kode_tanpa_titik": "3205132003",
+    "nama": "SUKAMERANG",
+    "nama_normal": "Sukamerang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3205",
+    "kecamatan_id": "320513",
+    "pos_code": "44189"
+  },
+  {
+    "id": "3205132004",
+    "kode": "32.05.13.2004",
+    "kode_tanpa_titik": "3205132004",
+    "nama": "GIRIJAYA",
+    "nama_normal": "Girijaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3205",
+    "kecamatan_id": "320513",
+    "pos_code": "44189"
+  }
+]

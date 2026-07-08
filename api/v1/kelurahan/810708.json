@@ -1,0 +1,93 @@
+[
+  {
+    "id": "8107082002",
+    "kode": "81.07.08.2002",
+    "kode_tanpa_titik": "8107082002",
+    "nama": "APARA",
+    "nama_normal": "Apara",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8107",
+    "kecamatan_id": "810708",
+    "pos_code": "97669"
+  },
+  {
+    "id": "8107082003",
+    "kode": "81.07.08.2003",
+    "kode_tanpa_titik": "8107082003",
+    "nama": "BEMUN",
+    "nama_normal": "Bemun",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8107",
+    "kecamatan_id": "810708",
+    "pos_code": "97669"
+  },
+  {
+    "id": "8107082005",
+    "kode": "81.07.08.2005",
+    "kode_tanpa_titik": "8107082005",
+    "nama": "GOMO GOMO",
+    "nama_normal": "Gomo Gomo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8107",
+    "kecamatan_id": "810708",
+    "pos_code": "97669"
+  },
+  {
+    "id": "8107082006",
+    "kode": "81.07.08.2006",
+    "kode_tanpa_titik": "8107082006",
+    "nama": "JAMBU AIR",
+    "nama_normal": "Jambu Air",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8107",
+    "kecamatan_id": "810708",
+    "pos_code": "97669"
+  },
+  {
+    "id": "8107082001",
+    "kode": "81.07.08.2001",
+    "kode_tanpa_titik": "8107082001",
+    "nama": "LONGGAR",
+    "nama_normal": "Longgar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8107",
+    "kecamatan_id": "810708",
+    "pos_code": "97669"
+  },
+  {
+    "id": "8107082004",
+    "kode": "81.07.08.2004",
+    "kode_tanpa_titik": "8107082004",
+    "nama": "MESIANG",
+    "nama_normal": "Mesiang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8107",
+    "kecamatan_id": "810708",
+    "pos_code": "97669"
+  },
+  {
+    "id": "8107082007",
+    "kode": "81.07.08.2007",
+    "kode_tanpa_titik": "8107082007",
+    "nama": "WARABAL",
+    "nama_normal": "Warabal",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8107",
+    "kecamatan_id": "810708",
+    "pos_code": "97669"
+  }
+]

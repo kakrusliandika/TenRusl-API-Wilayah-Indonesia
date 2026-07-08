@@ -1,0 +1,80 @@
+[
+  {
+    "id": "7471111004",
+    "kode": "74.71.11.1004",
+    "kode_tanpa_titik": "7471111004",
+    "nama": "BUNGKUTOKO",
+    "nama_normal": "Bungkutoko",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7471",
+    "kecamatan_id": "747111",
+    "pos_code": "93234"
+  },
+  {
+    "id": "7471111003",
+    "kode": "74.71.11.1003",
+    "kode_tanpa_titik": "7471111003",
+    "nama": "NAMBO",
+    "nama_normal": "Nambo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7471",
+    "kecamatan_id": "747111",
+    "pos_code": "93236"
+  },
+  {
+    "id": "7471111002",
+    "kode": "74.71.11.1002",
+    "kode_tanpa_titik": "7471111002",
+    "nama": "PETOAHA",
+    "nama_normal": "Petoaha",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7471",
+    "kecamatan_id": "747111",
+    "pos_code": "93236"
+  },
+  {
+    "id": "7471111005",
+    "kode": "74.71.11.1005",
+    "kode_tanpa_titik": "7471111005",
+    "nama": "SAMBULI",
+    "nama_normal": "Sambuli",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7471",
+    "kecamatan_id": "747111",
+    "pos_code": "93238"
+  },
+  {
+    "id": "7471111001",
+    "kode": "74.71.11.1001",
+    "kode_tanpa_titik": "7471111001",
+    "nama": "TOBIMEITA",
+    "nama_normal": "Tobimeita",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7471",
+    "kecamatan_id": "747111",
+    "pos_code": "93237"
+  },
+  {
+    "id": "7471111006",
+    "kode": "74.71.11.1006",
+    "kode_tanpa_titik": "7471111006",
+    "nama": "TONDONGGEU",
+    "nama_normal": "Tondonggeu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7471",
+    "kecamatan_id": "747111",
+    "pos_code": "93238"
+  }
+]

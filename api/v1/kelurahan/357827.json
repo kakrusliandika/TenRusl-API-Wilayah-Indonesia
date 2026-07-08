@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3578271004",
+    "kode": "35.78.27.1004",
+    "kode_tanpa_titik": "3578271004",
+    "nama": "PUTAT GEDE",
+    "nama_normal": "Putat Gede",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357827",
+    "pos_code": "60189"
+  },
+  {
+    "id": "3578271005",
+    "kode": "35.78.27.1005",
+    "kode_tanpa_titik": "3578271005",
+    "nama": "SIMOMULYO",
+    "nama_normal": "Simomulyo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357827",
+    "pos_code": "60281"
+  },
+  {
+    "id": "3578271006",
+    "kode": "35.78.27.1006",
+    "kode_tanpa_titik": "3578271006",
+    "nama": "SIMOMULYO BARU",
+    "nama_normal": "Simomulyo Baru",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357827",
+    "pos_code": "60281"
+  },
+  {
+    "id": "3578271003",
+    "kode": "35.78.27.1003",
+    "kode_tanpa_titik": "3578271003",
+    "nama": "SONOKWIJENAN",
+    "nama_normal": "Sonokwijenan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357827",
+    "pos_code": "60189"
+  },
+  {
+    "id": "3578271001",
+    "kode": "35.78.27.1001",
+    "kode_tanpa_titik": "3578271001",
+    "nama": "SUKOMANUNGGAL (SUKO MANUNGGAL)",
+    "nama_normal": "Sukomanunggal (suko Manunggal)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357827",
+    "pos_code": "60188"
+  },
+  {
+    "id": "3578271002",
+    "kode": "35.78.27.1002",
+    "kode_tanpa_titik": "3578271002",
+    "nama": "TANJUNGSARI",
+    "nama_normal": "Tanjungsari",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357827",
+    "pos_code": "60187"
+  }
+]

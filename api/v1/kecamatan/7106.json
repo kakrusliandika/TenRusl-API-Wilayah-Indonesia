@@ -1,0 +1,102 @@
+[
+  {
+    "id": "710603",
+    "kode": "71.06.03",
+    "kode_tanpa_titik": "710603",
+    "nama": "AIRMADIDI",
+    "nama_normal": "Airmadidi",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7106"
+  },
+  {
+    "id": "710605",
+    "kode": "71.06.05",
+    "kode_tanpa_titik": "710605",
+    "nama": "DIMEMBE",
+    "nama_normal": "Dimembe",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7106"
+  },
+  {
+    "id": "710608",
+    "kode": "71.06.08",
+    "kode_tanpa_titik": "710608",
+    "nama": "KALAWAT",
+    "nama_normal": "Kalawat",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7106"
+  },
+  {
+    "id": "710601",
+    "kode": "71.06.01",
+    "kode_tanpa_titik": "710601",
+    "nama": "KEMA",
+    "nama_normal": "Kema",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7106"
+  },
+  {
+    "id": "710602",
+    "kode": "71.06.02",
+    "kode_tanpa_titik": "710602",
+    "nama": "KAUDITAN",
+    "nama_normal": "Kauditan",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7106"
+  },
+  {
+    "id": "710606",
+    "kode": "71.06.06",
+    "kode_tanpa_titik": "710606",
+    "nama": "LIKUPANG BARAT",
+    "nama_normal": "Likupang Barat",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7106"
+  },
+  {
+    "id": "710610",
+    "kode": "71.06.10",
+    "kode_tanpa_titik": "710610",
+    "nama": "LIKUPANG SELATAN",
+    "nama_normal": "Likupang Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7106"
+  },
+  {
+    "id": "710607",
+    "kode": "71.06.07",
+    "kode_tanpa_titik": "710607",
+    "nama": "LIKUPANG TIMUR",
+    "nama_normal": "Likupang Timur",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7106"
+  },
+  {
+    "id": "710609",
+    "kode": "71.06.09",
+    "kode_tanpa_titik": "710609",
+    "nama": "TALAWAAN",
+    "nama_normal": "Talawaan",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7106"
+  },
+  {
+    "id": "710604",
+    "kode": "71.06.04",
+    "kode_tanpa_titik": "710604",
+    "nama": "WORI",
+    "nama_normal": "Wori",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7106"
+  }
+]

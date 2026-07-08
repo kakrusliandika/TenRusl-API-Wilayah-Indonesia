@@ -1,0 +1,67 @@
+[
+  {
+    "id": "9503332002",
+    "kode": "95.03.33.2002",
+    "kode_tanpa_titik": "9503332002",
+    "nama": "AKSAL",
+    "nama_normal": "Aksal",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950333",
+    "pos_code": "99752"
+  },
+  {
+    "id": "9503332001",
+    "kode": "95.03.33.2001",
+    "kode_tanpa_titik": "9503332001",
+    "nama": "DIRWEMNA",
+    "nama_normal": "Dirwemna",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950333",
+    "pos_code": "99752"
+  },
+  {
+    "id": "9503332003",
+    "kode": "95.03.33.2003",
+    "kode_tanpa_titik": "9503332003",
+    "nama": "DOLSEN",
+    "nama_normal": "Dolsen",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950333",
+    "pos_code": "99752"
+  },
+  {
+    "id": "9503332004",
+    "kode": "95.03.33.2004",
+    "kode_tanpa_titik": "9503332004",
+    "nama": "SALENGKOMO",
+    "nama_normal": "Salengkomo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950333",
+    "pos_code": "99752"
+  },
+  {
+    "id": "9503332005",
+    "kode": "95.03.33.2005",
+    "kode_tanpa_titik": "9503332005",
+    "nama": "SILION",
+    "nama_normal": "Silion",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950333",
+    "pos_code": "99752"
+  }
+]

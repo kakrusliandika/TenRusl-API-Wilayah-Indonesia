@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3216172004",
+    "kode": "32.16.17.2004",
+    "kode_tanpa_titik": "3216172004",
+    "nama": "PANTAI HARAPANJAYA (PANTAI HARAPAN JAYA)",
+    "nama_normal": "Pantai Harapanjaya (pantai Harapan Jaya)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321617",
+    "pos_code": "17730"
+  },
+  {
+    "id": "3216172001",
+    "kode": "32.16.17.2001",
+    "kode_tanpa_titik": "3216172001",
+    "nama": "PANTAI MEKAR",
+    "nama_normal": "Pantai Mekar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321617",
+    "pos_code": "17730"
+  },
+  {
+    "id": "3216172005",
+    "kode": "32.16.17.2005",
+    "kode_tanpa_titik": "3216172005",
+    "nama": "PANTAI SEDERHANA",
+    "nama_normal": "Pantai Sederhana",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321617",
+    "pos_code": "17730"
+  },
+  {
+    "id": "3216172006",
+    "kode": "32.16.17.2006",
+    "kode_tanpa_titik": "3216172006",
+    "nama": "JAYASAKTI",
+    "nama_normal": "Jayasakti",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321617",
+    "pos_code": "17730"
+  },
+  {
+    "id": "3216172002",
+    "kode": "32.16.17.2002",
+    "kode_tanpa_titik": "3216172002",
+    "nama": "PANTAI BAHAGIA",
+    "nama_normal": "Pantai Bahagia",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321617",
+    "pos_code": "17730"
+  },
+  {
+    "id": "3216172003",
+    "kode": "32.16.17.2003",
+    "kode_tanpa_titik": "3216172003",
+    "nama": "PANTAI BAKTI",
+    "nama_normal": "Pantai Bakti",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321617",
+    "pos_code": "17730"
+  }
+]

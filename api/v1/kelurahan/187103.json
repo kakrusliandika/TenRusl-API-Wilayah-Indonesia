@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1871031001",
+    "kode": "18.71.03.1001",
+    "kode_tanpa_titik": "1871031001",
+    "nama": "GEDONG AIR",
+    "nama_normal": "Gedong Air",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187103",
+    "pos_code": "35151"
+  },
+  {
+    "id": "1871031008",
+    "kode": "18.71.03.1008",
+    "kode_tanpa_titik": "1871031008",
+    "nama": "KELAPA TIGA PERMAI",
+    "nama_normal": "Kelapa Tiga Permai",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187103",
+    "pos_code": "35159"
+  },
+  {
+    "id": "1871031011",
+    "kode": "18.71.03.1011",
+    "kode_tanpa_titik": "1871031011",
+    "nama": "SEGALAMIDER (SEGALA MIDER)",
+    "nama_normal": "Segalamider (segala Mider)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187103",
+    "pos_code": "35152"
+  },
+  {
+    "id": "1871031006",
+    "kode": "18.71.03.1006",
+    "kode_tanpa_titik": "1871031006",
+    "nama": "SUKADANA HAM",
+    "nama_normal": "Sukadana Ham",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187103",
+    "pos_code": "35156"
+  },
+  {
+    "id": "1871031002",
+    "kode": "18.71.03.1002",
+    "kode_tanpa_titik": "1871031002",
+    "nama": "SUKAJAWA (SUKA JAWA)",
+    "nama_normal": "Sukajawa (suka Jawa)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187103",
+    "pos_code": "35151"
+  },
+  {
+    "id": "1871031010",
+    "kode": "18.71.03.1010",
+    "kode_tanpa_titik": "1871031010",
+    "nama": "SUKAJAWA BARU",
+    "nama_normal": "Sukajawa Baru",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187103",
+    "pos_code": "35151"
+  },
+  {
+    "id": "1871031004",
+    "kode": "18.71.03.1004",
+    "kode_tanpa_titik": "1871031004",
+    "nama": "SUSUNAN BARU",
+    "nama_normal": "Susunan Baru",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187103",
+    "pos_code": "35155"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "9303122001",
+    "kode": "93.03.12.2001",
+    "kode_tanpa_titik": "9303122001",
+    "nama": "AMK",
+    "nama_normal": "Amk",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9303",
+    "kecamatan_id": "930312",
+    "pos_code": "99855"
+  },
+  {
+    "id": "9303122003",
+    "kode": "93.03.12.2003",
+    "kode_tanpa_titik": "9303122003",
+    "nama": "BENGGO",
+    "nama_normal": "Benggo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9303",
+    "kecamatan_id": "930312",
+    "pos_code": "99855"
+  },
+  {
+    "id": "9303122005",
+    "kode": "93.03.12.2005",
+    "kode_tanpa_titik": "9303122005",
+    "nama": "BOROHABA",
+    "nama_normal": "Borohaba",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9303",
+    "kecamatan_id": "930312",
+    "pos_code": "99855"
+  },
+  {
+    "id": "9303122007",
+    "kode": "93.03.12.2007",
+    "kode_tanpa_titik": "9303122007",
+    "nama": "HEBESKE",
+    "nama_normal": "Hebeske",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9303",
+    "kecamatan_id": "930312",
+    "pos_code": "99855"
+  },
+  {
+    "id": "9303122004",
+    "kode": "93.03.12.2004",
+    "kode_tanpa_titik": "9303122004",
+    "nama": "KOKOYA",
+    "nama_normal": "Kokoya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9303",
+    "kecamatan_id": "930312",
+    "pos_code": "99855"
+  },
+  {
+    "id": "9303122006",
+    "kode": "93.03.12.2006",
+    "kode_tanpa_titik": "9303122006",
+    "nama": "OGORITO",
+    "nama_normal": "Ogorito",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9303",
+    "kecamatan_id": "930312",
+    "pos_code": "99855"
+  },
+  {
+    "id": "9303122002",
+    "kode": "93.03.12.2002",
+    "kode_tanpa_titik": "9303122002",
+    "nama": "YAME",
+    "nama_normal": "Yame",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9303",
+    "kecamatan_id": "930312",
+    "pos_code": "99855"
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "9671041001",
+    "kode": "96.71.04.1001",
+    "kode_tanpa_titik": "9671041001",
+    "nama": "DUM BARAT",
+    "nama_normal": "Dum Barat",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9671",
+    "kecamatan_id": "967104",
+    "pos_code": "98413"
+  },
+  {
+    "id": "9671041002",
+    "kode": "96.71.04.1002",
+    "kode_tanpa_titik": "9671041002",
+    "nama": "DUM TIMUR",
+    "nama_normal": "Dum Timur",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9671",
+    "kecamatan_id": "967104",
+    "pos_code": "98413"
+  },
+  {
+    "id": "9671041004",
+    "kode": "96.71.04.1004",
+    "kode_tanpa_titik": "9671041004",
+    "nama": "RAAM",
+    "nama_normal": "Raam",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9671",
+    "kecamatan_id": "967104",
+    "pos_code": "98413"
+  },
+  {
+    "id": "9671041003",
+    "kode": "96.71.04.1003",
+    "kode_tanpa_titik": "9671041003",
+    "nama": "SOOP",
+    "nama_normal": "Soop",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9671",
+    "kecamatan_id": "967104",
+    "pos_code": "98413"
+  }
+]

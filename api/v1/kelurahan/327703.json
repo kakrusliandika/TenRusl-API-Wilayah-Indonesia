@@ -1,0 +1,54 @@
+[
+  {
+    "id": "3277031002",
+    "kode": "32.77.03.1002",
+    "kode_tanpa_titik": "3277031002",
+    "nama": "CIBABAT",
+    "nama_normal": "Cibabat",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3277",
+    "kecamatan_id": "327703",
+    "pos_code": "40513"
+  },
+  {
+    "id": "3277031004",
+    "kode": "32.77.03.1004",
+    "kode_tanpa_titik": "3277031004",
+    "nama": "CIPAGERAN",
+    "nama_normal": "Cipageran",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3277",
+    "kecamatan_id": "327703",
+    "pos_code": "40511"
+  },
+  {
+    "id": "3277031003",
+    "kode": "32.77.03.1003",
+    "kode_tanpa_titik": "3277031003",
+    "nama": "CITEUREUP",
+    "nama_normal": "Citeureup",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3277",
+    "kecamatan_id": "327703",
+    "pos_code": "40512"
+  },
+  {
+    "id": "3277031001",
+    "kode": "32.77.03.1001",
+    "kode_tanpa_titik": "3277031001",
+    "nama": "PASIRKALIKI",
+    "nama_normal": "Pasirkaliki",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3277",
+    "kecamatan_id": "327703",
+    "pos_code": "40514"
+  }
+]

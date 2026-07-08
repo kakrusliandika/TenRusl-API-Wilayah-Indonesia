@@ -1,0 +1,41 @@
+[
+  {
+    "id": "9206082001",
+    "kode": "92.06.08.2001",
+    "kode_tanpa_titik": "9206082001",
+    "nama": "FRUATA (FUATA/IRORUTU II)",
+    "nama_normal": "Fruata (fuata/irorutu Ii)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9206",
+    "kecamatan_id": "920608",
+    "pos_code": "98133"
+  },
+  {
+    "id": "9206082002",
+    "kode": "92.06.08.2002",
+    "kode_tanpa_titik": "9206082002",
+    "nama": "MERYEDI (MARYEDI)",
+    "nama_normal": "Meryedi (maryedi)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9206",
+    "kecamatan_id": "920608",
+    "pos_code": "98133"
+  },
+  {
+    "id": "9206082003",
+    "kode": "92.06.08.2003",
+    "kode_tanpa_titik": "9206082003",
+    "nama": "RIENDO",
+    "nama_normal": "Riendo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9206",
+    "kecamatan_id": "920608",
+    "pos_code": "98133"
+  }
+]

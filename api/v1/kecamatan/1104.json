@@ -1,0 +1,142 @@
+[
+  {
+    "id": "110403",
+    "kode": "11.04.03",
+    "kode_tanpa_titik": "110403",
+    "nama": "BEBESEN",
+    "nama_normal": "Bebesen",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1104"
+  },
+  {
+    "id": "110420",
+    "kode": "11.04.20",
+    "kode_tanpa_titik": "110420",
+    "nama": "BIES",
+    "nama_normal": "Bies",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1104"
+  },
+  {
+    "id": "110418",
+    "kode": "11.04.18",
+    "kode_tanpa_titik": "110418",
+    "nama": "ATU LINTANG",
+    "nama_normal": "Atu Lintang",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1104"
+  },
+  {
+    "id": "110408",
+    "kode": "11.04.08",
+    "kode_tanpa_titik": "110408",
+    "nama": "BINTANG",
+    "nama_normal": "Bintang",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1104"
+  },
+  {
+    "id": "110413",
+    "kode": "11.04.13",
+    "kode_tanpa_titik": "110413",
+    "nama": "CELALA",
+    "nama_normal": "Celala",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1104"
+  },
+  {
+    "id": "110419",
+    "kode": "11.04.19",
+    "kode_tanpa_titik": "110419",
+    "nama": "JAGONG JEGET",
+    "nama_normal": "Jagong Jeget",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1104"
+  },
+  {
+    "id": "110410",
+    "kode": "11.04.10",
+    "kode_tanpa_titik": "110410",
+    "nama": "KETOL",
+    "nama_normal": "Ketol",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1104"
+  },
+  {
+    "id": "110417",
+    "kode": "11.04.17",
+    "kode_tanpa_titik": "110417",
+    "nama": "LAUT TAWAR (LUT TAWAR)",
+    "nama_normal": "Laut Tawar (lut Tawar)",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1104"
+  },
+  {
+    "id": "110411",
+    "kode": "11.04.11",
+    "kode_tanpa_titik": "110411",
+    "nama": "KEBAYAKAN",
+    "nama_normal": "Kebayakan",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1104"
+  },
+  {
+    "id": "110412",
+    "kode": "11.04.12",
+    "kode_tanpa_titik": "110412",
+    "nama": "KUTE PANANG",
+    "nama_normal": "Kute Panang",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1104"
+  },
+  {
+    "id": "110401",
+    "kode": "11.04.01",
+    "kode_tanpa_titik": "110401",
+    "nama": "LINGE",
+    "nama_normal": "Linge",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1104"
+  },
+  {
+    "id": "110407",
+    "kode": "11.04.07",
+    "kode_tanpa_titik": "110407",
+    "nama": "PEGASING",
+    "nama_normal": "Pegasing",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1104"
+  },
+  {
+    "id": "110421",
+    "kode": "11.04.21",
+    "kode_tanpa_titik": "110421",
+    "nama": "RUSIP ANTARA",
+    "nama_normal": "Rusip Antara",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1104"
+  },
+  {
+    "id": "110402",
+    "kode": "11.04.02",
+    "kode_tanpa_titik": "110402",
+    "nama": "SILIH NARA",
+    "nama_normal": "Silih Nara",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1104"
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "3510012009",
+    "kode": "35.10.01.2009",
+    "kode_tanpa_titik": "3510012009",
+    "nama": "KANDANGAN",
+    "nama_normal": "Kandangan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3510",
+    "kecamatan_id": "351001",
+    "pos_code": "68488"
+  },
+  {
+    "id": "3510012002",
+    "kode": "35.10.01.2002",
+    "kode_tanpa_titik": "3510012002",
+    "nama": "PESANGGARAN",
+    "nama_normal": "Pesanggaran",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3510",
+    "kecamatan_id": "351001",
+    "pos_code": "68488"
+  },
+  {
+    "id": "3510012001",
+    "kode": "35.10.01.2001",
+    "kode_tanpa_titik": "3510012001",
+    "nama": "SARONGAN",
+    "nama_normal": "Sarongan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3510",
+    "kecamatan_id": "351001",
+    "pos_code": "68488"
+  },
+  {
+    "id": "3510012004",
+    "kode": "35.10.01.2004",
+    "kode_tanpa_titik": "3510012004",
+    "nama": "SUMBERAGUNG",
+    "nama_normal": "Sumberagung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3510",
+    "kecamatan_id": "351001",
+    "pos_code": "68488"
+  },
+  {
+    "id": "3510012010",
+    "kode": "35.10.01.2010",
+    "kode_tanpa_titik": "3510012010",
+    "nama": "SUMBERMULYO",
+    "nama_normal": "Sumbermulyo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3510",
+    "kecamatan_id": "351001",
+    "pos_code": "68488"
+  }
+]

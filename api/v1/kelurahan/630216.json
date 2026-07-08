@@ -1,0 +1,93 @@
+[
+  {
+    "id": "6302162003",
+    "kode": "63.02.16.2003",
+    "kode_tanpa_titik": "6302162003",
+    "nama": "MEKARPURA (MEKAR PURA)",
+    "nama_normal": "Mekarpura (mekar Pura)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6302",
+    "kecamatan_id": "630216",
+    "pos_code": "72156"
+  },
+  {
+    "id": "6302162006",
+    "kode": "63.02.16.2006",
+    "kode_tanpa_titik": "6302162006",
+    "nama": "PANTAI BARU (PANTAIBARU)",
+    "nama_normal": "Pantai Baru (pantaibaru)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6302",
+    "kecamatan_id": "630216",
+    "pos_code": "72156"
+  },
+  {
+    "id": "6302162007",
+    "kode": "63.02.16.2007",
+    "kode_tanpa_titik": "6302162007",
+    "nama": "SALINO",
+    "nama_normal": "Salino",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6302",
+    "kecamatan_id": "630216",
+    "pos_code": "72156"
+  },
+  {
+    "id": "6302162004",
+    "kode": "63.02.16.2004",
+    "kode_tanpa_titik": "6302162004",
+    "nama": "SELARU",
+    "nama_normal": "Selaru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6302",
+    "kecamatan_id": "630216",
+    "pos_code": "72156"
+  },
+  {
+    "id": "6302162001",
+    "kode": "63.02.16.2001",
+    "kode_tanpa_titik": "6302162001",
+    "nama": "SEMISIR",
+    "nama_normal": "Semisir",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6302",
+    "kecamatan_id": "630216",
+    "pos_code": "72156"
+  },
+  {
+    "id": "6302162002",
+    "kode": "63.02.16.2002",
+    "kode_tanpa_titik": "6302162002",
+    "nama": "SUNGAI PASIR",
+    "nama_normal": "Sungai Pasir",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6302",
+    "kecamatan_id": "630216",
+    "pos_code": "72156"
+  },
+  {
+    "id": "6302162005",
+    "kode": "63.02.16.2005",
+    "kode_tanpa_titik": "6302162005",
+    "nama": "SUNGUP KANAN",
+    "nama_normal": "Sungup Kanan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6302",
+    "kecamatan_id": "630216",
+    "pos_code": "72156"
+  }
+]

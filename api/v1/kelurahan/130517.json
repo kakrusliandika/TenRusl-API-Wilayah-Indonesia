@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1305172005",
+    "kode": "13.05.17.2005",
+    "kode_tanpa_titik": "1305172005",
+    "nama": "GADUA/GADUR",
+    "nama_normal": "Gadua/gadur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1305",
+    "kecamatan_id": "130517",
+    "pos_code": "25583"
+  },
+  {
+    "id": "1305172002",
+    "kode": "13.05.17.2002",
+    "kode_tanpa_titik": "1305172002",
+    "nama": "KOTO TINGGI",
+    "nama_normal": "Koto Tinggi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1305",
+    "kecamatan_id": "130517",
+    "pos_code": "25583"
+  },
+  {
+    "id": "1305172001",
+    "kode": "13.05.17.2001",
+    "kode_tanpa_titik": "1305172001",
+    "nama": "PAKANDANGAN",
+    "nama_normal": "Pakandangan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1305",
+    "kecamatan_id": "130517",
+    "pos_code": "25583"
+  },
+  {
+    "id": "1305172004",
+    "kode": "13.05.17.2004",
+    "kode_tanpa_titik": "1305172004",
+    "nama": "PARIT MALINTANG",
+    "nama_normal": "Parit Malintang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1305",
+    "kecamatan_id": "130517",
+    "pos_code": "25583"
+  },
+  {
+    "id": "1305172003",
+    "kode": "13.05.17.2003",
+    "kode_tanpa_titik": "1305172003",
+    "nama": "TOBOH KETEK",
+    "nama_normal": "Toboh Ketek",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1305",
+    "kecamatan_id": "130517",
+    "pos_code": "25583"
+  }
+]

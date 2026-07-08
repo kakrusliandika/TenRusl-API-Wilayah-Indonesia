@@ -1,0 +1,54 @@
+[
+  {
+    "id": "3206212004",
+    "kode": "32.06.21.2004",
+    "kode_tanpa_titik": "3206212004",
+    "nama": "CITALAHAB",
+    "nama_normal": "Citalahab",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3206",
+    "kecamatan_id": "320621",
+    "pos_code": "46199"
+  },
+  {
+    "id": "3206212002",
+    "kode": "32.06.21.2002",
+    "kode_tanpa_titik": "3206212002",
+    "nama": "KARANG JAYA (KARANGJAYA)",
+    "nama_normal": "Karang Jaya (karangjaya)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3206",
+    "kecamatan_id": "320621",
+    "pos_code": "46199"
+  },
+  {
+    "id": "3206212003",
+    "kode": "32.06.21.2003",
+    "kode_tanpa_titik": "3206212003",
+    "nama": "KARANGLAYUNG",
+    "nama_normal": "Karanglayung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3206",
+    "kecamatan_id": "320621",
+    "pos_code": "46199"
+  },
+  {
+    "id": "3206212001",
+    "kode": "32.06.21.2001",
+    "kode_tanpa_titik": "3206212001",
+    "nama": "SIRNAJAYA",
+    "nama_normal": "Sirnajaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3206",
+    "kecamatan_id": "320621",
+    "pos_code": "46199"
+  }
+]

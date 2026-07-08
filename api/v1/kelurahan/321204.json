@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3212042004",
+    "kode": "32.12.04.2004",
+    "kode_tanpa_titik": "3212042004",
+    "nama": "AMIS",
+    "nama_normal": "Amis",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212",
+    "kecamatan_id": "321204",
+    "pos_code": "45262"
+  },
+  {
+    "id": "3212042012",
+    "kode": "32.12.04.2012",
+    "kode_tanpa_titik": "3212042012",
+    "nama": "CIKEDUNG LOR",
+    "nama_normal": "Cikedung Lor",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212",
+    "kecamatan_id": "321204",
+    "pos_code": "45262"
+  },
+  {
+    "id": "3212042007",
+    "kode": "32.12.04.2007",
+    "kode_tanpa_titik": "3212042007",
+    "nama": "CIKIDUNG KIDUL (CIKEDUNG)",
+    "nama_normal": "Cikidung Kidul (cikedung)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212",
+    "kecamatan_id": "321204",
+    "pos_code": "45262"
+  },
+  {
+    "id": "3212042006",
+    "kode": "32.12.04.2006",
+    "kode_tanpa_titik": "3212042006",
+    "nama": "JAMBAK",
+    "nama_normal": "Jambak",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212",
+    "kecamatan_id": "321204",
+    "pos_code": "45262"
+  },
+  {
+    "id": "3212042005",
+    "kode": "32.12.04.2005",
+    "kode_tanpa_titik": "3212042005",
+    "nama": "JATISURA",
+    "nama_normal": "Jatisura",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212",
+    "kecamatan_id": "321204",
+    "pos_code": "45262"
+  },
+  {
+    "id": "3212042003",
+    "kode": "32.12.04.2003",
+    "kode_tanpa_titik": "3212042003",
+    "nama": "LOYANG",
+    "nama_normal": "Loyang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212",
+    "kecamatan_id": "321204",
+    "pos_code": "45262"
+  },
+  {
+    "id": "3212042013",
+    "kode": "32.12.04.2013",
+    "kode_tanpa_titik": "3212042013",
+    "nama": "MUNDAKJAYA",
+    "nama_normal": "Mundakjaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212",
+    "kecamatan_id": "321204",
+    "pos_code": "45262"
+  }
+]

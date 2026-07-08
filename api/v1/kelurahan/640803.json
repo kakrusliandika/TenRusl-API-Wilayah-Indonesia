@@ -1,0 +1,93 @@
+[
+  {
+    "id": "6408032014",
+    "kode": "64.08.03.2014",
+    "kode_tanpa_titik": "6408032014",
+    "nama": "BATU BALAI",
+    "nama_normal": "Batu Balai",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6408",
+    "kecamatan_id": "640803",
+    "pos_code": "75656"
+  },
+  {
+    "id": "6408032005",
+    "kode": "64.08.03.2005",
+    "kode_tanpa_titik": "6408032005",
+    "nama": "BENUA BARU",
+    "nama_normal": "Benua Baru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6408",
+    "kecamatan_id": "640803",
+    "pos_code": "75656"
+  },
+  {
+    "id": "6408032003",
+    "kode": "64.08.03.2003",
+    "kode_tanpa_titik": "6408032003",
+    "nama": "MUARA BENGKAL ILIR",
+    "nama_normal": "Muara Bengkal Ilir",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6408",
+    "kecamatan_id": "640803",
+    "pos_code": "75656"
+  },
+  {
+    "id": "6408032004",
+    "kode": "64.08.03.2004",
+    "kode_tanpa_titik": "6408032004",
+    "nama": "MUARA BENGKAL ULU",
+    "nama_normal": "Muara Bengkal Ulu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6408",
+    "kecamatan_id": "640803",
+    "pos_code": "75656"
+  },
+  {
+    "id": "6408032013",
+    "kode": "64.08.03.2013",
+    "kode_tanpa_titik": "6408032013",
+    "nama": "MULUPAN",
+    "nama_normal": "Mulupan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6408",
+    "kecamatan_id": "640803",
+    "pos_code": "75656"
+  },
+  {
+    "id": "6408032002",
+    "kode": "64.08.03.2002",
+    "kode_tanpa_titik": "6408032002",
+    "nama": "NGAYAU",
+    "nama_normal": "Ngayau",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6408",
+    "kecamatan_id": "640803",
+    "pos_code": "75656"
+  },
+  {
+    "id": "6408032001",
+    "kode": "64.08.03.2001",
+    "kode_tanpa_titik": "6408032001",
+    "nama": "SENAMBAH",
+    "nama_normal": "Senambah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6408",
+    "kecamatan_id": "640803",
+    "pos_code": "75656"
+  }
+]

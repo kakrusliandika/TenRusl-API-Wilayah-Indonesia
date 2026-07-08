@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1609052010",
+    "kode": "16.09.05.2010",
+    "kode_tanpa_titik": "1609052010",
+    "nama": "BUNGIN CAMPANG",
+    "nama_normal": "Bungin Campang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1609",
+    "kecamatan_id": "160905",
+    "pos_code": "32263"
+  },
+  {
+    "id": "1609052001",
+    "kode": "16.09.05.2001",
+    "kode_tanpa_titik": "1609052001",
+    "nama": "KARANG AGUNG",
+    "nama_normal": "Karang Agung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1609",
+    "kecamatan_id": "160905",
+    "pos_code": "32263"
+  },
+  {
+    "id": "1609052007",
+    "kode": "16.09.05.2007",
+    "kode_tanpa_titik": "1609052007",
+    "nama": "LUBAR",
+    "nama_normal": "Lubar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1609",
+    "kecamatan_id": "160905",
+    "pos_code": "32263"
+  },
+  {
+    "id": "1609052029",
+    "kode": "16.09.05.2029",
+    "kode_tanpa_titik": "1609052029",
+    "nama": "SIMPANG AGUNG",
+    "nama_normal": "Simpang Agung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1609",
+    "kecamatan_id": "160905",
+    "pos_code": "32263"
+  },
+  {
+    "id": "1609052009",
+    "kode": "16.09.05.2009",
+    "kode_tanpa_titik": "1609052009",
+    "nama": "SIMPANGAN",
+    "nama_normal": "Simpangan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1609",
+    "kecamatan_id": "160905",
+    "pos_code": "32263"
+  },
+  {
+    "id": "1609052030",
+    "kode": "16.09.05.2030",
+    "kode_tanpa_titik": "1609052030",
+    "nama": "SINAR MULYO",
+    "nama_normal": "Sinar Mulyo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1609",
+    "kecamatan_id": "160905",
+    "pos_code": "32263"
+  },
+  {
+    "id": "1609052008",
+    "kode": "16.09.05.2008",
+    "kode_tanpa_titik": "1609052008",
+    "nama": "TANJUNG SARI",
+    "nama_normal": "Tanjung Sari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1609",
+    "kecamatan_id": "160905",
+    "pos_code": "32263"
+  }
+]

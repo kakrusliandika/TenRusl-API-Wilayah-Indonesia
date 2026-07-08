@@ -1,0 +1,80 @@
+[
+  {
+    "id": "8108062021",
+    "kode": "81.08.06.2021",
+    "kode_tanpa_titik": "8108062021",
+    "nama": "AMAU",
+    "nama_normal": "Amau",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8108",
+    "kecamatan_id": "810806",
+    "pos_code": "97446"
+  },
+  {
+    "id": "8108062023",
+    "kode": "81.08.06.2023",
+    "kode_tanpa_titik": "8108062023",
+    "nama": "HIAY",
+    "nama_normal": "Hiay",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8108",
+    "kecamatan_id": "810806",
+    "pos_code": "97446"
+  },
+  {
+    "id": "8108062002",
+    "kode": "81.08.06.2002",
+    "kode_tanpa_titik": "8108062002",
+    "nama": "ILPUTIH",
+    "nama_normal": "Ilputih",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8108",
+    "kecamatan_id": "810806",
+    "pos_code": "97446"
+  },
+  {
+    "id": "8108062001",
+    "kode": "81.08.06.2001",
+    "kode_tanpa_titik": "8108062001",
+    "nama": "ILWAKI",
+    "nama_normal": "Ilwaki",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8108",
+    "kecamatan_id": "810806",
+    "pos_code": "97446"
+  },
+  {
+    "id": "8108062003",
+    "kode": "81.08.06.2003",
+    "kode_tanpa_titik": "8108062003",
+    "nama": "MAHUAN",
+    "nama_normal": "Mahuan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8108",
+    "kecamatan_id": "810806",
+    "pos_code": "97446"
+  },
+  {
+    "id": "8108062004",
+    "kode": "81.08.06.2004",
+    "kode_tanpa_titik": "8108062004",
+    "nama": "MASAPUN",
+    "nama_normal": "Masapun",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8108",
+    "kecamatan_id": "810806",
+    "pos_code": "97446"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "9405042001",
+    "kode": "94.05.04.2001",
+    "kode_tanpa_titik": "9405042001",
+    "nama": "DOUFO",
+    "nama_normal": "Doufo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940504",
+    "pos_code": "98982"
+  },
+  {
+    "id": "9405042002",
+    "kode": "94.05.04.2002",
+    "kode_tanpa_titik": "9405042002",
+    "nama": "IRATOI",
+    "nama_normal": "Iratoi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940504",
+    "pos_code": "98982"
+  },
+  {
+    "id": "9405042010",
+    "kode": "94.05.04.2010",
+    "kode_tanpa_titik": "9405042010",
+    "nama": "JIREI",
+    "nama_normal": "Jirei",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940504",
+    "pos_code": "98982"
+  },
+  {
+    "id": "9405042006",
+    "kode": "94.05.04.2006",
+    "kode_tanpa_titik": "9405042006",
+    "nama": "LANI",
+    "nama_normal": "Lani",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940504",
+    "pos_code": "98982"
+  },
+  {
+    "id": "9405042009",
+    "kode": "94.05.04.2009",
+    "kode_tanpa_titik": "9405042009",
+    "nama": "RAWA",
+    "nama_normal": "Rawa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940504",
+    "pos_code": "98982"
+  },
+  {
+    "id": "9405042008",
+    "kode": "94.05.04.2008",
+    "kode_tanpa_titik": "9405042008",
+    "nama": "SIBITA",
+    "nama_normal": "Sibita",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940504",
+    "pos_code": "98982"
+  },
+  {
+    "id": "9405042007",
+    "kode": "94.05.04.2007",
+    "kode_tanpa_titik": "9405042007",
+    "nama": "WAHUKA",
+    "nama_normal": "Wahuka",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940504",
+    "pos_code": "98982"
+  }
+]

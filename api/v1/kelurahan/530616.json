@@ -1,0 +1,93 @@
+[
+  {
+    "id": "5306162002",
+    "kode": "53.06.16.2002",
+    "kode_tanpa_titik": "5306162002",
+    "nama": "BIRAWAN",
+    "nama_normal": "Birawan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5306",
+    "kecamatan_id": "530616",
+    "pos_code": "86254"
+  },
+  {
+    "id": "5306162006",
+    "kode": "53.06.16.2006",
+    "kode_tanpa_titik": "5306162006",
+    "nama": "DULIPALI",
+    "nama_normal": "Dulipali",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5306",
+    "kecamatan_id": "530616",
+    "pos_code": "86254"
+  },
+  {
+    "id": "5306162005",
+    "kode": "53.06.16.2005",
+    "kode_tanpa_titik": "5306162005",
+    "nama": "LEWOAWANG",
+    "nama_normal": "Lewoawang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5306",
+    "kecamatan_id": "530616",
+    "pos_code": "86254"
+  },
+  {
+    "id": "5306162004",
+    "kode": "53.06.16.2004",
+    "kode_tanpa_titik": "5306162004",
+    "nama": "NOBOKONGA",
+    "nama_normal": "Nobokonga",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5306",
+    "kecamatan_id": "530616",
+    "pos_code": "86254"
+  },
+  {
+    "id": "5306162003",
+    "kode": "53.06.16.2003",
+    "kode_tanpa_titik": "5306162003",
+    "nama": "NURRI",
+    "nama_normal": "Nurri",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5306",
+    "kecamatan_id": "530616",
+    "pos_code": "86254"
+  },
+  {
+    "id": "5306162007",
+    "kode": "53.06.16.2007",
+    "kode_tanpa_titik": "5306162007",
+    "nama": "RIANG RITA",
+    "nama_normal": "Riang Rita",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5306",
+    "kecamatan_id": "530616",
+    "pos_code": "86254"
+  },
+  {
+    "id": "5306162001",
+    "kode": "53.06.16.2001",
+    "kode_tanpa_titik": "5306162001",
+    "nama": "RIANGBURA",
+    "nama_normal": "Riangbura",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5306",
+    "kecamatan_id": "530616",
+    "pos_code": "86254"
+  }
+]

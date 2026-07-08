@@ -1,0 +1,172 @@
+[
+  {
+    "id": "710510",
+    "kode": "71.05.10",
+    "kode_tanpa_titik": "710510",
+    "nama": "AMURANG",
+    "nama_normal": "Amurang",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7105"
+  },
+  {
+    "id": "710517",
+    "kode": "71.05.17",
+    "kode_tanpa_titik": "710517",
+    "nama": "AMURANG BARAT",
+    "nama_normal": "Amurang Barat",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7105"
+  },
+  {
+    "id": "710518",
+    "kode": "71.05.18",
+    "kode_tanpa_titik": "710518",
+    "nama": "AMURANG TIMUR",
+    "nama_normal": "Amurang Timur",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7105"
+  },
+  {
+    "id": "710515",
+    "kode": "71.05.15",
+    "kode_tanpa_titik": "710515",
+    "nama": "KUMELEMBUAI",
+    "nama_normal": "Kumelembuai",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7105"
+  },
+  {
+    "id": "710501",
+    "kode": "71.05.01",
+    "kode_tanpa_titik": "710501",
+    "nama": "MODOINDING",
+    "nama_normal": "Modoinding",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7105"
+  },
+  {
+    "id": "710516",
+    "kode": "71.05.16",
+    "kode_tanpa_titik": "710516",
+    "nama": "MAESAAN",
+    "nama_normal": "Maesaan",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7105"
+  },
+  {
+    "id": "710507",
+    "kode": "71.05.07",
+    "kode_tanpa_titik": "710507",
+    "nama": "MOTOLING",
+    "nama_normal": "Motoling",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7105"
+  },
+  {
+    "id": "710521",
+    "kode": "71.05.21",
+    "kode_tanpa_titik": "710521",
+    "nama": "MOTOLING BARAT",
+    "nama_normal": "Motoling Barat",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7105"
+  },
+  {
+    "id": "710522",
+    "kode": "71.05.22",
+    "kode_tanpa_titik": "710522",
+    "nama": "MOTOLING TIMUR",
+    "nama_normal": "Motoling Timur",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7105"
+  },
+  {
+    "id": "710503",
+    "kode": "71.05.03",
+    "kode_tanpa_titik": "710503",
+    "nama": "RANOYAPO",
+    "nama_normal": "Ranoyapo",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7105"
+  },
+  {
+    "id": "710523",
+    "kode": "71.05.23",
+    "kode_tanpa_titik": "710523",
+    "nama": "SULUUN TARERAN",
+    "nama_normal": "Suluun Tareran",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7105"
+  },
+  {
+    "id": "710513",
+    "kode": "71.05.13",
+    "kode_tanpa_titik": "710513",
+    "nama": "TARERAN",
+    "nama_normal": "Tareran",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7105"
+  },
+  {
+    "id": "710508",
+    "kode": "71.05.08",
+    "kode_tanpa_titik": "710508",
+    "nama": "SINONSAYANG",
+    "nama_normal": "Sinonsayang",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7105"
+  },
+  {
+    "id": "710519",
+    "kode": "71.05.19",
+    "kode_tanpa_titik": "710519",
+    "nama": "TATAPAAN",
+    "nama_normal": "Tatapaan",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7105"
+  },
+  {
+    "id": "710509",
+    "kode": "71.05.09",
+    "kode_tanpa_titik": "710509",
+    "nama": "TENGA",
+    "nama_normal": "Tenga",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7105"
+  },
+  {
+    "id": "710512",
+    "kode": "71.05.12",
+    "kode_tanpa_titik": "710512",
+    "nama": "TUMPAAN",
+    "nama_normal": "Tumpaan",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7105"
+  },
+  {
+    "id": "710502",
+    "kode": "71.05.02",
+    "kode_tanpa_titik": "710502",
+    "nama": "TOMPASO BARU",
+    "nama_normal": "Tompaso Baru",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7105"
+  }
+]

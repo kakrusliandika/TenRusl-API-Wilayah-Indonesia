@@ -1,0 +1,122 @@
+[
+  {
+    "id": "531006",
+    "kode": "53.10.06",
+    "kode_tanpa_titik": "531006",
+    "nama": "CIBAL",
+    "nama_normal": "Cibal",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5310"
+  },
+  {
+    "id": "531017",
+    "kode": "53.10.17",
+    "kode_tanpa_titik": "531017",
+    "nama": "CIBAL BARAT",
+    "nama_normal": "Cibal Barat",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5310"
+  },
+  {
+    "id": "531012",
+    "kode": "53.10.12",
+    "kode_tanpa_titik": "531012",
+    "nama": "LANGKE REMBONG",
+    "nama_normal": "Langke Rembong",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5310"
+  },
+  {
+    "id": "531015",
+    "kode": "53.10.15",
+    "kode_tanpa_titik": "531015",
+    "nama": "LELAK",
+    "nama_normal": "Lelak",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5310"
+  },
+  {
+    "id": "531011",
+    "kode": "53.10.11",
+    "kode_tanpa_titik": "531011",
+    "nama": "REOK",
+    "nama_normal": "Reok",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5310"
+  },
+  {
+    "id": "531016",
+    "kode": "53.10.16",
+    "kode_tanpa_titik": "531016",
+    "nama": "REOK BARAT",
+    "nama_normal": "Reok Barat",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5310"
+  },
+  {
+    "id": "531005",
+    "kode": "53.10.05",
+    "kode_tanpa_titik": "531005",
+    "nama": "SATAR MESE",
+    "nama_normal": "Satar Mese",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5310"
+  },
+  {
+    "id": "531013",
+    "kode": "53.10.13",
+    "kode_tanpa_titik": "531013",
+    "nama": "SATAR MESE BARAT",
+    "nama_normal": "Satar Mese Barat",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5310"
+  },
+  {
+    "id": "531018",
+    "kode": "53.10.18",
+    "kode_tanpa_titik": "531018",
+    "nama": "SATAR MESE UTARA",
+    "nama_normal": "Satar Mese Utara",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5310"
+  },
+  {
+    "id": "531003",
+    "kode": "53.10.03",
+    "kode_tanpa_titik": "531003",
+    "nama": "RUTENG",
+    "nama_normal": "Ruteng",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5310"
+  },
+  {
+    "id": "531014",
+    "kode": "53.10.14",
+    "kode_tanpa_titik": "531014",
+    "nama": "RAHONG UTARA",
+    "nama_normal": "Rahong Utara",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5310"
+  },
+  {
+    "id": "531001",
+    "kode": "53.10.01",
+    "kode_tanpa_titik": "531001",
+    "nama": "WAE RII",
+    "nama_normal": "Wae Rii",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5310"
+  }
+]

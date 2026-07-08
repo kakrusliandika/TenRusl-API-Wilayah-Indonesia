@@ -1,0 +1,202 @@
+[
+  {
+    "id": "187120",
+    "kode": "18.71.20",
+    "kode_tanpa_titik": "187120",
+    "nama": "BUMI WARAS",
+    "nama_normal": "Bumi Waras",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871"
+  },
+  {
+    "id": "187117",
+    "kode": "18.71.17",
+    "kode_tanpa_titik": "187117",
+    "nama": "ENGGAL",
+    "nama_normal": "Enggal",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871"
+  },
+  {
+    "id": "187118",
+    "kode": "18.71.18",
+    "kode_tanpa_titik": "187118",
+    "nama": "KEDAMAIAN",
+    "nama_normal": "Kedamaian",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871"
+  },
+  {
+    "id": "187101",
+    "kode": "18.71.01",
+    "kode_tanpa_titik": "187101",
+    "nama": "KEDATON",
+    "nama_normal": "Kedaton",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871"
+  },
+  {
+    "id": "187113",
+    "kode": "18.71.13",
+    "kode_tanpa_titik": "187113",
+    "nama": "KEMILING",
+    "nama_normal": "Kemiling",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871"
+  },
+  {
+    "id": "187114",
+    "kode": "18.71.14",
+    "kode_tanpa_titik": "187114",
+    "nama": "LABUHAN RATU",
+    "nama_normal": "Labuhan Ratu",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871"
+  },
+  {
+    "id": "187116",
+    "kode": "18.71.16",
+    "kode_tanpa_titik": "187116",
+    "nama": "LANGKAPURA",
+    "nama_normal": "Langkapura",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871"
+  },
+  {
+    "id": "187104",
+    "kode": "18.71.04",
+    "kode_tanpa_titik": "187104",
+    "nama": "PANJANG",
+    "nama_normal": "Panjang",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871"
+  },
+  {
+    "id": "187110",
+    "kode": "18.71.10",
+    "kode_tanpa_titik": "187110",
+    "nama": "RAJABASA",
+    "nama_normal": "Rajabasa",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871"
+  },
+  {
+    "id": "187112",
+    "kode": "18.71.12",
+    "kode_tanpa_titik": "187112",
+    "nama": "SUKABUMI",
+    "nama_normal": "Sukabumi",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871"
+  },
+  {
+    "id": "187111",
+    "kode": "18.71.11",
+    "kode_tanpa_titik": "187111",
+    "nama": "TANJUNG SENANG",
+    "nama_normal": "Tanjung Senang",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871"
+  },
+  {
+    "id": "187103",
+    "kode": "18.71.03",
+    "kode_tanpa_titik": "187103",
+    "nama": "TANJUNGKARANG BARAT (TANJUNG KARANG BARAT)",
+    "nama_normal": "Tanjungkarang Barat (tanjung Karang Barat)",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871"
+  },
+  {
+    "id": "187106",
+    "kode": "18.71.06",
+    "kode_tanpa_titik": "187106",
+    "nama": "TANJUNGKARANG PUSAT (TANJUNG KARANG PUSAT)",
+    "nama_normal": "Tanjungkarang Pusat (tanjung Karang Pusat)",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871"
+  },
+  {
+    "id": "187105",
+    "kode": "18.71.05",
+    "kode_tanpa_titik": "187105",
+    "nama": "TANJUNGKARANG TIMUR (TANJUNG KARANG TIMUR)",
+    "nama_normal": "Tanjungkarang Timur (tanjung Karang Timur)",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871"
+  },
+  {
+    "id": "187102",
+    "kode": "18.71.02",
+    "kode_tanpa_titik": "187102",
+    "nama": "SUKARAME",
+    "nama_normal": "Sukarame",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871"
+  },
+  {
+    "id": "187115",
+    "kode": "18.71.15",
+    "kode_tanpa_titik": "187115",
+    "nama": "WAY HALIM",
+    "nama_normal": "Way Halim",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871"
+  },
+  {
+    "id": "187108",
+    "kode": "18.71.08",
+    "kode_tanpa_titik": "187108",
+    "nama": "TELUKBETUNG BARAT",
+    "nama_normal": "Telukbetung Barat",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871"
+  },
+  {
+    "id": "187107",
+    "kode": "18.71.07",
+    "kode_tanpa_titik": "187107",
+    "nama": "TELUKBETUNG SELATAN",
+    "nama_normal": "Telukbetung Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871"
+  },
+  {
+    "id": "187119",
+    "kode": "18.71.19",
+    "kode_tanpa_titik": "187119",
+    "nama": "TELUKBETUNG TIMUR",
+    "nama_normal": "Telukbetung Timur",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871"
+  },
+  {
+    "id": "187109",
+    "kode": "18.71.09",
+    "kode_tanpa_titik": "187109",
+    "nama": "TELUKBETUNG UTARA",
+    "nama_normal": "Telukbetung Utara",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871"
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "3509022001",
+    "kode": "35.09.02.2001",
+    "kode_tanpa_titik": "3509022001",
+    "nama": "CAKRU",
+    "nama_normal": "Cakru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350902",
+    "pos_code": "68167"
+  },
+  {
+    "id": "3509022004",
+    "kode": "35.09.02.2004",
+    "kode_tanpa_titik": "3509022004",
+    "nama": "KENCONG",
+    "nama_normal": "Kencong",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350902",
+    "pos_code": "68167"
+  },
+  {
+    "id": "3509022003",
+    "kode": "35.09.02.2003",
+    "kode_tanpa_titik": "3509022003",
+    "nama": "KRATON",
+    "nama_normal": "Kraton",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350902",
+    "pos_code": "68167"
+  },
+  {
+    "id": "3509022002",
+    "kode": "35.09.02.2002",
+    "kode_tanpa_titik": "3509022002",
+    "nama": "PASEBAN",
+    "nama_normal": "Paseban",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350902",
+    "pos_code": "68167"
+  },
+  {
+    "id": "3509022005",
+    "kode": "35.09.02.2005",
+    "kode_tanpa_titik": "3509022005",
+    "nama": "WONOREJO",
+    "nama_normal": "Wonorejo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350902",
+    "pos_code": "68167"
+  }
+]

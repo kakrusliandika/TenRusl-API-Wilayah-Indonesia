@@ -1,0 +1,42 @@
+[
+  {
+    "id": "217204",
+    "kode": "21.72.04",
+    "kode_tanpa_titik": "217204",
+    "nama": "BUKIT BESTARI",
+    "nama_normal": "Bukit Bestari",
+    "level": "kecamatan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2172"
+  },
+  {
+    "id": "217201",
+    "kode": "21.72.01",
+    "kode_tanpa_titik": "217201",
+    "nama": "TANJUNG PINANG BARAT",
+    "nama_normal": "Tanjung Pinang Barat",
+    "level": "kecamatan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2172"
+  },
+  {
+    "id": "217203",
+    "kode": "21.72.03",
+    "kode_tanpa_titik": "217203",
+    "nama": "TANJUNG PINANG KOTA",
+    "nama_normal": "Tanjung Pinang Kota",
+    "level": "kecamatan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2172"
+  },
+  {
+    "id": "217202",
+    "kode": "21.72.02",
+    "kode_tanpa_titik": "217202",
+    "nama": "TANJUNG PINANG TIMUR",
+    "nama_normal": "Tanjung Pinang Timur",
+    "level": "kecamatan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2172"
+  }
+]

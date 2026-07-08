@@ -1,0 +1,92 @@
+[
+  {
+    "id": "121705",
+    "kode": "12.17.05",
+    "kode_tanpa_titik": "121705",
+    "nama": "HARIAN",
+    "nama_normal": "Harian",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1217"
+  },
+  {
+    "id": "121704",
+    "kode": "12.17.04",
+    "kode_tanpa_titik": "121704",
+    "nama": "PALIPI",
+    "nama_normal": "Palipi",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1217"
+  },
+  {
+    "id": "121708",
+    "kode": "12.17.08",
+    "kode_tanpa_titik": "121708",
+    "nama": "PANGURURAN",
+    "nama_normal": "Pangururan",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1217"
+  },
+  {
+    "id": "121702",
+    "kode": "12.17.02",
+    "kode_tanpa_titik": "121702",
+    "nama": "ONAN RUNGGU",
+    "nama_normal": "Onan Runggu",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1217"
+  },
+  {
+    "id": "121703",
+    "kode": "12.17.03",
+    "kode_tanpa_titik": "121703",
+    "nama": "NAINGGOLAN",
+    "nama_normal": "Nainggolan",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1217"
+  },
+  {
+    "id": "121707",
+    "kode": "12.17.07",
+    "kode_tanpa_titik": "121707",
+    "nama": "RONGGUR NIHUTA",
+    "nama_normal": "Ronggur Nihuta",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1217"
+  },
+  {
+    "id": "121706",
+    "kode": "12.17.06",
+    "kode_tanpa_titik": "121706",
+    "nama": "SIANJAR MULA MULA (SIANJUR)",
+    "nama_normal": "Sianjar Mula Mula (sianjur)",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1217"
+  },
+  {
+    "id": "121701",
+    "kode": "12.17.01",
+    "kode_tanpa_titik": "121701",
+    "nama": "SIMANINDO",
+    "nama_normal": "Simanindo",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1217"
+  },
+  {
+    "id": "121709",
+    "kode": "12.17.09",
+    "kode_tanpa_titik": "121709",
+    "nama": "SITIO-TIO",
+    "nama_normal": "Sitio-tio",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1217"
+  }
+]

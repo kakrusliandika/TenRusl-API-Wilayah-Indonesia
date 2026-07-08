@@ -1,0 +1,162 @@
+[
+  {
+    "id": "330616",
+    "kode": "33.06.16",
+    "kode_tanpa_titik": "330616",
+    "nama": "BENER",
+    "nama_normal": "Bener",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3306"
+  },
+  {
+    "id": "330613",
+    "kode": "33.06.13",
+    "kode_tanpa_titik": "330613",
+    "nama": "BRUNO",
+    "nama_normal": "Bruno",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3306"
+  },
+  {
+    "id": "330608",
+    "kode": "33.06.08",
+    "kode_tanpa_titik": "330608",
+    "nama": "BAYAN",
+    "nama_normal": "Bayan",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3306"
+  },
+  {
+    "id": "330607",
+    "kode": "33.06.07",
+    "kode_tanpa_titik": "330607",
+    "nama": "BANYUURIP",
+    "nama_normal": "Banyuurip",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3306"
+  },
+  {
+    "id": "330610",
+    "kode": "33.06.10",
+    "kode_tanpa_titik": "330610",
+    "nama": "BUTUH",
+    "nama_normal": "Butuh",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3306"
+  },
+  {
+    "id": "330604",
+    "kode": "33.06.04",
+    "kode_tanpa_titik": "330604",
+    "nama": "BAGELEN",
+    "nama_normal": "Bagelen",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3306"
+  },
+  {
+    "id": "330614",
+    "kode": "33.06.14",
+    "kode_tanpa_titik": "330614",
+    "nama": "GEBANG",
+    "nama_normal": "Gebang",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3306"
+  },
+  {
+    "id": "330601",
+    "kode": "33.06.01",
+    "kode_tanpa_titik": "330601",
+    "nama": "GRABAG",
+    "nama_normal": "Grabag",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3306"
+  },
+  {
+    "id": "330605",
+    "kode": "33.06.05",
+    "kode_tanpa_titik": "330605",
+    "nama": "KALIGESING",
+    "nama_normal": "Kaligesing",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3306"
+  },
+  {
+    "id": "330612",
+    "kode": "33.06.12",
+    "kode_tanpa_titik": "330612",
+    "nama": "KEMIRI",
+    "nama_normal": "Kemiri",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3306"
+  },
+  {
+    "id": "330609",
+    "kode": "33.06.09",
+    "kode_tanpa_titik": "330609",
+    "nama": "KUTOARJO",
+    "nama_normal": "Kutoarjo",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3306"
+  },
+  {
+    "id": "330615",
+    "kode": "33.06.15",
+    "kode_tanpa_titik": "330615",
+    "nama": "LOANO",
+    "nama_normal": "Loano",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3306"
+  },
+  {
+    "id": "330602",
+    "kode": "33.06.02",
+    "kode_tanpa_titik": "330602",
+    "nama": "NGOMBOL",
+    "nama_normal": "Ngombol",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3306"
+  },
+  {
+    "id": "330611",
+    "kode": "33.06.11",
+    "kode_tanpa_titik": "330611",
+    "nama": "PITURUH",
+    "nama_normal": "Pituruh",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3306"
+  },
+  {
+    "id": "330603",
+    "kode": "33.06.03",
+    "kode_tanpa_titik": "330603",
+    "nama": "PURWODADI",
+    "nama_normal": "Purwodadi",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3306"
+  },
+  {
+    "id": "330606",
+    "kode": "33.06.06",
+    "kode_tanpa_titik": "330606",
+    "nama": "PURWOREJO",
+    "nama_normal": "Purworejo",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3306"
+  }
+]

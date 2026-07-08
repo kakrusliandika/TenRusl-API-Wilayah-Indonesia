@@ -1,0 +1,80 @@
+[
+  {
+    "id": "6202112002",
+    "kode": "62.02.11.2002",
+    "kode_tanpa_titik": "6202112002",
+    "nama": "BASAWANG",
+    "nama_normal": "Basawang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6202",
+    "kecamatan_id": "620211",
+    "pos_code": "74364"
+  },
+  {
+    "id": "6202112006",
+    "kode": "62.02.11.2006",
+    "kode_tanpa_titik": "6202112006",
+    "nama": "KUIN PERMAI",
+    "nama_normal": "Kuin Permai",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6202",
+    "kecamatan_id": "620211",
+    "pos_code": "74364"
+  },
+  {
+    "id": "6202112003",
+    "kode": "62.02.11.2003",
+    "kode_tanpa_titik": "6202112003",
+    "nama": "LAMPUYANG",
+    "nama_normal": "Lampuyang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6202",
+    "kecamatan_id": "620211",
+    "pos_code": "74364"
+  },
+  {
+    "id": "6202112001",
+    "kode": "62.02.11.2001",
+    "kode_tanpa_titik": "6202112001",
+    "nama": "PAREBOK",
+    "nama_normal": "Parebok",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6202",
+    "kecamatan_id": "620211",
+    "pos_code": "74364"
+  },
+  {
+    "id": "6202112005",
+    "kode": "62.02.11.2005",
+    "kode_tanpa_titik": "6202112005",
+    "nama": "REGEI LESTARI",
+    "nama_normal": "Regei Lestari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6202",
+    "kecamatan_id": "620211",
+    "pos_code": "74364"
+  },
+  {
+    "id": "6202112004",
+    "kode": "62.02.11.2004",
+    "kode_tanpa_titik": "6202112004",
+    "nama": "UJUNG PANDARAN",
+    "nama_normal": "Ujung Pandaran",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6202",
+    "kecamatan_id": "620211",
+    "pos_code": "74364"
+  }
+]

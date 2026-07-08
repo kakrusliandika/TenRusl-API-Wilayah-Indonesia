@@ -1,0 +1,93 @@
+[
+  {
+    "id": "7603102007",
+    "kode": "76.03.10.2007",
+    "kode_tanpa_titik": "7603102007",
+    "nama": "BAKADISURA",
+    "nama_normal": "Bakadisura",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7603",
+    "kecamatan_id": "760310",
+    "pos_code": "91364"
+  },
+  {
+    "id": "7603102006",
+    "kode": "76.03.10.2006",
+    "kode_tanpa_titik": "7603102006",
+    "nama": "KALAMA",
+    "nama_normal": "Kalama",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7603",
+    "kecamatan_id": "760310",
+    "pos_code": "91364"
+  },
+  {
+    "id": "7603102005",
+    "kode": "76.03.10.2005",
+    "kode_tanpa_titik": "7603102005",
+    "nama": "MASUPU",
+    "nama_normal": "Masupu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7603",
+    "kecamatan_id": "760310",
+    "pos_code": "91364"
+  },
+  {
+    "id": "7603102008",
+    "kode": "76.03.10.2008",
+    "kode_tanpa_titik": "7603102008",
+    "nama": "SALUKONA",
+    "nama_normal": "Salukona",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7603",
+    "kecamatan_id": "760310",
+    "pos_code": "91364"
+  },
+  {
+    "id": "7603101001",
+    "kode": "76.03.10.1001",
+    "kode_tanpa_titik": "7603101001",
+    "nama": "TABANG",
+    "nama_normal": "Tabang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7603",
+    "kecamatan_id": "760310",
+    "pos_code": "91364"
+  },
+  {
+    "id": "7603102004",
+    "kode": "76.03.10.2004",
+    "kode_tanpa_titik": "7603102004",
+    "nama": "TABANG BARAT",
+    "nama_normal": "Tabang Barat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7603",
+    "kecamatan_id": "760310",
+    "pos_code": "91364"
+  },
+  {
+    "id": "7603102003",
+    "kode": "76.03.10.2003",
+    "kode_tanpa_titik": "7603102003",
+    "nama": "TADOKALUA",
+    "nama_normal": "Tadokalua",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7603",
+    "kecamatan_id": "760310",
+    "pos_code": "91364"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "5103042003",
+    "kode": "51.03.04.2003",
+    "kode_tanpa_titik": "5103042003",
+    "nama": "BELOK/SIDAN",
+    "nama_normal": "Belok/sidan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "51",
+    "kabupaten_id": "5103",
+    "kecamatan_id": "510304",
+    "pos_code": "80353"
+  },
+  {
+    "id": "5103042001",
+    "kode": "51.03.04.2001",
+    "kode_tanpa_titik": "5103042001",
+    "nama": "CARANGSARI",
+    "nama_normal": "Carangsari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "51",
+    "kabupaten_id": "5103",
+    "kecamatan_id": "510304",
+    "pos_code": "80353"
+  },
+  {
+    "id": "5103042005",
+    "kode": "51.03.04.2005",
+    "kode_tanpa_titik": "5103042005",
+    "nama": "GETASAN",
+    "nama_normal": "Getasan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "51",
+    "kabupaten_id": "5103",
+    "kecamatan_id": "510304",
+    "pos_code": "80353"
+  },
+  {
+    "id": "5103042006",
+    "kode": "51.03.04.2006",
+    "kode_tanpa_titik": "5103042006",
+    "nama": "PANGSAN",
+    "nama_normal": "Pangsan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "51",
+    "kabupaten_id": "5103",
+    "kecamatan_id": "510304",
+    "pos_code": "80353"
+  },
+  {
+    "id": "5103042004",
+    "kode": "51.03.04.2004",
+    "kode_tanpa_titik": "5103042004",
+    "nama": "PELAGA",
+    "nama_normal": "Pelaga",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "51",
+    "kabupaten_id": "5103",
+    "kecamatan_id": "510304",
+    "pos_code": "80353"
+  },
+  {
+    "id": "5103042002",
+    "kode": "51.03.04.2002",
+    "kode_tanpa_titik": "5103042002",
+    "nama": "PETANG",
+    "nama_normal": "Petang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "51",
+    "kabupaten_id": "5103",
+    "kecamatan_id": "510304",
+    "pos_code": "80353"
+  },
+  {
+    "id": "5103042007",
+    "kode": "51.03.04.2007",
+    "kode_tanpa_titik": "5103042007",
+    "nama": "SULANGAI",
+    "nama_normal": "Sulangai",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "51",
+    "kabupaten_id": "5103",
+    "kecamatan_id": "510304",
+    "pos_code": "80353"
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "9402162002",
+    "kode": "94.02.16.2002",
+    "kode_tanpa_titik": "9402162002",
+    "nama": "BELABAGA",
+    "nama_normal": "Belabaga",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9402",
+    "kecamatan_id": "940216",
+    "pos_code": "98946"
+  },
+  {
+    "id": "9402162004",
+    "kode": "94.02.16.2004",
+    "kode_tanpa_titik": "9402162004",
+    "nama": "MALOINGGEN",
+    "nama_normal": "Maloinggen",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9402",
+    "kecamatan_id": "940216",
+    "pos_code": "98946"
+  },
+  {
+    "id": "9402162003",
+    "kode": "94.02.16.2003",
+    "kode_tanpa_titik": "9402162003",
+    "nama": "MEWUT",
+    "nama_normal": "Mewut",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9402",
+    "kecamatan_id": "940216",
+    "pos_code": "98946"
+  },
+  {
+    "id": "9402162001",
+    "kode": "94.02.16.2001",
+    "kode_tanpa_titik": "9402162001",
+    "nama": "TIOLOME",
+    "nama_normal": "Tiolome",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9402",
+    "kecamatan_id": "940216",
+    "pos_code": "98946"
+  },
+  {
+    "id": "9402162005",
+    "kode": "94.02.16.2005",
+    "kode_tanpa_titik": "9402162005",
+    "nama": "WANUME",
+    "nama_normal": "Wanume",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9402",
+    "kecamatan_id": "940216",
+    "pos_code": "98946"
+  }
+]

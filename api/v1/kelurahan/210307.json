@@ -1,0 +1,93 @@
+[
+  {
+    "id": "2103071017",
+    "kode": "21.03.07.1017",
+    "kode_tanpa_titik": "2103071017",
+    "nama": "BANDARSYAH",
+    "nama_normal": "Bandarsyah",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2103",
+    "kecamatan_id": "210307",
+    "pos_code": "29777"
+  },
+  {
+    "id": "2103072014",
+    "kode": "21.03.07.2014",
+    "kode_tanpa_titik": "2103072014",
+    "nama": "BATU GAJAH",
+    "nama_normal": "Batu Gajah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2103",
+    "kecamatan_id": "210307",
+    "pos_code": "29777"
+  },
+  {
+    "id": "2103071019",
+    "kode": "21.03.07.1019",
+    "kode_tanpa_titik": "2103071019",
+    "nama": "BATU HITAM",
+    "nama_normal": "Batu Hitam",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2103",
+    "kecamatan_id": "210307",
+    "pos_code": "29777"
+  },
+  {
+    "id": "2103071016",
+    "kode": "21.03.07.1016",
+    "kode_tanpa_titik": "2103071016",
+    "nama": "RANAI DARAT",
+    "nama_normal": "Ranai Darat",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2103",
+    "kecamatan_id": "210307",
+    "pos_code": "29777"
+  },
+  {
+    "id": "2103071011",
+    "kode": "21.03.07.1011",
+    "kode_tanpa_titik": "2103071011",
+    "nama": "RANAI KOTA",
+    "nama_normal": "Ranai Kota",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2103",
+    "kecamatan_id": "210307",
+    "pos_code": "29777"
+  },
+  {
+    "id": "2103072004",
+    "kode": "21.03.07.2004",
+    "kode_tanpa_titik": "2103072004",
+    "nama": "SEPEMPANG",
+    "nama_normal": "Sepempang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2103",
+    "kecamatan_id": "210307",
+    "pos_code": "29777"
+  },
+  {
+    "id": "2103072002",
+    "kode": "21.03.07.2002",
+    "kode_tanpa_titik": "2103072002",
+    "nama": "SUNGAI ULU",
+    "nama_normal": "Sungai Ulu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2103",
+    "kecamatan_id": "210307",
+    "pos_code": "29777"
+  }
+]

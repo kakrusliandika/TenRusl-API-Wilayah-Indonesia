@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3374161001",
+    "kode": "33.74.16.1001",
+    "kode_tanpa_titik": "3374161001",
+    "nama": "JERAKAH",
+    "nama_normal": "Jerakah",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3374",
+    "kecamatan_id": "337416",
+    "pos_code": "50151"
+  },
+  {
+    "id": "3374161003",
+    "kode": "33.74.16.1003",
+    "kode_tanpa_titik": "3374161003",
+    "nama": "KARANGANYAR",
+    "nama_normal": "Karanganyar",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3374",
+    "kecamatan_id": "337416",
+    "pos_code": "50152"
+  },
+  {
+    "id": "3374161006",
+    "kode": "33.74.16.1006",
+    "kode_tanpa_titik": "3374161006",
+    "nama": "MANGKANG KULON",
+    "nama_normal": "Mangkang Kulon",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3374",
+    "kecamatan_id": "337416",
+    "pos_code": "50155"
+  },
+  {
+    "id": "3374161005",
+    "kode": "33.74.16.1005",
+    "kode_tanpa_titik": "3374161005",
+    "nama": "MANGKANG WETAN",
+    "nama_normal": "Mangkang Wetan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3374",
+    "kecamatan_id": "337416",
+    "pos_code": "50156"
+  },
+  {
+    "id": "3374161007",
+    "kode": "33.74.16.1007",
+    "kode_tanpa_titik": "3374161007",
+    "nama": "MANGUNHARJO",
+    "nama_normal": "Mangunharjo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3374",
+    "kecamatan_id": "337416",
+    "pos_code": "50154"
+  },
+  {
+    "id": "3374161004",
+    "kode": "33.74.16.1004",
+    "kode_tanpa_titik": "3374161004",
+    "nama": "RANDUGARUT (RANDU GARUT)",
+    "nama_normal": "Randugarut (randu Garut)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3374",
+    "kecamatan_id": "337416",
+    "pos_code": "50181"
+  },
+  {
+    "id": "3374161002",
+    "kode": "33.74.16.1002",
+    "kode_tanpa_titik": "3374161002",
+    "nama": "TUGUREJO",
+    "nama_normal": "Tugurejo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3374",
+    "kecamatan_id": "337416",
+    "pos_code": "50185"
+  }
+]

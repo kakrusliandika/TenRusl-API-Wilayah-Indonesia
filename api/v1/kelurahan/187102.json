@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1871021008",
+    "kode": "18.71.02.1008",
+    "kode_tanpa_titik": "1871021008",
+    "nama": "KORPRI JAYA",
+    "nama_normal": "Korpri Jaya",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187102",
+    "pos_code": "35131"
+  },
+  {
+    "id": "1871021009",
+    "kode": "18.71.02.1009",
+    "kode_tanpa_titik": "1871021009",
+    "nama": "KORPRI RAYA",
+    "nama_normal": "Korpri Raya",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187102",
+    "pos_code": "35131"
+  },
+  {
+    "id": "1871021003",
+    "kode": "18.71.02.1003",
+    "kode_tanpa_titik": "1871021003",
+    "nama": "SUKARAME",
+    "nama_normal": "Sukarame",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187102",
+    "pos_code": "35131"
+  },
+  {
+    "id": "1871021006",
+    "kode": "18.71.02.1006",
+    "kode_tanpa_titik": "1871021006",
+    "nama": "SUKARAME BARU",
+    "nama_normal": "Sukarame Baru",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187102",
+    "pos_code": "35131"
+  },
+  {
+    "id": "1871021004",
+    "kode": "18.71.02.1004",
+    "kode_tanpa_titik": "1871021004",
+    "nama": "WAY DADI",
+    "nama_normal": "Way Dadi",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187102",
+    "pos_code": "35131"
+  },
+  {
+    "id": "1871021007",
+    "kode": "18.71.02.1007",
+    "kode_tanpa_titik": "1871021007",
+    "nama": "WAY DADI BARU",
+    "nama_normal": "Way Dadi Baru",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187102",
+    "pos_code": "35131"
+  }
+]

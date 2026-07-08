@@ -1,0 +1,54 @@
+[
+  {
+    "id": "7305012010",
+    "kode": "73.05.01.2010",
+    "kode_tanpa_titik": "7305012010",
+    "nama": "PA'BATANGANG",
+    "nama_normal": "Pa'batangang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7305",
+    "kecamatan_id": "730501",
+    "pos_code": "92232"
+  },
+  {
+    "id": "7305012003",
+    "kode": "73.05.01.2003",
+    "kode_tanpa_titik": "7305012003",
+    "nama": "PATANI",
+    "nama_normal": "Patani",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7305",
+    "kecamatan_id": "730501",
+    "pos_code": "92232"
+  },
+  {
+    "id": "7305012009",
+    "kode": "73.05.01.2009",
+    "kode_tanpa_titik": "7305012009",
+    "nama": "SOREANG",
+    "nama_normal": "Soreang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7305",
+    "kecamatan_id": "730501",
+    "pos_code": "92232"
+  },
+  {
+    "id": "7305011001",
+    "kode": "73.05.01.1001",
+    "kode_tanpa_titik": "7305011001",
+    "nama": "TAKALAR (TAKALAR KOTA)",
+    "nama_normal": "Takalar (takalar Kota)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7305",
+    "kecamatan_id": "730501",
+    "pos_code": "92232"
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "3273221003",
+    "kode": "32.73.22.1003",
+    "kode_tanpa_titik": "3273221003",
+    "nama": "CIJAURA (MARGASENANG)",
+    "nama_normal": "Cijaura (margasenang)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327322",
+    "pos_code": "40287"
+  },
+  {
+    "id": "3273221004",
+    "kode": "32.73.22.1004",
+    "kode_tanpa_titik": "3273221004",
+    "nama": "JATISARI",
+    "nama_normal": "Jatisari",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327322",
+    "pos_code": "40286"
+  },
+  {
+    "id": "3273221002",
+    "kode": "32.73.22.1002",
+    "kode_tanpa_titik": "3273221002",
+    "nama": "MARGASARI",
+    "nama_normal": "Margasari",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327322",
+    "pos_code": "40286"
+  },
+  {
+    "id": "3273221001",
+    "kode": "32.73.22.1001",
+    "kode_tanpa_titik": "3273221001",
+    "nama": "SEKEJATI",
+    "nama_normal": "Sekejati",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327322",
+    "pos_code": "40286"
+  }
+]

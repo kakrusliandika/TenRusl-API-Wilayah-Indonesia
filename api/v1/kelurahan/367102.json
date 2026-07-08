@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3671021005",
+    "kode": "36.71.02.1005",
+    "kode_tanpa_titik": "3671021005",
+    "nama": "MANIS JAYA",
+    "nama_normal": "Manis Jaya",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3671",
+    "kecamatan_id": "367102",
+    "pos_code": "15136"
+  },
+  {
+    "id": "3671021003",
+    "kode": "36.71.02.1003",
+    "kode_tanpa_titik": "3671021003",
+    "nama": "PASIR JAYA",
+    "nama_normal": "Pasir Jaya",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3671",
+    "kecamatan_id": "367102",
+    "pos_code": "15135"
+  },
+  {
+    "id": "3671021006",
+    "kode": "36.71.02.1006",
+    "kode_tanpa_titik": "3671021006",
+    "nama": "ALAM JAYA",
+    "nama_normal": "Alam Jaya",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3671",
+    "kecamatan_id": "367102",
+    "pos_code": "15133"
+  },
+  {
+    "id": "3671021004",
+    "kode": "36.71.02.1004",
+    "kode_tanpa_titik": "3671021004",
+    "nama": "GANDASARI",
+    "nama_normal": "Gandasari",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3671",
+    "kecamatan_id": "367102",
+    "pos_code": "15137"
+  },
+  {
+    "id": "3671021002",
+    "kode": "36.71.02.1002",
+    "kode_tanpa_titik": "3671021002",
+    "nama": "JATAKE",
+    "nama_normal": "Jatake",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3671",
+    "kecamatan_id": "367102",
+    "pos_code": "15136"
+  },
+  {
+    "id": "3671021001",
+    "kode": "36.71.02.1001",
+    "kode_tanpa_titik": "3671021001",
+    "nama": "KERONCONG",
+    "nama_normal": "Keroncong",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3671",
+    "kecamatan_id": "367102",
+    "pos_code": "15134"
+  }
+]

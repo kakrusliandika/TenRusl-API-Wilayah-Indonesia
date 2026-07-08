@@ -1,0 +1,54 @@
+[
+  {
+    "id": "1407132004",
+    "kode": "14.07.13.2004",
+    "kode_tanpa_titik": "1407132004",
+    "nama": "BAGAN CEMPEDAK",
+    "nama_normal": "Bagan Cempedak",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1407",
+    "kecamatan_id": "140713",
+    "pos_code": "28984"
+  },
+  {
+    "id": "1407131002",
+    "kode": "14.07.13.1002",
+    "kode_tanpa_titik": "1407131002",
+    "nama": "RANTAU KOPAR",
+    "nama_normal": "Rantau Kopar",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1407",
+    "kecamatan_id": "140713",
+    "pos_code": "28984"
+  },
+  {
+    "id": "1407132001",
+    "kode": "14.07.13.2001",
+    "kode_tanpa_titik": "1407132001",
+    "nama": "SEKAPAS",
+    "nama_normal": "Sekapas",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1407",
+    "kecamatan_id": "140713",
+    "pos_code": "28984"
+  },
+  {
+    "id": "1407131003",
+    "kode": "14.07.13.1003",
+    "kode_tanpa_titik": "1407131003",
+    "nama": "SUNGAI RANGAU (SEI RANGAU)",
+    "nama_normal": "Sungai Rangau (sei Rangau)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1407",
+    "kecamatan_id": "140713",
+    "pos_code": "28984"
+  }
+]

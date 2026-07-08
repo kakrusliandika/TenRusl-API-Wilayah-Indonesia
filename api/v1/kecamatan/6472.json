@@ -1,0 +1,102 @@
+[
+  {
+    "id": "647210",
+    "kode": "64.72.10",
+    "kode_tanpa_titik": "647210",
+    "nama": "LOA JANAN ILIR",
+    "nama_normal": "Loa Janan Ilir",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472"
+  },
+  {
+    "id": "647201",
+    "kode": "64.72.01",
+    "kode_tanpa_titik": "647201",
+    "nama": "PALARAN",
+    "nama_normal": "Palaran",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472"
+  },
+  {
+    "id": "647204",
+    "kode": "64.72.04",
+    "kode_tanpa_titik": "647204",
+    "nama": "SAMARINDA ILIR",
+    "nama_normal": "Samarinda Ilir",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472"
+  },
+  {
+    "id": "647209",
+    "kode": "64.72.09",
+    "kode_tanpa_titik": "647209",
+    "nama": "SAMARINDA KOTA",
+    "nama_normal": "Samarinda Kota",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472"
+  },
+  {
+    "id": "647202",
+    "kode": "64.72.02",
+    "kode_tanpa_titik": "647202",
+    "nama": "SAMARINDA SEBERANG",
+    "nama_normal": "Samarinda Seberang",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472"
+  },
+  {
+    "id": "647203",
+    "kode": "64.72.03",
+    "kode_tanpa_titik": "647203",
+    "nama": "SAMARINDA ULU",
+    "nama_normal": "Samarinda Ulu",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472"
+  },
+  {
+    "id": "647205",
+    "kode": "64.72.05",
+    "kode_tanpa_titik": "647205",
+    "nama": "SAMARINDA UTARA",
+    "nama_normal": "Samarinda Utara",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472"
+  },
+  {
+    "id": "647207",
+    "kode": "64.72.07",
+    "kode_tanpa_titik": "647207",
+    "nama": "SAMBUTAN",
+    "nama_normal": "Sambutan",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472"
+  },
+  {
+    "id": "647206",
+    "kode": "64.72.06",
+    "kode_tanpa_titik": "647206",
+    "nama": "SUNGAI KUNJANG",
+    "nama_normal": "Sungai Kunjang",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472"
+  },
+  {
+    "id": "647208",
+    "kode": "64.72.08",
+    "kode_tanpa_titik": "647208",
+    "nama": "SUNGAI PINANG",
+    "nama_normal": "Sungai Pinang",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472"
+  }
+]

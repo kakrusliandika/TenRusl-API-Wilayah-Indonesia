@@ -1,0 +1,67 @@
+[
+  {
+    "id": "3404042003",
+    "kode": "34.04.04.2003",
+    "kode_tanpa_titik": "3404042003",
+    "nama": "SENDANGAGUNG",
+    "nama_normal": "Sendangagung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3404",
+    "kecamatan_id": "340404",
+    "pos_code": "55562"
+  },
+  {
+    "id": "3404042001",
+    "kode": "34.04.04.2001",
+    "kode_tanpa_titik": "3404042001",
+    "nama": "SENDANGARUM (SENDANG ARUM)",
+    "nama_normal": "Sendangarum (sendang Arum)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3404",
+    "kecamatan_id": "340404",
+    "pos_code": "55562"
+  },
+  {
+    "id": "3404042002",
+    "kode": "34.04.04.2002",
+    "kode_tanpa_titik": "3404042002",
+    "nama": "SENDANGMULYO (SENDANG MULYO)",
+    "nama_normal": "Sendangmulyo (sendang Mulyo)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3404",
+    "kecamatan_id": "340404",
+    "pos_code": "55562"
+  },
+  {
+    "id": "3404042005",
+    "kode": "34.04.04.2005",
+    "kode_tanpa_titik": "3404042005",
+    "nama": "SENDANGREJO (SENDANG REJO)",
+    "nama_normal": "Sendangrejo (sendang Rejo)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3404",
+    "kecamatan_id": "340404",
+    "pos_code": "55562"
+  },
+  {
+    "id": "3404042004",
+    "kode": "34.04.04.2004",
+    "kode_tanpa_titik": "3404042004",
+    "nama": "SENDANGSARI",
+    "nama_normal": "Sendangsari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3404",
+    "kecamatan_id": "340404",
+    "pos_code": "55562"
+  }
+]

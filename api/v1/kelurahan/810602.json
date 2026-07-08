@@ -1,0 +1,93 @@
+[
+  {
+    "id": "8106022002",
+    "kode": "81.06.02.2002",
+    "kode_tanpa_titik": "8106022002",
+    "nama": "KAWA",
+    "nama_normal": "Kawa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8106",
+    "kecamatan_id": "810602",
+    "pos_code": "97562"
+  },
+  {
+    "id": "8106022006",
+    "kode": "81.06.02.2006",
+    "kode_tanpa_titik": "8106022006",
+    "nama": "LUMOLY (LUMOLI)",
+    "nama_normal": "Lumoly (lumoli)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8106",
+    "kecamatan_id": "810602",
+    "pos_code": "97562"
+  },
+  {
+    "id": "8106022005",
+    "kode": "81.06.02.2005",
+    "kode_tanpa_titik": "8106022005",
+    "nama": "MOREKAU",
+    "nama_normal": "Morekau",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8106",
+    "kecamatan_id": "810602",
+    "pos_code": "97562"
+  },
+  {
+    "id": "8106022004",
+    "kode": "81.06.02.2004",
+    "kode_tanpa_titik": "8106022004",
+    "nama": "NENIARI / NINIARI",
+    "nama_normal": "Neniari / Niniari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8106",
+    "kecamatan_id": "810602",
+    "pos_code": "97562"
+  },
+  {
+    "id": "8106022003",
+    "kode": "81.06.02.2003",
+    "kode_tanpa_titik": "8106022003",
+    "nama": "PIRU",
+    "nama_normal": "Piru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8106",
+    "kecamatan_id": "810602",
+    "pos_code": "97562"
+  },
+  {
+    "id": "8106022007",
+    "kode": "81.06.02.2007",
+    "kode_tanpa_titik": "8106022007",
+    "nama": "ETI / ETY",
+    "nama_normal": "Eti / Ety",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8106",
+    "kecamatan_id": "810602",
+    "pos_code": "97562"
+  },
+  {
+    "id": "8106022008",
+    "kode": "81.06.02.2008",
+    "kode_tanpa_titik": "8106022008",
+    "nama": "KAIBOBO (KAIBOBU)",
+    "nama_normal": "Kaibobo (kaibobu)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8106",
+    "kecamatan_id": "810602",
+    "pos_code": "97562"
+  }
+]

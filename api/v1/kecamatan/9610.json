@@ -1,0 +1,242 @@
+[
+  {
+    "id": "961006",
+    "kode": "96.10.06",
+    "kode_tanpa_titik": "961006",
+    "nama": "AITINYO",
+    "nama_normal": "Aitinyo",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9610"
+  },
+  {
+    "id": "961005",
+    "kode": "96.10.05",
+    "kode_tanpa_titik": "961005",
+    "nama": "AITINYO BARAT",
+    "nama_normal": "Aitinyo Barat",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9610"
+  },
+  {
+    "id": "961023",
+    "kode": "96.10.23",
+    "kode_tanpa_titik": "961023",
+    "nama": "AITINYO RAYA",
+    "nama_normal": "Aitinyo Raya",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9610"
+  },
+  {
+    "id": "961022",
+    "kode": "96.10.22",
+    "kode_tanpa_titik": "961022",
+    "nama": "AITINYO TENGAH",
+    "nama_normal": "Aitinyo Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9610"
+  },
+  {
+    "id": "961007",
+    "kode": "96.10.07",
+    "kode_tanpa_titik": "961007",
+    "nama": "AITINYO UTARA",
+    "nama_normal": "Aitinyo Utara",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9610"
+  },
+  {
+    "id": "961008",
+    "kode": "96.10.08",
+    "kode_tanpa_titik": "961008",
+    "nama": "AYAMARU",
+    "nama_normal": "Ayamaru",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9610"
+  },
+  {
+    "id": "961021",
+    "kode": "96.10.21",
+    "kode_tanpa_titik": "961021",
+    "nama": "AYAMARU BARAT",
+    "nama_normal": "Ayamaru Barat",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9610"
+  },
+  {
+    "id": "961016",
+    "kode": "96.10.16",
+    "kode_tanpa_titik": "961016",
+    "nama": "AYAMARU JAYA",
+    "nama_normal": "Ayamaru Jaya",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9610"
+  },
+  {
+    "id": "961015",
+    "kode": "96.10.15",
+    "kode_tanpa_titik": "961015",
+    "nama": "AYAMARU SELATAN",
+    "nama_normal": "Ayamaru Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9610"
+  },
+  {
+    "id": "961017",
+    "kode": "96.10.17",
+    "kode_tanpa_titik": "961017",
+    "nama": "AYAMARU SELATAN JAYA",
+    "nama_normal": "Ayamaru Selatan Jaya",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9610"
+  },
+  {
+    "id": "961020",
+    "kode": "96.10.20",
+    "kode_tanpa_titik": "961020",
+    "nama": "AYAMARU TENGAH",
+    "nama_normal": "Ayamaru Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9610"
+  },
+  {
+    "id": "961010",
+    "kode": "96.10.10",
+    "kode_tanpa_titik": "961010",
+    "nama": "AYAMARU TIMUR",
+    "nama_normal": "Ayamaru Timur",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9610"
+  },
+  {
+    "id": "961018",
+    "kode": "96.10.18",
+    "kode_tanpa_titik": "961018",
+    "nama": "AYAMARU TIMUR SELATAN",
+    "nama_normal": "Ayamaru Timur Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9610"
+  },
+  {
+    "id": "961009",
+    "kode": "96.10.09",
+    "kode_tanpa_titik": "961009",
+    "nama": "AYAMARU UTARA",
+    "nama_normal": "Ayamaru Utara",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9610"
+  },
+  {
+    "id": "961019",
+    "kode": "96.10.19",
+    "kode_tanpa_titik": "961019",
+    "nama": "AYAMARU UTARA TIMUR",
+    "nama_normal": "Ayamaru Utara Timur",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9610"
+  },
+  {
+    "id": "961001",
+    "kode": "96.10.01",
+    "kode_tanpa_titik": "961001",
+    "nama": "AIFAT",
+    "nama_normal": "Aifat",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9610"
+  },
+  {
+    "id": "961004",
+    "kode": "96.10.04",
+    "kode_tanpa_titik": "961004",
+    "nama": "AIFAT SELATAN",
+    "nama_normal": "Aifat Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9610"
+  },
+  {
+    "id": "961003",
+    "kode": "96.10.03",
+    "kode_tanpa_titik": "961003",
+    "nama": "AIFAT TIMUR",
+    "nama_normal": "Aifat Timur",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9610"
+  },
+  {
+    "id": "961013",
+    "kode": "96.10.13",
+    "kode_tanpa_titik": "961013",
+    "nama": "AIFAT TIMUR JAUH",
+    "nama_normal": "Aifat Timur Jauh",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9610"
+  },
+  {
+    "id": "961014",
+    "kode": "96.10.14",
+    "kode_tanpa_titik": "961014",
+    "nama": "AIFAT TIMUR SELATAN",
+    "nama_normal": "Aifat Timur Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9610"
+  },
+  {
+    "id": "961012",
+    "kode": "96.10.12",
+    "kode_tanpa_titik": "961012",
+    "nama": "AIFAT TIMUR TENGAH",
+    "nama_normal": "Aifat Timur Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9610"
+  },
+  {
+    "id": "961002",
+    "kode": "96.10.02",
+    "kode_tanpa_titik": "961002",
+    "nama": "AIFAT UTARA",
+    "nama_normal": "Aifat Utara",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9610"
+  },
+  {
+    "id": "961011",
+    "kode": "96.10.11",
+    "kode_tanpa_titik": "961011",
+    "nama": "MARE",
+    "nama_normal": "Mare",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9610"
+  },
+  {
+    "id": "961024",
+    "kode": "96.10.24",
+    "kode_tanpa_titik": "961024",
+    "nama": "MARE SELATAN",
+    "nama_normal": "Mare Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9610"
+  }
+]

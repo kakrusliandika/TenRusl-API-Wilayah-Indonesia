@@ -1,0 +1,172 @@
+[
+  {
+    "id": "331311",
+    "kode": "33.13.11",
+    "kode_tanpa_titik": "331311",
+    "nama": "JATEN",
+    "nama_normal": "Jaten",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3313"
+  },
+  {
+    "id": "331312",
+    "kode": "33.13.12",
+    "kode_tanpa_titik": "331312",
+    "nama": "COLOMADU",
+    "nama_normal": "Colomadu",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3313"
+  },
+  {
+    "id": "331301",
+    "kode": "33.13.01",
+    "kode_tanpa_titik": "331301",
+    "nama": "JATIPURO",
+    "nama_normal": "Jatipuro",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3313"
+  },
+  {
+    "id": "331317",
+    "kode": "33.13.17",
+    "kode_tanpa_titik": "331317",
+    "nama": "JENAWI",
+    "nama_normal": "Jenawi",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3313"
+  },
+  {
+    "id": "331313",
+    "kode": "33.13.13",
+    "kode_tanpa_titik": "331313",
+    "nama": "GONDANGREJO",
+    "nama_normal": "Gondangrejo",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3313"
+  },
+  {
+    "id": "331302",
+    "kode": "33.13.02",
+    "kode_tanpa_titik": "331302",
+    "nama": "JATIYOSO",
+    "nama_normal": "Jatiyoso",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3313"
+  },
+  {
+    "id": "331304",
+    "kode": "33.13.04",
+    "kode_tanpa_titik": "331304",
+    "nama": "JUMANTONO",
+    "nama_normal": "Jumantono",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3313"
+  },
+  {
+    "id": "331303",
+    "kode": "33.13.03",
+    "kode_tanpa_titik": "331303",
+    "nama": "JUMAPOLO",
+    "nama_normal": "Jumapolo",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3313"
+  },
+  {
+    "id": "331308",
+    "kode": "33.13.08",
+    "kode_tanpa_titik": "331308",
+    "nama": "KARANGPANDAN",
+    "nama_normal": "Karangpandan",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3313"
+  },
+  {
+    "id": "331316",
+    "kode": "33.13.16",
+    "kode_tanpa_titik": "331316",
+    "nama": "KERJO",
+    "nama_normal": "Kerjo",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3313"
+  },
+  {
+    "id": "331309",
+    "kode": "33.13.09",
+    "kode_tanpa_titik": "331309",
+    "nama": "KARANGANYAR",
+    "nama_normal": "Karanganyar",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3313"
+  },
+  {
+    "id": "331305",
+    "kode": "33.13.05",
+    "kode_tanpa_titik": "331305",
+    "nama": "MATESIH",
+    "nama_normal": "Matesih",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3313"
+  },
+  {
+    "id": "331315",
+    "kode": "33.13.15",
+    "kode_tanpa_titik": "331315",
+    "nama": "MOJOGEDANG",
+    "nama_normal": "Mojogedang",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3313"
+  },
+  {
+    "id": "331314",
+    "kode": "33.13.14",
+    "kode_tanpa_titik": "331314",
+    "nama": "KEBAKKRAMAT",
+    "nama_normal": "Kebakkramat",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3313"
+  },
+  {
+    "id": "331307",
+    "kode": "33.13.07",
+    "kode_tanpa_titik": "331307",
+    "nama": "NGARGOYOSO",
+    "nama_normal": "Ngargoyoso",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3313"
+  },
+  {
+    "id": "331310",
+    "kode": "33.13.10",
+    "kode_tanpa_titik": "331310",
+    "nama": "TASIKMADU",
+    "nama_normal": "Tasikmadu",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3313"
+  },
+  {
+    "id": "331306",
+    "kode": "33.13.06",
+    "kode_tanpa_titik": "331306",
+    "nama": "TAWANGMANGU",
+    "nama_normal": "Tawangmangu",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3313"
+  }
+]

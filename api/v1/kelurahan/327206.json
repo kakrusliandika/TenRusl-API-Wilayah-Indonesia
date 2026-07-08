@@ -1,0 +1,67 @@
+[
+  {
+    "id": "3272061004",
+    "kode": "32.72.06.1004",
+    "kode_tanpa_titik": "3272061004",
+    "nama": "CIKUNDUL",
+    "nama_normal": "Cikundul",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3272",
+    "kecamatan_id": "327206",
+    "pos_code": "43168"
+  },
+  {
+    "id": "3272061001",
+    "kode": "32.72.06.1001",
+    "kode_tanpa_titik": "3272061001",
+    "nama": "CIPANENGAH",
+    "nama_normal": "Cipanengah",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3272",
+    "kecamatan_id": "327206",
+    "pos_code": "43134"
+  },
+  {
+    "id": "3272061003",
+    "kode": "32.72.06.1003",
+    "kode_tanpa_titik": "3272061003",
+    "nama": "LEMBURSITU",
+    "nama_normal": "Lembursitu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3272",
+    "kecamatan_id": "327206",
+    "pos_code": "43169"
+  },
+  {
+    "id": "3272061005",
+    "kode": "32.72.06.1005",
+    "kode_tanpa_titik": "3272061005",
+    "nama": "SINDANGSARI",
+    "nama_normal": "Sindangsari",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3272",
+    "kecamatan_id": "327206",
+    "pos_code": "43167"
+  },
+  {
+    "id": "3272061002",
+    "kode": "32.72.06.1002",
+    "kode_tanpa_titik": "3272061002",
+    "nama": "SITUMEKAR",
+    "nama_normal": "Situmekar",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3272",
+    "kecamatan_id": "327206",
+    "pos_code": "43169"
+  }
+]

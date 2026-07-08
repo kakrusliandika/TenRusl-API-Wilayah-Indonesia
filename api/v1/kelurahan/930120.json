@@ -1,0 +1,54 @@
+[
+  {
+    "id": "9301202002",
+    "kode": "93.01.20.2002",
+    "kode_tanpa_titik": "9301202002",
+    "nama": "BIBIKEM",
+    "nama_normal": "Bibikem",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9301",
+    "kecamatan_id": "930120",
+    "pos_code": "99640"
+  },
+  {
+    "id": "9301202004",
+    "kode": "93.01.20.2004",
+    "kode_tanpa_titik": "9301202004",
+    "nama": "ULI ULI",
+    "nama_normal": "Uli Uli",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9301",
+    "kecamatan_id": "930120",
+    "pos_code": "99640"
+  },
+  {
+    "id": "9301202001",
+    "kode": "93.01.20.2001",
+    "kode_tanpa_titik": "9301202001",
+    "nama": "WANAM",
+    "nama_normal": "Wanam",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9301",
+    "kecamatan_id": "930120",
+    "pos_code": "99640"
+  },
+  {
+    "id": "9301202003",
+    "kode": "93.01.20.2003",
+    "kode_tanpa_titik": "9301202003",
+    "nama": "WOGEKEL",
+    "nama_normal": "Wogekel",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9301",
+    "kecamatan_id": "930120",
+    "pos_code": "99640"
+  }
+]

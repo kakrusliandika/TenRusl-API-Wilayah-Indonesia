@@ -1,0 +1,302 @@
+[
+  {
+    "id": "960154",
+    "kode": "96.01.54",
+    "kode_tanpa_titik": "960154",
+    "nama": "BOTAIN",
+    "nama_normal": "Botain",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601"
+  },
+  {
+    "id": "960147",
+    "kode": "96.01.47",
+    "kode_tanpa_titik": "960147",
+    "nama": "BUK",
+    "nama_normal": "Buk",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601"
+  },
+  {
+    "id": "960104",
+    "kode": "96.01.04",
+    "kode_tanpa_titik": "960104",
+    "nama": "BERAUR",
+    "nama_normal": "Beraur",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601"
+  },
+  {
+    "id": "960144",
+    "kode": "96.01.44",
+    "kode_tanpa_titik": "960144",
+    "nama": "BAGUN",
+    "nama_normal": "Bagun",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601"
+  },
+  {
+    "id": "960152",
+    "kode": "96.01.52",
+    "kode_tanpa_titik": "960152",
+    "nama": "HOBARD",
+    "nama_normal": "Hobard",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601"
+  },
+  {
+    "id": "960150",
+    "kode": "96.01.50",
+    "kode_tanpa_titik": "960150",
+    "nama": "KONHIR",
+    "nama_normal": "Konhir",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601"
+  },
+  {
+    "id": "960107",
+    "kode": "96.01.07",
+    "kode_tanpa_titik": "960107",
+    "nama": "AIMAS",
+    "nama_normal": "Aimas",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601"
+  },
+  {
+    "id": "960117",
+    "kode": "96.01.17",
+    "kode_tanpa_titik": "960117",
+    "nama": "KLABOT",
+    "nama_normal": "Klabot",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601"
+  },
+  {
+    "id": "960108",
+    "kode": "96.01.08",
+    "kode_tanpa_titik": "960108",
+    "nama": "KLAMONO",
+    "nama_normal": "Klamono",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601"
+  },
+  {
+    "id": "960151",
+    "kode": "96.01.51",
+    "kode_tanpa_titik": "960151",
+    "nama": "KLASAFET",
+    "nama_normal": "Klasafet",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601"
+  },
+  {
+    "id": "960141",
+    "kode": "96.01.41",
+    "kode_tanpa_titik": "960141",
+    "nama": "KLASO",
+    "nama_normal": "Klaso",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601"
+  },
+  {
+    "id": "960118",
+    "kode": "96.01.18",
+    "kode_tanpa_titik": "960118",
+    "nama": "KLAWAK",
+    "nama_normal": "Klawak",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601"
+  },
+  {
+    "id": "960120",
+    "kode": "96.01.20",
+    "kode_tanpa_titik": "960120",
+    "nama": "MAUDUS",
+    "nama_normal": "Maudus",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601"
+  },
+  {
+    "id": "960140",
+    "kode": "96.01.40",
+    "kode_tanpa_titik": "960140",
+    "nama": "KLAYILI",
+    "nama_normal": "Klayili",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601"
+  },
+  {
+    "id": "960113",
+    "kode": "96.01.13",
+    "kode_tanpa_titik": "960113",
+    "nama": "MAYAMUK",
+    "nama_normal": "Mayamuk",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601"
+  },
+  {
+    "id": "960142",
+    "kode": "96.01.42",
+    "kode_tanpa_titik": "960142",
+    "nama": "MOISEGEN",
+    "nama_normal": "Moisegen",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601"
+  },
+  {
+    "id": "960139",
+    "kode": "96.01.39",
+    "kode_tanpa_titik": "960139",
+    "nama": "MARIAT",
+    "nama_normal": "Mariat",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601"
+  },
+  {
+    "id": "960101",
+    "kode": "96.01.01",
+    "kode_tanpa_titik": "960101",
+    "nama": "MAKBON",
+    "nama_normal": "Makbon",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601"
+  },
+  {
+    "id": "960149",
+    "kode": "96.01.49",
+    "kode_tanpa_titik": "960149",
+    "nama": "MALABOTOM",
+    "nama_normal": "Malabotom",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601"
+  },
+  {
+    "id": "960105",
+    "kode": "96.01.05",
+    "kode_tanpa_titik": "960105",
+    "nama": "SALAWATI",
+    "nama_normal": "Salawati",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601"
+  },
+  {
+    "id": "960114",
+    "kode": "96.01.14",
+    "kode_tanpa_titik": "960114",
+    "nama": "SALAWATI SELATAN",
+    "nama_normal": "Salawati Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601"
+  },
+  {
+    "id": "960153",
+    "kode": "96.01.53",
+    "kode_tanpa_titik": "960153",
+    "nama": "SALAWATI TENGAH",
+    "nama_normal": "Salawati Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601"
+  },
+  {
+    "id": "960110",
+    "kode": "96.01.10",
+    "kode_tanpa_titik": "960110",
+    "nama": "SAYOSA",
+    "nama_normal": "Sayosa",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601"
+  },
+  {
+    "id": "960155",
+    "kode": "96.01.55",
+    "kode_tanpa_titik": "960155",
+    "nama": "SAYOSA TIMUR",
+    "nama_normal": "Sayosa Timur",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601"
+  },
+  {
+    "id": "960106",
+    "kode": "96.01.06",
+    "kode_tanpa_titik": "960106",
+    "nama": "SEGET",
+    "nama_normal": "Seget",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601"
+  },
+  {
+    "id": "960148",
+    "kode": "96.01.48",
+    "kode_tanpa_titik": "960148",
+    "nama": "SAENGKEDUK",
+    "nama_normal": "Saengkeduk",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601"
+  },
+  {
+    "id": "960112",
+    "kode": "96.01.12",
+    "kode_tanpa_titik": "960112",
+    "nama": "SEGUN",
+    "nama_normal": "Segun",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601"
+  },
+  {
+    "id": "960146",
+    "kode": "96.01.46",
+    "kode_tanpa_titik": "960146",
+    "nama": "SUNOOK",
+    "nama_normal": "Sunook",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601"
+  },
+  {
+    "id": "960143",
+    "kode": "96.01.43",
+    "kode_tanpa_titik": "960143",
+    "nama": "SORONG",
+    "nama_normal": "Sorong",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601"
+  },
+  {
+    "id": "960145",
+    "kode": "96.01.45",
+    "kode_tanpa_titik": "960145",
+    "nama": "WEMAK",
+    "nama_normal": "Wemak",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601"
+  }
+]

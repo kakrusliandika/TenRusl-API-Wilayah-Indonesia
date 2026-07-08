@@ -1,0 +1,332 @@
+[
+  {
+    "id": "350706",
+    "kode": "35.07.06",
+    "kode_tanpa_titik": "350706",
+    "nama": "AMPELGADING",
+    "nama_normal": "Ampelgading",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3507"
+  },
+  {
+    "id": "350703",
+    "kode": "35.07.03",
+    "kode_tanpa_titik": "350703",
+    "nama": "BANTUR",
+    "nama_normal": "Bantur",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3507"
+  },
+  {
+    "id": "350714",
+    "kode": "35.07.14",
+    "kode_tanpa_titik": "350714",
+    "nama": "BULULAWANG",
+    "nama_normal": "Bululawang",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3507"
+  },
+  {
+    "id": "350722",
+    "kode": "35.07.22",
+    "kode_tanpa_titik": "350722",
+    "nama": "DAU",
+    "nama_normal": "Dau",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3507"
+  },
+  {
+    "id": "350701",
+    "kode": "35.07.01",
+    "kode_tanpa_titik": "350701",
+    "nama": "DONOMULYO",
+    "nama_normal": "Donomulyo",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3507"
+  },
+  {
+    "id": "350717",
+    "kode": "35.07.17",
+    "kode_tanpa_titik": "350717",
+    "nama": "JABUNG",
+    "nama_normal": "Jabung",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3507"
+  },
+  {
+    "id": "350729",
+    "kode": "35.07.29",
+    "kode_tanpa_titik": "350729",
+    "nama": "GEDANGAN",
+    "nama_normal": "Gedangan",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3507"
+  },
+  {
+    "id": "350710",
+    "kode": "35.07.10",
+    "kode_tanpa_titik": "350710",
+    "nama": "GONDANGLEGI",
+    "nama_normal": "Gondanglegi",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3507"
+  },
+  {
+    "id": "350711",
+    "kode": "35.07.11",
+    "kode_tanpa_titik": "350711",
+    "nama": "KALIPARE",
+    "nama_normal": "Kalipare",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3507"
+  },
+  {
+    "id": "350705",
+    "kode": "35.07.05",
+    "kode_tanpa_titik": "350705",
+    "nama": "DAMPIT",
+    "nama_normal": "Dampit",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3507"
+  },
+  {
+    "id": "350713",
+    "kode": "35.07.13",
+    "kode_tanpa_titik": "350713",
+    "nama": "KEPANJEN",
+    "nama_normal": "Kepanjen",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3507"
+  },
+  {
+    "id": "350723",
+    "kode": "35.07.23",
+    "kode_tanpa_titik": "350723",
+    "nama": "KARANGPLOSO (KARANG PLOSO)",
+    "nama_normal": "Karangploso (karang Ploso)",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3507"
+  },
+  {
+    "id": "350728",
+    "kode": "35.07.28",
+    "kode_tanpa_titik": "350728",
+    "nama": "KASEMBON",
+    "nama_normal": "Kasembon",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3507"
+  },
+  {
+    "id": "350731",
+    "kode": "35.07.31",
+    "kode_tanpa_titik": "350731",
+    "nama": "KROMENGAN",
+    "nama_normal": "Kromengan",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3507"
+  },
+  {
+    "id": "350725",
+    "kode": "35.07.25",
+    "kode_tanpa_titik": "350725",
+    "nama": "LAWANG",
+    "nama_normal": "Lawang",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3507"
+  },
+  {
+    "id": "350720",
+    "kode": "35.07.20",
+    "kode_tanpa_titik": "350720",
+    "nama": "NGAJUM (NGAJUNG)",
+    "nama_normal": "Ngajum (ngajung)",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3507"
+  },
+  {
+    "id": "350727",
+    "kode": "35.07.27",
+    "kode_tanpa_titik": "350727",
+    "nama": "NGANTANG",
+    "nama_normal": "Ngantang",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3507"
+  },
+  {
+    "id": "350702",
+    "kode": "35.07.02",
+    "kode_tanpa_titik": "350702",
+    "nama": "PAGAK",
+    "nama_normal": "Pagak",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3507"
+  },
+  {
+    "id": "350707",
+    "kode": "35.07.07",
+    "kode_tanpa_titik": "350707",
+    "nama": "PONCOKUSUMO",
+    "nama_normal": "Poncokusumo",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3507"
+  },
+  {
+    "id": "350733",
+    "kode": "35.07.33",
+    "kode_tanpa_titik": "350733",
+    "nama": "PAGELARAN",
+    "nama_normal": "Pagelaran",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3507"
+  },
+  {
+    "id": "350726",
+    "kode": "35.07.26",
+    "kode_tanpa_titik": "350726",
+    "nama": "PUJON",
+    "nama_normal": "Pujon",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3507"
+  },
+  {
+    "id": "350718",
+    "kode": "35.07.18",
+    "kode_tanpa_titik": "350718",
+    "nama": "PAKIS",
+    "nama_normal": "Pakis",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3507"
+  },
+  {
+    "id": "350719",
+    "kode": "35.07.19",
+    "kode_tanpa_titik": "350719",
+    "nama": "PAKISAJI",
+    "nama_normal": "Pakisaji",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3507"
+  },
+  {
+    "id": "350715",
+    "kode": "35.07.15",
+    "kode_tanpa_titik": "350715",
+    "nama": "TAJINAN",
+    "nama_normal": "Tajinan",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3507"
+  },
+  {
+    "id": "350724",
+    "kode": "35.07.24",
+    "kode_tanpa_titik": "350724",
+    "nama": "SINGOSARI",
+    "nama_normal": "Singosari",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3507"
+  },
+  {
+    "id": "350704",
+    "kode": "35.07.04",
+    "kode_tanpa_titik": "350704",
+    "nama": "SUMBERMANJING WETAN",
+    "nama_normal": "Sumbermanjing Wetan",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3507"
+  },
+  {
+    "id": "350712",
+    "kode": "35.07.12",
+    "kode_tanpa_titik": "350712",
+    "nama": "SUMBERPUCUNG",
+    "nama_normal": "Sumberpucung",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3507"
+  },
+  {
+    "id": "350732",
+    "kode": "35.07.32",
+    "kode_tanpa_titik": "350732",
+    "nama": "WONOSARI",
+    "nama_normal": "Wonosari",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3507"
+  },
+  {
+    "id": "350730",
+    "kode": "35.07.30",
+    "kode_tanpa_titik": "350730",
+    "nama": "TIRTOYUDO",
+    "nama_normal": "Tirtoyudo",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3507"
+  },
+  {
+    "id": "350716",
+    "kode": "35.07.16",
+    "kode_tanpa_titik": "350716",
+    "nama": "TUMPANG",
+    "nama_normal": "Tumpang",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3507"
+  },
+  {
+    "id": "350709",
+    "kode": "35.07.09",
+    "kode_tanpa_titik": "350709",
+    "nama": "TUREN",
+    "nama_normal": "Turen",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3507"
+  },
+  {
+    "id": "350721",
+    "kode": "35.07.21",
+    "kode_tanpa_titik": "350721",
+    "nama": "WAGIR",
+    "nama_normal": "Wagir",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3507"
+  },
+  {
+    "id": "350708",
+    "kode": "35.07.08",
+    "kode_tanpa_titik": "350708",
+    "nama": "WAJAK",
+    "nama_normal": "Wajak",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3507"
+  }
+]

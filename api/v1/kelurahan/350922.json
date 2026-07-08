@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3509222003",
+    "kode": "35.09.22.2003",
+    "kode_tanpa_titik": "3509222003",
+    "nama": "ARJASA",
+    "nama_normal": "Arjasa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350922",
+    "pos_code": "68191"
+  },
+  {
+    "id": "3509222005",
+    "kode": "35.09.22.2005",
+    "kode_tanpa_titik": "3509222005",
+    "nama": "BITING",
+    "nama_normal": "Biting",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350922",
+    "pos_code": "68191"
+  },
+  {
+    "id": "3509222004",
+    "kode": "35.09.22.2004",
+    "kode_tanpa_titik": "3509222004",
+    "nama": "CANDIJATI",
+    "nama_normal": "Candijati",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350922",
+    "pos_code": "68191"
+  },
+  {
+    "id": "3509222002",
+    "kode": "35.09.22.2002",
+    "kode_tanpa_titik": "3509222002",
+    "nama": "DARSONO",
+    "nama_normal": "Darsono",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350922",
+    "pos_code": "68191"
+  },
+  {
+    "id": "3509222006",
+    "kode": "35.09.22.2006",
+    "kode_tanpa_titik": "3509222006",
+    "nama": "KAMAL",
+    "nama_normal": "Kamal",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350922",
+    "pos_code": "68191"
+  },
+  {
+    "id": "3509222001",
+    "kode": "35.09.22.2001",
+    "kode_tanpa_titik": "3509222001",
+    "nama": "KEMUNINGLOR (KEMUNINGLLOR)",
+    "nama_normal": "Kemuninglor (kemuningllor)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350922",
+    "pos_code": "68191"
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "1107272002",
+    "kode": "11.07.27.2002",
+    "kode_tanpa_titik": "1107272002",
+    "nama": "BLANG DALAM",
+    "nama_normal": "Blang Dalam",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1107",
+    "kecamatan_id": "110727",
+    "pos_code": "24189"
+  },
+  {
+    "id": "1107272001",
+    "kode": "11.07.27.2001",
+    "kode_tanpa_titik": "1107272001",
+    "nama": "LUTUENG (LEUTEUNG)",
+    "nama_normal": "Lutueng (leuteung)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1107",
+    "kecamatan_id": "110727",
+    "pos_code": "24189"
+  },
+  {
+    "id": "1107272003",
+    "kode": "11.07.27.2003",
+    "kode_tanpa_titik": "1107272003",
+    "nama": "MANE",
+    "nama_normal": "Mane",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1107",
+    "kecamatan_id": "110727",
+    "pos_code": "24189"
+  },
+  {
+    "id": "1107272004",
+    "kode": "11.07.27.2004",
+    "kode_tanpa_titik": "1107272004",
+    "nama": "TURUE CUT",
+    "nama_normal": "Turue Cut",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1107",
+    "kecamatan_id": "110727",
+    "pos_code": "24189"
+  }
+]

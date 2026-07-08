@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3578041005",
+    "kode": "35.78.04.1005",
+    "kode_tanpa_titik": "3578041005",
+    "nama": "DARMO",
+    "nama_normal": "Darmo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357804",
+    "pos_code": "60241"
+  },
+  {
+    "id": "3578041002",
+    "kode": "35.78.04.1002",
+    "kode_tanpa_titik": "3578041002",
+    "nama": "JAGIR",
+    "nama_normal": "Jagir",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357804",
+    "pos_code": "60244"
+  },
+  {
+    "id": "3578041003",
+    "kode": "35.78.04.1003",
+    "kode_tanpa_titik": "3578041003",
+    "nama": "NGAGEL",
+    "nama_normal": "Ngagel",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357804",
+    "pos_code": "60246"
+  },
+  {
+    "id": "3578041004",
+    "kode": "35.78.04.1004",
+    "kode_tanpa_titik": "3578041004",
+    "nama": "NGAGEL REJO (NGAGELREJO)",
+    "nama_normal": "Ngagel Rejo (ngagelrejo)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357804",
+    "pos_code": "60245"
+  },
+  {
+    "id": "3578041006",
+    "kode": "35.78.04.1006",
+    "kode_tanpa_titik": "3578041006",
+    "nama": "SAWUNGGALING",
+    "nama_normal": "Sawunggaling",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357804",
+    "pos_code": "60242"
+  },
+  {
+    "id": "3578041001",
+    "kode": "35.78.04.1001",
+    "kode_tanpa_titik": "3578041001",
+    "nama": "WONOKROMO",
+    "nama_normal": "Wonokromo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357804",
+    "pos_code": "60243"
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "3272041005",
+    "kode": "32.72.04.1005",
+    "kode_tanpa_titik": "3272041005",
+    "nama": "BENTENG",
+    "nama_normal": "Benteng",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3272",
+    "kecamatan_id": "327204",
+    "pos_code": "43132"
+  },
+  {
+    "id": "3272041003",
+    "kode": "32.72.04.1003",
+    "kode_tanpa_titik": "3272041003",
+    "nama": "DAYEUHLUHUR",
+    "nama_normal": "Dayeuhluhur",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3272",
+    "kecamatan_id": "327204",
+    "pos_code": "43134"
+  },
+  {
+    "id": "3272041002",
+    "kode": "32.72.04.1002",
+    "kode_tanpa_titik": "3272041002",
+    "nama": "NYOMPLONG",
+    "nama_normal": "Nyomplong",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3272",
+    "kecamatan_id": "327204",
+    "pos_code": "43131"
+  },
+  {
+    "id": "3272041004",
+    "kode": "32.72.04.1004",
+    "kode_tanpa_titik": "3272041004",
+    "nama": "SUKAKARYA",
+    "nama_normal": "Sukakarya",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3272",
+    "kecamatan_id": "327204",
+    "pos_code": "43135"
+  },
+  {
+    "id": "3272041001",
+    "kode": "32.72.04.1001",
+    "kode_tanpa_titik": "3272041001",
+    "nama": "WARUDOYONG",
+    "nama_normal": "Warudoyong",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3272",
+    "kecamatan_id": "327204",
+    "pos_code": "43133"
+  }
+]

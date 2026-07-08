@@ -1,0 +1,54 @@
+[
+  {
+    "id": "5204282002",
+    "kode": "52.04.28.2002",
+    "kode_tanpa_titik": "5204282002",
+    "nama": "KELAWIS",
+    "nama_normal": "Kelawis",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5204",
+    "kecamatan_id": "520428",
+    "pos_code": "84374"
+  },
+  {
+    "id": "5204282003",
+    "kode": "52.04.28.2003",
+    "kode_tanpa_titik": "5204282003",
+    "nama": "MUNGKIN",
+    "nama_normal": "Mungkin",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5204",
+    "kecamatan_id": "520428",
+    "pos_code": "84374"
+  },
+  {
+    "id": "5204282004",
+    "kode": "52.04.28.2004",
+    "kode_tanpa_titik": "5204282004",
+    "nama": "SEBEOK",
+    "nama_normal": "Sebeok",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5204",
+    "kecamatan_id": "520428",
+    "pos_code": "84374"
+  },
+  {
+    "id": "5204282001",
+    "kode": "52.04.28.2001",
+    "kode_tanpa_titik": "5204282001",
+    "nama": "SENAWANG",
+    "nama_normal": "Senawang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5204",
+    "kecamatan_id": "520428",
+    "pos_code": "84374"
+  }
+]

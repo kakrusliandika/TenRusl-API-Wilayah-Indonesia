@@ -1,0 +1,54 @@
+[
+  {
+    "id": "1902032002",
+    "kode": "19.02.03.2002",
+    "kode_tanpa_titik": "1902032002",
+    "nama": "PETALING",
+    "nama_normal": "Petaling",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1902",
+    "kecamatan_id": "190203",
+    "pos_code": "33481"
+  },
+  {
+    "id": "1902032004",
+    "kode": "19.02.03.2004",
+    "kode_tanpa_titik": "1902032004",
+    "nama": "PULAU GERSIK (PULAU GRESIK)",
+    "nama_normal": "Pulau Gersik (pulau Gresik)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1902",
+    "kecamatan_id": "190203",
+    "pos_code": "33481"
+  },
+  {
+    "id": "1902032001",
+    "kode": "19.02.03.2001",
+    "kode_tanpa_titik": "1902032001",
+    "nama": "SELAT NASIK",
+    "nama_normal": "Selat Nasik",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1902",
+    "kecamatan_id": "190203",
+    "pos_code": "33481"
+  },
+  {
+    "id": "1902032003",
+    "kode": "19.02.03.2003",
+    "kode_tanpa_titik": "1902032003",
+    "nama": "SUAK GUAL",
+    "nama_normal": "Suak Gual",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1902",
+    "kecamatan_id": "190203",
+    "pos_code": "33481"
+  }
+]

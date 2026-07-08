@@ -1,0 +1,93 @@
+[
+  {
+    "id": "9503492006",
+    "kode": "95.03.49.2006",
+    "kode_tanpa_titik": "9503492006",
+    "nama": "ESAHAPUK",
+    "nama_normal": "Esahapuk",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950349",
+    "pos_code": "99720"
+  },
+  {
+    "id": "9503492005",
+    "kode": "95.03.49.2005",
+    "kode_tanpa_titik": "9503492005",
+    "nama": "HOKOLEKMA",
+    "nama_normal": "Hokolekma",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950349",
+    "pos_code": "99720"
+  },
+  {
+    "id": "9503492002",
+    "kode": "95.03.49.2002",
+    "kode_tanpa_titik": "9503492002",
+    "nama": "KIROMA",
+    "nama_normal": "Kiroma",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950349",
+    "pos_code": "99720"
+  },
+  {
+    "id": "9503492007",
+    "kode": "95.03.49.2007",
+    "kode_tanpa_titik": "9503492007",
+    "nama": "MESAHAPUT",
+    "nama_normal": "Mesahaput",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950349",
+    "pos_code": "99720"
+  },
+  {
+    "id": "9503492004",
+    "kode": "95.03.49.2004",
+    "kode_tanpa_titik": "9503492004",
+    "nama": "SAIKAMA",
+    "nama_normal": "Saikama",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950349",
+    "pos_code": "99720"
+  },
+  {
+    "id": "9503492003",
+    "kode": "95.03.49.2003",
+    "kode_tanpa_titik": "9503492003",
+    "nama": "SOGASIO",
+    "nama_normal": "Sogasio",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950349",
+    "pos_code": "99720"
+  },
+  {
+    "id": "9503492001",
+    "kode": "95.03.49.2001",
+    "kode_tanpa_titik": "9503492001",
+    "nama": "YOGOSEM",
+    "nama_normal": "Yogosem",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950349",
+    "pos_code": "99720"
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "id": "6503112002",
+    "kode": "65.03.11.2002",
+    "kode_tanpa_titik": "6503112002",
+    "nama": "LAPRI",
+    "nama_normal": "Lapri",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6503",
+    "kecamatan_id": "650311",
+    "pos_code": "77489"
+  },
+  {
+    "id": "6503112003",
+    "kode": "65.03.11.2003",
+    "kode_tanpa_titik": "6503112003",
+    "nama": "SEBERANG",
+    "nama_normal": "Seberang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6503",
+    "kecamatan_id": "650311",
+    "pos_code": "77489"
+  },
+  {
+    "id": "6503112001",
+    "kode": "65.03.11.2001",
+    "kode_tanpa_titik": "6503112001",
+    "nama": "SUNGAI PANCANG",
+    "nama_normal": "Sungai Pancang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6503",
+    "kecamatan_id": "650311",
+    "pos_code": "77489"
+  }
+]

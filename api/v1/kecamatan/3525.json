@@ -1,0 +1,182 @@
+[
+  {
+    "id": "352504",
+    "kode": "35.25.04",
+    "kode_tanpa_titik": "352504",
+    "nama": "BENJENG",
+    "nama_normal": "Benjeng",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3525"
+  },
+  {
+    "id": "352512",
+    "kode": "35.25.12",
+    "kode_tanpa_titik": "352512",
+    "nama": "BUNGAH",
+    "nama_normal": "Bungah",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3525"
+  },
+  {
+    "id": "352511",
+    "kode": "35.25.11",
+    "kode_tanpa_titik": "352511",
+    "nama": "CERME",
+    "nama_normal": "Cerme",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3525"
+  },
+  {
+    "id": "352515",
+    "kode": "35.25.15",
+    "kode_tanpa_titik": "352515",
+    "nama": "DRIYOREJO",
+    "nama_normal": "Driyorejo",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3525"
+  },
+  {
+    "id": "352505",
+    "kode": "35.25.05",
+    "kode_tanpa_titik": "352505",
+    "nama": "DUDUKSAMPEYAN (DUDUK SAMPEYAN)",
+    "nama_normal": "Duduksampeyan (duduk Sampeyan)",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3525"
+  },
+  {
+    "id": "352501",
+    "kode": "35.25.01",
+    "kode_tanpa_titik": "352501",
+    "nama": "DUKUN",
+    "nama_normal": "Dukun",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3525"
+  },
+  {
+    "id": "352516",
+    "kode": "35.25.16",
+    "kode_tanpa_titik": "352516",
+    "nama": "GRESIK",
+    "nama_normal": "Gresik",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3525"
+  },
+  {
+    "id": "352508",
+    "kode": "35.25.08",
+    "kode_tanpa_titik": "352508",
+    "nama": "KEDAMEAN",
+    "nama_normal": "Kedamean",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3525"
+  },
+  {
+    "id": "352502",
+    "kode": "35.25.02",
+    "kode_tanpa_titik": "352502",
+    "nama": "BALONGPANGGANG (BALONG PANGGANG)",
+    "nama_normal": "Balongpanggang (balong Panggang)",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3525"
+  },
+  {
+    "id": "352514",
+    "kode": "35.25.14",
+    "kode_tanpa_titik": "352514",
+    "nama": "KEBOMAS",
+    "nama_normal": "Kebomas",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3525"
+  },
+  {
+    "id": "352513",
+    "kode": "35.25.13",
+    "kode_tanpa_titik": "352513",
+    "nama": "MENGANTI",
+    "nama_normal": "Menganti",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3525"
+  },
+  {
+    "id": "352510",
+    "kode": "35.25.10",
+    "kode_tanpa_titik": "352510",
+    "nama": "MANYAR",
+    "nama_normal": "Manyar",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3525"
+  },
+  {
+    "id": "352503",
+    "kode": "35.25.03",
+    "kode_tanpa_titik": "352503",
+    "nama": "PANCENG",
+    "nama_normal": "Panceng",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3525"
+  },
+  {
+    "id": "352517",
+    "kode": "35.25.17",
+    "kode_tanpa_titik": "352517",
+    "nama": "SANGKAPURA",
+    "nama_normal": "Sangkapura",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3525"
+  },
+  {
+    "id": "352509",
+    "kode": "35.25.09",
+    "kode_tanpa_titik": "352509",
+    "nama": "SIDAYU",
+    "nama_normal": "Sidayu",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3525"
+  },
+  {
+    "id": "352518",
+    "kode": "35.25.18",
+    "kode_tanpa_titik": "352518",
+    "nama": "TAMBAK",
+    "nama_normal": "Tambak",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3525"
+  },
+  {
+    "id": "352506",
+    "kode": "35.25.06",
+    "kode_tanpa_titik": "352506",
+    "nama": "WRINGINANOM (WRINGIN ANOM)",
+    "nama_normal": "Wringinanom (wringin Anom)",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3525"
+  },
+  {
+    "id": "352507",
+    "kode": "35.25.07",
+    "kode_tanpa_titik": "352507",
+    "nama": "UJUNGPANGKAH (UJUNG PANGKAH)",
+    "nama_normal": "Ujungpangkah (ujung Pangkah)",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3525"
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "5305132003",
+    "kode": "53.05.13.2003",
+    "kode_tanpa_titik": "5305132003",
+    "nama": "KAILESA",
+    "nama_normal": "Kailesa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5305",
+    "kecamatan_id": "530513",
+    "pos_code": "85874"
+  },
+  {
+    "id": "5305132001",
+    "kode": "53.05.13.2001",
+    "kode_tanpa_titik": "5305132001",
+    "nama": "LANGKURU",
+    "nama_normal": "Langkuru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5305",
+    "kecamatan_id": "530513",
+    "pos_code": "85874"
+  },
+  {
+    "id": "5305132004",
+    "kode": "53.05.13.2004",
+    "kode_tanpa_titik": "5305132004",
+    "nama": "LANGKURU UTARA",
+    "nama_normal": "Langkuru Utara",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5305",
+    "kecamatan_id": "530513",
+    "pos_code": "85874"
+  },
+  {
+    "id": "5305132002",
+    "kode": "53.05.13.2002",
+    "kode_tanpa_titik": "5305132002",
+    "nama": "PURNAMA",
+    "nama_normal": "Purnama",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5305",
+    "kecamatan_id": "530513",
+    "pos_code": "85874"
+  }
+]

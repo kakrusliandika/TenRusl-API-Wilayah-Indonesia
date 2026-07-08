@@ -1,0 +1,58 @@
+{
+  "$schema": "https://deno.land/x/deno/schema.json",
+  "name": "tenrusl-api",
+  "version": "1.0.1",
+  "description": "TenRusl API Wilayah Indonesia - Deno Deployment",
+
+  "tasks": {
+    "dev": "deno run --allow-net --allow-read --allow-env adapters/deno/index.ts",
+    "start": "deno run --allow-net --allow-read --allow-env adapters/deno/index.ts",
+    "deploy": "deployctl deploy --project=tenrusl-api adapters/deno/index.ts"
+  },
+
+  "imports": {
+    "@std/": "https://deno.land/std@0.224.0/",
+    "@std/fs": "https://deno.land/std@0.224.0/fs/mod.ts",
+    "@std/path": "https://deno.land/std@0.224.0/path/mod.ts",
+    "@std/http": "https://deno.land/std@0.224.0/http/mod.ts"
+  },
+
+  "compilerOptions": {
+    "allowJs": true,
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+    "strict": true,
+    "lib": ["deno.ns", "deno.window"],
+    "types": ["deno"]
+  },
+
+  "lint": {
+    "rules": {
+      "tags": ["recommended"]
+    }
+  },
+
+  "fmt": {
+    "options": {
+      "useTabs": false,
+      "indentWidth": 2,
+      "lineWidth": 100,
+      "proseWrap": "preserve"
+    }
+  },
+
+  "nodeModulesDir": false,
+
+  "publish": {
+    "include": [
+      "adapters/deno/",
+      "src/core/",
+      "public/"
+    ],
+    "exclude": [
+      "node_modules/",
+      ".git/",
+      "*.md"
+    ]
+  }
+}

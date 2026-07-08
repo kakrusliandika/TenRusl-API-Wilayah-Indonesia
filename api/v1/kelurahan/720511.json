@@ -1,0 +1,93 @@
+[
+  {
+    "id": "7205112001",
+    "kode": "72.05.11.2001",
+    "kode_tanpa_titik": "7205112001",
+    "nama": "BODI",
+    "nama_normal": "Bodi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7205",
+    "kecamatan_id": "720511",
+    "pos_code": "94574"
+  },
+  {
+    "id": "7205112003",
+    "kode": "72.05.11.2003",
+    "kode_tanpa_titik": "7205112003",
+    "nama": "HARMONI",
+    "nama_normal": "Harmoni",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7205",
+    "kecamatan_id": "720511",
+    "pos_code": "94574"
+  },
+  {
+    "id": "7205112007",
+    "kode": "72.05.11.2007",
+    "kode_tanpa_titik": "7205112007",
+    "nama": "HULUBALANG",
+    "nama_normal": "Hulubalang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7205",
+    "kecamatan_id": "720511",
+    "pos_code": "94574"
+  },
+  {
+    "id": "7205112004",
+    "kode": "72.05.11.2004",
+    "kode_tanpa_titik": "7205112004",
+    "nama": "LUNGUTO",
+    "nama_normal": "Lunguto",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7205",
+    "kecamatan_id": "720511",
+    "pos_code": "94574"
+  },
+  {
+    "id": "7205112006",
+    "kode": "72.05.11.2006",
+    "kode_tanpa_titik": "7205112006",
+    "nama": "OYAK",
+    "nama_normal": "Oyak",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7205",
+    "kecamatan_id": "720511",
+    "pos_code": "94574"
+  },
+  {
+    "id": "7205112002",
+    "kode": "72.05.11.2002",
+    "kode_tanpa_titik": "7205112002",
+    "nama": "TAYOKAN",
+    "nama_normal": "Tayokan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7205",
+    "kecamatan_id": "720511",
+    "pos_code": "94574"
+  },
+  {
+    "id": "7205112005",
+    "kode": "72.05.11.2005",
+    "kode_tanpa_titik": "7205112005",
+    "nama": "TIMBULON",
+    "nama_normal": "Timbulon",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7205",
+    "kecamatan_id": "720511",
+    "pos_code": "94574"
+  }
+]

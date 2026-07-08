@@ -1,0 +1,122 @@
+[
+  {
+    "id": "331106",
+    "kode": "33.11.06",
+    "kode_tanpa_titik": "331106",
+    "nama": "BENDOSARI",
+    "nama_normal": "Bendosari",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3311"
+  },
+  {
+    "id": "331102",
+    "kode": "33.11.02",
+    "kode_tanpa_titik": "331102",
+    "nama": "BULU",
+    "nama_normal": "Bulu",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3311"
+  },
+  {
+    "id": "331110",
+    "kode": "33.11.10",
+    "kode_tanpa_titik": "331110",
+    "nama": "BAKI",
+    "nama_normal": "Baki",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3311"
+  },
+  {
+    "id": "331111",
+    "kode": "33.11.11",
+    "kode_tanpa_titik": "331111",
+    "nama": "GATAK",
+    "nama_normal": "Gatak",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3311"
+  },
+  {
+    "id": "331109",
+    "kode": "33.11.09",
+    "kode_tanpa_titik": "331109",
+    "nama": "GROGOL",
+    "nama_normal": "Grogol",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3311"
+  },
+  {
+    "id": "331112",
+    "kode": "33.11.12",
+    "kode_tanpa_titik": "331112",
+    "nama": "KARTASURA",
+    "nama_normal": "Kartasura",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3311"
+  },
+  {
+    "id": "331108",
+    "kode": "33.11.08",
+    "kode_tanpa_titik": "331108",
+    "nama": "MOJOLABAN",
+    "nama_normal": "Mojolaban",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3311"
+  },
+  {
+    "id": "331105",
+    "kode": "33.11.05",
+    "kode_tanpa_titik": "331105",
+    "nama": "NGUTER",
+    "nama_normal": "Nguter",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3311"
+  },
+  {
+    "id": "331107",
+    "kode": "33.11.07",
+    "kode_tanpa_titik": "331107",
+    "nama": "POLOKARTO",
+    "nama_normal": "Polokarto",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3311"
+  },
+  {
+    "id": "331104",
+    "kode": "33.11.04",
+    "kode_tanpa_titik": "331104",
+    "nama": "SUKOHARJO",
+    "nama_normal": "Sukoharjo",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3311"
+  },
+  {
+    "id": "331103",
+    "kode": "33.11.03",
+    "kode_tanpa_titik": "331103",
+    "nama": "TAWANGSARI",
+    "nama_normal": "Tawangsari",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3311"
+  },
+  {
+    "id": "331101",
+    "kode": "33.11.01",
+    "kode_tanpa_titik": "331101",
+    "nama": "WERU",
+    "nama_normal": "Weru",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3311"
+  }
+]

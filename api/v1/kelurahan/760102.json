@@ -1,0 +1,80 @@
+[
+  {
+    "id": "7601022015",
+    "kode": "76.01.02.2015",
+    "kode_tanpa_titik": "7601022015",
+    "nama": "AKO",
+    "nama_normal": "Ako",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601",
+    "kecamatan_id": "760102",
+    "pos_code": "91571"
+  },
+  {
+    "id": "7601022016",
+    "kode": "76.01.02.2016",
+    "kode_tanpa_titik": "7601022016",
+    "nama": "GUNUNG SARI",
+    "nama_normal": "Gunung Sari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601",
+    "kecamatan_id": "760102",
+    "pos_code": "91571"
+  },
+  {
+    "id": "7601022014",
+    "kode": "76.01.02.2014",
+    "kode_tanpa_titik": "7601022014",
+    "nama": "KARYA BERSAMA",
+    "nama_normal": "Karya Bersama",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601",
+    "kecamatan_id": "760102",
+    "pos_code": "91571"
+  },
+  {
+    "id": "7601021002",
+    "kode": "76.01.02.1002",
+    "kode_tanpa_titik": "7601021002",
+    "nama": "MARTAJAYA",
+    "nama_normal": "Martajaya",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601",
+    "kecamatan_id": "760102",
+    "pos_code": "91571"
+  },
+  {
+    "id": "7601022010",
+    "kode": "76.01.02.2010",
+    "kode_tanpa_titik": "7601022010",
+    "nama": "PAKAVA",
+    "nama_normal": "Pakava",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601",
+    "kecamatan_id": "760102",
+    "pos_code": "91571"
+  },
+  {
+    "id": "7601021001",
+    "kode": "76.01.02.1001",
+    "kode_tanpa_titik": "7601021001",
+    "nama": "PASANGKAYU",
+    "nama_normal": "Pasangkayu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601",
+    "kecamatan_id": "760102",
+    "pos_code": "91571"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "820506",
+    "kode": "82.05.06",
+    "kode_tanpa_titik": "820506",
+    "nama": "MANGOLI BARAT",
+    "nama_normal": "Mangoli Barat",
+    "level": "kecamatan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8205"
+  },
+  {
+    "id": "820512",
+    "kode": "82.05.12",
+    "kode_tanpa_titik": "820512",
+    "nama": "MANGOLI SELATAN",
+    "nama_normal": "Mangoli Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8205"
+  },
+  {
+    "id": "820511",
+    "kode": "82.05.11",
+    "kode_tanpa_titik": "820511",
+    "nama": "MANGOLI TENGAH",
+    "nama_normal": "Mangoli Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8205"
+  },
+  {
+    "id": "820501",
+    "kode": "82.05.01",
+    "kode_tanpa_titik": "820501",
+    "nama": "MANGOLI TIMUR",
+    "nama_normal": "Mangoli Timur",
+    "level": "kecamatan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8205"
+  },
+  {
+    "id": "820513",
+    "kode": "82.05.13",
+    "kode_tanpa_titik": "820513",
+    "nama": "MANGOLI UTARA",
+    "nama_normal": "Mangoli Utara",
+    "level": "kecamatan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8205"
+  },
+  {
+    "id": "820510",
+    "kode": "82.05.10",
+    "kode_tanpa_titik": "820510",
+    "nama": "MANGOLI UTARA TIMUR",
+    "nama_normal": "Mangoli Utara Timur",
+    "level": "kecamatan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8205"
+  },
+  {
+    "id": "820502",
+    "kode": "82.05.02",
+    "kode_tanpa_titik": "820502",
+    "nama": "SANANA",
+    "nama_normal": "Sanana",
+    "level": "kecamatan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8205"
+  },
+  {
+    "id": "820518",
+    "kode": "82.05.18",
+    "kode_tanpa_titik": "820518",
+    "nama": "SANANA UTARA",
+    "nama_normal": "Sanana Utara",
+    "level": "kecamatan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8205"
+  },
+  {
+    "id": "820503",
+    "kode": "82.05.03",
+    "kode_tanpa_titik": "820503",
+    "nama": "SULABESI BARAT",
+    "nama_normal": "Sulabesi Barat",
+    "level": "kecamatan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8205"
+  },
+  {
+    "id": "820509",
+    "kode": "82.05.09",
+    "kode_tanpa_titik": "820509",
+    "nama": "SULABESI SELATAN",
+    "nama_normal": "Sulabesi Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8205"
+  },
+  {
+    "id": "820507",
+    "kode": "82.05.07",
+    "kode_tanpa_titik": "820507",
+    "nama": "SULABESI TENGAH",
+    "nama_normal": "Sulabesi Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8205"
+  },
+  {
+    "id": "820508",
+    "kode": "82.05.08",
+    "kode_tanpa_titik": "820508",
+    "nama": "SULABESI TIMUR",
+    "nama_normal": "Sulabesi Timur",
+    "level": "kecamatan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8205"
+  }
+]

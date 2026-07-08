@@ -1,0 +1,80 @@
+[
+  {
+    "id": "9405232004",
+    "kode": "94.05.23.2004",
+    "kode_tanpa_titik": "9405232004",
+    "nama": "ALAMA",
+    "nama_normal": "Alama",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940523",
+    "pos_code": "98961"
+  },
+  {
+    "id": "9405232001",
+    "kode": "94.05.23.2001",
+    "kode_tanpa_titik": "9405232001",
+    "nama": "AMUNGKALPIA",
+    "nama_normal": "Amungkalpia",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940523",
+    "pos_code": "98961"
+  },
+  {
+    "id": "9405232002",
+    "kode": "94.05.23.2002",
+    "kode_tanpa_titik": "9405232002",
+    "nama": "BELA",
+    "nama_normal": "Bela",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940523",
+    "pos_code": "98961"
+  },
+  {
+    "id": "9405232006",
+    "kode": "94.05.23.2006",
+    "kode_tanpa_titik": "9405232006",
+    "nama": "BEMOKI",
+    "nama_normal": "Bemoki",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940523",
+    "pos_code": "98961"
+  },
+  {
+    "id": "9405232003",
+    "kode": "94.05.23.2003",
+    "kode_tanpa_titik": "9405232003",
+    "nama": "OMPLIGA",
+    "nama_normal": "Ompliga",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940523",
+    "pos_code": "98961"
+  },
+  {
+    "id": "9405232005",
+    "kode": "94.05.23.2005",
+    "kode_tanpa_titik": "9405232005",
+    "nama": "TAGALARAMA",
+    "nama_normal": "Tagalarama",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940523",
+    "pos_code": "98961"
+  }
+]

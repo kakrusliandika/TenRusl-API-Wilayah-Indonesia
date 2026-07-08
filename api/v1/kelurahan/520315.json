@@ -1,0 +1,80 @@
+[
+  {
+    "id": "5203152004",
+    "kode": "52.03.15.2004",
+    "kode_tanpa_titik": "5203152004",
+    "nama": "BILOK PETUNG",
+    "nama_normal": "Bilok Petung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5203",
+    "kecamatan_id": "520315",
+    "pos_code": "83657"
+  },
+  {
+    "id": "5203152003",
+    "kode": "52.03.15.2003",
+    "kode_tanpa_titik": "5203152003",
+    "nama": "SAJANG",
+    "nama_normal": "Sajang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5203",
+    "kecamatan_id": "520315",
+    "pos_code": "83657"
+  },
+  {
+    "id": "5203152005",
+    "kode": "52.03.15.2005",
+    "kode_tanpa_titik": "5203152005",
+    "nama": "SEMBALUN",
+    "nama_normal": "Sembalun",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5203",
+    "kecamatan_id": "520315",
+    "pos_code": "83657"
+  },
+  {
+    "id": "5203152001",
+    "kode": "52.03.15.2001",
+    "kode_tanpa_titik": "5203152001",
+    "nama": "SEMBALUN BUMBUNG",
+    "nama_normal": "Sembalun Bumbung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5203",
+    "kecamatan_id": "520315",
+    "pos_code": "83657"
+  },
+  {
+    "id": "5203152002",
+    "kode": "52.03.15.2002",
+    "kode_tanpa_titik": "5203152002",
+    "nama": "SEMBALUN LAWANG",
+    "nama_normal": "Sembalun Lawang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5203",
+    "kecamatan_id": "520315",
+    "pos_code": "83657"
+  },
+  {
+    "id": "5203152006",
+    "kode": "52.03.15.2006",
+    "kode_tanpa_titik": "5203152006",
+    "nama": "SEMBALUN TIMBA GADING",
+    "nama_normal": "Sembalun Timba Gading",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5203",
+    "kecamatan_id": "520315",
+    "pos_code": "83657"
+  }
+]

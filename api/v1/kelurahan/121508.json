@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1215082004",
+    "kode": "12.15.08.2004",
+    "kode_tanpa_titik": "1215082004",
+    "nama": "SIEMPAT RUBE IV",
+    "nama_normal": "Siempat Rube Iv",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1215",
+    "kecamatan_id": "121508",
+    "pos_code": "22274"
+  },
+  {
+    "id": "1215082006",
+    "kode": "12.15.08.2006",
+    "kode_tanpa_titik": "1215082006",
+    "nama": "TRAJU",
+    "nama_normal": "Traju",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1215",
+    "kecamatan_id": "121508",
+    "pos_code": "22274"
+  },
+  {
+    "id": "1215082005",
+    "kode": "12.15.08.2005",
+    "kode_tanpa_titik": "1215082005",
+    "nama": "KUTA JUNGAK",
+    "nama_normal": "Kuta Jungak",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1215",
+    "kecamatan_id": "121508",
+    "pos_code": "22274"
+  },
+  {
+    "id": "1215082003",
+    "kode": "12.15.08.2003",
+    "kode_tanpa_titik": "1215082003",
+    "nama": "MUNGKUR",
+    "nama_normal": "Mungkur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1215",
+    "kecamatan_id": "121508",
+    "pos_code": "22274"
+  },
+  {
+    "id": "1215082002",
+    "kode": "12.15.08.2002",
+    "kode_tanpa_titik": "1215082002",
+    "nama": "SIEMPAT RUBE I",
+    "nama_normal": "Siempat Rube I",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1215",
+    "kecamatan_id": "121508",
+    "pos_code": "22274"
+  },
+  {
+    "id": "1215082001",
+    "kode": "12.15.08.2001",
+    "kode_tanpa_titik": "1215082001",
+    "nama": "SIEMPAT RUBE II",
+    "nama_normal": "Siempat Rube Ii",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1215",
+    "kecamatan_id": "121508",
+    "pos_code": "22274"
+  }
+]

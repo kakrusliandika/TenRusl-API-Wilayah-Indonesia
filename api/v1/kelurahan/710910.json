@@ -1,0 +1,80 @@
+[
+  {
+    "id": "7109102005",
+    "kode": "71.09.10.2005",
+    "kode_tanpa_titik": "7109102005",
+    "nama": "BATUMAWIRA",
+    "nama_normal": "Batumawira",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7109",
+    "kecamatan_id": "710910",
+    "pos_code": "95866"
+  },
+  {
+    "id": "7109102003",
+    "kode": "71.09.10.2003",
+    "kode_tanpa_titik": "7109102003",
+    "nama": "BIRA KIAMA (BIRA KIMIA / BIRAKIAMA)",
+    "nama_normal": "Bira Kiama (bira Kimia / Birakiama)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7109",
+    "kecamatan_id": "710910",
+    "pos_code": "95866"
+  },
+  {
+    "id": "7109102006",
+    "kode": "71.09.10.2006",
+    "kode_tanpa_titik": "7109102006",
+    "nama": "BIRARIKEI",
+    "nama_normal": "Birarikei",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7109",
+    "kecamatan_id": "710910",
+    "pos_code": "95866"
+  },
+  {
+    "id": "7109102004",
+    "kode": "71.09.10.2004",
+    "kode_tanpa_titik": "7109102004",
+    "nama": "BUHA",
+    "nama_normal": "Buha",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7109",
+    "kecamatan_id": "710910",
+    "pos_code": "95866"
+  },
+  {
+    "id": "7109102001",
+    "kode": "71.09.10.2001",
+    "kode_tanpa_titik": "7109102001",
+    "nama": "HUMBIA",
+    "nama_normal": "Humbia",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7109",
+    "kecamatan_id": "710910",
+    "pos_code": "95866"
+  },
+  {
+    "id": "7109102002",
+    "kode": "71.09.10.2002",
+    "kode_tanpa_titik": "7109102002",
+    "nama": "KISIHANG",
+    "nama_normal": "Kisihang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7109",
+    "kecamatan_id": "710910",
+    "pos_code": "95866"
+  }
+]

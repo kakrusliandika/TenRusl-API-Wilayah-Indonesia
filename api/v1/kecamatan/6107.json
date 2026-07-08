@@ -1,0 +1,172 @@
+[
+  {
+    "id": "610704",
+    "kode": "61.07.04",
+    "kode_tanpa_titik": "610704",
+    "nama": "BENGKAYANG",
+    "nama_normal": "Bengkayang",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6107"
+  },
+  {
+    "id": "610711",
+    "kode": "61.07.11",
+    "kode_tanpa_titik": "610711",
+    "nama": "CAPKALA",
+    "nama_normal": "Capkala",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6107"
+  },
+  {
+    "id": "610707",
+    "kode": "61.07.07",
+    "kode_tanpa_titik": "610707",
+    "nama": "JAGOI BABANG",
+    "nama_normal": "Jagoi Babang",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6107"
+  },
+  {
+    "id": "610703",
+    "kode": "61.07.03",
+    "kode_tanpa_titik": "610703",
+    "nama": "LEDO",
+    "nama_normal": "Ledo",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6107"
+  },
+  {
+    "id": "610716",
+    "kode": "61.07.16",
+    "kode_tanpa_titik": "610716",
+    "nama": "LEMBAH BAWANG",
+    "nama_normal": "Lembah Bawang",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6107"
+  },
+  {
+    "id": "610713",
+    "kode": "61.07.13",
+    "kode_tanpa_titik": "610713",
+    "nama": "LUMAR",
+    "nama_normal": "Lumar",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6107"
+  },
+  {
+    "id": "610708",
+    "kode": "61.07.08",
+    "kode_tanpa_titik": "610708",
+    "nama": "MONTERADO",
+    "nama_normal": "Monterado",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6107"
+  },
+  {
+    "id": "610702",
+    "kode": "61.07.02",
+    "kode_tanpa_titik": "610702",
+    "nama": "SAMALANTAN",
+    "nama_normal": "Samalantan",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6107"
+  },
+  {
+    "id": "610706",
+    "kode": "61.07.06",
+    "kode_tanpa_titik": "610706",
+    "nama": "SANGGAU LEDO",
+    "nama_normal": "Sanggau Ledo",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6107"
+  },
+  {
+    "id": "610712",
+    "kode": "61.07.12",
+    "kode_tanpa_titik": "610712",
+    "nama": "SIDING",
+    "nama_normal": "Siding",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6107"
+  },
+  {
+    "id": "610714",
+    "kode": "61.07.14",
+    "kode_tanpa_titik": "610714",
+    "nama": "SUNGAI BETUNG",
+    "nama_normal": "Sungai Betung",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6107"
+  },
+  {
+    "id": "610705",
+    "kode": "61.07.05",
+    "kode_tanpa_titik": "610705",
+    "nama": "SELUAS",
+    "nama_normal": "Seluas",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6107"
+  },
+  {
+    "id": "610701",
+    "kode": "61.07.01",
+    "kode_tanpa_titik": "610701",
+    "nama": "SUNGAI RAYA",
+    "nama_normal": "Sungai Raya",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6107"
+  },
+  {
+    "id": "610715",
+    "kode": "61.07.15",
+    "kode_tanpa_titik": "610715",
+    "nama": "SUNGAI RAYA KEPULAUAN",
+    "nama_normal": "Sungai Raya Kepulauan",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6107"
+  },
+  {
+    "id": "610710",
+    "kode": "61.07.10",
+    "kode_tanpa_titik": "610710",
+    "nama": "SUTI SEMARANG",
+    "nama_normal": "Suti Semarang",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6107"
+  },
+  {
+    "id": "610717",
+    "kode": "61.07.17",
+    "kode_tanpa_titik": "610717",
+    "nama": "TUJUH BELAS",
+    "nama_normal": "Tujuh Belas",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6107"
+  },
+  {
+    "id": "610709",
+    "kode": "61.07.09",
+    "kode_tanpa_titik": "610709",
+    "nama": "TERIAK",
+    "nama_normal": "Teriak",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6107"
+  }
+]

@@ -1,0 +1,222 @@
+[
+  {
+    "id": "531102",
+    "kode": "53.11.02",
+    "kode_tanpa_titik": "531102",
+    "nama": "HAHARU",
+    "nama_normal": "Haharu",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5311"
+  },
+  {
+    "id": "531117",
+    "kode": "53.11.17",
+    "kode_tanpa_titik": "531117",
+    "nama": "KAMBATA MAPAMBUHANG",
+    "nama_normal": "Kambata Mapambuhang",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5311"
+  },
+  {
+    "id": "531116",
+    "kode": "53.11.16",
+    "kode_tanpa_titik": "531116",
+    "nama": "KAMBERA",
+    "nama_normal": "Kambera",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5311"
+  },
+  {
+    "id": "531114",
+    "kode": "53.11.14",
+    "kode_tanpa_titik": "531114",
+    "nama": "KAHAUNGU ETI (KAHAUNGUWETI)",
+    "nama_normal": "Kahaungu Eti (kahaunguweti)",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5311"
+  },
+  {
+    "id": "531101",
+    "kode": "53.11.01",
+    "kode_tanpa_titik": "531101",
+    "nama": "KOTA WAINGAPU",
+    "nama_normal": "Kota Waingapu",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5311"
+  },
+  {
+    "id": "531120",
+    "kode": "53.11.20",
+    "kode_tanpa_titik": "531120",
+    "nama": "KANATANG",
+    "nama_normal": "Kanatang",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5311"
+  },
+  {
+    "id": "531119",
+    "kode": "53.11.19",
+    "kode_tanpa_titik": "531119",
+    "nama": "KATALA HAMU LINGU",
+    "nama_normal": "Katala Hamu Lingu",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5311"
+  },
+  {
+    "id": "531113",
+    "kode": "53.11.13",
+    "kode_tanpa_titik": "531113",
+    "nama": "KARERA",
+    "nama_normal": "Karera",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5311"
+  },
+  {
+    "id": "531115",
+    "kode": "53.11.15",
+    "kode_tanpa_titik": "531115",
+    "nama": "MATAWAI LA PAWU (LAPPAU)",
+    "nama_normal": "Matawai La Pawu (lappau)",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5311"
+  },
+  {
+    "id": "531122",
+    "kode": "53.11.22",
+    "kode_tanpa_titik": "531122",
+    "nama": "MAHU",
+    "nama_normal": "Mahu",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5311"
+  },
+  {
+    "id": "531121",
+    "kode": "53.11.21",
+    "kode_tanpa_titik": "531121",
+    "nama": "NGADU NGALA",
+    "nama_normal": "Ngadu Ngala",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5311"
+  },
+  {
+    "id": "531107",
+    "kode": "53.11.07",
+    "kode_tanpa_titik": "531107",
+    "nama": "PANDAWAI",
+    "nama_normal": "Pandawai",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5311"
+  },
+  {
+    "id": "531103",
+    "kode": "53.11.03",
+    "kode_tanpa_titik": "531103",
+    "nama": "LEWA",
+    "nama_normal": "Lewa",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5311"
+  },
+  {
+    "id": "531118",
+    "kode": "53.11.18",
+    "kode_tanpa_titik": "531118",
+    "nama": "LEWA TIDAHU",
+    "nama_normal": "Lewa Tidahu",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5311"
+  },
+  {
+    "id": "531104",
+    "kode": "53.11.04",
+    "kode_tanpa_titik": "531104",
+    "nama": "NGGAHA ORI ANGU (NGGAHA ORIANGU)",
+    "nama_normal": "Nggaha Ori Angu (nggaha Oriangu)",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5311"
+  },
+  {
+    "id": "531112",
+    "kode": "53.11.12",
+    "kode_tanpa_titik": "531112",
+    "nama": "PABERIWAI",
+    "nama_normal": "Paberiwai",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5311"
+  },
+  {
+    "id": "531106",
+    "kode": "53.11.06",
+    "kode_tanpa_titik": "531106",
+    "nama": "PINU PAHAR (PINUPAHAR / PIRAPAHAR)",
+    "nama_normal": "Pinu Pahar (pinupahar / Pirapahar)",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5311"
+  },
+  {
+    "id": "531109",
+    "kode": "53.11.09",
+    "kode_tanpa_titik": "531109",
+    "nama": "RINDI",
+    "nama_normal": "Rindi",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5311"
+  },
+  {
+    "id": "531110",
+    "kode": "53.11.10",
+    "kode_tanpa_titik": "531110",
+    "nama": "PAHUNGA LODU",
+    "nama_normal": "Pahunga Lodu",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5311"
+  },
+  {
+    "id": "531105",
+    "kode": "53.11.05",
+    "kode_tanpa_titik": "531105",
+    "nama": "TABUNDUNG",
+    "nama_normal": "Tabundung",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5311"
+  },
+  {
+    "id": "531108",
+    "kode": "53.11.08",
+    "kode_tanpa_titik": "531108",
+    "nama": "UMALULU",
+    "nama_normal": "Umalulu",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5311"
+  },
+  {
+    "id": "531111",
+    "kode": "53.11.11",
+    "kode_tanpa_titik": "531111",
+    "nama": "WULLA WAIJELU (WULA WAIJELU)",
+    "nama_normal": "Wulla Waijelu (wula Waijelu)",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5311"
+  }
+]

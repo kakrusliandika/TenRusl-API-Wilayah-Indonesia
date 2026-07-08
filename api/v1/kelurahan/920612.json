@@ -1,0 +1,67 @@
+[
+  {
+    "id": "9206122003",
+    "kode": "92.06.12.2003",
+    "kode_tanpa_titik": "9206122003",
+    "nama": "KUCIR",
+    "nama_normal": "Kucir",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9206",
+    "kecamatan_id": "920612",
+    "pos_code": "98145"
+  },
+  {
+    "id": "9206122005",
+    "kode": "92.06.12.2005",
+    "kode_tanpa_titik": "9206122005",
+    "nama": "SIBENA PERMAI (II)",
+    "nama_normal": "Sibena Permai (ii)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9206",
+    "kecamatan_id": "920612",
+    "pos_code": "98145"
+  },
+  {
+    "id": "9206122004",
+    "kode": "92.06.12.2004",
+    "kode_tanpa_titik": "9206122004",
+    "nama": "SIBENA RAYA (I)",
+    "nama_normal": "Sibena Raya (i)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9206",
+    "kecamatan_id": "920612",
+    "pos_code": "98145"
+  },
+  {
+    "id": "9206122002",
+    "kode": "92.06.12.2002",
+    "kode_tanpa_titik": "9206122002",
+    "nama": "TISAIDA",
+    "nama_normal": "Tisaida",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9206",
+    "kecamatan_id": "920612",
+    "pos_code": "98145"
+  },
+  {
+    "id": "9206122001",
+    "kode": "92.06.12.2001",
+    "kode_tanpa_titik": "9206122001",
+    "nama": "TUHIBA",
+    "nama_normal": "Tuhiba",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9206",
+    "kecamatan_id": "920612",
+    "pos_code": "98145"
+  }
+]

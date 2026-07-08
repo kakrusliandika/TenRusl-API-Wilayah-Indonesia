@@ -1,0 +1,41 @@
+[
+  {
+    "id": "2102132001",
+    "kode": "21.02.13.2001",
+    "kode_tanpa_titik": "2102132001",
+    "nama": "PARIT",
+    "nama_normal": "Parit",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102",
+    "kecamatan_id": "210213",
+    "pos_code": "29661"
+  },
+  {
+    "id": "2102132003",
+    "kode": "21.02.13.2003",
+    "kode_tanpa_titik": "2102132003",
+    "nama": "SELAT MENDAUN (SELATMENDAUN)",
+    "nama_normal": "Selat Mendaun (selatmendaun)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102",
+    "kecamatan_id": "210213",
+    "pos_code": "29661"
+  },
+  {
+    "id": "2102132002",
+    "kode": "21.02.13.2002",
+    "kode_tanpa_titik": "2102132002",
+    "nama": "TULANG",
+    "nama_normal": "Tulang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102",
+    "kecamatan_id": "210213",
+    "pos_code": "29661"
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "1308082002",
+    "kode": "13.08.08.2002",
+    "kode_tanpa_titik": "1308082002",
+    "nama": "LUBUAK GADANG (LUBUK GADANG)",
+    "nama_normal": "Lubuak Gadang (lubuk Gadang)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1308",
+    "kecamatan_id": "130808",
+    "pos_code": "26353"
+  },
+  {
+    "id": "1308082001",
+    "kode": "13.08.08.2001",
+    "kode_tanpa_titik": "1308082001",
+    "nama": "MUARA TAIS",
+    "nama_normal": "Muara Tais",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1308",
+    "kecamatan_id": "130808",
+    "pos_code": "26353"
+  },
+  {
+    "id": "1308082006",
+    "kode": "13.08.08.2006",
+    "kode_tanpa_titik": "1308082006",
+    "nama": "MUARO TAIS KOTO GADANG",
+    "nama_normal": "Muaro Tais Koto Gadang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1308",
+    "kecamatan_id": "130808",
+    "pos_code": "26353"
+  },
+  {
+    "id": "1308082005",
+    "kode": "13.08.08.2005",
+    "kode_tanpa_titik": "1308082005",
+    "nama": "PINTU PADANG",
+    "nama_normal": "Pintu Padang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1308",
+    "kecamatan_id": "130808",
+    "pos_code": "26353"
+  }
+]

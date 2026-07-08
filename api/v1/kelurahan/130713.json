@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1307132003",
+    "kode": "13.07.13.2003",
+    "kode_tanpa_titik": "1307132003",
+    "nama": "BATUHAMPAR (BATU HAMPA)",
+    "nama_normal": "Batuhampar (batu Hampa)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1307",
+    "kecamatan_id": "130713",
+    "pos_code": "26252"
+  },
+  {
+    "id": "1307132007",
+    "kode": "13.07.13.2007",
+    "kode_tanpa_titik": "1307132007",
+    "nama": "DURIAN GADANG",
+    "nama_normal": "Durian Gadang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1307",
+    "kecamatan_id": "130713",
+    "pos_code": "26252"
+  },
+  {
+    "id": "1307132002",
+    "kode": "13.07.13.2002",
+    "kode_tanpa_titik": "1307132002",
+    "nama": "KOTO TANGAH BATU AMPA (KOTO TANGAH BATU HAMPA)",
+    "nama_normal": "Koto Tangah Batu Ampa (koto Tangah Batu Hampa)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1307",
+    "kecamatan_id": "130713",
+    "pos_code": "26252"
+  },
+  {
+    "id": "1307132006",
+    "kode": "13.07.13.2006",
+    "kode_tanpa_titik": "1307132006",
+    "nama": "PAUH SANGIK",
+    "nama_normal": "Pauh Sangik",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1307",
+    "kecamatan_id": "130713",
+    "pos_code": "26252"
+  },
+  {
+    "id": "1307132001",
+    "kode": "13.07.13.2001",
+    "kode_tanpa_titik": "1307132001",
+    "nama": "SARIAK LAWEH",
+    "nama_normal": "Sariak Laweh",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1307",
+    "kecamatan_id": "130713",
+    "pos_code": "26252"
+  },
+  {
+    "id": "1307132004",
+    "kode": "13.07.13.2004",
+    "kode_tanpa_titik": "1307132004",
+    "nama": "SUAYAN",
+    "nama_normal": "Suayan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1307",
+    "kecamatan_id": "130713",
+    "pos_code": "26252"
+  },
+  {
+    "id": "1307132005",
+    "kode": "13.07.13.2005",
+    "kode_tanpa_titik": "1307132005",
+    "nama": "SUNGAI BALANTIAK (SEI / SUNGAI BALANTIK)",
+    "nama_normal": "Sungai Balantiak (sei / Sungai Balantik)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1307",
+    "kecamatan_id": "130713",
+    "pos_code": "26252"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "5302262007",
+    "kode": "53.02.26.2007",
+    "kode_tanpa_titik": "5302262007",
+    "nama": "ENO NABUASA",
+    "nama_normal": "Eno Nabuasa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302",
+    "kecamatan_id": "530226",
+    "pos_code": "85567"
+  },
+  {
+    "id": "5302262002",
+    "kode": "53.02.26.2002",
+    "kode_tanpa_titik": "5302262002",
+    "nama": "FATUTNANA",
+    "nama_normal": "Fatutnana",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302",
+    "kecamatan_id": "530226",
+    "pos_code": "85567"
+  },
+  {
+    "id": "5302262001",
+    "kode": "53.02.26.2001",
+    "kode_tanpa_titik": "5302262001",
+    "nama": "NAIP",
+    "nama_normal": "Naip",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302",
+    "kecamatan_id": "530226",
+    "pos_code": "85567"
+  },
+  {
+    "id": "5302262004",
+    "kode": "53.02.26.2004",
+    "kode_tanpa_titik": "5302262004",
+    "nama": "OE'EKAM (OE EKAM / OELEKAM)",
+    "nama_normal": "Oe'ekam (oe Ekam / Oelekam)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302",
+    "kecamatan_id": "530226",
+    "pos_code": "85567"
+  },
+  {
+    "id": "5302262006",
+    "kode": "53.02.26.2006",
+    "kode_tanpa_titik": "5302262006",
+    "nama": "OEBAKI",
+    "nama_normal": "Oebaki",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302",
+    "kecamatan_id": "530226",
+    "pos_code": "85567"
+  },
+  {
+    "id": "5302262003",
+    "kode": "53.02.26.2003",
+    "kode_tanpa_titik": "5302262003",
+    "nama": "OEPLIKI",
+    "nama_normal": "Oepliki",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302",
+    "kecamatan_id": "530226",
+    "pos_code": "85567"
+  },
+  {
+    "id": "5302262005",
+    "kode": "53.02.26.2005",
+    "kode_tanpa_titik": "5302262005",
+    "nama": "TEAS",
+    "nama_normal": "Teas",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302",
+    "kecamatan_id": "530226",
+    "pos_code": "85567"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "621008",
+    "kode": "62.10.08",
+    "kode_tanpa_titik": "621008",
+    "nama": "DAMANG BATU",
+    "nama_normal": "Damang Batu",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6210"
+  },
+  {
+    "id": "621004",
+    "kode": "62.10.04",
+    "kode_tanpa_titik": "621004",
+    "nama": "KAHAYAN HULU UTARA",
+    "nama_normal": "Kahayan Hulu Utara",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6210"
+  },
+  {
+    "id": "621006",
+    "kode": "62.10.06",
+    "kode_tanpa_titik": "621006",
+    "nama": "MANUHING",
+    "nama_normal": "Manuhing",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6210"
+  },
+  {
+    "id": "621011",
+    "kode": "62.10.11",
+    "kode_tanpa_titik": "621011",
+    "nama": "MANUHING RAYA (MAHUNING RAYA)",
+    "nama_normal": "Manuhing Raya (mahuning Raya)",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6210"
+  },
+  {
+    "id": "621002",
+    "kode": "62.10.02",
+    "kode_tanpa_titik": "621002",
+    "nama": "KURUN",
+    "nama_normal": "Kurun",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6210"
+  },
+  {
+    "id": "621007",
+    "kode": "62.10.07",
+    "kode_tanpa_titik": "621007",
+    "nama": "MIHING RAYA",
+    "nama_normal": "Mihing Raya",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6210"
+  },
+  {
+    "id": "621009",
+    "kode": "62.10.09",
+    "kode_tanpa_titik": "621009",
+    "nama": "MIRI MANASA",
+    "nama_normal": "Miri Manasa",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6210"
+  },
+  {
+    "id": "621005",
+    "kode": "62.10.05",
+    "kode_tanpa_titik": "621005",
+    "nama": "RUNGAN",
+    "nama_normal": "Rungan",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6210"
+  },
+  {
+    "id": "621012",
+    "kode": "62.10.12",
+    "kode_tanpa_titik": "621012",
+    "nama": "RUNGAN BARAT",
+    "nama_normal": "Rungan Barat",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6210"
+  },
+  {
+    "id": "621010",
+    "kode": "62.10.10",
+    "kode_tanpa_titik": "621010",
+    "nama": "RUNGAN HULU",
+    "nama_normal": "Rungan Hulu",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6210"
+  },
+  {
+    "id": "621001",
+    "kode": "62.10.01",
+    "kode_tanpa_titik": "621001",
+    "nama": "SEPANG (SEPANG SIMIN)",
+    "nama_normal": "Sepang (sepang Simin)",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6210"
+  },
+  {
+    "id": "621003",
+    "kode": "62.10.03",
+    "kode_tanpa_titik": "621003",
+    "nama": "TEWAH",
+    "nama_normal": "Tewah",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6210"
+  }
+]

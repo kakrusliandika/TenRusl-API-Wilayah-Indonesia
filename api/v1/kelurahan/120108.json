@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1201082006",
+    "kode": "12.01.08.2006",
+    "kode_tanpa_titik": "1201082006",
+    "nama": "ANGGOLI",
+    "nama_normal": "Anggoli",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1201",
+    "kecamatan_id": "120108",
+    "pos_code": "22655"
+  },
+  {
+    "id": "1201082011",
+    "kode": "12.01.08.2011",
+    "kode_tanpa_titik": "1201082011",
+    "nama": "HUTAGUR-GUR (HUTAGURGUR)",
+    "nama_normal": "Hutagur-gur (hutagurgur)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1201",
+    "kecamatan_id": "120108",
+    "pos_code": "22655"
+  },
+  {
+    "id": "1201082005",
+    "kode": "12.01.08.2005",
+    "kode_tanpa_titik": "1201082005",
+    "nama": "MOMBANG BORU",
+    "nama_normal": "Mombang Boru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1201",
+    "kecamatan_id": "120108",
+    "pos_code": "22655"
+  },
+  {
+    "id": "1201082007",
+    "kode": "12.01.08.2007",
+    "kode_tanpa_titik": "1201082007",
+    "nama": "MUARA SIBUNTUON",
+    "nama_normal": "Muara Sibuntuon",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1201",
+    "kecamatan_id": "120108",
+    "pos_code": "22655"
+  },
+  {
+    "id": "1201081002",
+    "kode": "12.01.08.1002",
+    "kode_tanpa_titik": "1201081002",
+    "nama": "SIBABANGUN",
+    "nama_normal": "Sibabangun",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1201",
+    "kecamatan_id": "120108",
+    "pos_code": "22655"
+  },
+  {
+    "id": "1201082008",
+    "kode": "12.01.08.2008",
+    "kode_tanpa_titik": "1201082008",
+    "nama": "SIBIO BIO",
+    "nama_normal": "Sibio Bio",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1201",
+    "kecamatan_id": "120108",
+    "pos_code": "22655"
+  },
+  {
+    "id": "1201082010",
+    "kode": "12.01.08.2010",
+    "kode_tanpa_titik": "1201082010",
+    "nama": "SIMANOSOR",
+    "nama_normal": "Simanosor",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1201",
+    "kecamatan_id": "120108",
+    "pos_code": "22655"
+  }
+]

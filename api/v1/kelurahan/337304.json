@@ -1,0 +1,54 @@
+[
+  {
+    "id": "3373041002",
+    "kode": "33.73.04.1002",
+    "kode_tanpa_titik": "3373041002",
+    "nama": "DUKUH",
+    "nama_normal": "Dukuh",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3373",
+    "kecamatan_id": "337304",
+    "pos_code": "50722"
+  },
+  {
+    "id": "3373041004",
+    "kode": "33.73.04.1004",
+    "kode_tanpa_titik": "3373041004",
+    "nama": "KALICACING",
+    "nama_normal": "Kalicacing",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3373",
+    "kecamatan_id": "337304",
+    "pos_code": "50724"
+  },
+  {
+    "id": "3373041001",
+    "kode": "33.73.04.1001",
+    "kode_tanpa_titik": "3373041001",
+    "nama": "KECANDRAN",
+    "nama_normal": "Kecandran",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3373",
+    "kecamatan_id": "337304",
+    "pos_code": "50723"
+  },
+  {
+    "id": "3373041003",
+    "kode": "33.73.04.1003",
+    "kode_tanpa_titik": "3373041003",
+    "nama": "MANGUNSARI",
+    "nama_normal": "Mangunsari",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3373",
+    "kecamatan_id": "337304",
+    "pos_code": "50721"
+  }
+]

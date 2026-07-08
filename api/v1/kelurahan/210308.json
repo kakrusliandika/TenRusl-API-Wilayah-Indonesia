@@ -1,0 +1,80 @@
+[
+  {
+    "id": "2103082006",
+    "kode": "21.03.08.2006",
+    "kode_tanpa_titik": "2103082006",
+    "nama": "BELAKANG GUNUNG",
+    "nama_normal": "Belakang Gunung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2103",
+    "kecamatan_id": "210308",
+    "pos_code": "29775"
+  },
+  {
+    "id": "2103082008",
+    "kode": "21.03.08.2008",
+    "kode_tanpa_titik": "2103082008",
+    "nama": "GUNUNG DURIAN",
+    "nama_normal": "Gunung Durian",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2103",
+    "kecamatan_id": "210308",
+    "pos_code": "29775"
+  },
+  {
+    "id": "2103082002",
+    "kode": "21.03.08.2002",
+    "kode_tanpa_titik": "2103082002",
+    "nama": "KELARIK",
+    "nama_normal": "Kelarik",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2103",
+    "kecamatan_id": "210308",
+    "pos_code": "29775"
+  },
+  {
+    "id": "2103082004",
+    "kode": "21.03.08.2004",
+    "kode_tanpa_titik": "2103082004",
+    "nama": "KELARIK AIR MALI",
+    "nama_normal": "Kelarik Air Mali",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2103",
+    "kecamatan_id": "210308",
+    "pos_code": "29775"
+  },
+  {
+    "id": "2103082001",
+    "kode": "21.03.08.2001",
+    "kode_tanpa_titik": "2103082001",
+    "nama": "KELARIK UTARA",
+    "nama_normal": "Kelarik Utara",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2103",
+    "kecamatan_id": "210308",
+    "pos_code": "29775"
+  },
+  {
+    "id": "2103082005",
+    "kode": "21.03.08.2005",
+    "kode_tanpa_titik": "2103082005",
+    "nama": "TELUK BUTON",
+    "nama_normal": "Teluk Buton",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2103",
+    "kecamatan_id": "210308",
+    "pos_code": "29775"
+  }
+]

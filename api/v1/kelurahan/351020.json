@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3510202005",
+    "kode": "35.10.20.2005",
+    "kode_tanpa_titik": "3510202005",
+    "nama": "GENDOH",
+    "nama_normal": "Gendoh",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3510",
+    "kecamatan_id": "351020",
+    "pos_code": "68468"
+  },
+  {
+    "id": "3510202002",
+    "kode": "35.10.20.2002",
+    "kode_tanpa_titik": "3510202002",
+    "nama": "JAMBEWANGI",
+    "nama_normal": "Jambewangi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3510",
+    "kecamatan_id": "351020",
+    "pos_code": "68468"
+  },
+  {
+    "id": "3510202003",
+    "kode": "35.10.20.2003",
+    "kode_tanpa_titik": "3510202003",
+    "nama": "KARANGSARI",
+    "nama_normal": "Karangsari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3510",
+    "kecamatan_id": "351020",
+    "pos_code": "68468"
+  },
+  {
+    "id": "3510202001",
+    "kode": "35.10.20.2001",
+    "kode_tanpa_titik": "3510202001",
+    "nama": "SEMPU",
+    "nama_normal": "Sempu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3510",
+    "kecamatan_id": "351020",
+    "pos_code": "68468"
+  },
+  {
+    "id": "3510202007",
+    "kode": "35.10.20.2007",
+    "kode_tanpa_titik": "3510202007",
+    "nama": "TEGALARUM",
+    "nama_normal": "Tegalarum",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3510",
+    "kecamatan_id": "351020",
+    "pos_code": "68468"
+  },
+  {
+    "id": "3510202006",
+    "kode": "35.10.20.2006",
+    "kode_tanpa_titik": "3510202006",
+    "nama": "TEMUASRI",
+    "nama_normal": "Temuasri",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3510",
+    "kecamatan_id": "351020",
+    "pos_code": "68468"
+  },
+  {
+    "id": "3510202004",
+    "kode": "35.10.20.2004",
+    "kode_tanpa_titik": "3510202004",
+    "nama": "TEMUGURUH",
+    "nama_normal": "Temuguruh",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3510",
+    "kecamatan_id": "351020",
+    "pos_code": "68468"
+  }
+]

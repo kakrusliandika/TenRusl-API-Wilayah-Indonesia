@@ -1,0 +1,80 @@
+[
+  {
+    "id": "7309092002",
+    "kode": "73.09.09.2002",
+    "kode_tanpa_titik": "7309092002",
+    "nama": "BONTO TALLASA",
+    "nama_normal": "Bonto Tallasa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7309",
+    "kecamatan_id": "730909",
+    "pos_code": "90560"
+  },
+  {
+    "id": "7309092001",
+    "kode": "73.09.09.2001",
+    "kode_tanpa_titik": "7309092001",
+    "nama": "JENETAESA",
+    "nama_normal": "Jenetaesa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7309",
+    "kecamatan_id": "730909",
+    "pos_code": "90560"
+  },
+  {
+    "id": "7309092005",
+    "kode": "73.09.09.2005",
+    "kode_tanpa_titik": "7309092005",
+    "nama": "SAMANGKI",
+    "nama_normal": "Samangki",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7309",
+    "kecamatan_id": "730909",
+    "pos_code": "90560"
+  },
+  {
+    "id": "7309092003",
+    "kode": "73.09.09.2003",
+    "kode_tanpa_titik": "7309092003",
+    "nama": "SAMBUEJA",
+    "nama_normal": "Sambueja",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7309",
+    "kecamatan_id": "730909",
+    "pos_code": "90560"
+  },
+  {
+    "id": "7309092006",
+    "kode": "73.09.09.2006",
+    "kode_tanpa_titik": "7309092006",
+    "nama": "SIMBANG",
+    "nama_normal": "Simbang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7309",
+    "kecamatan_id": "730909",
+    "pos_code": "90560"
+  },
+  {
+    "id": "7309092004",
+    "kode": "73.09.09.2004",
+    "kode_tanpa_titik": "7309092004",
+    "nama": "TANETE",
+    "nama_normal": "Tanete",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7309",
+    "kecamatan_id": "730909",
+    "pos_code": "90560"
+  }
+]

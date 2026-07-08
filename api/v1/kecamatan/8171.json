@@ -1,0 +1,52 @@
+[
+  {
+    "id": "817103",
+    "kode": "81.71.03",
+    "kode_tanpa_titik": "817103",
+    "nama": "BAGUALA",
+    "nama_normal": "Baguala",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8171"
+  },
+  {
+    "id": "817105",
+    "kode": "81.71.05",
+    "kode_tanpa_titik": "817105",
+    "nama": "LEITIMUR SELATAN",
+    "nama_normal": "Leitimur Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8171"
+  },
+  {
+    "id": "817101",
+    "kode": "81.71.01",
+    "kode_tanpa_titik": "817101",
+    "nama": "NUSANIWE (NUSANIVE)",
+    "nama_normal": "Nusaniwe (nusanive)",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8171"
+  },
+  {
+    "id": "817102",
+    "kode": "81.71.02",
+    "kode_tanpa_titik": "817102",
+    "nama": "SIRIMAU",
+    "nama_normal": "Sirimau",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8171"
+  },
+  {
+    "id": "817104",
+    "kode": "81.71.04",
+    "kode_tanpa_titik": "817104",
+    "nama": "TELUK AMBON",
+    "nama_normal": "Teluk Ambon",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8171"
+  }
+]

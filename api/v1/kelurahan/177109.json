@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1771091003",
+    "kode": "17.71.09.1003",
+    "kode_tanpa_titik": "1771091003",
+    "nama": "DUSUN BESAR",
+    "nama_normal": "Dusun Besar",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771",
+    "kecamatan_id": "177109",
+    "pos_code": "38229"
+  },
+  {
+    "id": "1771091002",
+    "kode": "17.71.09.1002",
+    "kode_tanpa_titik": "1771091002",
+    "nama": "JEMBATAN KECIL",
+    "nama_normal": "Jembatan Kecil",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771",
+    "kecamatan_id": "177109",
+    "pos_code": "38224"
+  },
+  {
+    "id": "1771091006",
+    "kode": "17.71.09.1006",
+    "kode_tanpa_titik": "1771091006",
+    "nama": "LINGKAR TIMUR",
+    "nama_normal": "Lingkar Timur",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771",
+    "kecamatan_id": "177109",
+    "pos_code": "38221"
+  },
+  {
+    "id": "1771091004",
+    "kode": "17.71.09.1004",
+    "kode_tanpa_titik": "1771091004",
+    "nama": "PADANG NANGKA",
+    "nama_normal": "Padang Nangka",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771",
+    "kecamatan_id": "177109",
+    "pos_code": "38221"
+  },
+  {
+    "id": "1771091001",
+    "kode": "17.71.09.1001",
+    "kode_tanpa_titik": "1771091001",
+    "nama": "PANORAMA",
+    "nama_normal": "Panorama",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771",
+    "kecamatan_id": "177109",
+    "pos_code": "38226"
+  },
+  {
+    "id": "1771091005",
+    "kode": "17.71.09.1005",
+    "kode_tanpa_titik": "1771091005",
+    "nama": "TIMUR INDAH",
+    "nama_normal": "Timur Indah",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771",
+    "kecamatan_id": "177109",
+    "pos_code": "38221"
+  }
+]

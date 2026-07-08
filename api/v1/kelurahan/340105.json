@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3401052002",
+    "kode": "34.01.05.2002",
+    "kode_tanpa_titik": "3401052002",
+    "nama": "BUMIREJO",
+    "nama_normal": "Bumirejo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3401",
+    "kecamatan_id": "340105",
+    "pos_code": "55663"
+  },
+  {
+    "id": "3401052005",
+    "kode": "34.01.05.2005",
+    "kode_tanpa_titik": "3401052005",
+    "nama": "GULUREJO",
+    "nama_normal": "Gulurejo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3401",
+    "kecamatan_id": "340105",
+    "pos_code": "55663"
+  },
+  {
+    "id": "3401052003",
+    "kode": "34.01.05.2003",
+    "kode_tanpa_titik": "3401052003",
+    "nama": "JATIREJO",
+    "nama_normal": "Jatirejo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3401",
+    "kecamatan_id": "340105",
+    "pos_code": "55663"
+  },
+  {
+    "id": "3401052006",
+    "kode": "34.01.05.2006",
+    "kode_tanpa_titik": "3401052006",
+    "nama": "NGENTAKREJO",
+    "nama_normal": "Ngentakrejo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3401",
+    "kecamatan_id": "340105",
+    "pos_code": "55663"
+  },
+  {
+    "id": "3401052004",
+    "kode": "34.01.05.2004",
+    "kode_tanpa_titik": "3401052004",
+    "nama": "SIDOREJO",
+    "nama_normal": "Sidorejo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3401",
+    "kecamatan_id": "340105",
+    "pos_code": "55663"
+  },
+  {
+    "id": "3401052001",
+    "kode": "34.01.05.2001",
+    "kode_tanpa_titik": "3401052001",
+    "nama": "WAHYUHARJO",
+    "nama_normal": "Wahyuharjo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3401",
+    "kecamatan_id": "340105",
+    "pos_code": "55663"
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "7326212001",
+    "kode": "73.26.21.2001",
+    "kode_tanpa_titik": "7326212001",
+    "nama": "AWAN",
+    "nama_normal": "Awan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732621",
+    "pos_code": "91854"
+  },
+  {
+    "id": "7326212002",
+    "kode": "73.26.21.2002",
+    "kode_tanpa_titik": "7326212002",
+    "nama": "BATU LOTONG",
+    "nama_normal": "Batu Lotong",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732621",
+    "pos_code": "91854"
+  },
+  {
+    "id": "7326212003",
+    "kode": "73.26.21.2003",
+    "kode_tanpa_titik": "7326212003",
+    "nama": "BUNTU KARUA",
+    "nama_normal": "Buntu Karua",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732621",
+    "pos_code": "91854"
+  },
+  {
+    "id": "7326212004",
+    "kode": "73.26.21.2004",
+    "kode_tanpa_titik": "7326212004",
+    "nama": "LONDONG BIANG",
+    "nama_normal": "Londong Biang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732621",
+    "pos_code": "91854"
+  }
+]

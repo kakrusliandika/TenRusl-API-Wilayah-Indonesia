@@ -1,0 +1,72 @@
+[
+  {
+    "id": "181101",
+    "kode": "18.11.01",
+    "kode_tanpa_titik": "181101",
+    "nama": "MESUJI",
+    "nama_normal": "Mesuji",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1811"
+  },
+  {
+    "id": "181102",
+    "kode": "18.11.02",
+    "kode_tanpa_titik": "181102",
+    "nama": "MESUJI TIMUR",
+    "nama_normal": "Mesuji Timur",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1811"
+  },
+  {
+    "id": "181106",
+    "kode": "18.11.06",
+    "kode_tanpa_titik": "181106",
+    "nama": "PANCA JAYA",
+    "nama_normal": "Panca Jaya",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1811"
+  },
+  {
+    "id": "181103",
+    "kode": "18.11.03",
+    "kode_tanpa_titik": "181103",
+    "nama": "RAWA JITU UTARA",
+    "nama_normal": "Rawa Jitu Utara",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1811"
+  },
+  {
+    "id": "181107",
+    "kode": "18.11.07",
+    "kode_tanpa_titik": "181107",
+    "nama": "TANJUNG RAYA",
+    "nama_normal": "Tanjung Raya",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1811"
+  },
+  {
+    "id": "181105",
+    "kode": "18.11.05",
+    "kode_tanpa_titik": "181105",
+    "nama": "SIMPANG PEMATANG",
+    "nama_normal": "Simpang Pematang",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1811"
+  },
+  {
+    "id": "181104",
+    "kode": "18.11.04",
+    "kode_tanpa_titik": "181104",
+    "nama": "WAY SERDANG",
+    "nama_normal": "Way Serdang",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1811"
+  }
+]

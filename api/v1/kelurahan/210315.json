@@ -1,0 +1,93 @@
+[
+  {
+    "id": "2103152002",
+    "kode": "21.03.15.2002",
+    "kode_tanpa_titik": "2103152002",
+    "nama": "CERUK",
+    "nama_normal": "Ceruk",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2103",
+    "kecamatan_id": "210315",
+    "pos_code": "29776"
+  },
+  {
+    "id": "2103152003",
+    "kode": "21.03.15.2003",
+    "kode_tanpa_titik": "2103152003",
+    "nama": "KELANGA",
+    "nama_normal": "Kelanga",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2103",
+    "kecamatan_id": "210315",
+    "pos_code": "29776"
+  },
+  {
+    "id": "2103152006",
+    "kode": "21.03.15.2006",
+    "kode_tanpa_titik": "2103152006",
+    "nama": "LIMAU MANIS",
+    "nama_normal": "Limau Manis",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2103",
+    "kecamatan_id": "210315",
+    "pos_code": "29776"
+  },
+  {
+    "id": "2103152004",
+    "kode": "21.03.15.2004",
+    "kode_tanpa_titik": "2103152004",
+    "nama": "PENGADAH",
+    "nama_normal": "Pengadah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2103",
+    "kecamatan_id": "210315",
+    "pos_code": "29776"
+  },
+  {
+    "id": "2103152005",
+    "kode": "21.03.15.2005",
+    "kode_tanpa_titik": "2103152005",
+    "nama": "SEBADAI ULU",
+    "nama_normal": "Sebadai Ulu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2103",
+    "kecamatan_id": "210315",
+    "pos_code": "29776"
+  },
+  {
+    "id": "2103152007",
+    "kode": "21.03.15.2007",
+    "kode_tanpa_titik": "2103152007",
+    "nama": "SELEMAN",
+    "nama_normal": "Seleman",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2103",
+    "kecamatan_id": "210315",
+    "pos_code": "29776"
+  },
+  {
+    "id": "2103152001",
+    "kode": "21.03.15.2001",
+    "kode_tanpa_titik": "2103152001",
+    "nama": "TANJUNG",
+    "nama_normal": "Tanjung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2103",
+    "kecamatan_id": "210315",
+    "pos_code": "29776"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1471051005",
+    "kode": "14.71.05.1005",
+    "kode_tanpa_titik": "1471051005",
+    "nama": "KAMPUNG BANDAR",
+    "nama_normal": "Kampung Bandar",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1471",
+    "kecamatan_id": "147105",
+    "pos_code": "28153"
+  },
+  {
+    "id": "1471051003",
+    "kode": "14.71.05.1003",
+    "kode_tanpa_titik": "1471051003",
+    "nama": "KAMPUNG BARU",
+    "nama_normal": "Kampung Baru",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1471",
+    "kecamatan_id": "147105",
+    "pos_code": "28154"
+  },
+  {
+    "id": "1471051004",
+    "kode": "14.71.05.1004",
+    "kode_tanpa_titik": "1471051004",
+    "nama": "KAMPUNG DALAM",
+    "nama_normal": "Kampung Dalam",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1471",
+    "kecamatan_id": "147105",
+    "pos_code": "28152"
+  },
+  {
+    "id": "1471051001",
+    "kode": "14.71.05.1001",
+    "kode_tanpa_titik": "1471051001",
+    "nama": "PADANG BULAN",
+    "nama_normal": "Padang Bulan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1471",
+    "kecamatan_id": "147105",
+    "pos_code": "28156"
+  },
+  {
+    "id": "1471051006",
+    "kode": "14.71.05.1006",
+    "kode_tanpa_titik": "1471051006",
+    "nama": "PADANG TERUBUK",
+    "nama_normal": "Padang Terubuk",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1471",
+    "kecamatan_id": "147105",
+    "pos_code": "28155"
+  },
+  {
+    "id": "1471051002",
+    "kode": "14.71.05.1002",
+    "kode_tanpa_titik": "1471051002",
+    "nama": "SAGO",
+    "nama_normal": "Sago",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1471",
+    "kecamatan_id": "147105",
+    "pos_code": "28151"
+  }
+]

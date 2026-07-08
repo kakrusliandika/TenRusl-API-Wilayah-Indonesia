@@ -1,0 +1,80 @@
+[
+  {
+    "id": "9508092006",
+    "kode": "95.08.09.2006",
+    "kode_tanpa_titik": "9508092006",
+    "nama": "GOL (GO)",
+    "nama_normal": "Gol (go)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9508",
+    "kecamatan_id": "950809",
+    "pos_code": "99908"
+  },
+  {
+    "id": "9508092003",
+    "kode": "95.08.09.2003",
+    "kode_tanpa_titik": "9508092003",
+    "nama": "GOLPAREK",
+    "nama_normal": "Golparek",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9508",
+    "kecamatan_id": "950809",
+    "pos_code": "99908"
+  },
+  {
+    "id": "9508092005",
+    "kode": "95.08.09.2005",
+    "kode_tanpa_titik": "9508092005",
+    "nama": "KOMOROAM",
+    "nama_normal": "Komoroam",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9508",
+    "kecamatan_id": "950809",
+    "pos_code": "99908"
+  },
+  {
+    "id": "9508092001",
+    "kode": "95.08.09.2001",
+    "kode_tanpa_titik": "9508092001",
+    "nama": "KROPTAK (KOROPTAK)",
+    "nama_normal": "Kroptak (koroptak)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9508",
+    "kecamatan_id": "950809",
+    "pos_code": "99908"
+  },
+  {
+    "id": "9508092002",
+    "kode": "95.08.09.2002",
+    "kode_tanpa_titik": "9508092002",
+    "nama": "MINIEM",
+    "nama_normal": "Miniem",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9508",
+    "kecamatan_id": "950809",
+    "pos_code": "99908"
+  },
+  {
+    "id": "9508092004",
+    "kode": "95.08.09.2004",
+    "kode_tanpa_titik": "9508092004",
+    "nama": "PESAT",
+    "nama_normal": "Pesat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9508",
+    "kecamatan_id": "950809",
+    "pos_code": "99908"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "650404",
+    "kode": "65.04.04",
+    "kode_tanpa_titik": "650404",
+    "nama": "BETAYAU",
+    "nama_normal": "Betayau",
+    "level": "kecamatan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6504"
+  },
+  {
+    "id": "650405",
+    "kode": "65.04.05",
+    "kode_tanpa_titik": "650405",
+    "nama": "MURUK RIAN",
+    "nama_normal": "Muruk Rian",
+    "level": "kecamatan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6504"
+  },
+  {
+    "id": "650403",
+    "kode": "65.04.03",
+    "kode_tanpa_titik": "650403",
+    "nama": "TANA LIA",
+    "nama_normal": "Tana Lia",
+    "level": "kecamatan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6504"
+  },
+  {
+    "id": "650401",
+    "kode": "65.04.01",
+    "kode_tanpa_titik": "650401",
+    "nama": "SESAYAP",
+    "nama_normal": "Sesayap",
+    "level": "kecamatan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6504"
+  },
+  {
+    "id": "650402",
+    "kode": "65.04.02",
+    "kode_tanpa_titik": "650402",
+    "nama": "SESAYAP HILIR",
+    "nama_normal": "Sesayap Hilir",
+    "level": "kecamatan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6504"
+  }
+]

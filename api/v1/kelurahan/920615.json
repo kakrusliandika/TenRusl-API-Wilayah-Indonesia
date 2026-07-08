@@ -1,0 +1,67 @@
+[
+  {
+    "id": "9206152001",
+    "kode": "92.06.15.2001",
+    "kode_tanpa_titik": "9206152001",
+    "nama": "SARA",
+    "nama_normal": "Sara",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9206",
+    "kecamatan_id": "920615",
+    "pos_code": "98134"
+  },
+  {
+    "id": "9206152005",
+    "kode": "92.06.15.2005",
+    "kode_tanpa_titik": "9206152005",
+    "nama": "SUGA",
+    "nama_normal": "Suga",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9206",
+    "kecamatan_id": "920615",
+    "pos_code": "98134"
+  },
+  {
+    "id": "9206152004",
+    "kode": "92.06.15.2004",
+    "kode_tanpa_titik": "9206152004",
+    "nama": "TUGARAMA (TUGERAMA)",
+    "nama_normal": "Tugarama (tugerama)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9206",
+    "kecamatan_id": "920615",
+    "pos_code": "98134"
+  },
+  {
+    "id": "9206152002",
+    "kode": "92.06.15.2002",
+    "kode_tanpa_titik": "9206152002",
+    "nama": "WARGA NUSA I (WARGANUSA I / WARBANUSA I)",
+    "nama_normal": "Warga Nusa I (warganusa I / Warbanusa I)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9206",
+    "kecamatan_id": "920615",
+    "pos_code": "98134"
+  },
+  {
+    "id": "9206152003",
+    "kode": "92.06.15.2003",
+    "kode_tanpa_titik": "9206152003",
+    "nama": "WARGA NUSA II",
+    "nama_normal": "Warga Nusa Ii",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9206",
+    "kecamatan_id": "920615",
+    "pos_code": "98134"
+  }
+]

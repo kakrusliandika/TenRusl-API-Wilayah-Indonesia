@@ -1,0 +1,54 @@
+[
+  {
+    "id": "2101132004",
+    "kode": "21.01.13.2004",
+    "kode_tanpa_titik": "2101132004",
+    "nama": "DENDUN",
+    "nama_normal": "Dendun",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2101",
+    "kecamatan_id": "210113",
+    "pos_code": "29156"
+  },
+  {
+    "id": "2101132001",
+    "kode": "21.01.13.2001",
+    "kode_tanpa_titik": "2101132001",
+    "nama": "MANTANG BARU",
+    "nama_normal": "Mantang Baru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2101",
+    "kecamatan_id": "210113",
+    "pos_code": "29156"
+  },
+  {
+    "id": "2101132002",
+    "kode": "21.01.13.2002",
+    "kode_tanpa_titik": "2101132002",
+    "nama": "MANTANG BESAR",
+    "nama_normal": "Mantang Besar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2101",
+    "kecamatan_id": "210113",
+    "pos_code": "29156"
+  },
+  {
+    "id": "2101132003",
+    "kode": "21.01.13.2003",
+    "kode_tanpa_titik": "2101132003",
+    "nama": "MANTANG LAMA",
+    "nama_normal": "Mantang Lama",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2101",
+    "kecamatan_id": "210113",
+    "pos_code": "29156"
+  }
+]

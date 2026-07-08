@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3572031004",
+    "kode": "35.72.03.1004",
+    "kode_tanpa_titik": "3572031004",
+    "nama": "SANANWETAN (SANAN WETAN)",
+    "nama_normal": "Sananwetan (sanan Wetan)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3572",
+    "kecamatan_id": "357203",
+    "pos_code": "66137"
+  },
+  {
+    "id": "3572031007",
+    "kode": "35.72.03.1007",
+    "kode_tanpa_titik": "3572031007",
+    "nama": "BENDOGERIT",
+    "nama_normal": "Bendogerit",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3572",
+    "kecamatan_id": "357203",
+    "pos_code": "66133"
+  },
+  {
+    "id": "3572031001",
+    "kode": "35.72.03.1001",
+    "kode_tanpa_titik": "3572031001",
+    "nama": "GEDOG",
+    "nama_normal": "Gedog",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3572",
+    "kecamatan_id": "357203",
+    "pos_code": "66137"
+  },
+  {
+    "id": "3572031006",
+    "kode": "35.72.03.1006",
+    "kode_tanpa_titik": "3572031006",
+    "nama": "KARANG TENGAH",
+    "nama_normal": "Karang Tengah",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3572",
+    "kecamatan_id": "357203",
+    "pos_code": "66137"
+  },
+  {
+    "id": "3572031003",
+    "kode": "35.72.03.1003",
+    "kode_tanpa_titik": "3572031003",
+    "nama": "KLAMPOK",
+    "nama_normal": "Klampok",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3572",
+    "kecamatan_id": "357203",
+    "pos_code": "66136"
+  },
+  {
+    "id": "3572031002",
+    "kode": "35.72.03.1002",
+    "kode_tanpa_titik": "3572031002",
+    "nama": "PLOSOKEREP",
+    "nama_normal": "Plosokerep",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3572",
+    "kecamatan_id": "357203",
+    "pos_code": "66134"
+  },
+  {
+    "id": "3572031005",
+    "kode": "35.72.03.1005",
+    "kode_tanpa_titik": "3572031005",
+    "nama": "REMBANG",
+    "nama_normal": "Rembang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3572",
+    "kecamatan_id": "357203",
+    "pos_code": "66135"
+  }
+]

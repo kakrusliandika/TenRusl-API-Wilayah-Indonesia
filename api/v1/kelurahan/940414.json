@@ -1,0 +1,80 @@
+[
+  {
+    "id": "9404142001",
+    "kode": "94.04.14.2001",
+    "kode_tanpa_titik": "9404142001",
+    "nama": "HOYA",
+    "nama_normal": "Hoya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9404",
+    "kecamatan_id": "940414",
+    "pos_code": "99960"
+  },
+  {
+    "id": "9404142006",
+    "kode": "94.04.14.2006",
+    "kode_tanpa_titik": "9404142006",
+    "nama": "JAWA",
+    "nama_normal": "Jawa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9404",
+    "kecamatan_id": "940414",
+    "pos_code": "99960"
+  },
+  {
+    "id": "9404142003",
+    "kode": "94.04.14.2003",
+    "kode_tanpa_titik": "9404142003",
+    "nama": "JINONIN",
+    "nama_normal": "Jinonin",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9404",
+    "kecamatan_id": "940414",
+    "pos_code": "99960"
+  },
+  {
+    "id": "9404142004",
+    "kode": "94.04.14.2004",
+    "kode_tanpa_titik": "9404142004",
+    "nama": "KULAMA OGOM",
+    "nama_normal": "Kulama Ogom",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9404",
+    "kecamatan_id": "940414",
+    "pos_code": "99960"
+  },
+  {
+    "id": "9404142002",
+    "kode": "94.04.14.2002",
+    "kode_tanpa_titik": "9404142002",
+    "nama": "MAMONTOGA",
+    "nama_normal": "Mamontoga",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9404",
+    "kecamatan_id": "940414",
+    "pos_code": "99960"
+  },
+  {
+    "id": "9404142005",
+    "kode": "94.04.14.2005",
+    "kode_tanpa_titik": "9404142005",
+    "nama": "PUTI (PUTI SEMULA)",
+    "nama_normal": "Puti (puti Semula)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9404",
+    "kecamatan_id": "940414",
+    "pos_code": "99960"
+  }
+]

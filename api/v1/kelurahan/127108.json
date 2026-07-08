@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1271081006",
+    "kode": "12.71.08.1006",
+    "kode_tanpa_titik": "1271081006",
+    "nama": "BAGAN DELI",
+    "nama_normal": "Bagan Deli",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1271",
+    "kecamatan_id": "127108",
+    "pos_code": "20414"
+  },
+  {
+    "id": "1271081003",
+    "kode": "12.71.08.1003",
+    "kode_tanpa_titik": "1271081003",
+    "nama": "BELAWAN BAHAGIA",
+    "nama_normal": "Belawan Bahagia",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1271",
+    "kecamatan_id": "127108",
+    "pos_code": "20415"
+  },
+  {
+    "id": "1271081004",
+    "kode": "12.71.08.1004",
+    "kode_tanpa_titik": "1271081004",
+    "nama": "BELAWAN BAHARI",
+    "nama_normal": "Belawan Bahari",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1271",
+    "kecamatan_id": "127108",
+    "pos_code": "20414"
+  },
+  {
+    "id": "1271081001",
+    "kode": "12.71.08.1001",
+    "kode_tanpa_titik": "1271081001",
+    "nama": "BELAWAN I",
+    "nama_normal": "Belawan I",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1271",
+    "kecamatan_id": "127108",
+    "pos_code": "20411"
+  },
+  {
+    "id": "1271081002",
+    "kode": "12.71.08.1002",
+    "kode_tanpa_titik": "1271081002",
+    "nama": "BELAWAN II",
+    "nama_normal": "Belawan Ii",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1271",
+    "kecamatan_id": "127108",
+    "pos_code": "20412"
+  },
+  {
+    "id": "1271081005",
+    "kode": "12.71.08.1005",
+    "kode_tanpa_titik": "1271081005",
+    "nama": "BELAWAN SICANANG",
+    "nama_normal": "Belawan Sicanang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1271",
+    "kecamatan_id": "127108",
+    "pos_code": "20412"
+  }
+]

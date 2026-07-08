@@ -1,0 +1,93 @@
+[
+  {
+    "id": "9610132006",
+    "kode": "96.10.13.2006",
+    "kode_tanpa_titik": "9610132006",
+    "nama": "AIKINGGING (AKINGGING)",
+    "nama_normal": "Aikingging (akingging)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9610",
+    "kecamatan_id": "961013",
+    "pos_code": "98274"
+  },
+  {
+    "id": "9610132002",
+    "kode": "96.10.13.2002",
+    "kode_tanpa_titik": "9610132002",
+    "nama": "AIMAU",
+    "nama_normal": "Aimau",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9610",
+    "kecamatan_id": "961013",
+    "pos_code": "98274"
+  },
+  {
+    "id": "9610132001",
+    "kode": "96.10.13.2001",
+    "kode_tanpa_titik": "9610132001",
+    "nama": "AINESRA",
+    "nama_normal": "Ainesra",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9610",
+    "kecamatan_id": "961013",
+    "pos_code": "98274"
+  },
+  {
+    "id": "9610132004",
+    "kode": "96.10.13.2004",
+    "kode_tanpa_titik": "9610132004",
+    "nama": "AISASIOR (SASIOR NAFE)",
+    "nama_normal": "Aisasior (sasior Nafe)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9610",
+    "kecamatan_id": "961013",
+    "pos_code": "98274"
+  },
+  {
+    "id": "9610132005",
+    "kode": "96.10.13.2005",
+    "kode_tanpa_titik": "9610132005",
+    "nama": "FRANEWAY (FRAMNEWAY)",
+    "nama_normal": "Franeway (framneway)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9610",
+    "kecamatan_id": "961013",
+    "pos_code": "98274"
+  },
+  {
+    "id": "9610132003",
+    "kode": "96.10.13.2003",
+    "kode_tanpa_titik": "9610132003",
+    "nama": "MESYAM",
+    "nama_normal": "Mesyam",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9610",
+    "kecamatan_id": "961013",
+    "pos_code": "98274"
+  },
+  {
+    "id": "9610132007",
+    "kode": "96.10.13.2007",
+    "kode_tanpa_titik": "9610132007",
+    "nama": "TIEFROMEN",
+    "nama_normal": "Tiefromen",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9610",
+    "kecamatan_id": "961013",
+    "pos_code": "98274"
+  }
+]

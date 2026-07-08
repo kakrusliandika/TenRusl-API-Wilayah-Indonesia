@@ -1,0 +1,112 @@
+[
+  {
+    "id": "630706",
+    "kode": "63.07.06",
+    "kode_tanpa_titik": "630706",
+    "nama": "BARABAI",
+    "nama_normal": "Barabai",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6307"
+  },
+  {
+    "id": "630707",
+    "kode": "63.07.07",
+    "kode_tanpa_titik": "630707",
+    "nama": "BATANG ALAI SELATAN",
+    "nama_normal": "Batang Alai Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6307"
+  },
+  {
+    "id": "630710",
+    "kode": "63.07.10",
+    "kode_tanpa_titik": "630710",
+    "nama": "BATANG ALAI TIMUR",
+    "nama_normal": "Batang Alai Timur",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6307"
+  },
+  {
+    "id": "630708",
+    "kode": "63.07.08",
+    "kode_tanpa_titik": "630708",
+    "nama": "BATANG ALAI UTARA",
+    "nama_normal": "Batang Alai Utara",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6307"
+  },
+  {
+    "id": "630702",
+    "kode": "63.07.02",
+    "kode_tanpa_titik": "630702",
+    "nama": "BATU BENAWA",
+    "nama_normal": "Batu Benawa",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6307"
+  },
+  {
+    "id": "630709",
+    "kode": "63.07.09",
+    "kode_tanpa_titik": "630709",
+    "nama": "HANTAKAN",
+    "nama_normal": "Hantakan",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6307"
+  },
+  {
+    "id": "630701",
+    "kode": "63.07.01",
+    "kode_tanpa_titik": "630701",
+    "nama": "HARUYAN",
+    "nama_normal": "Haruyan",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6307"
+  },
+  {
+    "id": "630704",
+    "kode": "63.07.04",
+    "kode_tanpa_titik": "630704",
+    "nama": "LABUAN AMAS UTARA",
+    "nama_normal": "Labuan Amas Utara",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6307"
+  },
+  {
+    "id": "630703",
+    "kode": "63.07.03",
+    "kode_tanpa_titik": "630703",
+    "nama": "LABUAN AMAS SELATAN",
+    "nama_normal": "Labuan Amas Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6307"
+  },
+  {
+    "id": "630711",
+    "kode": "63.07.11",
+    "kode_tanpa_titik": "630711",
+    "nama": "LIMPASU",
+    "nama_normal": "Limpasu",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6307"
+  },
+  {
+    "id": "630705",
+    "kode": "63.07.05",
+    "kode_tanpa_titik": "630705",
+    "nama": "PANDAWAN",
+    "nama_normal": "Pandawan",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6307"
+  }
+]

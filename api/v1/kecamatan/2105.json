@@ -1,0 +1,102 @@
+[
+  {
+    "id": "210506",
+    "kode": "21.05.06",
+    "kode_tanpa_titik": "210506",
+    "nama": "JEMAJA",
+    "nama_normal": "Jemaja",
+    "level": "kecamatan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2105"
+  },
+  {
+    "id": "210509",
+    "kode": "21.05.09",
+    "kode_tanpa_titik": "210509",
+    "nama": "JEMAJA BARAT",
+    "nama_normal": "Jemaja Barat",
+    "level": "kecamatan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2105"
+  },
+  {
+    "id": "210505",
+    "kode": "21.05.05",
+    "kode_tanpa_titik": "210505",
+    "nama": "JEMAJA TIMUR",
+    "nama_normal": "Jemaja Timur",
+    "level": "kecamatan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2105"
+  },
+  {
+    "id": "210510",
+    "kode": "21.05.10",
+    "kode_tanpa_titik": "210510",
+    "nama": "KUTE SIANTAN",
+    "nama_normal": "Kute Siantan",
+    "level": "kecamatan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2105"
+  },
+  {
+    "id": "210502",
+    "kode": "21.05.02",
+    "kode_tanpa_titik": "210502",
+    "nama": "PALMATAK",
+    "nama_normal": "Palmatak",
+    "level": "kecamatan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2105"
+  },
+  {
+    "id": "210501",
+    "kode": "21.05.01",
+    "kode_tanpa_titik": "210501",
+    "nama": "SIANTAN",
+    "nama_normal": "Siantan",
+    "level": "kecamatan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2105"
+  },
+  {
+    "id": "210504",
+    "kode": "21.05.04",
+    "kode_tanpa_titik": "210504",
+    "nama": "SIANTAN SELATAN",
+    "nama_normal": "Siantan Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2105"
+  },
+  {
+    "id": "210507",
+    "kode": "21.05.07",
+    "kode_tanpa_titik": "210507",
+    "nama": "SIANTAN TENGAH",
+    "nama_normal": "Siantan Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2105"
+  },
+  {
+    "id": "210503",
+    "kode": "21.05.03",
+    "kode_tanpa_titik": "210503",
+    "nama": "SIANTAN TIMUR",
+    "nama_normal": "Siantan Timur",
+    "level": "kecamatan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2105"
+  },
+  {
+    "id": "210508",
+    "kode": "21.05.08",
+    "kode_tanpa_titik": "210508",
+    "nama": "SIANTAN UTARA",
+    "nama_normal": "Siantan Utara",
+    "level": "kecamatan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2105"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "9503342003",
+    "kode": "95.03.34.2003",
+    "kode_tanpa_titik": "9503342003",
+    "nama": "WENI",
+    "nama_normal": "Weni",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950334",
+    "pos_code": "99733"
+  },
+  {
+    "id": "9503342006",
+    "kode": "95.03.34.2006",
+    "kode_tanpa_titik": "9503342006",
+    "nama": "BINELERUK",
+    "nama_normal": "Bineleruk",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950334",
+    "pos_code": "99733"
+  },
+  {
+    "id": "9503342002",
+    "kode": "95.03.34.2002",
+    "kode_tanpa_titik": "9503342002",
+    "nama": "DANGGEMA",
+    "nama_normal": "Danggema",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950334",
+    "pos_code": "99733"
+  },
+  {
+    "id": "9503342001",
+    "kode": "95.03.34.2001",
+    "kode_tanpa_titik": "9503342001",
+    "nama": "HOLUWON (HOLUON)",
+    "nama_normal": "Holuwon (holuon)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950334",
+    "pos_code": "99733"
+  },
+  {
+    "id": "9503342005",
+    "kode": "95.03.34.2005",
+    "kode_tanpa_titik": "9503342005",
+    "nama": "SIA",
+    "nama_normal": "Sia",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950334",
+    "pos_code": "99733"
+  },
+  {
+    "id": "9503342007",
+    "kode": "95.03.34.2007",
+    "kode_tanpa_titik": "9503342007",
+    "nama": "SOHONGGIK",
+    "nama_normal": "Sohonggik",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950334",
+    "pos_code": "99733"
+  },
+  {
+    "id": "9503342004",
+    "kode": "95.03.34.2004",
+    "kode_tanpa_titik": "9503342004",
+    "nama": "SOSI",
+    "nama_normal": "Sosi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950334",
+    "pos_code": "99733"
+  }
+]

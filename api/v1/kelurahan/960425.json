@@ -1,0 +1,67 @@
+[
+  {
+    "id": "9604252005",
+    "kode": "96.04.25.2005",
+    "kode_tanpa_titik": "9604252005",
+    "nama": "ALMA",
+    "nama_normal": "Alma",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9604",
+    "kecamatan_id": "960425",
+    "pos_code": "98233"
+  },
+  {
+    "id": "9604252002",
+    "kode": "96.04.25.2002",
+    "kode_tanpa_titik": "9604252002",
+    "nama": "KLAMIT",
+    "nama_normal": "Klamit",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9604",
+    "kecamatan_id": "960425",
+    "pos_code": "98233"
+  },
+  {
+    "id": "9604252004",
+    "kode": "96.04.25.2004",
+    "kode_tanpa_titik": "9604252004",
+    "nama": "KOFALIT",
+    "nama_normal": "Kofalit",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9604",
+    "kecamatan_id": "960425",
+    "pos_code": "98233"
+  },
+  {
+    "id": "9604252003",
+    "kode": "96.04.25.2003",
+    "kode_tanpa_titik": "9604252003",
+    "nama": "MLABOLO",
+    "nama_normal": "Mlabolo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9604",
+    "kecamatan_id": "960425",
+    "pos_code": "98233"
+  },
+  {
+    "id": "9604252001",
+    "kode": "96.04.25.2001",
+    "kode_tanpa_titik": "9604252001",
+    "nama": "WENSLOLO",
+    "nama_normal": "Wenslolo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9604",
+    "kecamatan_id": "960425",
+    "pos_code": "98233"
+  }
+]

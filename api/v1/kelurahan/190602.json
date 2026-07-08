@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1906022010",
+    "kode": "19.06.02.2010",
+    "kode_tanpa_titik": "1906022010",
+    "nama": "BATU PENYU",
+    "nama_normal": "Batu Penyu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1906",
+    "kecamatan_id": "190602",
+    "pos_code": "33562"
+  },
+  {
+    "id": "1906022001",
+    "kode": "19.06.02.2001",
+    "kode_tanpa_titik": "1906022001",
+    "nama": "GANTUNG",
+    "nama_normal": "Gantung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1906",
+    "kecamatan_id": "190602",
+    "pos_code": "33562"
+  },
+  {
+    "id": "1906022003",
+    "kode": "19.06.02.2003",
+    "kode_tanpa_titik": "1906022003",
+    "nama": "JANGKAR ASAM",
+    "nama_normal": "Jangkar Asam",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1906",
+    "kecamatan_id": "190602",
+    "pos_code": "33562"
+  },
+  {
+    "id": "1906022009",
+    "kode": "19.06.02.2009",
+    "kode_tanpa_titik": "1906022009",
+    "nama": "LENGGANG",
+    "nama_normal": "Lenggang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1906",
+    "kecamatan_id": "190602",
+    "pos_code": "33562"
+  },
+  {
+    "id": "1906022004",
+    "kode": "19.06.02.2004",
+    "kode_tanpa_titik": "1906022004",
+    "nama": "LILANGAN",
+    "nama_normal": "Lilangan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1906",
+    "kecamatan_id": "190602",
+    "pos_code": "33562"
+  },
+  {
+    "id": "1906022011",
+    "kode": "19.06.02.2011",
+    "kode_tanpa_titik": "1906022011",
+    "nama": "LIMBONGAN",
+    "nama_normal": "Limbongan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1906",
+    "kecamatan_id": "190602",
+    "pos_code": "33562"
+  },
+  {
+    "id": "1906022002",
+    "kode": "19.06.02.2002",
+    "kode_tanpa_titik": "1906022002",
+    "nama": "SELINGSING",
+    "nama_normal": "Selingsing",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1906",
+    "kecamatan_id": "190602",
+    "pos_code": "33562"
+  }
+]

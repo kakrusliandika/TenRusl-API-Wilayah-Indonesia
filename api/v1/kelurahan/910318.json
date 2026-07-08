@@ -1,0 +1,54 @@
+[
+  {
+    "id": "9103182004",
+    "kode": "91.03.18.2004",
+    "kode_tanpa_titik": "9103182004",
+    "nama": "BANGAI",
+    "nama_normal": "Bangai",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9103",
+    "kecamatan_id": "910318",
+    "pos_code": "99357"
+  },
+  {
+    "id": "9103182002",
+    "kode": "91.03.18.2002",
+    "kode_tanpa_titik": "9103182002",
+    "nama": "IWON",
+    "nama_normal": "Iwon",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9103",
+    "kecamatan_id": "910318",
+    "pos_code": "99357"
+  },
+  {
+    "id": "9103182003",
+    "kode": "91.03.18.2003",
+    "kode_tanpa_titik": "9103182003",
+    "nama": "KLAISU",
+    "nama_normal": "Klaisu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9103",
+    "kecamatan_id": "910318",
+    "pos_code": "99357"
+  },
+  {
+    "id": "9103182001",
+    "kode": "91.03.18.2001",
+    "kode_tanpa_titik": "9103182001",
+    "nama": "OMON",
+    "nama_normal": "Omon",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9103",
+    "kecamatan_id": "910318",
+    "pos_code": "99357"
+  }
+]

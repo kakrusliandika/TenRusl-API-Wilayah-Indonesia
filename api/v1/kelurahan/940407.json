@@ -1,0 +1,67 @@
+[
+  {
+    "id": "9404072002",
+    "kode": "94.04.07.2002",
+    "kode_tanpa_titik": "9404072002",
+    "nama": "AMAMAPARE",
+    "nama_normal": "Amamapare",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9404",
+    "kecamatan_id": "940407",
+    "pos_code": "99971"
+  },
+  {
+    "id": "9404072001",
+    "kode": "94.04.07.2001",
+    "kode_tanpa_titik": "9404072001",
+    "nama": "AYUKA",
+    "nama_normal": "Ayuka",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9404",
+    "kecamatan_id": "940407",
+    "pos_code": "99971"
+  },
+  {
+    "id": "9404072005",
+    "kode": "94.04.07.2005",
+    "kode_tanpa_titik": "9404072005",
+    "nama": "FANAMO",
+    "nama_normal": "Fanamo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9404",
+    "kecamatan_id": "940407",
+    "pos_code": "99971"
+  },
+  {
+    "id": "9404072003",
+    "kode": "94.04.07.2003",
+    "kode_tanpa_titik": "9404072003",
+    "nama": "OHOTYA",
+    "nama_normal": "Ohotya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9404",
+    "kecamatan_id": "940407",
+    "pos_code": "99971"
+  },
+  {
+    "id": "9404072004",
+    "kode": "94.04.07.2004",
+    "kode_tanpa_titik": "9404072004",
+    "nama": "OMAWITA",
+    "nama_normal": "Omawita",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9404",
+    "kecamatan_id": "940407",
+    "pos_code": "99971"
+  }
+]

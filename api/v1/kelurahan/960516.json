@@ -1,0 +1,67 @@
+[
+  {
+    "id": "9605162003",
+    "kode": "96.05.16.2003",
+    "kode_tanpa_titik": "9605162003",
+    "nama": "BIGA",
+    "nama_normal": "Biga",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605",
+    "kecamatan_id": "960516",
+    "pos_code": "98484"
+  },
+  {
+    "id": "9605162002",
+    "kode": "96.05.16.2002",
+    "kode_tanpa_titik": "9605162002",
+    "nama": "GAMTA",
+    "nama_normal": "Gamta",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605",
+    "kecamatan_id": "960516",
+    "pos_code": "98484"
+  },
+  {
+    "id": "9605162004",
+    "kode": "96.05.16.2004",
+    "kode_tanpa_titik": "9605162004",
+    "nama": "KAPATCOL",
+    "nama_normal": "Kapatcol",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605",
+    "kecamatan_id": "960516",
+    "pos_code": "98484"
+  },
+  {
+    "id": "9605162001",
+    "kode": "96.05.16.2001",
+    "kode_tanpa_titik": "9605162001",
+    "nama": "LILINTA",
+    "nama_normal": "Lilinta",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605",
+    "kecamatan_id": "960516",
+    "pos_code": "98484"
+  },
+  {
+    "id": "9605162005",
+    "kode": "96.05.16.2005",
+    "kode_tanpa_titik": "9605162005",
+    "nama": "MAGEY",
+    "nama_normal": "Magey",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605",
+    "kecamatan_id": "960516",
+    "pos_code": "98484"
+  }
+]

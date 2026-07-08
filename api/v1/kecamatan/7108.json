@@ -1,0 +1,62 @@
+[
+  {
+    "id": "710804",
+    "kode": "71.08.04",
+    "kode_tanpa_titik": "710804",
+    "nama": "BOLANGITANG BARAT (BOLANG ITANG BARAT)",
+    "nama_normal": "Bolangitang Barat (bolang Itang Barat)",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7108"
+  },
+  {
+    "id": "710802",
+    "kode": "71.08.02",
+    "kode_tanpa_titik": "710802",
+    "nama": "BINTAUNA",
+    "nama_normal": "Bintauna",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7108"
+  },
+  {
+    "id": "710803",
+    "kode": "71.08.03",
+    "kode_tanpa_titik": "710803",
+    "nama": "BOLANGITANG TIMUR (BOLANG ITANG TIMUR)",
+    "nama_normal": "Bolangitang Timur (bolang Itang Timur)",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7108"
+  },
+  {
+    "id": "710805",
+    "kode": "71.08.05",
+    "kode_tanpa_titik": "710805",
+    "nama": "KAIDIPANG",
+    "nama_normal": "Kaidipang",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7108"
+  },
+  {
+    "id": "710806",
+    "kode": "71.08.06",
+    "kode_tanpa_titik": "710806",
+    "nama": "PINOGALUMAN",
+    "nama_normal": "Pinogaluman",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7108"
+  },
+  {
+    "id": "710801",
+    "kode": "71.08.01",
+    "kode_tanpa_titik": "710801",
+    "nama": "SANGKUB",
+    "nama_normal": "Sangkub",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7108"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1305122003",
+    "kode": "13.05.12.2003",
+    "kode_tanpa_titik": "1305122003",
+    "nama": "BATU KALANG",
+    "nama_normal": "Batu Kalang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1305",
+    "kecamatan_id": "130512",
+    "pos_code": "25573"
+  },
+  {
+    "id": "1305122006",
+    "kode": "13.05.12.2006",
+    "kode_tanpa_titik": "1305122006",
+    "nama": "BATU KALANG UTARA (KOTO DALAM UTARA)",
+    "nama_normal": "Batu Kalang Utara (koto Dalam Utara)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1305",
+    "kecamatan_id": "130512",
+    "pos_code": "25573"
+  },
+  {
+    "id": "1305122001",
+    "kode": "13.05.12.2001",
+    "kode_tanpa_titik": "1305122001",
+    "nama": "KOTO BARU",
+    "nama_normal": "Koto Baru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1305",
+    "kecamatan_id": "130512",
+    "pos_code": "25573"
+  },
+  {
+    "id": "1305122002",
+    "kode": "13.05.12.2002",
+    "kode_tanpa_titik": "1305122002",
+    "nama": "KOTO DALAM",
+    "nama_normal": "Koto Dalam",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1305",
+    "kecamatan_id": "130512",
+    "pos_code": "25573"
+  },
+  {
+    "id": "1305122004",
+    "kode": "13.05.12.2004",
+    "kode_tanpa_titik": "1305122004",
+    "nama": "KOTO DALAM BARAT",
+    "nama_normal": "Koto Dalam Barat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1305",
+    "kecamatan_id": "130512",
+    "pos_code": "25573"
+  },
+  {
+    "id": "1305122005",
+    "kode": "13.05.12.2005",
+    "kode_tanpa_titik": "1305122005",
+    "nama": "KOTO DALAM SELATAN",
+    "nama_normal": "Koto Dalam Selatan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1305",
+    "kecamatan_id": "130512",
+    "pos_code": "25573"
+  }
+]

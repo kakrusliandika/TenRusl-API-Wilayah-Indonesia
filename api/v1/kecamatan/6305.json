@@ -1,0 +1,122 @@
+[
+  {
+    "id": "630505",
+    "kode": "63.05.05",
+    "kode_tanpa_titik": "630505",
+    "nama": "CANDI LARAS SELATAN",
+    "nama_normal": "Candi Laras Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6305"
+  },
+  {
+    "id": "630501",
+    "kode": "63.05.01",
+    "kode_tanpa_titik": "630501",
+    "nama": "BINUANG",
+    "nama_normal": "Binuang",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6305"
+  },
+  {
+    "id": "630506",
+    "kode": "63.05.06",
+    "kode_tanpa_titik": "630506",
+    "nama": "CANDI LARAS UTARA",
+    "nama_normal": "Candi Laras Utara",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6305"
+  },
+  {
+    "id": "630509",
+    "kode": "63.05.09",
+    "kode_tanpa_titik": "630509",
+    "nama": "BUNGUR",
+    "nama_normal": "Bungur",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6305"
+  },
+  {
+    "id": "630507",
+    "kode": "63.05.07",
+    "kode_tanpa_titik": "630507",
+    "nama": "BAKARANGAN",
+    "nama_normal": "Bakarangan",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6305"
+  },
+  {
+    "id": "630512",
+    "kode": "63.05.12",
+    "kode_tanpa_titik": "630512",
+    "nama": "HATUNGUN",
+    "nama_normal": "Hatungun",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6305"
+  },
+  {
+    "id": "630510",
+    "kode": "63.05.10",
+    "kode_tanpa_titik": "630510",
+    "nama": "LOKPAIKAT",
+    "nama_normal": "Lokpaikat",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6305"
+  },
+  {
+    "id": "630508",
+    "kode": "63.05.08",
+    "kode_tanpa_titik": "630508",
+    "nama": "PIANI",
+    "nama_normal": "Piani",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6305"
+  },
+  {
+    "id": "630511",
+    "kode": "63.05.11",
+    "kode_tanpa_titik": "630511",
+    "nama": "SALAM BABARIS",
+    "nama_normal": "Salam Babaris",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6305"
+  },
+  {
+    "id": "630502",
+    "kode": "63.05.02",
+    "kode_tanpa_titik": "630502",
+    "nama": "TAPIN SELATAN",
+    "nama_normal": "Tapin Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6305"
+  },
+  {
+    "id": "630503",
+    "kode": "63.05.03",
+    "kode_tanpa_titik": "630503",
+    "nama": "TAPIN TENGAH",
+    "nama_normal": "Tapin Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6305"
+  },
+  {
+    "id": "630504",
+    "kode": "63.05.04",
+    "kode_tanpa_titik": "630504",
+    "nama": "TAPIN UTARA",
+    "nama_normal": "Tapin Utara",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6305"
+  }
+]

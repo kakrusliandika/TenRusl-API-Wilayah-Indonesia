@@ -1,0 +1,41 @@
+[
+  {
+    "id": "3402042002",
+    "kode": "34.02.04.2002",
+    "kode_tanpa_titik": "3402042002",
+    "nama": "PANJANGREJO",
+    "nama_normal": "Panjangrejo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3402",
+    "kecamatan_id": "340204",
+    "pos_code": "55771"
+  },
+  {
+    "id": "3402042001",
+    "kode": "34.02.04.2001",
+    "kode_tanpa_titik": "3402042001",
+    "nama": "SELOHARJO",
+    "nama_normal": "Seloharjo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3402",
+    "kecamatan_id": "340204",
+    "pos_code": "55771"
+  },
+  {
+    "id": "3402042003",
+    "kode": "34.02.04.2003",
+    "kode_tanpa_titik": "3402042003",
+    "nama": "SRIHARDONO",
+    "nama_normal": "Srihardono",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3402",
+    "kecamatan_id": "340204",
+    "pos_code": "55771"
+  }
+]

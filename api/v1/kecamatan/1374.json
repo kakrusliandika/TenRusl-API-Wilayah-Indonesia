@@ -1,0 +1,22 @@
+[
+  {
+    "id": "137402",
+    "kode": "13.74.02",
+    "kode_tanpa_titik": "137402",
+    "nama": "PADANG PANJANG BARAT",
+    "nama_normal": "Padang Panjang Barat",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1374"
+  },
+  {
+    "id": "137401",
+    "kode": "13.74.01",
+    "kode_tanpa_titik": "137401",
+    "nama": "PADANG PANJANG TIMUR",
+    "nama_normal": "Padang Panjang Timur",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1374"
+  }
+]

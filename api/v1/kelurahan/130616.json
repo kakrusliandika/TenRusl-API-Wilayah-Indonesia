@@ -1,0 +1,54 @@
+[
+  {
+    "id": "1306162004",
+    "kode": "13.06.16.2004",
+    "kode_tanpa_titik": "1306162004",
+    "nama": "MALALAK BARAT",
+    "nama_normal": "Malalak Barat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1306",
+    "kecamatan_id": "130616",
+    "pos_code": "26163"
+  },
+  {
+    "id": "1306162003",
+    "kode": "13.06.16.2003",
+    "kode_tanpa_titik": "1306162003",
+    "nama": "MALALAK SELATAN",
+    "nama_normal": "Malalak Selatan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1306",
+    "kecamatan_id": "130616",
+    "pos_code": "26163"
+  },
+  {
+    "id": "1306162002",
+    "kode": "13.06.16.2002",
+    "kode_tanpa_titik": "1306162002",
+    "nama": "MALALAK TIMUR",
+    "nama_normal": "Malalak Timur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1306",
+    "kecamatan_id": "130616",
+    "pos_code": "26163"
+  },
+  {
+    "id": "1306162001",
+    "kode": "13.06.16.2001",
+    "kode_tanpa_titik": "1306162001",
+    "nama": "MALALAK UTARA",
+    "nama_normal": "Malalak Utara",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1306",
+    "kecamatan_id": "130616",
+    "pos_code": "26163"
+  }
+]

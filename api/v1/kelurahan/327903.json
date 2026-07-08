@@ -1,0 +1,54 @@
+[
+  {
+    "id": "3279031004",
+    "kode": "32.79.03.1004",
+    "kode_tanpa_titik": "3279031004",
+    "nama": "KARANGPANIMBAL",
+    "nama_normal": "Karangpanimbal",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3279",
+    "kecamatan_id": "327903",
+    "pos_code": "46332"
+  },
+  {
+    "id": "3279032003",
+    "kode": "32.79.03.2003",
+    "kode_tanpa_titik": "3279032003",
+    "nama": "MEKARHARJA",
+    "nama_normal": "Mekarharja",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3279",
+    "kecamatan_id": "327903",
+    "pos_code": "46334"
+  },
+  {
+    "id": "3279031001",
+    "kode": "32.79.03.1001",
+    "kode_tanpa_titik": "3279031001",
+    "nama": "PURWAHARJA",
+    "nama_normal": "Purwaharja",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3279",
+    "kecamatan_id": "327903",
+    "pos_code": "46331"
+  },
+  {
+    "id": "3279032002",
+    "kode": "32.79.03.2002",
+    "kode_tanpa_titik": "3279032002",
+    "nama": "RAHARJA",
+    "nama_normal": "Raharja",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3279",
+    "kecamatan_id": "327903",
+    "pos_code": "46333"
+  }
+]

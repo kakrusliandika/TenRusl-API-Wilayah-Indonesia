@@ -1,0 +1,142 @@
+[
+  {
+    "id": "170506",
+    "kode": "17.05.06",
+    "kode_tanpa_titik": "170506",
+    "nama": "AIR PERIUKAN",
+    "nama_normal": "Air Periukan",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1705"
+  },
+  {
+    "id": "170514",
+    "kode": "17.05.14",
+    "kode_tanpa_titik": "170514",
+    "nama": "ILIR TALO",
+    "nama_normal": "Ilir Talo",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1705"
+  },
+  {
+    "id": "170507",
+    "kode": "17.05.07",
+    "kode_tanpa_titik": "170507",
+    "nama": "LUBUK SANDI",
+    "nama_normal": "Lubuk Sandi",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1705"
+  },
+  {
+    "id": "170504",
+    "kode": "17.05.04",
+    "kode_tanpa_titik": "170504",
+    "nama": "SEMIDANG ALAS",
+    "nama_normal": "Semidang Alas",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1705"
+  },
+  {
+    "id": "170505",
+    "kode": "17.05.05",
+    "kode_tanpa_titik": "170505",
+    "nama": "SEMIDANG ALAS MARAS",
+    "nama_normal": "Semidang Alas Maras",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1705"
+  },
+  {
+    "id": "170502",
+    "kode": "17.05.02",
+    "kode_tanpa_titik": "170502",
+    "nama": "SELUMA",
+    "nama_normal": "Seluma",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1705"
+  },
+  {
+    "id": "170508",
+    "kode": "17.05.08",
+    "kode_tanpa_titik": "170508",
+    "nama": "SELUMA BARAT",
+    "nama_normal": "Seluma Barat",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1705"
+  },
+  {
+    "id": "170511",
+    "kode": "17.05.11",
+    "kode_tanpa_titik": "170511",
+    "nama": "SELUMA SELATAN",
+    "nama_normal": "Seluma Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1705"
+  },
+  {
+    "id": "170501",
+    "kode": "17.05.01",
+    "kode_tanpa_titik": "170501",
+    "nama": "SUKARAJA",
+    "nama_normal": "Sukaraja",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1705"
+  },
+  {
+    "id": "170509",
+    "kode": "17.05.09",
+    "kode_tanpa_titik": "170509",
+    "nama": "SELUMA TIMUR",
+    "nama_normal": "Seluma Timur",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1705"
+  },
+  {
+    "id": "170510",
+    "kode": "17.05.10",
+    "kode_tanpa_titik": "170510",
+    "nama": "SELUMA UTARA",
+    "nama_normal": "Seluma Utara",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1705"
+  },
+  {
+    "id": "170503",
+    "kode": "17.05.03",
+    "kode_tanpa_titik": "170503",
+    "nama": "TALO",
+    "nama_normal": "Talo",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1705"
+  },
+  {
+    "id": "170512",
+    "kode": "17.05.12",
+    "kode_tanpa_titik": "170512",
+    "nama": "TALO KECIL",
+    "nama_normal": "Talo Kecil",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1705"
+  },
+  {
+    "id": "170513",
+    "kode": "17.05.13",
+    "kode_tanpa_titik": "170513",
+    "nama": "ULU TALO",
+    "nama_normal": "Ulu Talo",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1705"
+  }
+]

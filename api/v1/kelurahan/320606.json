@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3206062004",
+    "kode": "32.06.06.2004",
+    "kode_tanpa_titik": "3206062004",
+    "nama": "CIBALONG",
+    "nama_normal": "Cibalong",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3206",
+    "kecamatan_id": "320606",
+    "pos_code": "46185"
+  },
+  {
+    "id": "3206062001",
+    "kode": "32.06.06.2001",
+    "kode_tanpa_titik": "3206062001",
+    "nama": "CISEMPUR",
+    "nama_normal": "Cisempur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3206",
+    "kecamatan_id": "320606",
+    "pos_code": "46185"
+  },
+  {
+    "id": "3206062003",
+    "kode": "32.06.06.2003",
+    "kode_tanpa_titik": "3206062003",
+    "nama": "EUREUNPALAY",
+    "nama_normal": "Eureunpalay",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3206",
+    "kecamatan_id": "320606",
+    "pos_code": "46185"
+  },
+  {
+    "id": "3206062006",
+    "kode": "32.06.06.2006",
+    "kode_tanpa_titik": "3206062006",
+    "nama": "PARUNG",
+    "nama_normal": "Parung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3206",
+    "kecamatan_id": "320606",
+    "pos_code": "46185"
+  },
+  {
+    "id": "3206062002",
+    "kode": "32.06.06.2002",
+    "kode_tanpa_titik": "3206062002",
+    "nama": "SETIAWARAS",
+    "nama_normal": "Setiawaras",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3206",
+    "kecamatan_id": "320606",
+    "pos_code": "46185"
+  },
+  {
+    "id": "3206062005",
+    "kode": "32.06.06.2005",
+    "kode_tanpa_titik": "3206062005",
+    "nama": "SINGAJAYA",
+    "nama_normal": "Singajaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3206",
+    "kecamatan_id": "320606",
+    "pos_code": "46185"
+  }
+]

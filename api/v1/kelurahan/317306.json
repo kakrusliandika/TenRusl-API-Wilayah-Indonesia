@@ -1,0 +1,67 @@
+[
+  {
+    "id": "3173061001",
+    "kode": "31.73.06.1001",
+    "kode_tanpa_titik": "3173061001",
+    "nama": "KALIDERES",
+    "nama_normal": "Kalideres",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3173",
+    "kecamatan_id": "317306",
+    "pos_code": "11840"
+  },
+  {
+    "id": "3173061004",
+    "kode": "31.73.06.1004",
+    "kode_tanpa_titik": "3173061004",
+    "nama": "KAMAL",
+    "nama_normal": "Kamal",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3173",
+    "kecamatan_id": "317306",
+    "pos_code": "11810"
+  },
+  {
+    "id": "3173061005",
+    "kode": "31.73.06.1005",
+    "kode_tanpa_titik": "3173061005",
+    "nama": "PEGADUNGAN",
+    "nama_normal": "Pegadungan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3173",
+    "kecamatan_id": "317306",
+    "pos_code": "11830"
+  },
+  {
+    "id": "3173061002",
+    "kode": "31.73.06.1002",
+    "kode_tanpa_titik": "3173061002",
+    "nama": "SEMANAN",
+    "nama_normal": "Semanan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3173",
+    "kecamatan_id": "317306",
+    "pos_code": "11850"
+  },
+  {
+    "id": "3173061003",
+    "kode": "31.73.06.1003",
+    "kode_tanpa_titik": "3173061003",
+    "nama": "TEGAL ALUR",
+    "nama_normal": "Tegal Alur",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3173",
+    "kecamatan_id": "317306",
+    "pos_code": "11820"
+  }
+]

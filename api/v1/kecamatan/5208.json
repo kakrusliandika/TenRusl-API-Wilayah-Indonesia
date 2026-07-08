@@ -1,0 +1,52 @@
+[
+  {
+    "id": "520804",
+    "kode": "52.08.04",
+    "kode_tanpa_titik": "520804",
+    "nama": "BAYAN",
+    "nama_normal": "Bayan",
+    "level": "kecamatan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5208"
+  },
+  {
+    "id": "520802",
+    "kode": "52.08.02",
+    "kode_tanpa_titik": "520802",
+    "nama": "GANGGA",
+    "nama_normal": "Gangga",
+    "level": "kecamatan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5208"
+  },
+  {
+    "id": "520803",
+    "kode": "52.08.03",
+    "kode_tanpa_titik": "520803",
+    "nama": "KAYANGAN",
+    "nama_normal": "Kayangan",
+    "level": "kecamatan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5208"
+  },
+  {
+    "id": "520805",
+    "kode": "52.08.05",
+    "kode_tanpa_titik": "520805",
+    "nama": "PEMENANG",
+    "nama_normal": "Pemenang",
+    "level": "kecamatan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5208"
+  },
+  {
+    "id": "520801",
+    "kode": "52.08.01",
+    "kode_tanpa_titik": "520801",
+    "nama": "TANJUNG",
+    "nama_normal": "Tanjung",
+    "level": "kecamatan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5208"
+  }
+]

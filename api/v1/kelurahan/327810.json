@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3278101003",
+    "kode": "32.78.10.1003",
+    "kode_tanpa_titik": "3278101003",
+    "nama": "PURBARATU",
+    "nama_normal": "Purbaratu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3278",
+    "kecamatan_id": "327810",
+    "pos_code": "46190"
+  },
+  {
+    "id": "3278101006",
+    "kode": "32.78.10.1006",
+    "kode_tanpa_titik": "3278101006",
+    "nama": "SINGKUP",
+    "nama_normal": "Singkup",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3278",
+    "kecamatan_id": "327810",
+    "pos_code": "46190"
+  },
+  {
+    "id": "3278101004",
+    "kode": "32.78.10.1004",
+    "kode_tanpa_titik": "3278101004",
+    "nama": "SUKAASIH",
+    "nama_normal": "Sukaasih",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3278",
+    "kecamatan_id": "327810",
+    "pos_code": "46190"
+  },
+  {
+    "id": "3278101005",
+    "kode": "32.78.10.1005",
+    "kode_tanpa_titik": "3278101005",
+    "nama": "SUKAJAYA",
+    "nama_normal": "Sukajaya",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3278",
+    "kecamatan_id": "327810",
+    "pos_code": "46190"
+  },
+  {
+    "id": "3278101002",
+    "kode": "32.78.10.1002",
+    "kode_tanpa_titik": "3278101002",
+    "nama": "SUKAMENAK",
+    "nama_normal": "Sukamenak",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3278",
+    "kecamatan_id": "327810",
+    "pos_code": "46190"
+  },
+  {
+    "id": "3278101001",
+    "kode": "32.78.10.1001",
+    "kode_tanpa_titik": "3278101001",
+    "nama": "SUKANAGARA",
+    "nama_normal": "Sukanagara",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3278",
+    "kecamatan_id": "327810",
+    "pos_code": "46190"
+  }
+]

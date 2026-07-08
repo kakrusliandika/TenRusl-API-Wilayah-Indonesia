@@ -1,0 +1,32 @@
+[
+  {
+    "id": "357201",
+    "kode": "35.72.01",
+    "kode_tanpa_titik": "357201",
+    "nama": "KEPANJENKIDUL (KEPANJEN KIDUL)",
+    "nama_normal": "Kepanjenkidul (kepanjen Kidul)",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3572"
+  },
+  {
+    "id": "357203",
+    "kode": "35.72.03",
+    "kode_tanpa_titik": "357203",
+    "nama": "SANANWETAN (SANAN WETAN)",
+    "nama_normal": "Sananwetan (sanan Wetan)",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3572"
+  },
+  {
+    "id": "357202",
+    "kode": "35.72.02",
+    "kode_tanpa_titik": "357202",
+    "nama": "SUKOREJO",
+    "nama_normal": "Sukorejo",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3572"
+  }
+]

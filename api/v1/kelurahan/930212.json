@@ -1,0 +1,80 @@
+[
+  {
+    "id": "9302122003",
+    "kode": "93.02.12.2003",
+    "kode_tanpa_titik": "9302122003",
+    "nama": "BAYANGGOP",
+    "nama_normal": "Bayanggop",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9302",
+    "kecamatan_id": "930212",
+    "pos_code": "99692"
+  },
+  {
+    "id": "9302122002",
+    "kode": "93.02.12.2002",
+    "kode_tanpa_titik": "9302122002",
+    "nama": "BURUNGGOP",
+    "nama_normal": "Burunggop",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9302",
+    "kecamatan_id": "930212",
+    "pos_code": "99692"
+  },
+  {
+    "id": "9302122004",
+    "kode": "93.02.12.2004",
+    "kode_tanpa_titik": "9302122004",
+    "nama": "GAGUOP",
+    "nama_normal": "Gaguop",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9302",
+    "kecamatan_id": "930212",
+    "pos_code": "99692"
+  },
+  {
+    "id": "9302122005",
+    "kode": "93.02.12.2005",
+    "kode_tanpa_titik": "9302122005",
+    "nama": "KEWAM",
+    "nama_normal": "Kewam",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9302",
+    "kecamatan_id": "930212",
+    "pos_code": "99692"
+  },
+  {
+    "id": "9302122006",
+    "kode": "93.02.12.2006",
+    "kode_tanpa_titik": "9302122006",
+    "nama": "MANGGA TIGA",
+    "nama_normal": "Mangga Tiga",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9302",
+    "kecamatan_id": "930212",
+    "pos_code": "99692"
+  },
+  {
+    "id": "9302122001",
+    "kode": "93.02.12.2001",
+    "kode_tanpa_titik": "9302122001",
+    "nama": "MANGGELUM",
+    "nama_normal": "Manggelum",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9302",
+    "kecamatan_id": "930212",
+    "pos_code": "99692"
+  }
+]

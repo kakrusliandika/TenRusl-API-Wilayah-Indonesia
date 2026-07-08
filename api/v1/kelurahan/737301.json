@@ -1,0 +1,80 @@
+[
+  {
+    "id": "7373011003",
+    "kode": "73.73.01.1003",
+    "kode_tanpa_titik": "7373011003",
+    "nama": "AMASANGAN (AMASSANGAN)",
+    "nama_normal": "Amasangan (amassangan)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7373",
+    "kecamatan_id": "737301",
+    "pos_code": "91922"
+  },
+  {
+    "id": "7373011002",
+    "kode": "73.73.01.1002",
+    "kode_tanpa_titik": "7373011002",
+    "nama": "BOTING",
+    "nama_normal": "Boting",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7373",
+    "kecamatan_id": "737301",
+    "pos_code": "91923"
+  },
+  {
+    "id": "7373011011",
+    "kode": "73.73.01.1011",
+    "kode_tanpa_titik": "7373011011",
+    "nama": "DANGEREKKO",
+    "nama_normal": "Dangerekko",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7373",
+    "kecamatan_id": "737301",
+    "pos_code": "91921"
+  },
+  {
+    "id": "7373011005",
+    "kode": "73.73.01.1005",
+    "kode_tanpa_titik": "7373011005",
+    "nama": "LAGALIGO",
+    "nama_normal": "Lagaligo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7373",
+    "kecamatan_id": "737301",
+    "pos_code": "91921"
+  },
+  {
+    "id": "7373011012",
+    "kode": "73.73.01.1012",
+    "kode_tanpa_titik": "7373011012",
+    "nama": "PAJALESANG (PANJELESANG)",
+    "nama_normal": "Pajalesang (panjelesang)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7373",
+    "kecamatan_id": "737301",
+    "pos_code": "91921"
+  },
+  {
+    "id": "7373011001",
+    "kode": "73.73.01.1001",
+    "kode_tanpa_titik": "7373011001",
+    "nama": "TOMPOTIKKA",
+    "nama_normal": "Tompotikka",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7373",
+    "kecamatan_id": "737301",
+    "pos_code": "91921"
+  }
+]

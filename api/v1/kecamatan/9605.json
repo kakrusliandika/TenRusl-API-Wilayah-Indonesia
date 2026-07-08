@@ -1,0 +1,242 @@
+[
+  {
+    "id": "960524",
+    "kode": "96.05.24",
+    "kode_tanpa_titik": "960524",
+    "nama": "AYAU",
+    "nama_normal": "Ayau",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605"
+  },
+  {
+    "id": "960525",
+    "kode": "96.05.25",
+    "kode_tanpa_titik": "960525",
+    "nama": "BATANTA SELATAN",
+    "nama_normal": "Batanta Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605"
+  },
+  {
+    "id": "960520",
+    "kode": "96.05.20",
+    "kode_tanpa_titik": "960520",
+    "nama": "BATANTA UTARA",
+    "nama_normal": "Batanta Utara",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605"
+  },
+  {
+    "id": "960505",
+    "kode": "96.05.05",
+    "kode_tanpa_titik": "960505",
+    "nama": "KEPULAUAN AYAU",
+    "nama_normal": "Kepulauan Ayau",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605"
+  },
+  {
+    "id": "960517",
+    "kode": "96.05.17",
+    "kode_tanpa_titik": "960517",
+    "nama": "KEPULAUAN SEMBILAN",
+    "nama_normal": "Kepulauan Sembilan",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605"
+  },
+  {
+    "id": "960518",
+    "kode": "96.05.18",
+    "kode_tanpa_titik": "960518",
+    "nama": "KOTA WAISAI",
+    "nama_normal": "Kota Waisai",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605"
+  },
+  {
+    "id": "960511",
+    "kode": "96.05.11",
+    "kode_tanpa_titik": "960511",
+    "nama": "MEOS MANSAR",
+    "nama_normal": "Meos Mansar",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605"
+  },
+  {
+    "id": "960510",
+    "kode": "96.05.10",
+    "kode_tanpa_titik": "960510",
+    "nama": "KOFIAU",
+    "nama_normal": "Kofiau",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605"
+  },
+  {
+    "id": "960501",
+    "kode": "96.05.01",
+    "kode_tanpa_titik": "960501",
+    "nama": "MISOOL (MISOOL UTARA)",
+    "nama_normal": "Misool (misool Utara)",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605"
+  },
+  {
+    "id": "960516",
+    "kode": "96.05.16",
+    "kode_tanpa_titik": "960516",
+    "nama": "MISOOL BARAT",
+    "nama_normal": "Misool Barat",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605"
+  },
+  {
+    "id": "960513",
+    "kode": "96.05.13",
+    "kode_tanpa_titik": "960513",
+    "nama": "MISOOL SELATAN",
+    "nama_normal": "Misool Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605"
+  },
+  {
+    "id": "960506",
+    "kode": "96.05.06",
+    "kode_tanpa_titik": "960506",
+    "nama": "MISOOL TIMUR",
+    "nama_normal": "Misool Timur",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605"
+  },
+  {
+    "id": "960521",
+    "kode": "96.05.21",
+    "kode_tanpa_titik": "960521",
+    "nama": "SALAWATI BARAT",
+    "nama_normal": "Salawati Barat",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605"
+  },
+  {
+    "id": "960522",
+    "kode": "96.05.22",
+    "kode_tanpa_titik": "960522",
+    "nama": "SALAWATI TENGAH",
+    "nama_normal": "Salawati Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605"
+  },
+  {
+    "id": "960504",
+    "kode": "96.05.04",
+    "kode_tanpa_titik": "960504",
+    "nama": "SALAWATI UTARA",
+    "nama_normal": "Salawati Utara",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605"
+  },
+  {
+    "id": "960523",
+    "kode": "96.05.23",
+    "kode_tanpa_titik": "960523",
+    "nama": "SUPNIN",
+    "nama_normal": "Supnin",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605"
+  },
+  {
+    "id": "960519",
+    "kode": "96.05.19",
+    "kode_tanpa_titik": "960519",
+    "nama": "TIPLOL MAYALIBIT",
+    "nama_normal": "Tiplol Mayalibit",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605"
+  },
+  {
+    "id": "960509",
+    "kode": "96.05.09",
+    "kode_tanpa_titik": "960509",
+    "nama": "TELUK MAYALIBIT",
+    "nama_normal": "Teluk Mayalibit",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605"
+  },
+  {
+    "id": "960507",
+    "kode": "96.05.07",
+    "kode_tanpa_titik": "960507",
+    "nama": "WAIGEO BARAT",
+    "nama_normal": "Waigeo Barat",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605"
+  },
+  {
+    "id": "960515",
+    "kode": "96.05.15",
+    "kode_tanpa_titik": "960515",
+    "nama": "WAIGEO BARAT KEPULAUAN",
+    "nama_normal": "Waigeo Barat Kepulauan",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605"
+  },
+  {
+    "id": "960503",
+    "kode": "96.05.03",
+    "kode_tanpa_titik": "960503",
+    "nama": "WAIGEO SELATAN",
+    "nama_normal": "Waigeo Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605"
+  },
+  {
+    "id": "960508",
+    "kode": "96.05.08",
+    "kode_tanpa_titik": "960508",
+    "nama": "WAIGEO TIMUR",
+    "nama_normal": "Waigeo Timur",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605"
+  },
+  {
+    "id": "960502",
+    "kode": "96.05.02",
+    "kode_tanpa_titik": "960502",
+    "nama": "WAIGEO UTARA",
+    "nama_normal": "Waigeo Utara",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605"
+  },
+  {
+    "id": "960514",
+    "kode": "96.05.14",
+    "kode_tanpa_titik": "960514",
+    "nama": "WARWARBOMI",
+    "nama_normal": "Warwarbomi",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605"
+  }
+]

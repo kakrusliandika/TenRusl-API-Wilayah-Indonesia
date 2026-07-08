@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3509211007",
+    "kode": "35.09.21.1007",
+    "kode_tanpa_titik": "3509211007",
+    "nama": "ANTIROGO",
+    "nama_normal": "Antirogo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350921",
+    "pos_code": "68125"
+  },
+  {
+    "id": "3509211004",
+    "kode": "35.09.21.1004",
+    "kode_tanpa_titik": "3509211004",
+    "nama": "KARANGREJO",
+    "nama_normal": "Karangrejo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350921",
+    "pos_code": "68124"
+  },
+  {
+    "id": "3509211001",
+    "kode": "35.09.21.1001",
+    "kode_tanpa_titik": "3509211001",
+    "nama": "KEBONSARI",
+    "nama_normal": "Kebonsari",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350921",
+    "pos_code": "68122"
+  },
+  {
+    "id": "3509211003",
+    "kode": "35.09.21.1003",
+    "kode_tanpa_titik": "3509211003",
+    "nama": "KRANJINGAN (KERANJINGAN)",
+    "nama_normal": "Kranjingan (keranjingan)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350921",
+    "pos_code": "68126"
+  },
+  {
+    "id": "3509211002",
+    "kode": "35.09.21.1002",
+    "kode_tanpa_titik": "3509211002",
+    "nama": "SUMBERSARI",
+    "nama_normal": "Sumbersari",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350921",
+    "pos_code": "68121"
+  },
+  {
+    "id": "3509211005",
+    "kode": "35.09.21.1005",
+    "kode_tanpa_titik": "3509211005",
+    "nama": "TEGALGEDE (TEGAL GEDE)",
+    "nama_normal": "Tegalgede (tegal Gede)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350921",
+    "pos_code": "68124"
+  },
+  {
+    "id": "3509211006",
+    "kode": "35.09.21.1006",
+    "kode_tanpa_titik": "3509211006",
+    "nama": "WIROLEGI",
+    "nama_normal": "Wirolegi",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350921",
+    "pos_code": "68124"
+  }
+]

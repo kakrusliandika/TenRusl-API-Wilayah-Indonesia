@@ -1,0 +1,67 @@
+[
+  {
+    "id": "7316122001",
+    "kode": "73.16.12.2001",
+    "kode_tanpa_titik": "7316122001",
+    "nama": "BAROKO",
+    "nama_normal": "Baroko",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7316",
+    "kecamatan_id": "731612",
+    "pos_code": "91755"
+  },
+  {
+    "id": "7316122002",
+    "kode": "73.16.12.2002",
+    "kode_tanpa_titik": "7316122002",
+    "nama": "BENTENG ALA (BENTENG ALLA)",
+    "nama_normal": "Benteng Ala (benteng Alla)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7316",
+    "kecamatan_id": "731612",
+    "pos_code": "91755"
+  },
+  {
+    "id": "7316122003",
+    "kode": "73.16.12.2003",
+    "kode_tanpa_titik": "7316122003",
+    "nama": "BENTENG ALLA UTARA",
+    "nama_normal": "Benteng Alla Utara",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7316",
+    "kecamatan_id": "731612",
+    "pos_code": "91755"
+  },
+  {
+    "id": "7316122005",
+    "kode": "73.16.12.2005",
+    "kode_tanpa_titik": "7316122005",
+    "nama": "PATONGLOAN",
+    "nama_normal": "Patongloan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7316",
+    "kecamatan_id": "731612",
+    "pos_code": "91755"
+  },
+  {
+    "id": "7316122004",
+    "kode": "73.16.12.2004",
+    "kode_tanpa_titik": "7316122004",
+    "nama": "TONGKO",
+    "nama_normal": "Tongko",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7316",
+    "kecamatan_id": "731612",
+    "pos_code": "91755"
+  }
+]

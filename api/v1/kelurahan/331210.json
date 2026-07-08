@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3312102003",
+    "kode": "33.12.10.2003",
+    "kode_tanpa_titik": "3312102003",
+    "nama": "BERO",
+    "nama_normal": "Bero",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3312",
+    "kecamatan_id": "331210",
+    "pos_code": "57662"
+  },
+  {
+    "id": "3312102004",
+    "kode": "33.12.10.2004",
+    "kode_tanpa_titik": "3312102004",
+    "nama": "GUNUNGAN",
+    "nama_normal": "Gunungan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3312",
+    "kecamatan_id": "331210",
+    "pos_code": "57662"
+  },
+  {
+    "id": "3312102005",
+    "kode": "33.12.10.2005",
+    "kode_tanpa_titik": "3312102005",
+    "nama": "KARANGLOR",
+    "nama_normal": "Karanglor",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3312",
+    "kecamatan_id": "331210",
+    "pos_code": "57662"
+  },
+  {
+    "id": "3312102001",
+    "kode": "33.12.10.2001",
+    "kode_tanpa_titik": "3312102001",
+    "nama": "KEPUHSARI",
+    "nama_normal": "Kepuhsari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3312",
+    "kecamatan_id": "331210",
+    "pos_code": "57662"
+  },
+  {
+    "id": "3312101006",
+    "kode": "33.12.10.1006",
+    "kode_tanpa_titik": "3312101006",
+    "nama": "PAGUTAN",
+    "nama_normal": "Pagutan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3312",
+    "kecamatan_id": "331210",
+    "pos_code": "57662"
+  },
+  {
+    "id": "3312102002",
+    "kode": "33.12.10.2002",
+    "kode_tanpa_titik": "3312102002",
+    "nama": "PIJIHARJO",
+    "nama_normal": "Pijiharjo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3312",
+    "kecamatan_id": "331210",
+    "pos_code": "57662"
+  },
+  {
+    "id": "3312101007",
+    "kode": "33.12.10.1007",
+    "kode_tanpa_titik": "3312101007",
+    "nama": "PUNDUHSARI",
+    "nama_normal": "Punduhsari",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3312",
+    "kecamatan_id": "331210",
+    "pos_code": "57662"
+  }
+]

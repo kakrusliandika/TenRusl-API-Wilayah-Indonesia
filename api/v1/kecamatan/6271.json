@@ -1,0 +1,52 @@
+[
+  {
+    "id": "627102",
+    "kode": "62.71.02",
+    "kode_tanpa_titik": "627102",
+    "nama": "BUKIT BATU",
+    "nama_normal": "Bukit Batu",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6271"
+  },
+  {
+    "id": "627103",
+    "kode": "62.71.03",
+    "kode_tanpa_titik": "627103",
+    "nama": "JEKAN RAYA",
+    "nama_normal": "Jekan Raya",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6271"
+  },
+  {
+    "id": "627101",
+    "kode": "62.71.01",
+    "kode_tanpa_titik": "627101",
+    "nama": "PAHANDUT",
+    "nama_normal": "Pahandut",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6271"
+  },
+  {
+    "id": "627104",
+    "kode": "62.71.04",
+    "kode_tanpa_titik": "627104",
+    "nama": "SABANGAU (SEBANGAU)",
+    "nama_normal": "Sabangau (sebangau)",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6271"
+  },
+  {
+    "id": "627105",
+    "kode": "62.71.05",
+    "kode_tanpa_titik": "627105",
+    "nama": "RAKUMPIT",
+    "nama_normal": "Rakumpit",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6271"
+  }
+]

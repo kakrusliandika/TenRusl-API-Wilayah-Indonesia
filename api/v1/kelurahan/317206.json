@@ -1,0 +1,41 @@
+[
+  {
+    "id": "3172061003",
+    "kode": "31.72.06.1003",
+    "kode_tanpa_titik": "3172061003",
+    "nama": "KELAPA GADING BARAT",
+    "nama_normal": "Kelapa Gading Barat",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3172",
+    "kecamatan_id": "317206",
+    "pos_code": "14240"
+  },
+  {
+    "id": "3172061001",
+    "kode": "31.72.06.1001",
+    "kode_tanpa_titik": "3172061001",
+    "nama": "KELAPA GADING TIMUR",
+    "nama_normal": "Kelapa Gading Timur",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3172",
+    "kecamatan_id": "317206",
+    "pos_code": "14240"
+  },
+  {
+    "id": "3172061002",
+    "kode": "31.72.06.1002",
+    "kode_tanpa_titik": "3172061002",
+    "nama": "PEGANGSAAN DUA",
+    "nama_normal": "Pegangsaan Dua",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3172",
+    "kecamatan_id": "317206",
+    "pos_code": "14250"
+  }
+]

@@ -1,0 +1,132 @@
+[
+  {
+    "id": "620613",
+    "kode": "62.06.13",
+    "kode_tanpa_titik": "620613",
+    "nama": "BUKIT RAYA",
+    "nama_normal": "Bukit Raya",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6206"
+  },
+  {
+    "id": "620601",
+    "kode": "62.06.01",
+    "kode_tanpa_titik": "620601",
+    "nama": "KAMIPANG",
+    "nama_normal": "Kamipang",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6206"
+  },
+  {
+    "id": "620602",
+    "kode": "62.06.02",
+    "kode_tanpa_titik": "620602",
+    "nama": "KATINGAN HILIR",
+    "nama_normal": "Katingan Hilir",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6206"
+  },
+  {
+    "id": "620608",
+    "kode": "62.06.08",
+    "kode_tanpa_titik": "620608",
+    "nama": "KATINGAN HULU",
+    "nama_normal": "Katingan Hulu",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6206"
+  },
+  {
+    "id": "620610",
+    "kode": "62.06.10",
+    "kode_tanpa_titik": "620610",
+    "nama": "KATINGAN KUALA",
+    "nama_normal": "Katingan Kuala",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6206"
+  },
+  {
+    "id": "620605",
+    "kode": "62.06.05",
+    "kode_tanpa_titik": "620605",
+    "nama": "KATINGAN TENGAH",
+    "nama_normal": "Katingan Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6206"
+  },
+  {
+    "id": "620609",
+    "kode": "62.06.09",
+    "kode_tanpa_titik": "620609",
+    "nama": "MENDAWAI",
+    "nama_normal": "Mendawai",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6206"
+  },
+  {
+    "id": "620607",
+    "kode": "62.06.07",
+    "kode_tanpa_titik": "620607",
+    "nama": "MARIKIT",
+    "nama_normal": "Marikit",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6206"
+  },
+  {
+    "id": "620612",
+    "kode": "62.06.12",
+    "kode_tanpa_titik": "620612",
+    "nama": "PETAK MALAI",
+    "nama_normal": "Petak Malai",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6206"
+  },
+  {
+    "id": "620604",
+    "kode": "62.06.04",
+    "kode_tanpa_titik": "620604",
+    "nama": "PULAU MALAN",
+    "nama_normal": "Pulau Malan",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6206"
+  },
+  {
+    "id": "620606",
+    "kode": "62.06.06",
+    "kode_tanpa_titik": "620606",
+    "nama": "SANAMAN MANTIKEI (SENAMANG MANTIKEI)",
+    "nama_normal": "Sanaman Mantikei (senamang Mantikei)",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6206"
+  },
+  {
+    "id": "620611",
+    "kode": "62.06.11",
+    "kode_tanpa_titik": "620611",
+    "nama": "TASIK PAYAWAN",
+    "nama_normal": "Tasik Payawan",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6206"
+  },
+  {
+    "id": "620603",
+    "kode": "62.06.03",
+    "kode_tanpa_titik": "620603",
+    "nama": "TEWANG SANGALANG GARING",
+    "nama_normal": "Tewang Sangalang Garing",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6206"
+  }
+]

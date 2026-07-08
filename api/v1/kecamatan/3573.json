@@ -1,0 +1,52 @@
+[
+  {
+    "id": "357301",
+    "kode": "35.73.01",
+    "kode_tanpa_titik": "357301",
+    "nama": "BLIMBING",
+    "nama_normal": "Blimbing",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3573"
+  },
+  {
+    "id": "357303",
+    "kode": "35.73.03",
+    "kode_tanpa_titik": "357303",
+    "nama": "KEDUNGKANDANG",
+    "nama_normal": "Kedungkandang",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3573"
+  },
+  {
+    "id": "357302",
+    "kode": "35.73.02",
+    "kode_tanpa_titik": "357302",
+    "nama": "KLOJEN",
+    "nama_normal": "Klojen",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3573"
+  },
+  {
+    "id": "357305",
+    "kode": "35.73.05",
+    "kode_tanpa_titik": "357305",
+    "nama": "LOWOKWARU",
+    "nama_normal": "Lowokwaru",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3573"
+  },
+  {
+    "id": "357304",
+    "kode": "35.73.04",
+    "kode_tanpa_titik": "357304",
+    "nama": "SUKUN",
+    "nama_normal": "Sukun",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3573"
+  }
+]

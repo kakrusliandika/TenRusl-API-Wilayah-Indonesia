@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3376011002",
+    "kode": "33.76.01.1002",
+    "kode_tanpa_titik": "3376011002",
+    "nama": "DEBONG LOR",
+    "nama_normal": "Debong Lor",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3376",
+    "kecamatan_id": "337601",
+    "pos_code": "52115"
+  },
+  {
+    "id": "3376011003",
+    "kode": "33.76.01.1003",
+    "kode_tanpa_titik": "3376011003",
+    "nama": "KEMANDUNGAN",
+    "nama_normal": "Kemandungan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3376",
+    "kecamatan_id": "337601",
+    "pos_code": "52114"
+  },
+  {
+    "id": "3376011005",
+    "kode": "33.76.01.1005",
+    "kode_tanpa_titik": "3376011005",
+    "nama": "KRATON",
+    "nama_normal": "Kraton",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3376",
+    "kecamatan_id": "337601",
+    "pos_code": "52112"
+  },
+  {
+    "id": "3376011007",
+    "kode": "33.76.01.1007",
+    "kode_tanpa_titik": "3376011007",
+    "nama": "MUARAREJA",
+    "nama_normal": "Muarareja",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3376",
+    "kecamatan_id": "337601",
+    "pos_code": "52117"
+  },
+  {
+    "id": "3376011004",
+    "kode": "33.76.01.1004",
+    "kode_tanpa_titik": "3376011004",
+    "nama": "PEKAUMAN",
+    "nama_normal": "Pekauman",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3376",
+    "kecamatan_id": "337601",
+    "pos_code": "52125"
+  },
+  {
+    "id": "3376011001",
+    "kode": "33.76.01.1001",
+    "kode_tanpa_titik": "3376011001",
+    "nama": "PESURUNGAN KIDUL",
+    "nama_normal": "Pesurungan Kidul",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3376",
+    "kecamatan_id": "337601",
+    "pos_code": "52117"
+  },
+  {
+    "id": "3376011006",
+    "kode": "33.76.01.1006",
+    "kode_tanpa_titik": "3376011006",
+    "nama": "TEGALSARI",
+    "nama_normal": "Tegalsari",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3376",
+    "kecamatan_id": "337601",
+    "pos_code": "52111"
+  }
+]

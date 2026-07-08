@@ -1,0 +1,67 @@
+[
+  {
+    "id": "3578111002",
+    "kode": "35.78.11.1002",
+    "kode_tanpa_titik": "3578111002",
+    "nama": "KAPASAN",
+    "nama_normal": "Kapasan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357811",
+    "pos_code": "60141"
+  },
+  {
+    "id": "3578111003",
+    "kode": "35.78.11.1003",
+    "kode_tanpa_titik": "3578111003",
+    "nama": "SIDODADI",
+    "nama_normal": "Sidodadi",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357811",
+    "pos_code": "60145"
+  },
+  {
+    "id": "3578111001",
+    "kode": "35.78.11.1001",
+    "kode_tanpa_titik": "3578111001",
+    "nama": "SIMOKERTO",
+    "nama_normal": "Simokerto",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357811",
+    "pos_code": "60143"
+  },
+  {
+    "id": "3578111004",
+    "kode": "35.78.11.1004",
+    "kode_tanpa_titik": "3578111004",
+    "nama": "SIMOLAWANG",
+    "nama_normal": "Simolawang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357811",
+    "pos_code": "60144"
+  },
+  {
+    "id": "3578111005",
+    "kode": "35.78.11.1005",
+    "kode_tanpa_titik": "3578111005",
+    "nama": "TAMBAKREJO",
+    "nama_normal": "Tambakrejo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357811",
+    "pos_code": "60142"
+  }
+]

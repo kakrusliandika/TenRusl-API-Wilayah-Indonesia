@@ -1,0 +1,112 @@
+[
+  {
+    "id": "111309",
+    "kode": "11.13.09",
+    "kode_tanpa_titik": "111309",
+    "nama": "BLANGJERANGO (BLANG JERANGO)",
+    "nama_normal": "Blangjerango (blang Jerango)",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1113"
+  },
+  {
+    "id": "111301",
+    "kode": "11.13.01",
+    "kode_tanpa_titik": "111301",
+    "nama": "BLANGKEJEREN (BLANG KEJEREN)",
+    "nama_normal": "Blangkejeren (blang Kejeren)",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1113"
+  },
+  {
+    "id": "111306",
+    "kode": "11.13.06",
+    "kode_tanpa_titik": "111306",
+    "nama": "BLANGPEGAYON (BLANG PEGAYON)",
+    "nama_normal": "Blangpegayon (blang Pegayon)",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1113"
+  },
+  {
+    "id": "111308",
+    "kode": "11.13.08",
+    "kode_tanpa_titik": "111308",
+    "nama": "DABUN GELANG (DEBUN GELANG)",
+    "nama_normal": "Dabun Gelang (debun Gelang)",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1113"
+  },
+  {
+    "id": "111302",
+    "kode": "11.13.02",
+    "kode_tanpa_titik": "111302",
+    "nama": "KUTAPANJANG (KUTA PANJANG)",
+    "nama_normal": "Kutapanjang (kuta Panjang)",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1113"
+  },
+  {
+    "id": "111311",
+    "kode": "11.13.11",
+    "kode_tanpa_titik": "111311",
+    "nama": "PANTAN CUACA",
+    "nama_normal": "Pantan Cuaca",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1113"
+  },
+  {
+    "id": "111303",
+    "kode": "11.13.03",
+    "kode_tanpa_titik": "111303",
+    "nama": "RIKIT GAIB",
+    "nama_normal": "Rikit Gaib",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1113"
+  },
+  {
+    "id": "111305",
+    "kode": "11.13.05",
+    "kode_tanpa_titik": "111305",
+    "nama": "PINING (PINDING)",
+    "nama_normal": "Pining (pinding)",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1113"
+  },
+  {
+    "id": "111307",
+    "kode": "11.13.07",
+    "kode_tanpa_titik": "111307",
+    "nama": "PUTERI BETUNG (PUTRI BETUNG)",
+    "nama_normal": "Puteri Betung (putri Betung)",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1113"
+  },
+  {
+    "id": "111304",
+    "kode": "11.13.04",
+    "kode_tanpa_titik": "111304",
+    "nama": "TERANGUN (TERANGON)",
+    "nama_normal": "Terangun (terangon)",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1113"
+  },
+  {
+    "id": "111310",
+    "kode": "11.13.10",
+    "kode_tanpa_titik": "111310",
+    "nama": "TERIPE JAYA (TRIPE JAYA)",
+    "nama_normal": "Teripe Jaya (tripe Jaya)",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1113"
+  }
+]

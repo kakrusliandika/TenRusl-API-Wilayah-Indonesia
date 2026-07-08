@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1304042004",
+    "kode": "13.04.04.2004",
+    "kode_tanpa_titik": "1304042004",
+    "nama": "CUBADAK",
+    "nama_normal": "Cubadak",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1304",
+    "kecamatan_id": "130404",
+    "pos_code": "27216"
+  },
+  {
+    "id": "1304042005",
+    "kode": "13.04.04.2005",
+    "kode_tanpa_titik": "1304042005",
+    "nama": "LABUAH/LABUH",
+    "nama_normal": "Labuah/labuh",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1304",
+    "kecamatan_id": "130404",
+    "pos_code": "27211"
+  },
+  {
+    "id": "1304042002",
+    "kode": "13.04.04.2002",
+    "kode_tanpa_titik": "1304042002",
+    "nama": "LIMA KAUM (LIMO KAUM)",
+    "nama_normal": "Lima Kaum (limo Kaum)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1304",
+    "kecamatan_id": "130404",
+    "pos_code": "27211"
+  },
+  {
+    "id": "1304042003",
+    "kode": "13.04.04.2003",
+    "kode_tanpa_titik": "1304042003",
+    "nama": "PARAMBAHAN",
+    "nama_normal": "Parambahan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1304",
+    "kecamatan_id": "130404",
+    "pos_code": "27211"
+  },
+  {
+    "id": "1304042001",
+    "kode": "13.04.04.2001",
+    "kode_tanpa_titik": "1304042001",
+    "nama": "BARINGIN",
+    "nama_normal": "Baringin",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1304",
+    "kecamatan_id": "130404",
+    "pos_code": "27213"
+  }
+]

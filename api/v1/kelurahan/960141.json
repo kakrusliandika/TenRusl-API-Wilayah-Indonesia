@@ -1,0 +1,93 @@
+[
+  {
+    "id": "9601412007",
+    "kode": "96.01.41.2007",
+    "kode_tanpa_titik": "9601412007",
+    "nama": "KLALIK",
+    "nama_normal": "Klalik",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960141",
+    "pos_code": "98456"
+  },
+  {
+    "id": "9601412004",
+    "kode": "96.01.41.2004",
+    "kode_tanpa_titik": "9601412004",
+    "nama": "KLAMUGUN",
+    "nama_normal": "Klamugun",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960141",
+    "pos_code": "98456"
+  },
+  {
+    "id": "9601412013",
+    "kode": "96.01.41.2013",
+    "kode_tanpa_titik": "9601412013",
+    "nama": "KLASOU",
+    "nama_normal": "Klasou",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960141",
+    "pos_code": "98456"
+  },
+  {
+    "id": "9601412008",
+    "kode": "96.01.41.2008",
+    "kode_tanpa_titik": "9601412008",
+    "nama": "MALAWHILI",
+    "nama_normal": "Malawhili",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960141",
+    "pos_code": "98456"
+  },
+  {
+    "id": "9601412003",
+    "kode": "96.01.41.2003",
+    "kode_tanpa_titik": "9601412003",
+    "nama": "MISKUM",
+    "nama_normal": "Miskum",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960141",
+    "pos_code": "98456"
+  },
+  {
+    "id": "9601412006",
+    "kode": "96.01.41.2006",
+    "kode_tanpa_titik": "9601412006",
+    "nama": "SBAGA",
+    "nama_normal": "Sbaga",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960141",
+    "pos_code": "98456"
+  },
+  {
+    "id": "9601412002",
+    "kode": "96.01.41.2002",
+    "kode_tanpa_titik": "9601412002",
+    "nama": "SIWIS",
+    "nama_normal": "Siwis",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960141",
+    "pos_code": "98456"
+  }
+]

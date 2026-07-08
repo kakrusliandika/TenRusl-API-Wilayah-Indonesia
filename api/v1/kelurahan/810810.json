@@ -1,0 +1,80 @@
+[
+  {
+    "id": "8108102002",
+    "kode": "81.08.10.2002",
+    "kode_tanpa_titik": "8108102002",
+    "nama": "ILMARANG",
+    "nama_normal": "Ilmarang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8108",
+    "kecamatan_id": "810810",
+    "pos_code": "97651"
+  },
+  {
+    "id": "8108102003",
+    "kode": "81.08.10.2003",
+    "kode_tanpa_titik": "8108102003",
+    "nama": "LETMASA",
+    "nama_normal": "Letmasa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8108",
+    "kecamatan_id": "810810",
+    "pos_code": "97651"
+  },
+  {
+    "id": "8108102006",
+    "kode": "81.08.10.2006",
+    "kode_tanpa_titik": "8108102006",
+    "nama": "NURNYAMAN",
+    "nama_normal": "Nurnyaman",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8108",
+    "kecamatan_id": "810810",
+    "pos_code": "97651"
+  },
+  {
+    "id": "8108102005",
+    "kode": "81.08.10.2005",
+    "kode_tanpa_titik": "8108102005",
+    "nama": "WAIRATAN (WIRATAN/WIRATANG)",
+    "nama_normal": "Wairatan (wiratan/wiratang)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8108",
+    "kecamatan_id": "810810",
+    "pos_code": "97651"
+  },
+  {
+    "id": "8108102001",
+    "kode": "81.08.10.2001",
+    "kode_tanpa_titik": "8108102001",
+    "nama": "WATUWEY (WATUWEI)",
+    "nama_normal": "Watuwey (watuwei)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8108",
+    "kecamatan_id": "810810",
+    "pos_code": "97651"
+  },
+  {
+    "id": "8108102004",
+    "kode": "81.08.10.2004",
+    "kode_tanpa_titik": "8108102004",
+    "nama": "WELORA",
+    "nama_normal": "Welora",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8108",
+    "kecamatan_id": "810810",
+    "pos_code": "97651"
+  }
+]

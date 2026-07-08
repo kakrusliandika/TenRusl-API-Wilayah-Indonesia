@@ -1,0 +1,93 @@
+[
+  {
+    "id": "6408182005",
+    "kode": "64.08.18.2005",
+    "kode_tanpa_titik": "6408182005",
+    "nama": "MELAN",
+    "nama_normal": "Melan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6408",
+    "kecamatan_id": "640818",
+    "pos_code": "75656"
+  },
+  {
+    "id": "6408182003",
+    "kode": "64.08.18.2003",
+    "kode_tanpa_titik": "6408182003",
+    "nama": "MUKTI UTAMA",
+    "nama_normal": "Mukti Utama",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6408",
+    "kecamatan_id": "640818",
+    "pos_code": "75656"
+  },
+  {
+    "id": "6408182002",
+    "kode": "64.08.18.2002",
+    "kode_tanpa_titik": "6408182002",
+    "nama": "SEGOY MAKMUR (SEGOI MAKMUR)",
+    "nama_normal": "Segoy Makmur (segoi Makmur)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6408",
+    "kecamatan_id": "640818",
+    "pos_code": "75656"
+  },
+  {
+    "id": "6408182001",
+    "kode": "64.08.18.2001",
+    "kode_tanpa_titik": "6408182001",
+    "nama": "SIKA MAKMUR",
+    "nama_normal": "Sika Makmur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6408",
+    "kecamatan_id": "640818",
+    "pos_code": "75656"
+  },
+  {
+    "id": "6408182007",
+    "kode": "64.08.18.2007",
+    "kode_tanpa_titik": "6408182007",
+    "nama": "SUMBER AGUNG",
+    "nama_normal": "Sumber Agung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6408",
+    "kecamatan_id": "640818",
+    "pos_code": "75654"
+  },
+  {
+    "id": "6408182004",
+    "kode": "64.08.18.2004",
+    "kode_tanpa_titik": "6408182004",
+    "nama": "SUMBER SARI",
+    "nama_normal": "Sumber Sari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6408",
+    "kecamatan_id": "640818",
+    "pos_code": "75656"
+  },
+  {
+    "id": "6408182006",
+    "kode": "64.08.18.2006",
+    "kode_tanpa_titik": "6408182006",
+    "nama": "TANAH ABANG",
+    "nama_normal": "Tanah Abang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6408",
+    "kecamatan_id": "640818",
+    "pos_code": "75654"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3271021002",
+    "kode": "32.71.02.1002",
+    "kode_tanpa_titik": "3271021002",
+    "nama": "BARANANGSIANG",
+    "nama_normal": "Baranangsiang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3271",
+    "kecamatan_id": "327102",
+    "pos_code": "16143"
+  },
+  {
+    "id": "3271021003",
+    "kode": "32.71.02.1003",
+    "kode_tanpa_titik": "3271021003",
+    "nama": "KATULAMPA",
+    "nama_normal": "Katulampa",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3271",
+    "kecamatan_id": "327102",
+    "pos_code": "16144"
+  },
+  {
+    "id": "3271021005",
+    "kode": "32.71.02.1005",
+    "kode_tanpa_titik": "3271021005",
+    "nama": "SINDANGRASA",
+    "nama_normal": "Sindangrasa",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3271",
+    "kecamatan_id": "327102",
+    "pos_code": "16145"
+  },
+  {
+    "id": "3271021004",
+    "kode": "32.71.02.1004",
+    "kode_tanpa_titik": "3271021004",
+    "nama": "SINDANGSARI",
+    "nama_normal": "Sindangsari",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3271",
+    "kecamatan_id": "327102",
+    "pos_code": "16146"
+  },
+  {
+    "id": "3271021001",
+    "kode": "32.71.02.1001",
+    "kode_tanpa_titik": "3271021001",
+    "nama": "SUKASARI",
+    "nama_normal": "Sukasari",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3271",
+    "kecamatan_id": "327102",
+    "pos_code": "16142"
+  },
+  {
+    "id": "3271021006",
+    "kode": "32.71.02.1006",
+    "kode_tanpa_titik": "3271021006",
+    "nama": "TAJUR",
+    "nama_normal": "Tajur",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3271",
+    "kecamatan_id": "327102",
+    "pos_code": "16141"
+  }
+]

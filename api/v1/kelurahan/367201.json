@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3672011006",
+    "kode": "36.72.01.1006",
+    "kode_tanpa_titik": "3672011006",
+    "nama": "KALITIMBANG",
+    "nama_normal": "Kalitimbang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3672",
+    "kecamatan_id": "367201",
+    "pos_code": "42424"
+  },
+  {
+    "id": "3672011005",
+    "kode": "36.72.01.1005",
+    "kode_tanpa_titik": "3672011005",
+    "nama": "KARANG ASEM (KARANGASEM)",
+    "nama_normal": "Karang Asem (karangasem)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3672",
+    "kecamatan_id": "367201",
+    "pos_code": "42425"
+  },
+  {
+    "id": "3672011002",
+    "kode": "36.72.01.1002",
+    "kode_tanpa_titik": "3672011002",
+    "nama": "KEDALEMAN",
+    "nama_normal": "Kedaleman",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3672",
+    "kecamatan_id": "367201",
+    "pos_code": "42422"
+  },
+  {
+    "id": "3672011003",
+    "kode": "36.72.01.1003",
+    "kode_tanpa_titik": "3672011003",
+    "nama": "BULAKAN",
+    "nama_normal": "Bulakan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3672",
+    "kecamatan_id": "367201",
+    "pos_code": "42426"
+  },
+  {
+    "id": "3672011001",
+    "kode": "36.72.01.1001",
+    "kode_tanpa_titik": "3672011001",
+    "nama": "CIBEBER",
+    "nama_normal": "Cibeber",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3672",
+    "kecamatan_id": "367201",
+    "pos_code": "42423"
+  },
+  {
+    "id": "3672011004",
+    "kode": "36.72.01.1004",
+    "kode_tanpa_titik": "3672011004",
+    "nama": "CIKERAI",
+    "nama_normal": "Cikerai",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3672",
+    "kecamatan_id": "367201",
+    "pos_code": "42427"
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "3578231001",
+    "kode": "35.78.23.1001",
+    "kode_tanpa_titik": "3578231001",
+    "nama": "JAMBANGAN",
+    "nama_normal": "Jambangan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357823",
+    "pos_code": "60232"
+  },
+  {
+    "id": "3578231002",
+    "kode": "35.78.23.1002",
+    "kode_tanpa_titik": "3578231002",
+    "nama": "KARAH",
+    "nama_normal": "Karah",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357823",
+    "pos_code": "60232"
+  },
+  {
+    "id": "3578231003",
+    "kode": "35.78.23.1003",
+    "kode_tanpa_titik": "3578231003",
+    "nama": "KEBONSARI",
+    "nama_normal": "Kebonsari",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357823",
+    "pos_code": "60233"
+  },
+  {
+    "id": "3578231004",
+    "kode": "35.78.23.1004",
+    "kode_tanpa_titik": "3578231004",
+    "nama": "PAGESANGAN",
+    "nama_normal": "Pagesangan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357823",
+    "pos_code": "60233"
+  }
+]

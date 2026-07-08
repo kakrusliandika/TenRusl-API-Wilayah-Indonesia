@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3209322007",
+    "kode": "32.09.32.2007",
+    "kode_tanpa_titik": "3209322007",
+    "nama": "CIGOBANG",
+    "nama_normal": "Cigobang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3209",
+    "kecamatan_id": "320932",
+    "pos_code": "45187"
+  },
+  {
+    "id": "3209322006",
+    "kode": "32.09.32.2006",
+    "kode_tanpa_titik": "3209322006",
+    "nama": "CIGOBANGWANGI (CIGOBANG WANGI)",
+    "nama_normal": "Cigobangwangi (cigobang Wangi)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3209",
+    "kecamatan_id": "320932",
+    "pos_code": "45187"
+  },
+  {
+    "id": "3209322004",
+    "kode": "32.09.32.2004",
+    "kode_tanpa_titik": "3209322004",
+    "nama": "CILENGKRANG",
+    "nama_normal": "Cilengkrang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3209",
+    "kecamatan_id": "320932",
+    "pos_code": "45187"
+  },
+  {
+    "id": "3209322003",
+    "kode": "32.09.32.2003",
+    "kode_tanpa_titik": "3209322003",
+    "nama": "CILENGKRANG GIRANG",
+    "nama_normal": "Cilengkrang Girang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3209",
+    "kecamatan_id": "320932",
+    "pos_code": "45187"
+  },
+  {
+    "id": "3209322005",
+    "kode": "32.09.32.2005",
+    "kode_tanpa_titik": "3209322005",
+    "nama": "PASALEMAN",
+    "nama_normal": "Pasaleman",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3209",
+    "kecamatan_id": "320932",
+    "pos_code": "45187"
+  },
+  {
+    "id": "3209322002",
+    "kode": "32.09.32.2002",
+    "kode_tanpa_titik": "3209322002",
+    "nama": "TANJUNGANOM (TANJUNG ANOM)",
+    "nama_normal": "Tanjunganom (tanjung Anom)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3209",
+    "kecamatan_id": "320932",
+    "pos_code": "45187"
+  },
+  {
+    "id": "3209322001",
+    "kode": "32.09.32.2001",
+    "kode_tanpa_titik": "3209322001",
+    "nama": "TONJONG",
+    "nama_normal": "Tonjong",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3209",
+    "kecamatan_id": "320932",
+    "pos_code": "45187"
+  }
+]

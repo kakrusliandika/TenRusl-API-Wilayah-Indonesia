@@ -1,0 +1,72 @@
+[
+  {
+    "id": "610906",
+    "kode": "61.09.06",
+    "kode_tanpa_titik": "610906",
+    "nama": "BELITANG HULU",
+    "nama_normal": "Belitang Hulu",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6109"
+  },
+  {
+    "id": "610907",
+    "kode": "61.09.07",
+    "kode_tanpa_titik": "610907",
+    "nama": "BELITANG",
+    "nama_normal": "Belitang",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6109"
+  },
+  {
+    "id": "610905",
+    "kode": "61.09.05",
+    "kode_tanpa_titik": "610905",
+    "nama": "BELITANG HILIR",
+    "nama_normal": "Belitang Hilir",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6109"
+  },
+  {
+    "id": "610904",
+    "kode": "61.09.04",
+    "kode_tanpa_titik": "610904",
+    "nama": "NANGA MAHAP",
+    "nama_normal": "Nanga Mahap",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6109"
+  },
+  {
+    "id": "610903",
+    "kode": "61.09.03",
+    "kode_tanpa_titik": "610903",
+    "nama": "NANGA TAMAN",
+    "nama_normal": "Nanga Taman",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6109"
+  },
+  {
+    "id": "610901",
+    "kode": "61.09.01",
+    "kode_tanpa_titik": "610901",
+    "nama": "SEKADAU HILIR",
+    "nama_normal": "Sekadau Hilir",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6109"
+  },
+  {
+    "id": "610902",
+    "kode": "61.09.02",
+    "kode_tanpa_titik": "610902",
+    "nama": "SEKADAU HULU",
+    "nama_normal": "Sekadau Hulu",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6109"
+  }
+]

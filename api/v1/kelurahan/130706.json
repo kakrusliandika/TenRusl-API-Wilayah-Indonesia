@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1307062003",
+    "kode": "13.07.06.2003",
+    "kode_tanpa_titik": "1307062003",
+    "nama": "GUNUANG MALINTANG",
+    "nama_normal": "Gunuang Malintang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1307",
+    "kecamatan_id": "130706",
+    "pos_code": "26272"
+  },
+  {
+    "id": "1307062005",
+    "kode": "13.07.06.2005",
+    "kode_tanpa_titik": "1307062005",
+    "nama": "KOTO ALAM",
+    "nama_normal": "Koto Alam",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1307",
+    "kecamatan_id": "130706",
+    "pos_code": "26272"
+  },
+  {
+    "id": "1307062001",
+    "kode": "13.07.06.2001",
+    "kode_tanpa_titik": "1307062001",
+    "nama": "MANGGILANG",
+    "nama_normal": "Manggilang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1307",
+    "kecamatan_id": "130706",
+    "pos_code": "26272"
+  },
+  {
+    "id": "1307062004",
+    "kode": "13.07.06.2004",
+    "kode_tanpa_titik": "1307062004",
+    "nama": "PANGKALAN",
+    "nama_normal": "Pangkalan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1307",
+    "kecamatan_id": "130706",
+    "pos_code": "26272"
+  },
+  {
+    "id": "1307062006",
+    "kode": "13.07.06.2006",
+    "kode_tanpa_titik": "1307062006",
+    "nama": "TANJUNG PAUH (TANJUNG / TANJUANG PAUAH)",
+    "nama_normal": "Tanjung Pauh (tanjung / Tanjuang Pauah)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1307",
+    "kecamatan_id": "130706",
+    "pos_code": "26272"
+  },
+  {
+    "id": "1307062002",
+    "kode": "13.07.06.2002",
+    "kode_tanpa_titik": "1307062002",
+    "nama": "TANJUNG/TANJUANG BALIK",
+    "nama_normal": "Tanjung/tanjuang Balik",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1307",
+    "kecamatan_id": "130706",
+    "pos_code": "26272"
+  }
+]

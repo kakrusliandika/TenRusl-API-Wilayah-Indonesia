@@ -1,0 +1,67 @@
+[
+  {
+    "id": "3509152002",
+    "kode": "35.09.15.2002",
+    "kode_tanpa_titik": "3509152002",
+    "nama": "DUKUHMENCEK (DUKUH MENCEK)",
+    "nama_normal": "Dukuhmencek (dukuh Mencek)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350915",
+    "pos_code": "68151"
+  },
+  {
+    "id": "3509152001",
+    "kode": "35.09.15.2001",
+    "kode_tanpa_titik": "3509152001",
+    "nama": "JUBUNG",
+    "nama_normal": "Jubung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350915",
+    "pos_code": "68151"
+  },
+  {
+    "id": "3509152004",
+    "kode": "35.09.15.2004",
+    "kode_tanpa_titik": "3509152004",
+    "nama": "KARANGPRING",
+    "nama_normal": "Karangpring",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350915",
+    "pos_code": "68151"
+  },
+  {
+    "id": "3509152005",
+    "kode": "35.09.15.2005",
+    "kode_tanpa_titik": "3509152005",
+    "nama": "KLUNGKUNG (KELUNGKUNG)",
+    "nama_normal": "Klungkung (kelungkung)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350915",
+    "pos_code": "68151"
+  },
+  {
+    "id": "3509152003",
+    "kode": "35.09.15.2003",
+    "kode_tanpa_titik": "3509152003",
+    "nama": "SUKORAMBI",
+    "nama_normal": "Sukorambi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350915",
+    "pos_code": "68151"
+  }
+]

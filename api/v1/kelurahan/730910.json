@@ -1,0 +1,93 @@
+[
+  {
+    "id": "7309102007",
+    "kode": "73.09.10.2007",
+    "kode_tanpa_titik": "7309102007",
+    "nama": "CENRANA BARU",
+    "nama_normal": "Cenrana Baru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7309",
+    "kecamatan_id": "730910",
+    "pos_code": "90524"
+  },
+  {
+    "id": "7309102002",
+    "kode": "73.09.10.2002",
+    "kode_tanpa_titik": "7309102002",
+    "nama": "LABUAJA",
+    "nama_normal": "Labuaja",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7309",
+    "kecamatan_id": "730910",
+    "pos_code": "90524"
+  },
+  {
+    "id": "7309102001",
+    "kode": "73.09.10.2001",
+    "kode_tanpa_titik": "7309102001",
+    "nama": "LAIYA",
+    "nama_normal": "Laiya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7309",
+    "kecamatan_id": "730910",
+    "pos_code": "90524"
+  },
+  {
+    "id": "7309102004",
+    "kode": "73.09.10.2004",
+    "kode_tanpa_titik": "7309102004",
+    "nama": "LEBBOTENGNGAE",
+    "nama_normal": "Lebbotengngae",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7309",
+    "kecamatan_id": "730910",
+    "pos_code": "90524"
+  },
+  {
+    "id": "7309102003",
+    "kode": "73.09.10.2003",
+    "kode_tanpa_titik": "7309102003",
+    "nama": "LIMAPOCCOE",
+    "nama_normal": "Limapoccoe",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7309",
+    "kecamatan_id": "730910",
+    "pos_code": "90524"
+  },
+  {
+    "id": "7309102005",
+    "kode": "73.09.10.2005",
+    "kode_tanpa_titik": "7309102005",
+    "nama": "ROMPEGADING (ROMPE GADING)",
+    "nama_normal": "Rompegading (rompe Gading)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7309",
+    "kecamatan_id": "730910",
+    "pos_code": "90524"
+  },
+  {
+    "id": "7309102006",
+    "kode": "73.09.10.2006",
+    "kode_tanpa_titik": "7309102006",
+    "nama": "BAJI PA'MAI",
+    "nama_normal": "Baji Pa'mai",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7309",
+    "kecamatan_id": "730910",
+    "pos_code": "90524"
+  }
+]

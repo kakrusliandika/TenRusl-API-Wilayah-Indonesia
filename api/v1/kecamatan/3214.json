@@ -1,0 +1,172 @@
+[
+  {
+    "id": "321412",
+    "kode": "32.14.12",
+    "kode_tanpa_titik": "321412",
+    "nama": "BABAKANCIKAO",
+    "nama_normal": "Babakancikao",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3214"
+  },
+  {
+    "id": "321402",
+    "kode": "32.14.02",
+    "kode_tanpa_titik": "321402",
+    "nama": "CAMPAKA",
+    "nama_normal": "Campaka",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3214"
+  },
+  {
+    "id": "321413",
+    "kode": "32.14.13",
+    "kode_tanpa_titik": "321413",
+    "nama": "BUNGURSARI",
+    "nama_normal": "Bungursari",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3214"
+  },
+  {
+    "id": "321411",
+    "kode": "32.14.11",
+    "kode_tanpa_titik": "321411",
+    "nama": "BOJONG",
+    "nama_normal": "Bojong",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3214"
+  },
+  {
+    "id": "321414",
+    "kode": "32.14.14",
+    "kode_tanpa_titik": "321414",
+    "nama": "CIBATU",
+    "nama_normal": "Cibatu",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3214"
+  },
+  {
+    "id": "321403",
+    "kode": "32.14.03",
+    "kode_tanpa_titik": "321403",
+    "nama": "JATILUHUR",
+    "nama_normal": "Jatiluhur",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3214"
+  },
+  {
+    "id": "321406",
+    "kode": "32.14.06",
+    "kode_tanpa_titik": "321406",
+    "nama": "DARANGDAN",
+    "nama_normal": "Darangdan",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3214"
+  },
+  {
+    "id": "321417",
+    "kode": "32.14.17",
+    "kode_tanpa_titik": "321417",
+    "nama": "KIARAPEDES",
+    "nama_normal": "Kiarapedes",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3214"
+  },
+  {
+    "id": "321407",
+    "kode": "32.14.07",
+    "kode_tanpa_titik": "321407",
+    "nama": "MANIIS",
+    "nama_normal": "Maniis",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3214"
+  },
+  {
+    "id": "321410",
+    "kode": "32.14.10",
+    "kode_tanpa_titik": "321410",
+    "nama": "PASAWAHAN",
+    "nama_normal": "Pasawahan",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3214"
+  },
+  {
+    "id": "321404",
+    "kode": "32.14.04",
+    "kode_tanpa_titik": "321404",
+    "nama": "PLERED",
+    "nama_normal": "Plered",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3214"
+  },
+  {
+    "id": "321416",
+    "kode": "32.14.16",
+    "kode_tanpa_titik": "321416",
+    "nama": "PONDOKSALAM",
+    "nama_normal": "Pondoksalam",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3214"
+  },
+  {
+    "id": "321401",
+    "kode": "32.14.01",
+    "kode_tanpa_titik": "321401",
+    "nama": "PURWAKARTA",
+    "nama_normal": "Purwakarta",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3214"
+  },
+  {
+    "id": "321415",
+    "kode": "32.14.15",
+    "kode_tanpa_titik": "321415",
+    "nama": "SUKASARI",
+    "nama_normal": "Sukasari",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3214"
+  },
+  {
+    "id": "321405",
+    "kode": "32.14.05",
+    "kode_tanpa_titik": "321405",
+    "nama": "SUKATANI",
+    "nama_normal": "Sukatani",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3214"
+  },
+  {
+    "id": "321408",
+    "kode": "32.14.08",
+    "kode_tanpa_titik": "321408",
+    "nama": "TEGALWARU (TEGAL WARU)",
+    "nama_normal": "Tegalwaru (tegal Waru)",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3214"
+  },
+  {
+    "id": "321409",
+    "kode": "32.14.09",
+    "kode_tanpa_titik": "321409",
+    "nama": "WANAYASA",
+    "nama_normal": "Wanayasa",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3214"
+  }
+]

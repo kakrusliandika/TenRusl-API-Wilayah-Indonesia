@@ -1,0 +1,142 @@
+[
+  {
+    "id": "140808",
+    "kode": "14.08.08",
+    "kode_tanpa_titik": "140808",
+    "nama": "BUNGA RAYA",
+    "nama_normal": "Bunga Raya",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1408"
+  },
+  {
+    "id": "140806",
+    "kode": "14.08.06",
+    "kode_tanpa_titik": "140806",
+    "nama": "DAYUN",
+    "nama_normal": "Dayun",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1408"
+  },
+  {
+    "id": "140810",
+    "kode": "14.08.10",
+    "kode_tanpa_titik": "140810",
+    "nama": "KANDIS",
+    "nama_normal": "Kandis",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1408"
+  },
+  {
+    "id": "140807",
+    "kode": "14.08.07",
+    "kode_tanpa_titik": "140807",
+    "nama": "KERINCI KANAN",
+    "nama_normal": "Kerinci Kanan",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1408"
+  },
+  {
+    "id": "140809",
+    "kode": "14.08.09",
+    "kode_tanpa_titik": "140809",
+    "nama": "KOTO GASIB",
+    "nama_normal": "Koto Gasib",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1408"
+  },
+  {
+    "id": "140813",
+    "kode": "14.08.13",
+    "kode_tanpa_titik": "140813",
+    "nama": "MEMPURA",
+    "nama_normal": "Mempura",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1408"
+  },
+  {
+    "id": "140811",
+    "kode": "14.08.11",
+    "kode_tanpa_titik": "140811",
+    "nama": "LUBUK DALAM",
+    "nama_normal": "Lubuk Dalam",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1408"
+  },
+  {
+    "id": "140803",
+    "kode": "14.08.03",
+    "kode_tanpa_titik": "140803",
+    "nama": "MINAS",
+    "nama_normal": "Minas",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1408"
+  },
+  {
+    "id": "140814",
+    "kode": "14.08.14",
+    "kode_tanpa_titik": "140814",
+    "nama": "PUSAKO",
+    "nama_normal": "Pusako",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1408"
+  },
+  {
+    "id": "140812",
+    "kode": "14.08.12",
+    "kode_tanpa_titik": "140812",
+    "nama": "SABAK AUH",
+    "nama_normal": "Sabak Auh",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1408"
+  },
+  {
+    "id": "140801",
+    "kode": "14.08.01",
+    "kode_tanpa_titik": "140801",
+    "nama": "SIAK",
+    "nama_normal": "Siak",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1408"
+  },
+  {
+    "id": "140802",
+    "kode": "14.08.02",
+    "kode_tanpa_titik": "140802",
+    "nama": "SUNGAI APIT",
+    "nama_normal": "Sungai Apit",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1408"
+  },
+  {
+    "id": "140805",
+    "kode": "14.08.05",
+    "kode_tanpa_titik": "140805",
+    "nama": "SUNGAI MANDAU",
+    "nama_normal": "Sungai Mandau",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1408"
+  },
+  {
+    "id": "140804",
+    "kode": "14.08.04",
+    "kode_tanpa_titik": "140804",
+    "nama": "TUALANG",
+    "nama_normal": "Tualang",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1408"
+  }
+]

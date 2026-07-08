@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1405112005",
+    "kode": "14.05.11.2005",
+    "kode_tanpa_titik": "1405112005",
+    "nama": "KIAB JAYA",
+    "nama_normal": "Kiab Jaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1405",
+    "kecamatan_id": "140511",
+    "pos_code": "28383"
+  },
+  {
+    "id": "1405112002",
+    "kode": "14.05.11.2002",
+    "kode_tanpa_titik": "1405112002",
+    "nama": "LUBUK OGUNG",
+    "nama_normal": "Lubuk Ogung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1405",
+    "kecamatan_id": "140511",
+    "pos_code": "28383"
+  },
+  {
+    "id": "1405112004",
+    "kode": "14.05.11.2004",
+    "kode_tanpa_titik": "1405112004",
+    "nama": "MUDA SETIA",
+    "nama_normal": "Muda Setia",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1405",
+    "kecamatan_id": "140511",
+    "pos_code": "28383"
+  },
+  {
+    "id": "1405111001",
+    "kode": "14.05.11.1001",
+    "kode_tanpa_titik": "1405111001",
+    "nama": "SEI KIJANG",
+    "nama_normal": "Sei Kijang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1405",
+    "kecamatan_id": "140511",
+    "pos_code": "28383"
+  },
+  {
+    "id": "1405112003",
+    "kode": "14.05.11.2003",
+    "kode_tanpa_titik": "1405112003",
+    "nama": "SIMPANG BERINGIN",
+    "nama_normal": "Simpang Beringin",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1405",
+    "kecamatan_id": "140511",
+    "pos_code": "28383"
+  }
+]

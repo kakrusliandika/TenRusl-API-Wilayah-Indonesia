@@ -1,0 +1,52 @@
+[
+  {
+    "id": "510105",
+    "kode": "51.01.05",
+    "kode_tanpa_titik": "510105",
+    "nama": "JEMBRANA",
+    "nama_normal": "Jembrana",
+    "level": "kecamatan",
+    "provinsi_id": "51",
+    "kabupaten_id": "5101"
+  },
+  {
+    "id": "510102",
+    "kode": "51.01.02",
+    "kode_tanpa_titik": "510102",
+    "nama": "MENDOYO",
+    "nama_normal": "Mendoyo",
+    "level": "kecamatan",
+    "provinsi_id": "51",
+    "kabupaten_id": "5101"
+  },
+  {
+    "id": "510104",
+    "kode": "51.01.04",
+    "kode_tanpa_titik": "510104",
+    "nama": "MELAYA",
+    "nama_normal": "Melaya",
+    "level": "kecamatan",
+    "provinsi_id": "51",
+    "kabupaten_id": "5101"
+  },
+  {
+    "id": "510103",
+    "kode": "51.01.03",
+    "kode_tanpa_titik": "510103",
+    "nama": "PEKUTATAN",
+    "nama_normal": "Pekutatan",
+    "level": "kecamatan",
+    "provinsi_id": "51",
+    "kabupaten_id": "5101"
+  },
+  {
+    "id": "510101",
+    "kode": "51.01.01",
+    "kode_tanpa_titik": "510101",
+    "nama": "NEGARA",
+    "nama_normal": "Negara",
+    "level": "kecamatan",
+    "provinsi_id": "51",
+    "kabupaten_id": "5101"
+  }
+]

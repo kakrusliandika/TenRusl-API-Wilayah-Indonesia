@@ -1,0 +1,67 @@
+[
+  {
+    "id": "9301132002",
+    "kode": "93.01.13.2002",
+    "kode_tanpa_titik": "9301132002",
+    "nama": "BAAD",
+    "nama_normal": "Baad",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9301",
+    "kecamatan_id": "930113",
+    "pos_code": "99644"
+  },
+  {
+    "id": "9301132005",
+    "kode": "93.01.13.2005",
+    "kode_tanpa_titik": "9301132005",
+    "nama": "KAISAH",
+    "nama_normal": "Kaisah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9301",
+    "kecamatan_id": "930113",
+    "pos_code": "99644"
+  },
+  {
+    "id": "9301132001",
+    "kode": "93.01.13.2001",
+    "kode_tanpa_titik": "9301132001",
+    "nama": "KOA",
+    "nama_normal": "Koa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9301",
+    "kecamatan_id": "930113",
+    "pos_code": "99644"
+  },
+  {
+    "id": "9301132003",
+    "kode": "93.01.13.2003",
+    "kode_tanpa_titik": "9301132003",
+    "nama": "SENEGI",
+    "nama_normal": "Senegi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9301",
+    "kecamatan_id": "930113",
+    "pos_code": "99644"
+  },
+  {
+    "id": "9301132004",
+    "kode": "93.01.13.2004",
+    "kode_tanpa_titik": "9301132004",
+    "nama": "WAYAU (WAYAO/WAJAU)",
+    "nama_normal": "Wayau (wayao/wajau)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9301",
+    "kecamatan_id": "930113",
+    "pos_code": "99644"
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "5304232001",
+    "kode": "53.04.23.2001",
+    "kode_tanpa_titik": "5304232001",
+    "nama": "DUBESI",
+    "nama_normal": "Dubesi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5304",
+    "kecamatan_id": "530423",
+    "pos_code": "85751"
+  },
+  {
+    "id": "5304232003",
+    "kode": "53.04.23.2003",
+    "kode_tanpa_titik": "5304232003",
+    "nama": "FOHOEKA",
+    "nama_normal": "Fohoeka",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5304",
+    "kecamatan_id": "530423",
+    "pos_code": "85751"
+  },
+  {
+    "id": "5304232004",
+    "kode": "53.04.23.2004",
+    "kode_tanpa_titik": "5304232004",
+    "nama": "NANAENOE",
+    "nama_normal": "Nanaenoe",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5304",
+    "kecamatan_id": "530423",
+    "pos_code": "85751"
+  },
+  {
+    "id": "5304232002",
+    "kode": "53.04.23.2002",
+    "kode_tanpa_titik": "5304232002",
+    "nama": "NANAET",
+    "nama_normal": "Nanaet",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5304",
+    "kecamatan_id": "530423",
+    "pos_code": "85751"
+  }
+]

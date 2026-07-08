@@ -1,0 +1,52 @@
+[
+  {
+    "id": "187202",
+    "kode": "18.72.02",
+    "kode_tanpa_titik": "187202",
+    "nama": "METRO UTARA",
+    "nama_normal": "Metro Utara",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1872"
+  },
+  {
+    "id": "187203",
+    "kode": "18.72.03",
+    "kode_tanpa_titik": "187203",
+    "nama": "METRO BARAT",
+    "nama_normal": "Metro Barat",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1872"
+  },
+  {
+    "id": "187201",
+    "kode": "18.72.01",
+    "kode_tanpa_titik": "187201",
+    "nama": "METRO PUSAT",
+    "nama_normal": "Metro Pusat",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1872"
+  },
+  {
+    "id": "187205",
+    "kode": "18.72.05",
+    "kode_tanpa_titik": "187205",
+    "nama": "METRO SELATAN",
+    "nama_normal": "Metro Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1872"
+  },
+  {
+    "id": "187204",
+    "kode": "18.72.04",
+    "kode_tanpa_titik": "187204",
+    "nama": "METRO TIMUR",
+    "nama_normal": "Metro Timur",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1872"
+  }
+]

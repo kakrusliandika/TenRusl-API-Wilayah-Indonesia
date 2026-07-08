@@ -1,0 +1,93 @@
+[
+  {
+    "id": "7315081001",
+    "kode": "73.15.08.1001",
+    "kode_tanpa_titik": "7315081001",
+    "nama": "CEMPA",
+    "nama_normal": "Cempa",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7315",
+    "kecamatan_id": "731508",
+    "pos_code": "91262"
+  },
+  {
+    "id": "7315082002",
+    "kode": "73.15.08.2002",
+    "kode_tanpa_titik": "7315082002",
+    "nama": "MANGKI",
+    "nama_normal": "Mangki",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7315",
+    "kecamatan_id": "731508",
+    "pos_code": "91262"
+  },
+  {
+    "id": "7315082003",
+    "kode": "73.15.08.2003",
+    "kode_tanpa_titik": "7315082003",
+    "nama": "MATUNRU TUNRUE (MATTUNRU TUNRUE)",
+    "nama_normal": "Matunru Tunrue (mattunru Tunrue)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7315",
+    "kecamatan_id": "731508",
+    "pos_code": "91262"
+  },
+  {
+    "id": "7315082006",
+    "kode": "73.15.08.2006",
+    "kode_tanpa_titik": "7315082006",
+    "nama": "SALIPOLO",
+    "nama_normal": "Salipolo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7315",
+    "kecamatan_id": "731508",
+    "pos_code": "91262"
+  },
+  {
+    "id": "7315082004",
+    "kode": "73.15.08.2004",
+    "kode_tanpa_titik": "7315082004",
+    "nama": "SIKKUALE",
+    "nama_normal": "Sikkuale",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7315",
+    "kecamatan_id": "731508",
+    "pos_code": "91262"
+  },
+  {
+    "id": "7315082005",
+    "kode": "73.15.08.2005",
+    "kode_tanpa_titik": "7315082005",
+    "nama": "TADANGPALIE (TADANG PALIE)",
+    "nama_normal": "Tadangpalie (tadang Palie)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7315",
+    "kecamatan_id": "731508",
+    "pos_code": "91262"
+  },
+  {
+    "id": "7315082007",
+    "kode": "73.15.08.2007",
+    "kode_tanpa_titik": "7315082007",
+    "nama": "TANRA TUO",
+    "nama_normal": "Tanra Tuo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7315",
+    "kecamatan_id": "731508",
+    "pos_code": "91262"
+  }
+]

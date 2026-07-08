@@ -1,0 +1,152 @@
+[
+  {
+    "id": "332502",
+    "kode": "33.25.02",
+    "kode_tanpa_titik": "332502",
+    "nama": "BANDAR",
+    "nama_normal": "Bandar",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3325"
+  },
+  {
+    "id": "332505",
+    "kode": "33.25.05",
+    "kode_tanpa_titik": "332505",
+    "nama": "BAWANG",
+    "nama_normal": "Bawang",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3325"
+  },
+  {
+    "id": "332515",
+    "kode": "33.25.15",
+    "kode_tanpa_titik": "332515",
+    "nama": "BANYUPUTIH",
+    "nama_normal": "Banyuputih",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3325"
+  },
+  {
+    "id": "332511",
+    "kode": "33.25.11",
+    "kode_tanpa_titik": "332511",
+    "nama": "BATANG",
+    "nama_normal": "Batang",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3325"
+  },
+  {
+    "id": "332503",
+    "kode": "33.25.03",
+    "kode_tanpa_titik": "332503",
+    "nama": "BLADO",
+    "nama_normal": "Blado",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3325"
+  },
+  {
+    "id": "332507",
+    "kode": "33.25.07",
+    "kode_tanpa_titik": "332507",
+    "nama": "GRINGSING",
+    "nama_normal": "Gringsing",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3325"
+  },
+  {
+    "id": "332513",
+    "kode": "33.25.13",
+    "kode_tanpa_titik": "332513",
+    "nama": "KANDEMAN",
+    "nama_normal": "Kandeman",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3325"
+  },
+  {
+    "id": "332508",
+    "kode": "33.25.08",
+    "kode_tanpa_titik": "332508",
+    "nama": "LIMPUNG",
+    "nama_normal": "Limpung",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3325"
+  },
+  {
+    "id": "332514",
+    "kode": "33.25.14",
+    "kode_tanpa_titik": "332514",
+    "nama": "PECALUNGAN",
+    "nama_normal": "Pecalungan",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3325"
+  },
+  {
+    "id": "332504",
+    "kode": "33.25.04",
+    "kode_tanpa_titik": "332504",
+    "nama": "REBAN",
+    "nama_normal": "Reban",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3325"
+  },
+  {
+    "id": "332509",
+    "kode": "33.25.09",
+    "kode_tanpa_titik": "332509",
+    "nama": "SUBAH",
+    "nama_normal": "Subah",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3325"
+  },
+  {
+    "id": "332501",
+    "kode": "33.25.01",
+    "kode_tanpa_titik": "332501",
+    "nama": "WONOTUNGGAL",
+    "nama_normal": "Wonotunggal",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3325"
+  },
+  {
+    "id": "332510",
+    "kode": "33.25.10",
+    "kode_tanpa_titik": "332510",
+    "nama": "TULIS",
+    "nama_normal": "Tulis",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3325"
+  },
+  {
+    "id": "332506",
+    "kode": "33.25.06",
+    "kode_tanpa_titik": "332506",
+    "nama": "TERSONO",
+    "nama_normal": "Tersono",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3325"
+  },
+  {
+    "id": "332512",
+    "kode": "33.25.12",
+    "kode_tanpa_titik": "332512",
+    "nama": "WARUNGASEM",
+    "nama_normal": "Warungasem",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3325"
+  }
+]

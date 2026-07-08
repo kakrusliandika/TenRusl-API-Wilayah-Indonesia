@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1471111001",
+    "kode": "14.71.11.1001",
+    "kode_tanpa_titik": "1471111001",
+    "nama": "TAMPAN",
+    "nama_normal": "Tampan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1471",
+    "kecamatan_id": "147111",
+    "pos_code": "28292"
+  },
+  {
+    "id": "1471111007",
+    "kode": "14.71.11.1007",
+    "kode_tanpa_titik": "1471111007",
+    "nama": "TIRTASIAK",
+    "nama_normal": "Tirtasiak",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1471",
+    "kecamatan_id": "147111",
+    "pos_code": "28292"
+  },
+  {
+    "id": "1471111004",
+    "kode": "14.71.11.1004",
+    "kode_tanpa_titik": "1471111004",
+    "nama": "AIR HITAM",
+    "nama_normal": "Air Hitam",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1471",
+    "kecamatan_id": "147111",
+    "pos_code": "28292"
+  },
+  {
+    "id": "1471111005",
+    "kode": "14.71.11.1005",
+    "kode_tanpa_titik": "1471111005",
+    "nama": "BANDARRAYA",
+    "nama_normal": "Bandarraya",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1471",
+    "kecamatan_id": "147111",
+    "pos_code": "28292"
+  },
+  {
+    "id": "1471111003",
+    "kode": "14.71.11.1003",
+    "kode_tanpa_titik": "1471111003",
+    "nama": "LABUH BARU BARAT",
+    "nama_normal": "Labuh Baru Barat",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1471",
+    "kecamatan_id": "147111",
+    "pos_code": "28292"
+  },
+  {
+    "id": "1471111002",
+    "kode": "14.71.11.1002",
+    "kode_tanpa_titik": "1471111002",
+    "nama": "LABUH BARU TIMUR",
+    "nama_normal": "Labuh Baru Timur",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1471",
+    "kecamatan_id": "147111",
+    "pos_code": "28292"
+  }
+]

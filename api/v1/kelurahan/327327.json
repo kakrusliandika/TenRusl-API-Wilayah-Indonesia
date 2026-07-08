@@ -1,0 +1,54 @@
+[
+  {
+    "id": "3273271001",
+    "kode": "32.73.27.1001",
+    "kode_tanpa_titik": "3273271001",
+    "nama": "CIMENERANG (CIMINCRANG)",
+    "nama_normal": "Cimenerang (cimincrang)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327327",
+    "pos_code": "40294"
+  },
+  {
+    "id": "3273271002",
+    "kode": "32.73.27.1002",
+    "kode_tanpa_titik": "3273271002",
+    "nama": "CISANTREN KIDUL (CISARANTEN KIDUL)",
+    "nama_normal": "Cisantren Kidul (cisaranten Kidul)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327327",
+    "pos_code": "40294"
+  },
+  {
+    "id": "3273271003",
+    "kode": "32.73.27.1003",
+    "kode_tanpa_titik": "3273271003",
+    "nama": "RANCABOLANG (RANCABALONG)",
+    "nama_normal": "Rancabolang (rancabalong)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327327",
+    "pos_code": "40294"
+  },
+  {
+    "id": "3273271004",
+    "kode": "32.73.27.1004",
+    "kode_tanpa_titik": "3273271004",
+    "nama": "RANCANUMPANG",
+    "nama_normal": "Rancanumpang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327327",
+    "pos_code": "40294"
+  }
+]

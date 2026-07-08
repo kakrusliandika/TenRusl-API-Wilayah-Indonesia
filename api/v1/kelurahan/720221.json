@@ -1,0 +1,67 @@
+[
+  {
+    "id": "7202211002",
+    "kode": "72.02.21.1002",
+    "kode_tanpa_titik": "7202211002",
+    "nama": "BUKIT BAMBU",
+    "nama_normal": "Bukit Bambu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7202",
+    "kecamatan_id": "720221",
+    "pos_code": "94614"
+  },
+  {
+    "id": "7202211003",
+    "kode": "72.02.21.1003",
+    "kode_tanpa_titik": "7202211003",
+    "nama": "KAWUA",
+    "nama_normal": "Kawua",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7202",
+    "kecamatan_id": "720221",
+    "pos_code": "94619"
+  },
+  {
+    "id": "7202211005",
+    "kode": "72.02.21.1005",
+    "kode_tanpa_titik": "7202211005",
+    "nama": "LEMBAMAWO (LEMBOMAWO)",
+    "nama_normal": "Lembamawo (lembomawo)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7202",
+    "kecamatan_id": "720221",
+    "pos_code": "94617"
+  },
+  {
+    "id": "7202211004",
+    "kode": "72.02.21.1004",
+    "kode_tanpa_titik": "7202211004",
+    "nama": "RONONONCU (RANONONCU)",
+    "nama_normal": "Ronononcu (ranononcu)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7202",
+    "kecamatan_id": "720221",
+    "pos_code": "94619"
+  },
+  {
+    "id": "7202211001",
+    "kode": "72.02.21.1001",
+    "kode_tanpa_titik": "7202211001",
+    "nama": "SAYO",
+    "nama_normal": "Sayo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7202",
+    "kecamatan_id": "720221",
+    "pos_code": "94613"
+  }
+]

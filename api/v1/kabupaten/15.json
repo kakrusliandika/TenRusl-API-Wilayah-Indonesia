@@ -1,0 +1,112 @@
+[
+  {
+    "id": "1503",
+    "kode": "15.03",
+    "kode_tanpa_titik": "1503",
+    "nama": "SAROLANGUN",
+    "nama_normal": "Sarolangun",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "15"
+  },
+  {
+    "id": "1504",
+    "kode": "15.04",
+    "kode_tanpa_titik": "1504",
+    "nama": "BATANGHARI",
+    "nama_normal": "Batanghari",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "15"
+  },
+  {
+    "id": "1571",
+    "kode": "15.71",
+    "kode_tanpa_titik": "1571",
+    "nama": "JAMBI",
+    "nama_normal": "Jambi",
+    "jenis": "kota",
+    "level": "kabupaten",
+    "provinsi_id": "15"
+  },
+  {
+    "id": "1508",
+    "kode": "15.08",
+    "kode_tanpa_titik": "1508",
+    "nama": "BUNGO",
+    "nama_normal": "Bungo",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "15"
+  },
+  {
+    "id": "1572",
+    "kode": "15.72",
+    "kode_tanpa_titik": "1572",
+    "nama": "SUNGAI PENUH",
+    "nama_normal": "Sungai Penuh",
+    "jenis": "kota",
+    "level": "kabupaten",
+    "provinsi_id": "15"
+  },
+  {
+    "id": "1501",
+    "kode": "15.01",
+    "kode_tanpa_titik": "1501",
+    "nama": "KERINCI",
+    "nama_normal": "Kerinci",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "15"
+  },
+  {
+    "id": "1506",
+    "kode": "15.06",
+    "kode_tanpa_titik": "1506",
+    "nama": "TANJUNG JABUNG BARAT",
+    "nama_normal": "Tanjung Jabung Barat",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "15"
+  },
+  {
+    "id": "1507",
+    "kode": "15.07",
+    "kode_tanpa_titik": "1507",
+    "nama": "TANJUNG JABUNG TIMUR",
+    "nama_normal": "Tanjung Jabung Timur",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "15"
+  },
+  {
+    "id": "1509",
+    "kode": "15.09",
+    "kode_tanpa_titik": "1509",
+    "nama": "TEBO",
+    "nama_normal": "Tebo",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "15"
+  },
+  {
+    "id": "1502",
+    "kode": "15.02",
+    "kode_tanpa_titik": "1502",
+    "nama": "MERANGIN",
+    "nama_normal": "Merangin",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "15"
+  },
+  {
+    "id": "1505",
+    "kode": "15.05",
+    "kode_tanpa_titik": "1505",
+    "nama": "MUARO JAMBI",
+    "nama_normal": "Muaro Jambi",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "15"
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "id": "1471031001",
+    "kode": "14.71.03.1001",
+    "kode_tanpa_titik": "1471031001",
+    "nama": "CINTA RAJA",
+    "nama_normal": "Cinta Raja",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1471",
+    "kecamatan_id": "147103",
+    "pos_code": "28131"
+  },
+  {
+    "id": "1471031002",
+    "kode": "14.71.03.1002",
+    "kode_tanpa_titik": "1471031002",
+    "nama": "SUKA MULIA (SUKAMULYA)",
+    "nama_normal": "Suka Mulia (sukamulya)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1471",
+    "kecamatan_id": "147103",
+    "pos_code": "28133"
+  },
+  {
+    "id": "1471031003",
+    "kode": "14.71.03.1003",
+    "kode_tanpa_titik": "1471031003",
+    "nama": "SUKAMAJU (SUKA MAJU)",
+    "nama_normal": "Sukamaju (suka Maju)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1471",
+    "kecamatan_id": "147103",
+    "pos_code": "28132"
+  }
+]

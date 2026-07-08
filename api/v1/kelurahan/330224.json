@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3302241003",
+    "kode": "33.02.24.1003",
+    "kode_tanpa_titik": "3302241003",
+    "nama": "BERKOH",
+    "nama_normal": "Berkoh",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3302",
+    "kecamatan_id": "330224",
+    "pos_code": "53146"
+  },
+  {
+    "id": "3302241001",
+    "kode": "33.02.24.1001",
+    "kode_tanpa_titik": "3302241001",
+    "nama": "KARANGKLESEM (KARANG KLESEM)",
+    "nama_normal": "Karangklesem (karang Klesem)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3302",
+    "kecamatan_id": "330224",
+    "pos_code": "53144"
+  },
+  {
+    "id": "3302241006",
+    "kode": "33.02.24.1006",
+    "kode_tanpa_titik": "3302241006",
+    "nama": "KARANGPUCUNG (KARANG PUCUNG)",
+    "nama_normal": "Karangpucung (karang Pucung)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3302",
+    "kecamatan_id": "330224",
+    "pos_code": "53142"
+  },
+  {
+    "id": "3302241004",
+    "kode": "33.02.24.1004",
+    "kode_tanpa_titik": "3302241004",
+    "nama": "PURWOKERTO KIDUL",
+    "nama_normal": "Purwokerto Kidul",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3302",
+    "kecamatan_id": "330224",
+    "pos_code": "53147"
+  },
+  {
+    "id": "3302241005",
+    "kode": "33.02.24.1005",
+    "kode_tanpa_titik": "3302241005",
+    "nama": "PURWOKERTO KULON",
+    "nama_normal": "Purwokerto Kulon",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3302",
+    "kecamatan_id": "330224",
+    "pos_code": "53141"
+  },
+  {
+    "id": "3302241007",
+    "kode": "33.02.24.1007",
+    "kode_tanpa_titik": "3302241007",
+    "nama": "TANJUNG",
+    "nama_normal": "Tanjung",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3302",
+    "kecamatan_id": "330224",
+    "pos_code": "53144"
+  },
+  {
+    "id": "3302241002",
+    "kode": "33.02.24.1002",
+    "kode_tanpa_titik": "3302241002",
+    "nama": "TELUK",
+    "nama_normal": "Teluk",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3302",
+    "kecamatan_id": "330224",
+    "pos_code": "53145"
+  }
+]

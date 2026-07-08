@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3216032002",
+    "kode": "32.16.03.2002",
+    "kode_tanpa_titik": "3216032002",
+    "nama": "SUKABUDI",
+    "nama_normal": "Sukabudi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321603",
+    "pos_code": "17620"
+  },
+  {
+    "id": "3216032003",
+    "kode": "32.16.03.2003",
+    "kode_tanpa_titik": "3216032003",
+    "nama": "SUKADAYA",
+    "nama_normal": "Sukadaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321603",
+    "pos_code": "17620"
+  },
+  {
+    "id": "3216032005",
+    "kode": "32.16.03.2005",
+    "kode_tanpa_titik": "3216032005",
+    "nama": "SUKAKERTA",
+    "nama_normal": "Sukakerta",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321603",
+    "pos_code": "17620"
+  },
+  {
+    "id": "3216032007",
+    "kode": "32.16.03.2007",
+    "kode_tanpa_titik": "3216032007",
+    "nama": "SUKAMEKAR",
+    "nama_normal": "Sukamekar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321603",
+    "pos_code": "17620"
+  },
+  {
+    "id": "3216032001",
+    "kode": "32.16.03.2001",
+    "kode_tanpa_titik": "3216032001",
+    "nama": "SUKARINGIN",
+    "nama_normal": "Sukaringin",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321603",
+    "pos_code": "17620"
+  },
+  {
+    "id": "3216032006",
+    "kode": "32.16.03.2006",
+    "kode_tanpa_titik": "3216032006",
+    "nama": "SUKATENANG",
+    "nama_normal": "Sukatenang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321603",
+    "pos_code": "17620"
+  },
+  {
+    "id": "3216032004",
+    "kode": "32.16.03.2004",
+    "kode_tanpa_titik": "3216032004",
+    "nama": "SUKAWANGI",
+    "nama_normal": "Sukawangi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321603",
+    "pos_code": "17620"
+  }
+]

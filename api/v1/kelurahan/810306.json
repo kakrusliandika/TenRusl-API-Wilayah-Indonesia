@@ -1,0 +1,80 @@
+[
+  {
+    "id": "8103062006",
+    "kode": "81.03.06.2006",
+    "kode_tanpa_titik": "8103062006",
+    "nama": "ADODO FORDATA",
+    "nama_normal": "Adodo Fordata",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8103",
+    "kecamatan_id": "810306",
+    "pos_code": "97466"
+  },
+  {
+    "id": "8103062003",
+    "kode": "81.03.06.2003",
+    "kode_tanpa_titik": "8103062003",
+    "nama": "AWEAR",
+    "nama_normal": "Awear",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8103",
+    "kecamatan_id": "810306",
+    "pos_code": "97466"
+  },
+  {
+    "id": "8103062001",
+    "kode": "81.03.06.2001",
+    "kode_tanpa_titik": "8103062001",
+    "nama": "ROMEAN",
+    "nama_normal": "Romean",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8103",
+    "kecamatan_id": "810306",
+    "pos_code": "97466"
+  },
+  {
+    "id": "8103062002",
+    "kode": "81.03.06.2002",
+    "kode_tanpa_titik": "8103062002",
+    "nama": "RUMNGEUR",
+    "nama_normal": "Rumngeur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8103",
+    "kecamatan_id": "810306",
+    "pos_code": "97466"
+  },
+  {
+    "id": "8103062004",
+    "kode": "81.03.06.2004",
+    "kode_tanpa_titik": "8103062004",
+    "nama": "SOFYANIN",
+    "nama_normal": "Sofyanin",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8103",
+    "kecamatan_id": "810306",
+    "pos_code": "97466"
+  },
+  {
+    "id": "8103062005",
+    "kode": "81.03.06.2005",
+    "kode_tanpa_titik": "8103062005",
+    "nama": "WALERANG",
+    "nama_normal": "Walerang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8103",
+    "kecamatan_id": "810306",
+    "pos_code": "97466"
+  }
+]

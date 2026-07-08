@@ -1,0 +1,62 @@
+[
+  {
+    "id": "531215",
+    "kode": "53.12.15",
+    "kode_tanpa_titik": "531215",
+    "nama": "KOTA WAIKABUBAK",
+    "nama_normal": "Kota Waikabubak",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5312"
+  },
+  {
+    "id": "531212",
+    "kode": "53.12.12",
+    "kode_tanpa_titik": "531212",
+    "nama": "LAMBOYA",
+    "nama_normal": "Lamboya",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5312"
+  },
+  {
+    "id": "531210",
+    "kode": "53.12.10",
+    "kode_tanpa_titik": "531210",
+    "nama": "LOLI",
+    "nama_normal": "Loli",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5312"
+  },
+  {
+    "id": "531218",
+    "kode": "53.12.18",
+    "kode_tanpa_titik": "531218",
+    "nama": "LABOYA BARAT (LAMBOYA BARAT)",
+    "nama_normal": "Laboya Barat (lamboya Barat)",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5312"
+  },
+  {
+    "id": "531204",
+    "kode": "53.12.04",
+    "kode_tanpa_titik": "531204",
+    "nama": "TANA RIGHU",
+    "nama_normal": "Tana Righu",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5312"
+  },
+  {
+    "id": "531211",
+    "kode": "53.12.11",
+    "kode_tanpa_titik": "531211",
+    "nama": "WANOKAKA",
+    "nama_normal": "Wanokaka",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5312"
+  }
+]

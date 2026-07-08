@@ -1,0 +1,182 @@
+[
+  {
+    "id": "351515",
+    "kode": "35.15.15",
+    "kode_tanpa_titik": "351515",
+    "nama": "BUDURAN",
+    "nama_normal": "Buduran",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3515"
+  },
+  {
+    "id": "351507",
+    "kode": "35.15.07",
+    "kode_tanpa_titik": "351507",
+    "nama": "CANDI",
+    "nama_normal": "Candi",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3515"
+  },
+  {
+    "id": "351505",
+    "kode": "35.15.05",
+    "kode_tanpa_titik": "351505",
+    "nama": "JABON",
+    "nama_normal": "Jabon",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3515"
+  },
+  {
+    "id": "351516",
+    "kode": "35.15.16",
+    "kode_tanpa_titik": "351516",
+    "nama": "GEDANGAN",
+    "nama_normal": "Gedangan",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3515"
+  },
+  {
+    "id": "351512",
+    "kode": "35.15.12",
+    "kode_tanpa_titik": "351512",
+    "nama": "BALONGBENDO",
+    "nama_normal": "Balongbendo",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3515"
+  },
+  {
+    "id": "351503",
+    "kode": "35.15.03",
+    "kode_tanpa_titik": "351503",
+    "nama": "KREMBUNG",
+    "nama_normal": "Krembung",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3515"
+  },
+  {
+    "id": "351511",
+    "kode": "35.15.11",
+    "kode_tanpa_titik": "351511",
+    "nama": "KRIAN",
+    "nama_normal": "Krian",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3515"
+  },
+  {
+    "id": "351504",
+    "kode": "35.15.04",
+    "kode_tanpa_titik": "351504",
+    "nama": "PORONG",
+    "nama_normal": "Porong",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3515"
+  },
+  {
+    "id": "351502",
+    "kode": "35.15.02",
+    "kode_tanpa_titik": "351502",
+    "nama": "PRAMBON",
+    "nama_normal": "Prambon",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3515"
+  },
+  {
+    "id": "351517",
+    "kode": "35.15.17",
+    "kode_tanpa_titik": "351517",
+    "nama": "SEDATI",
+    "nama_normal": "Sedati",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3515"
+  },
+  {
+    "id": "351514",
+    "kode": "35.15.14",
+    "kode_tanpa_titik": "351514",
+    "nama": "SUKODONO",
+    "nama_normal": "Sukodono",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3515"
+  },
+  {
+    "id": "351508",
+    "kode": "35.15.08",
+    "kode_tanpa_titik": "351508",
+    "nama": "SIDOARJO",
+    "nama_normal": "Sidoarjo",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3515"
+  },
+  {
+    "id": "351513",
+    "kode": "35.15.13",
+    "kode_tanpa_titik": "351513",
+    "nama": "TAMAN",
+    "nama_normal": "Taman",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3515"
+  },
+  {
+    "id": "351501",
+    "kode": "35.15.01",
+    "kode_tanpa_titik": "351501",
+    "nama": "TARIK",
+    "nama_normal": "Tarik",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3515"
+  },
+  {
+    "id": "351509",
+    "kode": "35.15.09",
+    "kode_tanpa_titik": "351509",
+    "nama": "TULANGAN",
+    "nama_normal": "Tulangan",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3515"
+  },
+  {
+    "id": "351510",
+    "kode": "35.15.10",
+    "kode_tanpa_titik": "351510",
+    "nama": "WONOAYU",
+    "nama_normal": "Wonoayu",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3515"
+  },
+  {
+    "id": "351506",
+    "kode": "35.15.06",
+    "kode_tanpa_titik": "351506",
+    "nama": "TANGGULANGIN",
+    "nama_normal": "Tanggulangin",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3515"
+  },
+  {
+    "id": "351518",
+    "kode": "35.15.18",
+    "kode_tanpa_titik": "351518",
+    "nama": "WARU",
+    "nama_normal": "Waru",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3515"
+  }
+]

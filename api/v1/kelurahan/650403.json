@@ -1,0 +1,67 @@
+[
+  {
+    "id": "6504032003",
+    "kode": "65.04.03.2003",
+    "kode_tanpa_titik": "6504032003",
+    "nama": "SAMBUNGAN",
+    "nama_normal": "Sambungan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6504",
+    "kecamatan_id": "650403",
+    "pos_code": "77451"
+  },
+  {
+    "id": "6504032005",
+    "kode": "65.04.03.2005",
+    "kode_tanpa_titik": "6504032005",
+    "nama": "SAMBUNGAN SELATAN",
+    "nama_normal": "Sambungan Selatan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6504",
+    "kecamatan_id": "650403",
+    "pos_code": "77451"
+  },
+  {
+    "id": "6504032001",
+    "kode": "65.04.03.2001",
+    "kode_tanpa_titik": "6504032001",
+    "nama": "TANAH MERAH",
+    "nama_normal": "Tanah Merah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6504",
+    "kecamatan_id": "650403",
+    "pos_code": "77451"
+  },
+  {
+    "id": "6504032004",
+    "kode": "65.04.03.2004",
+    "kode_tanpa_titik": "6504032004",
+    "nama": "TANAH MERAH BARAT",
+    "nama_normal": "Tanah Merah Barat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6504",
+    "kecamatan_id": "650403",
+    "pos_code": "77451"
+  },
+  {
+    "id": "6504032002",
+    "kode": "65.04.03.2002",
+    "kode_tanpa_titik": "6504032002",
+    "nama": "TENGKU DACING",
+    "nama_normal": "Tengku Dacing",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6504",
+    "kecamatan_id": "650403",
+    "pos_code": "77451"
+  }
+]

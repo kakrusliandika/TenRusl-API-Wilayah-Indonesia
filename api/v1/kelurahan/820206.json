@@ -1,0 +1,80 @@
+[
+  {
+    "id": "8202062006",
+    "kode": "82.02.06.2006",
+    "kode_tanpa_titik": "8202062006",
+    "nama": "BILIFITU",
+    "nama_normal": "Bilifitu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8202",
+    "kecamatan_id": "820206",
+    "pos_code": "97858"
+  },
+  {
+    "id": "8202062001",
+    "kode": "82.02.06.2001",
+    "kode_tanpa_titik": "8202062001",
+    "nama": "GEMIA",
+    "nama_normal": "Gemia",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8202",
+    "kecamatan_id": "820206",
+    "pos_code": "97858"
+  },
+  {
+    "id": "8202062011",
+    "kode": "82.02.06.2011",
+    "kode_tanpa_titik": "8202062011",
+    "nama": "MALIFORO",
+    "nama_normal": "Maliforo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8202",
+    "kecamatan_id": "820206",
+    "pos_code": "97858"
+  },
+  {
+    "id": "8202062008",
+    "kode": "82.02.06.2008",
+    "kode_tanpa_titik": "8202062008",
+    "nama": "PANTURA JAYA",
+    "nama_normal": "Pantura Jaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8202",
+    "kecamatan_id": "820206",
+    "pos_code": "97858"
+  },
+  {
+    "id": "8202062002",
+    "kode": "82.02.06.2002",
+    "kode_tanpa_titik": "8202062002",
+    "nama": "TEPELEO",
+    "nama_normal": "Tepeleo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8202",
+    "kecamatan_id": "820206",
+    "pos_code": "97858"
+  },
+  {
+    "id": "8202062007",
+    "kode": "82.02.06.2007",
+    "kode_tanpa_titik": "8202062007",
+    "nama": "TEPELEO BATUDUA",
+    "nama_normal": "Tepeleo Batudua",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8202",
+    "kecamatan_id": "820206",
+    "pos_code": "97858"
+  }
+]

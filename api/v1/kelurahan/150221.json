@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1502212005",
+    "kode": "15.02.21.2005",
+    "kode_tanpa_titik": "1502212005",
+    "nama": "LUBUK BUMBUN",
+    "nama_normal": "Lubuk Bumbun",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1502",
+    "kecamatan_id": "150221",
+    "pos_code": "37359"
+  },
+  {
+    "id": "1502212004",
+    "kode": "15.02.21.2004",
+    "kode_tanpa_titik": "1502212004",
+    "nama": "SIDO RUKUN",
+    "nama_normal": "Sido Rukun",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1502",
+    "kecamatan_id": "150221",
+    "pos_code": "37359"
+  },
+  {
+    "id": "1502212003",
+    "kode": "15.02.21.2003",
+    "kode_tanpa_titik": "1502212003",
+    "nama": "SUKO REJO",
+    "nama_normal": "Suko Rejo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1502",
+    "kecamatan_id": "150221",
+    "pos_code": "37359"
+  },
+  {
+    "id": "1502212002",
+    "kode": "15.02.21.2002",
+    "kode_tanpa_titik": "1502212002",
+    "nama": "SUMBER AGUNG",
+    "nama_normal": "Sumber Agung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1502",
+    "kecamatan_id": "150221",
+    "pos_code": "37359"
+  },
+  {
+    "id": "1502212001",
+    "kode": "15.02.21.2001",
+    "kode_tanpa_titik": "1502212001",
+    "nama": "TANJUNG REJO",
+    "nama_normal": "Tanjung Rejo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1502",
+    "kecamatan_id": "150221",
+    "pos_code": "37359"
+  },
+  {
+    "id": "1502212006",
+    "kode": "15.02.21.2006",
+    "kode_tanpa_titik": "1502212006",
+    "nama": "TEGAL REJO",
+    "nama_normal": "Tegal Rejo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1502",
+    "kecamatan_id": "150221",
+    "pos_code": "37359"
+  }
+]

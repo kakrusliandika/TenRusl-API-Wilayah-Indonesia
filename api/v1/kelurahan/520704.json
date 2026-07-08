@@ -1,0 +1,93 @@
+[
+  {
+    "id": "5207042004",
+    "kode": "52.07.04.2004",
+    "kode_tanpa_titik": "5207042004",
+    "nama": "AI KANGKUNG",
+    "nama_normal": "Ai Kangkung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5207",
+    "kecamatan_id": "520704",
+    "pos_code": "84457"
+  },
+  {
+    "id": "5207042007",
+    "kode": "52.07.04.2007",
+    "kode_tanpa_titik": "5207042007",
+    "nama": "KEMUNING",
+    "nama_normal": "Kemuning",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5207",
+    "kecamatan_id": "520704",
+    "pos_code": "84457"
+  },
+  {
+    "id": "5207042001",
+    "kode": "52.07.04.2001",
+    "kode_tanpa_titik": "5207042001",
+    "nama": "SEKONGKANG ATAS",
+    "nama_normal": "Sekongkang Atas",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5207",
+    "kecamatan_id": "520704",
+    "pos_code": "84457"
+  },
+  {
+    "id": "5207042002",
+    "kode": "52.07.04.2002",
+    "kode_tanpa_titik": "5207042002",
+    "nama": "SEKONGKANG BAWAH",
+    "nama_normal": "Sekongkang Bawah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5207",
+    "kecamatan_id": "520704",
+    "pos_code": "84457"
+  },
+  {
+    "id": "5207042006",
+    "kode": "52.07.04.2006",
+    "kode_tanpa_titik": "5207042006",
+    "nama": "TALONANG BARU (TALONANG)",
+    "nama_normal": "Talonang Baru (talonang)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5207",
+    "kecamatan_id": "520704",
+    "pos_code": "84457"
+  },
+  {
+    "id": "5207042005",
+    "kode": "52.07.04.2005",
+    "kode_tanpa_titik": "5207042005",
+    "nama": "TATAR",
+    "nama_normal": "Tatar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5207",
+    "kecamatan_id": "520704",
+    "pos_code": "84457"
+  },
+  {
+    "id": "5207042003",
+    "kode": "52.07.04.2003",
+    "kode_tanpa_titik": "5207042003",
+    "nama": "TONGO",
+    "nama_normal": "Tongo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5207",
+    "kecamatan_id": "520704",
+    "pos_code": "84457"
+  }
+]

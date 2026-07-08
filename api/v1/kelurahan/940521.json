@@ -1,0 +1,93 @@
+[
+  {
+    "id": "9405212004",
+    "kode": "94.05.21.2004",
+    "kode_tanpa_titik": "9405212004",
+    "nama": "PILUWOLU",
+    "nama_normal": "Piluwolu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940521",
+    "pos_code": "98973"
+  },
+  {
+    "id": "9405212007",
+    "kode": "94.05.21.2007",
+    "kode_tanpa_titik": "9405212007",
+    "nama": "PUMBANAK",
+    "nama_normal": "Pumbanak",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940521",
+    "pos_code": "98973"
+  },
+  {
+    "id": "9405212005",
+    "kode": "94.05.21.2005",
+    "kode_tanpa_titik": "9405212005",
+    "nama": "TENAWI",
+    "nama_normal": "Tenawi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940521",
+    "pos_code": "98973"
+  },
+  {
+    "id": "9405212001",
+    "kode": "94.05.21.2001",
+    "kode_tanpa_titik": "9405212001",
+    "nama": "TUPUT",
+    "nama_normal": "Tuput",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940521",
+    "pos_code": "98973"
+  },
+  {
+    "id": "9405212003",
+    "kode": "94.05.21.2003",
+    "kode_tanpa_titik": "9405212003",
+    "nama": "WAMIRU",
+    "nama_normal": "Wamiru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940521",
+    "pos_code": "98973"
+  },
+  {
+    "id": "9405212006",
+    "kode": "94.05.21.2006",
+    "kode_tanpa_titik": "9405212006",
+    "nama": "WANOMBUT",
+    "nama_normal": "Wanombut",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940521",
+    "pos_code": "98973"
+  },
+  {
+    "id": "9405212002",
+    "kode": "94.05.21.2002",
+    "kode_tanpa_titik": "9405212002",
+    "nama": "WENGGEN'AMBUT",
+    "nama_normal": "Wenggen'ambut",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940521",
+    "pos_code": "98973"
+  }
+]

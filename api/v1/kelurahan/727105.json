@@ -1,0 +1,80 @@
+[
+  {
+    "id": "7271051001",
+    "kode": "72.71.05.1001",
+    "kode_tanpa_titik": "7271051001",
+    "nama": "BULURI",
+    "nama_normal": "Buluri",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7271",
+    "kecamatan_id": "727105",
+    "pos_code": "94228"
+  },
+  {
+    "id": "7271051002",
+    "kode": "72.71.05.1002",
+    "kode_tanpa_titik": "7271051002",
+    "nama": "DONGGALA KODI",
+    "nama_normal": "Donggala Kodi",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7271",
+    "kecamatan_id": "727105",
+    "pos_code": "94226"
+  },
+  {
+    "id": "7271051003",
+    "kode": "72.71.05.1003",
+    "kode_tanpa_titik": "7271051003",
+    "nama": "KABONENA",
+    "nama_normal": "Kabonena",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7271",
+    "kecamatan_id": "727105",
+    "pos_code": "94227"
+  },
+  {
+    "id": "7271051004",
+    "kode": "72.71.05.1004",
+    "kode_tanpa_titik": "7271051004",
+    "nama": "SILAE",
+    "nama_normal": "Silae",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7271",
+    "kecamatan_id": "727105",
+    "pos_code": "94227"
+  },
+  {
+    "id": "7271051006",
+    "kode": "72.71.05.1006",
+    "kode_tanpa_titik": "7271051006",
+    "nama": "TIPO",
+    "nama_normal": "Tipo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7271",
+    "kecamatan_id": "727105",
+    "pos_code": "94228"
+  },
+  {
+    "id": "7271051005",
+    "kode": "72.71.05.1005",
+    "kode_tanpa_titik": "7271051005",
+    "nama": "WATUSAMPU",
+    "nama_normal": "Watusampu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7271",
+    "kecamatan_id": "727105",
+    "pos_code": "94229"
+  }
+]

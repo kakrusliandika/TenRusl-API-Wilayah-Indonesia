@@ -1,0 +1,67 @@
+[
+  {
+    "id": "6571011001",
+    "kode": "65.71.01.1001",
+    "kode_tanpa_titik": "6571011001",
+    "nama": "KARANG ANYAR",
+    "nama_normal": "Karang Anyar",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6571",
+    "kecamatan_id": "657101",
+    "pos_code": "77111"
+  },
+  {
+    "id": "6571011003",
+    "kode": "65.71.01.1003",
+    "kode_tanpa_titik": "6571011003",
+    "nama": "KARANG ANYAR PANTAI",
+    "nama_normal": "Karang Anyar Pantai",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6571",
+    "kecamatan_id": "657101",
+    "pos_code": "77111"
+  },
+  {
+    "id": "6571011004",
+    "kode": "65.71.01.1004",
+    "kode_tanpa_titik": "6571011004",
+    "nama": "KARANG BALIK",
+    "nama_normal": "Karang Balik",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6571",
+    "kecamatan_id": "657101",
+    "pos_code": "77112"
+  },
+  {
+    "id": "6571011005",
+    "kode": "65.71.01.1005",
+    "kode_tanpa_titik": "6571011005",
+    "nama": "KARANG HARAPAN",
+    "nama_normal": "Karang Harapan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6571",
+    "kecamatan_id": "657101",
+    "pos_code": "77111"
+  },
+  {
+    "id": "6571011002",
+    "kode": "65.71.01.1002",
+    "kode_tanpa_titik": "6571011002",
+    "nama": "KARANG REJO",
+    "nama_normal": "Karang Rejo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6571",
+    "kecamatan_id": "657101",
+    "pos_code": "77112"
+  }
+]

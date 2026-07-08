@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1871091007",
+    "kode": "18.71.09.1007",
+    "kode_tanpa_titik": "1871091007",
+    "nama": "GULAK GALIK",
+    "nama_normal": "Gulak Galik",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187109",
+    "pos_code": "35214"
+  },
+  {
+    "id": "1871091001",
+    "kode": "18.71.09.1001",
+    "kode_tanpa_titik": "1871091001",
+    "nama": "KUPANG KOTA",
+    "nama_normal": "Kupang Kota",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187109",
+    "pos_code": "35211"
+  },
+  {
+    "id": "1871091003",
+    "kode": "18.71.09.1003",
+    "kode_tanpa_titik": "1871091003",
+    "nama": "KUPANG RAYA",
+    "nama_normal": "Kupang Raya",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187109",
+    "pos_code": "35212"
+  },
+  {
+    "id": "1871091004",
+    "kode": "18.71.09.1004",
+    "kode_tanpa_titik": "1871091004",
+    "nama": "KUPANG TEBA",
+    "nama_normal": "Kupang Teba",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187109",
+    "pos_code": "35212"
+  },
+  {
+    "id": "1871091006",
+    "kode": "18.71.09.1006",
+    "kode_tanpa_titik": "1871091006",
+    "nama": "PENGAJARAN",
+    "nama_normal": "Pengajaran",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187109",
+    "pos_code": "35215"
+  },
+  {
+    "id": "1871091008",
+    "kode": "18.71.09.1008",
+    "kode_tanpa_titik": "1871091008",
+    "nama": "SUMUR BATU",
+    "nama_normal": "Sumur Batu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187109",
+    "pos_code": "35214"
+  }
+]

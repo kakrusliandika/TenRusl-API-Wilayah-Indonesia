@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1209322001",
+    "kode": "12.09.32.2001",
+    "kode_tanpa_titik": "1209322001",
+    "nama": "AEK BANGE",
+    "nama_normal": "Aek Bange",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209",
+    "kecamatan_id": "120932",
+    "pos_code": "21277"
+  },
+  {
+    "id": "1209322002",
+    "kode": "12.09.32.2002",
+    "kode_tanpa_titik": "1209322002",
+    "nama": "AEK KORSIK",
+    "nama_normal": "Aek Korsik",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209",
+    "kecamatan_id": "120932",
+    "pos_code": "21277"
+  },
+  {
+    "id": "1209322003",
+    "kode": "12.09.32.2003",
+    "kode_tanpa_titik": "1209322003",
+    "nama": "AEK LEDONG",
+    "nama_normal": "Aek Ledong",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209",
+    "kecamatan_id": "120932",
+    "pos_code": "21277"
+  },
+  {
+    "id": "1209322005",
+    "kode": "12.09.32.2005",
+    "kode_tanpa_titik": "1209322005",
+    "nama": "AEK NABUNTU",
+    "nama_normal": "Aek Nabuntu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209",
+    "kecamatan_id": "120932",
+    "pos_code": "21277"
+  },
+  {
+    "id": "1209322004",
+    "kode": "12.09.32.2004",
+    "kode_tanpa_titik": "1209322004",
+    "nama": "LEDONG BARAT",
+    "nama_normal": "Ledong Barat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209",
+    "kecamatan_id": "120932",
+    "pos_code": "21277"
+  },
+  {
+    "id": "1209322006",
+    "kode": "12.09.32.2006",
+    "kode_tanpa_titik": "1209322006",
+    "nama": "LEDONG TIMUR",
+    "nama_normal": "Ledong Timur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209",
+    "kecamatan_id": "120932",
+    "pos_code": "21277"
+  },
+  {
+    "id": "1209322007",
+    "kode": "12.09.32.2007",
+    "kode_tanpa_titik": "1209322007",
+    "nama": "PADANG SIPIROK",
+    "nama_normal": "Padang Sipirok",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209",
+    "kecamatan_id": "120932",
+    "pos_code": "21277"
+  }
+]

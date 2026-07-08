@@ -1,0 +1,182 @@
+[
+  {
+    "id": "530503",
+    "kode": "53.05.03",
+    "kode_tanpa_titik": "530503",
+    "nama": "ALOR BARAT DAYA",
+    "nama_normal": "Alor Barat Daya",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5305"
+  },
+  {
+    "id": "530502",
+    "kode": "53.05.02",
+    "kode_tanpa_titik": "530502",
+    "nama": "ALOR BARAT LAUT",
+    "nama_normal": "Alor Barat Laut",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5305"
+  },
+  {
+    "id": "530504",
+    "kode": "53.05.04",
+    "kode_tanpa_titik": "530504",
+    "nama": "ALOR SELATAN",
+    "nama_normal": "Alor Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5305"
+  },
+  {
+    "id": "530507",
+    "kode": "53.05.07",
+    "kode_tanpa_titik": "530507",
+    "nama": "ALOR TENGAH UTARA",
+    "nama_normal": "Alor Tengah Utara",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5305"
+  },
+  {
+    "id": "530505",
+    "kode": "53.05.05",
+    "kode_tanpa_titik": "530505",
+    "nama": "ALOR TIMUR",
+    "nama_normal": "Alor Timur",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5305"
+  },
+  {
+    "id": "530508",
+    "kode": "53.05.08",
+    "kode_tanpa_titik": "530508",
+    "nama": "ALOR TIMUR LAUT",
+    "nama_normal": "Alor Timur Laut",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5305"
+  },
+  {
+    "id": "530510",
+    "kode": "53.05.10",
+    "kode_tanpa_titik": "530510",
+    "nama": "KABOLA",
+    "nama_normal": "Kabola",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5305"
+  },
+  {
+    "id": "530518",
+    "kode": "53.05.18",
+    "kode_tanpa_titik": "530518",
+    "nama": "ABAD SELATAN",
+    "nama_normal": "Abad Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5305"
+  },
+  {
+    "id": "530512",
+    "kode": "53.05.12",
+    "kode_tanpa_titik": "530512",
+    "nama": "MATARU",
+    "nama_normal": "Mataru",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5305"
+  },
+  {
+    "id": "530515",
+    "kode": "53.05.15",
+    "kode_tanpa_titik": "530515",
+    "nama": "LEMBUR",
+    "nama_normal": "Lembur",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5305"
+  },
+  {
+    "id": "530506",
+    "kode": "53.05.06",
+    "kode_tanpa_titik": "530506",
+    "nama": "PANTAR",
+    "nama_normal": "Pantar",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5305"
+  },
+  {
+    "id": "530509",
+    "kode": "53.05.09",
+    "kode_tanpa_titik": "530509",
+    "nama": "PANTAR BARAT",
+    "nama_normal": "Pantar Barat",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5305"
+  },
+  {
+    "id": "530517",
+    "kode": "53.05.17",
+    "kode_tanpa_titik": "530517",
+    "nama": "PANTAR BARU LAUT",
+    "nama_normal": "Pantar Baru Laut",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5305"
+  },
+  {
+    "id": "530516",
+    "kode": "53.05.16",
+    "kode_tanpa_titik": "530516",
+    "nama": "PANTAR TENGAH",
+    "nama_normal": "Pantar Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5305"
+  },
+  {
+    "id": "530514",
+    "kode": "53.05.14",
+    "kode_tanpa_titik": "530514",
+    "nama": "PANTAR TIMUR",
+    "nama_normal": "Pantar Timur",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5305"
+  },
+  {
+    "id": "530511",
+    "kode": "53.05.11",
+    "kode_tanpa_titik": "530511",
+    "nama": "PULAU PURA",
+    "nama_normal": "Pulau Pura",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5305"
+  },
+  {
+    "id": "530513",
+    "kode": "53.05.13",
+    "kode_tanpa_titik": "530513",
+    "nama": "PUREMAN",
+    "nama_normal": "Pureman",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5305"
+  },
+  {
+    "id": "530501",
+    "kode": "53.05.01",
+    "kode_tanpa_titik": "530501",
+    "nama": "TELUK MUTIARA",
+    "nama_normal": "Teluk Mutiara",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5305"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "9111042001",
+    "kode": "91.11.04.2001",
+    "kode_tanpa_titik": "9111042001",
+    "nama": "DUBU",
+    "nama_normal": "Dubu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9111",
+    "kecamatan_id": "911104",
+    "pos_code": "99462"
+  },
+  {
+    "id": "9111042005",
+    "kode": "91.11.04.2005",
+    "kode_tanpa_titik": "9111042005",
+    "nama": "EMBI",
+    "nama_normal": "Embi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9111",
+    "kecamatan_id": "911104",
+    "pos_code": "99462"
+  },
+  {
+    "id": "9111042003",
+    "kode": "91.11.04.2003",
+    "kode_tanpa_titik": "9111042003",
+    "nama": "SEMOGRAFI",
+    "nama_normal": "Semografi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9111",
+    "kecamatan_id": "911104",
+    "pos_code": "99462"
+  },
+  {
+    "id": "9111042017",
+    "kode": "91.11.04.2017",
+    "kode_tanpa_titik": "9111042017",
+    "nama": "TATAKRA",
+    "nama_normal": "Tatakra",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9111",
+    "kecamatan_id": "911104",
+    "pos_code": "99462"
+  },
+  {
+    "id": "9111042002",
+    "kode": "91.11.04.2002",
+    "kode_tanpa_titik": "9111042002",
+    "nama": "UMURAF (UMUAF)",
+    "nama_normal": "Umuraf (umuaf)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9111",
+    "kecamatan_id": "911104",
+    "pos_code": "99462"
+  },
+  {
+    "id": "9111042015",
+    "kode": "91.11.04.2015",
+    "kode_tanpa_titik": "9111042015",
+    "nama": "YAMRAF DUA",
+    "nama_normal": "Yamraf Dua",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9111",
+    "kecamatan_id": "911104",
+    "pos_code": "99462"
+  }
+]

@@ -1,0 +1,252 @@
+[
+  {
+    "id": "710203",
+    "kode": "71.02.03",
+    "kode_tanpa_titik": "710203",
+    "nama": "ERIS",
+    "nama_normal": "Eris",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7102"
+  },
+  {
+    "id": "710206",
+    "kode": "71.02.06",
+    "kode_tanpa_titik": "710206",
+    "nama": "KAKAS",
+    "nama_normal": "Kakas",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7102"
+  },
+  {
+    "id": "710220",
+    "kode": "71.02.20",
+    "kode_tanpa_titik": "710220",
+    "nama": "KAKAS BARAT",
+    "nama_normal": "Kakas Barat",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7102"
+  },
+  {
+    "id": "710204",
+    "kode": "71.02.04",
+    "kode_tanpa_titik": "710204",
+    "nama": "KOMBI",
+    "nama_normal": "Kombi",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7102"
+  },
+  {
+    "id": "710212",
+    "kode": "71.02.12",
+    "kode_tanpa_titik": "710212",
+    "nama": "KAWANGKOAN",
+    "nama_normal": "Kawangkoan",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7102"
+  },
+  {
+    "id": "710222",
+    "kode": "71.02.22",
+    "kode_tanpa_titik": "710222",
+    "nama": "KAWANGKOAN BARAT",
+    "nama_normal": "Kawangkoan Barat",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7102"
+  },
+  {
+    "id": "710221",
+    "kode": "71.02.21",
+    "kode_tanpa_titik": "710221",
+    "nama": "KAWANGKOAN UTARA",
+    "nama_normal": "Kawangkoan Utara",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7102"
+  },
+  {
+    "id": "710205",
+    "kode": "71.02.05",
+    "kode_tanpa_titik": "710205",
+    "nama": "LEMBEAN TIMUR",
+    "nama_normal": "Lembean Timur",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7102"
+  },
+  {
+    "id": "710210",
+    "kode": "71.02.10",
+    "kode_tanpa_titik": "710210",
+    "nama": "LANGOWAN BARAT",
+    "nama_normal": "Langowan Barat",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7102"
+  },
+  {
+    "id": "710217",
+    "kode": "71.02.17",
+    "kode_tanpa_titik": "710217",
+    "nama": "LANGOWAN SELATAN",
+    "nama_normal": "Langowan Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7102"
+  },
+  {
+    "id": "710209",
+    "kode": "71.02.09",
+    "kode_tanpa_titik": "710209",
+    "nama": "LANGOWAN TIMUR",
+    "nama_normal": "Langowan Timur",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7102"
+  },
+  {
+    "id": "710219",
+    "kode": "71.02.19",
+    "kode_tanpa_titik": "710219",
+    "nama": "LANGOWAN UTARA",
+    "nama_normal": "Langowan Utara",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7102"
+  },
+  {
+    "id": "710223",
+    "kode": "71.02.23",
+    "kode_tanpa_titik": "710223",
+    "nama": "MANDOLANG",
+    "nama_normal": "Mandolang",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7102"
+  },
+  {
+    "id": "710208",
+    "kode": "71.02.08",
+    "kode_tanpa_titik": "710208",
+    "nama": "REMBOKEN",
+    "nama_normal": "Remboken",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7102"
+  },
+  {
+    "id": "710213",
+    "kode": "71.02.13",
+    "kode_tanpa_titik": "710213",
+    "nama": "PINELENG",
+    "nama_normal": "Pineleng",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7102"
+  },
+  {
+    "id": "710211",
+    "kode": "71.02.11",
+    "kode_tanpa_titik": "710211",
+    "nama": "SONDER",
+    "nama_normal": "Sonder",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7102"
+  },
+  {
+    "id": "710215",
+    "kode": "71.02.15",
+    "kode_tanpa_titik": "710215",
+    "nama": "TOMBARIRI",
+    "nama_normal": "Tombariri",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7102"
+  },
+  {
+    "id": "710224",
+    "kode": "71.02.24",
+    "kode_tanpa_titik": "710224",
+    "nama": "TOMBARIRI TIMUR",
+    "nama_normal": "Tombariri Timur",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7102"
+  },
+  {
+    "id": "710214",
+    "kode": "71.02.14",
+    "kode_tanpa_titik": "710214",
+    "nama": "TOMBULU",
+    "nama_normal": "Tombulu",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7102"
+  },
+  {
+    "id": "710207",
+    "kode": "71.02.07",
+    "kode_tanpa_titik": "710207",
+    "nama": "TOMPASO",
+    "nama_normal": "Tompaso",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7102"
+  },
+  {
+    "id": "710225",
+    "kode": "71.02.25",
+    "kode_tanpa_titik": "710225",
+    "nama": "TOMPASO BARAT",
+    "nama_normal": "Tompaso Barat",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7102"
+  },
+  {
+    "id": "710201",
+    "kode": "71.02.01",
+    "kode_tanpa_titik": "710201",
+    "nama": "TONDANO BARAT",
+    "nama_normal": "Tondano Barat",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7102"
+  },
+  {
+    "id": "710218",
+    "kode": "71.02.18",
+    "kode_tanpa_titik": "710218",
+    "nama": "TONDANO SELATAN",
+    "nama_normal": "Tondano Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7102"
+  },
+  {
+    "id": "710202",
+    "kode": "71.02.02",
+    "kode_tanpa_titik": "710202",
+    "nama": "TONDANO TIMUR",
+    "nama_normal": "Tondano Timur",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7102"
+  },
+  {
+    "id": "710216",
+    "kode": "71.02.16",
+    "kode_tanpa_titik": "710216",
+    "nama": "TONDANO UTARA",
+    "nama_normal": "Tondano Utara",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7102"
+  }
+]

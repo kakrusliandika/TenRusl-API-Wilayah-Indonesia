@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1607202006",
+    "kode": "16.07.20.2006",
+    "kode_tanpa_titik": "1607202006",
+    "nama": "JATI SARI",
+    "nama_normal": "Jati Sari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1607",
+    "kecamatan_id": "160720",
+    "pos_code": "30971"
+  },
+  {
+    "id": "1607202001",
+    "kode": "16.07.20.2001",
+    "kode_tanpa_titik": "1607202001",
+    "nama": "KARANG SARI",
+    "nama_normal": "Karang Sari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1607",
+    "kecamatan_id": "160720",
+    "pos_code": "30971"
+  },
+  {
+    "id": "1607202002",
+    "kode": "16.07.20.2002",
+    "kode_tanpa_titik": "1607202002",
+    "nama": "MAJU RIA",
+    "nama_normal": "Maju Ria",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1607",
+    "kecamatan_id": "160720",
+    "pos_code": "30971"
+  },
+  {
+    "id": "1607202007",
+    "kode": "16.07.20.2007",
+    "kode_tanpa_titik": "1607202007",
+    "nama": "MEKAR SARI",
+    "nama_normal": "Mekar Sari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1607",
+    "kecamatan_id": "160720",
+    "pos_code": "30971"
+  },
+  {
+    "id": "1607202003",
+    "kode": "16.07.20.2003",
+    "kode_tanpa_titik": "1607202003",
+    "nama": "SRI AGUNG",
+    "nama_normal": "Sri Agung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1607",
+    "kecamatan_id": "160720",
+    "pos_code": "30971"
+  },
+  {
+    "id": "1607202004",
+    "kode": "16.07.20.2004",
+    "kode_tanpa_titik": "1607202004",
+    "nama": "SUMBER REJEKI",
+    "nama_normal": "Sumber Rejeki",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1607",
+    "kecamatan_id": "160720",
+    "pos_code": "30971"
+  },
+  {
+    "id": "1607202005",
+    "kode": "16.07.20.2005",
+    "kode_tanpa_titik": "1607202005",
+    "nama": "TABALA JAYA",
+    "nama_normal": "Tabala Jaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1607",
+    "kecamatan_id": "160720",
+    "pos_code": "30971"
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "8202092001",
+    "kode": "82.02.09.2001",
+    "kode_tanpa_titik": "8202092001",
+    "nama": "DOTTE",
+    "nama_normal": "Dotte",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8202",
+    "kecamatan_id": "820209",
+    "pos_code": "97852"
+  },
+  {
+    "id": "8202092003",
+    "kode": "82.02.09.2003",
+    "kode_tanpa_titik": "8202092003",
+    "nama": "KOTALO",
+    "nama_normal": "Kotalo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8202",
+    "kecamatan_id": "820209",
+    "pos_code": "97852"
+  },
+  {
+    "id": "8202092002",
+    "kode": "82.02.09.2002",
+    "kode_tanpa_titik": "8202092002",
+    "nama": "MESSA",
+    "nama_normal": "Messa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8202",
+    "kecamatan_id": "820209",
+    "pos_code": "97852"
+  },
+  {
+    "id": "8202092004",
+    "kode": "82.02.09.2004",
+    "kode_tanpa_titik": "8202092004",
+    "nama": "YEKE",
+    "nama_normal": "Yeke",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8202",
+    "kecamatan_id": "820209",
+    "pos_code": "97852"
+  }
+]

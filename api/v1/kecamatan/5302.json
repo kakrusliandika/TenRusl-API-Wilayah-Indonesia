@@ -1,0 +1,322 @@
+[
+  {
+    "id": "530207",
+    "kode": "53.02.07",
+    "kode_tanpa_titik": "530207",
+    "nama": "AMANUBAN BARAT",
+    "nama_normal": "Amanuban Barat",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302"
+  },
+  {
+    "id": "530208",
+    "kode": "53.02.08",
+    "kode_tanpa_titik": "530208",
+    "nama": "AMANATUN SELATAN",
+    "nama_normal": "Amanatun Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302"
+  },
+  {
+    "id": "530209",
+    "kode": "53.02.09",
+    "kode_tanpa_titik": "530209",
+    "nama": "AMANATUN UTARA",
+    "nama_normal": "Amanatun Utara",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302"
+  },
+  {
+    "id": "530215",
+    "kode": "53.02.15",
+    "kode_tanpa_titik": "530215",
+    "nama": "BOKING",
+    "nama_normal": "Boking",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302"
+  },
+  {
+    "id": "530229",
+    "kode": "53.02.29",
+    "kode_tanpa_titik": "530229",
+    "nama": "FATUKOPA",
+    "nama_normal": "Fatukopa",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302"
+  },
+  {
+    "id": "530212",
+    "kode": "53.02.12",
+    "kode_tanpa_titik": "530212",
+    "nama": "FATUMNASI",
+    "nama_normal": "Fatumnasi",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302"
+  },
+  {
+    "id": "530228",
+    "kode": "53.02.28",
+    "kode_tanpa_titik": "530228",
+    "nama": "FAUTMOLO",
+    "nama_normal": "Fautmolo",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302"
+  },
+  {
+    "id": "530220",
+    "kode": "53.02.20",
+    "kode_tanpa_titik": "530220",
+    "nama": "KOT OLIN",
+    "nama_normal": "Kot Olin",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302"
+  },
+  {
+    "id": "530201",
+    "kode": "53.02.01",
+    "kode_tanpa_titik": "530201",
+    "nama": "KOTA SOE",
+    "nama_normal": "Kota Soe",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302"
+  },
+  {
+    "id": "530206",
+    "kode": "53.02.06",
+    "kode_tanpa_titik": "530206",
+    "nama": "AMANUBAN SELATAN",
+    "nama_normal": "Amanuban Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302"
+  },
+  {
+    "id": "530210",
+    "kode": "53.02.10",
+    "kode_tanpa_titik": "530210",
+    "nama": "KI'E (KIE, KI'E)",
+    "nama_normal": "Ki'e (kie, Ki'e)",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302"
+  },
+  {
+    "id": "530205",
+    "kode": "53.02.05",
+    "kode_tanpa_titik": "530205",
+    "nama": "AMANUBAN TENGAH",
+    "nama_normal": "Amanuban Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302"
+  },
+  {
+    "id": "530204",
+    "kode": "53.02.04",
+    "kode_tanpa_titik": "530204",
+    "nama": "AMANUBAN TIMUR",
+    "nama_normal": "Amanuban Timur",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302"
+  },
+  {
+    "id": "530214",
+    "kode": "53.02.14",
+    "kode_tanpa_titik": "530214",
+    "nama": "BATU PUTIH",
+    "nama_normal": "Batu Putih",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302"
+  },
+  {
+    "id": "530223",
+    "kode": "53.02.23",
+    "kode_tanpa_titik": "530223",
+    "nama": "KOK BAUN",
+    "nama_normal": "Kok Baun",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302"
+  },
+  {
+    "id": "530219",
+    "kode": "53.02.19",
+    "kode_tanpa_titik": "530219",
+    "nama": "KOLBANO",
+    "nama_normal": "Kolbano",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302"
+  },
+  {
+    "id": "530221",
+    "kode": "53.02.21",
+    "kode_tanpa_titik": "530221",
+    "nama": "KUALIN",
+    "nama_normal": "Kualin",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302"
+  },
+  {
+    "id": "530211",
+    "kode": "53.02.11",
+    "kode_tanpa_titik": "530211",
+    "nama": "KUANFATU",
+    "nama_normal": "Kuanfatu",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302"
+  },
+  {
+    "id": "530227",
+    "kode": "53.02.27",
+    "kode_tanpa_titik": "530227",
+    "nama": "KUATNANA",
+    "nama_normal": "Kuatnana",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302"
+  },
+  {
+    "id": "530222",
+    "kode": "53.02.22",
+    "kode_tanpa_titik": "530222",
+    "nama": "MOLLO BARAT",
+    "nama_normal": "Mollo Barat",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302"
+  },
+  {
+    "id": "530202",
+    "kode": "53.02.02",
+    "kode_tanpa_titik": "530202",
+    "nama": "MOLLO SELATAN",
+    "nama_normal": "Mollo Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302"
+  },
+  {
+    "id": "530230",
+    "kode": "53.02.30",
+    "kode_tanpa_titik": "530230",
+    "nama": "MOLLO TENGAH",
+    "nama_normal": "Mollo Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302"
+  },
+  {
+    "id": "530203",
+    "kode": "53.02.03",
+    "kode_tanpa_titik": "530203",
+    "nama": "MOLLO UTARA",
+    "nama_normal": "Mollo Utara",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302"
+  },
+  {
+    "id": "530224",
+    "kode": "53.02.24",
+    "kode_tanpa_titik": "530224",
+    "nama": "NOEBANA",
+    "nama_normal": "Noebana",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302"
+  },
+  {
+    "id": "530218",
+    "kode": "53.02.18",
+    "kode_tanpa_titik": "530218",
+    "nama": "OENINO",
+    "nama_normal": "Oenino",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302"
+  },
+  {
+    "id": "530226",
+    "kode": "53.02.26",
+    "kode_tanpa_titik": "530226",
+    "nama": "NOEBEBA",
+    "nama_normal": "Noebeba",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302"
+  },
+  {
+    "id": "530232",
+    "kode": "53.02.32",
+    "kode_tanpa_titik": "530232",
+    "nama": "NUNBENA",
+    "nama_normal": "Nunbena",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302"
+  },
+  {
+    "id": "530217",
+    "kode": "53.02.17",
+    "kode_tanpa_titik": "530217",
+    "nama": "NUNKOLO",
+    "nama_normal": "Nunkolo",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302"
+  },
+  {
+    "id": "530225",
+    "kode": "53.02.25",
+    "kode_tanpa_titik": "530225",
+    "nama": "SANTIAN",
+    "nama_normal": "Santian",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302"
+  },
+  {
+    "id": "530213",
+    "kode": "53.02.13",
+    "kode_tanpa_titik": "530213",
+    "nama": "POLEN",
+    "nama_normal": "Polen",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302"
+  },
+  {
+    "id": "530231",
+    "kode": "53.02.31",
+    "kode_tanpa_titik": "530231",
+    "nama": "TOBU",
+    "nama_normal": "Tobu",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302"
+  },
+  {
+    "id": "530216",
+    "kode": "53.02.16",
+    "kode_tanpa_titik": "530216",
+    "nama": "TOIANAS",
+    "nama_normal": "Toianas",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302"
+  }
+]

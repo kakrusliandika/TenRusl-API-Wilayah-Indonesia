@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1309032007",
+    "kode": "13.09.03.2007",
+    "kode_tanpa_titik": "1309032007",
+    "nama": "MADOBAG (MADOBAK UGAI)",
+    "nama_normal": "Madobag (madobak Ugai)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1309",
+    "kecamatan_id": "130903",
+    "pos_code": "25397"
+  },
+  {
+    "id": "1309032003",
+    "kode": "13.09.03.2003",
+    "kode_tanpa_titik": "1309032003",
+    "nama": "MAILEPPET/MALEPPET",
+    "nama_normal": "Maileppet/maleppet",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1309",
+    "kecamatan_id": "130903",
+    "pos_code": "25397"
+  },
+  {
+    "id": "1309032005",
+    "kode": "13.09.03.2005",
+    "kode_tanpa_titik": "1309032005",
+    "nama": "MATOTONAN",
+    "nama_normal": "Matotonan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1309",
+    "kecamatan_id": "130903",
+    "pos_code": "25397"
+  },
+  {
+    "id": "1309032002",
+    "kode": "13.09.03.2002",
+    "kode_tanpa_titik": "1309032002",
+    "nama": "MUARA/MUARO SIBERUT",
+    "nama_normal": "Muara/muaro Siberut",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1309",
+    "kecamatan_id": "130903",
+    "pos_code": "25397"
+  },
+  {
+    "id": "1309032004",
+    "kode": "13.09.03.2004",
+    "kode_tanpa_titik": "1309032004",
+    "nama": "MUNTEI",
+    "nama_normal": "Muntei",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1309",
+    "kecamatan_id": "130903",
+    "pos_code": "25397"
+  }
+]

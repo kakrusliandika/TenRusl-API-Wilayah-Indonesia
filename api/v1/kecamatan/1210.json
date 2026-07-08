@@ -1,0 +1,92 @@
+[
+  {
+    "id": "121007",
+    "kode": "12.10.07",
+    "kode_tanpa_titik": "121007",
+    "nama": "BILAH BARAT",
+    "nama_normal": "Bilah Barat",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1210"
+  },
+  {
+    "id": "121008",
+    "kode": "12.10.08",
+    "kode_tanpa_titik": "121008",
+    "nama": "BILAH HILIR",
+    "nama_normal": "Bilah Hilir",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1210"
+  },
+  {
+    "id": "121009",
+    "kode": "12.10.09",
+    "kode_tanpa_titik": "121009",
+    "nama": "BILAH HULU",
+    "nama_normal": "Bilah Hulu",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1210"
+  },
+  {
+    "id": "121014",
+    "kode": "12.10.14",
+    "kode_tanpa_titik": "121014",
+    "nama": "PANGKATAN",
+    "nama_normal": "Pangkatan",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1210"
+  },
+  {
+    "id": "121019",
+    "kode": "12.10.19",
+    "kode_tanpa_titik": "121019",
+    "nama": "PANAI HILIR",
+    "nama_normal": "Panai Hilir",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1210"
+  },
+  {
+    "id": "121020",
+    "kode": "12.10.20",
+    "kode_tanpa_titik": "121020",
+    "nama": "PANAI HULU",
+    "nama_normal": "Panai Hulu",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1210"
+  },
+  {
+    "id": "121018",
+    "kode": "12.10.18",
+    "kode_tanpa_titik": "121018",
+    "nama": "PANAI TENGAH",
+    "nama_normal": "Panai Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1210"
+  },
+  {
+    "id": "121002",
+    "kode": "12.10.02",
+    "kode_tanpa_titik": "121002",
+    "nama": "RANTAU SELATAN",
+    "nama_normal": "Rantau Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1210"
+  },
+  {
+    "id": "121001",
+    "kode": "12.10.01",
+    "kode_tanpa_titik": "121001",
+    "nama": "RANTAU UTARA",
+    "nama_normal": "Rantau Utara",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1210"
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "7601042003",
+    "kode": "76.01.04.2003",
+    "kode_tanpa_titik": "7601042003",
+    "nama": "BULU MARIO",
+    "nama_normal": "Bulu Mario",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601",
+    "kecamatan_id": "760104",
+    "pos_code": "91576"
+  },
+  {
+    "id": "7601042012",
+    "kode": "76.01.04.2012",
+    "kode_tanpa_titik": "7601042012",
+    "nama": "DODA",
+    "nama_normal": "Doda",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601",
+    "kecamatan_id": "760104",
+    "pos_code": "91576"
+  },
+  {
+    "id": "7601042005",
+    "kode": "76.01.04.2005",
+    "kode_tanpa_titik": "7601042005",
+    "nama": "KUMASARI",
+    "nama_normal": "Kumasari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601",
+    "kecamatan_id": "760104",
+    "pos_code": "91576"
+  },
+  {
+    "id": "7601042011",
+    "kode": "76.01.04.2011",
+    "kode_tanpa_titik": "7601042011",
+    "nama": "PATIKA",
+    "nama_normal": "Patika",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601",
+    "kecamatan_id": "760104",
+    "pos_code": "91576"
+  },
+  {
+    "id": "7601042001",
+    "kode": "76.01.04.2001",
+    "kode_tanpa_titik": "7601042001",
+    "nama": "SARUDU",
+    "nama_normal": "Sarudu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601",
+    "kecamatan_id": "760104",
+    "pos_code": "91576"
+  }
+]

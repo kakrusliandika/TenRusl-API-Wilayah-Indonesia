@@ -1,0 +1,54 @@
+[
+  {
+    "id": "7326172003",
+    "kode": "73.26.17.2003",
+    "kode_tanpa_titik": "7326172003",
+    "nama": "BANGKELEKILA",
+    "nama_normal": "Bangkelekila",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732617",
+    "pos_code": "91853"
+  },
+  {
+    "id": "7326172002",
+    "kode": "73.26.17.2002",
+    "kode_tanpa_titik": "7326172002",
+    "nama": "BATU LIMBONG",
+    "nama_normal": "Batu Limbong",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732617",
+    "pos_code": "91853"
+  },
+  {
+    "id": "7326172004",
+    "kode": "73.26.17.2004",
+    "kode_tanpa_titik": "7326172004",
+    "nama": "TAMPAN BONGA",
+    "nama_normal": "Tampan Bonga",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732617",
+    "pos_code": "91853"
+  },
+  {
+    "id": "7326172001",
+    "kode": "73.26.17.2001",
+    "kode_tanpa_titik": "7326172001",
+    "nama": "TO'YASA AKUNG",
+    "nama_normal": "To'yasa Akung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732617",
+    "pos_code": "91853"
+  }
+]

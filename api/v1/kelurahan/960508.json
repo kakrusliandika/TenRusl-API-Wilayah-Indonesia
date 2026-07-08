@@ -1,0 +1,54 @@
+[
+  {
+    "id": "9605082001",
+    "kode": "96.05.08.2001",
+    "kode_tanpa_titik": "9605082001",
+    "nama": "PUPER",
+    "nama_normal": "Puper",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605",
+    "kecamatan_id": "960508",
+    "pos_code": "98476"
+  },
+  {
+    "id": "9605082003",
+    "kode": "96.05.08.2003",
+    "kode_tanpa_titik": "9605082003",
+    "nama": "URBINASOPEN",
+    "nama_normal": "Urbinasopen",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605",
+    "kecamatan_id": "960508",
+    "pos_code": "98476"
+  },
+  {
+    "id": "9605082002",
+    "kode": "96.05.08.2002",
+    "kode_tanpa_titik": "9605082002",
+    "nama": "YENBEKAKI (YEMBEKAKI)",
+    "nama_normal": "Yenbekaki (yembekaki)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605",
+    "kecamatan_id": "960508",
+    "pos_code": "98476"
+  },
+  {
+    "id": "9605082004",
+    "kode": "96.05.08.2004",
+    "kode_tanpa_titik": "9605082004",
+    "nama": "YENSENER (YESNER)",
+    "nama_normal": "Yensener (yesner)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605",
+    "kecamatan_id": "960508",
+    "pos_code": "98476"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "8172052005",
+    "kode": "81.72.05.2005",
+    "kode_tanpa_titik": "8172052005",
+    "nama": "HIRIT",
+    "nama_normal": "Hirit",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8172",
+    "kecamatan_id": "817205",
+    "pos_code": "97614"
+  },
+  {
+    "id": "8172052001",
+    "kode": "81.72.05.2001",
+    "kode_tanpa_titik": "8172052001",
+    "nama": "KANARA",
+    "nama_normal": "Kanara",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8172",
+    "kecamatan_id": "817205",
+    "pos_code": "97614"
+  },
+  {
+    "id": "8172052007",
+    "kode": "81.72.05.2007",
+    "kode_tanpa_titik": "8172052007",
+    "nama": "NIELA (MANGUR NIELA)",
+    "nama_normal": "Niela (mangur Niela)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8172",
+    "kecamatan_id": "817205",
+    "pos_code": "97614"
+  },
+  {
+    "id": "8172052004",
+    "kode": "81.72.05.2004",
+    "kode_tanpa_titik": "8172052004",
+    "nama": "RUMOIN (ROMOIN)",
+    "nama_normal": "Rumoin (romoin)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8172",
+    "kecamatan_id": "817205",
+    "pos_code": "97614"
+  },
+  {
+    "id": "8172052006",
+    "kode": "81.72.05.2006",
+    "kode_tanpa_titik": "8172052006",
+    "nama": "TIFLEN (TIFLEAN)",
+    "nama_normal": "Tiflen (tiflean)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8172",
+    "kecamatan_id": "817205",
+    "pos_code": "97614"
+  },
+  {
+    "id": "8172052002",
+    "kode": "81.72.05.2002",
+    "kode_tanpa_titik": "8172052002",
+    "nama": "WARKAR",
+    "nama_normal": "Warkar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8172",
+    "kecamatan_id": "817205",
+    "pos_code": "97614"
+  },
+  {
+    "id": "8172052003",
+    "kode": "81.72.05.2003",
+    "kode_tanpa_titik": "8172052003",
+    "nama": "YAPAS",
+    "nama_normal": "Yapas",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8172",
+    "kecamatan_id": "817205",
+    "pos_code": "97614"
+  }
+]

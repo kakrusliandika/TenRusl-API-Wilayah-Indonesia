@@ -1,0 +1,93 @@
+[
+  {
+    "id": "8204212006",
+    "kode": "82.04.21.2006",
+    "kode_tanpa_titik": "8204212006",
+    "nama": "TABANGAME",
+    "nama_normal": "Tabangame",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8204",
+    "kecamatan_id": "820421",
+    "pos_code": "97791"
+  },
+  {
+    "id": "8204212005",
+    "kode": "82.04.21.2005",
+    "kode_tanpa_titik": "8204212005",
+    "nama": "WAYAKUBA",
+    "nama_normal": "Wayakuba",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8204",
+    "kecamatan_id": "820421",
+    "pos_code": "97791"
+  },
+  {
+    "id": "8204212001",
+    "kode": "82.04.21.2001",
+    "kode_tanpa_titik": "8204212001",
+    "nama": "WAYAUA",
+    "nama_normal": "Wayaua",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8204",
+    "kecamatan_id": "820421",
+    "pos_code": "97791"
+  },
+  {
+    "id": "8204212003",
+    "kode": "82.04.21.2003",
+    "kode_tanpa_titik": "8204212003",
+    "nama": "LIARO",
+    "nama_normal": "Liaro",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8204",
+    "kecamatan_id": "820421",
+    "pos_code": "97791"
+  },
+  {
+    "id": "8204212004",
+    "kode": "82.04.21.2004",
+    "kode_tanpa_titik": "8204212004",
+    "nama": "PIGARAJA",
+    "nama_normal": "Pigaraja",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8204",
+    "kecamatan_id": "820421",
+    "pos_code": "97791"
+  },
+  {
+    "id": "8204212002",
+    "kode": "82.04.21.2002",
+    "kode_tanpa_titik": "8204212002",
+    "nama": "SILANG",
+    "nama_normal": "Silang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8204",
+    "kecamatan_id": "820421",
+    "pos_code": "97791"
+  },
+  {
+    "id": "8204212007",
+    "kode": "82.04.21.2007",
+    "kode_tanpa_titik": "8204212007",
+    "nama": "TABAJAYA",
+    "nama_normal": "Tabajaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8204",
+    "kecamatan_id": "820421",
+    "pos_code": "97791"
+  }
+]

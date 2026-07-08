@@ -1,0 +1,93 @@
+[
+  {
+    "id": "7326111002",
+    "kode": "73.26.11.1002",
+    "kode_tanpa_titik": "7326111002",
+    "nama": "TALLUNGLIPU",
+    "nama_normal": "Tallunglipu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732611",
+    "pos_code": "91832"
+  },
+  {
+    "id": "7326111001",
+    "kode": "73.26.11.1001",
+    "kode_tanpa_titik": "7326111001",
+    "nama": "TALLUNGLIPU MATALO (TALLUNGLIPU MATALLO)",
+    "nama_normal": "Tallunglipu Matalo (tallunglipu Matallo)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732611",
+    "pos_code": "91832"
+  },
+  {
+    "id": "7326111003",
+    "kode": "73.26.11.1003",
+    "kode_tanpa_titik": "7326111003",
+    "nama": "TAMPO TALLUNGLIPU",
+    "nama_normal": "Tampo Tallunglipu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732611",
+    "pos_code": "91832"
+  },
+  {
+    "id": "7326111005",
+    "kode": "73.26.11.1005",
+    "kode_tanpa_titik": "7326111005",
+    "nama": "TANTANAN TALLUNGLIPU",
+    "nama_normal": "Tantanan Tallunglipu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732611",
+    "pos_code": "91832"
+  },
+  {
+    "id": "7326112006",
+    "kode": "73.26.11.2006",
+    "kode_tanpa_titik": "7326112006",
+    "nama": "BUNTU TALLUNGLIPU",
+    "nama_normal": "Buntu Tallunglipu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732611",
+    "pos_code": "91832"
+  },
+  {
+    "id": "7326111007",
+    "kode": "73.26.11.1007",
+    "kode_tanpa_titik": "7326111007",
+    "nama": "RANTE PAKUTALLUNGLIPU (RANTEPAKU TALLUNGLIPU)",
+    "nama_normal": "Rante Pakutallunglipu (rantepaku Tallunglipu)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732611",
+    "pos_code": "91832"
+  },
+  {
+    "id": "7326111004",
+    "kode": "73.26.11.1004",
+    "kode_tanpa_titik": "7326111004",
+    "nama": "TAGARI TALLUNGLIPU",
+    "nama_normal": "Tagari Tallunglipu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732611",
+    "pos_code": "91832"
+  }
+]

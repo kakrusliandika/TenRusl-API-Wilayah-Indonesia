@@ -1,0 +1,132 @@
+[
+  {
+    "id": "640313",
+    "kode": "64.03.13",
+    "kode_tanpa_titik": "640313",
+    "nama": "BIATAN",
+    "nama_normal": "Biatan",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6403"
+  },
+  {
+    "id": "640308",
+    "kode": "64.03.08",
+    "kode_tanpa_titik": "640308",
+    "nama": "BIDUK-BIDUK",
+    "nama_normal": "Biduk-biduk",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6403"
+  },
+  {
+    "id": "640306",
+    "kode": "64.03.06",
+    "kode_tanpa_titik": "640306",
+    "nama": "GUNUNG TABUR",
+    "nama_normal": "Gunung Tabur",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6403"
+  },
+  {
+    "id": "640301",
+    "kode": "64.03.01",
+    "kode_tanpa_titik": "640301",
+    "nama": "KELAY",
+    "nama_normal": "Kelay",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6403"
+  },
+  {
+    "id": "640312",
+    "kode": "64.03.12",
+    "kode_tanpa_titik": "640312",
+    "nama": "BATU PUTIH",
+    "nama_normal": "Batu Putih",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6403"
+  },
+  {
+    "id": "640311",
+    "kode": "64.03.11",
+    "kode_tanpa_titik": "640311",
+    "nama": "MARATUA",
+    "nama_normal": "Maratua",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6403"
+  },
+  {
+    "id": "640307",
+    "kode": "64.03.07",
+    "kode_tanpa_titik": "640307",
+    "nama": "PULAU DERAWAN",
+    "nama_normal": "Pulau Derawan",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6403"
+  },
+  {
+    "id": "640303",
+    "kode": "64.03.03",
+    "kode_tanpa_titik": "640303",
+    "nama": "SAMBALIUNG",
+    "nama_normal": "Sambaliung",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6403"
+  },
+  {
+    "id": "640304",
+    "kode": "64.03.04",
+    "kode_tanpa_titik": "640304",
+    "nama": "SEGAH",
+    "nama_normal": "Segah",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6403"
+  },
+  {
+    "id": "640310",
+    "kode": "64.03.10",
+    "kode_tanpa_titik": "640310",
+    "nama": "TABALAR",
+    "nama_normal": "Tabalar",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6403"
+  },
+  {
+    "id": "640305",
+    "kode": "64.03.05",
+    "kode_tanpa_titik": "640305",
+    "nama": "TANJUNG REDEB",
+    "nama_normal": "Tanjung Redeb",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6403"
+  },
+  {
+    "id": "640302",
+    "kode": "64.03.02",
+    "kode_tanpa_titik": "640302",
+    "nama": "TALISAYAN",
+    "nama_normal": "Talisayan",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6403"
+  },
+  {
+    "id": "640309",
+    "kode": "64.03.09",
+    "kode_tanpa_titik": "640309",
+    "nama": "TELUK BAYUR",
+    "nama_normal": "Teluk Bayur",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6403"
+  }
+]

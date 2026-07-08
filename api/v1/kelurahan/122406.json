@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1224062001",
+    "kode": "12.24.06.2001",
+    "kode_tanpa_titik": "1224062001",
+    "nama": "BANUA SIBOHOU III",
+    "nama_normal": "Banua Sibohou Iii",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1224",
+    "kecamatan_id": "122406",
+    "pos_code": "22814"
+  },
+  {
+    "id": "1224062002",
+    "kode": "12.24.06.2002",
+    "kode_tanpa_titik": "1224062002",
+    "nama": "HAREFANAESE",
+    "nama_normal": "Harefanaese",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1224",
+    "kecamatan_id": "122406",
+    "pos_code": "22814"
+  },
+  {
+    "id": "1224062003",
+    "kode": "12.24.06.2003",
+    "kode_tanpa_titik": "1224062003",
+    "nama": "HILIMBOWO KARE",
+    "nama_normal": "Hilimbowo Kare",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1224",
+    "kecamatan_id": "122406",
+    "pos_code": "22814"
+  },
+  {
+    "id": "1224062006",
+    "kode": "12.24.06.2006",
+    "kode_tanpa_titik": "1224062006",
+    "nama": "HILINA'A (HILINA A)",
+    "nama_normal": "Hilina'a (hilina A)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1224",
+    "kecamatan_id": "122406",
+    "pos_code": "22814"
+  },
+  {
+    "id": "1224062004",
+    "kode": "12.24.06.2004",
+    "kode_tanpa_titik": "1224062004",
+    "nama": "LAEHUWA",
+    "nama_normal": "Laehuwa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1224",
+    "kecamatan_id": "122406",
+    "pos_code": "22814"
+  },
+  {
+    "id": "1224062005",
+    "kode": "12.24.06.2005",
+    "kode_tanpa_titik": "1224062005",
+    "nama": "MAZINGO",
+    "nama_normal": "Mazingo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1224",
+    "kecamatan_id": "122406",
+    "pos_code": "22814"
+  }
+]

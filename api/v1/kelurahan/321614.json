@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3216142002",
+    "kode": "32.16.14.2002",
+    "kode_tanpa_titik": "3216142002",
+    "nama": "SUKAINDAH",
+    "nama_normal": "Sukaindah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321614",
+    "pos_code": "17630"
+  },
+  {
+    "id": "3216142005",
+    "kode": "32.16.14.2005",
+    "kode_tanpa_titik": "3216142005",
+    "nama": "SUKAJADI",
+    "nama_normal": "Sukajadi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321614",
+    "pos_code": "17630"
+  },
+  {
+    "id": "3216142006",
+    "kode": "32.16.14.2006",
+    "kode_tanpa_titik": "3216142006",
+    "nama": "SUKAKARSA (SUKAKERSA)",
+    "nama_normal": "Sukakarsa (sukakersa)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321614",
+    "pos_code": "17630"
+  },
+  {
+    "id": "3216142003",
+    "kode": "32.16.14.2003",
+    "kode_tanpa_titik": "3216142003",
+    "nama": "SUKAKARYA",
+    "nama_normal": "Sukakarya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321614",
+    "pos_code": "17630"
+  },
+  {
+    "id": "3216142004",
+    "kode": "32.16.14.2004",
+    "kode_tanpa_titik": "3216142004",
+    "nama": "SUKALAKSANA",
+    "nama_normal": "Sukalaksana",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321614",
+    "pos_code": "17630"
+  },
+  {
+    "id": "3216142007",
+    "kode": "32.16.14.2007",
+    "kode_tanpa_titik": "3216142007",
+    "nama": "SUKAMAKMUR",
+    "nama_normal": "Sukamakmur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321614",
+    "pos_code": "17630"
+  },
+  {
+    "id": "3216142001",
+    "kode": "32.16.14.2001",
+    "kode_tanpa_titik": "3216142001",
+    "nama": "SUKAMURNI",
+    "nama_normal": "Sukamurni",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321614",
+    "pos_code": "17630"
+  }
+]

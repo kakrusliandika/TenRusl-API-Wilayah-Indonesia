@@ -1,0 +1,54 @@
+[
+  {
+    "id": "9671091006",
+    "kode": "96.71.09.1006",
+    "kode_tanpa_titik": "9671091006",
+    "nama": "KLABULU",
+    "nama_normal": "Klabulu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9671",
+    "kecamatan_id": "967109",
+    "pos_code": "98419"
+  },
+  {
+    "id": "9671091001",
+    "kode": "96.71.09.1001",
+    "kode_tanpa_titik": "9671091001",
+    "nama": "KLAGETE",
+    "nama_normal": "Klagete",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9671",
+    "kecamatan_id": "967109",
+    "pos_code": "98419"
+  },
+  {
+    "id": "9671091004",
+    "kode": "96.71.09.1004",
+    "kode_tanpa_titik": "9671091004",
+    "nama": "MALAINGKEDI",
+    "nama_normal": "Malaingkedi",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9671",
+    "kecamatan_id": "967109",
+    "pos_code": "98419"
+  },
+  {
+    "id": "9671091005",
+    "kode": "96.71.09.1005",
+    "kode_tanpa_titik": "9671091005",
+    "nama": "MALAMSO",
+    "nama_normal": "Malamso",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9671",
+    "kecamatan_id": "967109",
+    "pos_code": "98419"
+  }
+]

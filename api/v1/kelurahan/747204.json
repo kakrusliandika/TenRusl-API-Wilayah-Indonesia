@@ -1,0 +1,67 @@
+[
+  {
+    "id": "7472041003",
+    "kode": "74.72.04.1003",
+    "kode_tanpa_titik": "7472041003",
+    "nama": "KAMPEONAHO",
+    "nama_normal": "Kampeonaho",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7472",
+    "kecamatan_id": "747204",
+    "pos_code": "93732"
+  },
+  {
+    "id": "7472041001",
+    "kode": "74.72.04.1001",
+    "kode_tanpa_titik": "7472041001",
+    "nama": "LIABUKU (LIA BUKU)",
+    "nama_normal": "Liabuku (lia Buku)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7472",
+    "kecamatan_id": "747204",
+    "pos_code": "93732"
+  },
+  {
+    "id": "7472041002",
+    "kode": "74.72.04.1002",
+    "kode_tanpa_titik": "7472041002",
+    "nama": "NGKARING-KARING (NGKARI-NGKARI)",
+    "nama_normal": "Ngkaring-karing (ngkari-ngkari)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7472",
+    "kecamatan_id": "747204",
+    "pos_code": "93732"
+  },
+  {
+    "id": "7472041010",
+    "kode": "74.72.04.1010",
+    "kode_tanpa_titik": "7472041010",
+    "nama": "TAMPUNA",
+    "nama_normal": "Tampuna",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7472",
+    "kecamatan_id": "747204",
+    "pos_code": "93732"
+  },
+  {
+    "id": "7472041008",
+    "kode": "74.72.04.1008",
+    "kode_tanpa_titik": "7472041008",
+    "nama": "WALIABUKU (WALIA BUKU)",
+    "nama_normal": "Waliabuku (walia Buku)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7472",
+    "kecamatan_id": "747204",
+    "pos_code": "93732"
+  }
+]

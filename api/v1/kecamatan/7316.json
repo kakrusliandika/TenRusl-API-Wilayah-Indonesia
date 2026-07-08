@@ -1,0 +1,122 @@
+[
+  {
+    "id": "731605",
+    "kode": "73.16.05",
+    "kode_tanpa_titik": "731605",
+    "nama": "ALLA",
+    "nama_normal": "Alla",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7316"
+  },
+  {
+    "id": "731604",
+    "kode": "73.16.04",
+    "kode_tanpa_titik": "731604",
+    "nama": "ANGGERAJA",
+    "nama_normal": "Anggeraja",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7316"
+  },
+  {
+    "id": "731603",
+    "kode": "73.16.03",
+    "kode_tanpa_titik": "731603",
+    "nama": "BARAKA",
+    "nama_normal": "Baraka",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7316"
+  },
+  {
+    "id": "731606",
+    "kode": "73.16.06",
+    "kode_tanpa_titik": "731606",
+    "nama": "BUNGIN",
+    "nama_normal": "Bungin",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7316"
+  },
+  {
+    "id": "731612",
+    "kode": "73.16.12",
+    "kode_tanpa_titik": "731612",
+    "nama": "BAROKO",
+    "nama_normal": "Baroko",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7316"
+  },
+  {
+    "id": "731607",
+    "kode": "73.16.07",
+    "kode_tanpa_titik": "731607",
+    "nama": "CENDANA",
+    "nama_normal": "Cendana",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7316"
+  },
+  {
+    "id": "731610",
+    "kode": "73.16.10",
+    "kode_tanpa_titik": "731610",
+    "nama": "BUNTU BATU",
+    "nama_normal": "Buntu Batu",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7316"
+  },
+  {
+    "id": "731608",
+    "kode": "73.16.08",
+    "kode_tanpa_titik": "731608",
+    "nama": "CURIO",
+    "nama_normal": "Curio",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7316"
+  },
+  {
+    "id": "731602",
+    "kode": "73.16.02",
+    "kode_tanpa_titik": "731602",
+    "nama": "ENREKANG",
+    "nama_normal": "Enrekang",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7316"
+  },
+  {
+    "id": "731601",
+    "kode": "73.16.01",
+    "kode_tanpa_titik": "731601",
+    "nama": "MAIWA",
+    "nama_normal": "Maiwa",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7316"
+  },
+  {
+    "id": "731611",
+    "kode": "73.16.11",
+    "kode_tanpa_titik": "731611",
+    "nama": "MASALLE",
+    "nama_normal": "Masalle",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7316"
+  },
+  {
+    "id": "731609",
+    "kode": "73.16.09",
+    "kode_tanpa_titik": "731609",
+    "nama": "MALUA",
+    "nama_normal": "Malua",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7316"
+  }
+]

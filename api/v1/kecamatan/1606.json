@@ -1,0 +1,152 @@
+[
+  {
+    "id": "160609",
+    "kode": "16.06.09",
+    "kode_tanpa_titik": "160609",
+    "nama": "BAYUNG LENCIR",
+    "nama_normal": "Bayung Lencir",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1606"
+  },
+  {
+    "id": "160614",
+    "kode": "16.06.14",
+    "kode_tanpa_titik": "160614",
+    "nama": "BABAT SUPAT",
+    "nama_normal": "Babat Supat",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1606"
+  },
+  {
+    "id": "160606",
+    "kode": "16.06.06",
+    "kode_tanpa_titik": "160606",
+    "nama": "BABAT TOMAN",
+    "nama_normal": "Babat Toman",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1606"
+  },
+  {
+    "id": "160604",
+    "kode": "16.06.04",
+    "kode_tanpa_titik": "160604",
+    "nama": "BATANG HARI LEKO",
+    "nama_normal": "Batang Hari Leko",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1606"
+  },
+  {
+    "id": "160615",
+    "kode": "16.06.15",
+    "kode_tanpa_titik": "160615",
+    "nama": "JIRAK JAYA",
+    "nama_normal": "Jirak Jaya",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1606"
+  },
+  {
+    "id": "160608",
+    "kode": "16.06.08",
+    "kode_tanpa_titik": "160608",
+    "nama": "KELUANG",
+    "nama_normal": "Keluang",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1606"
+  },
+  {
+    "id": "160611",
+    "kode": "16.06.11",
+    "kode_tanpa_titik": "160611",
+    "nama": "LALAN",
+    "nama_normal": "Lalan",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1606"
+  },
+  {
+    "id": "160602",
+    "kode": "16.06.02",
+    "kode_tanpa_titik": "160602",
+    "nama": "LAIS",
+    "nama_normal": "Lais",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1606"
+  },
+  {
+    "id": "160613",
+    "kode": "16.06.13",
+    "kode_tanpa_titik": "160613",
+    "nama": "LAWANG WETAN",
+    "nama_normal": "Lawang Wetan",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1606"
+  },
+  {
+    "id": "160610",
+    "kode": "16.06.10",
+    "kode_tanpa_titik": "160610",
+    "nama": "PLAKAT TINGGI (PELAKAT TINGGI)",
+    "nama_normal": "Plakat Tinggi (pelakat Tinggi)",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1606"
+  },
+  {
+    "id": "160605",
+    "kode": "16.06.05",
+    "kode_tanpa_titik": "160605",
+    "nama": "SANGA DESA",
+    "nama_normal": "Sanga Desa",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1606"
+  },
+  {
+    "id": "160601",
+    "kode": "16.06.01",
+    "kode_tanpa_titik": "160601",
+    "nama": "SEKAYU",
+    "nama_normal": "Sekayu",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1606"
+  },
+  {
+    "id": "160603",
+    "kode": "16.06.03",
+    "kode_tanpa_titik": "160603",
+    "nama": "SUNGAI KERUH",
+    "nama_normal": "Sungai Keruh",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1606"
+  },
+  {
+    "id": "160607",
+    "kode": "16.06.07",
+    "kode_tanpa_titik": "160607",
+    "nama": "SUNGAI LILIN",
+    "nama_normal": "Sungai Lilin",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1606"
+  },
+  {
+    "id": "160612",
+    "kode": "16.06.12",
+    "kode_tanpa_titik": "160612",
+    "nama": "TUNGKAL JAYA",
+    "nama_normal": "Tungkal Jaya",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1606"
+  }
+]

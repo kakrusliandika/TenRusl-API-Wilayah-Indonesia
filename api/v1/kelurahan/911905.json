@@ -1,0 +1,93 @@
+[
+  {
+    "id": "9119052004",
+    "kode": "91.19.05.2004",
+    "kode_tanpa_titik": "9119052004",
+    "nama": "AMYAS",
+    "nama_normal": "Amyas",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9119",
+    "kecamatan_id": "911905",
+    "pos_code": "98581"
+  },
+  {
+    "id": "9119052002",
+    "kode": "91.19.05.2002",
+    "kode_tanpa_titik": "9119052002",
+    "nama": "KORYAKAM (KOIRYAKAM)",
+    "nama_normal": "Koryakam (koiryakam)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9119",
+    "kecamatan_id": "911905",
+    "pos_code": "98581"
+  },
+  {
+    "id": "9119052007",
+    "kode": "91.19.05.2007",
+    "kode_tanpa_titik": "9119052007",
+    "nama": "MAPIA",
+    "nama_normal": "Mapia",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9119",
+    "kecamatan_id": "911905",
+    "pos_code": "98581"
+  },
+  {
+    "id": "9119052006",
+    "kode": "91.19.05.2006",
+    "kode_tanpa_titik": "9119052006",
+    "nama": "MASYAI",
+    "nama_normal": "Masyai",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9119",
+    "kecamatan_id": "911905",
+    "pos_code": "98581"
+  },
+  {
+    "id": "9119052005",
+    "kode": "91.19.05.2005",
+    "kode_tanpa_titik": "9119052005",
+    "nama": "NAPISNDI (NAPISANDI)",
+    "nama_normal": "Napisndi (napisandi)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9119",
+    "kecamatan_id": "911905",
+    "pos_code": "98581"
+  },
+  {
+    "id": "9119052001",
+    "kode": "91.19.05.2001",
+    "kode_tanpa_titik": "9119052001",
+    "nama": "WARYEI (WARIYEI)",
+    "nama_normal": "Waryei (wariyei)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9119",
+    "kecamatan_id": "911905",
+    "pos_code": "98581"
+  },
+  {
+    "id": "9119052003",
+    "kode": "91.19.05.2003",
+    "kode_tanpa_titik": "9119052003",
+    "nama": "WAYORI (MAYORI)",
+    "nama_normal": "Wayori (mayori)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9119",
+    "kecamatan_id": "911905",
+    "pos_code": "98581"
+  }
+]

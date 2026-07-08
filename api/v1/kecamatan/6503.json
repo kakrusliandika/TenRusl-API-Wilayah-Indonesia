@@ -1,0 +1,212 @@
+[
+  {
+    "id": "650305",
+    "kode": "65.03.05",
+    "kode_tanpa_titik": "650305",
+    "nama": "KRAYAN",
+    "nama_normal": "Krayan",
+    "level": "kecamatan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6503"
+  },
+  {
+    "id": "650319",
+    "kode": "65.03.19",
+    "kode_tanpa_titik": "650319",
+    "nama": "KRAYAN BARAT",
+    "nama_normal": "Krayan Barat",
+    "level": "kecamatan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6503"
+  },
+  {
+    "id": "650307",
+    "kode": "65.03.07",
+    "kode_tanpa_titik": "650307",
+    "nama": "KRAYAN SELATAN",
+    "nama_normal": "Krayan Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6503"
+  },
+  {
+    "id": "650317",
+    "kode": "65.03.17",
+    "kode_tanpa_titik": "650317",
+    "nama": "KRAYAN TENGAH",
+    "nama_normal": "Krayan Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6503"
+  },
+  {
+    "id": "650318",
+    "kode": "65.03.18",
+    "kode_tanpa_titik": "650318",
+    "nama": "KRAYAN TIMUR",
+    "nama_normal": "Krayan Timur",
+    "level": "kecamatan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6503"
+  },
+  {
+    "id": "650304",
+    "kode": "65.03.04",
+    "kode_tanpa_titik": "650304",
+    "nama": "LUMBIS",
+    "nama_normal": "Lumbis",
+    "level": "kecamatan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6503"
+  },
+  {
+    "id": "650321",
+    "kode": "65.03.21",
+    "kode_tanpa_titik": "650321",
+    "nama": "LUMBIS HULU",
+    "nama_normal": "Lumbis Hulu",
+    "level": "kecamatan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6503"
+  },
+  {
+    "id": "650315",
+    "kode": "65.03.15",
+    "kode_tanpa_titik": "650315",
+    "nama": "LUMBIS OGONG",
+    "nama_normal": "Lumbis Ogong",
+    "level": "kecamatan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6503"
+  },
+  {
+    "id": "650320",
+    "kode": "65.03.20",
+    "kode_tanpa_titik": "650320",
+    "nama": "LUMBIS PANSIANGAN",
+    "nama_normal": "Lumbis Pansiangan",
+    "level": "kecamatan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6503"
+  },
+  {
+    "id": "650302",
+    "kode": "65.03.02",
+    "kode_tanpa_titik": "650302",
+    "nama": "NUNUKAN",
+    "nama_normal": "Nunukan",
+    "level": "kecamatan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6503"
+  },
+  {
+    "id": "650309",
+    "kode": "65.03.09",
+    "kode_tanpa_titik": "650309",
+    "nama": "NUNUKAN SELATAN",
+    "nama_normal": "Nunukan Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6503"
+  },
+  {
+    "id": "650301",
+    "kode": "65.03.01",
+    "kode_tanpa_titik": "650301",
+    "nama": "SEBATIK",
+    "nama_normal": "Sebatik",
+    "level": "kecamatan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6503"
+  },
+  {
+    "id": "650308",
+    "kode": "65.03.08",
+    "kode_tanpa_titik": "650308",
+    "nama": "SEBATIK BARAT",
+    "nama_normal": "Sebatik Barat",
+    "level": "kecamatan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6503"
+  },
+  {
+    "id": "650312",
+    "kode": "65.03.12",
+    "kode_tanpa_titik": "650312",
+    "nama": "SEBATIK TENGAH",
+    "nama_normal": "Sebatik Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6503"
+  },
+  {
+    "id": "650310",
+    "kode": "65.03.10",
+    "kode_tanpa_titik": "650310",
+    "nama": "SEBATIK TIMUR",
+    "nama_normal": "Sebatik Timur",
+    "level": "kecamatan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6503"
+  },
+  {
+    "id": "650311",
+    "kode": "65.03.11",
+    "kode_tanpa_titik": "650311",
+    "nama": "SEBATIK UTARA",
+    "nama_normal": "Sebatik Utara",
+    "level": "kecamatan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6503"
+  },
+  {
+    "id": "650303",
+    "kode": "65.03.03",
+    "kode_tanpa_titik": "650303",
+    "nama": "SEMBAKUNG",
+    "nama_normal": "Sembakung",
+    "level": "kecamatan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6503"
+  },
+  {
+    "id": "650316",
+    "kode": "65.03.16",
+    "kode_tanpa_titik": "650316",
+    "nama": "SEMBAKUNG ATULAI",
+    "nama_normal": "Sembakung Atulai",
+    "level": "kecamatan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6503"
+  },
+  {
+    "id": "650306",
+    "kode": "65.03.06",
+    "kode_tanpa_titik": "650306",
+    "nama": "SEBUKU",
+    "nama_normal": "Sebuku",
+    "level": "kecamatan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6503"
+  },
+  {
+    "id": "650313",
+    "kode": "65.03.13",
+    "kode_tanpa_titik": "650313",
+    "nama": "SEI MENGGARIS",
+    "nama_normal": "Sei Menggaris",
+    "level": "kecamatan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6503"
+  },
+  {
+    "id": "650314",
+    "kode": "65.03.14",
+    "kode_tanpa_titik": "650314",
+    "nama": "TULIN ONSOI",
+    "nama_normal": "Tulin Onsoi",
+    "level": "kecamatan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6503"
+  }
+]

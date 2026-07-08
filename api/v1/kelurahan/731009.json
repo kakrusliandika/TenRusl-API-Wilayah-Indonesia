@@ -1,0 +1,80 @@
+[
+  {
+    "id": "7310092005",
+    "kode": "73.10.09.2005",
+    "kode_tanpa_titik": "7310092005",
+    "nama": "BARING",
+    "nama_normal": "Baring",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7310",
+    "kecamatan_id": "731009",
+    "pos_code": "90656"
+  },
+  {
+    "id": "7310091004",
+    "kode": "73.10.09.1004",
+    "kode_tanpa_titik": "7310091004",
+    "nama": "BAWA SALO (BAWASALO)",
+    "nama_normal": "Bawa Salo (bawasalo)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7310",
+    "kecamatan_id": "731009",
+    "pos_code": "90656"
+  },
+  {
+    "id": "7310091003",
+    "kode": "73.10.09.1003",
+    "kode_tanpa_titik": "7310091003",
+    "nama": "BONE",
+    "nama_normal": "Bone",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7310",
+    "kecamatan_id": "731009",
+    "pos_code": "90656"
+  },
+  {
+    "id": "7310091001",
+    "kode": "73.10.09.1001",
+    "kode_tanpa_titik": "7310091001",
+    "nama": "BONTO MATENE",
+    "nama_normal": "Bonto Matene",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7310",
+    "kecamatan_id": "731009",
+    "pos_code": "90656"
+  },
+  {
+    "id": "7310092006",
+    "kode": "73.10.09.2006",
+    "kode_tanpa_titik": "7310092006",
+    "nama": "PARENRENG",
+    "nama_normal": "Parenreng",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7310",
+    "kecamatan_id": "731009",
+    "pos_code": "90656"
+  },
+  {
+    "id": "7310091002",
+    "kode": "73.10.09.1002",
+    "kode_tanpa_titik": "7310091002",
+    "nama": "SEGERI",
+    "nama_normal": "Segeri",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7310",
+    "kecamatan_id": "731009",
+    "pos_code": "90656"
+  }
+]

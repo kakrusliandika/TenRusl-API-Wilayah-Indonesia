@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1212052008",
+    "kode": "12.12.05.2008",
+    "kode_tanpa_titik": "1212052008",
+    "nama": "AMBAR HALIM",
+    "nama_normal": "Ambar Halim",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1212",
+    "kecamatan_id": "121205",
+    "pos_code": "22384"
+  },
+  {
+    "id": "1212052010",
+    "kode": "12.12.05.2010",
+    "kode_tanpa_titik": "1212052010",
+    "nama": "HALADO",
+    "nama_normal": "Halado",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1212",
+    "kecamatan_id": "121205",
+    "pos_code": "22384"
+  },
+  {
+    "id": "1212052003",
+    "kode": "12.12.05.2003",
+    "kode_tanpa_titik": "1212052003",
+    "nama": "MERANTI TENGAH",
+    "nama_normal": "Meranti Tengah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1212",
+    "kecamatan_id": "121205",
+    "pos_code": "22384"
+  },
+  {
+    "id": "1212052002",
+    "kode": "12.12.05.2002",
+    "kode_tanpa_titik": "1212052002",
+    "nama": "MERANTI TIMUR",
+    "nama_normal": "Meranti Timur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1212",
+    "kecamatan_id": "121205",
+    "pos_code": "22384"
+  },
+  {
+    "id": "1212052001",
+    "kode": "12.12.05.2001",
+    "kode_tanpa_titik": "1212052001",
+    "nama": "MERANTI UTARA",
+    "nama_normal": "Meranti Utara",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1212",
+    "kecamatan_id": "121205",
+    "pos_code": "22384"
+  },
+  {
+    "id": "1212052007",
+    "kode": "12.12.05.2007",
+    "kode_tanpa_titik": "1212052007",
+    "nama": "PINTU POHAN",
+    "nama_normal": "Pintu Pohan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1212",
+    "kecamatan_id": "121205",
+    "pos_code": "22384"
+  },
+  {
+    "id": "1212052009",
+    "kode": "12.12.05.2009",
+    "kode_tanpa_titik": "1212052009",
+    "nama": "PINTU POHAN DOLOK",
+    "nama_normal": "Pintu Pohan Dolok",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1212",
+    "kecamatan_id": "121205",
+    "pos_code": "22384"
+  }
+]

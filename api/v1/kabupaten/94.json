@@ -1,0 +1,82 @@
+[
+  {
+    "id": "9407",
+    "kode": "94.07",
+    "kode_tanpa_titik": "9407",
+    "nama": "INTAN JAYA",
+    "nama_normal": "Intan Jaya",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "94"
+  },
+  {
+    "id": "9408",
+    "kode": "94.08",
+    "kode_tanpa_titik": "9408",
+    "nama": "DEIYAI",
+    "nama_normal": "Deiyai",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "94"
+  },
+  {
+    "id": "9406",
+    "kode": "94.06",
+    "kode_tanpa_titik": "9406",
+    "nama": "DOGIYAI",
+    "nama_normal": "Dogiyai",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "94"
+  },
+  {
+    "id": "9404",
+    "kode": "94.04",
+    "kode_tanpa_titik": "9404",
+    "nama": "MIMIKA",
+    "nama_normal": "Mimika",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "94"
+  },
+  {
+    "id": "9401",
+    "kode": "94.01",
+    "kode_tanpa_titik": "9401",
+    "nama": "NABIRE",
+    "nama_normal": "Nabire",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "94"
+  },
+  {
+    "id": "9403",
+    "kode": "94.03",
+    "kode_tanpa_titik": "9403",
+    "nama": "PANIAI",
+    "nama_normal": "Paniai",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "94"
+  },
+  {
+    "id": "9405",
+    "kode": "94.05",
+    "kode_tanpa_titik": "9405",
+    "nama": "PUNCAK",
+    "nama_normal": "Puncak",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "94"
+  },
+  {
+    "id": "9402",
+    "kode": "94.02",
+    "kode_tanpa_titik": "9402",
+    "nama": "PUNCAK JAYA",
+    "nama_normal": "Puncak Jaya",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "94"
+  }
+]

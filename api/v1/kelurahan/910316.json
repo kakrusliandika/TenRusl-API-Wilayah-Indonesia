@@ -1,0 +1,80 @@
+[
+  {
+    "id": "9103162003",
+    "kode": "91.03.16.2003",
+    "kode_tanpa_titik": "9103162003",
+    "nama": "AURINA",
+    "nama_normal": "Aurina",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9103",
+    "kecamatan_id": "910316",
+    "pos_code": "99363"
+  },
+  {
+    "id": "9103162001",
+    "kode": "91.03.16.2001",
+    "kode_tanpa_titik": "9103162001",
+    "nama": "HULU ATAS",
+    "nama_normal": "Hulu Atas",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9103",
+    "kecamatan_id": "910316",
+    "pos_code": "99363"
+  },
+  {
+    "id": "9103162005",
+    "kode": "91.03.16.2005",
+    "kode_tanpa_titik": "9103162005",
+    "nama": "KAMIKARU",
+    "nama_normal": "Kamikaru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9103",
+    "kecamatan_id": "910316",
+    "pos_code": "99363"
+  },
+  {
+    "id": "9103162004",
+    "kode": "91.03.16.2004",
+    "kode_tanpa_titik": "9103162004",
+    "nama": "MUARA NAWA (MUARAH MAWA)",
+    "nama_normal": "Muara Nawa (muarah Mawa)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9103",
+    "kecamatan_id": "910316",
+    "pos_code": "99363"
+  },
+  {
+    "id": "9103162006",
+    "kode": "91.03.16.2006",
+    "kode_tanpa_titik": "9103162006",
+    "nama": "NAIRA",
+    "nama_normal": "Naira",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9103",
+    "kecamatan_id": "910316",
+    "pos_code": "99363"
+  },
+  {
+    "id": "9103162002",
+    "kode": "91.03.16.2002",
+    "kode_tanpa_titik": "9103162002",
+    "nama": "PAGAI",
+    "nama_normal": "Pagai",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9103",
+    "kecamatan_id": "910316",
+    "pos_code": "99363"
+  }
+]

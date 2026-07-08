@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1101152002",
+    "kode": "11.01.15.2002",
+    "kode_tanpa_titik": "1101152002",
+    "nama": "LADANG RIMBA",
+    "nama_normal": "Ladang Rimba",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1101",
+    "kecamatan_id": "110115",
+    "pos_code": "23777"
+  },
+  {
+    "id": "1101152001",
+    "kode": "11.01.15.2001",
+    "kode_tanpa_titik": "1101152001",
+    "nama": "PASIE SEUBADEH",
+    "nama_normal": "Pasie Seubadeh",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1101",
+    "kecamatan_id": "110115",
+    "pos_code": "23777"
+  },
+  {
+    "id": "1101152004",
+    "kode": "11.01.15.2004",
+    "kode_tanpa_titik": "1101152004",
+    "nama": "SAWAH TINGKEUM",
+    "nama_normal": "Sawah Tingkeum",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1101",
+    "kecamatan_id": "110115",
+    "pos_code": "23777"
+  },
+  {
+    "id": "1101152008",
+    "kode": "11.01.15.2008",
+    "kode_tanpa_titik": "1101152008",
+    "nama": "SEULEKAT (SEULEUKAT)",
+    "nama_normal": "Seulekat (seuleukat)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1101",
+    "kecamatan_id": "110115",
+    "pos_code": "23777"
+  },
+  {
+    "id": "1101152005",
+    "kode": "11.01.15.2005",
+    "kode_tanpa_titik": "1101152005",
+    "nama": "SIMPANG",
+    "nama_normal": "Simpang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1101",
+    "kecamatan_id": "110115",
+    "pos_code": "23777"
+  },
+  {
+    "id": "1101152006",
+    "kode": "11.01.15.2006",
+    "kode_tanpa_titik": "1101152006",
+    "nama": "UJUNG PULO CUT",
+    "nama_normal": "Ujung Pulo Cut",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1101",
+    "kecamatan_id": "110115",
+    "pos_code": "23777"
+  },
+  {
+    "id": "1101152003",
+    "kode": "11.01.15.2003",
+    "kode_tanpa_titik": "1101152003",
+    "nama": "UJUNG PULO RAYEUK",
+    "nama_normal": "Ujung Pulo Rayeuk",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1101",
+    "kecamatan_id": "110115",
+    "pos_code": "23777"
+  }
+]

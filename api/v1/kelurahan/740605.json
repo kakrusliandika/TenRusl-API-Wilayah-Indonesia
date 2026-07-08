@@ -1,0 +1,54 @@
+[
+  {
+    "id": "7406052010",
+    "kode": "74.06.05.2010",
+    "kode_tanpa_titik": "7406052010",
+    "nama": "RAHADOPI",
+    "nama_normal": "Rahadopi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7406",
+    "kecamatan_id": "740605",
+    "pos_code": "93781"
+  },
+  {
+    "id": "7406051016",
+    "kode": "74.06.05.1016",
+    "kode_tanpa_titik": "7406051016",
+    "nama": "RAHAMPUU",
+    "nama_normal": "Rahampuu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7406",
+    "kecamatan_id": "740605",
+    "pos_code": "93781"
+  },
+  {
+    "id": "7406051009",
+    "kode": "74.06.05.1009",
+    "kode_tanpa_titik": "7406051009",
+    "nama": "TEOMOKOLE",
+    "nama_normal": "Teomokole",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7406",
+    "kecamatan_id": "740605",
+    "pos_code": "93781"
+  },
+  {
+    "id": "7406052011",
+    "kode": "74.06.05.2011",
+    "kode_tanpa_titik": "7406052011",
+    "nama": "TIRONGKOTUA",
+    "nama_normal": "Tirongkotua",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7406",
+    "kecamatan_id": "740605",
+    "pos_code": "93781"
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "7373081004",
+    "kode": "73.73.08.1004",
+    "kode_tanpa_titik": "7373081004",
+    "nama": "KAMBO",
+    "nama_normal": "Kambo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7373",
+    "kecamatan_id": "737308",
+    "pos_code": "91925"
+  },
+  {
+    "id": "7373081003",
+    "kode": "73.73.08.1003",
+    "kode_tanpa_titik": "7373081003",
+    "nama": "LATUPPA",
+    "nama_normal": "Latuppa",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7373",
+    "kecamatan_id": "737308",
+    "pos_code": "91921"
+  },
+  {
+    "id": "7373081001",
+    "kode": "73.73.08.1001",
+    "kode_tanpa_titik": "7373081001",
+    "nama": "MUNGKAJANG",
+    "nama_normal": "Mungkajang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7373",
+    "kecamatan_id": "737308",
+    "pos_code": "91921"
+  },
+  {
+    "id": "7373081002",
+    "kode": "73.73.08.1002",
+    "kode_tanpa_titik": "7373081002",
+    "nama": "MURANTE",
+    "nama_normal": "Murante",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7373",
+    "kecamatan_id": "737308",
+    "pos_code": "91924"
+  }
+]

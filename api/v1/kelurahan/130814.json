@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1308142010",
+    "kode": "13.08.14.2010",
+    "kode_tanpa_titik": "1308142010",
+    "nama": "PADANG MANTINGGI UTARA",
+    "nama_normal": "Padang Mantinggi Utara",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1308",
+    "kecamatan_id": "130814",
+    "pos_code": "26355"
+  },
+  {
+    "id": "1308142005",
+    "kode": "13.08.14.2005",
+    "kode_tanpa_titik": "1308142005",
+    "nama": "PADANG METINGGI/MANTINGGI",
+    "nama_normal": "Padang Metinggi/mantinggi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1308",
+    "kecamatan_id": "130814",
+    "pos_code": "26355"
+  },
+  {
+    "id": "1308142002",
+    "kode": "13.08.14.2002",
+    "kode_tanpa_titik": "1308142002",
+    "nama": "TARUANG TARUANG",
+    "nama_normal": "Taruang Taruang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1308",
+    "kecamatan_id": "130814",
+    "pos_code": "26355"
+  },
+  {
+    "id": "1308142008",
+    "kode": "13.08.14.2008",
+    "kode_tanpa_titik": "1308142008",
+    "nama": "TARUANG TARUANG SELATAN",
+    "nama_normal": "Taruang Taruang Selatan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1308",
+    "kecamatan_id": "130814",
+    "pos_code": "26355"
+  },
+  {
+    "id": "1308142009",
+    "kode": "13.08.14.2009",
+    "kode_tanpa_titik": "1308142009",
+    "nama": "TARUANG TARUANG UTARA",
+    "nama_normal": "Taruang Taruang Utara",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1308",
+    "kecamatan_id": "130814",
+    "pos_code": "26355"
+  }
+]

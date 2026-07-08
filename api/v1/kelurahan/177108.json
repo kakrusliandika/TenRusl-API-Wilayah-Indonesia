@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1771081001",
+    "kode": "17.71.08.1001",
+    "kode_tanpa_titik": "1771081001",
+    "nama": "KAMPUNG KELAWI/KLAWI",
+    "nama_normal": "Kampung Kelawi/klawi",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771",
+    "kecamatan_id": "177108",
+    "pos_code": "38119"
+  },
+  {
+    "id": "1771081007",
+    "kode": "17.71.08.1007",
+    "kode_tanpa_titik": "1771081007",
+    "nama": "PASAR BENGKULU",
+    "nama_normal": "Pasar Bengkulu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771",
+    "kecamatan_id": "177108",
+    "pos_code": "38119"
+  },
+  {
+    "id": "1771081003",
+    "kode": "17.71.08.1003",
+    "kode_tanpa_titik": "1771081003",
+    "nama": "SEMARANG",
+    "nama_normal": "Semarang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771",
+    "kecamatan_id": "177108",
+    "pos_code": "38119"
+  },
+  {
+    "id": "1771081002",
+    "kode": "17.71.08.1002",
+    "kode_tanpa_titik": "1771081002",
+    "nama": "SUKAMERINDU (SUKA MERINDU)",
+    "nama_normal": "Sukamerindu (suka Merindu)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771",
+    "kecamatan_id": "177108",
+    "pos_code": "38119"
+  },
+  {
+    "id": "1771081006",
+    "kode": "17.71.08.1006",
+    "kode_tanpa_titik": "1771081006",
+    "nama": "SURABAYA",
+    "nama_normal": "Surabaya",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771",
+    "kecamatan_id": "177108",
+    "pos_code": "38119"
+  },
+  {
+    "id": "1771081004",
+    "kode": "17.71.08.1004",
+    "kode_tanpa_titik": "1771081004",
+    "nama": "TANJUNG AGUNG",
+    "nama_normal": "Tanjung Agung",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771",
+    "kecamatan_id": "177108",
+    "pos_code": "38119"
+  },
+  {
+    "id": "1771081005",
+    "kode": "17.71.08.1005",
+    "kode_tanpa_titik": "1771081005",
+    "nama": "TANJUNG JAYA",
+    "nama_normal": "Tanjung Jaya",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771",
+    "kecamatan_id": "177108",
+    "pos_code": "38119"
+  }
+]

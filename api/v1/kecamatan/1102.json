@@ -1,0 +1,162 @@
+[
+  {
+    "id": "110206",
+    "kode": "11.02.06",
+    "kode_tanpa_titik": "110206",
+    "nama": "BABUL MAKMUR",
+    "nama_normal": "Babul Makmur",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1102"
+  },
+  {
+    "id": "110211",
+    "kode": "11.02.11",
+    "kode_tanpa_titik": "110211",
+    "nama": "BABUL RAHMAH",
+    "nama_normal": "Babul Rahmah",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1102"
+  },
+  {
+    "id": "110204",
+    "kode": "11.02.04",
+    "kode_tanpa_titik": "110204",
+    "nama": "BABUSSALAM",
+    "nama_normal": "Babussalam",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1102"
+  },
+  {
+    "id": "110209",
+    "kode": "11.02.09",
+    "kode_tanpa_titik": "110209",
+    "nama": "BUKIT TUSAM",
+    "nama_normal": "Bukit Tusam",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1102"
+  },
+  {
+    "id": "110205",
+    "kode": "11.02.05",
+    "kode_tanpa_titik": "110205",
+    "nama": "BADAR",
+    "nama_normal": "Badar",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1102"
+  },
+  {
+    "id": "110207",
+    "kode": "11.02.07",
+    "kode_tanpa_titik": "110207",
+    "nama": "DARUL HASANAH",
+    "nama_normal": "Darul Hasanah",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1102"
+  },
+  {
+    "id": "110213",
+    "kode": "11.02.13",
+    "kode_tanpa_titik": "110213",
+    "nama": "DELENG POKHKISEN (DELENG POKHISEN)",
+    "nama_normal": "Deleng Pokhkisen (deleng Pokhisen)",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1102"
+  },
+  {
+    "id": "110212",
+    "kode": "11.02.12",
+    "kode_tanpa_titik": "110212",
+    "nama": "KETAMBE",
+    "nama_normal": "Ketambe",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1102"
+  },
+  {
+    "id": "110203",
+    "kode": "11.02.03",
+    "kode_tanpa_titik": "110203",
+    "nama": "BAMBEL",
+    "nama_normal": "Bambel",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1102"
+  },
+  {
+    "id": "110201",
+    "kode": "11.02.01",
+    "kode_tanpa_titik": "110201",
+    "nama": "LAWE ALAS",
+    "nama_normal": "Lawe Alas",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1102"
+  },
+  {
+    "id": "110208",
+    "kode": "11.02.08",
+    "kode_tanpa_titik": "110208",
+    "nama": "LAWE BULAN",
+    "nama_normal": "Lawe Bulan",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1102"
+  },
+  {
+    "id": "110202",
+    "kode": "11.02.02",
+    "kode_tanpa_titik": "110202",
+    "nama": "LAWE SIGALA GALA",
+    "nama_normal": "Lawe Sigala Gala",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1102"
+  },
+  {
+    "id": "110214",
+    "kode": "11.02.14",
+    "kode_tanpa_titik": "110214",
+    "nama": "LAWE SUMUR",
+    "nama_normal": "Lawe Sumur",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1102"
+  },
+  {
+    "id": "110216",
+    "kode": "11.02.16",
+    "kode_tanpa_titik": "110216",
+    "nama": "LEUSER",
+    "nama_normal": "Leuser",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1102"
+  },
+  {
+    "id": "110215",
+    "kode": "11.02.15",
+    "kode_tanpa_titik": "110215",
+    "nama": "TANOH ALAS (TANAH ALAS)",
+    "nama_normal": "Tanoh Alas (tanah Alas)",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1102"
+  },
+  {
+    "id": "110210",
+    "kode": "11.02.10",
+    "kode_tanpa_titik": "110210",
+    "nama": "SEMADAM",
+    "nama_normal": "Semadam",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1102"
+  }
+]

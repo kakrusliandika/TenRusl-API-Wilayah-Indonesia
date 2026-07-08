@@ -1,0 +1,162 @@
+[
+  {
+    "id": "140610",
+    "kode": "14.06.10",
+    "kode_tanpa_titik": "140610",
+    "nama": "BANGUN PURBA",
+    "nama_normal": "Bangun Purba",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1406"
+  },
+  {
+    "id": "140613",
+    "kode": "14.06.13",
+    "kode_tanpa_titik": "140613",
+    "nama": "BONAI DARUSSALAM",
+    "nama_normal": "Bonai Darussalam",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1406"
+  },
+  {
+    "id": "140605",
+    "kode": "14.06.05",
+    "kode_tanpa_titik": "140605",
+    "nama": "KEPENUHAN",
+    "nama_normal": "Kepenuhan",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1406"
+  },
+  {
+    "id": "140615",
+    "kode": "14.06.15",
+    "kode_tanpa_titik": "140615",
+    "nama": "KEPENUHAN HULU",
+    "nama_normal": "Kepenuhan Hulu",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1406"
+  },
+  {
+    "id": "140612",
+    "kode": "14.06.12",
+    "kode_tanpa_titik": "140612",
+    "nama": "KABUN",
+    "nama_normal": "Kabun",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1406"
+  },
+  {
+    "id": "140606",
+    "kode": "14.06.06",
+    "kode_tanpa_titik": "140606",
+    "nama": "KUNTO DARUSSALAM",
+    "nama_normal": "Kunto Darussalam",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1406"
+  },
+  {
+    "id": "140602",
+    "kode": "14.06.02",
+    "kode_tanpa_titik": "140602",
+    "nama": "ROKAN IV KOTO",
+    "nama_normal": "Rokan Iv Koto",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1406"
+  },
+  {
+    "id": "140616",
+    "kode": "14.06.16",
+    "kode_tanpa_titik": "140616",
+    "nama": "PENDALIAN IV KOTO",
+    "nama_normal": "Pendalian Iv Koto",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1406"
+  },
+  {
+    "id": "140614",
+    "kode": "14.06.14",
+    "kode_tanpa_titik": "140614",
+    "nama": "PAGARAN TAPAH DARUSSALAM",
+    "nama_normal": "Pagaran Tapah Darussalam",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1406"
+  },
+  {
+    "id": "140603",
+    "kode": "14.06.03",
+    "kode_tanpa_titik": "140603",
+    "nama": "RAMBAH",
+    "nama_normal": "Rambah",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1406"
+  },
+  {
+    "id": "140608",
+    "kode": "14.06.08",
+    "kode_tanpa_titik": "140608",
+    "nama": "RAMBAH HILIR",
+    "nama_normal": "Rambah Hilir",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1406"
+  },
+  {
+    "id": "140607",
+    "kode": "14.06.07",
+    "kode_tanpa_titik": "140607",
+    "nama": "RAMBAH SAMO",
+    "nama_normal": "Rambah Samo",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1406"
+  },
+  {
+    "id": "140604",
+    "kode": "14.06.04",
+    "kode_tanpa_titik": "140604",
+    "nama": "TAMBUSAI",
+    "nama_normal": "Tambusai",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1406"
+  },
+  {
+    "id": "140609",
+    "kode": "14.06.09",
+    "kode_tanpa_titik": "140609",
+    "nama": "TAMBUSAI UTARA",
+    "nama_normal": "Tambusai Utara",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1406"
+  },
+  {
+    "id": "140611",
+    "kode": "14.06.11",
+    "kode_tanpa_titik": "140611",
+    "nama": "TANDUN",
+    "nama_normal": "Tandun",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1406"
+  },
+  {
+    "id": "140601",
+    "kode": "14.06.01",
+    "kode_tanpa_titik": "140601",
+    "nama": "UJUNG BATU",
+    "nama_normal": "Ujung Batu",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1406"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1210142004",
+    "kode": "12.10.14.2004",
+    "kode_tanpa_titik": "1210142004",
+    "nama": "KAMPUNG PADANG",
+    "nama_normal": "Kampung Padang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1210",
+    "kecamatan_id": "121014",
+    "pos_code": "21462"
+  },
+  {
+    "id": "1210142005",
+    "kode": "12.10.14.2005",
+    "kode_tanpa_titik": "1210142005",
+    "nama": "PANGKATAN (KAMPUNG PANGKATAN)",
+    "nama_normal": "Pangkatan (kampung Pangkatan)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1210",
+    "kecamatan_id": "121014",
+    "pos_code": "21462"
+  },
+  {
+    "id": "1210142003",
+    "kode": "12.10.14.2003",
+    "kode_tanpa_titik": "1210142003",
+    "nama": "PERKEBUNAN PANGKATAN",
+    "nama_normal": "Perkebunan Pangkatan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1210",
+    "kecamatan_id": "121014",
+    "pos_code": "21462"
+  },
+  {
+    "id": "1210142006",
+    "kode": "12.10.14.2006",
+    "kode_tanpa_titik": "1210142006",
+    "nama": "SENNAH (KAMPUNG SENNAH)",
+    "nama_normal": "Sennah (kampung Sennah)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1210",
+    "kecamatan_id": "121014",
+    "pos_code": "21462"
+  },
+  {
+    "id": "1210142001",
+    "kode": "12.10.14.2001",
+    "kode_tanpa_titik": "1210142001",
+    "nama": "SIDORUKUN",
+    "nama_normal": "Sidorukun",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1210",
+    "kecamatan_id": "121014",
+    "pos_code": "21462"
+  },
+  {
+    "id": "1210142007",
+    "kode": "12.10.14.2007",
+    "kode_tanpa_titik": "1210142007",
+    "nama": "TANJUNG HARAPAN",
+    "nama_normal": "Tanjung Harapan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1210",
+    "kecamatan_id": "121014",
+    "pos_code": "21462"
+  },
+  {
+    "id": "1210142002",
+    "kode": "12.10.14.2002",
+    "kode_tanpa_titik": "1210142002",
+    "nama": "TEBING TINGGI PANGKATAN",
+    "nama_normal": "Tebing Tinggi Pangkatan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1210",
+    "kecamatan_id": "121014",
+    "pos_code": "21462"
+  }
+]

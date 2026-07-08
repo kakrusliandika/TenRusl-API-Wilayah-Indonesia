@@ -1,0 +1,54 @@
+[
+  {
+    "id": "3171081003",
+    "kode": "31.71.08.1003",
+    "kode_tanpa_titik": "3171081003",
+    "nama": "GALUR",
+    "nama_normal": "Galur",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3171",
+    "kecamatan_id": "317108",
+    "pos_code": "10530"
+  },
+  {
+    "id": "3171081001",
+    "kode": "31.71.08.1001",
+    "kode_tanpa_titik": "3171081001",
+    "nama": "JOHAR BARU",
+    "nama_normal": "Johar Baru",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3171",
+    "kecamatan_id": "317108",
+    "pos_code": "10560"
+  },
+  {
+    "id": "3171081002",
+    "kode": "31.71.08.1002",
+    "kode_tanpa_titik": "3171081002",
+    "nama": "KAMPUNG RAWA",
+    "nama_normal": "Kampung Rawa",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3171",
+    "kecamatan_id": "317108",
+    "pos_code": "10550"
+  },
+  {
+    "id": "3171081004",
+    "kode": "31.71.08.1004",
+    "kode_tanpa_titik": "3171081004",
+    "nama": "TANAH TINGGI",
+    "nama_normal": "Tanah Tinggi",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3171",
+    "kecamatan_id": "317108",
+    "pos_code": "10540"
+  }
+]

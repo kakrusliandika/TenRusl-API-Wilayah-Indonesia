@@ -1,0 +1,67 @@
+[
+  {
+    "id": "3278031004",
+    "kode": "32.78.03.1004",
+    "kode_tanpa_titik": "3278031004",
+    "nama": "CIKALANG",
+    "nama_normal": "Cikalang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3278",
+    "kecamatan_id": "327803",
+    "pos_code": "46114"
+  },
+  {
+    "id": "3278031002",
+    "kode": "32.78.03.1002",
+    "kode_tanpa_titik": "3278031002",
+    "nama": "EMPANGSARI",
+    "nama_normal": "Empangsari",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3278",
+    "kecamatan_id": "327803",
+    "pos_code": "46113"
+  },
+  {
+    "id": "3278031005",
+    "kode": "32.78.03.1005",
+    "kode_tanpa_titik": "3278031005",
+    "nama": "KAHURIPAN",
+    "nama_normal": "Kahuripan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3278",
+    "kecamatan_id": "327803",
+    "pos_code": "46115"
+  },
+  {
+    "id": "3278031003",
+    "kode": "32.78.03.1003",
+    "kode_tanpa_titik": "3278031003",
+    "nama": "LENGKONGSARI",
+    "nama_normal": "Lengkongsari",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3278",
+    "kecamatan_id": "327803",
+    "pos_code": "46111"
+  },
+  {
+    "id": "3278031001",
+    "kode": "32.78.03.1001",
+    "kode_tanpa_titik": "3278031001",
+    "nama": "TAWANGSARI",
+    "nama_normal": "Tawangsari",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3278",
+    "kecamatan_id": "327803",
+    "pos_code": "46112"
+  }
+]

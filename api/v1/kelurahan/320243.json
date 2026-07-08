@@ -1,0 +1,67 @@
+[
+  {
+    "id": "3202432001",
+    "kode": "32.02.43.2001",
+    "kode_tanpa_titik": "3202432001",
+    "nama": "CIDOLOG",
+    "nama_normal": "Cidolog",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3202",
+    "kecamatan_id": "320243",
+    "pos_code": "43184"
+  },
+  {
+    "id": "3202432003",
+    "kode": "32.02.43.2003",
+    "kode_tanpa_titik": "3202432003",
+    "nama": "CIKARANG",
+    "nama_normal": "Cikarang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3202",
+    "kecamatan_id": "320243",
+    "pos_code": "43184"
+  },
+  {
+    "id": "3202432002",
+    "kode": "32.02.43.2002",
+    "kode_tanpa_titik": "3202432002",
+    "nama": "CIPAMINGKIS",
+    "nama_normal": "Cipamingkis",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3202",
+    "kecamatan_id": "320243",
+    "pos_code": "43184"
+  },
+  {
+    "id": "3202432005",
+    "kode": "32.02.43.2005",
+    "kode_tanpa_titik": "3202432005",
+    "nama": "MEKARJAYA",
+    "nama_normal": "Mekarjaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3202",
+    "kecamatan_id": "320243",
+    "pos_code": "43184"
+  },
+  {
+    "id": "3202432004",
+    "kode": "32.02.43.2004",
+    "kode_tanpa_titik": "3202432004",
+    "nama": "TEGALLEGA",
+    "nama_normal": "Tegallega",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3202",
+    "kecamatan_id": "320243",
+    "pos_code": "43184"
+  }
+]

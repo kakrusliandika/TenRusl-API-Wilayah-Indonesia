@@ -1,0 +1,67 @@
+[
+  {
+    "id": "3578161001",
+    "kode": "35.78.16.1001",
+    "kode_tanpa_titik": "3578161001",
+    "nama": "AMPEL",
+    "nama_normal": "Ampel",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357816",
+    "pos_code": "60151"
+  },
+  {
+    "id": "3578161002",
+    "kode": "35.78.16.1002",
+    "kode_tanpa_titik": "3578161002",
+    "nama": "PEGIRIKAN (PEGIRIAN)",
+    "nama_normal": "Pegirikan (pegirian)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357816",
+    "pos_code": "60153"
+  },
+  {
+    "id": "3578161005",
+    "kode": "35.78.16.1005",
+    "kode_tanpa_titik": "3578161005",
+    "nama": "SIDOTOPO",
+    "nama_normal": "Sidotopo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357816",
+    "pos_code": "60152"
+  },
+  {
+    "id": "3578161004",
+    "kode": "35.78.16.1004",
+    "kode_tanpa_titik": "3578161004",
+    "nama": "UJUNG",
+    "nama_normal": "Ujung",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357816",
+    "pos_code": "60155"
+  },
+  {
+    "id": "3578161003",
+    "kode": "35.78.16.1003",
+    "kode_tanpa_titik": "3578161003",
+    "nama": "WONOKUSUMO",
+    "nama_normal": "Wonokusumo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357816",
+    "pos_code": "60154"
+  }
+]

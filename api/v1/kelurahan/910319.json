@@ -1,0 +1,67 @@
+[
+  {
+    "id": "9103192005",
+    "kode": "91.03.19.2005",
+    "kode_tanpa_titik": "9103192005",
+    "nama": "BUSERYO",
+    "nama_normal": "Buseryo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9103",
+    "kecamatan_id": "910319",
+    "pos_code": "99355"
+  },
+  {
+    "id": "9103192003",
+    "kode": "91.03.19.2003",
+    "kode_tanpa_titik": "9103192003",
+    "nama": "ENDOKISI",
+    "nama_normal": "Endokisi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9103",
+    "kecamatan_id": "910319",
+    "pos_code": "99355"
+  },
+  {
+    "id": "9103192001",
+    "kode": "91.03.19.2001",
+    "kode_tanpa_titik": "9103192001",
+    "nama": "MARUWAI (MARUWAY)",
+    "nama_normal": "Maruwai (maruway)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9103",
+    "kecamatan_id": "910319",
+    "pos_code": "99355"
+  },
+  {
+    "id": "9103192002",
+    "kode": "91.03.19.2002",
+    "kode_tanpa_titik": "9103192002",
+    "nama": "MEUKISI",
+    "nama_normal": "Meukisi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9103",
+    "kecamatan_id": "910319",
+    "pos_code": "99355"
+  },
+  {
+    "id": "9103192006",
+    "kode": "91.03.19.2006",
+    "kode_tanpa_titik": "9103192006",
+    "nama": "SENAMAY (SNAMAY)",
+    "nama_normal": "Senamay (snamay)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9103",
+    "kecamatan_id": "910319",
+    "pos_code": "99355"
+  }
+]

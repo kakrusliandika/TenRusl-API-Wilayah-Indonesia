@@ -1,0 +1,52 @@
+[
+  {
+    "id": "3403",
+    "kode": "34.03",
+    "kode_tanpa_titik": "3403",
+    "nama": "GUNUNGKIDUL",
+    "nama_normal": "Gunungkidul",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "34"
+  },
+  {
+    "id": "3402",
+    "kode": "34.02",
+    "kode_tanpa_titik": "3402",
+    "nama": "BANTUL",
+    "nama_normal": "Bantul",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "34"
+  },
+  {
+    "id": "3404",
+    "kode": "34.04",
+    "kode_tanpa_titik": "3404",
+    "nama": "SLEMAN",
+    "nama_normal": "Sleman",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "34"
+  },
+  {
+    "id": "3401",
+    "kode": "34.01",
+    "kode_tanpa_titik": "3401",
+    "nama": "KULON PROGO",
+    "nama_normal": "Kulon Progo",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "34"
+  },
+  {
+    "id": "3471",
+    "kode": "34.71",
+    "kode_tanpa_titik": "3471",
+    "nama": "YOGYAKARTA",
+    "nama_normal": "Yogyakarta",
+    "jenis": "kota",
+    "level": "kabupaten",
+    "provinsi_id": "34"
+  }
+]

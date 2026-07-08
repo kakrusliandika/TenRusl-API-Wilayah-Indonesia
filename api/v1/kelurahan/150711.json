@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1507112003",
+    "kode": "15.07.11.2003",
+    "kode_tanpa_titik": "1507112003",
+    "nama": "RANTAU MAKMUR",
+    "nama_normal": "Rantau Makmur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1507",
+    "kecamatan_id": "150711",
+    "pos_code": "36751"
+  },
+  {
+    "id": "1507112002",
+    "kode": "15.07.11.2002",
+    "kode_tanpa_titik": "1507112002",
+    "nama": "RANTAU RASAU DESA (RANTAU RASAU)",
+    "nama_normal": "Rantau Rasau Desa (rantau Rasau)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1507",
+    "kecamatan_id": "150711",
+    "pos_code": "36751"
+  },
+  {
+    "id": "1507112005",
+    "kode": "15.07.11.2005",
+    "kode_tanpa_titik": "1507112005",
+    "nama": "RAWASARI",
+    "nama_normal": "Rawasari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1507",
+    "kecamatan_id": "150711",
+    "pos_code": "36751"
+  },
+  {
+    "id": "1507111001",
+    "kode": "15.07.11.1001",
+    "kode_tanpa_titik": "1507111001",
+    "nama": "SIMPANG",
+    "nama_normal": "Simpang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1507",
+    "kecamatan_id": "150711",
+    "pos_code": "36751"
+  },
+  {
+    "id": "1507112004",
+    "kode": "15.07.11.2004",
+    "kode_tanpa_titik": "1507112004",
+    "nama": "SUNGAI RAMBUT",
+    "nama_normal": "Sungai Rambut",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1507",
+    "kecamatan_id": "150711",
+    "pos_code": "36751"
+  },
+  {
+    "id": "1507112006",
+    "kode": "15.07.11.2006",
+    "kode_tanpa_titik": "1507112006",
+    "nama": "TELAGA LIMO (TELAGA LIMA / TELAGO LIMO)",
+    "nama_normal": "Telaga Limo (telaga Lima / Telago Limo)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1507",
+    "kecamatan_id": "150711",
+    "pos_code": "36751"
+  }
+]

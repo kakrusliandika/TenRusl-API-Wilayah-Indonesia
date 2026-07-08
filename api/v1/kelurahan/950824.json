@@ -1,0 +1,67 @@
+[
+  {
+    "id": "9508242005",
+    "kode": "95.08.24.2005",
+    "kode_tanpa_titik": "9508242005",
+    "nama": "BISIKIMU",
+    "nama_normal": "Bisikimu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9508",
+    "kecamatan_id": "950824",
+    "pos_code": "99920"
+  },
+  {
+    "id": "9508242004",
+    "kode": "95.08.24.2004",
+    "kode_tanpa_titik": "9508242004",
+    "nama": "DIGILIMU",
+    "nama_normal": "Digilimu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9508",
+    "kecamatan_id": "950824",
+    "pos_code": "99920"
+  },
+  {
+    "id": "9508242002",
+    "kode": "95.08.24.2002",
+    "kode_tanpa_titik": "9508242002",
+    "nama": "EMBETPEM",
+    "nama_normal": "Embetpem",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9508",
+    "kecamatan_id": "950824",
+    "pos_code": "99920"
+  },
+  {
+    "id": "9508242001",
+    "kode": "95.08.24.2001",
+    "kode_tanpa_titik": "9508242001",
+    "nama": "WENDAMA",
+    "nama_normal": "Wendama",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9508",
+    "kecamatan_id": "950824",
+    "pos_code": "99920"
+  },
+  {
+    "id": "9508242003",
+    "kode": "95.08.24.2003",
+    "kode_tanpa_titik": "9508242003",
+    "nama": "YENAI",
+    "nama_normal": "Yenai",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9508",
+    "kecamatan_id": "950824",
+    "pos_code": "99920"
+  }
+]

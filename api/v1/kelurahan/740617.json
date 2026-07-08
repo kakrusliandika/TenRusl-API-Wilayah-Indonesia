@@ -1,0 +1,67 @@
+[
+  {
+    "id": "7406172002",
+    "kode": "74.06.17.2002",
+    "kode_tanpa_titik": "7406172002",
+    "nama": "BATU LAMBURI",
+    "nama_normal": "Batu Lamburi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7406",
+    "kecamatan_id": "740617",
+    "pos_code": "93778"
+  },
+  {
+    "id": "7406172001",
+    "kode": "74.06.17.2001",
+    "kode_tanpa_titik": "7406172001",
+    "nama": "MASALOKA",
+    "nama_normal": "Masaloka",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7406",
+    "kecamatan_id": "740617",
+    "pos_code": "93778"
+  },
+  {
+    "id": "7406172005",
+    "kode": "74.06.17.2005",
+    "kode_tanpa_titik": "7406172005",
+    "nama": "MASALOKA BARAT (TENGAH)",
+    "nama_normal": "Masaloka Barat (tengah)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7406",
+    "kecamatan_id": "740617",
+    "pos_code": "93778"
+  },
+  {
+    "id": "7406172003",
+    "kode": "74.06.17.2003",
+    "kode_tanpa_titik": "7406172003",
+    "nama": "MASALOKA SELATAN",
+    "nama_normal": "Masaloka Selatan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7406",
+    "kecamatan_id": "740617",
+    "pos_code": "93778"
+  },
+  {
+    "id": "7406172004",
+    "kode": "74.06.17.2004",
+    "kode_tanpa_titik": "7406172004",
+    "nama": "MASALOKA TIMUR",
+    "nama_normal": "Masaloka Timur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7406",
+    "kecamatan_id": "740617",
+    "pos_code": "93778"
+  }
+]

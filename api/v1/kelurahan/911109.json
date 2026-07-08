@@ -1,0 +1,93 @@
+[
+  {
+    "id": "9111092004",
+    "kode": "91.11.09.2004",
+    "kode_tanpa_titik": "9111092004",
+    "nama": "PYAWI",
+    "nama_normal": "Pyawi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9111",
+    "kecamatan_id": "911109",
+    "pos_code": "99468"
+  },
+  {
+    "id": "9111092005",
+    "kode": "91.11.09.2005",
+    "kode_tanpa_titik": "9111092005",
+    "nama": "SAWYATAMI",
+    "nama_normal": "Sawyatami",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9111",
+    "kecamatan_id": "911109",
+    "pos_code": "99468"
+  },
+  {
+    "id": "9111092007",
+    "kode": "91.11.09.2007",
+    "kode_tanpa_titik": "9111092007",
+    "nama": "USKWAR",
+    "nama_normal": "Uskwar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9111",
+    "kecamatan_id": "911109",
+    "pos_code": "99468"
+  },
+  {
+    "id": "9111092006",
+    "kode": "91.11.09.2006",
+    "kode_tanpa_titik": "9111092006",
+    "nama": "WAMBES",
+    "nama_normal": "Wambes",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9111",
+    "kecamatan_id": "911109",
+    "pos_code": "99468"
+  },
+  {
+    "id": "9111092002",
+    "kode": "91.11.09.2002",
+    "kode_tanpa_titik": "9111092002",
+    "nama": "WEMBI",
+    "nama_normal": "Wembi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9111",
+    "kecamatan_id": "911109",
+    "pos_code": "99468"
+  },
+  {
+    "id": "9111092003",
+    "kode": "91.11.09.2003",
+    "kode_tanpa_titik": "9111092003",
+    "nama": "WONOREJO",
+    "nama_normal": "Wonorejo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9111",
+    "kecamatan_id": "911109",
+    "pos_code": "99468"
+  },
+  {
+    "id": "9111092001",
+    "kode": "91.11.09.2001",
+    "kode_tanpa_titik": "9111092001",
+    "nama": "YAMARA",
+    "nama_normal": "Yamara",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9111",
+    "kecamatan_id": "911109",
+    "pos_code": "99468"
+  }
+]

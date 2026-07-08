@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3212282001",
+    "kode": "32.12.28.2001",
+    "kode_tanpa_titik": "3212282001",
+    "nama": "CANGKINGAN",
+    "nama_normal": "Cangkingan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212",
+    "kecamatan_id": "321228",
+    "pos_code": "45280"
+  },
+  {
+    "id": "3212282007",
+    "kode": "32.12.28.2007",
+    "kode_tanpa_titik": "3212282007",
+    "nama": "JAYALAKSANA",
+    "nama_normal": "Jayalaksana",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212",
+    "kecamatan_id": "321228",
+    "pos_code": "45280"
+  },
+  {
+    "id": "3212282002",
+    "kode": "32.12.28.2002",
+    "kode_tanpa_titik": "3212282002",
+    "nama": "JAYAWINANGUN",
+    "nama_normal": "Jayawinangun",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212",
+    "kecamatan_id": "321228",
+    "pos_code": "45280"
+  },
+  {
+    "id": "3212282006",
+    "kode": "32.12.28.2006",
+    "kode_tanpa_titik": "3212282006",
+    "nama": "KAPLONGAN",
+    "nama_normal": "Kaplongan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212",
+    "kecamatan_id": "321228",
+    "pos_code": "45280"
+  },
+  {
+    "id": "3212282003",
+    "kode": "32.12.28.2003",
+    "kode_tanpa_titik": "3212282003",
+    "nama": "KEDOKAN AGUNG",
+    "nama_normal": "Kedokan Agung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212",
+    "kecamatan_id": "321228",
+    "pos_code": "45280"
+  },
+  {
+    "id": "3212282004",
+    "kode": "32.12.28.2004",
+    "kode_tanpa_titik": "3212282004",
+    "nama": "KEDOKANBUNDER",
+    "nama_normal": "Kedokanbunder",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212",
+    "kecamatan_id": "321228",
+    "pos_code": "45280"
+  },
+  {
+    "id": "3212282005",
+    "kode": "32.12.28.2005",
+    "kode_tanpa_titik": "3212282005",
+    "nama": "KEDOKANBUNDERWETAN (KEDOKANBUNDER WETAN)",
+    "nama_normal": "Kedokanbunderwetan (kedokanbunder Wetan)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212",
+    "kecamatan_id": "321228",
+    "pos_code": "45280"
+  }
+]

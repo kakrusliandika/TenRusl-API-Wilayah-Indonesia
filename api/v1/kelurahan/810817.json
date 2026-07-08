@@ -1,0 +1,41 @@
+[
+  {
+    "id": "8108172003",
+    "kode": "81.08.17.2003",
+    "kode_tanpa_titik": "8108172003",
+    "nama": "LABELAU (LEBELAU)",
+    "nama_normal": "Labelau (lebelau)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8108",
+    "kecamatan_id": "810817",
+    "pos_code": "97441"
+  },
+  {
+    "id": "8108172002",
+    "kode": "81.08.17.2002",
+    "kode_tanpa_titik": "8108172002",
+    "nama": "NOMAHA",
+    "nama_normal": "Nomaha",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8108",
+    "kecamatan_id": "810817",
+    "pos_code": "97441"
+  },
+  {
+    "id": "8108172001",
+    "kode": "81.08.17.2001",
+    "kode_tanpa_titik": "8108172001",
+    "nama": "PURPURA (PUR-PURA)",
+    "nama_normal": "Purpura (pur-pura)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8108",
+    "kecamatan_id": "810817",
+    "pos_code": "97441"
+  }
+]

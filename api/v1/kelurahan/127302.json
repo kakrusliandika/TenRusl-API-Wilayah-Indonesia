@@ -1,0 +1,54 @@
+[
+  {
+    "id": "1273021001",
+    "kode": "12.73.02.1001",
+    "kode_tanpa_titik": "1273021001",
+    "nama": "KOTA BARINGIN (BERINGIN)",
+    "nama_normal": "Kota Baringin (beringin)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1273",
+    "kecamatan_id": "127302",
+    "pos_code": "22521"
+  },
+  {
+    "id": "1273021004",
+    "kode": "12.73.02.1004",
+    "kode_tanpa_titik": "1273021004",
+    "nama": "PANCURAN GEROBAK",
+    "nama_normal": "Pancuran Gerobak",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1273",
+    "kecamatan_id": "127302",
+    "pos_code": "22524"
+  },
+  {
+    "id": "1273021002",
+    "kode": "12.73.02.1002",
+    "kode_tanpa_titik": "1273021002",
+    "nama": "PASAR BARU",
+    "nama_normal": "Pasar Baru",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1273",
+    "kecamatan_id": "127302",
+    "pos_code": "22522"
+  },
+  {
+    "id": "1273021003",
+    "kode": "12.73.02.1003",
+    "kode_tanpa_titik": "1273021003",
+    "nama": "PASAR BELAKANG",
+    "nama_normal": "Pasar Belakang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1273",
+    "kecamatan_id": "127302",
+    "pos_code": "22523"
+  }
+]

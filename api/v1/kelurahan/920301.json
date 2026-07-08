@@ -1,0 +1,67 @@
+[
+  {
+    "id": "9203011001",
+    "kode": "92.03.01.1001",
+    "kode_tanpa_titik": "9203011001",
+    "nama": "FAK FAK SELATAN",
+    "nama_normal": "Fak Fak Selatan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9203",
+    "kecamatan_id": "920301",
+    "pos_code": "98011"
+  },
+  {
+    "id": "9203011002",
+    "kode": "92.03.01.1002",
+    "kode_tanpa_titik": "9203011002",
+    "nama": "FAK FAK UTARA",
+    "nama_normal": "Fak Fak Utara",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9203",
+    "kecamatan_id": "920301",
+    "pos_code": "98011"
+  },
+  {
+    "id": "9203012007",
+    "kode": "92.03.01.2007",
+    "kode_tanpa_titik": "9203012007",
+    "nama": "GEWERPE",
+    "nama_normal": "Gewerpe",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9203",
+    "kecamatan_id": "920301",
+    "pos_code": "98011"
+  },
+  {
+    "id": "9203012011",
+    "kode": "92.03.01.2011",
+    "kode_tanpa_titik": "9203012011",
+    "nama": "LUSI PERI",
+    "nama_normal": "Lusi Peri",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9203",
+    "kecamatan_id": "920301",
+    "pos_code": "98011"
+  },
+  {
+    "id": "9203012012",
+    "kode": "92.03.01.2012",
+    "kode_tanpa_titik": "9203012012",
+    "nama": "WRIKAPAL",
+    "nama_normal": "Wrikapal",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9203",
+    "kecamatan_id": "920301",
+    "pos_code": "98011"
+  }
+]

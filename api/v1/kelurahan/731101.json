@@ -1,0 +1,93 @@
+[
+  {
+    "id": "7311012002",
+    "kode": "73.11.01.2002",
+    "kode_tanpa_titik": "7311012002",
+    "nama": "HARAPAN",
+    "nama_normal": "Harapan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7311",
+    "kecamatan_id": "731101",
+    "pos_code": "90763"
+  },
+  {
+    "id": "7311012004",
+    "kode": "73.11.01.2004",
+    "kode_tanpa_titik": "7311012004",
+    "nama": "KADING",
+    "nama_normal": "Kading",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7311",
+    "kecamatan_id": "731101",
+    "pos_code": "90763"
+  },
+  {
+    "id": "7311012007",
+    "kode": "73.11.01.2007",
+    "kode_tanpa_titik": "7311012007",
+    "nama": "LEMPANG",
+    "nama_normal": "Lempang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7311",
+    "kecamatan_id": "731101",
+    "pos_code": "90763"
+  },
+  {
+    "id": "7311012005",
+    "kode": "73.11.01.2005",
+    "kode_tanpa_titik": "7311012005",
+    "nama": "LIBURENG",
+    "nama_normal": "Libureng",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7311",
+    "kecamatan_id": "731101",
+    "pos_code": "90763"
+  },
+  {
+    "id": "7311011001",
+    "kode": "73.11.01.1001",
+    "kode_tanpa_titik": "7311011001",
+    "nama": "LOMPO RIAJA",
+    "nama_normal": "Lompo Riaja",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7311",
+    "kecamatan_id": "731101",
+    "pos_code": "90763"
+  },
+  {
+    "id": "7311012003",
+    "kode": "73.11.01.2003",
+    "kode_tanpa_titik": "7311012003",
+    "nama": "LOMPO TENGAH",
+    "nama_normal": "Lompo Tengah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7311",
+    "kecamatan_id": "731101",
+    "pos_code": "90763"
+  },
+  {
+    "id": "7311012006",
+    "kode": "73.11.01.2006",
+    "kode_tanpa_titik": "7311012006",
+    "nama": "MATTIROWALIE",
+    "nama_normal": "Mattirowalie",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7311",
+    "kecamatan_id": "731101",
+    "pos_code": "90763"
+  }
+]

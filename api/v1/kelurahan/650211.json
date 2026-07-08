@@ -1,0 +1,80 @@
+[
+  {
+    "id": "6502112005",
+    "kode": "65.02.11.2005",
+    "kode_tanpa_titik": "6502112005",
+    "nama": "APAU PING (APAU PING MADING)",
+    "nama_normal": "Apau Ping (apau Ping Mading)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6502",
+    "kecamatan_id": "650211",
+    "pos_code": "77562"
+  },
+  {
+    "id": "6502112002",
+    "kode": "65.02.11.2002",
+    "kode_tanpa_titik": "6502112002",
+    "nama": "LONG ALANGO",
+    "nama_normal": "Long Alango",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6502",
+    "kecamatan_id": "650211",
+    "pos_code": "77562"
+  },
+  {
+    "id": "6502112003",
+    "kode": "65.02.11.2003",
+    "kode_tanpa_titik": "6502112003",
+    "nama": "LONG BERINI (LONG BERINI MARARIAN)",
+    "nama_normal": "Long Berini (long Berini Mararian)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6502",
+    "kecamatan_id": "650211",
+    "pos_code": "77562"
+  },
+  {
+    "id": "6502112006",
+    "kode": "65.02.11.2006",
+    "kode_tanpa_titik": "6502112006",
+    "nama": "LONG KEMUAT (LONG ATUA)",
+    "nama_normal": "Long Kemuat (long Atua)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6502",
+    "kecamatan_id": "650211",
+    "pos_code": "77562"
+  },
+  {
+    "id": "6502112004",
+    "kode": "65.02.11.2004",
+    "kode_tanpa_titik": "6502112004",
+    "nama": "LONG TABULO/TEBULO",
+    "nama_normal": "Long Tabulo/tebulo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6502",
+    "kecamatan_id": "650211",
+    "pos_code": "77562"
+  },
+  {
+    "id": "6502112001",
+    "kode": "65.02.11.2001",
+    "kode_tanpa_titik": "6502112001",
+    "nama": "LONG ULI",
+    "nama_normal": "Long Uli",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6502",
+    "kecamatan_id": "650211",
+    "pos_code": "77562"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "6107022004",
+    "kode": "61.07.02.2004",
+    "kode_tanpa_titik": "6107022004",
+    "nama": "BABANE",
+    "nama_normal": "Babane",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6107",
+    "kecamatan_id": "610702",
+    "pos_code": "79280"
+  },
+  {
+    "id": "6107022006",
+    "kode": "61.07.02.2006",
+    "kode_tanpa_titik": "6107022006",
+    "nama": "BUKIT SERAYAN",
+    "nama_normal": "Bukit Serayan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6107",
+    "kecamatan_id": "610702",
+    "pos_code": "79280"
+  },
+  {
+    "id": "6107022007",
+    "kode": "61.07.02.2007",
+    "kode_tanpa_titik": "6107022007",
+    "nama": "MARUNSU",
+    "nama_normal": "Marunsu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6107",
+    "kecamatan_id": "610702",
+    "pos_code": "79280"
+  },
+  {
+    "id": "6107022005",
+    "kode": "61.07.02.2005",
+    "kode_tanpa_titik": "6107022005",
+    "nama": "PASTI JAYA",
+    "nama_normal": "Pasti Jaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6107",
+    "kecamatan_id": "610702",
+    "pos_code": "79280"
+  },
+  {
+    "id": "6107022002",
+    "kode": "61.07.02.2002",
+    "kode_tanpa_titik": "6107022002",
+    "nama": "SABAU (SABA'U)",
+    "nama_normal": "Sabau (saba'u)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6107",
+    "kecamatan_id": "610702",
+    "pos_code": "79280"
+  },
+  {
+    "id": "6107022001",
+    "kode": "61.07.02.2001",
+    "kode_tanpa_titik": "6107022001",
+    "nama": "SAMALANTAN",
+    "nama_normal": "Samalantan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6107",
+    "kecamatan_id": "610702",
+    "pos_code": "79280"
+  },
+  {
+    "id": "6107022003",
+    "kode": "61.07.02.2003",
+    "kode_tanpa_titik": "6107022003",
+    "nama": "TUMIANG",
+    "nama_normal": "Tumiang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6107",
+    "kecamatan_id": "610702",
+    "pos_code": "79280"
+  }
+]

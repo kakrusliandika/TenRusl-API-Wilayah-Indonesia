@@ -1,0 +1,67 @@
+[
+  {
+    "id": "9401122001",
+    "kode": "94.01.12.2001",
+    "kode_tanpa_titik": "9401122001",
+    "nama": "BUMI RAYA",
+    "nama_normal": "Bumi Raya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9401",
+    "kecamatan_id": "940112",
+    "pos_code": "98856"
+  },
+  {
+    "id": "9401122003",
+    "kode": "94.01.12.2003",
+    "kode_tanpa_titik": "9401122003",
+    "nama": "GERBANG SADU",
+    "nama_normal": "Gerbang Sadu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9401",
+    "kecamatan_id": "940112",
+    "pos_code": "98856"
+  },
+  {
+    "id": "9401122004",
+    "kode": "94.01.12.2004",
+    "kode_tanpa_titik": "9401122004",
+    "nama": "KALI SEMEN (KALISEMEN)",
+    "nama_normal": "Kali Semen (kalisemen)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9401",
+    "kecamatan_id": "940112",
+    "pos_code": "98856"
+  },
+  {
+    "id": "9401122005",
+    "kode": "94.01.12.2005",
+    "kode_tanpa_titik": "9401122005",
+    "nama": "WADIO",
+    "nama_normal": "Wadio",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9401",
+    "kecamatan_id": "940112",
+    "pos_code": "98856"
+  },
+  {
+    "id": "9401122002",
+    "kode": "94.01.12.2002",
+    "kode_tanpa_titik": "9401122002",
+    "nama": "WAROKI",
+    "nama_normal": "Waroki",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9401",
+    "kecamatan_id": "940112",
+    "pos_code": "98856"
+  }
+]

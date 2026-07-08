@@ -1,0 +1,62 @@
+[
+  {
+    "id": "647102",
+    "kode": "64.71.02",
+    "kode_tanpa_titik": "647102",
+    "nama": "BALIKPAPAN BARAT",
+    "nama_normal": "Balikpapan Barat",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6471"
+  },
+  {
+    "id": "647106",
+    "kode": "64.71.06",
+    "kode_tanpa_titik": "647106",
+    "nama": "BALIKPAPAN KOTA",
+    "nama_normal": "Balikpapan Kota",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6471"
+  },
+  {
+    "id": "647105",
+    "kode": "64.71.05",
+    "kode_tanpa_titik": "647105",
+    "nama": "BALIKPAPAN SELATAN",
+    "nama_normal": "Balikpapan Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6471"
+  },
+  {
+    "id": "647104",
+    "kode": "64.71.04",
+    "kode_tanpa_titik": "647104",
+    "nama": "BALIKPAPAN TENGAH",
+    "nama_normal": "Balikpapan Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6471"
+  },
+  {
+    "id": "647101",
+    "kode": "64.71.01",
+    "kode_tanpa_titik": "647101",
+    "nama": "BALIKPAPAN TIMUR",
+    "nama_normal": "Balikpapan Timur",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6471"
+  },
+  {
+    "id": "647103",
+    "kode": "64.71.03",
+    "kode_tanpa_titik": "647103",
+    "nama": "BALIKPAPAN UTARA",
+    "nama_normal": "Balikpapan Utara",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6471"
+  }
+]

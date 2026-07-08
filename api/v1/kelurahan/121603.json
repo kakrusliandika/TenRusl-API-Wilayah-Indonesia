@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1216032007",
+    "kode": "12.16.03.2007",
+    "kode_tanpa_titik": "1216032007",
+    "nama": "MARBUN TONGA MARBUN DOLOK",
+    "nama_normal": "Marbun Tonga Marbun Dolok",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1216",
+    "kecamatan_id": "121603",
+    "pos_code": "22457"
+  },
+  {
+    "id": "1216032001",
+    "kode": "12.16.03.2001",
+    "kode_tanpa_titik": "1216032001",
+    "nama": "MARBUN TORUAN (MARBUN)",
+    "nama_normal": "Marbun Toruan (marbun)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1216",
+    "kecamatan_id": "121603",
+    "pos_code": "22457"
+  },
+  {
+    "id": "1216032002",
+    "kode": "12.16.03.2002",
+    "kode_tanpa_titik": "1216032002",
+    "nama": "SIMAMORA",
+    "nama_normal": "Simamora",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1216",
+    "kecamatan_id": "121603",
+    "pos_code": "22457"
+  },
+  {
+    "id": "1216032005",
+    "kode": "12.16.03.2005",
+    "kode_tanpa_titik": "1216032005",
+    "nama": "SIMANGULAMPE",
+    "nama_normal": "Simangulampe",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1216",
+    "kecamatan_id": "121603",
+    "pos_code": "22457"
+  },
+  {
+    "id": "1216032004",
+    "kode": "12.16.03.2004",
+    "kode_tanpa_titik": "1216032004",
+    "nama": "SINAMBELA",
+    "nama_normal": "Sinambela",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1216",
+    "kecamatan_id": "121603",
+    "pos_code": "22457"
+  },
+  {
+    "id": "1216032006",
+    "kode": "12.16.03.2006",
+    "kode_tanpa_titik": "1216032006",
+    "nama": "SIUNONG-UNONG JULU",
+    "nama_normal": "Siunong-unong Julu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1216",
+    "kecamatan_id": "121603",
+    "pos_code": "22457"
+  },
+  {
+    "id": "1216032003",
+    "kode": "12.16.03.2003",
+    "kode_tanpa_titik": "1216032003",
+    "nama": "TIPANG",
+    "nama_normal": "Tipang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1216",
+    "kecamatan_id": "121603",
+    "pos_code": "22457"
+  }
+]

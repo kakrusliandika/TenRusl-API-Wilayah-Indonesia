@@ -1,0 +1,80 @@
+[
+  {
+    "id": "7406152004",
+    "kode": "74.06.15.2004",
+    "kode_tanpa_titik": "7406152004",
+    "nama": "EEMOKOLO (EEOMOKOLA)",
+    "nama_normal": "Eemokolo (eeomokola)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7406",
+    "kecamatan_id": "740615",
+    "pos_code": "93785"
+  },
+  {
+    "id": "7406152006",
+    "kode": "74.06.15.2006",
+    "kode_tanpa_titik": "7406152006",
+    "nama": "LAROLANU (LAROMANU)",
+    "nama_normal": "Larolanu (laromanu)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7406",
+    "kecamatan_id": "740615",
+    "pos_code": "93785"
+  },
+  {
+    "id": "7406152001",
+    "kode": "74.06.15.2001",
+    "kode_tanpa_titik": "7406152001",
+    "nama": "MAPILA",
+    "nama_normal": "Mapila",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7406",
+    "kecamatan_id": "740615",
+    "pos_code": "93785"
+  },
+  {
+    "id": "7406152003",
+    "kode": "74.06.15.2003",
+    "kode_tanpa_titik": "7406152003",
+    "nama": "SANGIA MAKMUR",
+    "nama_normal": "Sangia Makmur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7406",
+    "kecamatan_id": "740615",
+    "pos_code": "93785"
+  },
+  {
+    "id": "7406152005",
+    "kode": "74.06.15.2005",
+    "kode_tanpa_titik": "7406152005",
+    "nama": "TEDUBARA",
+    "nama_normal": "Tedubara",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7406",
+    "kecamatan_id": "740615",
+    "pos_code": "93785"
+  },
+  {
+    "id": "7406152002",
+    "kode": "74.06.15.2002",
+    "kode_tanpa_titik": "7406152002",
+    "nama": "WUMBULASA",
+    "nama_normal": "Wumbulasa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7406",
+    "kecamatan_id": "740615",
+    "pos_code": "93785"
+  }
+]

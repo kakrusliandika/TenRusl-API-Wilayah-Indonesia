@@ -1,0 +1,93 @@
+[
+  {
+    "id": "5311132003",
+    "kode": "53.11.13.2003",
+    "kode_tanpa_titik": "5311132003",
+    "nama": "PRAISALURA",
+    "nama_normal": "Praisalura",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5311",
+    "kecamatan_id": "531113",
+    "pos_code": "87172"
+  },
+  {
+    "id": "5311132004",
+    "kode": "53.11.13.2004",
+    "kode_tanpa_titik": "5311132004",
+    "nama": "TANDULA JANGGA",
+    "nama_normal": "Tandula Jangga",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5311",
+    "kecamatan_id": "531113",
+    "pos_code": "87172"
+  },
+  {
+    "id": "5311132011",
+    "kode": "53.11.13.2011",
+    "kode_tanpa_titik": "5311132011",
+    "nama": "ANANJAKI",
+    "nama_normal": "Ananjaki",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5311",
+    "kecamatan_id": "531113",
+    "pos_code": "87172"
+  },
+  {
+    "id": "5311132006",
+    "kode": "53.11.13.2006",
+    "kode_tanpa_titik": "5311132006",
+    "nama": "JANGGAMANGU (JANGGA MANGU)",
+    "nama_normal": "Janggamangu (jangga Mangu)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5311",
+    "kecamatan_id": "531113",
+    "pos_code": "87172"
+  },
+  {
+    "id": "5311132005",
+    "kode": "53.11.13.2005",
+    "kode_tanpa_titik": "5311132005",
+    "nama": "NANGGA",
+    "nama_normal": "Nangga",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5311",
+    "kecamatan_id": "531113",
+    "pos_code": "87172"
+  },
+  {
+    "id": "5311132001",
+    "kode": "53.11.13.2001",
+    "kode_tanpa_titik": "5311132001",
+    "nama": "NGGONGI",
+    "nama_normal": "Nggongi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5311",
+    "kecamatan_id": "531113",
+    "pos_code": "87172"
+  },
+  {
+    "id": "5311132002",
+    "kode": "53.11.13.2002",
+    "kode_tanpa_titik": "5311132002",
+    "nama": "PRAIMADITA",
+    "nama_normal": "Praimadita",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5311",
+    "kecamatan_id": "531113",
+    "pos_code": "87172"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "9601142007",
+    "kode": "96.01.14.2007",
+    "kode_tanpa_titik": "9601142007",
+    "nama": "DULBATAN",
+    "nama_normal": "Dulbatan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960114",
+    "pos_code": "98424"
+  },
+  {
+    "id": "9601142002",
+    "kode": "96.01.14.2002",
+    "kode_tanpa_titik": "9601142002",
+    "nama": "KOTLOL (KLOTLOL)",
+    "nama_normal": "Kotlol (klotlol)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960114",
+    "pos_code": "98424"
+  },
+  {
+    "id": "9601142008",
+    "kode": "96.01.14.2008",
+    "kode_tanpa_titik": "9601142008",
+    "nama": "MANOKET",
+    "nama_normal": "Manoket",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960114",
+    "pos_code": "98424"
+  },
+  {
+    "id": "9601142012",
+    "kode": "96.01.14.2012",
+    "kode_tanpa_titik": "9601142012",
+    "nama": "MASMAPOP (MASMASPOP)",
+    "nama_normal": "Masmapop (masmaspop)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960114",
+    "pos_code": "98424"
+  },
+  {
+    "id": "9601142011",
+    "kode": "96.01.14.2011",
+    "kode_tanpa_titik": "9601142011",
+    "nama": "PAYAPOP",
+    "nama_normal": "Payapop",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960114",
+    "pos_code": "98424"
+  },
+  {
+    "id": "9601142001",
+    "kode": "96.01.14.2001",
+    "kode_tanpa_titik": "9601142001",
+    "nama": "SAILOLOF",
+    "nama_normal": "Sailolof",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960114",
+    "pos_code": "98424"
+  }
+]

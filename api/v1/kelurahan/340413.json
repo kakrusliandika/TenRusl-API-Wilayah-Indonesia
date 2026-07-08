@@ -1,0 +1,67 @@
+[
+  {
+    "id": "3404132001",
+    "kode": "34.04.13.2001",
+    "kode_tanpa_titik": "3404132001",
+    "nama": "CATURHARJO (CATUR HARJO)",
+    "nama_normal": "Caturharjo (catur Harjo)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3404",
+    "kecamatan_id": "340413",
+    "pos_code": "55515"
+  },
+  {
+    "id": "3404132004",
+    "kode": "34.04.13.2004",
+    "kode_tanpa_titik": "3404132004",
+    "nama": "PANDOWOHARJO (PANDOWO HARJO)",
+    "nama_normal": "Pandowoharjo (pandowo Harjo)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3404",
+    "kecamatan_id": "340413",
+    "pos_code": "55512"
+  },
+  {
+    "id": "3404132003",
+    "kode": "34.04.13.2003",
+    "kode_tanpa_titik": "3404132003",
+    "nama": "TRIDADI",
+    "nama_normal": "Tridadi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3404",
+    "kecamatan_id": "340413",
+    "pos_code": "55511"
+  },
+  {
+    "id": "3404132002",
+    "kode": "34.04.13.2002",
+    "kode_tanpa_titik": "3404132002",
+    "nama": "TRIHARJO",
+    "nama_normal": "Triharjo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3404",
+    "kecamatan_id": "340413",
+    "pos_code": "55514"
+  },
+  {
+    "id": "3404132005",
+    "kode": "34.04.13.2005",
+    "kode_tanpa_titik": "3404132005",
+    "nama": "TRIMULYO (TRI MULYO)",
+    "nama_normal": "Trimulyo (tri Mulyo)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3404",
+    "kecamatan_id": "340413",
+    "pos_code": "55513"
+  }
+]

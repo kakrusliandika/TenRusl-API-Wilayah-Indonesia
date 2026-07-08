@@ -1,0 +1,80 @@
+[
+  {
+    "id": "6309102005",
+    "kode": "63.09.10.2005",
+    "kode_tanpa_titik": "6309102005",
+    "nama": "MASINGAI II",
+    "nama_normal": "Masingai Ii",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6309",
+    "kecamatan_id": "630910",
+    "pos_code": "71575"
+  },
+  {
+    "id": "6309102003",
+    "kode": "63.09.10.2003",
+    "kode_tanpa_titik": "6309102003",
+    "nama": "PANGELAK",
+    "nama_normal": "Pangelak",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6309",
+    "kecamatan_id": "630910",
+    "pos_code": "71575"
+  },
+  {
+    "id": "6309102001",
+    "kode": "63.09.10.2001",
+    "kode_tanpa_titik": "6309102001",
+    "nama": "BILAS",
+    "nama_normal": "Bilas",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6309",
+    "kecamatan_id": "630910",
+    "pos_code": "71575"
+  },
+  {
+    "id": "6309102002",
+    "kode": "63.09.10.2002",
+    "kode_tanpa_titik": "6309102002",
+    "nama": "KAONG",
+    "nama_normal": "Kaong",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6309",
+    "kecamatan_id": "630910",
+    "pos_code": "71575"
+  },
+  {
+    "id": "6309102004",
+    "kode": "63.09.10.2004",
+    "kode_tanpa_titik": "6309102004",
+    "nama": "KINARUM",
+    "nama_normal": "Kinarum",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6309",
+    "kecamatan_id": "630910",
+    "pos_code": "71575"
+  },
+  {
+    "id": "6309102006",
+    "kode": "63.09.10.2006",
+    "kode_tanpa_titik": "6309102006",
+    "nama": "MASINGAI I",
+    "nama_normal": "Masingai I",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6309",
+    "kecamatan_id": "630910",
+    "pos_code": "71575"
+  }
+]

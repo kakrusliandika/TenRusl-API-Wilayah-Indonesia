@@ -1,0 +1,93 @@
+[
+  {
+    "id": "9501342004",
+    "kode": "95.01.34.2004",
+    "kode_tanpa_titik": "9501342004",
+    "nama": "AYOMA",
+    "nama_normal": "Ayoma",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950134",
+    "pos_code": "99542"
+  },
+  {
+    "id": "9501342007",
+    "kode": "95.01.34.2007",
+    "kode_tanpa_titik": "9501342007",
+    "nama": "DLINGGAMA",
+    "nama_normal": "Dlinggama",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950134",
+    "pos_code": "99542"
+  },
+  {
+    "id": "9501342005",
+    "kode": "95.01.34.2005",
+    "kode_tanpa_titik": "9501342005",
+    "nama": "DLONGGOKI",
+    "nama_normal": "Dlonggoki",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950134",
+    "pos_code": "99542"
+  },
+  {
+    "id": "9501342001",
+    "kode": "95.01.34.2001",
+    "kode_tanpa_titik": "9501342001",
+    "nama": "IRILINGA / IRILINGGA (IRILINGAN)",
+    "nama_normal": "Irilinga / Irilingga (irilingan)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950134",
+    "pos_code": "99542"
+  },
+  {
+    "id": "9501342002",
+    "kode": "95.01.34.2002",
+    "kode_tanpa_titik": "9501342002",
+    "nama": "ONGGABA (ONGGABAGA/ONGGOBAGA)",
+    "nama_normal": "Onggaba (onggabaga/onggobaga)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950134",
+    "pos_code": "99542"
+  },
+  {
+    "id": "9501342006",
+    "kode": "95.01.34.2006",
+    "kode_tanpa_titik": "9501342006",
+    "nama": "TIRUNGGU",
+    "nama_normal": "Tirunggu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950134",
+    "pos_code": "99542"
+  },
+  {
+    "id": "9501342003",
+    "kode": "95.01.34.2003",
+    "kode_tanpa_titik": "9501342003",
+    "nama": "WALAKMA",
+    "nama_normal": "Walakma",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950134",
+    "pos_code": "99542"
+  }
+]

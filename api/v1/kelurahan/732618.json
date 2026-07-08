@@ -1,0 +1,93 @@
+[
+  {
+    "id": "7326181002",
+    "kode": "73.26.18.1002",
+    "kode_tanpa_titik": "7326181002",
+    "nama": "BOKIN",
+    "nama_normal": "Bokin",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732618",
+    "pos_code": "91842"
+  },
+  {
+    "id": "7326181005",
+    "kode": "73.26.18.1005",
+    "kode_tanpa_titik": "7326181005",
+    "nama": "BUANGIN",
+    "nama_normal": "Buangin",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732618",
+    "pos_code": "91842"
+  },
+  {
+    "id": "7326182004",
+    "kode": "73.26.18.2004",
+    "kode_tanpa_titik": "7326182004",
+    "nama": "MA'KUAN PARE",
+    "nama_normal": "Ma'kuan Pare",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732618",
+    "pos_code": "91842"
+  },
+  {
+    "id": "7326182003",
+    "kode": "73.26.18.2003",
+    "kode_tanpa_titik": "7326182003",
+    "nama": "PITUNG PENANIAN",
+    "nama_normal": "Pitung Penanian",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732618",
+    "pos_code": "91842"
+  },
+  {
+    "id": "7326182001",
+    "kode": "73.26.18.2001",
+    "kode_tanpa_titik": "7326182001",
+    "nama": "RANTEBUA",
+    "nama_normal": "Rantebua",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732618",
+    "pos_code": "91842"
+  },
+  {
+    "id": "7326182007",
+    "kode": "73.26.18.2007",
+    "kode_tanpa_titik": "7326182007",
+    "nama": "RANTEBUA SANGGALAGI",
+    "nama_normal": "Rantebua Sanggalagi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732618",
+    "pos_code": "91842"
+  },
+  {
+    "id": "7326182006",
+    "kode": "73.26.18.2006",
+    "kode_tanpa_titik": "7326182006",
+    "nama": "RANTEBUA SUMALU",
+    "nama_normal": "Rantebua Sumalu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732618",
+    "pos_code": "91842"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1408112004",
+    "kode": "14.08.11.2004",
+    "kode_tanpa_titik": "1408112004",
+    "nama": "SIALANG BARU",
+    "nama_normal": "Sialang Baru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1408",
+    "kecamatan_id": "140811",
+    "pos_code": "28655"
+  },
+  {
+    "id": "1408112005",
+    "kode": "14.08.11.2005",
+    "kode_tanpa_titik": "1408112005",
+    "nama": "SIALANG PALAS",
+    "nama_normal": "Sialang Palas",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1408",
+    "kecamatan_id": "140811",
+    "pos_code": "28655"
+  },
+  {
+    "id": "1408112003",
+    "kode": "14.08.11.2003",
+    "kode_tanpa_titik": "1408112003",
+    "nama": "SRI GADING",
+    "nama_normal": "Sri Gading",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1408",
+    "kecamatan_id": "140811",
+    "pos_code": "28655"
+  },
+  {
+    "id": "1408112007",
+    "kode": "14.08.11.2007",
+    "kode_tanpa_titik": "1408112007",
+    "nama": "RAWANG KAO BARAT",
+    "nama_normal": "Rawang Kao Barat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1408",
+    "kecamatan_id": "140811",
+    "pos_code": "28655"
+  },
+  {
+    "id": "1408112006",
+    "kode": "14.08.11.2006",
+    "kode_tanpa_titik": "1408112006",
+    "nama": "EMPANG BARU",
+    "nama_normal": "Empang Baru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1408",
+    "kecamatan_id": "140811",
+    "pos_code": "28655"
+  },
+  {
+    "id": "1408112001",
+    "kode": "14.08.11.2001",
+    "kode_tanpa_titik": "1408112001",
+    "nama": "LUBUK DALAM",
+    "nama_normal": "Lubuk Dalam",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1408",
+    "kecamatan_id": "140811",
+    "pos_code": "28655"
+  },
+  {
+    "id": "1408112002",
+    "kode": "14.08.11.2002",
+    "kode_tanpa_titik": "1408112002",
+    "nama": "RAWANG KAO",
+    "nama_normal": "Rawang Kao",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1408",
+    "kecamatan_id": "140811",
+    "pos_code": "28655"
+  }
+]

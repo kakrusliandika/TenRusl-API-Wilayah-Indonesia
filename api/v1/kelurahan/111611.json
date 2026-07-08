@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1116112002",
+    "kode": "11.16.11.2002",
+    "kode_tanpa_titik": "1116112002",
+    "nama": "RIMBA SAWANG",
+    "nama_normal": "Rimba Sawang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1116",
+    "kecamatan_id": "111611",
+    "pos_code": "24477"
+  },
+  {
+    "id": "1116112004",
+    "kode": "11.16.11.2004",
+    "kode_tanpa_titik": "1116112004",
+    "nama": "SELAMAT",
+    "nama_normal": "Selamat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1116",
+    "kecamatan_id": "111611",
+    "pos_code": "24477"
+  },
+  {
+    "id": "1116112005",
+    "kode": "11.16.11.2005",
+    "kode_tanpa_titik": "1116112005",
+    "nama": "SIMPANG KIRI",
+    "nama_normal": "Simpang Kiri",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1116",
+    "kecamatan_id": "111611",
+    "pos_code": "24477"
+  },
+  {
+    "id": "1116112006",
+    "kode": "11.16.11.2006",
+    "kode_tanpa_titik": "1116112006",
+    "nama": "SUMBER MAKMUR",
+    "nama_normal": "Sumber Makmur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1116",
+    "kecamatan_id": "111611",
+    "pos_code": "24477"
+  },
+  {
+    "id": "1116112001",
+    "kode": "11.16.11.2001",
+    "kode_tanpa_titik": "1116112001",
+    "nama": "TEBING TINGGI",
+    "nama_normal": "Tebing Tinggi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1116",
+    "kecamatan_id": "111611",
+    "pos_code": "24477"
+  },
+  {
+    "id": "1116112003",
+    "kode": "11.16.11.2003",
+    "kode_tanpa_titik": "1116112003",
+    "nama": "TENGGULUN",
+    "nama_normal": "Tenggulun",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1116",
+    "kecamatan_id": "111611",
+    "pos_code": "24477"
+  }
+]

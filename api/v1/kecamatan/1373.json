@@ -1,0 +1,42 @@
+[
+  {
+    "id": "137302",
+    "kode": "13.73.02",
+    "kode_tanpa_titik": "137302",
+    "nama": "BARANGIN",
+    "nama_normal": "Barangin",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1373"
+  },
+  {
+    "id": "137301",
+    "kode": "13.73.01",
+    "kode_tanpa_titik": "137301",
+    "nama": "LEMBAH SEGAR",
+    "nama_normal": "Lembah Segar",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1373"
+  },
+  {
+    "id": "137303",
+    "kode": "13.73.03",
+    "kode_tanpa_titik": "137303",
+    "nama": "SILUNGKANG",
+    "nama_normal": "Silungkang",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1373"
+  },
+  {
+    "id": "137304",
+    "kode": "13.73.04",
+    "kode_tanpa_titik": "137304",
+    "nama": "TALAWI",
+    "nama_normal": "Talawi",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1373"
+  }
+]

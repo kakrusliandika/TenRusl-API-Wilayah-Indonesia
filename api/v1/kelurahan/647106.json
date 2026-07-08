@@ -1,0 +1,67 @@
+[
+  {
+    "id": "6471061004",
+    "kode": "64.71.06.1004",
+    "kode_tanpa_titik": "6471061004",
+    "nama": "KLANDASAN ILIR",
+    "nama_normal": "Klandasan Ilir",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6471",
+    "kecamatan_id": "647106",
+    "pos_code": "76113"
+  },
+  {
+    "id": "6471061003",
+    "kode": "64.71.06.1003",
+    "kode_tanpa_titik": "6471061003",
+    "nama": "KLANDASAN ULU",
+    "nama_normal": "Klandasan Ulu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6471",
+    "kecamatan_id": "647106",
+    "pos_code": "76112"
+  },
+  {
+    "id": "6471061001",
+    "kode": "64.71.06.1001",
+    "kode_tanpa_titik": "6471061001",
+    "nama": "PRAPATAN",
+    "nama_normal": "Prapatan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6471",
+    "kecamatan_id": "647106",
+    "pos_code": "76111"
+  },
+  {
+    "id": "6471061002",
+    "kode": "64.71.06.1002",
+    "kode_tanpa_titik": "6471061002",
+    "nama": "TELAGA SARI",
+    "nama_normal": "Telaga Sari",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6471",
+    "kecamatan_id": "647106",
+    "pos_code": "76111"
+  },
+  {
+    "id": "6471061005",
+    "kode": "64.71.06.1005",
+    "kode_tanpa_titik": "6471061005",
+    "nama": "DAMAI",
+    "nama_normal": "Damai",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6471",
+    "kecamatan_id": "647106",
+    "pos_code": "76114"
+  }
+]

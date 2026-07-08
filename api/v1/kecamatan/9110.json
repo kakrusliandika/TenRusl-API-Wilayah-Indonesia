@@ -1,0 +1,102 @@
+[
+  {
+    "id": "911005",
+    "kode": "91.10.05",
+    "kode_tanpa_titik": "911005",
+    "nama": "BONGGO",
+    "nama_normal": "Bonggo",
+    "level": "kecamatan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9110"
+  },
+  {
+    "id": "911015",
+    "kode": "91.10.15",
+    "kode_tanpa_titik": "911015",
+    "nama": "BONGGO TIMUR",
+    "nama_normal": "Bonggo Timur",
+    "level": "kecamatan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9110"
+  },
+  {
+    "id": "911009",
+    "kode": "91.10.09",
+    "kode_tanpa_titik": "911009",
+    "nama": "APAWER HULU",
+    "nama_normal": "Apawer Hulu",
+    "level": "kecamatan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9110"
+  },
+  {
+    "id": "911003",
+    "kode": "91.10.03",
+    "kode_tanpa_titik": "911003",
+    "nama": "PANTAI BARAT",
+    "nama_normal": "Pantai Barat",
+    "level": "kecamatan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9110"
+  },
+  {
+    "id": "911004",
+    "kode": "91.10.04",
+    "kode_tanpa_titik": "911004",
+    "nama": "PANTAI TIMUR",
+    "nama_normal": "Pantai Timur",
+    "level": "kecamatan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9110"
+  },
+  {
+    "id": "911014",
+    "kode": "91.10.14",
+    "kode_tanpa_titik": "911014",
+    "nama": "PANTAI TIMUR BAGIAN BARAT",
+    "nama_normal": "Pantai Timur Bagian Barat",
+    "level": "kecamatan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9110"
+  },
+  {
+    "id": "911001",
+    "kode": "91.10.01",
+    "kode_tanpa_titik": "911001",
+    "nama": "SARMI",
+    "nama_normal": "Sarmi",
+    "level": "kecamatan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9110"
+  },
+  {
+    "id": "911012",
+    "kode": "91.10.12",
+    "kode_tanpa_titik": "911012",
+    "nama": "SARMI SELATAN",
+    "nama_normal": "Sarmi Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9110"
+  },
+  {
+    "id": "911013",
+    "kode": "91.10.13",
+    "kode_tanpa_titik": "911013",
+    "nama": "SARMI TIMUR",
+    "nama_normal": "Sarmi Timur",
+    "level": "kecamatan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9110"
+  },
+  {
+    "id": "911002",
+    "kode": "91.10.02",
+    "kode_tanpa_titik": "911002",
+    "nama": "TOR ATAS",
+    "nama_normal": "Tor Atas",
+    "level": "kecamatan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9110"
+  }
+]

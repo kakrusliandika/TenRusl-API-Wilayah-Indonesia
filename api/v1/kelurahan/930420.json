@@ -1,0 +1,93 @@
+[
+  {
+    "id": "9304202001",
+    "kode": "93.04.20.2001",
+    "kode_tanpa_titik": "9304202001",
+    "nama": "BOR",
+    "nama_normal": "Bor",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9304",
+    "kecamatan_id": "930420",
+    "pos_code": "99792"
+  },
+  {
+    "id": "9304202002",
+    "kode": "93.04.20.2002",
+    "kode_tanpa_titik": "9304202002",
+    "nama": "DAIKOT",
+    "nama_normal": "Daikot",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9304",
+    "kecamatan_id": "930420",
+    "pos_code": "99792"
+  },
+  {
+    "id": "9304202007",
+    "kode": "93.04.20.2007",
+    "kode_tanpa_titik": "9304202007",
+    "nama": "DEKAMER",
+    "nama_normal": "Dekamer",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9304",
+    "kecamatan_id": "930420",
+    "pos_code": "99792"
+  },
+  {
+    "id": "9304202003",
+    "kode": "93.04.20.2003",
+    "kode_tanpa_titik": "9304202003",
+    "nama": "SOMNAK",
+    "nama_normal": "Somnak",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9304",
+    "kecamatan_id": "930420",
+    "pos_code": "99792"
+  },
+  {
+    "id": "9304202005",
+    "kode": "93.04.20.2005",
+    "kode_tanpa_titik": "9304202005",
+    "nama": "VAKAM",
+    "nama_normal": "Vakam",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9304",
+    "kecamatan_id": "930420",
+    "pos_code": "99792"
+  },
+  {
+    "id": "9304202006",
+    "kode": "93.04.20.2006",
+    "kode_tanpa_titik": "9304202006",
+    "nama": "VAKAM DUA",
+    "nama_normal": "Vakam Dua",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9304",
+    "kecamatan_id": "930420",
+    "pos_code": "99792"
+  },
+  {
+    "id": "9304202004",
+    "kode": "93.04.20.2004",
+    "kode_tanpa_titik": "9304202004",
+    "nama": "WABAK",
+    "nama_normal": "Wabak",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9304",
+    "kecamatan_id": "930420",
+    "pos_code": "99792"
+  }
+]

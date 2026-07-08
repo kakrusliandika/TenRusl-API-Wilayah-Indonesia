@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3204072002",
+    "kode": "32.04.07.2002",
+    "kode_tanpa_titik": "3204072002",
+    "nama": "CILENGKRANG",
+    "nama_normal": "Cilengkrang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3204",
+    "kecamatan_id": "320407",
+    "pos_code": "40615"
+  },
+  {
+    "id": "3204072003",
+    "kode": "32.04.07.2003",
+    "kode_tanpa_titik": "3204072003",
+    "nama": "CIPANJALU",
+    "nama_normal": "Cipanjalu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3204",
+    "kecamatan_id": "320407",
+    "pos_code": "40618"
+  },
+  {
+    "id": "3204072005",
+    "kode": "32.04.07.2005",
+    "kode_tanpa_titik": "3204072005",
+    "nama": "CIPOREAT",
+    "nama_normal": "Ciporeat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3204",
+    "kecamatan_id": "320407",
+    "pos_code": "40617"
+  },
+  {
+    "id": "3204072006",
+    "kode": "32.04.07.2006",
+    "kode_tanpa_titik": "3204072006",
+    "nama": "GIRIMEKAR",
+    "nama_normal": "Girimekar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3204",
+    "kecamatan_id": "320407",
+    "pos_code": "40619"
+  },
+  {
+    "id": "3204072001",
+    "kode": "32.04.07.2001",
+    "kode_tanpa_titik": "3204072001",
+    "nama": "JATIENDAH",
+    "nama_normal": "Jatiendah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3204",
+    "kecamatan_id": "320407",
+    "pos_code": "40616"
+  },
+  {
+    "id": "3204072004",
+    "kode": "32.04.07.2004",
+    "kode_tanpa_titik": "3204072004",
+    "nama": "MELATIWANGI",
+    "nama_normal": "Melatiwangi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3204",
+    "kecamatan_id": "320407",
+    "pos_code": "40618"
+  }
+]

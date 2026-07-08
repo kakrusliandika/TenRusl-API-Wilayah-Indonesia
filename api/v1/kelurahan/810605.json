@@ -1,0 +1,93 @@
+[
+  {
+    "id": "8106052001",
+    "kode": "81.06.05.2001",
+    "kode_tanpa_titik": "8106052001",
+    "nama": "TIHULALE",
+    "nama_normal": "Tihulale",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8106",
+    "kecamatan_id": "810605",
+    "pos_code": "97563"
+  },
+  {
+    "id": "8106052004",
+    "kode": "81.06.05.2004",
+    "kode_tanpa_titik": "8106052004",
+    "nama": "TOMALEHU",
+    "nama_normal": "Tomalehu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8106",
+    "kecamatan_id": "810605",
+    "pos_code": "97563"
+  },
+  {
+    "id": "8106052005",
+    "kode": "81.06.05.2005",
+    "kode_tanpa_titik": "8106052005",
+    "nama": "HUALOY",
+    "nama_normal": "Hualoy",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8106",
+    "kecamatan_id": "810605",
+    "pos_code": "97563"
+  },
+  {
+    "id": "8106052003",
+    "kode": "81.06.05.2003",
+    "kode_tanpa_titik": "8106052003",
+    "nama": "LATU",
+    "nama_normal": "Latu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8106",
+    "kecamatan_id": "810605",
+    "pos_code": "97563"
+  },
+  {
+    "id": "8106052002",
+    "kode": "81.06.05.2002",
+    "kode_tanpa_titik": "8106052002",
+    "nama": "RUMAHKAY",
+    "nama_normal": "Rumahkay",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8106",
+    "kecamatan_id": "810605",
+    "pos_code": "97563"
+  },
+  {
+    "id": "8106052006",
+    "kode": "81.06.05.2006",
+    "kode_tanpa_titik": "8106052006",
+    "nama": "SERIHOLO",
+    "nama_normal": "Seriholo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8106",
+    "kecamatan_id": "810605",
+    "pos_code": "97563"
+  },
+  {
+    "id": "8106052007",
+    "kode": "81.06.05.2007",
+    "kode_tanpa_titik": "8106052007",
+    "nama": "TALA",
+    "nama_normal": "Tala",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8106",
+    "kecamatan_id": "810605",
+    "pos_code": "97563"
+  }
+]

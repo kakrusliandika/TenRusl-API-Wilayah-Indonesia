@@ -1,0 +1,72 @@
+[
+  {
+    "id": "510402",
+    "kode": "51.04.02",
+    "kode_tanpa_titik": "510402",
+    "nama": "BLAHBATUH (BELAH BATUH)",
+    "nama_normal": "Blahbatuh (belah Batuh)",
+    "level": "kecamatan",
+    "provinsi_id": "51",
+    "kabupaten_id": "5104"
+  },
+  {
+    "id": "510403",
+    "kode": "51.04.03",
+    "kode_tanpa_titik": "510403",
+    "nama": "GIANYAR",
+    "nama_normal": "Gianyar",
+    "level": "kecamatan",
+    "provinsi_id": "51",
+    "kabupaten_id": "5104"
+  },
+  {
+    "id": "510407",
+    "kode": "51.04.07",
+    "kode_tanpa_titik": "510407",
+    "nama": "PAYANGAN",
+    "nama_normal": "Payangan",
+    "level": "kecamatan",
+    "provinsi_id": "51",
+    "kabupaten_id": "5104"
+  },
+  {
+    "id": "510401",
+    "kode": "51.04.01",
+    "kode_tanpa_titik": "510401",
+    "nama": "SUKAWATI",
+    "nama_normal": "Sukawati",
+    "level": "kecamatan",
+    "provinsi_id": "51",
+    "kabupaten_id": "5104"
+  },
+  {
+    "id": "510406",
+    "kode": "51.04.06",
+    "kode_tanpa_titik": "510406",
+    "nama": "TEGALLALANG",
+    "nama_normal": "Tegallalang",
+    "level": "kecamatan",
+    "provinsi_id": "51",
+    "kabupaten_id": "5104"
+  },
+  {
+    "id": "510404",
+    "kode": "51.04.04",
+    "kode_tanpa_titik": "510404",
+    "nama": "TAMPAKSIRING (TAMPAK SIRING)",
+    "nama_normal": "Tampaksiring (tampak Siring)",
+    "level": "kecamatan",
+    "provinsi_id": "51",
+    "kabupaten_id": "5104"
+  },
+  {
+    "id": "510405",
+    "kode": "51.04.05",
+    "kode_tanpa_titik": "510405",
+    "nama": "UBUD",
+    "nama_normal": "Ubud",
+    "level": "kecamatan",
+    "provinsi_id": "51",
+    "kabupaten_id": "5104"
+  }
+]

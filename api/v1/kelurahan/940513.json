@@ -1,0 +1,93 @@
+[
+  {
+    "id": "9405132001",
+    "kode": "94.05.13.2001",
+    "kode_tanpa_titik": "9405132001",
+    "nama": "AGUIT",
+    "nama_normal": "Aguit",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940513",
+    "pos_code": "98972"
+  },
+  {
+    "id": "9405132004",
+    "kode": "94.05.13.2004",
+    "kode_tanpa_titik": "9405132004",
+    "nama": "BELABA",
+    "nama_normal": "Belaba",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940513",
+    "pos_code": "98972"
+  },
+  {
+    "id": "9405132002",
+    "kode": "94.05.13.2002",
+    "kode_tanpa_titik": "9405132002",
+    "nama": "KEMBRU",
+    "nama_normal": "Kembru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940513",
+    "pos_code": "98972"
+  },
+  {
+    "id": "9405132005",
+    "kode": "94.05.13.2005",
+    "kode_tanpa_titik": "9405132005",
+    "nama": "MAKUMA",
+    "nama_normal": "Makuma",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940513",
+    "pos_code": "98972"
+  },
+  {
+    "id": "9405132003",
+    "kode": "94.05.13.2003",
+    "kode_tanpa_titik": "9405132003",
+    "nama": "MOLU",
+    "nama_normal": "Molu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940513",
+    "pos_code": "98972"
+  },
+  {
+    "id": "9405132007",
+    "kode": "94.05.13.2007",
+    "kode_tanpa_titik": "9405132007",
+    "nama": "NILIME",
+    "nama_normal": "Nilime",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940513",
+    "pos_code": "98972"
+  },
+  {
+    "id": "9405132006",
+    "kode": "94.05.13.2006",
+    "kode_tanpa_titik": "9405132006",
+    "nama": "TINOTI",
+    "nama_normal": "Tinoti",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940513",
+    "pos_code": "98972"
+  }
+]

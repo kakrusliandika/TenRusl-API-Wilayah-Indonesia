@@ -1,0 +1,54 @@
+[
+  {
+    "id": "3273241002",
+    "kode": "32.73.24.1002",
+    "kode_tanpa_titik": "3273241002",
+    "nama": "CISARANTEN BINA HARAPAN (CISARENTEN BINA HARAPAN)",
+    "nama_normal": "Cisaranten Bina Harapan (cisarenten Bina Harapan)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327324",
+    "pos_code": "40294"
+  },
+  {
+    "id": "3273241003",
+    "kode": "32.73.24.1003",
+    "kode_tanpa_titik": "3273241003",
+    "nama": "CISARANTEN KULON",
+    "nama_normal": "Cisaranten Kulon",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327324",
+    "pos_code": "40293"
+  },
+  {
+    "id": "3273241004",
+    "kode": "32.73.24.1004",
+    "kode_tanpa_titik": "3273241004",
+    "nama": "SINDANGLAYA/CISANTRE N ENDAH",
+    "nama_normal": "Sindanglaya/cisantre N Endah",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327324",
+    "pos_code": "40293"
+  },
+  {
+    "id": "3273241001",
+    "kode": "32.73.24.1001",
+    "kode_tanpa_titik": "3273241001",
+    "nama": "SUKAMISKIN",
+    "nama_normal": "Sukamiskin",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327324",
+    "pos_code": "40293"
+  }
+]

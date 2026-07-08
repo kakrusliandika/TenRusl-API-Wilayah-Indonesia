@@ -1,0 +1,52 @@
+[
+  {
+    "id": "161204",
+    "kode": "16.12.04",
+    "kode_tanpa_titik": "161204",
+    "nama": "ABAB",
+    "nama_normal": "Abab",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1612"
+  },
+  {
+    "id": "161203",
+    "kode": "16.12.03",
+    "kode_tanpa_titik": "161203",
+    "nama": "PENUKAL",
+    "nama_normal": "Penukal",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1612"
+  },
+  {
+    "id": "161202",
+    "kode": "16.12.02",
+    "kode_tanpa_titik": "161202",
+    "nama": "PENUKAL UTARA",
+    "nama_normal": "Penukal Utara",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1612"
+  },
+  {
+    "id": "161205",
+    "kode": "16.12.05",
+    "kode_tanpa_titik": "161205",
+    "nama": "TANAH ABANG",
+    "nama_normal": "Tanah Abang",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1612"
+  },
+  {
+    "id": "161201",
+    "kode": "16.12.01",
+    "kode_tanpa_titik": "161201",
+    "nama": "TALANG UBI",
+    "nama_normal": "Talang Ubi",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1612"
+  }
+]

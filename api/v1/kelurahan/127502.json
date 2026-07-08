@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1275021001",
+    "kode": "12.75.02.1001",
+    "kode_tanpa_titik": "1275021001",
+    "nama": "BERNGAM",
+    "nama_normal": "Berngam",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1275",
+    "kecamatan_id": "127502",
+    "pos_code": "20715"
+  },
+  {
+    "id": "1275021006",
+    "kode": "12.75.02.1006",
+    "kode_tanpa_titik": "1275021006",
+    "nama": "BINJAI",
+    "nama_normal": "Binjai",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1275",
+    "kecamatan_id": "127502",
+    "pos_code": "20712"
+  },
+  {
+    "id": "1275021004",
+    "kode": "12.75.02.1004",
+    "kode_tanpa_titik": "1275021004",
+    "nama": "KARTINI",
+    "nama_normal": "Kartini",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1275",
+    "kecamatan_id": "127502",
+    "pos_code": "20713"
+  },
+  {
+    "id": "1275021007",
+    "kode": "12.75.02.1007",
+    "kode_tanpa_titik": "1275021007",
+    "nama": "PEKAN BINJAI",
+    "nama_normal": "Pekan Binjai",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1275",
+    "kecamatan_id": "127502",
+    "pos_code": "20711"
+  },
+  {
+    "id": "1275021002",
+    "kode": "12.75.02.1002",
+    "kode_tanpa_titik": "1275021002",
+    "nama": "SATRIA",
+    "nama_normal": "Satria",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1275",
+    "kecamatan_id": "127502",
+    "pos_code": "20714"
+  },
+  {
+    "id": "1275021003",
+    "kode": "12.75.02.1003",
+    "kode_tanpa_titik": "1275021003",
+    "nama": "SETIA",
+    "nama_normal": "Setia",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1275",
+    "kecamatan_id": "127502",
+    "pos_code": "20713"
+  },
+  {
+    "id": "1275021005",
+    "kode": "12.75.02.1005",
+    "kode_tanpa_titik": "1275021005",
+    "nama": "TANGSI",
+    "nama_normal": "Tangsi",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1275",
+    "kecamatan_id": "127502",
+    "pos_code": "20714"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3202362003",
+    "kode": "32.02.36.2003",
+    "kode_tanpa_titik": "3202362003",
+    "nama": "CIMANGKOK",
+    "nama_normal": "Cimangkok",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3202",
+    "kecamatan_id": "320236",
+    "pos_code": "43191"
+  },
+  {
+    "id": "3202362006",
+    "kode": "32.02.36.2006",
+    "kode_tanpa_titik": "3202362006",
+    "nama": "PRIANGANJAYA",
+    "nama_normal": "Prianganjaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3202",
+    "kecamatan_id": "320236",
+    "pos_code": "43191"
+  },
+  {
+    "id": "3202362005",
+    "kode": "32.02.36.2005",
+    "kode_tanpa_titik": "3202362005",
+    "nama": "SEMPLAK",
+    "nama_normal": "Semplak",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3202",
+    "kecamatan_id": "320236",
+    "pos_code": "43191"
+  },
+  {
+    "id": "3202362001",
+    "kode": "32.02.36.2001",
+    "kode_tanpa_titik": "3202362001",
+    "nama": "SUKALARANG",
+    "nama_normal": "Sukalarang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3202",
+    "kecamatan_id": "320236",
+    "pos_code": "43191"
+  },
+  {
+    "id": "3202362002",
+    "kode": "32.02.36.2002",
+    "kode_tanpa_titik": "3202362002",
+    "nama": "SUKAMAJU",
+    "nama_normal": "Sukamaju",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3202",
+    "kecamatan_id": "320236",
+    "pos_code": "43191"
+  },
+  {
+    "id": "3202362004",
+    "kode": "32.02.36.2004",
+    "kode_tanpa_titik": "3202362004",
+    "nama": "TITISAN",
+    "nama_normal": "Titisan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3202",
+    "kecamatan_id": "320236",
+    "pos_code": "43191"
+  }
+]

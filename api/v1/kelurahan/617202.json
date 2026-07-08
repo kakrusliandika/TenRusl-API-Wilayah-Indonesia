@@ -1,0 +1,54 @@
+[
+  {
+    "id": "6172021004",
+    "kode": "61.72.02.1004",
+    "kode_tanpa_titik": "6172021004",
+    "nama": "KUALA",
+    "nama_normal": "Kuala",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6172",
+    "kecamatan_id": "617202",
+    "pos_code": "79124"
+  },
+  {
+    "id": "6172021002",
+    "kode": "61.72.02.1002",
+    "kode_tanpa_titik": "6172021002",
+    "nama": "MELAYU",
+    "nama_normal": "Melayu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6172",
+    "kecamatan_id": "617202",
+    "pos_code": "79122"
+  },
+  {
+    "id": "6172021001",
+    "kode": "61.72.02.1001",
+    "kode_tanpa_titik": "6172021001",
+    "nama": "PASIRAN",
+    "nama_normal": "Pasiran",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6172",
+    "kecamatan_id": "617202",
+    "pos_code": "79123"
+  },
+  {
+    "id": "6172021003",
+    "kode": "61.72.02.1003",
+    "kode_tanpa_titik": "6172021003",
+    "nama": "TENGAH",
+    "nama_normal": "Tengah",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6172",
+    "kecamatan_id": "617202",
+    "pos_code": "79121"
+  }
+]

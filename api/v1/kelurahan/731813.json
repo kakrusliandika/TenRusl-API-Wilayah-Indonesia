@@ -1,0 +1,67 @@
+[
+  {
+    "id": "7318132004",
+    "kode": "73.18.13.2004",
+    "kode_tanpa_titik": "7318132004",
+    "nama": "BULIAN MASSA'BU (BULIAN MASSABU)",
+    "nama_normal": "Bulian Massa'bu (bulian Massabu)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7318",
+    "kecamatan_id": "731813",
+    "pos_code": "91881"
+  },
+  {
+    "id": "7318131010",
+    "kode": "73.18.13.1010",
+    "kode_tanpa_titik": "7318131010",
+    "nama": "BUNTU MASAKKE",
+    "nama_normal": "Buntu Masakke",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7318",
+    "kecamatan_id": "731813",
+    "pos_code": "91881"
+  },
+  {
+    "id": "7318132006",
+    "kode": "73.18.13.2006",
+    "kode_tanpa_titik": "7318132006",
+    "nama": "KAERO",
+    "nama_normal": "Kaero",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7318",
+    "kecamatan_id": "731813",
+    "pos_code": "91881"
+  },
+  {
+    "id": "7318131009",
+    "kode": "73.18.13.1009",
+    "kode_tanpa_titik": "7318131009",
+    "nama": "TONGKO SARAPUNG",
+    "nama_normal": "Tongko Sarapung",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7318",
+    "kecamatan_id": "731813",
+    "pos_code": "91881"
+  },
+  {
+    "id": "7318132008",
+    "kode": "73.18.13.2008",
+    "kode_tanpa_titik": "7318132008",
+    "nama": "TURUNAN",
+    "nama_normal": "Turunan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7318",
+    "kecamatan_id": "731813",
+    "pos_code": "91881"
+  }
+]

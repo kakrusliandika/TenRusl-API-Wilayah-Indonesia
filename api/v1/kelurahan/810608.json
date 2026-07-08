@@ -1,0 +1,67 @@
+[
+  {
+    "id": "8106082001",
+    "kode": "81.06.08.2001",
+    "kode_tanpa_titik": "8106082001",
+    "nama": "ARIATE",
+    "nama_normal": "Ariate",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8106",
+    "kecamatan_id": "810608",
+    "pos_code": "97560"
+  },
+  {
+    "id": "8106082004",
+    "kode": "81.06.08.2004",
+    "kode_tanpa_titik": "8106082004",
+    "nama": "IHA",
+    "nama_normal": "Iha",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8106",
+    "kecamatan_id": "810608",
+    "pos_code": "97560"
+  },
+  {
+    "id": "8106082005",
+    "kode": "81.06.08.2005",
+    "kode_tanpa_titik": "8106082005",
+    "nama": "KULUR",
+    "nama_normal": "Kulur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8106",
+    "kecamatan_id": "810608",
+    "pos_code": "97560"
+  },
+  {
+    "id": "8106082002",
+    "kode": "81.06.08.2002",
+    "kode_tanpa_titik": "8106082002",
+    "nama": "LOKKI",
+    "nama_normal": "Lokki",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8106",
+    "kecamatan_id": "810608",
+    "pos_code": "97560"
+  },
+  {
+    "id": "8106082003",
+    "kode": "81.06.08.2003",
+    "kode_tanpa_titik": "8106082003",
+    "nama": "LUHU",
+    "nama_normal": "Luhu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8106",
+    "kecamatan_id": "810608",
+    "pos_code": "97560"
+  }
+]

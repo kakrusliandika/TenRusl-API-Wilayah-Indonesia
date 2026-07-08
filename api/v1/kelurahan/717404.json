@@ -1,0 +1,80 @@
+[
+  {
+    "id": "7174041004",
+    "kode": "71.74.04.1004",
+    "kode_tanpa_titik": "7174041004",
+    "nama": "GOGAGOMAN",
+    "nama_normal": "Gogagoman",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7174",
+    "kecamatan_id": "717404",
+    "pos_code": "95715"
+  },
+  {
+    "id": "7174041005",
+    "kode": "71.74.04.1005",
+    "kode_tanpa_titik": "7174041005",
+    "nama": "KOTAMOBAGU",
+    "nama_normal": "Kotamobagu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7174",
+    "kecamatan_id": "717404",
+    "pos_code": "95711"
+  },
+  {
+    "id": "7174041003",
+    "kode": "71.74.04.1003",
+    "kode_tanpa_titik": "7174041003",
+    "nama": "MOGOLAING",
+    "nama_normal": "Mogolaing",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7174",
+    "kecamatan_id": "717404",
+    "pos_code": "95716"
+  },
+  {
+    "id": "7174041002",
+    "kode": "71.74.04.1002",
+    "kode_tanpa_titik": "7174041002",
+    "nama": "MOLINOW",
+    "nama_normal": "Molinow",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7174",
+    "kecamatan_id": "717404",
+    "pos_code": "95716"
+  },
+  {
+    "id": "7174041001",
+    "kode": "71.74.04.1001",
+    "kode_tanpa_titik": "7174041001",
+    "nama": "MONGKONAI",
+    "nama_normal": "Mongkonai",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7174",
+    "kecamatan_id": "717404",
+    "pos_code": "95716"
+  },
+  {
+    "id": "7174041006",
+    "kode": "71.74.04.1006",
+    "kode_tanpa_titik": "7174041006",
+    "nama": "MONGKONAI BARAT",
+    "nama_normal": "Mongkonai Barat",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7174",
+    "kecamatan_id": "717404",
+    "pos_code": "95716"
+  }
+]

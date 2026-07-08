@@ -1,0 +1,93 @@
+[
+  {
+    "id": "9501372004",
+    "kode": "95.01.37.2004",
+    "kode_tanpa_titik": "9501372004",
+    "nama": "ESIAK",
+    "nama_normal": "Esiak",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950137",
+    "pos_code": "99504"
+  },
+  {
+    "id": "9501372005",
+    "kode": "95.01.37.2005",
+    "kode_tanpa_titik": "9501372005",
+    "nama": "HERAEWA",
+    "nama_normal": "Heraewa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950137",
+    "pos_code": "99504"
+  },
+  {
+    "id": "9501372007",
+    "kode": "95.01.37.2007",
+    "kode_tanpa_titik": "9501372007",
+    "nama": "HUSEWA",
+    "nama_normal": "Husewa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950137",
+    "pos_code": "99504"
+  },
+  {
+    "id": "9501372006",
+    "kode": "95.01.37.2006",
+    "kode_tanpa_titik": "9501372006",
+    "nama": "KEPI",
+    "nama_normal": "Kepi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950137",
+    "pos_code": "99504"
+  },
+  {
+    "id": "9501372001",
+    "kode": "95.01.37.2001",
+    "kode_tanpa_titik": "9501372001",
+    "nama": "MAIMA",
+    "nama_normal": "Maima",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950137",
+    "pos_code": "99504"
+  },
+  {
+    "id": "9501372008",
+    "kode": "95.01.37.2008",
+    "kode_tanpa_titik": "9501372008",
+    "nama": "MENAGAIMA",
+    "nama_normal": "Menagaima",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950137",
+    "pos_code": "99504"
+  },
+  {
+    "id": "9501372002",
+    "kode": "95.01.37.2002",
+    "kode_tanpa_titik": "9501372002",
+    "nama": "MINIMO",
+    "nama_normal": "Minimo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950137",
+    "pos_code": "99504"
+  }
+]

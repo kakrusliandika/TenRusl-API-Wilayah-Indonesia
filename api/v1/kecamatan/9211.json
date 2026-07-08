@@ -1,0 +1,62 @@
+[
+  {
+    "id": "921104",
+    "kode": "92.11.04",
+    "kode_tanpa_titik": "921104",
+    "nama": "DATARAN ISIM",
+    "nama_normal": "Dataran Isim",
+    "level": "kecamatan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9211"
+  },
+  {
+    "id": "921105",
+    "kode": "92.11.05",
+    "kode_tanpa_titik": "921105",
+    "nama": "MOMI WAREN",
+    "nama_normal": "Momi Waren",
+    "level": "kecamatan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9211"
+  },
+  {
+    "id": "921102",
+    "kode": "92.11.02",
+    "kode_tanpa_titik": "921102",
+    "nama": "ORANSBARI",
+    "nama_normal": "Oransbari",
+    "level": "kecamatan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9211"
+  },
+  {
+    "id": "921103",
+    "kode": "92.11.03",
+    "kode_tanpa_titik": "921103",
+    "nama": "NENEY",
+    "nama_normal": "Neney",
+    "level": "kecamatan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9211"
+  },
+  {
+    "id": "921101",
+    "kode": "92.11.01",
+    "kode_tanpa_titik": "921101",
+    "nama": "RANSIKI",
+    "nama_normal": "Ransiki",
+    "level": "kecamatan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9211"
+  },
+  {
+    "id": "921106",
+    "kode": "92.11.06",
+    "kode_tanpa_titik": "921106",
+    "nama": "TAHOTA",
+    "nama_normal": "Tahota",
+    "level": "kecamatan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9211"
+  }
+]

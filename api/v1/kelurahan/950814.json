@@ -1,0 +1,54 @@
+[
+  {
+    "id": "9508142003",
+    "kode": "95.08.14.2003",
+    "kode_tanpa_titik": "9508142003",
+    "nama": "YUTPUL",
+    "nama_normal": "Yutpul",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9508",
+    "kecamatan_id": "950814",
+    "pos_code": "99907"
+  },
+  {
+    "id": "9508142001",
+    "kode": "95.08.14.2001",
+    "kode_tanpa_titik": "9508142001",
+    "nama": "GEMAM",
+    "nama_normal": "Gemam",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9508",
+    "kecamatan_id": "950814",
+    "pos_code": "99907"
+  },
+  {
+    "id": "9508142004",
+    "kode": "95.08.14.2004",
+    "kode_tanpa_titik": "9508142004",
+    "nama": "KILMID",
+    "nama_normal": "Kilmid",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9508",
+    "kecamatan_id": "950814",
+    "pos_code": "99907"
+  },
+  {
+    "id": "9508142002",
+    "kode": "95.08.14.2002",
+    "kode_tanpa_titik": "9508142002",
+    "nama": "PURUWA",
+    "nama_normal": "Puruwa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9508",
+    "kecamatan_id": "950814",
+    "pos_code": "99907"
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "147203",
+    "kode": "14.72.03",
+    "kode_tanpa_titik": "147203",
+    "nama": "BUKIT KAPUR",
+    "nama_normal": "Bukit Kapur",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1472"
+  },
+  {
+    "id": "147201",
+    "kode": "14.72.01",
+    "kode_tanpa_titik": "147201",
+    "nama": "DUMAI BARAT",
+    "nama_normal": "Dumai Barat",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1472"
+  },
+  {
+    "id": "147206",
+    "kode": "14.72.06",
+    "kode_tanpa_titik": "147206",
+    "nama": "DUMAI KOTA",
+    "nama_normal": "Dumai Kota",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1472"
+  },
+  {
+    "id": "147207",
+    "kode": "14.72.07",
+    "kode_tanpa_titik": "147207",
+    "nama": "DUMAI SELATAN",
+    "nama_normal": "Dumai Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1472"
+  },
+  {
+    "id": "147202",
+    "kode": "14.72.02",
+    "kode_tanpa_titik": "147202",
+    "nama": "DUMAI TIMUR",
+    "nama_normal": "Dumai Timur",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1472"
+  },
+  {
+    "id": "147205",
+    "kode": "14.72.05",
+    "kode_tanpa_titik": "147205",
+    "nama": "MEDANG KAMPAI",
+    "nama_normal": "Medang Kampai",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1472"
+  },
+  {
+    "id": "147204",
+    "kode": "14.72.04",
+    "kode_tanpa_titik": "147204",
+    "nama": "SUNGAI SEMBILAN",
+    "nama_normal": "Sungai Sembilan",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1472"
+  }
+]

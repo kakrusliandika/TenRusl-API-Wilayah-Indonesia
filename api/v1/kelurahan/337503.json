@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3375031009",
+    "kode": "33.75.03.1009",
+    "kode_tanpa_titik": "3375031009",
+    "nama": "BANDENGAN",
+    "nama_normal": "Bandengan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3375",
+    "kecamatan_id": "337503",
+    "pos_code": "51143"
+  },
+  {
+    "id": "3375031007",
+    "kode": "33.75.03.1007",
+    "kode_tanpa_titik": "3375031007",
+    "nama": "DEGAYU",
+    "nama_normal": "Degayu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3375",
+    "kecamatan_id": "337503",
+    "pos_code": "51148"
+  },
+  {
+    "id": "3375031003",
+    "kode": "33.75.03.1003",
+    "kode_tanpa_titik": "3375031003",
+    "nama": "KANDANG PANJANG",
+    "nama_normal": "Kandang Panjang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3375",
+    "kecamatan_id": "337503",
+    "pos_code": "51149"
+  },
+  {
+    "id": "3375031002",
+    "kode": "33.75.03.1002",
+    "kode_tanpa_titik": "3375031002",
+    "nama": "KRAPYAK",
+    "nama_normal": "Krapyak",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3375",
+    "kecamatan_id": "337503",
+    "pos_code": "51147"
+  },
+  {
+    "id": "3375031006",
+    "kode": "33.75.03.1006",
+    "kode_tanpa_titik": "3375031006",
+    "nama": "PADUKUHAN KRATON",
+    "nama_normal": "Padukuhan Kraton",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3375",
+    "kecamatan_id": "337503",
+    "pos_code": "51146"
+  },
+  {
+    "id": "3375031010",
+    "kode": "33.75.03.1010",
+    "kode_tanpa_titik": "3375031010",
+    "nama": "PANJANG BARU",
+    "nama_normal": "Panjang Baru",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3375",
+    "kecamatan_id": "337503",
+    "pos_code": "51141"
+  },
+  {
+    "id": "3375031004",
+    "kode": "33.75.03.1004",
+    "kode_tanpa_titik": "3375031004",
+    "nama": "PANJANG WETAN",
+    "nama_normal": "Panjang Wetan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3375",
+    "kecamatan_id": "337503",
+    "pos_code": "51141"
+  }
+]

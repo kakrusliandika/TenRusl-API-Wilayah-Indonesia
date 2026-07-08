@@ -1,0 +1,67 @@
+[
+  {
+    "id": "6103062002",
+    "kode": "61.03.06.2002",
+    "kode_tanpa_titik": "6103062002",
+    "nama": "BERENG BERKAWAT",
+    "nama_normal": "Bereng Berkawat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6103",
+    "kecamatan_id": "610306",
+    "pos_code": "78555"
+  },
+  {
+    "id": "6103062001",
+    "kode": "61.03.06.2001",
+    "kode_tanpa_titik": "6103062001",
+    "nama": "KASRO MEGO (KASROMEGO)",
+    "nama_normal": "Kasro Mego (kasromego)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6103",
+    "kecamatan_id": "610306",
+    "pos_code": "78555"
+  },
+  {
+    "id": "6103062005",
+    "kode": "61.03.06.2005",
+    "kode_tanpa_titik": "6103062005",
+    "nama": "MAWANG MUDA",
+    "nama_normal": "Mawang Muda",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6103",
+    "kecamatan_id": "610306",
+    "pos_code": "78555"
+  },
+  {
+    "id": "6103062003",
+    "kode": "61.03.06.2003",
+    "kode_tanpa_titik": "6103062003",
+    "nama": "SEI/SUNGAI ILAI",
+    "nama_normal": "Sei/sungai Ilai",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6103",
+    "kecamatan_id": "610306",
+    "pos_code": "78555"
+  },
+  {
+    "id": "6103062004",
+    "kode": "61.03.06.2004",
+    "kode_tanpa_titik": "6103062004",
+    "nama": "THANG RAYA",
+    "nama_normal": "Thang Raya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6103",
+    "kecamatan_id": "610306",
+    "pos_code": "78555"
+  }
+]

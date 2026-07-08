@@ -1,0 +1,102 @@
+[
+  {
+    "id": "630804",
+    "kode": "63.08.04",
+    "kode_tanpa_titik": "630804",
+    "nama": "AMUNTAI SELATAN",
+    "nama_normal": "Amuntai Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6308"
+  },
+  {
+    "id": "630805",
+    "kode": "63.08.05",
+    "kode_tanpa_titik": "630805",
+    "nama": "AMUNTAI TENGAH",
+    "nama_normal": "Amuntai Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6308"
+  },
+  {
+    "id": "630806",
+    "kode": "63.08.06",
+    "kode_tanpa_titik": "630806",
+    "nama": "AMUNTAI UTARA",
+    "nama_normal": "Amuntai Utara",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6308"
+  },
+  {
+    "id": "630807",
+    "kode": "63.08.07",
+    "kode_tanpa_titik": "630807",
+    "nama": "BANJANG",
+    "nama_normal": "Banjang",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6308"
+  },
+  {
+    "id": "630802",
+    "kode": "63.08.02",
+    "kode_tanpa_titik": "630802",
+    "nama": "BABIRIK",
+    "nama_normal": "Babirik",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6308"
+  },
+  {
+    "id": "630808",
+    "kode": "63.08.08",
+    "kode_tanpa_titik": "630808",
+    "nama": "HAUR GADING",
+    "nama_normal": "Haur Gading",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6308"
+  },
+  {
+    "id": "630801",
+    "kode": "63.08.01",
+    "kode_tanpa_titik": "630801",
+    "nama": "DANAU PANGGANG",
+    "nama_normal": "Danau Panggang",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6308"
+  },
+  {
+    "id": "630809",
+    "kode": "63.08.09",
+    "kode_tanpa_titik": "630809",
+    "nama": "PAMINGGIR",
+    "nama_normal": "Paminggir",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6308"
+  },
+  {
+    "id": "630803",
+    "kode": "63.08.03",
+    "kode_tanpa_titik": "630803",
+    "nama": "SUNGAI PANDAN",
+    "nama_normal": "Sungai Pandan",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6308"
+  },
+  {
+    "id": "630810",
+    "kode": "63.08.10",
+    "kode_tanpa_titik": "630810",
+    "nama": "SUNGAI TABUKAN",
+    "nama_normal": "Sungai Tabukan",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6308"
+  }
+]

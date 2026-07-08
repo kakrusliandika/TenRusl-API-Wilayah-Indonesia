@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1209242002",
+    "kode": "12.09.24.2002",
+    "kode_tanpa_titik": "1209242002",
+    "nama": "SEI JAWI-JAWI",
+    "nama_normal": "Sei Jawi-jawi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209",
+    "kecamatan_id": "120924",
+    "pos_code": "21382"
+  },
+  {
+    "id": "1209242006",
+    "kode": "12.09.24.2006",
+    "kode_tanpa_titik": "1209242006",
+    "nama": "SEI KEPAYANG KIRI",
+    "nama_normal": "Sei Kepayang Kiri",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209",
+    "kecamatan_id": "120924",
+    "pos_code": "21382"
+  },
+  {
+    "id": "1209242005",
+    "kode": "12.09.24.2005",
+    "kode_tanpa_titik": "1209242005",
+    "nama": "SEI LENDIR",
+    "nama_normal": "Sei Lendir",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209",
+    "kecamatan_id": "120924",
+    "pos_code": "21382"
+  },
+  {
+    "id": "1209242001",
+    "kode": "12.09.24.2001",
+    "kode_tanpa_titik": "1209242001",
+    "nama": "SEI NANGKA",
+    "nama_normal": "Sei Nangka",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209",
+    "kecamatan_id": "120924",
+    "pos_code": "21382"
+  },
+  {
+    "id": "1209242003",
+    "kode": "12.09.24.2003",
+    "kode_tanpa_titik": "1209242003",
+    "nama": "SEI SERINDAN",
+    "nama_normal": "Sei Serindan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209",
+    "kecamatan_id": "120924",
+    "pos_code": "21382"
+  },
+  {
+    "id": "1209242004",
+    "kode": "12.09.24.2004",
+    "kode_tanpa_titik": "1209242004",
+    "nama": "SEI TUALANG PANDAU",
+    "nama_normal": "Sei Tualang Pandau",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209",
+    "kecamatan_id": "120924",
+    "pos_code": "21382"
+  }
+]

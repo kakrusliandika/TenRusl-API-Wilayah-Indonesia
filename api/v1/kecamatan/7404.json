@@ -1,0 +1,72 @@
+[
+  {
+    "id": "740422",
+    "kode": "74.04.22",
+    "kode_tanpa_titik": "740422",
+    "nama": "KAPONTORI",
+    "nama_normal": "Kapontori",
+    "level": "kecamatan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7404"
+  },
+  {
+    "id": "740423",
+    "kode": "74.04.23",
+    "kode_tanpa_titik": "740423",
+    "nama": "LASALIMU",
+    "nama_normal": "Lasalimu",
+    "level": "kecamatan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7404"
+  },
+  {
+    "id": "740424",
+    "kode": "74.04.24",
+    "kode_tanpa_titik": "740424",
+    "nama": "LASALIMU SELATAN",
+    "nama_normal": "Lasalimu Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7404"
+  },
+  {
+    "id": "740411",
+    "kode": "74.04.11",
+    "kode_tanpa_titik": "740411",
+    "nama": "PASARWAJO (PASAR WAJO)",
+    "nama_normal": "Pasarwajo (pasar Wajo)",
+    "level": "kecamatan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7404"
+  },
+  {
+    "id": "740427",
+    "kode": "74.04.27",
+    "kode_tanpa_titik": "740427",
+    "nama": "SIOTAPINA (SIONTAPIA / SIONTAPINA)",
+    "nama_normal": "Siotapina (siontapia / Siontapina)",
+    "level": "kecamatan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7404"
+  },
+  {
+    "id": "740429",
+    "kode": "74.04.29",
+    "kode_tanpa_titik": "740429",
+    "nama": "WABULA",
+    "nama_normal": "Wabula",
+    "level": "kecamatan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7404"
+  },
+  {
+    "id": "740428",
+    "kode": "74.04.28",
+    "kode_tanpa_titik": "740428",
+    "nama": "WOLOWA",
+    "nama_normal": "Wolowa",
+    "level": "kecamatan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7404"
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "9605142003",
+    "kode": "96.05.14.2003",
+    "kode_tanpa_titik": "9605142003",
+    "nama": "BONI",
+    "nama_normal": "Boni",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605",
+    "kecamatan_id": "960514",
+    "pos_code": "98467"
+  },
+  {
+    "id": "9605142002",
+    "kode": "96.05.14.2002",
+    "kode_tanpa_titik": "9605142002",
+    "nama": "MNIER",
+    "nama_normal": "Mnier",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605",
+    "kecamatan_id": "960514",
+    "pos_code": "98467"
+  },
+  {
+    "id": "9605142004",
+    "kode": "96.05.14.2004",
+    "kode_tanpa_titik": "9605142004",
+    "nama": "WARKORI",
+    "nama_normal": "Warkori",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605",
+    "kecamatan_id": "960514",
+    "pos_code": "98467"
+  },
+  {
+    "id": "9605142001",
+    "kode": "96.05.14.2001",
+    "kode_tanpa_titik": "9605142001",
+    "nama": "WARMANAI",
+    "nama_normal": "Warmanai",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605",
+    "kecamatan_id": "960514",
+    "pos_code": "98467"
+  }
+]

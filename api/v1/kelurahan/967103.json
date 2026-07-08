@@ -1,0 +1,54 @@
+[
+  {
+    "id": "9671031005",
+    "kode": "96.71.03.1005",
+    "kode_tanpa_titik": "9671031005",
+    "nama": "KLAWASI",
+    "nama_normal": "Klawasi",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9671",
+    "kecamatan_id": "967103",
+    "pos_code": "98412"
+  },
+  {
+    "id": "9671031007",
+    "kode": "96.71.03.1007",
+    "kode_tanpa_titik": "9671031007",
+    "nama": "PAL PUTIH",
+    "nama_normal": "Pal Putih",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9671",
+    "kecamatan_id": "967103",
+    "pos_code": "98412"
+  },
+  {
+    "id": "9671031006",
+    "kode": "96.71.03.1006",
+    "kode_tanpa_titik": "9671031006",
+    "nama": "PUNCAK CENDRAWASIH",
+    "nama_normal": "Puncak Cendrawasih",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9671",
+    "kecamatan_id": "967103",
+    "pos_code": "98412"
+  },
+  {
+    "id": "9671031002",
+    "kode": "96.71.03.1002",
+    "kode_tanpa_titik": "9671031002",
+    "nama": "RUFEI",
+    "nama_normal": "Rufei",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9671",
+    "kecamatan_id": "967103",
+    "pos_code": "98412"
+  }
+]

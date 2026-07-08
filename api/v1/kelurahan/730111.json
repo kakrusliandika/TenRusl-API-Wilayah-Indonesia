@@ -1,0 +1,93 @@
+[
+  {
+    "id": "7301112003",
+    "kode": "73.01.11.2003",
+    "kode_tanpa_titik": "7301112003",
+    "nama": "BALANG BUTUNG",
+    "nama_normal": "Balang Butung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7301",
+    "kecamatan_id": "730111",
+    "pos_code": "92854"
+  },
+  {
+    "id": "7301112005",
+    "kode": "73.01.11.2005",
+    "kode_tanpa_titik": "7301112005",
+    "nama": "BONTOLEMPANGAN",
+    "nama_normal": "Bontolempangan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7301",
+    "kecamatan_id": "730111",
+    "pos_code": "92851"
+  },
+  {
+    "id": "7301112001",
+    "kode": "73.01.11.2001",
+    "kode_tanpa_titik": "7301112001",
+    "nama": "BUKI",
+    "nama_normal": "Buki",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7301",
+    "kecamatan_id": "730111",
+    "pos_code": "92854"
+  },
+  {
+    "id": "7301112007",
+    "kode": "73.01.11.2007",
+    "kode_tanpa_titik": "7301112007",
+    "nama": "BUKI TIMUR",
+    "nama_normal": "Buki Timur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7301",
+    "kecamatan_id": "730111",
+    "pos_code": "92854"
+  },
+  {
+    "id": "7301112004",
+    "kode": "73.01.11.2004",
+    "kode_tanpa_titik": "7301112004",
+    "nama": "KOHALA",
+    "nama_normal": "Kohala",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7301",
+    "kecamatan_id": "730111",
+    "pos_code": "92851"
+  },
+  {
+    "id": "7301112002",
+    "kode": "73.01.11.2002",
+    "kode_tanpa_titik": "7301112002",
+    "nama": "LALANG BATA",
+    "nama_normal": "Lalang Bata",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7301",
+    "kecamatan_id": "730111",
+    "pos_code": "92854"
+  },
+  {
+    "id": "7301112006",
+    "kode": "73.01.11.2006",
+    "kode_tanpa_titik": "7301112006",
+    "nama": "MEKAR INDAH",
+    "nama_normal": "Mekar Indah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7301",
+    "kecamatan_id": "730111",
+    "pos_code": "92854"
+  }
+]

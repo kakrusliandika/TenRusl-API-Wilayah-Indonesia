@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1209282005",
+    "kode": "12.09.28.2005",
+    "kode_tanpa_titik": "1209282005",
+    "nama": "BANGUN SARI",
+    "nama_normal": "Bangun Sari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209",
+    "kecamatan_id": "120928",
+    "pos_code": "21267"
+  },
+  {
+    "id": "1209282004",
+    "kode": "12.09.28.2004",
+    "kode_tanpa_titik": "1209282004",
+    "nama": "LUBUK PALAS",
+    "nama_normal": "Lubuk Palas",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209",
+    "kecamatan_id": "120928",
+    "pos_code": "21267"
+  },
+  {
+    "id": "1209282001",
+    "kode": "12.09.28.2001",
+    "kode_tanpa_titik": "1209282001",
+    "nama": "SILO BARU",
+    "nama_normal": "Silo Baru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209",
+    "kecamatan_id": "120928",
+    "pos_code": "21267"
+  },
+  {
+    "id": "1209282003",
+    "kode": "12.09.28.2003",
+    "kode_tanpa_titik": "1209282003",
+    "nama": "SILO BONTO",
+    "nama_normal": "Silo Bonto",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209",
+    "kecamatan_id": "120928",
+    "pos_code": "21267"
+  },
+  {
+    "id": "1209282002",
+    "kode": "12.09.28.2002",
+    "kode_tanpa_titik": "1209282002",
+    "nama": "SILO LAMA",
+    "nama_normal": "Silo Lama",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209",
+    "kecamatan_id": "120928",
+    "pos_code": "21267"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1871151003",
+    "kode": "18.71.15.1003",
+    "kode_tanpa_titik": "1871151003",
+    "nama": "GUNUNGSULAH (GUNUNG SULAH)",
+    "nama_normal": "Gunungsulah (gunung Sulah)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187115",
+    "pos_code": "35136"
+  },
+  {
+    "id": "1871151004",
+    "kode": "18.71.15.1004",
+    "kode_tanpa_titik": "1871151004",
+    "nama": "JAGABAYA I (JAGA BAYA I)",
+    "nama_normal": "Jagabaya I (jaga Baya I)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187115",
+    "pos_code": "35123"
+  },
+  {
+    "id": "1871151005",
+    "kode": "18.71.15.1005",
+    "kode_tanpa_titik": "1871151005",
+    "nama": "JAGABAYA II",
+    "nama_normal": "Jagabaya Ii",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187115",
+    "pos_code": "35132"
+  },
+  {
+    "id": "1871151006",
+    "kode": "18.71.15.1006",
+    "kode_tanpa_titik": "1871151006",
+    "nama": "JAGABAYA III",
+    "nama_normal": "Jagabaya Iii",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187115",
+    "pos_code": "35132"
+  },
+  {
+    "id": "1871151001",
+    "kode": "18.71.15.1001",
+    "kode_tanpa_titik": "1871151001",
+    "nama": "PERUMNAS WAY HALIM",
+    "nama_normal": "Perumnas Way Halim",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187115",
+    "pos_code": "35141"
+  },
+  {
+    "id": "1871151002",
+    "kode": "18.71.15.1002",
+    "kode_tanpa_titik": "1871151002",
+    "nama": "WAY HALIM PERMAI",
+    "nama_normal": "Way Halim Permai",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187115",
+    "pos_code": "35135"
+  }
+]

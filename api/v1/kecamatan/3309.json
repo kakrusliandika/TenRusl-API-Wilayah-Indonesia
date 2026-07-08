@@ -1,0 +1,222 @@
+[
+  {
+    "id": "330902",
+    "kode": "33.09.02",
+    "kode_tanpa_titik": "330902",
+    "nama": "AMPEL",
+    "nama_normal": "Ampel",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3309"
+  },
+  {
+    "id": "330916",
+    "kode": "33.09.16",
+    "kode_tanpa_titik": "330916",
+    "nama": "ANDONG",
+    "nama_normal": "Andong",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3309"
+  },
+  {
+    "id": "330905",
+    "kode": "33.09.05",
+    "kode_tanpa_titik": "330905",
+    "nama": "BOYOLALI",
+    "nama_normal": "Boyolali",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3309"
+  },
+  {
+    "id": "330909",
+    "kode": "33.09.09",
+    "kode_tanpa_titik": "330909",
+    "nama": "BANYUDONO",
+    "nama_normal": "Banyudono",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3309"
+  },
+  {
+    "id": "330903",
+    "kode": "33.09.03",
+    "kode_tanpa_titik": "330903",
+    "nama": "CEPOGO",
+    "nama_normal": "Cepogo",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3309"
+  },
+  {
+    "id": "330920",
+    "kode": "33.09.20",
+    "kode_tanpa_titik": "330920",
+    "nama": "GLADAGSARI",
+    "nama_normal": "Gladagsari",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3309"
+  },
+  {
+    "id": "330919",
+    "kode": "33.09.19",
+    "kode_tanpa_titik": "330919",
+    "nama": "JUWANGI",
+    "nama_normal": "Juwangi",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3309"
+  },
+  {
+    "id": "330917",
+    "kode": "33.09.17",
+    "kode_tanpa_titik": "330917",
+    "nama": "KEMUSU",
+    "nama_normal": "Kemusu",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3309"
+  },
+  {
+    "id": "330914",
+    "kode": "33.09.14",
+    "kode_tanpa_titik": "330914",
+    "nama": "KARANGGEDE",
+    "nama_normal": "Karanggede",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3309"
+  },
+  {
+    "id": "330915",
+    "kode": "33.09.15",
+    "kode_tanpa_titik": "330915",
+    "nama": "KLEGO",
+    "nama_normal": "Klego",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3309"
+  },
+  {
+    "id": "330906",
+    "kode": "33.09.06",
+    "kode_tanpa_titik": "330906",
+    "nama": "MOJOSONGO",
+    "nama_normal": "Mojosongo",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3309"
+  },
+  {
+    "id": "330912",
+    "kode": "33.09.12",
+    "kode_tanpa_titik": "330912",
+    "nama": "NOGOSARI",
+    "nama_normal": "Nogosari",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3309"
+  },
+  {
+    "id": "330911",
+    "kode": "33.09.11",
+    "kode_tanpa_titik": "330911",
+    "nama": "NGEMPLAK",
+    "nama_normal": "Ngemplak",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3309"
+  },
+  {
+    "id": "330904",
+    "kode": "33.09.04",
+    "kode_tanpa_titik": "330904",
+    "nama": "MUSUK",
+    "nama_normal": "Musuk",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3309"
+  },
+  {
+    "id": "330908",
+    "kode": "33.09.08",
+    "kode_tanpa_titik": "330908",
+    "nama": "SAWIT",
+    "nama_normal": "Sawit",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3309"
+  },
+  {
+    "id": "330910",
+    "kode": "33.09.10",
+    "kode_tanpa_titik": "330910",
+    "nama": "SAMBI",
+    "nama_normal": "Sambi",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3309"
+  },
+  {
+    "id": "330913",
+    "kode": "33.09.13",
+    "kode_tanpa_titik": "330913",
+    "nama": "SIMO",
+    "nama_normal": "Simo",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3309"
+  },
+  {
+    "id": "330901",
+    "kode": "33.09.01",
+    "kode_tanpa_titik": "330901",
+    "nama": "SELO",
+    "nama_normal": "Selo",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3309"
+  },
+  {
+    "id": "330921",
+    "kode": "33.09.21",
+    "kode_tanpa_titik": "330921",
+    "nama": "TAMANSARI",
+    "nama_normal": "Tamansari",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3309"
+  },
+  {
+    "id": "330922",
+    "kode": "33.09.22",
+    "kode_tanpa_titik": "330922",
+    "nama": "WONOSAMODRO",
+    "nama_normal": "Wonosamodro",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3309"
+  },
+  {
+    "id": "330918",
+    "kode": "33.09.18",
+    "kode_tanpa_titik": "330918",
+    "nama": "WONOSEGORO",
+    "nama_normal": "Wonosegoro",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3309"
+  },
+  {
+    "id": "330907",
+    "kode": "33.09.07",
+    "kode_tanpa_titik": "330907",
+    "nama": "TERAS",
+    "nama_normal": "Teras",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3309"
+  }
+]

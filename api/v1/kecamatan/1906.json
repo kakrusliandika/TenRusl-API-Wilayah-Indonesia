@@ -1,0 +1,72 @@
+[
+  {
+    "id": "190603",
+    "kode": "19.06.03",
+    "kode_tanpa_titik": "190603",
+    "nama": "DENDANG",
+    "nama_normal": "Dendang",
+    "level": "kecamatan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1906"
+  },
+  {
+    "id": "190605",
+    "kode": "19.06.05",
+    "kode_tanpa_titik": "190605",
+    "nama": "DAMAR",
+    "nama_normal": "Damar",
+    "level": "kecamatan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1906"
+  },
+  {
+    "id": "190604",
+    "kode": "19.06.04",
+    "kode_tanpa_titik": "190604",
+    "nama": "KELAPA KAMPIT",
+    "nama_normal": "Kelapa Kampit",
+    "level": "kecamatan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1906"
+  },
+  {
+    "id": "190602",
+    "kode": "19.06.02",
+    "kode_tanpa_titik": "190602",
+    "nama": "GANTUNG",
+    "nama_normal": "Gantung",
+    "level": "kecamatan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1906"
+  },
+  {
+    "id": "190601",
+    "kode": "19.06.01",
+    "kode_tanpa_titik": "190601",
+    "nama": "MANGGAR",
+    "nama_normal": "Manggar",
+    "level": "kecamatan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1906"
+  },
+  {
+    "id": "190607",
+    "kode": "19.06.07",
+    "kode_tanpa_titik": "190607",
+    "nama": "SIMPANG PESAK",
+    "nama_normal": "Simpang Pesak",
+    "level": "kecamatan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1906"
+  },
+  {
+    "id": "190606",
+    "kode": "19.06.06",
+    "kode_tanpa_titik": "190606",
+    "nama": "SIMPANG RENGGIANG",
+    "nama_normal": "Simpang Renggiang",
+    "level": "kecamatan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1906"
+  }
+]

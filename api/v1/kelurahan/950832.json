@@ -1,0 +1,54 @@
+[
+  {
+    "id": "9508322003",
+    "kode": "95.08.32.2003",
+    "kode_tanpa_titik": "9508322003",
+    "nama": "BENGGEM",
+    "nama_normal": "Benggem",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9508",
+    "kecamatan_id": "950832",
+    "pos_code": "99927"
+  },
+  {
+    "id": "9508322001",
+    "kode": "95.08.32.2001",
+    "kode_tanpa_titik": "9508322001",
+    "nama": "MANDALA",
+    "nama_normal": "Mandala",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9508",
+    "kecamatan_id": "950832",
+    "pos_code": "99927"
+  },
+  {
+    "id": "9508322004",
+    "kode": "95.08.32.2004",
+    "kode_tanpa_titik": "9508322004",
+    "nama": "PASIR PUTIH",
+    "nama_normal": "Pasir Putih",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9508",
+    "kecamatan_id": "950832",
+    "pos_code": "99927"
+  },
+  {
+    "id": "9508322002",
+    "kode": "95.08.32.2002",
+    "kode_tanpa_titik": "9508322002",
+    "nama": "TRIM",
+    "nama_normal": "Trim",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9508",
+    "kecamatan_id": "950832",
+    "pos_code": "99927"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3373011001",
+    "kode": "33.73.01.1001",
+    "kode_tanpa_titik": "3373011001",
+    "nama": "BLOTONGAN",
+    "nama_normal": "Blotongan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3373",
+    "kecamatan_id": "337301",
+    "pos_code": "50715"
+  },
+  {
+    "id": "3373011004",
+    "kode": "33.73.01.1004",
+    "kode_tanpa_titik": "3373011004",
+    "nama": "BUGEL",
+    "nama_normal": "Bugel",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3373",
+    "kecamatan_id": "337301",
+    "pos_code": "50713"
+  },
+  {
+    "id": "3373011005",
+    "kode": "33.73.01.1005",
+    "kode_tanpa_titik": "3373011005",
+    "nama": "KAUMAN KIDUL",
+    "nama_normal": "Kauman Kidul",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3373",
+    "kecamatan_id": "337301",
+    "pos_code": "50712"
+  },
+  {
+    "id": "3373011006",
+    "kode": "33.73.01.1006",
+    "kode_tanpa_titik": "3373011006",
+    "nama": "PULUTAN",
+    "nama_normal": "Pulutan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3373",
+    "kecamatan_id": "337301",
+    "pos_code": "50716"
+  },
+  {
+    "id": "3373011003",
+    "kode": "33.73.01.1003",
+    "kode_tanpa_titik": "3373011003",
+    "nama": "SALATIGA",
+    "nama_normal": "Salatiga",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3373",
+    "kecamatan_id": "337301",
+    "pos_code": "50711"
+  },
+  {
+    "id": "3373011002",
+    "kode": "33.73.01.1002",
+    "kode_tanpa_titik": "3373011002",
+    "nama": "SIDOREJO LOR",
+    "nama_normal": "Sidorejo Lor",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3373",
+    "kecamatan_id": "337301",
+    "pos_code": "50714"
+  }
+]

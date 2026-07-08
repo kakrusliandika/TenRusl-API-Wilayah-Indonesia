@@ -1,0 +1,80 @@
+[
+  {
+    "id": "9601552003",
+    "kode": "96.01.55.2003",
+    "kode_tanpa_titik": "9601552003",
+    "nama": "KLADUK",
+    "nama_normal": "Kladuk",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960155",
+    "pos_code": "98454"
+  },
+  {
+    "id": "9601552005",
+    "kode": "96.01.55.2005",
+    "kode_tanpa_titik": "9601552005",
+    "nama": "KLAKAK",
+    "nama_normal": "Klakak",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960155",
+    "pos_code": "98454"
+  },
+  {
+    "id": "9601552006",
+    "kode": "96.01.55.2006",
+    "kode_tanpa_titik": "9601552006",
+    "nama": "KLALWOK",
+    "nama_normal": "Klalwok",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960155",
+    "pos_code": "98454"
+  },
+  {
+    "id": "9601552002",
+    "kode": "96.01.55.2002",
+    "kode_tanpa_titik": "9601552002",
+    "nama": "KLAWANA",
+    "nama_normal": "Klawana",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960155",
+    "pos_code": "98454"
+  },
+  {
+    "id": "9601552004",
+    "kode": "96.01.55.2004",
+    "kode_tanpa_titik": "9601552004",
+    "nama": "KLAWON",
+    "nama_normal": "Klawon",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960155",
+    "pos_code": "98454"
+  },
+  {
+    "id": "9601552001",
+    "kode": "96.01.55.2001",
+    "kode_tanpa_titik": "9601552001",
+    "nama": "SAILALA",
+    "nama_normal": "Sailala",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960155",
+    "pos_code": "98454"
+  }
+]

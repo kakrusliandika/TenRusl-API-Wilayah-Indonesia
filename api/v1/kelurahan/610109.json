@@ -1,0 +1,67 @@
+[
+  {
+    "id": "6101092001",
+    "kode": "61.01.09.2001",
+    "kode_tanpa_titik": "6101092001",
+    "nama": "KALIAU' (KALIAU)",
+    "nama_normal": "Kaliau' (kaliau)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6101",
+    "kecamatan_id": "610109",
+    "pos_code": "79467"
+  },
+  {
+    "id": "6101092003",
+    "kode": "61.01.09.2003",
+    "kode_tanpa_titik": "6101092003",
+    "nama": "SANTABAN",
+    "nama_normal": "Santaban",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6101",
+    "kecamatan_id": "610109",
+    "pos_code": "79467"
+  },
+  {
+    "id": "6101092002",
+    "kode": "61.01.09.2002",
+    "kode_tanpa_titik": "6101092002",
+    "nama": "SEBUNGA",
+    "nama_normal": "Sebunga",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6101",
+    "kecamatan_id": "610109",
+    "pos_code": "79467"
+  },
+  {
+    "id": "6101092004",
+    "kode": "61.01.09.2004",
+    "kode_tanpa_titik": "6101092004",
+    "nama": "SENATAB (SANATAB)",
+    "nama_normal": "Senatab (sanatab)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6101",
+    "kecamatan_id": "610109",
+    "pos_code": "79467"
+  },
+  {
+    "id": "6101092005",
+    "kode": "61.01.09.2005",
+    "kode_tanpa_titik": "6101092005",
+    "nama": "SUNGAI BENING",
+    "nama_normal": "Sungai Bening",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6101",
+    "kecamatan_id": "610109",
+    "pos_code": "79467"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1302062002",
+    "kode": "13.02.06.2002",
+    "kode_tanpa_titik": "1302062002",
+    "nama": "BATU BAJANJANG",
+    "nama_normal": "Batu Bajanjang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1302",
+    "kecamatan_id": "130206",
+    "pos_code": "27384"
+  },
+  {
+    "id": "1302062001",
+    "kode": "13.02.06.2001",
+    "kode_tanpa_titik": "1302062001",
+    "nama": "BATU BANYAK",
+    "nama_normal": "Batu Banyak",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1302",
+    "kecamatan_id": "130206",
+    "pos_code": "27384"
+  },
+  {
+    "id": "1302062005",
+    "kode": "13.02.06.2005",
+    "kode_tanpa_titik": "1302062005",
+    "nama": "KOTO GADANG KOTO ANAU (KOTO ANAU)",
+    "nama_normal": "Koto Gadang Koto Anau (koto Anau)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1302",
+    "kecamatan_id": "130206",
+    "pos_code": "27384"
+  },
+  {
+    "id": "1302062003",
+    "kode": "13.02.06.2003",
+    "kode_tanpa_titik": "1302062003",
+    "nama": "KOTO LAWEH",
+    "nama_normal": "Koto Laweh",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1302",
+    "kecamatan_id": "130206",
+    "pos_code": "27384"
+  },
+  {
+    "id": "1302062004",
+    "kode": "13.02.06.2004",
+    "kode_tanpa_titik": "1302062004",
+    "nama": "LIMAU LUNGGO",
+    "nama_normal": "Limau Lunggo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1302",
+    "kecamatan_id": "130206",
+    "pos_code": "27384"
+  },
+  {
+    "id": "1302062006",
+    "kode": "13.02.06.2006",
+    "kode_tanpa_titik": "1302062006",
+    "nama": "SELAYO TANANG B. SILEH (SALAYO)",
+    "nama_normal": "Selayo Tanang B. Sileh (salayo)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1302",
+    "kecamatan_id": "130206",
+    "pos_code": "27384"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3202042001",
+    "kode": "32.02.04.2001",
+    "kode_tanpa_titik": "3202042001",
+    "nama": "BANTARGADUNG",
+    "nama_normal": "Bantargadung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3202",
+    "kecamatan_id": "320204",
+    "pos_code": "43363"
+  },
+  {
+    "id": "3202042005",
+    "kode": "32.02.04.2005",
+    "kode_tanpa_titik": "3202042005",
+    "nama": "BANTARGEBANG",
+    "nama_normal": "Bantargebang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3202",
+    "kecamatan_id": "320204",
+    "pos_code": "43363"
+  },
+  {
+    "id": "3202042003",
+    "kode": "32.02.04.2003",
+    "kode_tanpa_titik": "3202042003",
+    "nama": "BOJONGGALING",
+    "nama_normal": "Bojonggaling",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3202",
+    "kecamatan_id": "320204",
+    "pos_code": "43363"
+  },
+  {
+    "id": "3202042007",
+    "kode": "32.02.04.2007",
+    "kode_tanpa_titik": "3202042007",
+    "nama": "BOYONG SARI",
+    "nama_normal": "Boyong Sari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3202",
+    "kecamatan_id": "320204",
+    "pos_code": "43363"
+  },
+  {
+    "id": "3202042006",
+    "kode": "32.02.04.2006",
+    "kode_tanpa_titik": "3202042006",
+    "nama": "BUANAJAYA",
+    "nama_normal": "Buanajaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3202",
+    "kecamatan_id": "320204",
+    "pos_code": "43363"
+  },
+  {
+    "id": "3202042004",
+    "kode": "32.02.04.2004",
+    "kode_tanpa_titik": "3202042004",
+    "nama": "LIMUSNUNGGAL",
+    "nama_normal": "Limusnunggal",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3202",
+    "kecamatan_id": "320204",
+    "pos_code": "43363"
+  },
+  {
+    "id": "3202042002",
+    "kode": "32.02.04.2002",
+    "kode_tanpa_titik": "3202042002",
+    "nama": "MANGUNJAYA",
+    "nama_normal": "Mangunjaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3202",
+    "kecamatan_id": "320204",
+    "pos_code": "43363"
+  }
+]

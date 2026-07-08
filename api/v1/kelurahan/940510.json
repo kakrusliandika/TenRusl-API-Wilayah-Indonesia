@@ -1,0 +1,80 @@
+[
+  {
+    "id": "9405102001",
+    "kode": "94.05.10.2001",
+    "kode_tanpa_titik": "9405102001",
+    "nama": "BABE",
+    "nama_normal": "Babe",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940510",
+    "pos_code": "98952"
+  },
+  {
+    "id": "9405102002",
+    "kode": "94.05.10.2002",
+    "kode_tanpa_titik": "9405102002",
+    "nama": "JAMBUL",
+    "nama_normal": "Jambul",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940510",
+    "pos_code": "98952"
+  },
+  {
+    "id": "9405102006",
+    "kode": "94.05.10.2006",
+    "kode_tanpa_titik": "9405102006",
+    "nama": "JENGGEREN",
+    "nama_normal": "Jenggeren",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940510",
+    "pos_code": "98952"
+  },
+  {
+    "id": "9405102005",
+    "kode": "94.05.10.2005",
+    "kode_tanpa_titik": "9405102005",
+    "nama": "KELMABET",
+    "nama_normal": "Kelmabet",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940510",
+    "pos_code": "98952"
+  },
+  {
+    "id": "9405102004",
+    "kode": "94.05.10.2004",
+    "kode_tanpa_titik": "9405102004",
+    "nama": "MUGULIP",
+    "nama_normal": "Mugulip",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940510",
+    "pos_code": "98952"
+  },
+  {
+    "id": "9405102003",
+    "kode": "94.05.10.2003",
+    "kode_tanpa_titik": "9405102003",
+    "nama": "NUNGAI",
+    "nama_normal": "Nungai",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940510",
+    "pos_code": "98952"
+  }
+]

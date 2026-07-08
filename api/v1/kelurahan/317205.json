@@ -1,0 +1,41 @@
+[
+  {
+    "id": "3172051003",
+    "kode": "31.72.05.1003",
+    "kode_tanpa_titik": "3172051003",
+    "nama": "ANCOL",
+    "nama_normal": "Ancol",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3172",
+    "kecamatan_id": "317205",
+    "pos_code": "14430"
+  },
+  {
+    "id": "3172051002",
+    "kode": "31.72.05.1002",
+    "kode_tanpa_titik": "3172051002",
+    "nama": "PADEMANGAN BARAT",
+    "nama_normal": "Pademangan Barat",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3172",
+    "kecamatan_id": "317205",
+    "pos_code": "14420"
+  },
+  {
+    "id": "3172051001",
+    "kode": "31.72.05.1001",
+    "kode_tanpa_titik": "3172051001",
+    "nama": "PADEMANGAN TIMUR",
+    "nama_normal": "Pademangan Timur",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3172",
+    "kecamatan_id": "317205",
+    "pos_code": "14410"
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "1215062003",
+    "kode": "12.15.06.2003",
+    "kode_tanpa_titik": "1215062003",
+    "nama": "LAE MBENTAR",
+    "nama_normal": "Lae Mbentar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1215",
+    "kecamatan_id": "121506",
+    "pos_code": "22270"
+  },
+  {
+    "id": "1215062002",
+    "kode": "12.15.06.2002",
+    "kode_tanpa_titik": "1215062002",
+    "nama": "NAPATALUN PERLAMBUKEN",
+    "nama_normal": "Napatalun Perlambuken",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1215",
+    "kecamatan_id": "121506",
+    "pos_code": "22270"
+  },
+  {
+    "id": "1215062004",
+    "kode": "12.15.06.2004",
+    "kode_tanpa_titik": "1215062004",
+    "nama": "PAGINDAR",
+    "nama_normal": "Pagindar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1215",
+    "kecamatan_id": "121506",
+    "pos_code": "22270"
+  },
+  {
+    "id": "1215062001",
+    "kode": "12.15.06.2001",
+    "kode_tanpa_titik": "1215062001",
+    "nama": "SIBAGINDAR",
+    "nama_normal": "Sibagindar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1215",
+    "kecamatan_id": "121506",
+    "pos_code": "22270"
+  }
+]

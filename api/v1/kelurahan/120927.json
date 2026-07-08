@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1209272005",
+    "kode": "12.09.27.2005",
+    "kode_tanpa_titik": "1209272005",
+    "nama": "BANGUN SARI",
+    "nama_normal": "Bangun Sari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209",
+    "kecamatan_id": "120927",
+    "pos_code": "21260"
+  },
+  {
+    "id": "1209272003",
+    "kode": "12.09.27.2003",
+    "kode_tanpa_titik": "1209272003",
+    "nama": "SEI SILAU BARAT",
+    "nama_normal": "Sei Silau Barat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209",
+    "kecamatan_id": "120927",
+    "pos_code": "21260"
+  },
+  {
+    "id": "1209272002",
+    "kode": "12.09.27.2002",
+    "kode_tanpa_titik": "1209272002",
+    "nama": "SEI SILAU TUA",
+    "nama_normal": "Sei Silau Tua",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209",
+    "kecamatan_id": "120927",
+    "pos_code": "21260"
+  },
+  {
+    "id": "1209272004",
+    "kode": "12.09.27.2004",
+    "kode_tanpa_titik": "1209272004",
+    "nama": "SILAU MARAJA",
+    "nama_normal": "Silau Maraja",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209",
+    "kecamatan_id": "120927",
+    "pos_code": "21260"
+  },
+  {
+    "id": "1209272001",
+    "kode": "12.09.27.2001",
+    "kode_tanpa_titik": "1209272001",
+    "nama": "URUNG PANE",
+    "nama_normal": "Urung Pane",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209",
+    "kecamatan_id": "120927",
+    "pos_code": "21260"
+  }
+]

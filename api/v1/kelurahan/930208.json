@@ -1,0 +1,67 @@
+[
+  {
+    "id": "9302082004",
+    "kode": "93.02.08.2004",
+    "kode_tanpa_titik": "9302082004",
+    "nama": "AUTRIOP",
+    "nama_normal": "Autriop",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9302",
+    "kecamatan_id": "930208",
+    "pos_code": "99661"
+  },
+  {
+    "id": "9302082001",
+    "kode": "93.02.08.2001",
+    "kode_tanpa_titik": "9302082001",
+    "nama": "LANGGOAN",
+    "nama_normal": "Langgoan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9302",
+    "kecamatan_id": "930208",
+    "pos_code": "99661"
+  },
+  {
+    "id": "9302082005",
+    "kode": "93.02.08.2005",
+    "kode_tanpa_titik": "9302082005",
+    "nama": "OGENATAN (OGENETAN / OGENATHAN)",
+    "nama_normal": "Ogenatan (ogenetan / Ogenathan)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9302",
+    "kecamatan_id": "930208",
+    "pos_code": "99661"
+  },
+  {
+    "id": "9302082002",
+    "kode": "93.02.08.2002",
+    "kode_tanpa_titik": "9302082002",
+    "nama": "TETOP",
+    "nama_normal": "Tetop",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9302",
+    "kecamatan_id": "930208",
+    "pos_code": "99661"
+  },
+  {
+    "id": "9302082003",
+    "kode": "93.02.08.2003",
+    "kode_tanpa_titik": "9302082003",
+    "nama": "WARIKTOP (WARIKTOOP)",
+    "nama_normal": "Wariktop (wariktoop)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9302",
+    "kecamatan_id": "930208",
+    "pos_code": "99661"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1212222004",
+    "kode": "12.12.22.2004",
+    "kode_tanpa_titik": "1212222004",
+    "nama": "GUKGUK/GURGUR AEK RAJA",
+    "nama_normal": "Gukguk/gurgur Aek Raja",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1212",
+    "kecamatan_id": "121222",
+    "pos_code": "22312"
+  },
+  {
+    "id": "1212222001",
+    "kode": "12.12.22.2001",
+    "kode_tanpa_titik": "1212222001",
+    "nama": "LINTONG NIHUTA",
+    "nama_normal": "Lintong Nihuta",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1212",
+    "kecamatan_id": "121222",
+    "pos_code": "22312"
+  },
+  {
+    "id": "1212222003",
+    "kode": "12.12.22.2003",
+    "kode_tanpa_titik": "1212222003",
+    "nama": "MEAT",
+    "nama_normal": "Meat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1212",
+    "kecamatan_id": "121222",
+    "pos_code": "22312"
+  },
+  {
+    "id": "1212222005",
+    "kode": "12.12.22.2005",
+    "kode_tanpa_titik": "1212222005",
+    "nama": "TANGGA BATU BARAT",
+    "nama_normal": "Tangga Batu Barat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1212",
+    "kecamatan_id": "121222",
+    "pos_code": "22312"
+  },
+  {
+    "id": "1212222006",
+    "kode": "12.12.22.2006",
+    "kode_tanpa_titik": "1212222006",
+    "nama": "TANGGA BATU TIMUR",
+    "nama_normal": "Tangga Batu Timur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1212",
+    "kecamatan_id": "121222",
+    "pos_code": "22312"
+  },
+  {
+    "id": "1212222002",
+    "kode": "12.12.22.2002",
+    "kode_tanpa_titik": "1212222002",
+    "nama": "TARABUNGA (TARA BUNGA)",
+    "nama_normal": "Tarabunga (tara Bunga)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1212",
+    "kecamatan_id": "121222",
+    "pos_code": "22312"
+  }
+]

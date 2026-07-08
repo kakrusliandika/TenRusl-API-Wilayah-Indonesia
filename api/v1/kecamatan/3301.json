@@ -1,0 +1,242 @@
+[
+  {
+    "id": "330120",
+    "kode": "33.01.20",
+    "kode_tanpa_titik": "330120",
+    "nama": "BANTARSARI",
+    "nama_normal": "Bantarsari",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3301"
+  },
+  {
+    "id": "330104",
+    "kode": "33.01.04",
+    "kode_tanpa_titik": "330104",
+    "nama": "BINANGUN",
+    "nama_normal": "Binangun",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3301"
+  },
+  {
+    "id": "330116",
+    "kode": "33.01.16",
+    "kode_tanpa_titik": "330116",
+    "nama": "DAYEUHLUHUR",
+    "nama_normal": "Dayeuhluhur",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3301"
+  },
+  {
+    "id": "330118",
+    "kode": "33.01.18",
+    "kode_tanpa_titik": "330118",
+    "nama": "CIPARI",
+    "nama_normal": "Cipari",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3301"
+  },
+  {
+    "id": "330121",
+    "kode": "33.01.21",
+    "kode_tanpa_titik": "330121",
+    "nama": "CILACAP SELATAN",
+    "nama_normal": "Cilacap Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3301"
+  },
+  {
+    "id": "330122",
+    "kode": "33.01.22",
+    "kode_tanpa_titik": "330122",
+    "nama": "CILACAP TENGAH",
+    "nama_normal": "Cilacap Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3301"
+  },
+  {
+    "id": "330123",
+    "kode": "33.01.23",
+    "kode_tanpa_titik": "330123",
+    "nama": "CILACAP UTARA",
+    "nama_normal": "Cilacap Utara",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3301"
+  },
+  {
+    "id": "330113",
+    "kode": "33.01.13",
+    "kode_tanpa_titik": "330113",
+    "nama": "CIMANGGU",
+    "nama_normal": "Cimanggu",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3301"
+  },
+  {
+    "id": "330108",
+    "kode": "33.01.08",
+    "kode_tanpa_titik": "330108",
+    "nama": "JERUKLEGI",
+    "nama_normal": "Jeruklegi",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3301"
+  },
+  {
+    "id": "330101",
+    "kode": "33.01.01",
+    "kode_tanpa_titik": "330101",
+    "nama": "KEDUNGREJA",
+    "nama_normal": "Kedungreja",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3301"
+  },
+  {
+    "id": "330110",
+    "kode": "33.01.10",
+    "kode_tanpa_titik": "330110",
+    "nama": "GANDRUNGMANGU",
+    "nama_normal": "Gandrungmangu",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3301"
+  },
+  {
+    "id": "330112",
+    "kode": "33.01.12",
+    "kode_tanpa_titik": "330112",
+    "nama": "KARANGPUCUNG",
+    "nama_normal": "Karangpucung",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3301"
+  },
+  {
+    "id": "330124",
+    "kode": "33.01.24",
+    "kode_tanpa_titik": "330124",
+    "nama": "KAMPUNG LAUT",
+    "nama_normal": "Kampung Laut",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3301"
+  },
+  {
+    "id": "330102",
+    "kode": "33.01.02",
+    "kode_tanpa_titik": "330102",
+    "nama": "KESUGIHAN",
+    "nama_normal": "Kesugihan",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3301"
+  },
+  {
+    "id": "330103",
+    "kode": "33.01.03",
+    "kode_tanpa_titik": "330103",
+    "nama": "ADIPALA",
+    "nama_normal": "Adipala",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3301"
+  },
+  {
+    "id": "330106",
+    "kode": "33.01.06",
+    "kode_tanpa_titik": "330106",
+    "nama": "KROYA",
+    "nama_normal": "Kroya",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3301"
+  },
+  {
+    "id": "330109",
+    "kode": "33.01.09",
+    "kode_tanpa_titik": "330109",
+    "nama": "KAWUNGANTEN",
+    "nama_normal": "Kawunganten",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3301"
+  },
+  {
+    "id": "330107",
+    "kode": "33.01.07",
+    "kode_tanpa_titik": "330107",
+    "nama": "MAOS",
+    "nama_normal": "Maos",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3301"
+  },
+  {
+    "id": "330114",
+    "kode": "33.01.14",
+    "kode_tanpa_titik": "330114",
+    "nama": "MAJENANG",
+    "nama_normal": "Majenang",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3301"
+  },
+  {
+    "id": "330119",
+    "kode": "33.01.19",
+    "kode_tanpa_titik": "330119",
+    "nama": "PATIMUAN",
+    "nama_normal": "Patimuan",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3301"
+  },
+  {
+    "id": "330105",
+    "kode": "33.01.05",
+    "kode_tanpa_titik": "330105",
+    "nama": "NUSAWUNGU",
+    "nama_normal": "Nusawungu",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3301"
+  },
+  {
+    "id": "330117",
+    "kode": "33.01.17",
+    "kode_tanpa_titik": "330117",
+    "nama": "SAMPANG",
+    "nama_normal": "Sampang",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3301"
+  },
+  {
+    "id": "330111",
+    "kode": "33.01.11",
+    "kode_tanpa_titik": "330111",
+    "nama": "SIDAREJA",
+    "nama_normal": "Sidareja",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3301"
+  },
+  {
+    "id": "330115",
+    "kode": "33.01.15",
+    "kode_tanpa_titik": "330115",
+    "nama": "WANAREJA",
+    "nama_normal": "Wanareja",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3301"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3511192003",
+    "kode": "35.11.19.2003",
+    "kode_tanpa_titik": "3511192003",
+    "nama": "JAMPIT",
+    "nama_normal": "Jampit",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3511",
+    "kecamatan_id": "351119",
+    "pos_code": "68288"
+  },
+  {
+    "id": "3511192005",
+    "kode": "35.11.19.2005",
+    "kode_tanpa_titik": "3511192005",
+    "nama": "KALI GEDANG (KALIGEDANG)",
+    "nama_normal": "Kali Gedang (kaligedang)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3511",
+    "kecamatan_id": "351119",
+    "pos_code": "68288"
+  },
+  {
+    "id": "3511192002",
+    "kode": "35.11.19.2002",
+    "kode_tanpa_titik": "3511192002",
+    "nama": "KALIANYAR",
+    "nama_normal": "Kalianyar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3511",
+    "kecamatan_id": "351119",
+    "pos_code": "68288"
+  },
+  {
+    "id": "3511192004",
+    "kode": "35.11.19.2004",
+    "kode_tanpa_titik": "3511192004",
+    "nama": "KALISAT",
+    "nama_normal": "Kalisat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3511",
+    "kecamatan_id": "351119",
+    "pos_code": "68288"
+  },
+  {
+    "id": "3511192001",
+    "kode": "35.11.19.2001",
+    "kode_tanpa_titik": "3511192001",
+    "nama": "SEMPOL",
+    "nama_normal": "Sempol",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3511",
+    "kecamatan_id": "351119",
+    "pos_code": "68288"
+  },
+  {
+    "id": "3511192006",
+    "kode": "35.11.19.2006",
+    "kode_tanpa_titik": "3511192006",
+    "nama": "SUMBER REJO",
+    "nama_normal": "Sumber Rejo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3511",
+    "kecamatan_id": "351119",
+    "pos_code": "68288"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1804092006",
+    "kode": "18.04.09.2006",
+    "kode_tanpa_titik": "1804092006",
+    "nama": "BANDING AGUNG",
+    "nama_normal": "Banding Agung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1804",
+    "kecamatan_id": "180409",
+    "pos_code": "34880"
+  },
+  {
+    "id": "1804092018",
+    "kode": "18.04.09.2018",
+    "kode_tanpa_titik": "1804092018",
+    "nama": "RINGIN SARI",
+    "nama_normal": "Ringin Sari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1804",
+    "kecamatan_id": "180409",
+    "pos_code": "34880"
+  },
+  {
+    "id": "1804092010",
+    "kode": "18.04.09.2010",
+    "kode_tanpa_titik": "1804092010",
+    "nama": "ROWOREJO",
+    "nama_normal": "Roworejo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1804",
+    "kecamatan_id": "180409",
+    "pos_code": "34880"
+  },
+  {
+    "id": "1804092017",
+    "kode": "18.04.09.2017",
+    "kode_tanpa_titik": "1804092017",
+    "nama": "SIDOREJO",
+    "nama_normal": "Sidorejo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1804",
+    "kecamatan_id": "180409",
+    "pos_code": "34880"
+  },
+  {
+    "id": "1804092003",
+    "kode": "18.04.09.2003",
+    "kode_tanpa_titik": "1804092003",
+    "nama": "SUKA MARGA",
+    "nama_normal": "Suka Marga",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1804",
+    "kecamatan_id": "180409",
+    "pos_code": "34880"
+  },
+  {
+    "id": "1804092004",
+    "kode": "18.04.09.2004",
+    "kode_tanpa_titik": "1804092004",
+    "nama": "SUMBER AGUNG",
+    "nama_normal": "Sumber Agung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1804",
+    "kecamatan_id": "180409",
+    "pos_code": "34880"
+  },
+  {
+    "id": "1804092005",
+    "kode": "18.04.09.2005",
+    "kode_tanpa_titik": "1804092005",
+    "nama": "TUGURATU (TUGU RATU)",
+    "nama_normal": "Tuguratu (tugu Ratu)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1804",
+    "kecamatan_id": "180409",
+    "pos_code": "34880"
+  }
+]

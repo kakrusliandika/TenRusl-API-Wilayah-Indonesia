@@ -1,0 +1,54 @@
+[
+  {
+    "id": "2172031005",
+    "kode": "21.72.03.1005",
+    "kode_tanpa_titik": "2172031005",
+    "nama": "KAMPUNG BUGIS",
+    "nama_normal": "Kampung Bugis",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2172",
+    "kecamatan_id": "217203",
+    "pos_code": "29115"
+  },
+  {
+    "id": "2172031004",
+    "kode": "21.72.03.1004",
+    "kode_tanpa_titik": "2172031004",
+    "nama": "PENYENGAT",
+    "nama_normal": "Penyengat",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2172",
+    "kecamatan_id": "217203",
+    "pos_code": "29114"
+  },
+  {
+    "id": "2172031003",
+    "kode": "21.72.03.1003",
+    "kode_tanpa_titik": "2172031003",
+    "nama": "SENGGARANG",
+    "nama_normal": "Senggarang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2172",
+    "kecamatan_id": "217203",
+    "pos_code": "29111"
+  },
+  {
+    "id": "2172031001",
+    "kode": "21.72.03.1001",
+    "kode_tanpa_titik": "2172031001",
+    "nama": "TANJUNG PINANG KOTA",
+    "nama_normal": "Tanjung Pinang Kota",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2172",
+    "kecamatan_id": "217203",
+    "pos_code": "29111"
+  }
+]

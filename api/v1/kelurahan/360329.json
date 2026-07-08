@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3603292007",
+    "kode": "36.03.29.2007",
+    "kode_tanpa_titik": "3603292007",
+    "nama": "BADAK ANOM",
+    "nama_normal": "Badak Anom",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3603",
+    "kecamatan_id": "360329",
+    "pos_code": "15561"
+  },
+  {
+    "id": "3603292001",
+    "kode": "36.03.29.2001",
+    "kode_tanpa_titik": "3603292001",
+    "nama": "SINDANG JAYA",
+    "nama_normal": "Sindang Jaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3603",
+    "kecamatan_id": "360329",
+    "pos_code": "15561"
+  },
+  {
+    "id": "3603292004",
+    "kode": "36.03.29.2004",
+    "kode_tanpa_titik": "3603292004",
+    "nama": "SINDANGASIH (SINDANG ASIH)",
+    "nama_normal": "Sindangasih (sindang Asih)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3603",
+    "kecamatan_id": "360329",
+    "pos_code": "15561"
+  },
+  {
+    "id": "3603292005",
+    "kode": "36.03.29.2005",
+    "kode_tanpa_titik": "3603292005",
+    "nama": "SINDANGPANON (SINDANG PANON)",
+    "nama_normal": "Sindangpanon (sindang Panon)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3603",
+    "kecamatan_id": "360329",
+    "pos_code": "15561"
+  },
+  {
+    "id": "3603292006",
+    "kode": "36.03.29.2006",
+    "kode_tanpa_titik": "3603292006",
+    "nama": "SINDANGSONO (SINDANG SONO)",
+    "nama_normal": "Sindangsono (sindang Sono)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3603",
+    "kecamatan_id": "360329",
+    "pos_code": "15561"
+  },
+  {
+    "id": "3603292003",
+    "kode": "36.03.29.2003",
+    "kode_tanpa_titik": "3603292003",
+    "nama": "SUKAHARJA (SUKA HARJA)",
+    "nama_normal": "Sukaharja (suka Harja)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3603",
+    "kecamatan_id": "360329",
+    "pos_code": "15561"
+  },
+  {
+    "id": "3603292002",
+    "kode": "36.03.29.2002",
+    "kode_tanpa_titik": "3603292002",
+    "nama": "WANAKERTA (WANA KERTA)",
+    "nama_normal": "Wanakerta (wana Kerta)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3603",
+    "kecamatan_id": "360329",
+    "pos_code": "15561"
+  }
+]

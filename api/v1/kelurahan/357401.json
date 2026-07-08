@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3574011003",
+    "kode": "35.74.01.1003",
+    "kode_tanpa_titik": "3574011003",
+    "nama": "TRIWUNG KIDUL",
+    "nama_normal": "Triwung Kidul",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3574",
+    "kecamatan_id": "357401",
+    "pos_code": "67224"
+  },
+  {
+    "id": "3574011002",
+    "kode": "35.74.01.1002",
+    "kode_tanpa_titik": "3574011002",
+    "nama": "TRIWUNG LOR",
+    "nama_normal": "Triwung Lor",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3574",
+    "kecamatan_id": "357401",
+    "pos_code": "67223"
+  },
+  {
+    "id": "3574011008",
+    "kode": "35.74.01.1008",
+    "kode_tanpa_titik": "3574011008",
+    "nama": "KADEMANGAN",
+    "nama_normal": "Kademangan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3574",
+    "kecamatan_id": "357401",
+    "pos_code": "67225"
+  },
+  {
+    "id": "3574011001",
+    "kode": "35.74.01.1001",
+    "kode_tanpa_titik": "3574011001",
+    "nama": "KETAPANG",
+    "nama_normal": "Ketapang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3574",
+    "kecamatan_id": "357401",
+    "pos_code": "67222"
+  },
+  {
+    "id": "3574011009",
+    "kode": "35.74.01.1009",
+    "kode_tanpa_titik": "3574011009",
+    "nama": "PILANG",
+    "nama_normal": "Pilang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3574",
+    "kecamatan_id": "357401",
+    "pos_code": "67221"
+  },
+  {
+    "id": "3574011007",
+    "kode": "35.74.01.1007",
+    "kode_tanpa_titik": "3574011007",
+    "nama": "POHSANGIT KIDUL",
+    "nama_normal": "Pohsangit Kidul",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3574",
+    "kecamatan_id": "357401",
+    "pos_code": "67226"
+  }
+]

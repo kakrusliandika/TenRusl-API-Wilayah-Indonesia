@@ -1,0 +1,67 @@
+[
+  {
+    "id": "7601052002",
+    "kode": "76.01.05.2002",
+    "kode_tanpa_titik": "7601052002",
+    "nama": "BENGGAULU",
+    "nama_normal": "Benggaulu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601",
+    "kecamatan_id": "760105",
+    "pos_code": "91581"
+  },
+  {
+    "id": "7601052004",
+    "kode": "76.01.05.2004",
+    "kode_tanpa_titik": "7601052004",
+    "nama": "BULU BONGGU",
+    "nama_normal": "Bulu Bonggu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601",
+    "kecamatan_id": "760105",
+    "pos_code": "91581"
+  },
+  {
+    "id": "7601052001",
+    "kode": "76.01.05.2001",
+    "kode_tanpa_titik": "7601052001",
+    "nama": "DAPURANG",
+    "nama_normal": "Dapurang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601",
+    "kecamatan_id": "760105",
+    "pos_code": "91581"
+  },
+  {
+    "id": "7601052005",
+    "kode": "76.01.05.2005",
+    "kode_tanpa_titik": "7601052005",
+    "nama": "SARASA (SERASA)",
+    "nama_normal": "Sarasa (serasa)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601",
+    "kecamatan_id": "760105",
+    "pos_code": "91581"
+  },
+  {
+    "id": "7601052003",
+    "kode": "76.01.05.2003",
+    "kode_tanpa_titik": "7601052003",
+    "nama": "TIRTABUANA (TIRTA BUANA)",
+    "nama_normal": "Tirtabuana (tirta Buana)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601",
+    "kecamatan_id": "760105",
+    "pos_code": "91581"
+  }
+]

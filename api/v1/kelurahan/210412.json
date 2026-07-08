@@ -1,0 +1,41 @@
+[
+  {
+    "id": "2104122003",
+    "kode": "21.04.12.2003",
+    "kode_tanpa_titik": "2104122003",
+    "nama": "PULAU BATANG",
+    "nama_normal": "Pulau Batang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2104",
+    "kecamatan_id": "210412",
+    "pos_code": "29873"
+  },
+  {
+    "id": "2104122002",
+    "kode": "21.04.12.2002",
+    "kode_tanpa_titik": "2104122002",
+    "nama": "TAJUR BIRU",
+    "nama_normal": "Tajur Biru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2104",
+    "kecamatan_id": "210412",
+    "pos_code": "29873"
+  },
+  {
+    "id": "2104122001",
+    "kode": "21.04.12.2001",
+    "kode_tanpa_titik": "2104122001",
+    "nama": "TEMIANG",
+    "nama_normal": "Temiang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2104",
+    "kecamatan_id": "210412",
+    "pos_code": "29873"
+  }
+]

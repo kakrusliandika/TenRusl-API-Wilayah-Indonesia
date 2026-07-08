@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1401142003",
+    "kode": "14.01.14.2003",
+    "kode_tanpa_titik": "1401142003",
+    "nama": "ALAM PANJANG",
+    "nama_normal": "Alam Panjang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1401",
+    "kecamatan_id": "140114",
+    "pos_code": "28458"
+  },
+  {
+    "id": "1401142005",
+    "kode": "14.01.14.2005",
+    "kode_tanpa_titik": "1401142005",
+    "nama": "BATANG BETINDAH (BATANG BATINDIH)",
+    "nama_normal": "Batang Betindah (batang Batindih)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1401",
+    "kecamatan_id": "140114",
+    "pos_code": "28458"
+  },
+  {
+    "id": "1401142004",
+    "kode": "14.01.14.2004",
+    "kode_tanpa_titik": "1401142004",
+    "nama": "BUKIT KERATAI (BUKIT KRATAI)",
+    "nama_normal": "Bukit Keratai (bukit Kratai)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1401",
+    "kecamatan_id": "140114",
+    "pos_code": "28458"
+  },
+  {
+    "id": "1401142001",
+    "kode": "14.01.14.2001",
+    "kode_tanpa_titik": "1401142001",
+    "nama": "PULAU PAYUNG",
+    "nama_normal": "Pulau Payung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1401",
+    "kecamatan_id": "140114",
+    "pos_code": "28458"
+  },
+  {
+    "id": "1401142007",
+    "kode": "14.01.14.2007",
+    "kode_tanpa_titik": "1401142007",
+    "nama": "SIMPANG PETAI",
+    "nama_normal": "Simpang Petai",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1401",
+    "kecamatan_id": "140114",
+    "pos_code": "28458"
+  },
+  {
+    "id": "1401142006",
+    "kode": "14.01.14.2006",
+    "kode_tanpa_titik": "1401142006",
+    "nama": "TAMBUSAI",
+    "nama_normal": "Tambusai",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1401",
+    "kecamatan_id": "140114",
+    "pos_code": "28458"
+  },
+  {
+    "id": "1401142002",
+    "kode": "14.01.14.2002",
+    "kode_tanpa_titik": "1401142002",
+    "nama": "TERATAK",
+    "nama_normal": "Teratak",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1401",
+    "kecamatan_id": "140114",
+    "pos_code": "28458"
+  }
+]

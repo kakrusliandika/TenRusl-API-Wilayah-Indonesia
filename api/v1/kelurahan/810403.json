@@ -1,0 +1,93 @@
+[
+  {
+    "id": "8104032027",
+    "kode": "81.04.03.2027",
+    "kode_tanpa_titik": "8104032027",
+    "nama": "GOGOREA",
+    "nama_normal": "Gogorea",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8104",
+    "kecamatan_id": "810403",
+    "pos_code": "97578"
+  },
+  {
+    "id": "8104032001",
+    "kode": "81.04.03.2001",
+    "kode_tanpa_titik": "8104032001",
+    "nama": "SAVANA JAYA",
+    "nama_normal": "Savana Jaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8104",
+    "kecamatan_id": "810403",
+    "pos_code": "97578"
+  },
+  {
+    "id": "8104032003",
+    "kode": "81.04.03.2003",
+    "kode_tanpa_titik": "8104032003",
+    "nama": "WAEKASAR",
+    "nama_normal": "Waekasar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8104",
+    "kecamatan_id": "810403",
+    "pos_code": "97578"
+  },
+  {
+    "id": "8104032016",
+    "kode": "81.04.03.2016",
+    "kode_tanpa_titik": "8104032016",
+    "nama": "WAEKERTA",
+    "nama_normal": "Waekerta",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8104",
+    "kecamatan_id": "810403",
+    "pos_code": "97578"
+  },
+  {
+    "id": "8104032004",
+    "kode": "81.04.03.2004",
+    "kode_tanpa_titik": "8104032004",
+    "nama": "WAENETAT",
+    "nama_normal": "Waenetat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8104",
+    "kecamatan_id": "810403",
+    "pos_code": "97578"
+  },
+  {
+    "id": "8104032002",
+    "kode": "81.04.03.2002",
+    "kode_tanpa_titik": "8104032002",
+    "nama": "WAETELE",
+    "nama_normal": "Waetele",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8104",
+    "kecamatan_id": "810403",
+    "pos_code": "97578"
+  },
+  {
+    "id": "8104032019",
+    "kode": "81.04.03.2019",
+    "kode_tanpa_titik": "8104032019",
+    "nama": "WANAREJA",
+    "nama_normal": "Wanareja",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8104",
+    "kecamatan_id": "810403",
+    "pos_code": "97578"
+  }
+]

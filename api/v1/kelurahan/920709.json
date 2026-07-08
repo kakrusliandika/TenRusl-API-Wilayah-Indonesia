@@ -1,0 +1,80 @@
+[
+  {
+    "id": "9207092001",
+    "kode": "92.07.09.2001",
+    "kode_tanpa_titik": "9207092001",
+    "nama": "AMBUMI",
+    "nama_normal": "Ambumi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9207",
+    "kecamatan_id": "920709",
+    "pos_code": "98341"
+  },
+  {
+    "id": "9207092003",
+    "kode": "92.07.09.2003",
+    "kode_tanpa_titik": "9207092003",
+    "nama": "DUSNER",
+    "nama_normal": "Dusner",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9207",
+    "kecamatan_id": "920709",
+    "pos_code": "98341"
+  },
+  {
+    "id": "9207092002",
+    "kode": "92.07.09.2002",
+    "kode_tanpa_titik": "9207092002",
+    "nama": "NANIMORI",
+    "nama_normal": "Nanimori",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9207",
+    "kecamatan_id": "920709",
+    "pos_code": "98341"
+  },
+  {
+    "id": "9207092006",
+    "kode": "92.07.09.2006",
+    "kode_tanpa_titik": "9207092006",
+    "nama": "SIMEI (SIMIEI)",
+    "nama_normal": "Simei (simiei)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9207",
+    "kecamatan_id": "920709",
+    "pos_code": "98341"
+  },
+  {
+    "id": "9207092005",
+    "kode": "92.07.09.2005",
+    "kode_tanpa_titik": "9207092005",
+    "nama": "SOBIAR",
+    "nama_normal": "Sobiar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9207",
+    "kecamatan_id": "920709",
+    "pos_code": "98341"
+  },
+  {
+    "id": "9207092004",
+    "kode": "92.07.09.2004",
+    "kode_tanpa_titik": "9207092004",
+    "nama": "YERENUSI",
+    "nama_normal": "Yerenusi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9207",
+    "kecamatan_id": "920709",
+    "pos_code": "98341"
+  }
+]

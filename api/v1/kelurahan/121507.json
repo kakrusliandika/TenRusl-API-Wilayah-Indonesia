@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1215072006",
+    "kode": "12.15.07.2006",
+    "kode_tanpa_titik": "1215072006",
+    "nama": "BULUH TELLANG",
+    "nama_normal": "Buluh Tellang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1215",
+    "kecamatan_id": "121507",
+    "pos_code": "22277"
+  },
+  {
+    "id": "1215072001",
+    "kode": "12.15.07.2001",
+    "kode_tanpa_titik": "1215072001",
+    "nama": "KUTA BABO",
+    "nama_normal": "Kuta Babo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1215",
+    "kecamatan_id": "121507",
+    "pos_code": "22277"
+  },
+  {
+    "id": "1215072004",
+    "kode": "12.15.07.2004",
+    "kode_tanpa_titik": "1215072004",
+    "nama": "MAHALA",
+    "nama_normal": "Mahala",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1215",
+    "kecamatan_id": "121507",
+    "pos_code": "22277"
+  },
+  {
+    "id": "1215072005",
+    "kode": "12.15.07.2005",
+    "kode_tanpa_titik": "1215072005",
+    "nama": "PRONGIL",
+    "nama_normal": "Prongil",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1215",
+    "kecamatan_id": "121507",
+    "pos_code": "22277"
+  },
+  {
+    "id": "1215072003",
+    "kode": "12.15.07.2003",
+    "kode_tanpa_titik": "1215072003",
+    "nama": "SILIMA KUTA",
+    "nama_normal": "Silima Kuta",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1215",
+    "kecamatan_id": "121507",
+    "pos_code": "22277"
+  },
+  {
+    "id": "1215072002",
+    "kode": "12.15.07.2002",
+    "kode_tanpa_titik": "1215072002",
+    "nama": "TINADA",
+    "nama_normal": "Tinada",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1215",
+    "kecamatan_id": "121507",
+    "pos_code": "22277"
+  }
+]

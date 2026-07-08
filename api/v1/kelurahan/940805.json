@@ -1,0 +1,67 @@
+[
+  {
+    "id": "9408052005",
+    "kode": "94.08.05.2005",
+    "kode_tanpa_titik": "9408052005",
+    "nama": "UWE ONAGEI",
+    "nama_normal": "Uwe Onagei",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9408",
+    "kecamatan_id": "940805",
+    "pos_code": "98752"
+  },
+  {
+    "id": "9408052003",
+    "kode": "94.08.05.2003",
+    "kode_tanpa_titik": "9408052003",
+    "nama": "YAMOUWITINA",
+    "nama_normal": "Yamouwitina",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9408",
+    "kecamatan_id": "940805",
+    "pos_code": "98752"
+  },
+  {
+    "id": "9408052004",
+    "kode": "94.08.05.2004",
+    "kode_tanpa_titik": "9408052004",
+    "nama": "IDEGO",
+    "nama_normal": "Idego",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9408",
+    "kecamatan_id": "940805",
+    "pos_code": "98752"
+  },
+  {
+    "id": "9408052001",
+    "kode": "94.08.05.2001",
+    "kode_tanpa_titik": "9408052001",
+    "nama": "KAPIRAYA (KOMAUTO)",
+    "nama_normal": "Kapiraya (komauto)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9408",
+    "kecamatan_id": "940805",
+    "pos_code": "98752"
+  },
+  {
+    "id": "9408052002",
+    "kode": "94.08.05.2002",
+    "kode_tanpa_titik": "9408052002",
+    "nama": "MOGODAGI",
+    "nama_normal": "Mogodagi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9408",
+    "kecamatan_id": "940805",
+    "pos_code": "98752"
+  }
+]

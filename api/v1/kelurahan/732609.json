@@ -1,0 +1,93 @@
+[
+  {
+    "id": "7326092006",
+    "kode": "73.26.09.2006",
+    "kode_tanpa_titik": "7326092006",
+    "nama": "BENTENG KA'DO TO'REA",
+    "nama_normal": "Benteng Ka'do To'rea",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732609",
+    "pos_code": "91833"
+  },
+  {
+    "id": "7326091002",
+    "kode": "73.26.09.1002",
+    "kode_tanpa_titik": "7326091002",
+    "nama": "BUNTU BARANA",
+    "nama_normal": "Buntu Barana",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732609",
+    "pos_code": "91833"
+  },
+  {
+    "id": "7326092003",
+    "kode": "73.26.09.2003",
+    "kode_tanpa_titik": "7326092003",
+    "nama": "BUNTU BATU",
+    "nama_normal": "Buntu Batu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732609",
+    "pos_code": "91833"
+  },
+  {
+    "id": "7326092005",
+    "kode": "73.26.09.2005",
+    "kode_tanpa_titik": "7326092005",
+    "nama": "EMBATAU",
+    "nama_normal": "Embatau",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732609",
+    "pos_code": "91833"
+  },
+  {
+    "id": "7326092007",
+    "kode": "73.26.09.2007",
+    "kode_tanpa_titik": "7326092007",
+    "nama": "PANGDEN",
+    "nama_normal": "Pangden",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732609",
+    "pos_code": "91833"
+  },
+  {
+    "id": "7326092004",
+    "kode": "73.26.09.2004",
+    "kode_tanpa_titik": "7326092004",
+    "nama": "SEREALE",
+    "nama_normal": "Sereale",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732609",
+    "pos_code": "91833"
+  },
+  {
+    "id": "7326091001",
+    "kode": "73.26.09.1001",
+    "kode_tanpa_titik": "7326091001",
+    "nama": "TIKALA",
+    "nama_normal": "Tikala",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732609",
+    "pos_code": "91833"
+  }
+]

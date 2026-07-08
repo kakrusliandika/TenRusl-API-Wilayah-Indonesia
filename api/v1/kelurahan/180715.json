@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1807152006",
+    "kode": "18.07.15.2006",
+    "kode_tanpa_titik": "1807152006",
+    "nama": "BANDAR AGUNG",
+    "nama_normal": "Bandar Agung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1807",
+    "kecamatan_id": "180715",
+    "pos_code": "34389"
+  },
+  {
+    "id": "1807152007",
+    "kode": "18.07.15.2007",
+    "kode_tanpa_titik": "1807152007",
+    "nama": "MEKAR JAYA",
+    "nama_normal": "Mekar Jaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1807",
+    "kecamatan_id": "180715",
+    "pos_code": "34389"
+  },
+  {
+    "id": "1807152002",
+    "kode": "18.07.15.2002",
+    "kode_tanpa_titik": "1807152002",
+    "nama": "SADAR SRIWIJAYA",
+    "nama_normal": "Sadar Sriwijaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1807",
+    "kecamatan_id": "180715",
+    "pos_code": "34389"
+  },
+  {
+    "id": "1807152001",
+    "kode": "18.07.15.2001",
+    "kode_tanpa_titik": "1807152001",
+    "nama": "SRIBHAWONO (SRI BAWONO / BHAWONO)",
+    "nama_normal": "Sribhawono (sri Bawono / Bhawono)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1807",
+    "kecamatan_id": "180715",
+    "pos_code": "34389"
+  },
+  {
+    "id": "1807152003",
+    "kode": "18.07.15.2003",
+    "kode_tanpa_titik": "1807152003",
+    "nama": "SRIMENANTI (SRI MENANTI)",
+    "nama_normal": "Srimenanti (sri Menanti)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1807",
+    "kecamatan_id": "180715",
+    "pos_code": "34389"
+  },
+  {
+    "id": "1807152004",
+    "kode": "18.07.15.2004",
+    "kode_tanpa_titik": "1807152004",
+    "nama": "SRIPENDOWO (SRI PENDOWO)",
+    "nama_normal": "Sripendowo (sri Pendowo)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1807",
+    "kecamatan_id": "180715",
+    "pos_code": "34389"
+  },
+  {
+    "id": "1807152005",
+    "kode": "18.07.15.2005",
+    "kode_tanpa_titik": "1807152005",
+    "nama": "WARINGIN JAYA",
+    "nama_normal": "Waringin Jaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1807",
+    "kecamatan_id": "180715",
+    "pos_code": "34389"
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1274051003",
+    "kode": "12.74.05.1003",
+    "kode_tanpa_titik": "1274051003",
+    "nama": "GADING",
+    "nama_normal": "Gading",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1274",
+    "kecamatan_id": "127405",
+    "pos_code": "21362"
+  },
+  {
+    "id": "1274051006",
+    "kode": "12.74.05.1006",
+    "kode_tanpa_titik": "1274051006",
+    "nama": "PAHANG",
+    "nama_normal": "Pahang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1274",
+    "kecamatan_id": "127405",
+    "pos_code": "21369"
+  },
+  {
+    "id": "1274051010",
+    "kode": "12.74.05.1010",
+    "kode_tanpa_titik": "1274051010",
+    "nama": "PANTAI JOHOR",
+    "nama_normal": "Pantai Johor",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1274",
+    "kecamatan_id": "127405",
+    "pos_code": "21368"
+  },
+  {
+    "id": "1274051005",
+    "kode": "12.74.05.1005",
+    "kode_tanpa_titik": "1274051005",
+    "nama": "SIJAMBI",
+    "nama_normal": "Sijambi",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1274",
+    "kecamatan_id": "127405",
+    "pos_code": "21361"
+  },
+  {
+    "id": "1274051004",
+    "kode": "12.74.05.1004",
+    "kode_tanpa_titik": "1274051004",
+    "nama": "SIRANTAU",
+    "nama_normal": "Sirantau",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1274",
+    "kecamatan_id": "127405",
+    "pos_code": "21368"
+  }
+]

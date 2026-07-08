@@ -1,0 +1,80 @@
+[
+  {
+    "id": "6212082001",
+    "kode": "62.12.08.2001",
+    "kode_tanpa_titik": "6212082001",
+    "nama": "BATU MIRAU",
+    "nama_normal": "Batu Mirau",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6212",
+    "kecamatan_id": "621208",
+    "pos_code": "73970"
+  },
+  {
+    "id": "6212082002",
+    "kode": "62.12.08.2002",
+    "kode_tanpa_titik": "6212082002",
+    "nama": "TAMBELUM",
+    "nama_normal": "Tambelum",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6212",
+    "kecamatan_id": "621208",
+    "pos_code": "73970"
+  },
+  {
+    "id": "6212082006",
+    "kode": "62.12.08.2006",
+    "kode_tanpa_titik": "6212082006",
+    "nama": "TUMBANG APAT",
+    "nama_normal": "Tumbang Apat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6212",
+    "kecamatan_id": "621208",
+    "pos_code": "73970"
+  },
+  {
+    "id": "6212082003",
+    "kode": "62.12.08.2003",
+    "kode_tanpa_titik": "6212082003",
+    "nama": "TUMBANG BANTIAN",
+    "nama_normal": "Tumbang Bantian",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6212",
+    "kecamatan_id": "621208",
+    "pos_code": "73970"
+  },
+  {
+    "id": "6212082005",
+    "kode": "62.12.08.2005",
+    "kode_tanpa_titik": "6212082005",
+    "nama": "TUMBANG KOLON",
+    "nama_normal": "Tumbang Kolon",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6212",
+    "kecamatan_id": "621208",
+    "pos_code": "73970"
+  },
+  {
+    "id": "6212082004",
+    "kode": "62.12.08.2004",
+    "kode_tanpa_titik": "6212082004",
+    "nama": "TUMBANG SAAN",
+    "nama_normal": "Tumbang Saan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6212",
+    "kecamatan_id": "621208",
+    "pos_code": "73970"
+  }
+]

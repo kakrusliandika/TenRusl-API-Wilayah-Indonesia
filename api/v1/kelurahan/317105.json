@@ -1,0 +1,41 @@
+[
+  {
+    "id": "3171051002",
+    "kode": "31.71.05.1002",
+    "kode_tanpa_titik": "3171051002",
+    "nama": "CEMPAKA PUTIH BARAT",
+    "nama_normal": "Cempaka Putih Barat",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3171",
+    "kecamatan_id": "317105",
+    "pos_code": "10520"
+  },
+  {
+    "id": "3171051001",
+    "kode": "31.71.05.1001",
+    "kode_tanpa_titik": "3171051001",
+    "nama": "CEMPAKA PUTIH TIMUR",
+    "nama_normal": "Cempaka Putih Timur",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3171",
+    "kecamatan_id": "317105",
+    "pos_code": "10510"
+  },
+  {
+    "id": "3171051003",
+    "kode": "31.71.05.1003",
+    "kode_tanpa_titik": "3171051003",
+    "nama": "RAWASARI",
+    "nama_normal": "Rawasari",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3171",
+    "kecamatan_id": "317105",
+    "pos_code": "10570"
+  }
+]

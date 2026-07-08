@@ -1,0 +1,67 @@
+[
+  {
+    "id": "2172041001",
+    "kode": "21.72.04.1001",
+    "kode_tanpa_titik": "2172041001",
+    "nama": "TANJUNG PINANG TIMUR",
+    "nama_normal": "Tanjung Pinang Timur",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2172",
+    "kecamatan_id": "217204",
+    "pos_code": "29122"
+  },
+  {
+    "id": "2172041005",
+    "kode": "21.72.04.1005",
+    "kode_tanpa_titik": "2172041005",
+    "nama": "TANJUNG UNGGAT",
+    "nama_normal": "Tanjung Unggat",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2172",
+    "kecamatan_id": "217204",
+    "pos_code": "29122"
+  },
+  {
+    "id": "2172041003",
+    "kode": "21.72.04.1003",
+    "kode_tanpa_titik": "2172041003",
+    "nama": "TANJUNG AYUN SAKTI",
+    "nama_normal": "Tanjung Ayun Sakti",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2172",
+    "kecamatan_id": "217204",
+    "pos_code": "29124"
+  },
+  {
+    "id": "2172041002",
+    "kode": "21.72.04.1002",
+    "kode_tanpa_titik": "2172041002",
+    "nama": "DOMPAK",
+    "nama_normal": "Dompak",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2172",
+    "kecamatan_id": "217204",
+    "pos_code": "29124"
+  },
+  {
+    "id": "2172041004",
+    "kode": "21.72.04.1004",
+    "kode_tanpa_titik": "2172041004",
+    "nama": "SEI JANG",
+    "nama_normal": "Sei Jang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2172",
+    "kecamatan_id": "217204",
+    "pos_code": "29124"
+  }
+]

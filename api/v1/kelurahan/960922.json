@@ -1,0 +1,80 @@
+[
+  {
+    "id": "9609222006",
+    "kode": "96.09.22.2006",
+    "kode_tanpa_titik": "9609222006",
+    "nama": "AFRAWI",
+    "nama_normal": "Afrawi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609",
+    "kecamatan_id": "960922",
+    "pos_code": "98395"
+  },
+  {
+    "id": "9609222007",
+    "kode": "96.09.22.2007",
+    "kode_tanpa_titik": "9609222007",
+    "nama": "AJOKWAPI",
+    "nama_normal": "Ajokwapi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609",
+    "kecamatan_id": "960922",
+    "pos_code": "98395"
+  },
+  {
+    "id": "9609222002",
+    "kode": "96.09.22.2002",
+    "kode_tanpa_titik": "9609222002",
+    "nama": "ASITI",
+    "nama_normal": "Asiti",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609",
+    "kecamatan_id": "960922",
+    "pos_code": "98395"
+  },
+  {
+    "id": "9609222003",
+    "kode": "96.09.22.2003",
+    "kode_tanpa_titik": "9609222003",
+    "nama": "BISAUD",
+    "nama_normal": "Bisaud",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609",
+    "kecamatan_id": "960922",
+    "pos_code": "98395"
+  },
+  {
+    "id": "9609222005",
+    "kode": "96.09.22.2005",
+    "kode_tanpa_titik": "9609222005",
+    "nama": "NISANDAUW",
+    "nama_normal": "Nisandauw",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609",
+    "kecamatan_id": "960922",
+    "pos_code": "98395"
+  },
+  {
+    "id": "9609222001",
+    "kode": "96.09.22.2001",
+    "kode_tanpa_titik": "9609222001",
+    "nama": "WAUSIN",
+    "nama_normal": "Wausin",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609",
+    "kecamatan_id": "960922",
+    "pos_code": "98395"
+  }
+]

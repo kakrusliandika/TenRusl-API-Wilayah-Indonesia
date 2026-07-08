@@ -1,0 +1,67 @@
+[
+  {
+    "id": "7103092003",
+    "kode": "71.03.09.2003",
+    "kode_tanpa_titik": "7103092003",
+    "nama": "BUKIDE",
+    "nama_normal": "Bukide",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7103",
+    "kecamatan_id": "710309",
+    "pos_code": "95842"
+  },
+  {
+    "id": "7103092004",
+    "kode": "71.03.09.2004",
+    "kode_tanpa_titik": "7103092004",
+    "nama": "BUKIDE TIMUR",
+    "nama_normal": "Bukide Timur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7103",
+    "kecamatan_id": "710309",
+    "pos_code": "95842"
+  },
+  {
+    "id": "7103092001",
+    "kode": "71.03.09.2001",
+    "kode_tanpa_titik": "7103092001",
+    "nama": "NANEDAKELE",
+    "nama_normal": "Nanedakele",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7103",
+    "kecamatan_id": "710309",
+    "pos_code": "95842"
+  },
+  {
+    "id": "7103092005",
+    "kode": "71.03.09.2005",
+    "kode_tanpa_titik": "7103092005",
+    "nama": "NANUSA",
+    "nama_normal": "Nanusa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7103",
+    "kecamatan_id": "710309",
+    "pos_code": "95842"
+  },
+  {
+    "id": "7103092002",
+    "kode": "71.03.09.2002",
+    "kode_tanpa_titik": "7103092002",
+    "nama": "NUSA",
+    "nama_normal": "Nusa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7103",
+    "kecamatan_id": "710309",
+    "pos_code": "95842"
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "9401152001",
+    "kode": "94.01.15.2001",
+    "kode_tanpa_titik": "9401152001",
+    "nama": "KUNUPI / OBAIPOTO",
+    "nama_normal": "Kunupi / Obaipoto",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9401",
+    "kecamatan_id": "940115",
+    "pos_code": "98855"
+  },
+  {
+    "id": "9401152003",
+    "kode": "94.01.15.2003",
+    "kode_tanpa_titik": "9401152003",
+    "nama": "LOKODIMI / BOKOMIDI",
+    "nama_normal": "Lokodimi / Bokomidi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9401",
+    "kecamatan_id": "940115",
+    "pos_code": "98855"
+  },
+  {
+    "id": "9401152002",
+    "kode": "94.01.15.2002",
+    "kode_tanpa_titik": "9401152002",
+    "nama": "OGIYAI (OGIAY/WAISAI)",
+    "nama_normal": "Ogiyai (ogiay/waisai)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9401",
+    "kecamatan_id": "940115",
+    "pos_code": "98855"
+  },
+  {
+    "id": "9401152004",
+    "kode": "94.01.15.2004",
+    "kode_tanpa_titik": "9401152004",
+    "nama": "YEGEUGI (YAGEUGI)",
+    "nama_normal": "Yegeugi (yageugi)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9401",
+    "kecamatan_id": "940115",
+    "pos_code": "98855"
+  }
+]

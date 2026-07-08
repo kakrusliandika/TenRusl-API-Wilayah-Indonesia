@@ -1,0 +1,192 @@
+[
+  {
+    "id": "332213",
+    "kode": "33.22.13",
+    "kode_tanpa_titik": "332213",
+    "nama": "BERGAS",
+    "nama_normal": "Bergas",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3322"
+  },
+  {
+    "id": "332216",
+    "kode": "33.22.16",
+    "kode_tanpa_titik": "332216",
+    "nama": "BANCAK",
+    "nama_normal": "Bancak",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3322"
+  },
+  {
+    "id": "332211",
+    "kode": "33.22.11",
+    "kode_tanpa_titik": "332211",
+    "nama": "BAWEN",
+    "nama_normal": "Bawen",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3322"
+  },
+  {
+    "id": "332207",
+    "kode": "33.22.07",
+    "kode_tanpa_titik": "332207",
+    "nama": "BANYUBIRU",
+    "nama_normal": "Banyubiru",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3322"
+  },
+  {
+    "id": "332212",
+    "kode": "33.22.12",
+    "kode_tanpa_titik": "332212",
+    "nama": "BRINGIN",
+    "nama_normal": "Bringin",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3322"
+  },
+  {
+    "id": "332220",
+    "kode": "33.22.20",
+    "kode_tanpa_titik": "332220",
+    "nama": "BANDUNGAN",
+    "nama_normal": "Bandungan",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3322"
+  },
+  {
+    "id": "332201",
+    "kode": "33.22.01",
+    "kode_tanpa_titik": "332201",
+    "nama": "GETASAN",
+    "nama_normal": "Getasan",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3322"
+  },
+  {
+    "id": "332208",
+    "kode": "33.22.08",
+    "kode_tanpa_titik": "332208",
+    "nama": "JAMBU",
+    "nama_normal": "Jambu",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3322"
+  },
+  {
+    "id": "332217",
+    "kode": "33.22.17",
+    "kode_tanpa_titik": "332217",
+    "nama": "KALIWUNGU",
+    "nama_normal": "Kaliwungu",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3322"
+  },
+  {
+    "id": "332210",
+    "kode": "33.22.10",
+    "kode_tanpa_titik": "332210",
+    "nama": "AMBARAWA",
+    "nama_normal": "Ambarawa",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3322"
+  },
+  {
+    "id": "332205",
+    "kode": "33.22.05",
+    "kode_tanpa_titik": "332205",
+    "nama": "PABELAN",
+    "nama_normal": "Pabelan",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3322"
+  },
+  {
+    "id": "332215",
+    "kode": "33.22.15",
+    "kode_tanpa_titik": "332215",
+    "nama": "PRINGAPUS",
+    "nama_normal": "Pringapus",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3322"
+  },
+  {
+    "id": "332204",
+    "kode": "33.22.04",
+    "kode_tanpa_titik": "332204",
+    "nama": "SURUH",
+    "nama_normal": "Suruh",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3322"
+  },
+  {
+    "id": "332203",
+    "kode": "33.22.03",
+    "kode_tanpa_titik": "332203",
+    "nama": "SUSUKAN",
+    "nama_normal": "Susukan",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3322"
+  },
+  {
+    "id": "332218",
+    "kode": "33.22.18",
+    "kode_tanpa_titik": "332218",
+    "nama": "UNGARAN BARAT",
+    "nama_normal": "Ungaran Barat",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3322"
+  },
+  {
+    "id": "332219",
+    "kode": "33.22.19",
+    "kode_tanpa_titik": "332219",
+    "nama": "UNGARAN TIMUR",
+    "nama_normal": "Ungaran Timur",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3322"
+  },
+  {
+    "id": "332209",
+    "kode": "33.22.09",
+    "kode_tanpa_titik": "332209",
+    "nama": "SUMOWONO",
+    "nama_normal": "Sumowono",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3322"
+  },
+  {
+    "id": "332202",
+    "kode": "33.22.02",
+    "kode_tanpa_titik": "332202",
+    "nama": "TENGARAN",
+    "nama_normal": "Tengaran",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3322"
+  },
+  {
+    "id": "332206",
+    "kode": "33.22.06",
+    "kode_tanpa_titik": "332206",
+    "nama": "TUNTANG",
+    "nama_normal": "Tuntang",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3322"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "id": "120214",
+    "kode": "12.02.14",
+    "kode_tanpa_titik": "120214",
+    "nama": "GAROGA",
+    "nama_normal": "Garoga",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1202"
+  },
+  {
+    "id": "120203",
+    "kode": "12.02.03",
+    "kode_tanpa_titik": "120203",
+    "nama": "ADIAN KOTING",
+    "nama_normal": "Adian Koting",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1202"
+  },
+  {
+    "id": "120215",
+    "kode": "12.02.15",
+    "kode_tanpa_titik": "120215",
+    "nama": "MUARA",
+    "nama_normal": "Muara",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1202"
+  },
+  {
+    "id": "120213",
+    "kode": "12.02.13",
+    "kode_tanpa_titik": "120213",
+    "nama": "PANGARIBUAN",
+    "nama_normal": "Pangaribuan",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1202"
+  },
+  {
+    "id": "120211",
+    "kode": "12.02.11",
+    "kode_tanpa_titik": "120211",
+    "nama": "PARMONANGAN",
+    "nama_normal": "Parmonangan",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1202"
+  },
+  {
+    "id": "120208",
+    "kode": "12.02.08",
+    "kode_tanpa_titik": "120208",
+    "nama": "PURBA TUA (PURBATUA)",
+    "nama_normal": "Purba Tua (purbatua)",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1202"
+  },
+  {
+    "id": "120210",
+    "kode": "12.02.10",
+    "kode_tanpa_titik": "120210",
+    "nama": "PAGARAN",
+    "nama_normal": "Pagaran",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1202"
+  },
+  {
+    "id": "120206",
+    "kode": "12.02.06",
+    "kode_tanpa_titik": "120206",
+    "nama": "PAHAE JAE",
+    "nama_normal": "Pahae Jae",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1202"
+  },
+  {
+    "id": "120205",
+    "kode": "12.02.05",
+    "kode_tanpa_titik": "120205",
+    "nama": "PAHAE JULU",
+    "nama_normal": "Pahae Julu",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1202"
+  },
+  {
+    "id": "120202",
+    "kode": "12.02.02",
+    "kode_tanpa_titik": "120202",
+    "nama": "SIATAS BARITA",
+    "nama_normal": "Siatas Barita",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1202"
+  },
+  {
+    "id": "120209",
+    "kode": "12.02.09",
+    "kode_tanpa_titik": "120209",
+    "nama": "SIBORONG-BORONG",
+    "nama_normal": "Siborong-borong",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1202"
+  },
+  {
+    "id": "120207",
+    "kode": "12.02.07",
+    "kode_tanpa_titik": "120207",
+    "nama": "SIMANGUMBAN",
+    "nama_normal": "Simangumban",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1202"
+  },
+  {
+    "id": "120212",
+    "kode": "12.02.12",
+    "kode_tanpa_titik": "120212",
+    "nama": "SIPAHUTAR",
+    "nama_normal": "Sipahutar",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1202"
+  },
+  {
+    "id": "120204",
+    "kode": "12.02.04",
+    "kode_tanpa_titik": "120204",
+    "nama": "SIPOHOLON",
+    "nama_normal": "Sipoholon",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1202"
+  },
+  {
+    "id": "120201",
+    "kode": "12.02.01",
+    "kode_tanpa_titik": "120201",
+    "nama": "TARUTUNG",
+    "nama_normal": "Tarutung",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1202"
+  }
+]

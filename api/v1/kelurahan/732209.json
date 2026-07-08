@@ -1,0 +1,80 @@
+[
+  {
+    "id": "7322092004",
+    "kode": "73.22.09.2004",
+    "kode_tanpa_titik": "7322092004",
+    "nama": "DODOLO",
+    "nama_normal": "Dodolo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7322",
+    "kecamatan_id": "732209",
+    "pos_code": "92964"
+  },
+  {
+    "id": "7322092003",
+    "kode": "73.22.09.2003",
+    "kode_tanpa_titik": "7322092003",
+    "nama": "LEBONI",
+    "nama_normal": "Leboni",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7322",
+    "kecamatan_id": "732209",
+    "pos_code": "92964"
+  },
+  {
+    "id": "7322092002",
+    "kode": "73.22.09.2002",
+    "kode_tanpa_titik": "7322092002",
+    "nama": "ONONDOWA (ONONDOA)",
+    "nama_normal": "Onondowa (onondoa)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7322",
+    "kecamatan_id": "732209",
+    "pos_code": "92964"
+  },
+  {
+    "id": "7322092001",
+    "kode": "73.22.09.2001",
+    "kode_tanpa_titik": "7322092001",
+    "nama": "RAMPI",
+    "nama_normal": "Rampi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7322",
+    "kecamatan_id": "732209",
+    "pos_code": "92964"
+  },
+  {
+    "id": "7322092005",
+    "kode": "73.22.09.2005",
+    "kode_tanpa_titik": "7322092005",
+    "nama": "SULAKU",
+    "nama_normal": "Sulaku",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7322",
+    "kecamatan_id": "732209",
+    "pos_code": "92964"
+  },
+  {
+    "id": "7322092006",
+    "kode": "73.22.09.2006",
+    "kode_tanpa_titik": "7322092006",
+    "nama": "TEDEBOE",
+    "nama_normal": "Tedeboe",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7322",
+    "kecamatan_id": "732209",
+    "pos_code": "92964"
+  }
+]

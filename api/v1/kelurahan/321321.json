@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3213212002",
+    "kode": "32.13.21.2002",
+    "kode_tanpa_titik": "3213212002",
+    "nama": "BOBOS",
+    "nama_normal": "Bobos",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3213",
+    "kecamatan_id": "321321",
+    "pos_code": "41254"
+  },
+  {
+    "id": "3213212007",
+    "kode": "32.13.21.2007",
+    "kode_tanpa_titik": "3213212007",
+    "nama": "KARANGMULYA",
+    "nama_normal": "Karangmulya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3213",
+    "kecamatan_id": "321321",
+    "pos_code": "41254"
+  },
+  {
+    "id": "3213212003",
+    "kode": "32.13.21.2003",
+    "kode_tanpa_titik": "3213212003",
+    "nama": "LEGONKULON",
+    "nama_normal": "Legonkulon",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3213",
+    "kecamatan_id": "321321",
+    "pos_code": "41254"
+  },
+  {
+    "id": "3213212005",
+    "kode": "32.13.21.2005",
+    "kode_tanpa_titik": "3213212005",
+    "nama": "LEGONWETAN",
+    "nama_normal": "Legonwetan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3213",
+    "kecamatan_id": "321321",
+    "pos_code": "41254"
+  },
+  {
+    "id": "3213212004",
+    "kode": "32.13.21.2004",
+    "kode_tanpa_titik": "3213212004",
+    "nama": "MAYANGAN",
+    "nama_normal": "Mayangan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3213",
+    "kecamatan_id": "321321",
+    "pos_code": "41254"
+  },
+  {
+    "id": "3213212006",
+    "kode": "32.13.21.2006",
+    "kode_tanpa_titik": "3213212006",
+    "nama": "PANGARENGAN",
+    "nama_normal": "Pangarengan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3213",
+    "kecamatan_id": "321321",
+    "pos_code": "41254"
+  },
+  {
+    "id": "3213212001",
+    "kode": "32.13.21.2001",
+    "kode_tanpa_titik": "3213212001",
+    "nama": "TEGALURUNG",
+    "nama_normal": "Tegalurung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3213",
+    "kecamatan_id": "321321",
+    "pos_code": "41254"
+  }
+]

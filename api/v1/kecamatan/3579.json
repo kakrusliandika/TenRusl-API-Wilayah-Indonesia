@@ -1,0 +1,32 @@
+[
+  {
+    "id": "357902",
+    "kode": "35.79.02",
+    "kode_tanpa_titik": "357902",
+    "nama": "BUMIAJI",
+    "nama_normal": "Bumiaji",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3579"
+  },
+  {
+    "id": "357901",
+    "kode": "35.79.01",
+    "kode_tanpa_titik": "357901",
+    "nama": "BATU",
+    "nama_normal": "Batu",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3579"
+  },
+  {
+    "id": "357903",
+    "kode": "35.79.03",
+    "kode_tanpa_titik": "357903",
+    "nama": "JUNREJO",
+    "nama_normal": "Junrejo",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3579"
+  }
+]

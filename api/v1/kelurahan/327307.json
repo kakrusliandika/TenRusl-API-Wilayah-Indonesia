@@ -1,0 +1,67 @@
+[
+  {
+    "id": "3273071001",
+    "kode": "32.73.07.1001",
+    "kode_tanpa_titik": "3273071001",
+    "nama": "PASTEUR",
+    "nama_normal": "Pasteur",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327307",
+    "pos_code": "40161"
+  },
+  {
+    "id": "3273071005",
+    "kode": "32.73.07.1005",
+    "kode_tanpa_titik": "3273071005",
+    "nama": "SUKABUNGAH",
+    "nama_normal": "Sukabungah",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327307",
+    "pos_code": "40162"
+  },
+  {
+    "id": "3273071004",
+    "kode": "32.73.07.1004",
+    "kode_tanpa_titik": "3273071004",
+    "nama": "SUKAGALIH",
+    "nama_normal": "Sukagalih",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327307",
+    "pos_code": "40163"
+  },
+  {
+    "id": "3273071003",
+    "kode": "32.73.07.1003",
+    "kode_tanpa_titik": "3273071003",
+    "nama": "SUKAWARNA",
+    "nama_normal": "Sukawarna",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327307",
+    "pos_code": "40164"
+  },
+  {
+    "id": "3273071002",
+    "kode": "32.73.07.1002",
+    "kode_tanpa_titik": "3273071002",
+    "nama": "CIPEDES",
+    "nama_normal": "Cipedes",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327307",
+    "pos_code": "40162"
+  }
+]

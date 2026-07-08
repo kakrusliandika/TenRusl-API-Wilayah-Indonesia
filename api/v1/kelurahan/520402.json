@@ -1,0 +1,93 @@
+[
+  {
+    "id": "5204022010",
+    "kode": "52.04.02.2010",
+    "kode_tanpa_titik": "5204022010",
+    "nama": "EMANG LESTARI",
+    "nama_normal": "Emang Lestari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5204",
+    "kecamatan_id": "520402",
+    "pos_code": "84373"
+  },
+  {
+    "id": "5204022003",
+    "kode": "52.04.02.2003",
+    "kode_tanpa_titik": "5204022003",
+    "nama": "JAMU",
+    "nama_normal": "Jamu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5204",
+    "kecamatan_id": "520402",
+    "pos_code": "84373"
+  },
+  {
+    "id": "5204022002",
+    "kode": "52.04.02.2002",
+    "kode_tanpa_titik": "5204022002",
+    "nama": "LUNYUK ODE",
+    "nama_normal": "Lunyuk Ode",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5204",
+    "kecamatan_id": "520402",
+    "pos_code": "84373"
+  },
+  {
+    "id": "5204022001",
+    "kode": "52.04.02.2001",
+    "kode_tanpa_titik": "5204022001",
+    "nama": "LUNYUK REA",
+    "nama_normal": "Lunyuk Rea",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5204",
+    "kecamatan_id": "520402",
+    "pos_code": "84373"
+  },
+  {
+    "id": "5204022007",
+    "kode": "52.04.02.2007",
+    "kode_tanpa_titik": "5204022007",
+    "nama": "PADA SUKA",
+    "nama_normal": "Pada Suka",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5204",
+    "kecamatan_id": "520402",
+    "pos_code": "84373"
+  },
+  {
+    "id": "5204022009",
+    "kode": "52.04.02.2009",
+    "kode_tanpa_titik": "5204022009",
+    "nama": "PERUNG",
+    "nama_normal": "Perung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5204",
+    "kecamatan_id": "520402",
+    "pos_code": "84373"
+  },
+  {
+    "id": "5204022008",
+    "kode": "52.04.02.2008",
+    "kode_tanpa_titik": "5204022008",
+    "nama": "SUKA MAJU",
+    "nama_normal": "Suka Maju",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5204",
+    "kecamatan_id": "520402",
+    "pos_code": "84373"
+  }
+]

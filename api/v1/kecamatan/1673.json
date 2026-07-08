@@ -1,0 +1,82 @@
+[
+  {
+    "id": "167306",
+    "kode": "16.73.06",
+    "kode_tanpa_titik": "167306",
+    "nama": "LUBUK LINGGAU BARAT DUA (II)",
+    "nama_normal": "Lubuk Linggau Barat Dua (ii)",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1673"
+  },
+  {
+    "id": "167302",
+    "kode": "16.73.02",
+    "kode_tanpa_titik": "167302",
+    "nama": "LUBUK LINGGAU BARAT SATU (I)",
+    "nama_normal": "Lubuk Linggau Barat Satu (i)",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1673"
+  },
+  {
+    "id": "167307",
+    "kode": "16.73.07",
+    "kode_tanpa_titik": "167307",
+    "nama": "LUBUK LINGGAU SELATAN DUA (II)",
+    "nama_normal": "Lubuk Linggau Selatan Dua (ii)",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1673"
+  },
+  {
+    "id": "167303",
+    "kode": "16.73.03",
+    "kode_tanpa_titik": "167303",
+    "nama": "LUBUK LINGGAU SELATAN SATU (I)",
+    "nama_normal": "Lubuk Linggau Selatan Satu (i)",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1673"
+  },
+  {
+    "id": "167305",
+    "kode": "16.73.05",
+    "kode_tanpa_titik": "167305",
+    "nama": "LUBUK LINGGAU TIMUR DUA (II)",
+    "nama_normal": "Lubuk Linggau Timur Dua (ii)",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1673"
+  },
+  {
+    "id": "167301",
+    "kode": "16.73.01",
+    "kode_tanpa_titik": "167301",
+    "nama": "LUBUK LINGGAU TIMUR SATU (I)",
+    "nama_normal": "Lubuk Linggau Timur Satu (i)",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1673"
+  },
+  {
+    "id": "167308",
+    "kode": "16.73.08",
+    "kode_tanpa_titik": "167308",
+    "nama": "LUBUK LINGGAU UTARA DUA (II)",
+    "nama_normal": "Lubuk Linggau Utara Dua (ii)",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1673"
+  },
+  {
+    "id": "167304",
+    "kode": "16.73.04",
+    "kode_tanpa_titik": "167304",
+    "nama": "LUBUK LINGGAU UTARA SATU (I)",
+    "nama_normal": "Lubuk Linggau Utara Satu (i)",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1673"
+  }
+]

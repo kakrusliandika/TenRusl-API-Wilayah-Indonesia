@@ -1,0 +1,80 @@
+[
+  {
+    "id": "8204122002",
+    "kode": "82.04.12.2002",
+    "kode_tanpa_titik": "8204122002",
+    "nama": "LALUIN",
+    "nama_normal": "Laluin",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8204",
+    "kecamatan_id": "820412",
+    "pos_code": "97780"
+  },
+  {
+    "id": "8204122001",
+    "kode": "82.04.12.2001",
+    "kode_tanpa_titik": "8204122001",
+    "nama": "NGUTE NGUTE",
+    "nama_normal": "Ngute Ngute",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8204",
+    "kecamatan_id": "820412",
+    "pos_code": "97780"
+  },
+  {
+    "id": "8204122005",
+    "kode": "82.04.12.2005",
+    "kode_tanpa_titik": "8204122005",
+    "nama": "ORIMAKURUNGA",
+    "nama_normal": "Orimakurunga",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8204",
+    "kecamatan_id": "820412",
+    "pos_code": "97780"
+  },
+  {
+    "id": "8204122006",
+    "kode": "82.04.12.2006",
+    "kode_tanpa_titik": "8204122006",
+    "nama": "PASIR PUTIH",
+    "nama_normal": "Pasir Putih",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8204",
+    "kecamatan_id": "820412",
+    "pos_code": "97780"
+  },
+  {
+    "id": "8204122003",
+    "kode": "82.04.12.2003",
+    "kode_tanpa_titik": "8204122003",
+    "nama": "POSI POSI",
+    "nama_normal": "Posi Posi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8204",
+    "kecamatan_id": "820412",
+    "pos_code": "97780"
+  },
+  {
+    "id": "8204122004",
+    "kode": "82.04.12.2004",
+    "kode_tanpa_titik": "8204122004",
+    "nama": "SAGAWELE",
+    "nama_normal": "Sagawele",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8204",
+    "kecamatan_id": "820412",
+    "pos_code": "97780"
+  }
+]

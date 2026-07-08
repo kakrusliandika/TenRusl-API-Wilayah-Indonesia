@@ -1,0 +1,28 @@
+[
+  {
+    "id": "1308152002",
+    "kode": "13.08.15.2002",
+    "kode_tanpa_titik": "1308152002",
+    "nama": "MUARO SEI/SUNGAI LOLO",
+    "nama_normal": "Muaro Sei/sungai Lolo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1308",
+    "kecamatan_id": "130815",
+    "pos_code": "26354"
+  },
+  {
+    "id": "1308152001",
+    "kode": "13.08.15.2001",
+    "kode_tanpa_titik": "1308152001",
+    "nama": "SILAYANG",
+    "nama_normal": "Silayang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1308",
+    "kecamatan_id": "130815",
+    "pos_code": "26354"
+  }
+]

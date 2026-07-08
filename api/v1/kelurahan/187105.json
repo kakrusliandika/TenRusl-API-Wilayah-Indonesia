@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1871051004",
+    "kode": "18.71.05.1004",
+    "kode_tanpa_titik": "1871051004",
+    "nama": "KEBON JERUK (KEBONJERUK)",
+    "nama_normal": "Kebon Jeruk (kebonjeruk)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187105",
+    "pos_code": "35121"
+  },
+  {
+    "id": "1871051002",
+    "kode": "18.71.05.1002",
+    "kode_tanpa_titik": "1871051002",
+    "nama": "KOTA BARU",
+    "nama_normal": "Kota Baru",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187105",
+    "pos_code": "35121"
+  },
+  {
+    "id": "1871051006",
+    "kode": "18.71.05.1006",
+    "kode_tanpa_titik": "1871051006",
+    "nama": "SAWAH BREBES",
+    "nama_normal": "Sawah Brebes",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187105",
+    "pos_code": "35124"
+  },
+  {
+    "id": "1871051005",
+    "kode": "18.71.05.1005",
+    "kode_tanpa_titik": "1871051005",
+    "nama": "SAWAH LAMA",
+    "nama_normal": "Sawah Lama",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187105",
+    "pos_code": "35125"
+  },
+  {
+    "id": "1871051003",
+    "kode": "18.71.05.1003",
+    "kode_tanpa_titik": "1871051003",
+    "nama": "TANJUNG AGUNG",
+    "nama_normal": "Tanjung Agung",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187105",
+    "pos_code": "35126"
+  }
+]

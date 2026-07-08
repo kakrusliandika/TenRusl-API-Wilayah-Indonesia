@@ -1,0 +1,80 @@
+[
+  {
+    "id": "9502122003",
+    "kode": "95.02.12.2003",
+    "kode_tanpa_titik": "9502122003",
+    "nama": "AKMER",
+    "nama_normal": "Akmer",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502",
+    "kecamatan_id": "950212",
+    "pos_code": "99414"
+  },
+  {
+    "id": "9502122001",
+    "kode": "95.02.12.2001",
+    "kode_tanpa_titik": "9502122001",
+    "nama": "BAPE",
+    "nama_normal": "Bape",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502",
+    "kecamatan_id": "950212",
+    "pos_code": "99414"
+  },
+  {
+    "id": "9502122006",
+    "kode": "95.02.12.2006",
+    "kode_tanpa_titik": "9502122006",
+    "nama": "IBOT",
+    "nama_normal": "Ibot",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502",
+    "kecamatan_id": "950212",
+    "pos_code": "99414"
+  },
+  {
+    "id": "9502122004",
+    "kode": "95.02.12.2004",
+    "kode_tanpa_titik": "9502122004",
+    "nama": "KASAWI",
+    "nama_normal": "Kasawi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502",
+    "kecamatan_id": "950212",
+    "pos_code": "99414"
+  },
+  {
+    "id": "9502122002",
+    "kode": "95.02.12.2002",
+    "kode_tanpa_titik": "9502122002",
+    "nama": "MASIM",
+    "nama_normal": "Masim",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502",
+    "kecamatan_id": "950212",
+    "pos_code": "99414"
+  },
+  {
+    "id": "9502122005",
+    "kode": "95.02.12.2005",
+    "kode_tanpa_titik": "9502122005",
+    "nama": "TAPASIK DUA BAPENKA (TAPASIK DUA)",
+    "nama_normal": "Tapasik Dua Bapenka (tapasik Dua)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502",
+    "kecamatan_id": "950212",
+    "pos_code": "99414"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "9105072010",
+    "kode": "91.05.07.2010",
+    "kode_tanpa_titik": "9105072010",
+    "nama": "DOREIMANONA",
+    "nama_normal": "Doreimanona",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9105",
+    "kecamatan_id": "910507",
+    "pos_code": "98645"
+  },
+  {
+    "id": "9105072006",
+    "kode": "91.05.07.2006",
+    "kode_tanpa_titik": "9105072006",
+    "nama": "KIRIYOU (KIRIYOW)",
+    "nama_normal": "Kiriyou (kiriyow)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9105",
+    "kecamatan_id": "910507",
+    "pos_code": "98645"
+  },
+  {
+    "id": "9105072009",
+    "kode": "91.05.07.2009",
+    "kode_tanpa_titik": "9105072009",
+    "nama": "ROSWARI (ARTANENG)",
+    "nama_normal": "Roswari (artaneng)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9105",
+    "kecamatan_id": "910507",
+    "pos_code": "98645"
+  },
+  {
+    "id": "9105072003",
+    "kode": "91.05.07.2003",
+    "kode_tanpa_titik": "9105072003",
+    "nama": "SAMBRAWAI (SAMRAWAI)",
+    "nama_normal": "Sambrawai (samrawai)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9105",
+    "kecamatan_id": "910507",
+    "pos_code": "98645"
+  },
+  {
+    "id": "9105072007",
+    "kode": "91.05.07.2007",
+    "kode_tanpa_titik": "9105072007",
+    "nama": "SOROMASEN (SOROMASEM)",
+    "nama_normal": "Soromasen (soromasem)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9105",
+    "kecamatan_id": "910507",
+    "pos_code": "98645"
+  },
+  {
+    "id": "9105072001",
+    "kode": "91.05.07.2001",
+    "kode_tanpa_titik": "9105072001",
+    "nama": "TINDARET",
+    "nama_normal": "Tindaret",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9105",
+    "kecamatan_id": "910507",
+    "pos_code": "98645"
+  },
+  {
+    "id": "9105072002",
+    "kode": "91.05.07.2002",
+    "kode_tanpa_titik": "9105072002",
+    "nama": "YOBI",
+    "nama_normal": "Yobi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9105",
+    "kecamatan_id": "910507",
+    "pos_code": "98645"
+  }
+]

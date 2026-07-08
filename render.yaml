@@ -1,0 +1,43 @@
+# ============================================
+# TenRusl API - Render Configuration
+# ============================================
+# Deploy menggunakan: render deploy
+# Atau connect ke GitHub repository
+# ============================================
+
+services:
+  - type: web
+    name: tenrusl-api
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    env: docker
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 3000
+      - key: TENRUSL_VERSION
+        value: 1.0.1
+      - key: TENRUSL_DATA_VERSION
+        value: v1.0.1
+      - key: TENRUSL_DATA_DIR
+        value: ./public/data/v1.0.1
+      - key: TENRUSL_CACHE_ENABLED
+        value: "true"
+      - key: TENRUSL_CACHE_TTL
+        value: "3600"
+    healthCheckPath: /api/v1/health
+    healthCheckPolicy:
+      interval: 30
+      timeout: 5
+      threshold: 3
+      gracePeriod: 10
+    autoDeploy: true
+    branch: main
+    region: oregon
+    disk:
+      name: tenrusl-data
+      mountPath: /app/public/data
+      sizeGB: 1

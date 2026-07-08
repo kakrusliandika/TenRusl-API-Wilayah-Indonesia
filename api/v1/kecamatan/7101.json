@@ -1,0 +1,152 @@
+[
+  {
+    "id": "710132",
+    "kode": "71.01.32",
+    "kode_tanpa_titik": "710132",
+    "nama": "BILALANG",
+    "nama_normal": "Bilalang",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7101"
+  },
+  {
+    "id": "710113",
+    "kode": "71.01.13",
+    "kode_tanpa_titik": "710113",
+    "nama": "BOLAANG",
+    "nama_normal": "Bolaang",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7101"
+  },
+  {
+    "id": "710131",
+    "kode": "71.01.31",
+    "kode_tanpa_titik": "710131",
+    "nama": "BOLAANG TIMUR",
+    "nama_normal": "Bolaang Timur",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7101"
+  },
+  {
+    "id": "710134",
+    "kode": "71.01.34",
+    "kode_tanpa_titik": "710134",
+    "nama": "DUMOGA TENGGARA",
+    "nama_normal": "Dumoga Tenggara",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7101"
+  },
+  {
+    "id": "710110",
+    "kode": "71.01.10",
+    "kode_tanpa_titik": "710110",
+    "nama": "DUMOGA TIMUR",
+    "nama_normal": "Dumoga Timur",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7101"
+  },
+  {
+    "id": "710111",
+    "kode": "71.01.11",
+    "kode_tanpa_titik": "710111",
+    "nama": "DUMOGA UTARA",
+    "nama_normal": "Dumoga Utara",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7101"
+  },
+  {
+    "id": "710133",
+    "kode": "71.01.33",
+    "kode_tanpa_titik": "710133",
+    "nama": "DUMOGA",
+    "nama_normal": "Dumoga",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7101"
+  },
+  {
+    "id": "710109",
+    "kode": "71.01.09",
+    "kode_tanpa_titik": "710109",
+    "nama": "DUMOGA BARAT",
+    "nama_normal": "Dumoga Barat",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7101"
+  },
+  {
+    "id": "710135",
+    "kode": "71.01.35",
+    "kode_tanpa_titik": "710135",
+    "nama": "DUMOGA TENGAH",
+    "nama_normal": "Dumoga Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7101"
+  },
+  {
+    "id": "710112",
+    "kode": "71.01.12",
+    "kode_tanpa_titik": "710112",
+    "nama": "LOLAK",
+    "nama_normal": "Lolak",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7101"
+  },
+  {
+    "id": "710114",
+    "kode": "71.01.14",
+    "kode_tanpa_titik": "710114",
+    "nama": "LOLAYAN",
+    "nama_normal": "Lolayan",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7101"
+  },
+  {
+    "id": "710119",
+    "kode": "71.01.19",
+    "kode_tanpa_titik": "710119",
+    "nama": "PASSI BARAT",
+    "nama_normal": "Passi Barat",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7101"
+  },
+  {
+    "id": "710122",
+    "kode": "71.01.22",
+    "kode_tanpa_titik": "710122",
+    "nama": "PASSI TIMUR",
+    "nama_normal": "Passi Timur",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7101"
+  },
+  {
+    "id": "710105",
+    "kode": "71.01.05",
+    "kode_tanpa_titik": "710105",
+    "nama": "SANG TOMBOLANG",
+    "nama_normal": "Sang Tombolang",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7101"
+  },
+  {
+    "id": "710120",
+    "kode": "71.01.20",
+    "kode_tanpa_titik": "710120",
+    "nama": "POIGAR",
+    "nama_normal": "Poigar",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7101"
+  }
+]

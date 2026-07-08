@@ -1,0 +1,142 @@
+[
+  {
+    "id": "130208",
+    "kode": "13.02.08",
+    "kode_tanpa_titik": "130208",
+    "nama": "BUKIT SUNDI",
+    "nama_normal": "Bukit Sundi",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1302"
+  },
+  {
+    "id": "130209",
+    "kode": "13.02.09",
+    "kode_tanpa_titik": "130209",
+    "nama": "IX KOTO SUNGAI LASI",
+    "nama_normal": "Ix Koto Sungai Lasi",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1302"
+  },
+  {
+    "id": "130207",
+    "kode": "13.02.07",
+    "kode_tanpa_titik": "130207",
+    "nama": "GUNUNG TALANG",
+    "nama_normal": "Gunung Talang",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1302"
+  },
+  {
+    "id": "130217",
+    "kode": "13.02.17",
+    "kode_tanpa_titik": "130217",
+    "nama": "HILIRAN GUMANTI",
+    "nama_normal": "Hiliran Gumanti",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1302"
+  },
+  {
+    "id": "130219",
+    "kode": "13.02.19",
+    "kode_tanpa_titik": "130219",
+    "nama": "DANAU KEMBAR",
+    "nama_normal": "Danau Kembar",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1302"
+  },
+  {
+    "id": "130213",
+    "kode": "13.02.13",
+    "kode_tanpa_titik": "130213",
+    "nama": "JUNJUNG SIRIH",
+    "nama_normal": "Junjung Sirih",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1302"
+  },
+  {
+    "id": "130206",
+    "kode": "13.02.06",
+    "kode_tanpa_titik": "130206",
+    "nama": "LEMBANG JAYA",
+    "nama_normal": "Lembang Jaya",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1302"
+  },
+  {
+    "id": "130204",
+    "kode": "13.02.04",
+    "kode_tanpa_titik": "130204",
+    "nama": "LEMBAH GUMANTI",
+    "nama_normal": "Lembah Gumanti",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1302"
+  },
+  {
+    "id": "130210",
+    "kode": "13.02.10",
+    "kode_tanpa_titik": "130210",
+    "nama": "KUBUNG",
+    "nama_normal": "Kubung",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1302"
+  },
+  {
+    "id": "130205",
+    "kode": "13.02.05",
+    "kode_tanpa_titik": "130205",
+    "nama": "PAYUNG SEKAKI",
+    "nama_normal": "Payung Sekaki",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1302"
+  },
+  {
+    "id": "130203",
+    "kode": "13.02.03",
+    "kode_tanpa_titik": "130203",
+    "nama": "PANTAI CERMIN",
+    "nama_normal": "Pantai Cermin",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1302"
+  },
+  {
+    "id": "130218",
+    "kode": "13.02.18",
+    "kode_tanpa_titik": "130218",
+    "nama": "TIGO LURAH",
+    "nama_normal": "Tigo Lurah",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1302"
+  },
+  {
+    "id": "130212",
+    "kode": "13.02.12",
+    "kode_tanpa_titik": "130212",
+    "nama": "X KOTO DIATAS",
+    "nama_normal": "X Koto Diatas",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1302"
+  },
+  {
+    "id": "130211",
+    "kode": "13.02.11",
+    "kode_tanpa_titik": "130211",
+    "nama": "X KOTO SINGKARAK",
+    "nama_normal": "X Koto Singkarak",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1302"
+  }
+]

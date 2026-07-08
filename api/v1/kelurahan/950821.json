@@ -1,0 +1,80 @@
+[
+  {
+    "id": "9508212002",
+    "kode": "95.08.21.2002",
+    "kode_tanpa_titik": "9508212002",
+    "nama": "BAKLEMA",
+    "nama_normal": "Baklema",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9508",
+    "kecamatan_id": "950821",
+    "pos_code": "99905"
+  },
+  {
+    "id": "9508212005",
+    "kode": "95.08.21.2005",
+    "kode_tanpa_titik": "9508212005",
+    "nama": "EMBUKLEM",
+    "nama_normal": "Embuklem",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9508",
+    "kecamatan_id": "950821",
+    "pos_code": "99905"
+  },
+  {
+    "id": "9508212001",
+    "kode": "95.08.21.2001",
+    "kode_tanpa_titik": "9508212001",
+    "nama": "INIYE",
+    "nama_normal": "Iniye",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9508",
+    "kecamatan_id": "950821",
+    "pos_code": "99905"
+  },
+  {
+    "id": "9508212003",
+    "kode": "95.08.21.2003",
+    "kode_tanpa_titik": "9508212003",
+    "nama": "KIBENDUMU",
+    "nama_normal": "Kibendumu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9508",
+    "kecamatan_id": "950821",
+    "pos_code": "99905"
+  },
+  {
+    "id": "9508212006",
+    "kode": "95.08.21.2006",
+    "kode_tanpa_titik": "9508212006",
+    "nama": "KOSOBAK",
+    "nama_normal": "Kosobak",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9508",
+    "kecamatan_id": "950821",
+    "pos_code": "99905"
+  },
+  {
+    "id": "9508212004",
+    "kode": "95.08.21.2004",
+    "kode_tanpa_titik": "9508212004",
+    "nama": "SIMIYE",
+    "nama_normal": "Simiye",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9508",
+    "kecamatan_id": "950821",
+    "pos_code": "99905"
+  }
+]

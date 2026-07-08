@@ -1,0 +1,41 @@
+[
+  {
+    "id": "9207112003",
+    "kode": "92.07.11.2003",
+    "kode_tanpa_titik": "9207112003",
+    "nama": "SYEIWAR",
+    "nama_normal": "Syeiwar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9207",
+    "kecamatan_id": "920711",
+    "pos_code": "98332"
+  },
+  {
+    "id": "9207112001",
+    "kode": "92.07.11.2001",
+    "kode_tanpa_titik": "9207112001",
+    "nama": "WAPRAK",
+    "nama_normal": "Waprak",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9207",
+    "kecamatan_id": "920711",
+    "pos_code": "98332"
+  },
+  {
+    "id": "9207112002",
+    "kode": "92.07.11.2002",
+    "kode_tanpa_titik": "9207112002",
+    "nama": "YOMBER",
+    "nama_normal": "Yomber",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9207",
+    "kecamatan_id": "920711",
+    "pos_code": "98332"
+  }
+]

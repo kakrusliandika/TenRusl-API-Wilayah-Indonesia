@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3172031001",
+    "kode": "31.72.03.1001",
+    "kode_tanpa_titik": "3172031001",
+    "nama": "KOJA (UTARA, SELATAN)",
+    "nama_normal": "Koja (utara, Selatan)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3172",
+    "kecamatan_id": "317203",
+    "pos_code": "14210"
+  },
+  {
+    "id": "3172031003",
+    "kode": "31.72.03.1003",
+    "kode_tanpa_titik": "3172031003",
+    "nama": "LAGOA",
+    "nama_normal": "Lagoa",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3172",
+    "kecamatan_id": "317203",
+    "pos_code": "14270"
+  },
+  {
+    "id": "3172031006",
+    "kode": "31.72.03.1006",
+    "kode_tanpa_titik": "3172031006",
+    "nama": "RAWA BADAK SELATAN",
+    "nama_normal": "Rawa Badak Selatan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3172",
+    "kecamatan_id": "317203",
+    "pos_code": "14230"
+  },
+  {
+    "id": "3172031004",
+    "kode": "31.72.03.1004",
+    "kode_tanpa_titik": "3172031004",
+    "nama": "RAWA BADAK UTARA",
+    "nama_normal": "Rawa Badak Utara",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3172",
+    "kecamatan_id": "317203",
+    "pos_code": "14230"
+  },
+  {
+    "id": "3172031005",
+    "kode": "31.72.03.1005",
+    "kode_tanpa_titik": "3172031005",
+    "nama": "TUGU SELATAN",
+    "nama_normal": "Tugu Selatan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3172",
+    "kecamatan_id": "317203",
+    "pos_code": "14260"
+  },
+  {
+    "id": "3172031002",
+    "kode": "31.72.03.1002",
+    "kode_tanpa_titik": "3172031002",
+    "nama": "TUGU UTARA",
+    "nama_normal": "Tugu Utara",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3172",
+    "kecamatan_id": "317203",
+    "pos_code": "14260"
+  }
+]

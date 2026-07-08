@@ -1,0 +1,80 @@
+[
+  {
+    "id": "6111052006",
+    "kode": "61.11.05.2006",
+    "kode_tanpa_titik": "6111052006",
+    "nama": "DURIAN SEBATANG",
+    "nama_normal": "Durian Sebatang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6111",
+    "kecamatan_id": "611105",
+    "pos_code": "78857"
+  },
+  {
+    "id": "6111052004",
+    "kode": "61.11.05.2004",
+    "kode_tanpa_titik": "6111052004",
+    "nama": "PODORUKUN (PODO RUKUN)",
+    "nama_normal": "Podorukun (podo Rukun)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6111",
+    "kecamatan_id": "611105",
+    "pos_code": "78857"
+  },
+  {
+    "id": "6111052005",
+    "kode": "61.11.05.2005",
+    "kode_tanpa_titik": "6111052005",
+    "nama": "SEI/SUNGAI SEPETI",
+    "nama_normal": "Sei/sungai Sepeti",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6111",
+    "kecamatan_id": "611105",
+    "pos_code": "78857"
+  },
+  {
+    "id": "6111052001",
+    "kode": "61.11.05.2001",
+    "kode_tanpa_titik": "6111052001",
+    "nama": "SEPONTI JAYA",
+    "nama_normal": "Seponti Jaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6111",
+    "kecamatan_id": "611105",
+    "pos_code": "78857"
+  },
+  {
+    "id": "6111052002",
+    "kode": "61.11.05.2002",
+    "kode_tanpa_titik": "6111052002",
+    "nama": "TELAGA ARUM",
+    "nama_normal": "Telaga Arum",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6111",
+    "kecamatan_id": "611105",
+    "pos_code": "78857"
+  },
+  {
+    "id": "6111052003",
+    "kode": "61.11.05.2003",
+    "kode_tanpa_titik": "6111052003",
+    "nama": "WONOREJO",
+    "nama_normal": "Wonorejo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6111",
+    "kecamatan_id": "611105",
+    "pos_code": "78857"
+  }
+]

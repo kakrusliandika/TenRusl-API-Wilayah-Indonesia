@@ -1,0 +1,112 @@
+[
+  {
+    "id": "741302",
+    "kode": "74.13.02",
+    "kode_tanpa_titik": "741302",
+    "nama": "BARANGKA",
+    "nama_normal": "Barangka",
+    "level": "kecamatan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7413"
+  },
+  {
+    "id": "741303",
+    "kode": "74.13.03",
+    "kode_tanpa_titik": "741303",
+    "nama": "LAWA",
+    "nama_normal": "Lawa",
+    "level": "kecamatan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7413"
+  },
+  {
+    "id": "741306",
+    "kode": "74.13.06",
+    "kode_tanpa_titik": "741306",
+    "nama": "MAGINTI",
+    "nama_normal": "Maginti",
+    "level": "kecamatan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7413"
+  },
+  {
+    "id": "741310",
+    "kode": "74.13.10",
+    "kode_tanpa_titik": "741310",
+    "nama": "KUSAMBI",
+    "nama_normal": "Kusambi",
+    "level": "kecamatan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7413"
+  },
+  {
+    "id": "741311",
+    "kode": "74.13.11",
+    "kode_tanpa_titik": "741311",
+    "nama": "NAPANO KUSAMBI",
+    "nama_normal": "Napano Kusambi",
+    "level": "kecamatan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7413"
+  },
+  {
+    "id": "741301",
+    "kode": "74.13.01",
+    "kode_tanpa_titik": "741301",
+    "nama": "SAWERIGADI",
+    "nama_normal": "Sawerigadi",
+    "level": "kecamatan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7413"
+  },
+  {
+    "id": "741309",
+    "kode": "74.13.09",
+    "kode_tanpa_titik": "741309",
+    "nama": "TIWORO KEPULAUAN",
+    "nama_normal": "Tiworo Kepulauan",
+    "level": "kecamatan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7413"
+  },
+  {
+    "id": "741305",
+    "kode": "74.13.05",
+    "kode_tanpa_titik": "741305",
+    "nama": "TIWORO SELATAN",
+    "nama_normal": "Tiworo Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7413"
+  },
+  {
+    "id": "741307",
+    "kode": "74.13.07",
+    "kode_tanpa_titik": "741307",
+    "nama": "TIWORO TENGAH",
+    "nama_normal": "Tiworo Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7413"
+  },
+  {
+    "id": "741308",
+    "kode": "74.13.08",
+    "kode_tanpa_titik": "741308",
+    "nama": "TIWORO UTARA",
+    "nama_normal": "Tiworo Utara",
+    "level": "kecamatan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7413"
+  },
+  {
+    "id": "741304",
+    "kode": "74.13.04",
+    "kode_tanpa_titik": "741304",
+    "nama": "WADAGA",
+    "nama_normal": "Wadaga",
+    "level": "kecamatan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7413"
+  }
+]

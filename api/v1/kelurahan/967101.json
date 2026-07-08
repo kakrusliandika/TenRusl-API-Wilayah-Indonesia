@@ -1,0 +1,54 @@
+[
+  {
+    "id": "9671011002",
+    "kode": "96.71.01.1002",
+    "kode_tanpa_titik": "9671011002",
+    "nama": "KLADEMAK",
+    "nama_normal": "Klademak",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9671",
+    "kecamatan_id": "967101",
+    "pos_code": "98416"
+  },
+  {
+    "id": "9671011007",
+    "kode": "96.71.01.1007",
+    "kode_tanpa_titik": "9671011007",
+    "nama": "KOFKERBU",
+    "nama_normal": "Kofkerbu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9671",
+    "kecamatan_id": "967101",
+    "pos_code": "98416"
+  },
+  {
+    "id": "9671011008",
+    "kode": "96.71.01.1008",
+    "kode_tanpa_titik": "9671011008",
+    "nama": "REMU",
+    "nama_normal": "Remu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9671",
+    "kecamatan_id": "967101",
+    "pos_code": "98416"
+  },
+  {
+    "id": "9671011001",
+    "kode": "96.71.01.1001",
+    "kode_tanpa_titik": "9671011001",
+    "nama": "REMU UTARA",
+    "nama_normal": "Remu Utara",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9671",
+    "kecamatan_id": "967101",
+    "pos_code": "98416"
+  }
+]

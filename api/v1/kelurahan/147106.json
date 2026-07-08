@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1471061013",
+    "kode": "14.71.06.1013",
+    "kode_tanpa_titik": "1471061013",
+    "nama": "AGROWISATA",
+    "nama_normal": "Agrowisata",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1471",
+    "kecamatan_id": "147106",
+    "pos_code": "28264"
+  },
+  {
+    "id": "1471061012",
+    "kode": "14.71.06.1012",
+    "kode_tanpa_titik": "1471061012",
+    "nama": "MAHARANI",
+    "nama_normal": "Maharani",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1471",
+    "kecamatan_id": "147106",
+    "pos_code": "28264"
+  },
+  {
+    "id": "1471061010",
+    "kode": "14.71.06.1010",
+    "kode_tanpa_titik": "1471061010",
+    "nama": "MUARAFAJAR BARAT",
+    "nama_normal": "Muarafajar Barat",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1471",
+    "kecamatan_id": "147106",
+    "pos_code": "28267"
+  },
+  {
+    "id": "1471061005",
+    "kode": "14.71.06.1005",
+    "kode_tanpa_titik": "1471061005",
+    "nama": "MUARAFAJAR TIMUR",
+    "nama_normal": "Muarafajar Timur",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1471",
+    "kecamatan_id": "147106",
+    "pos_code": "28267"
+  },
+  {
+    "id": "1471061011",
+    "kode": "14.71.06.1011",
+    "kode_tanpa_titik": "1471061011",
+    "nama": "RANTAUPANJANG",
+    "nama_normal": "Rantaupanjang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1471",
+    "kecamatan_id": "147106",
+    "pos_code": "28264"
+  },
+  {
+    "id": "1471061003",
+    "kode": "14.71.06.1003",
+    "kode_tanpa_titik": "1471061003",
+    "nama": "RUMBAI BUKIT",
+    "nama_normal": "Rumbai Bukit",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1471",
+    "kecamatan_id": "147106",
+    "pos_code": "28264"
+  }
+]

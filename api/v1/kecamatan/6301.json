@@ -1,0 +1,112 @@
+[
+  {
+    "id": "630111",
+    "kode": "63.01.11",
+    "kode_tanpa_titik": "630111",
+    "nama": "BUMI MAKMUR",
+    "nama_normal": "Bumi Makmur",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6301"
+  },
+  {
+    "id": "630110",
+    "kode": "63.01.10",
+    "kode_tanpa_titik": "630110",
+    "nama": "BAJUIN",
+    "nama_normal": "Bajuin",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6301"
+  },
+  {
+    "id": "630105",
+    "kode": "63.01.05",
+    "kode_tanpa_titik": "630105",
+    "nama": "BATI BATI",
+    "nama_normal": "Bati Bati",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6301"
+  },
+  {
+    "id": "630109",
+    "kode": "63.01.09",
+    "kode_tanpa_titik": "630109",
+    "nama": "BATU AMPAR",
+    "nama_normal": "Batu Ampar",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6301"
+  },
+  {
+    "id": "630102",
+    "kode": "63.01.02",
+    "kode_tanpa_titik": "630102",
+    "nama": "JORONG",
+    "nama_normal": "Jorong",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6301"
+  },
+  {
+    "id": "630107",
+    "kode": "63.01.07",
+    "kode_tanpa_titik": "630107",
+    "nama": "KINTAP",
+    "nama_normal": "Kintap",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6301"
+  },
+  {
+    "id": "630104",
+    "kode": "63.01.04",
+    "kode_tanpa_titik": "630104",
+    "nama": "KURAU",
+    "nama_normal": "Kurau",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6301"
+  },
+  {
+    "id": "630106",
+    "kode": "63.01.06",
+    "kode_tanpa_titik": "630106",
+    "nama": "PANYIPATAN",
+    "nama_normal": "Panyipatan",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6301"
+  },
+  {
+    "id": "630103",
+    "kode": "63.01.03",
+    "kode_tanpa_titik": "630103",
+    "nama": "PELAIHARI",
+    "nama_normal": "Pelaihari",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6301"
+  },
+  {
+    "id": "630101",
+    "kode": "63.01.01",
+    "kode_tanpa_titik": "630101",
+    "nama": "TAKISUNG",
+    "nama_normal": "Takisung",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6301"
+  },
+  {
+    "id": "630108",
+    "kode": "63.01.08",
+    "kode_tanpa_titik": "630108",
+    "nama": "TAMBANG ULANG",
+    "nama_normal": "Tambang Ulang",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6301"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1971051007",
+    "kode": "19.71.05.1007",
+    "kode_tanpa_titik": "1971051007",
+    "nama": "AIR KEPALA TUJUH",
+    "nama_normal": "Air Kepala Tujuh",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1971",
+    "kecamatan_id": "197105",
+    "pos_code": "33123"
+  },
+  {
+    "id": "1971051002",
+    "kode": "19.71.05.1002",
+    "kode_tanpa_titik": "1971051002",
+    "nama": "BUKITMERAPIN (BUKIT MERAPIN / BUKIT MERAPEN)",
+    "nama_normal": "Bukitmerapin (bukit Merapin / Bukit Merapen)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1971",
+    "kecamatan_id": "197105",
+    "pos_code": "33123"
+  },
+  {
+    "id": "1971051004",
+    "kode": "19.71.05.1004",
+    "kode_tanpa_titik": "1971051004",
+    "nama": "BUKITSARI (BUKIT SARI)",
+    "nama_normal": "Bukitsari (bukit Sari)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1971",
+    "kecamatan_id": "197105",
+    "pos_code": "33123"
+  },
+  {
+    "id": "1971051006",
+    "kode": "19.71.05.1006",
+    "kode_tanpa_titik": "1971051006",
+    "nama": "KACANG PEDANG",
+    "nama_normal": "Kacang Pedang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1971",
+    "kecamatan_id": "197105",
+    "pos_code": "33125"
+  },
+  {
+    "id": "1971051001",
+    "kode": "19.71.05.1001",
+    "kode_tanpa_titik": "1971051001",
+    "nama": "TAMAN BUNGA",
+    "nama_normal": "Taman Bunga",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1971",
+    "kecamatan_id": "197105",
+    "pos_code": "33123"
+  },
+  {
+    "id": "1971051005",
+    "kode": "19.71.05.1005",
+    "kode_tanpa_titik": "1971051005",
+    "nama": "TUA TUNU (TUA TUNU INDAH)",
+    "nama_normal": "Tua Tunu (tua Tunu Indah)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1971",
+    "kecamatan_id": "197105",
+    "pos_code": "33124"
+  }
+]

@@ -1,0 +1,172 @@
+[
+  {
+    "id": "620205",
+    "kode": "62.02.05",
+    "kode_tanpa_titik": "620205",
+    "nama": "BAAMANG",
+    "nama_normal": "Baamang",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6202"
+  },
+  {
+    "id": "620215",
+    "kode": "62.02.15",
+    "kode_tanpa_titik": "620215",
+    "nama": "BUKIT SANTUAI (BUKIT SANTUEI)",
+    "nama_normal": "Bukit Santuai (bukit Santuei)",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6202"
+  },
+  {
+    "id": "620210",
+    "kode": "62.02.10",
+    "kode_tanpa_titik": "620210",
+    "nama": "ANTANG KALANG",
+    "nama_normal": "Antang Kalang",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6202"
+  },
+  {
+    "id": "620202",
+    "kode": "62.02.02",
+    "kode_tanpa_titik": "620202",
+    "nama": "CEMPAGA",
+    "nama_normal": "Cempaga",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6202"
+  },
+  {
+    "id": "620213",
+    "kode": "62.02.13",
+    "kode_tanpa_titik": "620213",
+    "nama": "CEMPAGA HULU",
+    "nama_normal": "Cempaga Hulu",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6202"
+  },
+  {
+    "id": "620201",
+    "kode": "62.02.01",
+    "kode_tanpa_titik": "620201",
+    "nama": "KOTA BESI",
+    "nama_normal": "Kota Besi",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6202"
+  },
+  {
+    "id": "620206",
+    "kode": "62.02.06",
+    "kode_tanpa_titik": "620206",
+    "nama": "MENTAWA BARU KETAPANG",
+    "nama_normal": "Mentawa Baru Ketapang",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6202"
+  },
+  {
+    "id": "620208",
+    "kode": "62.02.08",
+    "kode_tanpa_titik": "620208",
+    "nama": "MENTAYA HILIR SELATAN",
+    "nama_normal": "Mentaya Hilir Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6202"
+  },
+  {
+    "id": "620207",
+    "kode": "62.02.07",
+    "kode_tanpa_titik": "620207",
+    "nama": "MENTAYA HILIR UTARA",
+    "nama_normal": "Mentaya Hilir Utara",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6202"
+  },
+  {
+    "id": "620203",
+    "kode": "62.02.03",
+    "kode_tanpa_titik": "620203",
+    "nama": "MENTAYA HULU",
+    "nama_normal": "Mentaya Hulu",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6202"
+  },
+  {
+    "id": "620204",
+    "kode": "62.02.04",
+    "kode_tanpa_titik": "620204",
+    "nama": "PARENGGEAN",
+    "nama_normal": "Parenggean",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6202"
+  },
+  {
+    "id": "620209",
+    "kode": "62.02.09",
+    "kode_tanpa_titik": "620209",
+    "nama": "PULAU HANAUT",
+    "nama_normal": "Pulau Hanaut",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6202"
+  },
+  {
+    "id": "620212",
+    "kode": "62.02.12",
+    "kode_tanpa_titik": "620212",
+    "nama": "SERANAU",
+    "nama_normal": "Seranau",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6202"
+  },
+  {
+    "id": "620216",
+    "kode": "62.02.16",
+    "kode_tanpa_titik": "620216",
+    "nama": "TUALAN HULU",
+    "nama_normal": "Tualan Hulu",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6202"
+  },
+  {
+    "id": "620217",
+    "kode": "62.02.17",
+    "kode_tanpa_titik": "620217",
+    "nama": "TELAGA ANTANG",
+    "nama_normal": "Telaga Antang",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6202"
+  },
+  {
+    "id": "620214",
+    "kode": "62.02.14",
+    "kode_tanpa_titik": "620214",
+    "nama": "TELAWANG",
+    "nama_normal": "Telawang",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6202"
+  },
+  {
+    "id": "620211",
+    "kode": "62.02.11",
+    "kode_tanpa_titik": "620211",
+    "nama": "TELUK SAMPIT",
+    "nama_normal": "Teluk Sampit",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6202"
+  }
+]

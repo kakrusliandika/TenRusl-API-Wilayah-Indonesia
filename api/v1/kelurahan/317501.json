@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3175011003",
+    "kode": "31.75.01.1003",
+    "kode_tanpa_titik": "3175011003",
+    "nama": "KAYU MANIS",
+    "nama_normal": "Kayu Manis",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3175",
+    "kecamatan_id": "317501",
+    "pos_code": "13130"
+  },
+  {
+    "id": "3175011005",
+    "kode": "31.75.01.1005",
+    "kode_tanpa_titik": "3175011005",
+    "nama": "KEBON MANGGIS",
+    "nama_normal": "Kebon Manggis",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3175",
+    "kecamatan_id": "317501",
+    "pos_code": "13150"
+  },
+  {
+    "id": "3175011004",
+    "kode": "31.75.01.1004",
+    "kode_tanpa_titik": "3175011004",
+    "nama": "PALMERIAM (PAL MERIAM)",
+    "nama_normal": "Palmeriam (pal Meriam)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3175",
+    "kecamatan_id": "317501",
+    "pos_code": "13140"
+  },
+  {
+    "id": "3175011001",
+    "kode": "31.75.01.1001",
+    "kode_tanpa_titik": "3175011001",
+    "nama": "PISANGAN BARU",
+    "nama_normal": "Pisangan Baru",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3175",
+    "kecamatan_id": "317501",
+    "pos_code": "13110"
+  },
+  {
+    "id": "3175011006",
+    "kode": "31.75.01.1006",
+    "kode_tanpa_titik": "3175011006",
+    "nama": "UTAN KAYU SELATAN",
+    "nama_normal": "Utan Kayu Selatan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3175",
+    "kecamatan_id": "317501",
+    "pos_code": "13120"
+  },
+  {
+    "id": "3175011002",
+    "kode": "31.75.01.1002",
+    "kode_tanpa_titik": "3175011002",
+    "nama": "UTAN KAYU UTARA",
+    "nama_normal": "Utan Kayu Utara",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3175",
+    "kecamatan_id": "317501",
+    "pos_code": "13120"
+  }
+]

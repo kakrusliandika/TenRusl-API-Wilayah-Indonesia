@@ -1,0 +1,93 @@
+[
+  {
+    "id": "9103022006",
+    "kode": "91.03.02.2006",
+    "kode_tanpa_titik": "9103022006",
+    "nama": "NENDALI",
+    "nama_normal": "Nendali",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9103",
+    "kecamatan_id": "910302",
+    "pos_code": "99359"
+  },
+  {
+    "id": "9103022001",
+    "kode": "91.03.02.2001",
+    "kode_tanpa_titik": "9103022001",
+    "nama": "NOLOKLA",
+    "nama_normal": "Nolokla",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9103",
+    "kecamatan_id": "910302",
+    "pos_code": "99359"
+  },
+  {
+    "id": "9103022002",
+    "kode": "91.03.02.2002",
+    "kode_tanpa_titik": "9103022002",
+    "nama": "PUAY (PUAI)",
+    "nama_normal": "Puay (puai)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9103",
+    "kecamatan_id": "910302",
+    "pos_code": "99359"
+  },
+  {
+    "id": "9103022007",
+    "kode": "91.03.02.2007",
+    "kode_tanpa_titik": "9103022007",
+    "nama": "YOKIWA",
+    "nama_normal": "Yokiwa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9103",
+    "kecamatan_id": "910302",
+    "pos_code": "99359"
+  },
+  {
+    "id": "9103022004",
+    "kode": "91.03.02.2004",
+    "kode_tanpa_titik": "9103022004",
+    "nama": "ASEI BESAR",
+    "nama_normal": "Asei Besar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9103",
+    "kecamatan_id": "910302",
+    "pos_code": "99359"
+  },
+  {
+    "id": "9103022005",
+    "kode": "91.03.02.2005",
+    "kode_tanpa_titik": "9103022005",
+    "nama": "ASEI KECIL",
+    "nama_normal": "Asei Kecil",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9103",
+    "kecamatan_id": "910302",
+    "pos_code": "99359"
+  },
+  {
+    "id": "9103022003",
+    "kode": "91.03.02.2003",
+    "kode_tanpa_titik": "9103022003",
+    "nama": "AYAPO (ITAKIWA)",
+    "nama_normal": "Ayapo (itakiwa)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9103",
+    "kecamatan_id": "910302",
+    "pos_code": "99359"
+  }
+]

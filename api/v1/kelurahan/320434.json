@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3204342005",
+    "kode": "32.04.34.2005",
+    "kode_tanpa_titik": "3204342005",
+    "nama": "BOJONGEMAS",
+    "nama_normal": "Bojongemas",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3204",
+    "kecamatan_id": "320434",
+    "pos_code": "40375"
+  },
+  {
+    "id": "3204342003",
+    "kode": "32.04.34.2003",
+    "kode_tanpa_titik": "3204342003",
+    "nama": "CIBODAS",
+    "nama_normal": "Cibodas",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3204",
+    "kecamatan_id": "320434",
+    "pos_code": "40375"
+  },
+  {
+    "id": "3204342007",
+    "kode": "32.04.34.2007",
+    "kode_tanpa_titik": "3204342007",
+    "nama": "LANGENSARI",
+    "nama_normal": "Langensari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3204",
+    "kecamatan_id": "320434",
+    "pos_code": "40375"
+  },
+  {
+    "id": "3204342006",
+    "kode": "32.04.34.2006",
+    "kode_tanpa_titik": "3204342006",
+    "nama": "PADAMUKTI",
+    "nama_normal": "Padamukti",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3204",
+    "kecamatan_id": "320434",
+    "pos_code": "40375"
+  },
+  {
+    "id": "3204342004",
+    "kode": "32.04.34.2004",
+    "kode_tanpa_titik": "3204342004",
+    "nama": "PANYADAP",
+    "nama_normal": "Panyadap",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3204",
+    "kecamatan_id": "320434",
+    "pos_code": "40375"
+  },
+  {
+    "id": "3204342001",
+    "kode": "32.04.34.2001",
+    "kode_tanpa_titik": "3204342001",
+    "nama": "RANCAKASUMBA",
+    "nama_normal": "Rancakasumba",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3204",
+    "kecamatan_id": "320434",
+    "pos_code": "40375"
+  },
+  {
+    "id": "3204342002",
+    "kode": "32.04.34.2002",
+    "kode_tanpa_titik": "3204342002",
+    "nama": "SOLOKANJERUK (SOLOKAN JERUK)",
+    "nama_normal": "Solokanjeruk (solokan Jeruk)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3204",
+    "kecamatan_id": "320434",
+    "pos_code": "40375"
+  }
+]

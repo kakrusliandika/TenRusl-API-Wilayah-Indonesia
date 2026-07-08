@@ -1,0 +1,112 @@
+[
+  {
+    "id": "911509",
+    "kode": "91.15.09",
+    "kode_tanpa_titik": "911509",
+    "nama": "INGGERUS",
+    "nama_normal": "Inggerus",
+    "level": "kecamatan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9115"
+  },
+  {
+    "id": "911513",
+    "kode": "91.15.13",
+    "kode_tanpa_titik": "911513",
+    "nama": "DEMBA",
+    "nama_normal": "Demba",
+    "level": "kecamatan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9115"
+  },
+  {
+    "id": "911510",
+    "kode": "91.15.10",
+    "kode_tanpa_titik": "911510",
+    "nama": "KIRIHI",
+    "nama_normal": "Kirihi",
+    "level": "kecamatan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9115"
+  },
+  {
+    "id": "911503",
+    "kode": "91.15.03",
+    "kode_tanpa_titik": "911503",
+    "nama": "MASIREI",
+    "nama_normal": "Masirei",
+    "level": "kecamatan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9115"
+  },
+  {
+    "id": "911511",
+    "kode": "91.15.11",
+    "kode_tanpa_titik": "911511",
+    "nama": "OUDATE",
+    "nama_normal": "Oudate",
+    "level": "kecamatan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9115"
+  },
+  {
+    "id": "911507",
+    "kode": "91.15.07",
+    "kode_tanpa_titik": "911507",
+    "nama": "RISEI SAYATI",
+    "nama_normal": "Risei Sayati",
+    "level": "kecamatan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9115"
+  },
+  {
+    "id": "911515",
+    "kode": "91.15.15",
+    "kode_tanpa_titik": "911515",
+    "nama": "SOYOI MAMBAI",
+    "nama_normal": "Soyoi Mambai",
+    "level": "kecamatan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9115"
+  },
+  {
+    "id": "911508",
+    "kode": "91.15.08",
+    "kode_tanpa_titik": "911508",
+    "nama": "UREI FAISEI",
+    "nama_normal": "Urei Faisei",
+    "level": "kecamatan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9115"
+  },
+  {
+    "id": "911514",
+    "kode": "91.15.14",
+    "kode_tanpa_titik": "911514",
+    "nama": "WONTI",
+    "nama_normal": "Wonti",
+    "level": "kecamatan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9115"
+  },
+  {
+    "id": "911512",
+    "kode": "91.15.12",
+    "kode_tanpa_titik": "911512",
+    "nama": "WAPOGA",
+    "nama_normal": "Wapoga",
+    "level": "kecamatan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9115"
+  },
+  {
+    "id": "911501",
+    "kode": "91.15.01",
+    "kode_tanpa_titik": "911501",
+    "nama": "WAROPEN BAWAH",
+    "nama_normal": "Waropen Bawah",
+    "level": "kecamatan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9115"
+  }
+]

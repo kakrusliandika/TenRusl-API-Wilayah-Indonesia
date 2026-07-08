@@ -1,0 +1,122 @@
+[
+  {
+    "id": "350106",
+    "kode": "35.01.06",
+    "kode_tanpa_titik": "350106",
+    "nama": "ARJOSARI",
+    "nama_normal": "Arjosari",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3501"
+  },
+  {
+    "id": "350108",
+    "kode": "35.01.08",
+    "kode_tanpa_titik": "350108",
+    "nama": "BANDAR",
+    "nama_normal": "Bandar",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3501"
+  },
+  {
+    "id": "350101",
+    "kode": "35.01.01",
+    "kode_tanpa_titik": "350101",
+    "nama": "DONOROJO",
+    "nama_normal": "Donorojo",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3501"
+  },
+  {
+    "id": "350105",
+    "kode": "35.01.05",
+    "kode_tanpa_titik": "350105",
+    "nama": "KEBONAGUNG (KEBON AGUNG)",
+    "nama_normal": "Kebonagung (kebon Agung)",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3501"
+  },
+  {
+    "id": "350111",
+    "kode": "35.01.11",
+    "kode_tanpa_titik": "350111",
+    "nama": "NGADIROJO",
+    "nama_normal": "Ngadirojo",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3501"
+  },
+  {
+    "id": "350102",
+    "kode": "35.01.02",
+    "kode_tanpa_titik": "350102",
+    "nama": "PRINGKUKU",
+    "nama_normal": "Pringkuku",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3501"
+  },
+  {
+    "id": "350107",
+    "kode": "35.01.07",
+    "kode_tanpa_titik": "350107",
+    "nama": "NAWANGAN",
+    "nama_normal": "Nawangan",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3501"
+  },
+  {
+    "id": "350103",
+    "kode": "35.01.03",
+    "kode_tanpa_titik": "350103",
+    "nama": "PUNUNG",
+    "nama_normal": "Punung",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3501"
+  },
+  {
+    "id": "350104",
+    "kode": "35.01.04",
+    "kode_tanpa_titik": "350104",
+    "nama": "PACITAN",
+    "nama_normal": "Pacitan",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3501"
+  },
+  {
+    "id": "350112",
+    "kode": "35.01.12",
+    "kode_tanpa_titik": "350112",
+    "nama": "SUDIMORO",
+    "nama_normal": "Sudimoro",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3501"
+  },
+  {
+    "id": "350109",
+    "kode": "35.01.09",
+    "kode_tanpa_titik": "350109",
+    "nama": "TEGALOMBO",
+    "nama_normal": "Tegalombo",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3501"
+  },
+  {
+    "id": "350110",
+    "kode": "35.01.10",
+    "kode_tanpa_titik": "350110",
+    "nama": "TULAKAN",
+    "nama_normal": "Tulakan",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3501"
+  }
+]

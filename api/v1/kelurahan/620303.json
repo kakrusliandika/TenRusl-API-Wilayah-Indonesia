@@ -1,0 +1,93 @@
+[
+  {
+    "id": "6203032003",
+    "kode": "62.03.03.2003",
+    "kode_tanpa_titik": "6203032003",
+    "nama": "ANJIR SERAPAT BARAT",
+    "nama_normal": "Anjir Serapat Barat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6203",
+    "kecamatan_id": "620303",
+    "pos_code": "73581"
+  },
+  {
+    "id": "6203032007",
+    "kode": "62.03.03.2007",
+    "kode_tanpa_titik": "6203032007",
+    "nama": "ANJIR SERAPAT BARU",
+    "nama_normal": "Anjir Serapat Baru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6203",
+    "kecamatan_id": "620303",
+    "pos_code": "73581"
+  },
+  {
+    "id": "6203032002",
+    "kode": "62.03.03.2002",
+    "kode_tanpa_titik": "6203032002",
+    "nama": "ANJIR SERAPAT TENGAH",
+    "nama_normal": "Anjir Serapat Tengah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6203",
+    "kecamatan_id": "620303",
+    "pos_code": "73581"
+  },
+  {
+    "id": "6203032001",
+    "kode": "62.03.03.2001",
+    "kode_tanpa_titik": "6203032001",
+    "nama": "ANJIR SERAPAT TIMUR",
+    "nama_normal": "Anjir Serapat Timur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6203",
+    "kecamatan_id": "620303",
+    "pos_code": "73581"
+  },
+  {
+    "id": "6203032006",
+    "kode": "62.03.03.2006",
+    "kode_tanpa_titik": "6203032006",
+    "nama": "ANJIR MAMBULAU BARAT",
+    "nama_normal": "Anjir Mambulau Barat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6203",
+    "kecamatan_id": "620303",
+    "pos_code": "73581"
+  },
+  {
+    "id": "6203032005",
+    "kode": "62.03.03.2005",
+    "kode_tanpa_titik": "6203032005",
+    "nama": "ANJIR MAMBULAU TENGAH",
+    "nama_normal": "Anjir Mambulau Tengah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6203",
+    "kecamatan_id": "620303",
+    "pos_code": "73581"
+  },
+  {
+    "id": "6203032004",
+    "kode": "62.03.03.2004",
+    "kode_tanpa_titik": "6203032004",
+    "nama": "ANJIR MAMBULAU TIMUR",
+    "nama_normal": "Anjir Mambulau Timur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6203",
+    "kecamatan_id": "620303",
+    "pos_code": "73581"
+  }
+]

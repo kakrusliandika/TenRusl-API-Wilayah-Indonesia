@@ -1,0 +1,132 @@
+[
+  {
+    "id": "7201",
+    "kode": "72.01",
+    "kode_tanpa_titik": "7201",
+    "nama": "BANGGAI",
+    "nama_normal": "Banggai",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "72"
+  },
+  {
+    "id": "7207",
+    "kode": "72.07",
+    "kode_tanpa_titik": "7207",
+    "nama": "BANGGAI KEPULAUAN",
+    "nama_normal": "Banggai Kepulauan",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "72"
+  },
+  {
+    "id": "7211",
+    "kode": "72.11",
+    "kode_tanpa_titik": "7211",
+    "nama": "BANGGAI LAUT",
+    "nama_normal": "Banggai Laut",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "72"
+  },
+  {
+    "id": "7210",
+    "kode": "72.10",
+    "kode_tanpa_titik": "7210",
+    "nama": "SIGI",
+    "nama_normal": "Sigi",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "72"
+  },
+  {
+    "id": "7205",
+    "kode": "72.05",
+    "kode_tanpa_titik": "7205",
+    "nama": "BUOL",
+    "nama_normal": "Buol",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "72"
+  },
+  {
+    "id": "7203",
+    "kode": "72.03",
+    "kode_tanpa_titik": "7203",
+    "nama": "DONGGALA",
+    "nama_normal": "Donggala",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "72"
+  },
+  {
+    "id": "7209",
+    "kode": "72.09",
+    "kode_tanpa_titik": "7209",
+    "nama": "TOJO UNA UNA",
+    "nama_normal": "Tojo Una Una",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "72"
+  },
+  {
+    "id": "7204",
+    "kode": "72.04",
+    "kode_tanpa_titik": "7204",
+    "nama": "TOLI TOLI",
+    "nama_normal": "Toli Toli",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "72"
+  },
+  {
+    "id": "7206",
+    "kode": "72.06",
+    "kode_tanpa_titik": "7206",
+    "nama": "MOROWALI",
+    "nama_normal": "Morowali",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "72"
+  },
+  {
+    "id": "7212",
+    "kode": "72.12",
+    "kode_tanpa_titik": "7212",
+    "nama": "MOROWALI UTARA",
+    "nama_normal": "Morowali Utara",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "72"
+  },
+  {
+    "id": "7271",
+    "kode": "72.71",
+    "kode_tanpa_titik": "7271",
+    "nama": "PALU",
+    "nama_normal": "Palu",
+    "jenis": "kota",
+    "level": "kabupaten",
+    "provinsi_id": "72"
+  },
+  {
+    "id": "7208",
+    "kode": "72.08",
+    "kode_tanpa_titik": "7208",
+    "nama": "PARIGI MOUTONG",
+    "nama_normal": "Parigi Moutong",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "72"
+  },
+  {
+    "id": "7202",
+    "kode": "72.02",
+    "kode_tanpa_titik": "7202",
+    "nama": "POSO",
+    "nama_normal": "Poso",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "72"
+  }
+]

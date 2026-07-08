@@ -1,0 +1,232 @@
+[
+  {
+    "id": "110620",
+    "kode": "11.06.20",
+    "kode_tanpa_titik": "110620",
+    "nama": "BAITUSSALAM",
+    "nama_normal": "Baitussalam",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1106"
+  },
+  {
+    "id": "110607",
+    "kode": "11.06.07",
+    "kode_tanpa_titik": "110607",
+    "nama": "DARUL IMARAH",
+    "nama_normal": "Darul Imarah",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1106"
+  },
+  {
+    "id": "110619",
+    "kode": "11.06.19",
+    "kode_tanpa_titik": "110619",
+    "nama": "DARUL KAMAL",
+    "nama_normal": "Darul Kamal",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1106"
+  },
+  {
+    "id": "110612",
+    "kode": "11.06.12",
+    "kode_tanpa_titik": "110612",
+    "nama": "DARUSSALAM",
+    "nama_normal": "Darussalam",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1106"
+  },
+  {
+    "id": "110603",
+    "kode": "11.06.03",
+    "kode_tanpa_titik": "110603",
+    "nama": "INDRAPURI",
+    "nama_normal": "Indrapuri",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1106"
+  },
+  {
+    "id": "110610",
+    "kode": "11.06.10",
+    "kode_tanpa_titik": "110610",
+    "nama": "INGIN JAYA",
+    "nama_normal": "Ingin Jaya",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1106"
+  },
+  {
+    "id": "110623",
+    "kode": "11.06.23",
+    "kode_tanpa_titik": "110623",
+    "nama": "BLANG BINTANG (BLANK BINTANG)",
+    "nama_normal": "Blang Bintang (blank Bintang)",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1106"
+  },
+  {
+    "id": "110615",
+    "kode": "11.06.15",
+    "kode_tanpa_titik": "110615",
+    "nama": "KOTA JANTHO",
+    "nama_normal": "Kota Jantho",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1106"
+  },
+  {
+    "id": "110621",
+    "kode": "11.06.21",
+    "kode_tanpa_titik": "110621",
+    "nama": "KRUENG BARONA JAYA",
+    "nama_normal": "Krueng Barona Jaya",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1106"
+  },
+  {
+    "id": "110601",
+    "kode": "11.06.01",
+    "kode_tanpa_titik": "110601",
+    "nama": "LHOONG",
+    "nama_normal": "Lhoong",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1106"
+  },
+  {
+    "id": "110614",
+    "kode": "11.06.14",
+    "kode_tanpa_titik": "110614",
+    "nama": "LEMBAH SEULAWAH",
+    "nama_normal": "Lembah Seulawah",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1106"
+  },
+  {
+    "id": "110605",
+    "kode": "11.06.05",
+    "kode_tanpa_titik": "110605",
+    "nama": "MONTASIK (MANTASIEK)",
+    "nama_normal": "Montasik (mantasiek)",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1106"
+  },
+  {
+    "id": "110611",
+    "kode": "11.06.11",
+    "kode_tanpa_titik": "110611",
+    "nama": "KUTA BARO",
+    "nama_normal": "Kuta Baro",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1106"
+  },
+  {
+    "id": "110616",
+    "kode": "11.06.16",
+    "kode_tanpa_titik": "110616",
+    "nama": "KUTA COT GLIE (KOTA COT GLIE)",
+    "nama_normal": "Kuta Cot Glie (kota Cot Glie)",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1106"
+  },
+  {
+    "id": "110617",
+    "kode": "11.06.17",
+    "kode_tanpa_titik": "110617",
+    "nama": "KUTA MALAKA (KOTA MALAKA)",
+    "nama_normal": "Kuta Malaka (kota Malaka)",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1106"
+  },
+  {
+    "id": "110622",
+    "kode": "11.06.22",
+    "kode_tanpa_titik": "110622",
+    "nama": "LEUPUNG",
+    "nama_normal": "Leupung",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1106"
+  },
+  {
+    "id": "110609",
+    "kode": "11.06.09",
+    "kode_tanpa_titik": "110609",
+    "nama": "MESJID RAYA",
+    "nama_normal": "Mesjid Raya",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1106"
+  },
+  {
+    "id": "110602",
+    "kode": "11.06.02",
+    "kode_tanpa_titik": "110602",
+    "nama": "LHOKNGA (LHO'NGA)",
+    "nama_normal": "Lhoknga (lho'nga)",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1106"
+  },
+  {
+    "id": "110608",
+    "kode": "11.06.08",
+    "kode_tanpa_titik": "110608",
+    "nama": "PEUKAN BADA",
+    "nama_normal": "Peukan Bada",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1106"
+  },
+  {
+    "id": "110604",
+    "kode": "11.06.04",
+    "kode_tanpa_titik": "110604",
+    "nama": "SEULIMEUM",
+    "nama_normal": "Seulimeum",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1106"
+  },
+  {
+    "id": "110613",
+    "kode": "11.06.13",
+    "kode_tanpa_titik": "110613",
+    "nama": "PULO ACEH",
+    "nama_normal": "Pulo Aceh",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1106"
+  },
+  {
+    "id": "110606",
+    "kode": "11.06.06",
+    "kode_tanpa_titik": "110606",
+    "nama": "SUKAMAKMUR (SUKA MAKMUR)",
+    "nama_normal": "Sukamakmur (suka Makmur)",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1106"
+  },
+  {
+    "id": "110618",
+    "kode": "11.06.18",
+    "kode_tanpa_titik": "110618",
+    "nama": "SIMPANG TIGA",
+    "nama_normal": "Simpang Tiga",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1106"
+  }
+]

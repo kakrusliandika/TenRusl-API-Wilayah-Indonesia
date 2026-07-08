@@ -1,0 +1,202 @@
+[
+  {
+    "id": "640204",
+    "kode": "64.02.04",
+    "kode_tanpa_titik": "640204",
+    "nama": "ANGGANA",
+    "nama_normal": "Anggana",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6402"
+  },
+  {
+    "id": "640208",
+    "kode": "64.02.08",
+    "kode_tanpa_titik": "640208",
+    "nama": "KOTA BANGUN",
+    "nama_normal": "Kota Bangun",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6402"
+  },
+  {
+    "id": "640219",
+    "kode": "64.02.19",
+    "kode_tanpa_titik": "640219",
+    "nama": "KOTA BANGUN DARAT",
+    "nama_normal": "Kota Bangun Darat",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6402"
+  },
+  {
+    "id": "640210",
+    "kode": "64.02.10",
+    "kode_tanpa_titik": "640210",
+    "nama": "KEMBANG JANGGUT",
+    "nama_normal": "Kembang Janggut",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6402"
+  },
+  {
+    "id": "640209",
+    "kode": "64.02.09",
+    "kode_tanpa_titik": "640209",
+    "nama": "KENOHAN",
+    "nama_normal": "Kenohan",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6402"
+  },
+  {
+    "id": "640202",
+    "kode": "64.02.02",
+    "kode_tanpa_titik": "640202",
+    "nama": "LOA KULU",
+    "nama_normal": "Loa Kulu",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6402"
+  },
+  {
+    "id": "640217",
+    "kode": "64.02.17",
+    "kode_tanpa_titik": "640217",
+    "nama": "MARANG KAYU",
+    "nama_normal": "Marang Kayu",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6402"
+  },
+  {
+    "id": "640205",
+    "kode": "64.02.05",
+    "kode_tanpa_titik": "640205",
+    "nama": "MUARA BADAK",
+    "nama_normal": "Muara Badak",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6402"
+  },
+  {
+    "id": "640203",
+    "kode": "64.02.03",
+    "kode_tanpa_titik": "640203",
+    "nama": "LOA JANAN",
+    "nama_normal": "Loa Janan",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6402"
+  },
+  {
+    "id": "640214",
+    "kode": "64.02.14",
+    "kode_tanpa_titik": "640214",
+    "nama": "MUARA JAWA",
+    "nama_normal": "Muara Jawa",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6402"
+  },
+  {
+    "id": "640211",
+    "kode": "64.02.11",
+    "kode_tanpa_titik": "640211",
+    "nama": "MUARA KAMAN",
+    "nama_normal": "Muara Kaman",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6402"
+  },
+  {
+    "id": "640201",
+    "kode": "64.02.01",
+    "kode_tanpa_titik": "640201",
+    "nama": "MUARA MUNTAI",
+    "nama_normal": "Muara Muntai",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6402"
+  },
+  {
+    "id": "640218",
+    "kode": "64.02.18",
+    "kode_tanpa_titik": "640218",
+    "nama": "MUARA WIS",
+    "nama_normal": "Muara Wis",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6402"
+  },
+  {
+    "id": "640215",
+    "kode": "64.02.15",
+    "kode_tanpa_titik": "640215",
+    "nama": "SANGA SANGA",
+    "nama_normal": "Sanga Sanga",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6402"
+  },
+  {
+    "id": "640207",
+    "kode": "64.02.07",
+    "kode_tanpa_titik": "640207",
+    "nama": "SEBULU",
+    "nama_normal": "Sebulu",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6402"
+  },
+  {
+    "id": "640213",
+    "kode": "64.02.13",
+    "kode_tanpa_titik": "640213",
+    "nama": "SAMBOJA (SEMBOJA)",
+    "nama_normal": "Samboja (semboja)",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6402"
+  },
+  {
+    "id": "640220",
+    "kode": "64.02.20",
+    "kode_tanpa_titik": "640220",
+    "nama": "SAMBOJA BARAT",
+    "nama_normal": "Samboja Barat",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6402"
+  },
+  {
+    "id": "640212",
+    "kode": "64.02.12",
+    "kode_tanpa_titik": "640212",
+    "nama": "TABANG",
+    "nama_normal": "Tabang",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6402"
+  },
+  {
+    "id": "640206",
+    "kode": "64.02.06",
+    "kode_tanpa_titik": "640206",
+    "nama": "TENGGARONG",
+    "nama_normal": "Tenggarong",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6402"
+  },
+  {
+    "id": "640216",
+    "kode": "64.02.16",
+    "kode_tanpa_titik": "640216",
+    "nama": "TENGGARONG SEBERANG",
+    "nama_normal": "Tenggarong Seberang",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6402"
+  }
+]

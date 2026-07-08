@@ -1,0 +1,82 @@
+[
+  {
+    "id": "730302",
+    "kode": "73.03.02",
+    "kode_tanpa_titik": "730302",
+    "nama": "BANTAENG",
+    "nama_normal": "Bantaeng",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7303"
+  },
+  {
+    "id": "730301",
+    "kode": "73.03.01",
+    "kode_tanpa_titik": "730301",
+    "nama": "BISSAPPU",
+    "nama_normal": "Bissappu",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7303"
+  },
+  {
+    "id": "730303",
+    "kode": "73.03.03",
+    "kode_tanpa_titik": "730303",
+    "nama": "EREMERASA",
+    "nama_normal": "Eremerasa",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7303"
+  },
+  {
+    "id": "730307",
+    "kode": "73.03.07",
+    "kode_tanpa_titik": "730307",
+    "nama": "GANTARANG KEKE (GANTARENG KEKE)",
+    "nama_normal": "Gantarang Keke (gantareng Keke)",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7303"
+  },
+  {
+    "id": "730305",
+    "kode": "73.03.05",
+    "kode_tanpa_titik": "730305",
+    "nama": "PAJUKUKANG",
+    "nama_normal": "Pajukukang",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7303"
+  },
+  {
+    "id": "730308",
+    "kode": "73.03.08",
+    "kode_tanpa_titik": "730308",
+    "nama": "SINOA",
+    "nama_normal": "Sinoa",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7303"
+  },
+  {
+    "id": "730306",
+    "kode": "73.03.06",
+    "kode_tanpa_titik": "730306",
+    "nama": "ULUERE",
+    "nama_normal": "Uluere",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7303"
+  },
+  {
+    "id": "730304",
+    "kode": "73.03.04",
+    "kode_tanpa_titik": "730304",
+    "nama": "TOMPO BULU (TOMPOBULU)",
+    "nama_normal": "Tompo Bulu (tompobulu)",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7303"
+  }
+]

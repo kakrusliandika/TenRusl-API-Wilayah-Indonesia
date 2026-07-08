@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1210202002",
+    "kode": "12.10.20.2002",
+    "kode_tanpa_titik": "1210202002",
+    "nama": "AJAMU (PERKEBUNAN IV AJAMU)",
+    "nama_normal": "Ajamu (perkebunan Iv Ajamu)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1210",
+    "kecamatan_id": "121020",
+    "pos_code": "21470"
+  },
+  {
+    "id": "1210202004",
+    "kode": "12.10.20.2004",
+    "kode_tanpa_titik": "1210202004",
+    "nama": "CINTA MAKMUR",
+    "nama_normal": "Cinta Makmur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1210",
+    "kecamatan_id": "121020",
+    "pos_code": "21470"
+  },
+  {
+    "id": "1210202006",
+    "kode": "12.10.20.2006",
+    "kode_tanpa_titik": "1210202006",
+    "nama": "MARANTI/MERANTI PAHAM",
+    "nama_normal": "Maranti/meranti Paham",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1210",
+    "kecamatan_id": "121020",
+    "pos_code": "21470"
+  },
+  {
+    "id": "1210202005",
+    "kode": "12.10.20.2005",
+    "kode_tanpa_titik": "1210202005",
+    "nama": "SEI SENTOSA",
+    "nama_normal": "Sei Sentosa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1210",
+    "kecamatan_id": "121020",
+    "pos_code": "21470"
+  },
+  {
+    "id": "1210202007",
+    "kode": "12.10.20.2007",
+    "kode_tanpa_titik": "1210202007",
+    "nama": "SIJAWIJAWI (SEI JAWI JAWI)",
+    "nama_normal": "Sijawijawi (sei Jawi Jawi)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1210",
+    "kecamatan_id": "121020",
+    "pos_code": "21470"
+  },
+  {
+    "id": "1210202001",
+    "kode": "12.10.20.2001",
+    "kode_tanpa_titik": "1210202001",
+    "nama": "TANJUNG SARANG ELANG",
+    "nama_normal": "Tanjung Sarang Elang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1210",
+    "kecamatan_id": "121020",
+    "pos_code": "21470"
+  },
+  {
+    "id": "1210202003",
+    "kode": "12.10.20.2003",
+    "kode_tanpa_titik": "1210202003",
+    "nama": "TELUK SENTOSA",
+    "nama_normal": "Teluk Sentosa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1210",
+    "kecamatan_id": "121020",
+    "pos_code": "21470"
+  }
+]

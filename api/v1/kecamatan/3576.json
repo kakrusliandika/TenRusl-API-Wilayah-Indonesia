@@ -1,0 +1,32 @@
+[
+  {
+    "id": "357603",
+    "kode": "35.76.03",
+    "kode_tanpa_titik": "357603",
+    "nama": "KRANGGAN",
+    "nama_normal": "Kranggan",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3576"
+  },
+  {
+    "id": "357602",
+    "kode": "35.76.02",
+    "kode_tanpa_titik": "357602",
+    "nama": "MAGERSARI",
+    "nama_normal": "Magersari",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3576"
+  },
+  {
+    "id": "357601",
+    "kode": "35.76.01",
+    "kode_tanpa_titik": "357601",
+    "nama": "PRAJURITKULON (PRAJURIT KULON)",
+    "nama_normal": "Prajuritkulon (prajurit Kulon)",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3576"
+  }
+]

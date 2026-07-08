@@ -1,0 +1,54 @@
+[
+  {
+    "id": "9406052003",
+    "kode": "94.06.05.2003",
+    "kode_tanpa_titik": "9406052003",
+    "nama": "IYARO",
+    "nama_normal": "Iyaro",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9406",
+    "kecamatan_id": "940605",
+    "pos_code": "98875"
+  },
+  {
+    "id": "9406052002",
+    "kode": "94.06.05.2002",
+    "kode_tanpa_titik": "9406052002",
+    "nama": "SUKIKAI",
+    "nama_normal": "Sukikai",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9406",
+    "kecamatan_id": "940605",
+    "pos_code": "98875"
+  },
+  {
+    "id": "9406052001",
+    "kode": "94.06.05.2001",
+    "kode_tanpa_titik": "9406052001",
+    "nama": "UNITO",
+    "nama_normal": "Unito",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9406",
+    "kecamatan_id": "940605",
+    "pos_code": "98875"
+  },
+  {
+    "id": "9406052004",
+    "kode": "94.06.05.2004",
+    "kode_tanpa_titik": "9406052004",
+    "nama": "WIGOUMAKIDA",
+    "nama_normal": "Wigoumakida",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9406",
+    "kecamatan_id": "940605",
+    "pos_code": "98875"
+  }
+]

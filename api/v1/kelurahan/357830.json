@@ -1,0 +1,54 @@
+[
+  {
+    "id": "3578301002",
+    "kode": "35.78.30.1002",
+    "kode_tanpa_titik": "3578301002",
+    "nama": "BABAT JERAWAT",
+    "nama_normal": "Babat Jerawat",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357830",
+    "pos_code": "60197"
+  },
+  {
+    "id": "3578301005",
+    "kode": "35.78.30.1005",
+    "kode_tanpa_titik": "3578301005",
+    "nama": "BENOWO",
+    "nama_normal": "Benowo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357830",
+    "pos_code": "60195"
+  },
+  {
+    "id": "3578301001",
+    "kode": "35.78.30.1001",
+    "kode_tanpa_titik": "3578301001",
+    "nama": "PAKAL",
+    "nama_normal": "Pakal",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357830",
+    "pos_code": "60196"
+  },
+  {
+    "id": "3578301004",
+    "kode": "35.78.30.1004",
+    "kode_tanpa_titik": "3578301004",
+    "nama": "SUMBER REJO",
+    "nama_normal": "Sumber Rejo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357830",
+    "pos_code": "60192"
+  }
+]

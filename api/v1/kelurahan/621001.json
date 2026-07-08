@@ -1,0 +1,93 @@
+[
+  {
+    "id": "6210012011",
+    "kode": "62.10.01.2011",
+    "kode_tanpa_titik": "6210012011",
+    "nama": "PAMATANG LIMAU (PEMATANG LIMAU)",
+    "nama_normal": "Pamatang Limau (pematang Limau)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6210",
+    "kecamatan_id": "621001",
+    "pos_code": "74570"
+  },
+  {
+    "id": "6210012014",
+    "kode": "62.10.01.2014",
+    "kode_tanpa_titik": "6210012014",
+    "nama": "RABAUH",
+    "nama_normal": "Rabauh",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6210",
+    "kecamatan_id": "621001",
+    "pos_code": "74570"
+  },
+  {
+    "id": "6210012002",
+    "kode": "62.10.01.2002",
+    "kode_tanpa_titik": "6210012002",
+    "nama": "SEPANG KOTA",
+    "nama_normal": "Sepang Kota",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6210",
+    "kecamatan_id": "621001",
+    "pos_code": "74570"
+  },
+  {
+    "id": "6210011001",
+    "kode": "62.10.01.1001",
+    "kode_tanpa_titik": "6210011001",
+    "nama": "SEPANG SIMIN",
+    "nama_normal": "Sepang Simin",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6210",
+    "kecamatan_id": "621001",
+    "pos_code": "74570"
+  },
+  {
+    "id": "6210012012",
+    "kode": "62.10.01.2012",
+    "kode_tanpa_titik": "6210012012",
+    "nama": "TAMPELAS",
+    "nama_normal": "Tampelas",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6210",
+    "kecamatan_id": "621001",
+    "pos_code": "74570"
+  },
+  {
+    "id": "6210012004",
+    "kode": "62.10.01.2004",
+    "kode_tanpa_titik": "6210012004",
+    "nama": "TANJUNG KARITAK",
+    "nama_normal": "Tanjung Karitak",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6210",
+    "kecamatan_id": "621001",
+    "pos_code": "74570"
+  },
+  {
+    "id": "6210012003",
+    "kode": "62.10.01.2003",
+    "kode_tanpa_titik": "6210012003",
+    "nama": "TEWAI BARU",
+    "nama_normal": "Tewai Baru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6210",
+    "kecamatan_id": "621001",
+    "pos_code": "74570"
+  }
+]

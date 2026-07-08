@@ -1,0 +1,62 @@
+[
+  {
+    "id": "7505",
+    "kode": "75.05",
+    "kode_tanpa_titik": "7505",
+    "nama": "GORONTALO UTARA",
+    "nama_normal": "Gorontalo Utara",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "75"
+  },
+  {
+    "id": "7502",
+    "kode": "75.02",
+    "kode_tanpa_titik": "7502",
+    "nama": "BOALEMO",
+    "nama_normal": "Boalemo",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "75"
+  },
+  {
+    "id": "7503",
+    "kode": "75.03",
+    "kode_tanpa_titik": "7503",
+    "nama": "BONE BOLANGO",
+    "nama_normal": "Bone Bolango",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "75"
+  },
+  {
+    "id": "7501",
+    "kode": "75.01",
+    "kode_tanpa_titik": "7501",
+    "nama": "GORONTALO",
+    "nama_normal": "Gorontalo",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "75"
+  },
+  {
+    "id": "7571",
+    "kode": "75.71",
+    "kode_tanpa_titik": "7571",
+    "nama": "GORONTALO",
+    "nama_normal": "Gorontalo",
+    "jenis": "kota",
+    "level": "kabupaten",
+    "provinsi_id": "75"
+  },
+  {
+    "id": "7504",
+    "kode": "75.04",
+    "kode_tanpa_titik": "7504",
+    "nama": "PAHUWATO",
+    "nama_normal": "Pahuwato",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "75"
+  }
+]

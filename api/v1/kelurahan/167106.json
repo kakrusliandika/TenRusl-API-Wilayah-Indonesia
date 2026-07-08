@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1671061007",
+    "kode": "16.71.06.1007",
+    "kode_tanpa_titik": "1671061007",
+    "nama": "1 ILIR",
+    "nama_normal": "1 Ilir",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1671",
+    "kecamatan_id": "167106",
+    "pos_code": "30117"
+  },
+  {
+    "id": "1671061008",
+    "kode": "16.71.06.1008",
+    "kode_tanpa_titik": "1671061008",
+    "nama": "2 ILIR",
+    "nama_normal": "2 Ilir",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1671",
+    "kecamatan_id": "167106",
+    "pos_code": "30118"
+  },
+  {
+    "id": "1671061006",
+    "kode": "16.71.06.1006",
+    "kode_tanpa_titik": "1671061006",
+    "nama": "3 ILIR",
+    "nama_normal": "3 Ilir",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1671",
+    "kecamatan_id": "167106",
+    "pos_code": "30116"
+  },
+  {
+    "id": "1671061005",
+    "kode": "16.71.06.1005",
+    "kode_tanpa_titik": "1671061005",
+    "nama": "5 ILIR",
+    "nama_normal": "5 Ilir",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1671",
+    "kecamatan_id": "167106",
+    "pos_code": "30115"
+  },
+  {
+    "id": "1671061009",
+    "kode": "16.71.06.1009",
+    "kode_tanpa_titik": "1671061009",
+    "nama": "LAWANG KIDUL",
+    "nama_normal": "Lawang Kidul",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1671",
+    "kecamatan_id": "167106",
+    "pos_code": "30111"
+  },
+  {
+    "id": "1671061012",
+    "kode": "16.71.06.1012",
+    "kode_tanpa_titik": "1671061012",
+    "nama": "SEI BUAH (SUNGAI BUAH)",
+    "nama_normal": "Sei Buah (sungai Buah)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1671",
+    "kecamatan_id": "167106",
+    "pos_code": "30111"
+  }
+]

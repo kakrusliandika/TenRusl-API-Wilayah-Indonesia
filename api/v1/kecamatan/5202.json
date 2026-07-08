@@ -1,0 +1,122 @@
+[
+  {
+    "id": "520203",
+    "kode": "52.02.03",
+    "kode_tanpa_titik": "520203",
+    "nama": "BATUKLIANG",
+    "nama_normal": "Batukliang",
+    "level": "kecamatan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5202"
+  },
+  {
+    "id": "520212",
+    "kode": "52.02.12",
+    "kode_tanpa_titik": "520212",
+    "nama": "BATUKLIANG UTARA",
+    "nama_normal": "Batukliang Utara",
+    "level": "kecamatan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5202"
+  },
+  {
+    "id": "520207",
+    "kode": "52.02.07",
+    "kode_tanpa_titik": "520207",
+    "nama": "JANAPRIA",
+    "nama_normal": "Janapria",
+    "level": "kecamatan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5202"
+  },
+  {
+    "id": "520202",
+    "kode": "52.02.02",
+    "kode_tanpa_titik": "520202",
+    "nama": "JONGGAT",
+    "nama_normal": "Jonggat",
+    "level": "kecamatan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5202"
+  },
+  {
+    "id": "520209",
+    "kode": "52.02.09",
+    "kode_tanpa_titik": "520209",
+    "nama": "KOPANG",
+    "nama_normal": "Kopang",
+    "level": "kecamatan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5202"
+  },
+  {
+    "id": "520201",
+    "kode": "52.02.01",
+    "kode_tanpa_titik": "520201",
+    "nama": "PRAYA",
+    "nama_normal": "Praya",
+    "level": "kecamatan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5202"
+  },
+  {
+    "id": "520205",
+    "kode": "52.02.05",
+    "kode_tanpa_titik": "520205",
+    "nama": "PRAYA BARAT",
+    "nama_normal": "Praya Barat",
+    "level": "kecamatan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5202"
+  },
+  {
+    "id": "520211",
+    "kode": "52.02.11",
+    "kode_tanpa_titik": "520211",
+    "nama": "PRAYA BARAT DAYA",
+    "nama_normal": "Praya Barat Daya",
+    "level": "kecamatan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5202"
+  },
+  {
+    "id": "520210",
+    "kode": "52.02.10",
+    "kode_tanpa_titik": "520210",
+    "nama": "PRAYA TENGAH",
+    "nama_normal": "Praya Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5202"
+  },
+  {
+    "id": "520206",
+    "kode": "52.02.06",
+    "kode_tanpa_titik": "520206",
+    "nama": "PRAYA TIMUR",
+    "nama_normal": "Praya Timur",
+    "level": "kecamatan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5202"
+  },
+  {
+    "id": "520208",
+    "kode": "52.02.08",
+    "kode_tanpa_titik": "520208",
+    "nama": "PRINGGARATA",
+    "nama_normal": "Pringgarata",
+    "level": "kecamatan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5202"
+  },
+  {
+    "id": "520204",
+    "kode": "52.02.04",
+    "kode_tanpa_titik": "520204",
+    "nama": "PUJUT",
+    "nama_normal": "Pujut",
+    "level": "kecamatan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5202"
+  }
+]

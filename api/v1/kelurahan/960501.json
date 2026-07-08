@@ -1,0 +1,67 @@
+[
+  {
+    "id": "9605012006",
+    "kode": "96.05.01.2006",
+    "kode_tanpa_titik": "9605012006",
+    "nama": "ADUWEI",
+    "nama_normal": "Aduwei",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605",
+    "kecamatan_id": "960501",
+    "pos_code": "98483"
+  },
+  {
+    "id": "9605012007",
+    "kode": "96.05.01.2007",
+    "kode_tanpa_titik": "9605012007",
+    "nama": "ATKARI",
+    "nama_normal": "Atkari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605",
+    "kecamatan_id": "960501",
+    "pos_code": "98483"
+  },
+  {
+    "id": "9605012005",
+    "kode": "96.05.01.2005",
+    "kode_tanpa_titik": "9605012005",
+    "nama": "SALAFEN",
+    "nama_normal": "Salafen",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605",
+    "kecamatan_id": "960501",
+    "pos_code": "98483"
+  },
+  {
+    "id": "9605012014",
+    "kode": "96.05.01.2014",
+    "kode_tanpa_titik": "9605012014",
+    "nama": "SOLAL",
+    "nama_normal": "Solal",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605",
+    "kecamatan_id": "960501",
+    "pos_code": "98483"
+  },
+  {
+    "id": "9605012001",
+    "kode": "96.05.01.2001",
+    "kode_tanpa_titik": "9605012001",
+    "nama": "WAIGAMA",
+    "nama_normal": "Waigama",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605",
+    "kecamatan_id": "960501",
+    "pos_code": "98483"
+  }
+]

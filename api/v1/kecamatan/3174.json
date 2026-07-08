@@ -1,0 +1,102 @@
+[
+  {
+    "id": "317406",
+    "kode": "31.74.06",
+    "kode_tanpa_titik": "317406",
+    "nama": "CILANDAK",
+    "nama_normal": "Cilandak",
+    "level": "kecamatan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3174"
+  },
+  {
+    "id": "317409",
+    "kode": "31.74.09",
+    "kode_tanpa_titik": "317409",
+    "nama": "JAGAKARSA",
+    "nama_normal": "Jagakarsa",
+    "level": "kecamatan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3174"
+  },
+  {
+    "id": "317407",
+    "kode": "31.74.07",
+    "kode_tanpa_titik": "317407",
+    "nama": "KEBAYORAN BARU",
+    "nama_normal": "Kebayoran Baru",
+    "level": "kecamatan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3174"
+  },
+  {
+    "id": "317405",
+    "kode": "31.74.05",
+    "kode_tanpa_titik": "317405",
+    "nama": "KEBAYORAN LAMA",
+    "nama_normal": "Kebayoran Lama",
+    "level": "kecamatan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3174"
+  },
+  {
+    "id": "317403",
+    "kode": "31.74.03",
+    "kode_tanpa_titik": "317403",
+    "nama": "MAMPANG PRAPATAN",
+    "nama_normal": "Mampang Prapatan",
+    "level": "kecamatan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3174"
+  },
+  {
+    "id": "317408",
+    "kode": "31.74.08",
+    "kode_tanpa_titik": "317408",
+    "nama": "PANCORAN",
+    "nama_normal": "Pancoran",
+    "level": "kecamatan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3174"
+  },
+  {
+    "id": "317410",
+    "kode": "31.74.10",
+    "kode_tanpa_titik": "317410",
+    "nama": "PESANGGRAHAN",
+    "nama_normal": "Pesanggrahan",
+    "level": "kecamatan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3174"
+  },
+  {
+    "id": "317404",
+    "kode": "31.74.04",
+    "kode_tanpa_titik": "317404",
+    "nama": "PASAR MINGGU",
+    "nama_normal": "Pasar Minggu",
+    "level": "kecamatan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3174"
+  },
+  {
+    "id": "317402",
+    "kode": "31.74.02",
+    "kode_tanpa_titik": "317402",
+    "nama": "SETIABUDI (SETIA BUDI)",
+    "nama_normal": "Setiabudi (setia Budi)",
+    "level": "kecamatan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3174"
+  },
+  {
+    "id": "317401",
+    "kode": "31.74.01",
+    "kode_tanpa_titik": "317401",
+    "nama": "TEBET",
+    "nama_normal": "Tebet",
+    "level": "kecamatan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3174"
+  }
+]

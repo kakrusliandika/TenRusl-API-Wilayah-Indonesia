@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1371101004",
+    "kode": "13.71.10.1004",
+    "kode_tanpa_titik": "1371101004",
+    "nama": "GURUN LAWAS/LAWEH",
+    "nama_normal": "Gurun Lawas/laweh",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1371",
+    "kecamatan_id": "137110",
+    "pos_code": "25145"
+  },
+  {
+    "id": "1371101006",
+    "kode": "13.71.10.1006",
+    "kode_tanpa_titik": "1371101006",
+    "nama": "KAMPUNG LAPAI",
+    "nama_normal": "Kampung Lapai",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1371",
+    "kecamatan_id": "137110",
+    "pos_code": "25142"
+  },
+  {
+    "id": "1371101002",
+    "kode": "13.71.10.1002",
+    "kode_tanpa_titik": "1371101002",
+    "nama": "KAMPUNG OLO",
+    "nama_normal": "Kampung Olo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1371",
+    "kecamatan_id": "137110",
+    "pos_code": "25143"
+  },
+  {
+    "id": "1371101003",
+    "kode": "13.71.10.1003",
+    "kode_tanpa_titik": "1371101003",
+    "nama": "KURAO PAGANG",
+    "nama_normal": "Kurao Pagang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1371",
+    "kecamatan_id": "137110",
+    "pos_code": "25147"
+  },
+  {
+    "id": "1371101001",
+    "kode": "13.71.10.1001",
+    "kode_tanpa_titik": "1371101001",
+    "nama": "SURAU GADANG",
+    "nama_normal": "Surau Gadang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1371",
+    "kecamatan_id": "137110",
+    "pos_code": "25146"
+  },
+  {
+    "id": "1371101005",
+    "kode": "13.71.10.1005",
+    "kode_tanpa_titik": "1371101005",
+    "nama": "TABING BANDA GADANG",
+    "nama_normal": "Tabing Banda Gadang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1371",
+    "kecamatan_id": "137110",
+    "pos_code": "25144"
+  }
+]

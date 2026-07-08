@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1311052001",
+    "kode": "13.11.05.2001",
+    "kode_tanpa_titik": "1311052001",
+    "nama": "ABAI",
+    "nama_normal": "Abai",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1311",
+    "kecamatan_id": "131105",
+    "pos_code": "27779"
+  },
+  {
+    "id": "1311052002",
+    "kode": "13.11.05.2002",
+    "kode_tanpa_titik": "1311052002",
+    "nama": "DUSUN TANGAH",
+    "nama_normal": "Dusun Tangah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1311",
+    "kecamatan_id": "131105",
+    "pos_code": "27779"
+  },
+  {
+    "id": "1311052003",
+    "kode": "13.11.05.2003",
+    "kode_tanpa_titik": "1311052003",
+    "nama": "LUBUK ULANG ALING",
+    "nama_normal": "Lubuk Ulang Aling",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1311",
+    "kecamatan_id": "131105",
+    "pos_code": "27779"
+  },
+  {
+    "id": "1311052006",
+    "kode": "13.11.05.2006",
+    "kode_tanpa_titik": "1311052006",
+    "nama": "LUBUK ULANG ALING SELATAN",
+    "nama_normal": "Lubuk Ulang Aling Selatan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1311",
+    "kecamatan_id": "131105",
+    "pos_code": "27779"
+  },
+  {
+    "id": "1311052007",
+    "kode": "13.11.05.2007",
+    "kode_tanpa_titik": "1311052007",
+    "nama": "LUBUK ULANG ALING TENGAH",
+    "nama_normal": "Lubuk Ulang Aling Tengah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1311",
+    "kecamatan_id": "131105",
+    "pos_code": "27779"
+  },
+  {
+    "id": "1311052004",
+    "kode": "13.11.05.2004",
+    "kode_tanpa_titik": "1311052004",
+    "nama": "RANAH PANTAI CERMIN",
+    "nama_normal": "Ranah Pantai Cermin",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1311",
+    "kecamatan_id": "131105",
+    "pos_code": "27779"
+  },
+  {
+    "id": "1311052005",
+    "kode": "13.11.05.2005",
+    "kode_tanpa_titik": "1311052005",
+    "nama": "SITAPUS",
+    "nama_normal": "Sitapus",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1311",
+    "kecamatan_id": "131105",
+    "pos_code": "27779"
+  }
+]

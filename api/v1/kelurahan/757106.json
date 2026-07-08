@@ -1,0 +1,80 @@
+[
+  {
+    "id": "7571061002",
+    "kode": "75.71.06.1002",
+    "kode_tanpa_titik": "7571061002",
+    "nama": "DULALOWO",
+    "nama_normal": "Dulalowo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7571",
+    "kecamatan_id": "757106",
+    "pos_code": "96128"
+  },
+  {
+    "id": "7571061006",
+    "kode": "75.71.06.1006",
+    "kode_tanpa_titik": "7571061006",
+    "nama": "DULALOWO TIMUR",
+    "nama_normal": "Dulalowo Timur",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7571",
+    "kecamatan_id": "757106",
+    "pos_code": "96128"
+  },
+  {
+    "id": "7571061003",
+    "kode": "75.71.06.1003",
+    "kode_tanpa_titik": "7571061003",
+    "nama": "LILUWO",
+    "nama_normal": "Liluwo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7571",
+    "kecamatan_id": "757106",
+    "pos_code": "96129"
+  },
+  {
+    "id": "7571061005",
+    "kode": "75.71.06.1005",
+    "kode_tanpa_titik": "7571061005",
+    "nama": "PAGUYAMAN",
+    "nama_normal": "Paguyaman",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7571",
+    "kecamatan_id": "757106",
+    "pos_code": "96129"
+  },
+  {
+    "id": "7571061004",
+    "kode": "75.71.06.1004",
+    "kode_tanpa_titik": "7571061004",
+    "nama": "PULUBALA",
+    "nama_normal": "Pulubala",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7571",
+    "kecamatan_id": "757106",
+    "pos_code": "96127"
+  },
+  {
+    "id": "7571061001",
+    "kode": "75.71.06.1001",
+    "kode_tanpa_titik": "7571061001",
+    "nama": "WUMIALO",
+    "nama_normal": "Wumialo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7571",
+    "kecamatan_id": "757106",
+    "pos_code": "96128"
+  }
+]

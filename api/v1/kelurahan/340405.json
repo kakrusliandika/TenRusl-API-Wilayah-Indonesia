@@ -1,0 +1,67 @@
+[
+  {
+    "id": "3404052005",
+    "kode": "34.04.05.2005",
+    "kode_tanpa_titik": "3404052005",
+    "nama": "MARGOAGUNG",
+    "nama_normal": "Margoagung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3404",
+    "kecamatan_id": "340405",
+    "pos_code": "55561"
+  },
+  {
+    "id": "3404052002",
+    "kode": "34.04.05.2002",
+    "kode_tanpa_titik": "3404052002",
+    "nama": "MARGODADI",
+    "nama_normal": "Margodadi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3404",
+    "kecamatan_id": "340405",
+    "pos_code": "55561"
+  },
+  {
+    "id": "3404052003",
+    "kode": "34.04.05.2003",
+    "kode_tanpa_titik": "3404052003",
+    "nama": "MARGOKATON",
+    "nama_normal": "Margokaton",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3404",
+    "kecamatan_id": "340405",
+    "pos_code": "55561"
+  },
+  {
+    "id": "3404052001",
+    "kode": "34.04.05.2001",
+    "kode_tanpa_titik": "3404052001",
+    "nama": "MARGOLUWIH",
+    "nama_normal": "Margoluwih",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3404",
+    "kecamatan_id": "340405",
+    "pos_code": "55561"
+  },
+  {
+    "id": "3404052004",
+    "kode": "34.04.05.2004",
+    "kode_tanpa_titik": "3404052004",
+    "nama": "MARGOMULYO",
+    "nama_normal": "Margomulyo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3404",
+    "kecamatan_id": "340405",
+    "pos_code": "55561"
+  }
+]

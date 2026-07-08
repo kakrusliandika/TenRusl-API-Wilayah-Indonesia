@@ -1,0 +1,292 @@
+[
+  {
+    "id": "960914",
+    "kode": "96.09.14",
+    "kode_tanpa_titik": "960914",
+    "nama": "BAMUSBAMA",
+    "nama_normal": "Bamusbama",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609"
+  },
+  {
+    "id": "960915",
+    "kode": "96.09.15",
+    "kode_tanpa_titik": "960915",
+    "nama": "ASES",
+    "nama_normal": "Ases",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609"
+  },
+  {
+    "id": "960913",
+    "kode": "96.09.13",
+    "kode_tanpa_titik": "960913",
+    "nama": "BIKAR",
+    "nama_normal": "Bikar",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609"
+  },
+  {
+    "id": "960917",
+    "kode": "96.09.17",
+    "kode_tanpa_titik": "960917",
+    "nama": "IRERES",
+    "nama_normal": "Ireres",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609"
+  },
+  {
+    "id": "960901",
+    "kode": "96.09.01",
+    "kode_tanpa_titik": "960901",
+    "nama": "FEF",
+    "nama_normal": "Fef",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609"
+  },
+  {
+    "id": "960906",
+    "kode": "96.09.06",
+    "kode_tanpa_titik": "960906",
+    "nama": "ABUN",
+    "nama_normal": "Abun",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609"
+  },
+  {
+    "id": "960910",
+    "kode": "96.09.10",
+    "kode_tanpa_titik": "960910",
+    "nama": "AMBERBAKEN",
+    "nama_normal": "Amberbaken",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609"
+  },
+  {
+    "id": "960928",
+    "kode": "96.09.28",
+    "kode_tanpa_titik": "960928",
+    "nama": "KASI",
+    "nama_normal": "Kasi",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609"
+  },
+  {
+    "id": "960927",
+    "kode": "96.09.27",
+    "kode_tanpa_titik": "960927",
+    "nama": "AMBERBAKEN BARAT",
+    "nama_normal": "Amberbaken Barat",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609"
+  },
+  {
+    "id": "960916",
+    "kode": "96.09.16",
+    "kode_tanpa_titik": "960916",
+    "nama": "MIYAH SELATAN",
+    "nama_normal": "Miyah Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609"
+  },
+  {
+    "id": "960922",
+    "kode": "96.09.22",
+    "kode_tanpa_titik": "960922",
+    "nama": "MAWABUAN",
+    "nama_normal": "Mawabuan",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609"
+  },
+  {
+    "id": "960921",
+    "kode": "96.09.21",
+    "kode_tanpa_titik": "960921",
+    "nama": "KWESEFO",
+    "nama_normal": "Kwesefo",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609"
+  },
+  {
+    "id": "960904",
+    "kode": "96.09.04",
+    "kode_tanpa_titik": "960904",
+    "nama": "KWOOR",
+    "nama_normal": "Kwoor",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609"
+  },
+  {
+    "id": "960909",
+    "kode": "96.09.09",
+    "kode_tanpa_titik": "960909",
+    "nama": "KEBAR",
+    "nama_normal": "Kebar",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609"
+  },
+  {
+    "id": "960924",
+    "kode": "96.09.24",
+    "kode_tanpa_titik": "960924",
+    "nama": "KEBAR SELATAN",
+    "nama_normal": "Kebar Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609"
+  },
+  {
+    "id": "960923",
+    "kode": "96.09.23",
+    "kode_tanpa_titik": "960923",
+    "nama": "KEBAR TIMUR",
+    "nama_normal": "Kebar Timur",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609"
+  },
+  {
+    "id": "960908",
+    "kode": "96.09.08",
+    "kode_tanpa_titik": "960908",
+    "nama": "MORAID",
+    "nama_normal": "Moraid",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609"
+  },
+  {
+    "id": "960902",
+    "kode": "96.09.02",
+    "kode_tanpa_titik": "960902",
+    "nama": "MIYAH",
+    "nama_normal": "Miyah",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609"
+  },
+  {
+    "id": "960926",
+    "kode": "96.09.26",
+    "kode_tanpa_titik": "960926",
+    "nama": "MPUR",
+    "nama_normal": "Mpur",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609"
+  },
+  {
+    "id": "960925",
+    "kode": "96.09.25",
+    "kode_tanpa_titik": "960925",
+    "nama": "MANEKAR",
+    "nama_normal": "Manekar",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609"
+  },
+  {
+    "id": "960912",
+    "kode": "96.09.12",
+    "kode_tanpa_titik": "960912",
+    "nama": "MUBRANI",
+    "nama_normal": "Mubrani",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609"
+  },
+  {
+    "id": "960905",
+    "kode": "96.09.05",
+    "kode_tanpa_titik": "960905",
+    "nama": "SAUSAPOR",
+    "nama_normal": "Sausapor",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609"
+  },
+  {
+    "id": "960907",
+    "kode": "96.09.07",
+    "kode_tanpa_titik": "960907",
+    "nama": "SYUJAK",
+    "nama_normal": "Syujak",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609"
+  },
+  {
+    "id": "960929",
+    "kode": "96.09.29",
+    "kode_tanpa_titik": "960929",
+    "nama": "SELEMKAI",
+    "nama_normal": "Selemkai",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609"
+  },
+  {
+    "id": "960911",
+    "kode": "96.09.11",
+    "kode_tanpa_titik": "960911",
+    "nama": "SENOPI",
+    "nama_normal": "Senopi",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609"
+  },
+  {
+    "id": "960920",
+    "kode": "96.09.20",
+    "kode_tanpa_titik": "960920",
+    "nama": "TINGGOUW",
+    "nama_normal": "Tinggouw",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609"
+  },
+  {
+    "id": "960919",
+    "kode": "96.09.19",
+    "kode_tanpa_titik": "960919",
+    "nama": "WILHEM ROUMBOUTS",
+    "nama_normal": "Wilhem Roumbouts",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609"
+  },
+  {
+    "id": "960918",
+    "kode": "96.09.18",
+    "kode_tanpa_titik": "960918",
+    "nama": "TOBOUW",
+    "nama_normal": "Tobouw",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609"
+  },
+  {
+    "id": "960903",
+    "kode": "96.09.03",
+    "kode_tanpa_titik": "960903",
+    "nama": "YEMBUN",
+    "nama_normal": "Yembun",
+    "level": "kecamatan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "7202072009",
+    "kode": "72.02.07.2009",
+    "kode_tanpa_titik": "7202072009",
+    "nama": "ALITUPU",
+    "nama_normal": "Alitupu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7202",
+    "kecamatan_id": "720207",
+    "pos_code": "94658"
+  },
+  {
+    "id": "7202072016",
+    "kode": "72.02.07.2016",
+    "kode_tanpa_titik": "7202072016",
+    "nama": "BUMI BANYUSARI",
+    "nama_normal": "Bumi Banyusari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7202",
+    "kecamatan_id": "720207",
+    "pos_code": "94658"
+  },
+  {
+    "id": "7202072001",
+    "kode": "72.02.07.2001",
+    "kode_tanpa_titik": "7202072001",
+    "nama": "DODOLO",
+    "nama_normal": "Dodolo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7202",
+    "kecamatan_id": "720207",
+    "pos_code": "94658"
+  },
+  {
+    "id": "7202072006",
+    "kode": "72.02.07.2006",
+    "kode_tanpa_titik": "7202072006",
+    "nama": "KADUWAA",
+    "nama_normal": "Kaduwaa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7202",
+    "kecamatan_id": "720207",
+    "pos_code": "94658"
+  },
+  {
+    "id": "7202072008",
+    "kode": "72.02.07.2008",
+    "kode_tanpa_titik": "7202072008",
+    "nama": "SEDOA",
+    "nama_normal": "Sedoa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7202",
+    "kecamatan_id": "720207",
+    "pos_code": "94658"
+  },
+  {
+    "id": "7202072007",
+    "kode": "72.02.07.2007",
+    "kode_tanpa_titik": "7202072007",
+    "nama": "WATUMAETA",
+    "nama_normal": "Watumaeta",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7202",
+    "kecamatan_id": "720207",
+    "pos_code": "94658"
+  },
+  {
+    "id": "7202072014",
+    "kode": "72.02.07.2014",
+    "kode_tanpa_titik": "7202072014",
+    "nama": "WUASA",
+    "nama_normal": "Wuasa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7202",
+    "kecamatan_id": "720207",
+    "pos_code": "94658"
+  }
+]

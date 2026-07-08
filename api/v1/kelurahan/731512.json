@@ -1,0 +1,67 @@
+[
+  {
+    "id": "7315122001",
+    "kode": "73.15.12.2001",
+    "kode_tanpa_titik": "7315122001",
+    "nama": "BATU LAPPA (BATULAPPA)",
+    "nama_normal": "Batu Lappa (batulappa)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7315",
+    "kecamatan_id": "731512",
+    "pos_code": "91253"
+  },
+  {
+    "id": "7315122005",
+    "kode": "73.15.12.2005",
+    "kode_tanpa_titik": "7315122005",
+    "nama": "KASERALAU",
+    "nama_normal": "Kaseralau",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7315",
+    "kecamatan_id": "731512",
+    "pos_code": "91253"
+  },
+  {
+    "id": "7315121003",
+    "kode": "73.15.12.1003",
+    "kode_tanpa_titik": "7315121003",
+    "nama": "KASSA",
+    "nama_normal": "Kassa",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7315",
+    "kecamatan_id": "731512",
+    "pos_code": "91253"
+  },
+  {
+    "id": "7315122004",
+    "kode": "73.15.12.2004",
+    "kode_tanpa_titik": "7315122004",
+    "nama": "TAPPORANG",
+    "nama_normal": "Tapporang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7315",
+    "kecamatan_id": "731512",
+    "pos_code": "91253"
+  },
+  {
+    "id": "7315122006",
+    "kode": "73.15.12.2006",
+    "kode_tanpa_titik": "7315122006",
+    "nama": "WATANG KASSA (MATTIROWALI)",
+    "nama_normal": "Watang Kassa (mattirowali)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7315",
+    "kecamatan_id": "731512",
+    "pos_code": "91253"
+  }
+]

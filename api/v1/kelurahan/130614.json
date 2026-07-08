@@ -1,0 +1,41 @@
+[
+  {
+    "id": "1306142003",
+    "kode": "13.06.14.2003",
+    "kode_tanpa_titik": "1306142003",
+    "nama": "BUKIK BATABUAH",
+    "nama_normal": "Bukik Batabuah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1306",
+    "kecamatan_id": "130614",
+    "pos_code": "26191"
+  },
+  {
+    "id": "1306142001",
+    "kode": "13.06.14.2001",
+    "kode_tanpa_titik": "1306142001",
+    "nama": "CANDUANG KOTO LAWEH",
+    "nama_normal": "Canduang Koto Laweh",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1306",
+    "kecamatan_id": "130614",
+    "pos_code": "26191"
+  },
+  {
+    "id": "1306142002",
+    "kode": "13.06.14.2002",
+    "kode_tanpa_titik": "1306142002",
+    "nama": "LASI",
+    "nama_normal": "Lasi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1306",
+    "kecamatan_id": "130614",
+    "pos_code": "26191"
+  }
+]

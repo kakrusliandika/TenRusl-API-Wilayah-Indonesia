@@ -1,0 +1,80 @@
+[
+  {
+    "id": "6112072005",
+    "kode": "61.12.07.2005",
+    "kode_tanpa_titik": "6112072005",
+    "nama": "BINTANG MAS",
+    "nama_normal": "Bintang Mas",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6112",
+    "kecamatan_id": "611207",
+    "pos_code": "78382"
+  },
+  {
+    "id": "6112072006",
+    "kode": "61.12.07.2006",
+    "kode_tanpa_titik": "6112072006",
+    "nama": "PEMATANG TUJUH",
+    "nama_normal": "Pematang Tujuh",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6112",
+    "kecamatan_id": "611207",
+    "pos_code": "78382"
+  },
+  {
+    "id": "6112072002",
+    "kode": "61.12.07.2002",
+    "kode_tanpa_titik": "6112072002",
+    "nama": "RASAU JAYA I (SATU)",
+    "nama_normal": "Rasau Jaya I (satu)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6112",
+    "kecamatan_id": "611207",
+    "pos_code": "78381"
+  },
+  {
+    "id": "6112072003",
+    "kode": "61.12.07.2003",
+    "kode_tanpa_titik": "6112072003",
+    "nama": "RASAU JAYA II (DUA)",
+    "nama_normal": "Rasau Jaya Ii (dua)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6112",
+    "kecamatan_id": "611207",
+    "pos_code": "78382"
+  },
+  {
+    "id": "6112072004",
+    "kode": "61.12.07.2004",
+    "kode_tanpa_titik": "6112072004",
+    "nama": "RASAU JAYA III (TIGA)",
+    "nama_normal": "Rasau Jaya Iii (tiga)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6112",
+    "kecamatan_id": "611207",
+    "pos_code": "78382"
+  },
+  {
+    "id": "6112072001",
+    "kode": "61.12.07.2001",
+    "kode_tanpa_titik": "6112072001",
+    "nama": "RASAU JAYA UMUM",
+    "nama_normal": "Rasau Jaya Umum",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6112",
+    "kecamatan_id": "611207",
+    "pos_code": "78382"
+  }
+]

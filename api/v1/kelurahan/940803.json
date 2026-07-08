@@ -1,0 +1,80 @@
+[
+  {
+    "id": "9408032006",
+    "kode": "94.08.03.2006",
+    "kode_tanpa_titik": "9408032006",
+    "nama": "DIITA",
+    "nama_normal": "Diita",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9408",
+    "kecamatan_id": "940803",
+    "pos_code": "98751"
+  },
+  {
+    "id": "9408032002",
+    "kode": "94.08.03.2002",
+    "kode_tanpa_titik": "9408032002",
+    "nama": "KOPAI DUA (II)",
+    "nama_normal": "Kopai Dua (ii)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9408",
+    "kecamatan_id": "940803",
+    "pos_code": "98751"
+  },
+  {
+    "id": "9408032001",
+    "kode": "94.08.03.2001",
+    "kode_tanpa_titik": "9408032001",
+    "nama": "KOPAI SATU (I)",
+    "nama_normal": "Kopai Satu (i)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9408",
+    "kecamatan_id": "940803",
+    "pos_code": "98751"
+  },
+  {
+    "id": "9408032005",
+    "kode": "94.08.03.2005",
+    "kode_tanpa_titik": "9408032005",
+    "nama": "MUDETADI",
+    "nama_normal": "Mudetadi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9408",
+    "kecamatan_id": "940803",
+    "pos_code": "98751"
+  },
+  {
+    "id": "9408032003",
+    "kode": "94.08.03.2003",
+    "kode_tanpa_titik": "9408032003",
+    "nama": "WOGE",
+    "nama_normal": "Woge",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9408",
+    "kecamatan_id": "940803",
+    "pos_code": "98751"
+  },
+  {
+    "id": "9408032004",
+    "kode": "94.08.03.2004",
+    "kode_tanpa_titik": "9408032004",
+    "nama": "YEWADIDE",
+    "nama_normal": "Yewadide",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9408",
+    "kecamatan_id": "940803",
+    "pos_code": "98751"
+  }
+]

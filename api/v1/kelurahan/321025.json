@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3210252008",
+    "kode": "32.10.25.2008",
+    "kode_tanpa_titik": "3210252008",
+    "nama": "BAYUREJA",
+    "nama_normal": "Bayureja",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3210",
+    "kecamatan_id": "321025",
+    "pos_code": "45471"
+  },
+  {
+    "id": "3210252003",
+    "kode": "32.10.25.2003",
+    "kode_tanpa_titik": "3210252003",
+    "nama": "GARAWASTU",
+    "nama_normal": "Garawastu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3210",
+    "kecamatan_id": "321025",
+    "pos_code": "45471"
+  },
+  {
+    "id": "3210252005",
+    "kode": "32.10.25.2005",
+    "kode_tanpa_titik": "3210252005",
+    "nama": "GUNUNGKUNING (GUNUNG KUNING)",
+    "nama_normal": "Gunungkuning (gunung Kuning)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3210",
+    "kecamatan_id": "321025",
+    "pos_code": "45471"
+  },
+  {
+    "id": "3210252004",
+    "kode": "32.10.25.2004",
+    "kode_tanpa_titik": "3210252004",
+    "nama": "INDRAKILA",
+    "nama_normal": "Indrakila",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3210",
+    "kecamatan_id": "321025",
+    "pos_code": "45471"
+  },
+  {
+    "id": "3210252001",
+    "kode": "32.10.25.2001",
+    "kode_tanpa_titik": "3210252001",
+    "nama": "PASIRAYU",
+    "nama_normal": "Pasirayu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3210",
+    "kecamatan_id": "321025",
+    "pos_code": "45471"
+  },
+  {
+    "id": "3210252007",
+    "kode": "32.10.25.2007",
+    "kode_tanpa_titik": "3210252007",
+    "nama": "SANGKANHURIP",
+    "nama_normal": "Sangkanhurip",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3210",
+    "kecamatan_id": "321025",
+    "pos_code": "45471"
+  },
+  {
+    "id": "3210252002",
+    "kode": "32.10.25.2002",
+    "kode_tanpa_titik": "3210252002",
+    "nama": "SINDANG",
+    "nama_normal": "Sindang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3210",
+    "kecamatan_id": "321025",
+    "pos_code": "45471"
+  }
+]

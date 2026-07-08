@@ -1,0 +1,54 @@
+[
+  {
+    "id": "1211151004",
+    "kode": "12.11.15.1004",
+    "kode_tanpa_titik": "1211151004",
+    "nama": "PANJI DABUTAR (BAKO)",
+    "nama_normal": "Panji Dabutar (bako)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1211",
+    "kecamatan_id": "121115",
+    "pos_code": "22219"
+  },
+  {
+    "id": "1211152001",
+    "kode": "12.11.15.2001",
+    "kode_tanpa_titik": "1211152001",
+    "nama": "SITINJO",
+    "nama_normal": "Sitinjo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1211",
+    "kecamatan_id": "121115",
+    "pos_code": "22219"
+  },
+  {
+    "id": "1211152002",
+    "kode": "12.11.15.2002",
+    "kode_tanpa_titik": "1211152002",
+    "nama": "SITINJO I",
+    "nama_normal": "Sitinjo I",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1211",
+    "kecamatan_id": "121115",
+    "pos_code": "22219"
+  },
+  {
+    "id": "1211152003",
+    "kode": "12.11.15.2003",
+    "kode_tanpa_titik": "1211152003",
+    "nama": "SITINJO II",
+    "nama_normal": "Sitinjo Ii",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1211",
+    "kecamatan_id": "121115",
+    "pos_code": "22219"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "2103062005",
+    "kode": "21.03.06.2005",
+    "kode_tanpa_titik": "2103062005",
+    "nama": "BATU BERLIAN (BATU BERIAN)",
+    "nama_normal": "Batu Berlian (batu Berian)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2103",
+    "kecamatan_id": "210306",
+    "pos_code": "29781"
+  },
+  {
+    "id": "2103062011",
+    "kode": "21.03.06.2011",
+    "kode_tanpa_titik": "2103062011",
+    "nama": "JERMALIK",
+    "nama_normal": "Jermalik",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2103",
+    "kecamatan_id": "210306",
+    "pos_code": "29781"
+  },
+  {
+    "id": "2103062002",
+    "kode": "21.03.06.2002",
+    "kode_tanpa_titik": "2103062002",
+    "nama": "KAMPUNG HILIR",
+    "nama_normal": "Kampung Hilir",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2103",
+    "kecamatan_id": "210306",
+    "pos_code": "29781"
+  },
+  {
+    "id": "2103062010",
+    "kode": "21.03.06.2010",
+    "kode_tanpa_titik": "2103062010",
+    "nama": "PANGKALAN",
+    "nama_normal": "Pangkalan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2103",
+    "kecamatan_id": "210306",
+    "pos_code": "29781"
+  },
+  {
+    "id": "2103061003",
+    "kode": "21.03.06.1003",
+    "kode_tanpa_titik": "2103061003",
+    "nama": "SERASAN",
+    "nama_normal": "Serasan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2103",
+    "kecamatan_id": "210306",
+    "pos_code": "29781"
+  },
+  {
+    "id": "2103062007",
+    "kode": "21.03.06.2007",
+    "kode_tanpa_titik": "2103062007",
+    "nama": "TANJUNG BALAU",
+    "nama_normal": "Tanjung Balau",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2103",
+    "kecamatan_id": "210306",
+    "pos_code": "29781"
+  },
+  {
+    "id": "2103062006",
+    "kode": "21.03.06.2006",
+    "kode_tanpa_titik": "2103062006",
+    "nama": "TANJUNG SETELUNG",
+    "nama_normal": "Tanjung Setelung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2103",
+    "kecamatan_id": "210306",
+    "pos_code": "29781"
+  }
+]

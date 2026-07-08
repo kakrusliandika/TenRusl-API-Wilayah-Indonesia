@@ -1,0 +1,67 @@
+[
+  {
+    "id": "6204012004",
+    "kode": "62.04.01.2004",
+    "kode_tanpa_titik": "6204012004",
+    "nama": "RANGGA ILUNG",
+    "nama_normal": "Rangga Ilung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6204",
+    "kecamatan_id": "620401",
+    "pos_code": "73763"
+  },
+  {
+    "id": "6204012002",
+    "kode": "62.04.01.2002",
+    "kode_tanpa_titik": "6204012002",
+    "nama": "RANTAU BAHUANG",
+    "nama_normal": "Rantau Bahuang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6204",
+    "kecamatan_id": "620401",
+    "pos_code": "73763"
+  },
+  {
+    "id": "6204011003",
+    "kode": "62.04.01.1003",
+    "kode_tanpa_titik": "6204011003",
+    "nama": "RANTAU KUJANG",
+    "nama_normal": "Rantau Kujang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6204",
+    "kecamatan_id": "620401",
+    "pos_code": "73763"
+  },
+  {
+    "id": "6204012005",
+    "kode": "62.04.01.2005",
+    "kode_tanpa_titik": "6204012005",
+    "nama": "TABATAN",
+    "nama_normal": "Tabatan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6204",
+    "kecamatan_id": "620401",
+    "pos_code": "73763"
+  },
+  {
+    "id": "6204012001",
+    "kode": "62.04.01.2001",
+    "kode_tanpa_titik": "6204012001",
+    "nama": "TAMPULANG",
+    "nama_normal": "Tampulang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6204",
+    "kecamatan_id": "620401",
+    "pos_code": "73763"
+  }
+]

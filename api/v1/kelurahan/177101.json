@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1771011005",
+    "kode": "17.71.01.1005",
+    "kode_tanpa_titik": "1771011005",
+    "nama": "BETUNGAN",
+    "nama_normal": "Betungan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771",
+    "kecamatan_id": "177101",
+    "pos_code": "38214"
+  },
+  {
+    "id": "1771011004",
+    "kode": "17.71.01.1004",
+    "kode_tanpa_titik": "1771011004",
+    "nama": "BUMU AYU (BUMI AYU)",
+    "nama_normal": "Bumu Ayu (bumi Ayu)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771",
+    "kecamatan_id": "177101",
+    "pos_code": "38216"
+  },
+  {
+    "id": "1771011001",
+    "kode": "17.71.01.1001",
+    "kode_tanpa_titik": "1771011001",
+    "nama": "PAGAR DEWA",
+    "nama_normal": "Pagar Dewa",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771",
+    "kecamatan_id": "177101",
+    "pos_code": "38211"
+  },
+  {
+    "id": "1771011003",
+    "kode": "17.71.01.1003",
+    "kode_tanpa_titik": "1771011003",
+    "nama": "PEKAN SABTU",
+    "nama_normal": "Pekan Sabtu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771",
+    "kecamatan_id": "177101",
+    "pos_code": "38213"
+  },
+  {
+    "id": "1771011002",
+    "kode": "17.71.01.1002",
+    "kode_tanpa_titik": "1771011002",
+    "nama": "SUKARAMI",
+    "nama_normal": "Sukarami",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771",
+    "kecamatan_id": "177101",
+    "pos_code": "38216"
+  },
+  {
+    "id": "1771011006",
+    "kode": "17.71.01.1006",
+    "kode_tanpa_titik": "1771011006",
+    "nama": "SUMUR DEWA",
+    "nama_normal": "Sumur Dewa",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771",
+    "kecamatan_id": "177101",
+    "pos_code": "38216"
+  }
+]

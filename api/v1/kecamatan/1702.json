@@ -1,0 +1,152 @@
+[
+  {
+    "id": "170210",
+    "kode": "17.02.10",
+    "kode_tanpa_titik": "170210",
+    "nama": "BERMANI ULU",
+    "nama_normal": "Bermani Ulu",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1702"
+  },
+  {
+    "id": "170224",
+    "kode": "17.02.24",
+    "kode_tanpa_titik": "170224",
+    "nama": "BERMANI ULU RAYA",
+    "nama_normal": "Bermani Ulu Raya",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1702"
+  },
+  {
+    "id": "170220",
+    "kode": "17.02.20",
+    "kode_tanpa_titik": "170220",
+    "nama": "BINDURIANG",
+    "nama_normal": "Binduriang",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1702"
+  },
+  {
+    "id": "170209",
+    "kode": "17.02.09",
+    "kode_tanpa_titik": "170209",
+    "nama": "CURUP",
+    "nama_normal": "Curup",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1702"
+  },
+  {
+    "id": "170218",
+    "kode": "17.02.18",
+    "kode_tanpa_titik": "170218",
+    "nama": "CURUP SELATAN",
+    "nama_normal": "Curup Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1702"
+  },
+  {
+    "id": "170219",
+    "kode": "17.02.19",
+    "kode_tanpa_titik": "170219",
+    "nama": "CURUP TENGAH",
+    "nama_normal": "Curup Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1702"
+  },
+  {
+    "id": "170217",
+    "kode": "17.02.17",
+    "kode_tanpa_titik": "170217",
+    "nama": "CURUP TIMUR",
+    "nama_normal": "Curup Timur",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1702"
+  },
+  {
+    "id": "170216",
+    "kode": "17.02.16",
+    "kode_tanpa_titik": "170216",
+    "nama": "CURUP UTARA",
+    "nama_normal": "Curup Utara",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1702"
+  },
+  {
+    "id": "170206",
+    "kode": "17.02.06",
+    "kode_tanpa_titik": "170206",
+    "nama": "KOTA PADANG",
+    "nama_normal": "Kota Padang",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1702"
+  },
+  {
+    "id": "170207",
+    "kode": "17.02.07",
+    "kode_tanpa_titik": "170207",
+    "nama": "PADANG ULAK TANDING",
+    "nama_normal": "Padang Ulak Tanding",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1702"
+  },
+  {
+    "id": "170223",
+    "kode": "17.02.23",
+    "kode_tanpa_titik": "170223",
+    "nama": "SINDANG BELITI ILIR",
+    "nama_normal": "Sindang Beliti Ilir",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1702"
+  },
+  {
+    "id": "170221",
+    "kode": "17.02.21",
+    "kode_tanpa_titik": "170221",
+    "nama": "SINDANG BELITI ULU",
+    "nama_normal": "Sindang Beliti Ulu",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1702"
+  },
+  {
+    "id": "170222",
+    "kode": "17.02.22",
+    "kode_tanpa_titik": "170222",
+    "nama": "SINDANG DATARAN (SINDANG DARATAN)",
+    "nama_normal": "Sindang Dataran (sindang Daratan)",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1702"
+  },
+  {
+    "id": "170208",
+    "kode": "17.02.08",
+    "kode_tanpa_titik": "170208",
+    "nama": "SINDANG KELINGI",
+    "nama_normal": "Sindang Kelingi",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1702"
+  },
+  {
+    "id": "170211",
+    "kode": "17.02.11",
+    "kode_tanpa_titik": "170211",
+    "nama": "SELUPU REJANG",
+    "nama_normal": "Selupu Rejang",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1702"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3578141007",
+    "kode": "35.78.14.1007",
+    "kode_tanpa_titik": "3578141007",
+    "nama": "BALONGSARI (BALONG SARI)",
+    "nama_normal": "Balongsari (balong Sari)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357814",
+    "pos_code": "60186"
+  },
+  {
+    "id": "3578141012",
+    "kode": "35.78.14.1012",
+    "kode_tanpa_titik": "3578141012",
+    "nama": "BANJAR SUGIAN / SUGIHAN",
+    "nama_normal": "Banjar Sugian / Sugihan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357814",
+    "pos_code": "60185"
+  },
+  {
+    "id": "3578141006",
+    "kode": "35.78.14.1006",
+    "kode_tanpa_titik": "3578141006",
+    "nama": "KARANG POH (GADEL, TUBANAN)",
+    "nama_normal": "Karang Poh (gadel, Tubanan)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357814",
+    "pos_code": "60186"
+  },
+  {
+    "id": "3578141009",
+    "kode": "35.78.14.1009",
+    "kode_tanpa_titik": "3578141009",
+    "nama": "MANUKAN KULON",
+    "nama_normal": "Manukan Kulon",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357814",
+    "pos_code": "60185"
+  },
+  {
+    "id": "3578141011",
+    "kode": "35.78.14.1011",
+    "kode_tanpa_titik": "3578141011",
+    "nama": "MANUKAN WETAN (BIBIS, BUNTARAN)",
+    "nama_normal": "Manukan Wetan (bibis, Buntaran)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357814",
+    "pos_code": "60184"
+  },
+  {
+    "id": "3578141002",
+    "kode": "35.78.14.1002",
+    "kode_tanpa_titik": "3578141002",
+    "nama": "TANDES (KIDUL, LOR, GEDANG ASIN)",
+    "nama_normal": "Tandes (kidul, Lor, Gedang Asin)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357814",
+    "pos_code": "60187"
+  }
+]

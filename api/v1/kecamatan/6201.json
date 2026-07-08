@@ -1,0 +1,62 @@
+[
+  {
+    "id": "620102",
+    "kode": "62.01.02",
+    "kode_tanpa_titik": "620102",
+    "nama": "ARUT SELATAN",
+    "nama_normal": "Arut Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6201"
+  },
+  {
+    "id": "620104",
+    "kode": "62.01.04",
+    "kode_tanpa_titik": "620104",
+    "nama": "ARUT UTARA",
+    "nama_normal": "Arut Utara",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6201"
+  },
+  {
+    "id": "620103",
+    "kode": "62.01.03",
+    "kode_tanpa_titik": "620103",
+    "nama": "KOTAWARINGIN LAMA",
+    "nama_normal": "Kotawaringin Lama",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6201"
+  },
+  {
+    "id": "620101",
+    "kode": "62.01.01",
+    "kode_tanpa_titik": "620101",
+    "nama": "KUMAI",
+    "nama_normal": "Kumai",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6201"
+  },
+  {
+    "id": "620106",
+    "kode": "62.01.06",
+    "kode_tanpa_titik": "620106",
+    "nama": "PANGKALAN BANTENG",
+    "nama_normal": "Pangkalan Banteng",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6201"
+  },
+  {
+    "id": "620105",
+    "kode": "62.01.05",
+    "kode_tanpa_titik": "620105",
+    "nama": "PANGKALAN LADA",
+    "nama_normal": "Pangkalan Lada",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6201"
+  }
+]

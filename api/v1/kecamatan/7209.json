@@ -1,0 +1,122 @@
+[
+  {
+    "id": "720905",
+    "kode": "72.09.05",
+    "kode_tanpa_titik": "720905",
+    "nama": "AMPANA KOTA",
+    "nama_normal": "Ampana Kota",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7209"
+  },
+  {
+    "id": "720904",
+    "kode": "72.09.04",
+    "kode_tanpa_titik": "720904",
+    "nama": "AMPANA TETE",
+    "nama_normal": "Ampana Tete",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7209"
+  },
+  {
+    "id": "720911",
+    "kode": "72.09.11",
+    "kode_tanpa_titik": "720911",
+    "nama": "BATUDAKA",
+    "nama_normal": "Batudaka",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7209"
+  },
+  {
+    "id": "720910",
+    "kode": "72.09.10",
+    "kode_tanpa_titik": "720910",
+    "nama": "RATOLINDO",
+    "nama_normal": "Ratolindo",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7209"
+  },
+  {
+    "id": "720912",
+    "kode": "72.09.12",
+    "kode_tanpa_titik": "720912",
+    "nama": "TALATAKO",
+    "nama_normal": "Talatako",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7209"
+  },
+  {
+    "id": "720901",
+    "kode": "72.09.01",
+    "kode_tanpa_titik": "720901",
+    "nama": "UNA UNA",
+    "nama_normal": "Una Una",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7209"
+  },
+  {
+    "id": "720909",
+    "kode": "72.09.09",
+    "kode_tanpa_titik": "720909",
+    "nama": "WALEA BESAR",
+    "nama_normal": "Walea Besar",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7209"
+  },
+  {
+    "id": "720903",
+    "kode": "72.09.03",
+    "kode_tanpa_titik": "720903",
+    "nama": "WALEA KEPULAUAN",
+    "nama_normal": "Walea Kepulauan",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7209"
+  },
+  {
+    "id": "720906",
+    "kode": "72.09.06",
+    "kode_tanpa_titik": "720906",
+    "nama": "ULUBONGKA",
+    "nama_normal": "Ulubongka",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7209"
+  },
+  {
+    "id": "720902",
+    "kode": "72.09.02",
+    "kode_tanpa_titik": "720902",
+    "nama": "TOGEAN",
+    "nama_normal": "Togean",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7209"
+  },
+  {
+    "id": "720908",
+    "kode": "72.09.08",
+    "kode_tanpa_titik": "720908",
+    "nama": "TOJO",
+    "nama_normal": "Tojo",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7209"
+  },
+  {
+    "id": "720907",
+    "kode": "72.09.07",
+    "kode_tanpa_titik": "720907",
+    "nama": "TOJO BARAT",
+    "nama_normal": "Tojo Barat",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7209"
+  }
+]

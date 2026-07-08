@@ -1,0 +1,102 @@
+[
+  {
+    "id": "810702",
+    "kode": "81.07.02",
+    "kode_tanpa_titik": "810702",
+    "nama": "ARU SELATAN",
+    "nama_normal": "Aru Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8107"
+  },
+  {
+    "id": "810709",
+    "kode": "81.07.09",
+    "kode_tanpa_titik": "810709",
+    "nama": "ARU SELATAN TIMUR",
+    "nama_normal": "Aru Selatan Timur",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8107"
+  },
+  {
+    "id": "810710",
+    "kode": "81.07.10",
+    "kode_tanpa_titik": "810710",
+    "nama": "ARU SELATAN UTARA",
+    "nama_normal": "Aru Selatan Utara",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8107"
+  },
+  {
+    "id": "810703",
+    "kode": "81.07.03",
+    "kode_tanpa_titik": "810703",
+    "nama": "ARU TENGAH",
+    "nama_normal": "Aru Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8107"
+  },
+  {
+    "id": "810708",
+    "kode": "81.07.08",
+    "kode_tanpa_titik": "810708",
+    "nama": "ARU TENGAH SELATAN",
+    "nama_normal": "Aru Tengah Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8107"
+  },
+  {
+    "id": "810707",
+    "kode": "81.07.07",
+    "kode_tanpa_titik": "810707",
+    "nama": "ARU TENGAH TIMUR",
+    "nama_normal": "Aru Tengah Timur",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8107"
+  },
+  {
+    "id": "810704",
+    "kode": "81.07.04",
+    "kode_tanpa_titik": "810704",
+    "nama": "ARU UTARA",
+    "nama_normal": "Aru Utara",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8107"
+  },
+  {
+    "id": "810705",
+    "kode": "81.07.05",
+    "kode_tanpa_titik": "810705",
+    "nama": "ARU UTARA TIMUR BATULEY",
+    "nama_normal": "Aru Utara Timur Batuley",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8107"
+  },
+  {
+    "id": "810701",
+    "kode": "81.07.01",
+    "kode_tanpa_titik": "810701",
+    "nama": "PULAU-PULAU ARU",
+    "nama_normal": "Pulau-pulau Aru",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8107"
+  },
+  {
+    "id": "810706",
+    "kode": "81.07.06",
+    "kode_tanpa_titik": "810706",
+    "nama": "SIR-SIR",
+    "nama_normal": "Sir-sir",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8107"
+  }
+]

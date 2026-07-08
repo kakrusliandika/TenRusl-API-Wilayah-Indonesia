@@ -1,0 +1,80 @@
+[
+  {
+    "id": "5204202006",
+    "kode": "52.04.20.2006",
+    "kode_tanpa_titik": "5204202006",
+    "nama": "BUIN BARU",
+    "nama_normal": "Buin Baru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5204",
+    "kecamatan_id": "520420",
+    "pos_code": "84355"
+  },
+  {
+    "id": "5204202002",
+    "kode": "52.04.20.2002",
+    "kode_tanpa_titik": "5204202002",
+    "nama": "JURU MAPIN",
+    "nama_normal": "Juru Mapin",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5204",
+    "kecamatan_id": "520420",
+    "pos_code": "84355"
+  },
+  {
+    "id": "5204202003",
+    "kode": "52.04.20.2003",
+    "kode_tanpa_titik": "5204202003",
+    "nama": "KALABESO",
+    "nama_normal": "Kalabeso",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5204",
+    "kecamatan_id": "520420",
+    "pos_code": "84355"
+  },
+  {
+    "id": "5204202004",
+    "kode": "52.04.20.2004",
+    "kode_tanpa_titik": "5204202004",
+    "nama": "LABUHAN BURUNG",
+    "nama_normal": "Labuhan Burung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5204",
+    "kecamatan_id": "520420",
+    "pos_code": "84355"
+  },
+  {
+    "id": "5204202005",
+    "kode": "52.04.20.2005",
+    "kode_tanpa_titik": "5204202005",
+    "nama": "PULAU KAUNG",
+    "nama_normal": "Pulau Kaung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5204",
+    "kecamatan_id": "520420",
+    "pos_code": "84355"
+  },
+  {
+    "id": "5204202001",
+    "kode": "52.04.20.2001",
+    "kode_tanpa_titik": "5204202001",
+    "nama": "TARUSA",
+    "nama_normal": "Tarusa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5204",
+    "kecamatan_id": "520420",
+    "pos_code": "84355"
+  }
+]

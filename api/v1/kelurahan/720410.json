@@ -1,0 +1,54 @@
+[
+  {
+    "id": "7204102002",
+    "kode": "72.04.10.2002",
+    "kode_tanpa_titik": "7204102002",
+    "nama": "DUNGINGIS",
+    "nama_normal": "Dungingis",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7204",
+    "kecamatan_id": "720410",
+    "pos_code": "94562"
+  },
+  {
+    "id": "7204102001",
+    "kode": "72.04.10.2001",
+    "kode_tanpa_titik": "7204102001",
+    "nama": "GALUMPANG",
+    "nama_normal": "Galumpang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7204",
+    "kecamatan_id": "720410",
+    "pos_code": "94562"
+  },
+  {
+    "id": "7204102003",
+    "kode": "72.04.10.2003",
+    "kode_tanpa_titik": "7204102003",
+    "nama": "KAPAS",
+    "nama_normal": "Kapas",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7204",
+    "kecamatan_id": "720410",
+    "pos_code": "94562"
+  },
+  {
+    "id": "7204102004",
+    "kode": "72.04.10.2004",
+    "kode_tanpa_titik": "7204102004",
+    "nama": "LINGADAN",
+    "nama_normal": "Lingadan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7204",
+    "kecamatan_id": "720410",
+    "pos_code": "94562"
+  }
+]

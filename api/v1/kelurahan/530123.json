@@ -1,0 +1,80 @@
+[
+  {
+    "id": "5301232001",
+    "kode": "53.01.23.2001",
+    "kode_tanpa_titik": "5301232001",
+    "nama": "AKLE",
+    "nama_normal": "Akle",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5301",
+    "kecamatan_id": "530123",
+    "pos_code": "85353"
+  },
+  {
+    "id": "5301232005",
+    "kode": "53.01.23.2005",
+    "kode_tanpa_titik": "5301232005",
+    "nama": "NAIKEN (NAIKEAN)",
+    "nama_normal": "Naiken (naikean)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5301",
+    "kecamatan_id": "530123",
+    "pos_code": "85353"
+  },
+  {
+    "id": "5301232003",
+    "kode": "53.01.23.2003",
+    "kode_tanpa_titik": "5301232003",
+    "nama": "ONANSILA (OENANSILA)",
+    "nama_normal": "Onansila (oenansila)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5301",
+    "kecamatan_id": "530123",
+    "pos_code": "85353"
+  },
+  {
+    "id": "5301232006",
+    "kode": "53.01.23.2006",
+    "kode_tanpa_titik": "5301232006",
+    "nama": "UIBOA",
+    "nama_normal": "Uiboa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5301",
+    "kecamatan_id": "530123",
+    "pos_code": "85353"
+  },
+  {
+    "id": "5301232002",
+    "kode": "53.01.23.2002",
+    "kode_tanpa_titik": "5301232002",
+    "nama": "UITIUH ANA",
+    "nama_normal": "Uitiuh Ana",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5301",
+    "kecamatan_id": "530123",
+    "pos_code": "85353"
+  },
+  {
+    "id": "5301232004",
+    "kode": "53.01.23.2004",
+    "kode_tanpa_titik": "5301232004",
+    "nama": "UITIUH TUAN",
+    "nama_normal": "Uitiuh Tuan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5301",
+    "kecamatan_id": "530123",
+    "pos_code": "85353"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3273171003",
+    "kode": "32.73.17.1003",
+    "kode_tanpa_titik": "3273171003",
+    "nama": "CIBADUYUT",
+    "nama_normal": "Cibaduyut",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327317",
+    "pos_code": "40236"
+  },
+  {
+    "id": "3273171005",
+    "kode": "32.73.17.1005",
+    "kode_tanpa_titik": "3273171005",
+    "nama": "CIBADUYUT KIDUL",
+    "nama_normal": "Cibaduyut Kidul",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327317",
+    "pos_code": "40239"
+  },
+  {
+    "id": "3273171006",
+    "kode": "32.73.17.1006",
+    "kode_tanpa_titik": "3273171006",
+    "nama": "CIBADUYUT WETAN",
+    "nama_normal": "Cibaduyut Wetan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327317",
+    "pos_code": "40238"
+  },
+  {
+    "id": "3273171002",
+    "kode": "32.73.17.1002",
+    "kode_tanpa_titik": "3273171002",
+    "nama": "KEBON LEGA",
+    "nama_normal": "Kebon Lega",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327317",
+    "pos_code": "40235"
+  },
+  {
+    "id": "3273171004",
+    "kode": "32.73.17.1004",
+    "kode_tanpa_titik": "3273171004",
+    "nama": "MEKARWANGI",
+    "nama_normal": "Mekarwangi",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327317",
+    "pos_code": "40237"
+  },
+  {
+    "id": "3273171001",
+    "kode": "32.73.17.1001",
+    "kode_tanpa_titik": "3273171001",
+    "nama": "SITUSAEUR",
+    "nama_normal": "Situsaeur",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327317",
+    "pos_code": "40234"
+  }
+]

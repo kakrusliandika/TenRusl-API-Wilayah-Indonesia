@@ -1,0 +1,80 @@
+[
+  {
+    "id": "9301192006",
+    "kode": "93.01.19.2006",
+    "kode_tanpa_titik": "9301192006",
+    "nama": "DAFNAWANGA",
+    "nama_normal": "Dafnawanga",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9301",
+    "kecamatan_id": "930119",
+    "pos_code": "99643"
+  },
+  {
+    "id": "9301192004",
+    "kode": "93.01.19.2004",
+    "kode_tanpa_titik": "9301192004",
+    "nama": "KLADAR",
+    "nama_normal": "Kladar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9301",
+    "kecamatan_id": "930119",
+    "pos_code": "99643"
+  },
+  {
+    "id": "9301192001",
+    "kode": "93.01.19.2001",
+    "kode_tanpa_titik": "9301192001",
+    "nama": "KONORAU",
+    "nama_normal": "Konorau",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9301",
+    "kecamatan_id": "930119",
+    "pos_code": "99643"
+  },
+  {
+    "id": "9301192005",
+    "kode": "93.01.19.2005",
+    "kode_tanpa_titik": "9301192005",
+    "nama": "SABON",
+    "nama_normal": "Sabon",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9301",
+    "kecamatan_id": "930119",
+    "pos_code": "99643"
+  },
+  {
+    "id": "9301192003",
+    "kode": "93.01.19.2003",
+    "kode_tanpa_titik": "9301192003",
+    "nama": "TOOR (TOR)",
+    "nama_normal": "Toor (tor)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9301",
+    "kecamatan_id": "930119",
+    "pos_code": "99643"
+  },
+  {
+    "id": "9301192002",
+    "kode": "93.01.19.2002",
+    "kode_tanpa_titik": "9301192002",
+    "nama": "WAAN",
+    "nama_normal": "Waan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9301",
+    "kecamatan_id": "930119",
+    "pos_code": "99643"
+  }
+]

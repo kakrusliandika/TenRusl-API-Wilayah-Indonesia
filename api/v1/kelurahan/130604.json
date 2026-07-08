@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1306042004",
+    "kode": "13.06.04.2004",
+    "kode_tanpa_titik": "1306042004",
+    "nama": "LAWANG",
+    "nama_normal": "Lawang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1306",
+    "kecamatan_id": "130604",
+    "pos_code": "26162"
+  },
+  {
+    "id": "1306042001",
+    "kode": "13.06.04.2001",
+    "kode_tanpa_titik": "1306042001",
+    "nama": "MATUA HILIA (MATUR HILIA)",
+    "nama_normal": "Matua Hilia (matur Hilia)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1306",
+    "kecamatan_id": "130604",
+    "pos_code": "26162"
+  },
+  {
+    "id": "1306042002",
+    "kode": "13.06.04.2002",
+    "kode_tanpa_titik": "1306042002",
+    "nama": "MATUA MUDIAK (MATUR MUDIAK)",
+    "nama_normal": "Matua Mudiak (matur Mudiak)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1306",
+    "kecamatan_id": "130604",
+    "pos_code": "26162"
+  },
+  {
+    "id": "1306042006",
+    "kode": "13.06.04.2006",
+    "kode_tanpa_titik": "1306042006",
+    "nama": "PANTA PAUH",
+    "nama_normal": "Panta Pauh",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1306",
+    "kecamatan_id": "130604",
+    "pos_code": "26162"
+  },
+  {
+    "id": "1306042005",
+    "kode": "13.06.04.2005",
+    "kode_tanpa_titik": "1306042005",
+    "nama": "PARIK PANJANG",
+    "nama_normal": "Parik Panjang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1306",
+    "kecamatan_id": "130604",
+    "pos_code": "26162"
+  },
+  {
+    "id": "1306042003",
+    "kode": "13.06.04.2003",
+    "kode_tanpa_titik": "1306042003",
+    "nama": "TIGO BALAI",
+    "nama_normal": "Tigo Balai",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1306",
+    "kecamatan_id": "130604",
+    "pos_code": "26162"
+  }
+]

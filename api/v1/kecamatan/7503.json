@@ -1,0 +1,182 @@
+[
+  {
+    "id": "750309",
+    "kode": "75.03.09",
+    "kode_tanpa_titik": "750309",
+    "nama": "BONE",
+    "nama_normal": "Bone",
+    "level": "kecamatan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7503"
+  },
+  {
+    "id": "750310",
+    "kode": "75.03.10",
+    "kode_tanpa_titik": "750310",
+    "nama": "BONE RAYA",
+    "nama_normal": "Bone Raya",
+    "level": "kecamatan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7503"
+  },
+  {
+    "id": "750315",
+    "kode": "75.03.15",
+    "kode_tanpa_titik": "750315",
+    "nama": "BULANGO SELATAN",
+    "nama_normal": "Bulango Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7503"
+  },
+  {
+    "id": "750304",
+    "kode": "75.03.04",
+    "kode_tanpa_titik": "750304",
+    "nama": "BONEPANTAI",
+    "nama_normal": "Bonepantai",
+    "level": "kecamatan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7503"
+  },
+  {
+    "id": "750316",
+    "kode": "75.03.16",
+    "kode_tanpa_titik": "750316",
+    "nama": "BULANGO TIMUR",
+    "nama_normal": "Bulango Timur",
+    "level": "kecamatan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7503"
+  },
+  {
+    "id": "750314",
+    "kode": "75.03.14",
+    "kode_tanpa_titik": "750314",
+    "nama": "BULANGO ULU",
+    "nama_normal": "Bulango Ulu",
+    "level": "kecamatan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7503"
+  },
+  {
+    "id": "750305",
+    "kode": "75.03.05",
+    "kode_tanpa_titik": "750305",
+    "nama": "BULANGO UTARA",
+    "nama_normal": "Bulango Utara",
+    "level": "kecamatan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7503"
+  },
+  {
+    "id": "750317",
+    "kode": "75.03.17",
+    "kode_tanpa_titik": "750317",
+    "nama": "BULAWA",
+    "nama_normal": "Bulawa",
+    "level": "kecamatan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7503"
+  },
+  {
+    "id": "750307",
+    "kode": "75.03.07",
+    "kode_tanpa_titik": "750307",
+    "nama": "BOTUPINGGE (BOTU PINGGE)",
+    "nama_normal": "Botupingge (botu Pingge)",
+    "level": "kecamatan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7503"
+  },
+  {
+    "id": "750302",
+    "kode": "75.03.02",
+    "kode_tanpa_titik": "750302",
+    "nama": "KABILA",
+    "nama_normal": "Kabila",
+    "level": "kecamatan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7503"
+  },
+  {
+    "id": "750308",
+    "kode": "75.03.08",
+    "kode_tanpa_titik": "750308",
+    "nama": "KABILA BONE",
+    "nama_normal": "Kabila Bone",
+    "level": "kecamatan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7503"
+  },
+  {
+    "id": "750318",
+    "kode": "75.03.18",
+    "kode_tanpa_titik": "750318",
+    "nama": "PINOGU",
+    "nama_normal": "Pinogu",
+    "level": "kecamatan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7503"
+  },
+  {
+    "id": "750301",
+    "kode": "75.03.01",
+    "kode_tanpa_titik": "750301",
+    "nama": "TAPA",
+    "nama_normal": "Tapa",
+    "level": "kecamatan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7503"
+  },
+  {
+    "id": "750303",
+    "kode": "75.03.03",
+    "kode_tanpa_titik": "750303",
+    "nama": "SUWAWA",
+    "nama_normal": "Suwawa",
+    "level": "kecamatan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7503"
+  },
+  {
+    "id": "750312",
+    "kode": "75.03.12",
+    "kode_tanpa_titik": "750312",
+    "nama": "SUWAWA SELATAN",
+    "nama_normal": "Suwawa Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7503"
+  },
+  {
+    "id": "750313",
+    "kode": "75.03.13",
+    "kode_tanpa_titik": "750313",
+    "nama": "SUWAWA TENGAH",
+    "nama_normal": "Suwawa Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7503"
+  },
+  {
+    "id": "750311",
+    "kode": "75.03.11",
+    "kode_tanpa_titik": "750311",
+    "nama": "SUWAWA TIMUR",
+    "nama_normal": "Suwawa Timur",
+    "level": "kecamatan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7503"
+  },
+  {
+    "id": "750306",
+    "kode": "75.03.06",
+    "kode_tanpa_titik": "750306",
+    "nama": "TILONGKABILA",
+    "nama_normal": "Tilongkabila",
+    "level": "kecamatan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7503"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "8205032008",
+    "kode": "82.05.03.2008",
+    "kode_tanpa_titik": "8205032008",
+    "nama": "KABAU DARAT",
+    "nama_normal": "Kabau Darat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8205",
+    "kecamatan_id": "820503",
+    "pos_code": "97797"
+  },
+  {
+    "id": "8205032006",
+    "kode": "82.05.03.2006",
+    "kode_tanpa_titik": "8205032006",
+    "nama": "KABAU PANTAI",
+    "nama_normal": "Kabau Pantai",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8205",
+    "kecamatan_id": "820503",
+    "pos_code": "97797"
+  },
+  {
+    "id": "8205032009",
+    "kode": "82.05.03.2009",
+    "kode_tanpa_titik": "8205032009",
+    "nama": "NAHI",
+    "nama_normal": "Nahi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8205",
+    "kecamatan_id": "820503",
+    "pos_code": "97797"
+  },
+  {
+    "id": "8205032007",
+    "kode": "82.05.03.2007",
+    "kode_tanpa_titik": "8205032007",
+    "nama": "ONA",
+    "nama_normal": "Ona",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8205",
+    "kecamatan_id": "820503",
+    "pos_code": "97797"
+  },
+  {
+    "id": "8205032010",
+    "kode": "82.05.03.2010",
+    "kode_tanpa_titik": "8205032010",
+    "nama": "PARATINA",
+    "nama_normal": "Paratina",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8205",
+    "kecamatan_id": "820503",
+    "pos_code": "97797"
+  },
+  {
+    "id": "8205032005",
+    "kode": "82.05.03.2005",
+    "kode_tanpa_titik": "8205032005",
+    "nama": "WAI INA",
+    "nama_normal": "Wai Ina",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8205",
+    "kecamatan_id": "820503",
+    "pos_code": "97797"
+  }
+]

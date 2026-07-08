@@ -1,0 +1,80 @@
+[
+  {
+    "id": "7318381002",
+    "kode": "73.18.38.1002",
+    "kode_tanpa_titik": "7318381002",
+    "nama": "BAMBALU",
+    "nama_normal": "Bambalu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7318",
+    "kecamatan_id": "731838",
+    "pos_code": "91862"
+  },
+  {
+    "id": "7318382006",
+    "kode": "73.18.38.2006",
+    "kode_tanpa_titik": "7318382006",
+    "nama": "LIMBONG SANGPOLO",
+    "nama_normal": "Limbong Sangpolo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7318",
+    "kecamatan_id": "731838",
+    "pos_code": "91862"
+  },
+  {
+    "id": "7318382004",
+    "kode": "73.18.38.2004",
+    "kode_tanpa_titik": "7318382004",
+    "nama": "LIPUNGAN TANETE",
+    "nama_normal": "Lipungan Tanete",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7318",
+    "kecamatan_id": "731838",
+    "pos_code": "91862"
+  },
+  {
+    "id": "7318382003",
+    "kode": "73.18.38.2003",
+    "kode_tanpa_titik": "7318382003",
+    "nama": "MAROSON",
+    "nama_normal": "Maroson",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7318",
+    "kecamatan_id": "731838",
+    "pos_code": "91862"
+  },
+  {
+    "id": "7318382001",
+    "kode": "73.18.38.2001",
+    "kode_tanpa_titik": "7318382001",
+    "nama": "RANTE KURRA",
+    "nama_normal": "Rante Kurra",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7318",
+    "kecamatan_id": "731838",
+    "pos_code": "91862"
+  },
+  {
+    "id": "7318382005",
+    "kode": "73.18.38.2005",
+    "kode_tanpa_titik": "7318382005",
+    "nama": "RANTE LIMBONG",
+    "nama_normal": "Rante Limbong",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7318",
+    "kecamatan_id": "731838",
+    "pos_code": "91862"
+  }
+]

@@ -1,0 +1,78 @@
+{
+  /**
+   * TenRusl API - Cloudflare Workers Configuration
+   * 
+   * Deploy menggunakan: wrangler deploy
+   * Local development: wrangler dev
+   */
+
+  // Nama worker
+  "name": "tenrusl-api",
+
+  // Main entry point
+  "main": "adapters/cloudflare-worker/index.ts",
+
+  // Compatibility date
+  "compatibility_date": "2024-01-01",
+
+  // Compatibility flags
+  "compatibility_flags": ["nodejs_compat"],
+
+  // Assets configuration
+  "assets": {
+    "directory": "public",
+    "binding": "ASSETS"
+  },
+
+  // Environment variables
+  "vars": {
+    "TENRUSL_VERSION": "1.0.1",
+    "TENRUSL_DATA_VERSION": "v1.0.1"
+  },
+
+  // Build configuration
+  "build": {
+    "command": "npm run build"
+  },
+
+  // Dev server
+  "dev": {
+    "port": 8787,
+    "local_protocol": "http"
+  },
+
+  // Routes (optional)
+  // "routes": [
+  //   {
+  //     "pattern": "api.your-domain.com/*",
+  //     "zone_name": "your-domain.com"
+  //   }
+  // ],
+
+  // Custom domains (optional)
+  // "routes": [
+  //   "api.your-domain.com/*"
+  // ],
+
+  // Worker size limits
+  "no_bundle": false,
+  "minify": true,
+
+  // Environment-specific overrides
+  "env": {
+    "production": {
+      "name": "tenrusl-api-production",
+      "vars": {
+        "TENRUSL_CACHE_ENABLED": "true",
+        "TENRUSL_CACHE_TTL": "3600"
+      }
+    },
+    "staging": {
+      "name": "tenrusl-api-staging",
+      "vars": {
+        "TENRUSL_CACHE_ENABLED": "true",
+        "TENRUSL_CACHE_TTL": "300"
+      }
+    }
+  }
+}

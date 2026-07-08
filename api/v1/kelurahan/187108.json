@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1871081005",
+    "kode": "18.71.08.1005",
+    "kode_tanpa_titik": "1871081005",
+    "nama": "BAKUNG",
+    "nama_normal": "Bakung",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187108",
+    "pos_code": "35238"
+  },
+  {
+    "id": "1871081009",
+    "kode": "18.71.08.1009",
+    "kode_tanpa_titik": "1871081009",
+    "nama": "BATU PUTUK",
+    "nama_normal": "Batu Putuk",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187108",
+    "pos_code": "35239"
+  },
+  {
+    "id": "1871081006",
+    "kode": "18.71.08.1006",
+    "kode_tanpa_titik": "1871081006",
+    "nama": "KURIPAN",
+    "nama_normal": "Kuripan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187108",
+    "pos_code": "35232"
+  },
+  {
+    "id": "1871081007",
+    "kode": "18.71.08.1007",
+    "kode_tanpa_titik": "1871081007",
+    "nama": "NEGERI OLOK GADING",
+    "nama_normal": "Negeri Olok Gading",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187108",
+    "pos_code": "35233"
+  },
+  {
+    "id": "1871081008",
+    "kode": "18.71.08.1008",
+    "kode_tanpa_titik": "1871081008",
+    "nama": "SUKARAME II",
+    "nama_normal": "Sukarame Ii",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187108",
+    "pos_code": "35234"
+  }
+]

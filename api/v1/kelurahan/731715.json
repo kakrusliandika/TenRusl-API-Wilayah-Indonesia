@@ -1,0 +1,80 @@
+[
+  {
+    "id": "7317152001",
+    "kode": "73.17.15.2001",
+    "kode_tanpa_titik": "7317152001",
+    "nama": "ILAN BATU",
+    "nama_normal": "Ilan Batu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7317",
+    "kecamatan_id": "731715",
+    "pos_code": "91951"
+  },
+  {
+    "id": "7317152002",
+    "kode": "73.17.15.2002",
+    "kode_tanpa_titik": "7317152002",
+    "nama": "ILAN BATU URU",
+    "nama_normal": "Ilan Batu Uru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7317",
+    "kecamatan_id": "731715",
+    "pos_code": "91951"
+  },
+  {
+    "id": "7317152004",
+    "kode": "73.17.15.2004",
+    "kode_tanpa_titik": "7317152004",
+    "nama": "LAMASI HULU",
+    "nama_normal": "Lamasi Hulu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7317",
+    "kecamatan_id": "731715",
+    "pos_code": "91952"
+  },
+  {
+    "id": "7317152005",
+    "kode": "73.17.15.2005",
+    "kode_tanpa_titik": "7317152005",
+    "nama": "LEMPE",
+    "nama_normal": "Lempe",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7317",
+    "kecamatan_id": "731715",
+    "pos_code": "91952"
+  },
+  {
+    "id": "7317152003",
+    "kode": "73.17.15.2003",
+    "kode_tanpa_titik": "7317152003",
+    "nama": "LEMPE PASANG",
+    "nama_normal": "Lempe Pasang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7317",
+    "kecamatan_id": "731715",
+    "pos_code": "91952"
+  },
+  {
+    "id": "7317152006",
+    "kode": "73.17.15.2006",
+    "kode_tanpa_titik": "7317152006",
+    "nama": "LEWANDI",
+    "nama_normal": "Lewandi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7317",
+    "kecamatan_id": "731715",
+    "pos_code": "91952"
+  }
+]

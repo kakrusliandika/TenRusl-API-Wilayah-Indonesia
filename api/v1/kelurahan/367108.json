@@ -1,0 +1,67 @@
+[
+  {
+    "id": "3671081003",
+    "kode": "36.71.08.1003",
+    "kode_tanpa_titik": "3671081003",
+    "nama": "GEBANG RAYA",
+    "nama_normal": "Gebang Raya",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3671",
+    "kecamatan_id": "367108",
+    "pos_code": "15132"
+  },
+  {
+    "id": "3671081002",
+    "kode": "36.71.08.1002",
+    "kode_tanpa_titik": "3671081002",
+    "nama": "GEMBOR",
+    "nama_normal": "Gembor",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3671",
+    "kecamatan_id": "367108",
+    "pos_code": "15133"
+  },
+  {
+    "id": "3671081001",
+    "kode": "36.71.08.1001",
+    "kode_tanpa_titik": "3671081001",
+    "nama": "PERIUK",
+    "nama_normal": "Periuk",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3671",
+    "kecamatan_id": "367108",
+    "pos_code": "15131"
+  },
+  {
+    "id": "3671081005",
+    "kode": "36.71.08.1005",
+    "kode_tanpa_titik": "3671081005",
+    "nama": "PERIUK JAYA",
+    "nama_normal": "Periuk Jaya",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3671",
+    "kecamatan_id": "367108",
+    "pos_code": "15131"
+  },
+  {
+    "id": "3671081004",
+    "kode": "36.71.08.1004",
+    "kode_tanpa_titik": "3671081004",
+    "nama": "SANGIANG JAYA",
+    "nama_normal": "Sangiang Jaya",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3671",
+    "kecamatan_id": "367108",
+    "pos_code": "15132"
+  }
+]

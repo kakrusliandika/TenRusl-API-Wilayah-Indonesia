@@ -1,0 +1,93 @@
+[
+  {
+    "id": "7603132003",
+    "kode": "76.03.13.2003",
+    "kode_tanpa_titik": "7603132003",
+    "nama": "BATUPAPAN",
+    "nama_normal": "Batupapan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7603",
+    "kecamatan_id": "760313",
+    "pos_code": "91363"
+  },
+  {
+    "id": "7603132004",
+    "kode": "76.03.13.2004",
+    "kode_tanpa_titik": "7603132004",
+    "nama": "MASEWWE",
+    "nama_normal": "Masewwe",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7603",
+    "kecamatan_id": "760313",
+    "pos_code": "91363"
+  },
+  {
+    "id": "7603132002",
+    "kode": "76.03.13.2002",
+    "kode_tanpa_titik": "7603132002",
+    "nama": "MINANGA",
+    "nama_normal": "Minanga",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7603",
+    "kecamatan_id": "760313",
+    "pos_code": "91363"
+  },
+  {
+    "id": "7603132006",
+    "kode": "76.03.13.2006",
+    "kode_tanpa_titik": "7603132006",
+    "nama": "MINANGA TIMUR",
+    "nama_normal": "Minanga Timur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7603",
+    "kecamatan_id": "760313",
+    "pos_code": "91363"
+  },
+  {
+    "id": "7603131001",
+    "kode": "76.03.13.1001",
+    "kode_tanpa_titik": "7603131001",
+    "nama": "NOSU",
+    "nama_normal": "Nosu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7603",
+    "kecamatan_id": "760313",
+    "pos_code": "91363"
+  },
+  {
+    "id": "7603132007",
+    "kode": "76.03.13.2007",
+    "kode_tanpa_titik": "7603132007",
+    "nama": "PARINDING",
+    "nama_normal": "Parinding",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7603",
+    "kecamatan_id": "760313",
+    "pos_code": "91363"
+  },
+  {
+    "id": "7603132005",
+    "kode": "76.03.13.2005",
+    "kode_tanpa_titik": "7603132005",
+    "nama": "SIWI",
+    "nama_normal": "Siwi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7603",
+    "kecamatan_id": "760313",
+    "pos_code": "91363"
+  }
+]

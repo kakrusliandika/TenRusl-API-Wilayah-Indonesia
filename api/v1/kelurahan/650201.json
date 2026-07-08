@@ -1,0 +1,80 @@
+[
+  {
+    "id": "6502012009",
+    "kode": "65.02.01.2009",
+    "kode_tanpa_titik": "6502012009",
+    "nama": "HARAPAN MAJU",
+    "nama_normal": "Harapan Maju",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6502",
+    "kecamatan_id": "650201",
+    "pos_code": "77555"
+  },
+  {
+    "id": "6502012007",
+    "kode": "65.02.01.2007",
+    "kode_tanpa_titik": "6502012007",
+    "nama": "LIDUNG KEMENCI",
+    "nama_normal": "Lidung Kemenci",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6502",
+    "kecamatan_id": "650201",
+    "pos_code": "77555"
+  },
+  {
+    "id": "6502012002",
+    "kode": "65.02.01.2002",
+    "kode_tanpa_titik": "6502012002",
+    "nama": "LONG BISAI",
+    "nama_normal": "Long Bisai",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6502",
+    "kecamatan_id": "650201",
+    "pos_code": "77555"
+  },
+  {
+    "id": "6502012008",
+    "kode": "65.02.01.2008",
+    "kode_tanpa_titik": "6502012008",
+    "nama": "MENTARANG BARU",
+    "nama_normal": "Mentarang Baru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6502",
+    "kecamatan_id": "650201",
+    "pos_code": "77555"
+  },
+  {
+    "id": "6502012006",
+    "kode": "65.02.01.2006",
+    "kode_tanpa_titik": "6502012006",
+    "nama": "PAKING",
+    "nama_normal": "Paking",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6502",
+    "kecamatan_id": "650201",
+    "pos_code": "77555"
+  },
+  {
+    "id": "6502012005",
+    "kode": "65.02.01.2005",
+    "kode_tanpa_titik": "6502012005",
+    "nama": "PULAU SAPI",
+    "nama_normal": "Pulau Sapi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6502",
+    "kecamatan_id": "650201",
+    "pos_code": "77555"
+  }
+]

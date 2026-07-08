@@ -1,0 +1,132 @@
+[
+  {
+    "id": "731006",
+    "kode": "73.10.06",
+    "kode_tanpa_titik": "731006",
+    "nama": "BUNGORO",
+    "nama_normal": "Bungoro",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7310"
+  },
+  {
+    "id": "731005",
+    "kode": "73.10.05",
+    "kode_tanpa_titik": "731005",
+    "nama": "BALOCCI",
+    "nama_normal": "Balocci",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7310"
+  },
+  {
+    "id": "731008",
+    "kode": "73.10.08",
+    "kode_tanpa_titik": "731008",
+    "nama": "MARANG (MA RANG)",
+    "nama_normal": "Marang (ma Rang)",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7310"
+  },
+  {
+    "id": "731007",
+    "kode": "73.10.07",
+    "kode_tanpa_titik": "731007",
+    "nama": "LABAKKANG",
+    "nama_normal": "Labakkang",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7310"
+  },
+  {
+    "id": "731002",
+    "kode": "73.10.02",
+    "kode_tanpa_titik": "731002",
+    "nama": "LIUKANG KALMAS (KALUKUANG MASALIMA)",
+    "nama_normal": "Liukang Kalmas (kalukuang Masalima)",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7310"
+  },
+  {
+    "id": "731001",
+    "kode": "73.10.01",
+    "kode_tanpa_titik": "731001",
+    "nama": "LIUKANG TANGAYA",
+    "nama_normal": "Liukang Tangaya",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7310"
+  },
+  {
+    "id": "731003",
+    "kode": "73.10.03",
+    "kode_tanpa_titik": "731003",
+    "nama": "LIUKANG TUPABBIRING",
+    "nama_normal": "Liukang Tupabbiring",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7310"
+  },
+  {
+    "id": "731013",
+    "kode": "73.10.13",
+    "kode_tanpa_titik": "731013",
+    "nama": "LIUKANG TUPABBIRING UTARA",
+    "nama_normal": "Liukang Tupabbiring Utara",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7310"
+  },
+  {
+    "id": "731010",
+    "kode": "73.10.10",
+    "kode_tanpa_titik": "731010",
+    "nama": "MINASA TENE",
+    "nama_normal": "Minasa Tene",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7310"
+  },
+  {
+    "id": "731011",
+    "kode": "73.10.11",
+    "kode_tanpa_titik": "731011",
+    "nama": "MANDALLE",
+    "nama_normal": "Mandalle",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7310"
+  },
+  {
+    "id": "731004",
+    "kode": "73.10.04",
+    "kode_tanpa_titik": "731004",
+    "nama": "PANGKAJENE",
+    "nama_normal": "Pangkajene",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7310"
+  },
+  {
+    "id": "731009",
+    "kode": "73.10.09",
+    "kode_tanpa_titik": "731009",
+    "nama": "SEGERI",
+    "nama_normal": "Segeri",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7310"
+  },
+  {
+    "id": "731012",
+    "kode": "73.10.12",
+    "kode_tanpa_titik": "731012",
+    "nama": "TONDONG TALLASA",
+    "nama_normal": "Tondong Tallasa",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7310"
+  }
+]

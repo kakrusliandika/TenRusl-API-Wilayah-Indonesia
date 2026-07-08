@@ -1,0 +1,54 @@
+[
+  {
+    "id": "6409022001",
+    "kode": "64.09.02.2001",
+    "kode_tanpa_titik": "6409022001",
+    "nama": "API API",
+    "nama_normal": "Api Api",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6409",
+    "kecamatan_id": "640902",
+    "pos_code": "76284"
+  },
+  {
+    "id": "6409022004",
+    "kode": "64.09.02.2004",
+    "kode_tanpa_titik": "6409022004",
+    "nama": "BANGUN MULYA",
+    "nama_normal": "Bangun Mulya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6409",
+    "kecamatan_id": "640902",
+    "pos_code": "76284"
+  },
+  {
+    "id": "6409022002",
+    "kode": "64.09.02.2002",
+    "kode_tanpa_titik": "6409022002",
+    "nama": "SESULU",
+    "nama_normal": "Sesulu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6409",
+    "kecamatan_id": "640902",
+    "pos_code": "76284"
+  },
+  {
+    "id": "6409021003",
+    "kode": "64.09.02.1003",
+    "kode_tanpa_titik": "6409021003",
+    "nama": "WARU",
+    "nama_normal": "Waru",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6409",
+    "kecamatan_id": "640902",
+    "pos_code": "76284"
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "3273191004",
+    "kode": "32.73.19.1004",
+    "kode_tanpa_titik": "3273191004",
+    "nama": "BABAKAN CIAMIS",
+    "nama_normal": "Babakan Ciamis",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327319",
+    "pos_code": "40117"
+  },
+  {
+    "id": "3273191001",
+    "kode": "32.73.19.1001",
+    "kode_tanpa_titik": "3273191001",
+    "nama": "BRAGA",
+    "nama_normal": "Braga",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327319",
+    "pos_code": "40111"
+  },
+  {
+    "id": "3273191003",
+    "kode": "32.73.19.1003",
+    "kode_tanpa_titik": "3273191003",
+    "nama": "KEBON PISANG",
+    "nama_normal": "Kebon Pisang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327319",
+    "pos_code": "40112"
+  },
+  {
+    "id": "3273191002",
+    "kode": "32.73.19.1002",
+    "kode_tanpa_titik": "3273191002",
+    "nama": "MERDEKA",
+    "nama_normal": "Merdeka",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327319",
+    "pos_code": "40113"
+  }
+]

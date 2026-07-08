@@ -1,0 +1,42 @@
+[
+  {
+    "id": "337501",
+    "kode": "33.75.01",
+    "kode_tanpa_titik": "337501",
+    "nama": "PEKALONGAN BARAT",
+    "nama_normal": "Pekalongan Barat",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3375"
+  },
+  {
+    "id": "337504",
+    "kode": "33.75.04",
+    "kode_tanpa_titik": "337504",
+    "nama": "PEKALONGAN SELATAN",
+    "nama_normal": "Pekalongan Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3375"
+  },
+  {
+    "id": "337502",
+    "kode": "33.75.02",
+    "kode_tanpa_titik": "337502",
+    "nama": "PEKALONGAN TIMUR",
+    "nama_normal": "Pekalongan Timur",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3375"
+  },
+  {
+    "id": "337503",
+    "kode": "33.75.03",
+    "kode_tanpa_titik": "337503",
+    "nama": "PEKALONGAN UTARA",
+    "nama_normal": "Pekalongan Utara",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3375"
+  }
+]

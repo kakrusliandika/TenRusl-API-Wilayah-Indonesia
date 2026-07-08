@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3527142001",
+    "kode": "35.27.14.2001",
+    "kode_tanpa_titik": "3527142001",
+    "nama": "BLUURAN (BLU URAN)",
+    "nama_normal": "Bluuran (blu Uran)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3527",
+    "kecamatan_id": "352714",
+    "pos_code": "69254"
+  },
+  {
+    "id": "3527142003",
+    "kode": "35.27.14.2003",
+    "kode_tanpa_titik": "3527142003",
+    "nama": "BULMATET",
+    "nama_normal": "Bulmatet",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3527",
+    "kecamatan_id": "352714",
+    "pos_code": "69254"
+  },
+  {
+    "id": "3527142007",
+    "kode": "35.27.14.2007",
+    "kode_tanpa_titik": "3527142007",
+    "nama": "GUNUNG KESAN",
+    "nama_normal": "Gunung Kesan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3527",
+    "kecamatan_id": "352714",
+    "pos_code": "69254"
+  },
+  {
+    "id": "3527142005",
+    "kode": "35.27.14.2005",
+    "kode_tanpa_titik": "3527142005",
+    "nama": "KARANGPENANG OLOH (KARANG PENANG OLOH)",
+    "nama_normal": "Karangpenang Oloh (karang Penang Oloh)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3527",
+    "kecamatan_id": "352714",
+    "pos_code": "69254"
+  },
+  {
+    "id": "3527142006",
+    "kode": "35.27.14.2006",
+    "kode_tanpa_titik": "3527142006",
+    "nama": "KARANGPENANG ONJUR (KARANG PENANG ONJUR)",
+    "nama_normal": "Karangpenang Onjur (karang Penang Onjur)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3527",
+    "kecamatan_id": "352714",
+    "pos_code": "69254"
+  },
+  {
+    "id": "3527142004",
+    "kode": "35.27.14.2004",
+    "kode_tanpa_titik": "3527142004",
+    "nama": "POREH",
+    "nama_normal": "Poreh",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3527",
+    "kecamatan_id": "352714",
+    "pos_code": "69254"
+  },
+  {
+    "id": "3527142002",
+    "kode": "35.27.14.2002",
+    "kode_tanpa_titik": "3527142002",
+    "nama": "TLAMBAH",
+    "nama_normal": "Tlambah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3527",
+    "kecamatan_id": "352714",
+    "pos_code": "69254"
+  }
+]

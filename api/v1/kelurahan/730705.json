@@ -1,0 +1,80 @@
+[
+  {
+    "id": "7307051006",
+    "kode": "73.07.05.1006",
+    "kode_tanpa_titik": "7307051006",
+    "nama": "ALEHANUAE (ALEWANUAE)",
+    "nama_normal": "Alehanuae (alewanuae)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7307",
+    "kecamatan_id": "730705",
+    "pos_code": "92616"
+  },
+  {
+    "id": "7307051003",
+    "kode": "73.07.05.1003",
+    "kode_tanpa_titik": "7307051003",
+    "nama": "BALANGNIPA",
+    "nama_normal": "Balangnipa",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7307",
+    "kecamatan_id": "730705",
+    "pos_code": "92612"
+  },
+  {
+    "id": "7307051001",
+    "kode": "73.07.05.1001",
+    "kode_tanpa_titik": "7307051001",
+    "nama": "BIRINGERE",
+    "nama_normal": "Biringere",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7307",
+    "kecamatan_id": "730705",
+    "pos_code": "92611"
+  },
+  {
+    "id": "7307051005",
+    "kode": "73.07.05.1005",
+    "kode_tanpa_titik": "7307051005",
+    "nama": "BONGKI",
+    "nama_normal": "Bongki",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7307",
+    "kecamatan_id": "730705",
+    "pos_code": "92615"
+  },
+  {
+    "id": "7307051002",
+    "kode": "73.07.05.1002",
+    "kode_tanpa_titik": "7307051002",
+    "nama": "LAMATTI RILAU",
+    "nama_normal": "Lamatti Rilau",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7307",
+    "kecamatan_id": "730705",
+    "pos_code": "92613"
+  },
+  {
+    "id": "7307051004",
+    "kode": "73.07.05.1004",
+    "kode_tanpa_titik": "7307051004",
+    "nama": "LAPPA",
+    "nama_normal": "Lappa",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7307",
+    "kecamatan_id": "730705",
+    "pos_code": "92614"
+  }
+]

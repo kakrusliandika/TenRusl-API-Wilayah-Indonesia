@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1209182013",
+    "kode": "12.09.18.2013",
+    "kode_tanpa_titik": "1209182013",
+    "nama": "AEK LOBA",
+    "nama_normal": "Aek Loba",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209",
+    "kecamatan_id": "120918",
+    "pos_code": "21273"
+  },
+  {
+    "id": "1209182002",
+    "kode": "12.09.18.2002",
+    "kode_tanpa_titik": "1209182002",
+    "nama": "AEK LOBA AFDELING I",
+    "nama_normal": "Aek Loba Afdeling I",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209",
+    "kecamatan_id": "120918",
+    "pos_code": "21273"
+  },
+  {
+    "id": "1209181001",
+    "kode": "12.09.18.1001",
+    "kode_tanpa_titik": "1209181001",
+    "nama": "AEK LOBA PEKAN",
+    "nama_normal": "Aek Loba Pekan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209",
+    "kecamatan_id": "120918",
+    "pos_code": "21273"
+  },
+  {
+    "id": "1209182003",
+    "kode": "12.09.18.2003",
+    "kode_tanpa_titik": "1209182003",
+    "nama": "ALANG BOMBON (BONBON)",
+    "nama_normal": "Alang Bombon (bonbon)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209",
+    "kecamatan_id": "120918",
+    "pos_code": "21273"
+  },
+  {
+    "id": "1209182010",
+    "kode": "12.09.18.2010",
+    "kode_tanpa_titik": "1209182010",
+    "nama": "LOBBU JIOR (LOBU JIUR)",
+    "nama_normal": "Lobbu Jior (lobu Jiur)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209",
+    "kecamatan_id": "120918",
+    "pos_code": "21273"
+  },
+  {
+    "id": "1209182011",
+    "kode": "12.09.18.2011",
+    "kode_tanpa_titik": "1209182011",
+    "nama": "RAWA SARI",
+    "nama_normal": "Rawa Sari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209",
+    "kecamatan_id": "120918",
+    "pos_code": "21273"
+  },
+  {
+    "id": "1209182009",
+    "kode": "12.09.18.2009",
+    "kode_tanpa_titik": "1209182009",
+    "nama": "SENGON SARI",
+    "nama_normal": "Sengon Sari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209",
+    "kecamatan_id": "120918",
+    "pos_code": "21273"
+  }
+]

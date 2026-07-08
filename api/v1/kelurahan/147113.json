@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1471131005",
+    "kode": "14.71.13.1005",
+    "kode_tanpa_titik": "1471131005",
+    "nama": "AIRPUTIH",
+    "nama_normal": "Airputih",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1471",
+    "kecamatan_id": "147113",
+    "pos_code": "28296"
+  },
+  {
+    "id": "1471131002",
+    "kode": "14.71.13.1002",
+    "kode_tanpa_titik": "1471131002",
+    "nama": "SIALANGMUNGGU",
+    "nama_normal": "Sialangmunggu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1471",
+    "kecamatan_id": "147113",
+    "pos_code": "28299"
+  },
+  {
+    "id": "1471131001",
+    "kode": "14.71.13.1001",
+    "kode_tanpa_titik": "1471131001",
+    "nama": "SIDOMULYO BARAT",
+    "nama_normal": "Sidomulyo Barat",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1471",
+    "kecamatan_id": "147113",
+    "pos_code": "28294"
+  },
+  {
+    "id": "1471131003",
+    "kode": "14.71.13.1003",
+    "kode_tanpa_titik": "1471131003",
+    "nama": "TUAHKARYA (TUAH KARYA)",
+    "nama_normal": "Tuahkarya (tuah Karya)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1471",
+    "kecamatan_id": "147113",
+    "pos_code": "28291"
+  },
+  {
+    "id": "1471131004",
+    "kode": "14.71.13.1004",
+    "kode_tanpa_titik": "1471131004",
+    "nama": "TUAHMADANI",
+    "nama_normal": "Tuahmadani",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1471",
+    "kecamatan_id": "147113",
+    "pos_code": "28298"
+  }
+]

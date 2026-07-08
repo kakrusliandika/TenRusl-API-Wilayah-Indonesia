@@ -1,0 +1,54 @@
+[
+  {
+    "id": "6372041003",
+    "kode": "63.72.04.1003",
+    "kode_tanpa_titik": "6372041003",
+    "nama": "KOMET",
+    "nama_normal": "Komet",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6372",
+    "kecamatan_id": "637204",
+    "pos_code": "70714"
+  },
+  {
+    "id": "6372041001",
+    "kode": "63.72.04.1001",
+    "kode_tanpa_titik": "6372041001",
+    "nama": "LOKTABAT UTARA",
+    "nama_normal": "Loktabat Utara",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6372",
+    "kecamatan_id": "637204",
+    "pos_code": "70714"
+  },
+  {
+    "id": "6372041002",
+    "kode": "63.72.04.1002",
+    "kode_tanpa_titik": "6372041002",
+    "nama": "MENTAOS",
+    "nama_normal": "Mentaos",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6372",
+    "kecamatan_id": "637204",
+    "pos_code": "70714"
+  },
+  {
+    "id": "6372041004",
+    "kode": "63.72.04.1004",
+    "kode_tanpa_titik": "6372041004",
+    "nama": "SEI/SUNGAI ULIN",
+    "nama_normal": "Sei/sungai Ulin",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6372",
+    "kecamatan_id": "637204",
+    "pos_code": "70714"
+  }
+]

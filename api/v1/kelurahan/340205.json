@@ -1,0 +1,41 @@
+[
+  {
+    "id": "3402052002",
+    "kode": "34.02.05.2002",
+    "kode_tanpa_titik": "3402052002",
+    "nama": "MULYODADI",
+    "nama_normal": "Mulyodadi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3402",
+    "kecamatan_id": "340205",
+    "pos_code": "55764"
+  },
+  {
+    "id": "3402052001",
+    "kode": "34.02.05.2001",
+    "kode_tanpa_titik": "3402052001",
+    "nama": "SIDOMULYO",
+    "nama_normal": "Sidomulyo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3402",
+    "kecamatan_id": "340205",
+    "pos_code": "55764"
+  },
+  {
+    "id": "3402052003",
+    "kode": "34.02.05.2003",
+    "kode_tanpa_titik": "3402052003",
+    "nama": "SUMBERMULYO",
+    "nama_normal": "Sumbermulyo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3402",
+    "kecamatan_id": "340205",
+    "pos_code": "55764"
+  }
+]

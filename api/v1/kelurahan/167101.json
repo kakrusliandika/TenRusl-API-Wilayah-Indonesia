@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1671011006",
+    "kode": "16.71.01.1006",
+    "kode_tanpa_titik": "1671011006",
+    "nama": "27 ILIR",
+    "nama_normal": "27 Ilir",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1671",
+    "kecamatan_id": "167101",
+    "pos_code": "30141"
+  },
+  {
+    "id": "1671011005",
+    "kode": "16.71.01.1005",
+    "kode_tanpa_titik": "1671011005",
+    "nama": "28 ILIR",
+    "nama_normal": "28 Ilir",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1671",
+    "kecamatan_id": "167101",
+    "pos_code": "30142"
+  },
+  {
+    "id": "1671011004",
+    "kode": "16.71.01.1004",
+    "kode_tanpa_titik": "1671011004",
+    "nama": "29 ILIR",
+    "nama_normal": "29 Ilir",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1671",
+    "kecamatan_id": "167101",
+    "pos_code": "30143"
+  },
+  {
+    "id": "1671011003",
+    "kode": "16.71.01.1003",
+    "kode_tanpa_titik": "1671011003",
+    "nama": "30 ILIR",
+    "nama_normal": "30 Ilir",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1671",
+    "kecamatan_id": "167101",
+    "pos_code": "30144"
+  },
+  {
+    "id": "1671011002",
+    "kode": "16.71.01.1002",
+    "kode_tanpa_titik": "1671011002",
+    "nama": "32 ILIR",
+    "nama_normal": "32 Ilir",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1671",
+    "kecamatan_id": "167101",
+    "pos_code": "30145"
+  },
+  {
+    "id": "1671011001",
+    "kode": "16.71.01.1001",
+    "kode_tanpa_titik": "1671011001",
+    "nama": "35 ILIR",
+    "nama_normal": "35 Ilir",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1671",
+    "kecamatan_id": "167101",
+    "pos_code": "30146"
+  },
+  {
+    "id": "1671011007",
+    "kode": "16.71.01.1007",
+    "kode_tanpa_titik": "1671011007",
+    "nama": "KEMANG MANIS",
+    "nama_normal": "Kemang Manis",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1671",
+    "kecamatan_id": "167101",
+    "pos_code": "30144"
+  }
+]

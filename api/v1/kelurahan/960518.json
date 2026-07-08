@@ -1,0 +1,54 @@
+[
+  {
+    "id": "9605181003",
+    "kode": "96.05.18.1003",
+    "kode_tanpa_titik": "9605181003",
+    "nama": "BONWAKIR",
+    "nama_normal": "Bonwakir",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605",
+    "kecamatan_id": "960518",
+    "pos_code": "98471"
+  },
+  {
+    "id": "9605181002",
+    "kode": "96.05.18.1002",
+    "kode_tanpa_titik": "9605181002",
+    "nama": "SAPORDANCO",
+    "nama_normal": "Sapordanco",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605",
+    "kecamatan_id": "960518",
+    "pos_code": "98471"
+  },
+  {
+    "id": "9605181001",
+    "kode": "96.05.18.1001",
+    "kode_tanpa_titik": "9605181001",
+    "nama": "WAISAI",
+    "nama_normal": "Waisai",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605",
+    "kecamatan_id": "960518",
+    "pos_code": "98471"
+  },
+  {
+    "id": "9605181004",
+    "kode": "96.05.18.1004",
+    "kode_tanpa_titik": "9605181004",
+    "nama": "WARMASEN",
+    "nama_normal": "Warmasen",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605",
+    "kecamatan_id": "960518",
+    "pos_code": "98471"
+  }
+]

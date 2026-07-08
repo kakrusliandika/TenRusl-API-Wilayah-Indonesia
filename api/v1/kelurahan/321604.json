@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3216042007",
+    "kode": "32.16.04.2007",
+    "kode_tanpa_titik": "3216042007",
+    "nama": "SUKABAKTI",
+    "nama_normal": "Sukabakti",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321604",
+    "pos_code": "17621"
+  },
+  {
+    "id": "3216042002",
+    "kode": "32.16.04.2002",
+    "kode_tanpa_titik": "3216042002",
+    "nama": "SUKAMAJU",
+    "nama_normal": "Sukamaju",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321604",
+    "pos_code": "17621"
+  },
+  {
+    "id": "3216042006",
+    "kode": "32.16.04.2006",
+    "kode_tanpa_titik": "3216042006",
+    "nama": "SUKAMANTRI",
+    "nama_normal": "Sukamantri",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321604",
+    "pos_code": "17621"
+  },
+  {
+    "id": "3216042005",
+    "kode": "32.16.04.2005",
+    "kode_tanpa_titik": "3216042005",
+    "nama": "SUKARAHAYU",
+    "nama_normal": "Sukarahayu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321604",
+    "pos_code": "17621"
+  },
+  {
+    "id": "3216042003",
+    "kode": "32.16.04.2003",
+    "kode_tanpa_titik": "3216042003",
+    "nama": "SUKARAJA",
+    "nama_normal": "Sukaraja",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321604",
+    "pos_code": "17621"
+  },
+  {
+    "id": "3216042004",
+    "kode": "32.16.04.2004",
+    "kode_tanpa_titik": "3216042004",
+    "nama": "SUKARAPIH",
+    "nama_normal": "Sukarapih",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321604",
+    "pos_code": "17621"
+  },
+  {
+    "id": "3216042001",
+    "kode": "32.16.04.2001",
+    "kode_tanpa_titik": "3216042001",
+    "nama": "SUKAWIJAYA",
+    "nama_normal": "Sukawijaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321604",
+    "pos_code": "17621"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3578031001",
+    "kode": "35.78.03.1001",
+    "kode_tanpa_titik": "3578031001",
+    "nama": "KALIRUNGKUT (KALI RUNGKUT)",
+    "nama_normal": "Kalirungkut (kali Rungkut)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357803",
+    "pos_code": "60293"
+  },
+  {
+    "id": "3578031003",
+    "kode": "35.78.03.1003",
+    "kode_tanpa_titik": "3578031003",
+    "nama": "KEDUNG BARUK",
+    "nama_normal": "Kedung Baruk",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357803",
+    "pos_code": "60298"
+  },
+  {
+    "id": "3578031006",
+    "kode": "35.78.03.1006",
+    "kode_tanpa_titik": "3578031006",
+    "nama": "MEDOKAN AYU",
+    "nama_normal": "Medokan Ayu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357803",
+    "pos_code": "60295"
+  },
+  {
+    "id": "3578031004",
+    "kode": "35.78.03.1004",
+    "kode_tanpa_titik": "3578031004",
+    "nama": "PENJARINGANSARI (PENJARINGAN SARI)",
+    "nama_normal": "Penjaringansari (penjaringan Sari)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357803",
+    "pos_code": "60297"
+  },
+  {
+    "id": "3578031002",
+    "kode": "35.78.03.1002",
+    "kode_tanpa_titik": "3578031002",
+    "nama": "RUNGKUT KIDUL",
+    "nama_normal": "Rungkut Kidul",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357803",
+    "pos_code": "60293"
+  },
+  {
+    "id": "3578031005",
+    "kode": "35.78.03.1005",
+    "kode_tanpa_titik": "3578031005",
+    "nama": "WONOREJO",
+    "nama_normal": "Wonorejo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357803",
+    "pos_code": "60296"
+  }
+]

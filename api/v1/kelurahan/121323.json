@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1213232004",
+    "kode": "12.13.23.2004",
+    "kode_tanpa_titik": "1213232004",
+    "nama": "BANUA RAKYAT",
+    "nama_normal": "Banua Rakyat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1213",
+    "kecamatan_id": "121323",
+    "pos_code": "22975"
+  },
+  {
+    "id": "1213232006",
+    "kode": "12.13.23.2006",
+    "kode_tanpa_titik": "1213232006",
+    "nama": "BANUA SIMANOSOR (BANUA SIMA NOSOR)",
+    "nama_normal": "Banua Simanosor (banua Sima Nosor)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1213",
+    "kecamatan_id": "121323",
+    "pos_code": "22975"
+  },
+  {
+    "id": "1213232003",
+    "kode": "12.13.23.2003",
+    "kode_tanpa_titik": "1213232003",
+    "nama": "HUMBANG I",
+    "nama_normal": "Humbang I",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1213",
+    "kecamatan_id": "121323",
+    "pos_code": "22975"
+  },
+  {
+    "id": "1213232005",
+    "kode": "12.13.23.2005",
+    "kode_tanpa_titik": "1213232005",
+    "nama": "SAYUR MATUA",
+    "nama_normal": "Sayur Matua",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1213",
+    "kecamatan_id": "121323",
+    "pos_code": "22975"
+  },
+  {
+    "id": "1213232001",
+    "kode": "12.13.23.2001",
+    "kode_tanpa_titik": "1213232001",
+    "nama": "TAMBISKI",
+    "nama_normal": "Tambiski",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1213",
+    "kecamatan_id": "121323",
+    "pos_code": "22975"
+  },
+  {
+    "id": "1213232007",
+    "kode": "12.13.23.2007",
+    "kode_tanpa_titik": "1213232007",
+    "nama": "TAMBISKI NAULI",
+    "nama_normal": "Tambiski Nauli",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1213",
+    "kecamatan_id": "121323",
+    "pos_code": "22975"
+  },
+  {
+    "id": "1213232002",
+    "kode": "12.13.23.2002",
+    "kode_tanpa_titik": "1213232002",
+    "nama": "TARUTUNG PANJANG",
+    "nama_normal": "Tarutung Panjang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1213",
+    "kecamatan_id": "121323",
+    "pos_code": "22975"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "720707",
+    "kode": "72.07.07",
+    "kode_tanpa_titik": "720707",
+    "nama": "BUKO",
+    "nama_normal": "Buko",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7207"
+  },
+  {
+    "id": "720718",
+    "kode": "72.07.18",
+    "kode_tanpa_titik": "720718",
+    "nama": "BUKO SELATAN",
+    "nama_normal": "Buko Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7207"
+  },
+  {
+    "id": "720706",
+    "kode": "72.07.06",
+    "kode_tanpa_titik": "720706",
+    "nama": "BULAGI",
+    "nama_normal": "Bulagi",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7207"
+  },
+  {
+    "id": "720709",
+    "kode": "72.07.09",
+    "kode_tanpa_titik": "720709",
+    "nama": "BULAGI SELATAN",
+    "nama_normal": "Bulagi Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7207"
+  },
+  {
+    "id": "720717",
+    "kode": "72.07.17",
+    "kode_tanpa_titik": "720717",
+    "nama": "BULAGI UTARA",
+    "nama_normal": "Bulagi Utara",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7207"
+  },
+  {
+    "id": "720705",
+    "kode": "72.07.05",
+    "kode_tanpa_titik": "720705",
+    "nama": "LIANG",
+    "nama_normal": "Liang",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7207"
+  },
+  {
+    "id": "720716",
+    "kode": "72.07.16",
+    "kode_tanpa_titik": "720716",
+    "nama": "PELING TENGAH",
+    "nama_normal": "Peling Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7207"
+  },
+  {
+    "id": "720704",
+    "kode": "72.07.04",
+    "kode_tanpa_titik": "720704",
+    "nama": "TINANGKUNG",
+    "nama_normal": "Tinangkung",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7207"
+  },
+  {
+    "id": "720711",
+    "kode": "72.07.11",
+    "kode_tanpa_titik": "720711",
+    "nama": "TINANGKUNG SELATAN",
+    "nama_normal": "Tinangkung Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7207"
+  },
+  {
+    "id": "720719",
+    "kode": "72.07.19",
+    "kode_tanpa_titik": "720719",
+    "nama": "TINANGKUNG UTARA",
+    "nama_normal": "Tinangkung Utara",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7207"
+  },
+  {
+    "id": "720703",
+    "kode": "72.07.03",
+    "kode_tanpa_titik": "720703",
+    "nama": "TOTIKUM (TOTIKUNG)",
+    "nama_normal": "Totikum (totikung)",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7207"
+  },
+  {
+    "id": "720715",
+    "kode": "72.07.15",
+    "kode_tanpa_titik": "720715",
+    "nama": "TOTIKUM SELATAN",
+    "nama_normal": "Totikum Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7207"
+  }
+]

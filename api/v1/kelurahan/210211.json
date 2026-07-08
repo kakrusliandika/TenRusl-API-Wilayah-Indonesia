@@ -1,0 +1,54 @@
+[
+  {
+    "id": "2102111001",
+    "kode": "21.02.11.1001",
+    "kode_tanpa_titik": "2102111001",
+    "nama": "ALAI",
+    "nama_normal": "Alai",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102",
+    "kecamatan_id": "210211",
+    "pos_code": "29669"
+  },
+  {
+    "id": "2102112002",
+    "kode": "21.02.11.2002",
+    "kode_tanpa_titik": "2102112002",
+    "nama": "BATU LIMAU",
+    "nama_normal": "Batu Limau",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102",
+    "kecamatan_id": "210211",
+    "pos_code": "29669"
+  },
+  {
+    "id": "2102112003",
+    "kode": "21.02.11.2003",
+    "kode_tanpa_titik": "2102112003",
+    "nama": "NGAL",
+    "nama_normal": "Ngal",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102",
+    "kecamatan_id": "210211",
+    "pos_code": "29669"
+  },
+  {
+    "id": "2102112004",
+    "kode": "21.02.11.2004",
+    "kode_tanpa_titik": "2102112004",
+    "nama": "SUNGAI BULUH (SUNGAIBULUH)",
+    "nama_normal": "Sungai Buluh (sungaibuluh)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102",
+    "kecamatan_id": "210211",
+    "pos_code": "29669"
+  }
+]

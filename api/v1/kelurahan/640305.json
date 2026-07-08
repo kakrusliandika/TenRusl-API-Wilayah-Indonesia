@@ -1,0 +1,80 @@
+[
+  {
+    "id": "6403051005",
+    "kode": "64.03.05.1005",
+    "kode_tanpa_titik": "6403051005",
+    "nama": "BUGIS",
+    "nama_normal": "Bugis",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6403",
+    "kecamatan_id": "640305",
+    "pos_code": "77312"
+  },
+  {
+    "id": "6403051006",
+    "kode": "64.03.05.1006",
+    "kode_tanpa_titik": "6403051006",
+    "nama": "GAYAM",
+    "nama_normal": "Gayam",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6403",
+    "kecamatan_id": "640305",
+    "pos_code": "77315"
+  },
+  {
+    "id": "6403051008",
+    "kode": "64.03.05.1008",
+    "kode_tanpa_titik": "6403051008",
+    "nama": "GUNUNG PANJANG",
+    "nama_normal": "Gunung Panjang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6403",
+    "kecamatan_id": "640305",
+    "pos_code": "77311"
+  },
+  {
+    "id": "6403051007",
+    "kode": "64.03.05.1007",
+    "kode_tanpa_titik": "6403051007",
+    "nama": "KARANG AMBUN",
+    "nama_normal": "Karang Ambun",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6403",
+    "kecamatan_id": "640305",
+    "pos_code": "77315"
+  },
+  {
+    "id": "6403051003",
+    "kode": "64.03.05.1003",
+    "kode_tanpa_titik": "6403051003",
+    "nama": "SEI/SUNGAI BEDUNGUN",
+    "nama_normal": "Sei/sungai Bedungun",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6403",
+    "kecamatan_id": "640305",
+    "pos_code": "77315"
+  },
+  {
+    "id": "6403051004",
+    "kode": "64.03.05.1004",
+    "kode_tanpa_titik": "6403051004",
+    "nama": "TANJUNG REDEB",
+    "nama_normal": "Tanjung Redeb",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6403",
+    "kecamatan_id": "640305",
+    "pos_code": "77315"
+  }
+]

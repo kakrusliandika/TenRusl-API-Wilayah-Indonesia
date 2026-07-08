@@ -1,0 +1,172 @@
+[
+  {
+    "id": "910504",
+    "kode": "91.05.04",
+    "kode_tanpa_titik": "910504",
+    "nama": "ANGKAISERA",
+    "nama_normal": "Angkaisera",
+    "level": "kecamatan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9105"
+  },
+  {
+    "id": "910515",
+    "kode": "91.05.15",
+    "kode_tanpa_titik": "910515",
+    "nama": "ANOTAUREI",
+    "nama_normal": "Anotaurei",
+    "level": "kecamatan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9105"
+  },
+  {
+    "id": "910510",
+    "kode": "91.05.10",
+    "kode_tanpa_titik": "910510",
+    "nama": "KEPULAUAN AMBAI",
+    "nama_normal": "Kepulauan Ambai",
+    "level": "kecamatan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9105"
+  },
+  {
+    "id": "910506",
+    "kode": "91.05.06",
+    "kode_tanpa_titik": "910506",
+    "nama": "KOSIWO",
+    "nama_normal": "Kosiwo",
+    "level": "kecamatan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9105"
+  },
+  {
+    "id": "910505",
+    "kode": "91.05.05",
+    "kode_tanpa_titik": "910505",
+    "nama": "POOM",
+    "nama_normal": "Poom",
+    "level": "kecamatan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9105"
+  },
+  {
+    "id": "910517",
+    "kode": "91.05.17",
+    "kode_tanpa_titik": "910517",
+    "nama": "NUSAWANI",
+    "nama_normal": "Nusawani",
+    "level": "kecamatan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9105"
+  },
+  {
+    "id": "910513",
+    "kode": "91.05.13",
+    "kode_tanpa_titik": "910513",
+    "nama": "PULAU KURUDU",
+    "nama_normal": "Pulau Kurudu",
+    "level": "kecamatan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9105"
+  },
+  {
+    "id": "910514",
+    "kode": "91.05.14",
+    "kode_tanpa_titik": "910514",
+    "nama": "PULAU YERUI",
+    "nama_normal": "Pulau Yerui",
+    "level": "kecamatan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9105"
+  },
+  {
+    "id": "910508",
+    "kode": "91.05.08",
+    "kode_tanpa_titik": "910508",
+    "nama": "RAIMBAWI",
+    "nama_normal": "Raimbawi",
+    "level": "kecamatan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9105"
+  },
+  {
+    "id": "910512",
+    "kode": "91.05.12",
+    "kode_tanpa_titik": "910512",
+    "nama": "WINDESI",
+    "nama_normal": "Windesi",
+    "level": "kecamatan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9105"
+  },
+  {
+    "id": "910511",
+    "kode": "91.05.11",
+    "kode_tanpa_titik": "910511",
+    "nama": "WONAWA",
+    "nama_normal": "Wonawa",
+    "level": "kecamatan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9105"
+  },
+  {
+    "id": "910509",
+    "kode": "91.05.09",
+    "kode_tanpa_titik": "910509",
+    "nama": "TELUK AMPIMOI",
+    "nama_normal": "Teluk Ampimoi",
+    "level": "kecamatan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9105"
+  },
+  {
+    "id": "910502",
+    "kode": "91.05.02",
+    "kode_tanpa_titik": "910502",
+    "nama": "YAPEN BARAT",
+    "nama_normal": "Yapen Barat",
+    "level": "kecamatan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9105"
+  },
+  {
+    "id": "910501",
+    "kode": "91.05.01",
+    "kode_tanpa_titik": "910501",
+    "nama": "YAPEN SELATAN",
+    "nama_normal": "Yapen Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9105"
+  },
+  {
+    "id": "910503",
+    "kode": "91.05.03",
+    "kode_tanpa_titik": "910503",
+    "nama": "YAPEN TIMUR",
+    "nama_normal": "Yapen Timur",
+    "level": "kecamatan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9105"
+  },
+  {
+    "id": "910507",
+    "kode": "91.05.07",
+    "kode_tanpa_titik": "910507",
+    "nama": "YAPEN UTARA",
+    "nama_normal": "Yapen Utara",
+    "level": "kecamatan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9105"
+  },
+  {
+    "id": "910516",
+    "kode": "91.05.16",
+    "kode_tanpa_titik": "910516",
+    "nama": "YAWAKUKAT",
+    "nama_normal": "Yawakukat",
+    "level": "kecamatan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9105"
+  }
+]

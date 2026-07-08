@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3509142004",
+    "kode": "35.09.14.2004",
+    "kode_tanpa_titik": "3509142004",
+    "nama": "GLAGAHWERO",
+    "nama_normal": "Glagahwero",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350914",
+    "pos_code": "68153"
+  },
+  {
+    "id": "3509142006",
+    "kode": "35.09.14.2006",
+    "kode_tanpa_titik": "3509142006",
+    "nama": "KEMIRI",
+    "nama_normal": "Kemiri",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350914",
+    "pos_code": "68153"
+  },
+  {
+    "id": "3509142002",
+    "kode": "35.09.14.2002",
+    "kode_tanpa_titik": "3509142002",
+    "nama": "KEMUNING SARI LOR (KEMUNINGSARI LOR)",
+    "nama_normal": "Kemuning Sari Lor (kemuningsari Lor)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350914",
+    "pos_code": "68153"
+  },
+  {
+    "id": "3509142001",
+    "kode": "35.09.14.2001",
+    "kode_tanpa_titik": "3509142001",
+    "nama": "PAKIS",
+    "nama_normal": "Pakis",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350914",
+    "pos_code": "68153"
+  },
+  {
+    "id": "3509142003",
+    "kode": "35.09.14.2003",
+    "kode_tanpa_titik": "3509142003",
+    "nama": "PANTI",
+    "nama_normal": "Panti",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350914",
+    "pos_code": "68153"
+  },
+  {
+    "id": "3509142007",
+    "kode": "35.09.14.2007",
+    "kode_tanpa_titik": "3509142007",
+    "nama": "SERUT",
+    "nama_normal": "Serut",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350914",
+    "pos_code": "68153"
+  },
+  {
+    "id": "3509142005",
+    "kode": "35.09.14.2005",
+    "kode_tanpa_titik": "3509142005",
+    "nama": "SUCI",
+    "nama_normal": "Suci",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350914",
+    "pos_code": "68153"
+  }
+]

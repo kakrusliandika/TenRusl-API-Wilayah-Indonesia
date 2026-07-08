@@ -1,0 +1,54 @@
+[
+  {
+    "id": "3272011001",
+    "kode": "32.72.01.1001",
+    "kode_tanpa_titik": "3272011001",
+    "nama": "GUNUNG PUYUH",
+    "nama_normal": "Gunung Puyuh",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3272",
+    "kecamatan_id": "327201",
+    "pos_code": "43123"
+  },
+  {
+    "id": "3272011002",
+    "kode": "32.72.01.1002",
+    "kode_tanpa_titik": "3272011002",
+    "nama": "KARAMAT",
+    "nama_normal": "Karamat",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3272",
+    "kecamatan_id": "327201",
+    "pos_code": "43122"
+  },
+  {
+    "id": "3272011004",
+    "kode": "32.72.01.1004",
+    "kode_tanpa_titik": "3272011004",
+    "nama": "KARANG TENGAH (KARANGTENGAH)",
+    "nama_normal": "Karang Tengah (karangtengah)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3272",
+    "kecamatan_id": "327201",
+    "pos_code": "43121"
+  },
+  {
+    "id": "3272011003",
+    "kode": "32.72.01.1003",
+    "kode_tanpa_titik": "3272011003",
+    "nama": "SRIWIDARI (SRIWEDARI)",
+    "nama_normal": "Sriwidari (sriwedari)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3272",
+    "kecamatan_id": "327201",
+    "pos_code": "43121"
+  }
+]

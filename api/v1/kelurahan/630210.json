@@ -1,0 +1,93 @@
+[
+  {
+    "id": "6302102004",
+    "kode": "63.02.10.2004",
+    "kode_tanpa_titik": "6302102004",
+    "nama": "MANGGA",
+    "nama_normal": "Mangga",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6302",
+    "kecamatan_id": "630210",
+    "pos_code": "72165"
+  },
+  {
+    "id": "6302102003",
+    "kode": "63.02.10.2003",
+    "kode_tanpa_titik": "6302102003",
+    "nama": "PUDI",
+    "nama_normal": "Pudi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6302",
+    "kecamatan_id": "630210",
+    "pos_code": "72165"
+  },
+  {
+    "id": "6302102006",
+    "kode": "63.02.10.2006",
+    "kode_tanpa_titik": "6302102006",
+    "nama": "PUDI SEBERANG",
+    "nama_normal": "Pudi Seberang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6302",
+    "kecamatan_id": "630210",
+    "pos_code": "72165"
+  },
+  {
+    "id": "6302102007",
+    "kode": "63.02.10.2007",
+    "kode_tanpa_titik": "6302102007",
+    "nama": "SULANGKIT",
+    "nama_normal": "Sulangkit",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6302",
+    "kecamatan_id": "630210",
+    "pos_code": "72165"
+  },
+  {
+    "id": "6302102001",
+    "kode": "63.02.10.2001",
+    "kode_tanpa_titik": "6302102001",
+    "nama": "SUNGAI HANYAR",
+    "nama_normal": "Sungai Hanyar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6302",
+    "kecamatan_id": "630210",
+    "pos_code": "72165"
+  },
+  {
+    "id": "6302102002",
+    "kode": "63.02.10.2002",
+    "kode_tanpa_titik": "6302102002",
+    "nama": "SUNGAI SELUANG",
+    "nama_normal": "Sungai Seluang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6302",
+    "kecamatan_id": "630210",
+    "pos_code": "72165"
+  },
+  {
+    "id": "6302102005",
+    "kode": "63.02.10.2005",
+    "kode_tanpa_titik": "6302102005",
+    "nama": "WILAS",
+    "nama_normal": "Wilas",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6302",
+    "kecamatan_id": "630210",
+    "pos_code": "72165"
+  }
+]

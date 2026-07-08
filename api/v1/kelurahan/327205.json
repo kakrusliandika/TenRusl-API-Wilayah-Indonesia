@@ -1,0 +1,54 @@
+[
+  {
+    "id": "3272051001",
+    "kode": "32.72.05.1001",
+    "kode_tanpa_titik": "3272051001",
+    "nama": "BAROS",
+    "nama_normal": "Baros",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3272",
+    "kecamatan_id": "327205",
+    "pos_code": "43161"
+  },
+  {
+    "id": "3272051003",
+    "kode": "32.72.05.1003",
+    "kode_tanpa_titik": "3272051003",
+    "nama": "JAYAMEKAR",
+    "nama_normal": "Jayamekar",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3272",
+    "kecamatan_id": "327205",
+    "pos_code": "43166"
+  },
+  {
+    "id": "3272051002",
+    "kode": "32.72.05.1002",
+    "kode_tanpa_titik": "3272051002",
+    "nama": "JAYARAKSA",
+    "nama_normal": "Jayaraksa",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3272",
+    "kecamatan_id": "327205",
+    "pos_code": "43166"
+  },
+  {
+    "id": "3272051004",
+    "kode": "32.72.05.1004",
+    "kode_tanpa_titik": "3272051004",
+    "nama": "SUDAJAYA HILIR (SUDAJAYAHILIR)",
+    "nama_normal": "Sudajaya Hilir (sudajayahilir)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3272",
+    "kecamatan_id": "327205",
+    "pos_code": "43161"
+  }
+]

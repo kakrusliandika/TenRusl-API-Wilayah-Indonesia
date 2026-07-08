@@ -1,0 +1,93 @@
+[
+  {
+    "id": "7401041003",
+    "kode": "74.01.04.1003",
+    "kode_tanpa_titik": "7401041003",
+    "nama": "BALANDETE",
+    "nama_normal": "Balandete",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7401",
+    "kecamatan_id": "740104",
+    "pos_code": "93517"
+  },
+  {
+    "id": "7401041006",
+    "kode": "74.01.04.1006",
+    "kode_tanpa_titik": "7401041006",
+    "nama": "LALOEHA",
+    "nama_normal": "Laloeha",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7401",
+    "kecamatan_id": "740104",
+    "pos_code": "93511"
+  },
+  {
+    "id": "7401041004",
+    "kode": "74.01.04.1004",
+    "kode_tanpa_titik": "7401041004",
+    "nama": "LALOMBAA",
+    "nama_normal": "Lalombaa",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7401",
+    "kecamatan_id": "740104",
+    "pos_code": "93518"
+  },
+  {
+    "id": "7401041001",
+    "kode": "74.01.04.1001",
+    "kode_tanpa_titik": "7401041001",
+    "nama": "LAMOKATO",
+    "nama_normal": "Lamokato",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7401",
+    "kecamatan_id": "740104",
+    "pos_code": "93511"
+  },
+  {
+    "id": "7401041005",
+    "kode": "74.01.04.1005",
+    "kode_tanpa_titik": "7401041005",
+    "nama": "SABILAMBO",
+    "nama_normal": "Sabilambo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7401",
+    "kecamatan_id": "740104",
+    "pos_code": "93519"
+  },
+  {
+    "id": "7401041007",
+    "kode": "74.01.04.1007",
+    "kode_tanpa_titik": "7401041007",
+    "nama": "TAHOA",
+    "nama_normal": "Tahoa",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7401",
+    "kecamatan_id": "740104",
+    "pos_code": "93511"
+  },
+  {
+    "id": "7401041002",
+    "kode": "74.01.04.1002",
+    "kode_tanpa_titik": "7401041002",
+    "nama": "WATULIANDU",
+    "nama_normal": "Watuliandu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7401",
+    "kecamatan_id": "740104",
+    "pos_code": "93515"
+  }
+]

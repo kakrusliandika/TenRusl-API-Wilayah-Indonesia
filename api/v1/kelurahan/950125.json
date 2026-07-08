@@ -1,0 +1,93 @@
+[
+  {
+    "id": "9501252003",
+    "kode": "95.01.25.2003",
+    "kode_tanpa_titik": "9501252003",
+    "nama": "AIKIMA",
+    "nama_normal": "Aikima",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950125",
+    "pos_code": "99523"
+  },
+  {
+    "id": "9501252005",
+    "kode": "95.01.25.2005",
+    "kode_tanpa_titik": "9501252005",
+    "nama": "AKIAPUT",
+    "nama_normal": "Akiaput",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950125",
+    "pos_code": "99523"
+  },
+  {
+    "id": "9501252002",
+    "kode": "95.01.25.2002",
+    "kode_tanpa_titik": "9501252002",
+    "nama": "PABUMA",
+    "nama_normal": "Pabuma",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950125",
+    "pos_code": "99523"
+  },
+  {
+    "id": "9501252004",
+    "kode": "95.01.25.2004",
+    "kode_tanpa_titik": "9501252004",
+    "nama": "PIKHE",
+    "nama_normal": "Pikhe",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950125",
+    "pos_code": "99523"
+  },
+  {
+    "id": "9501252001",
+    "kode": "95.01.25.2001",
+    "kode_tanpa_titik": "9501252001",
+    "nama": "PISUGI",
+    "nama_normal": "Pisugi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950125",
+    "pos_code": "99523"
+  },
+  {
+    "id": "9501252006",
+    "kode": "95.01.25.2006",
+    "kode_tanpa_titik": "9501252006",
+    "nama": "SUROBA",
+    "nama_normal": "Suroba",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950125",
+    "pos_code": "99523"
+  },
+  {
+    "id": "9501252007",
+    "kode": "95.01.25.2007",
+    "kode_tanpa_titik": "9501252007",
+    "nama": "WARA",
+    "nama_normal": "Wara",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950125",
+    "pos_code": "99523"
+  }
+]

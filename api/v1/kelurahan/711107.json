@@ -1,0 +1,93 @@
+[
+  {
+    "id": "7111072001",
+    "kode": "71.11.07.2001",
+    "kode_tanpa_titik": "7111072001",
+    "nama": "BOTULIODU",
+    "nama_normal": "Botuliodu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7111",
+    "kecamatan_id": "711107",
+    "pos_code": "95778"
+  },
+  {
+    "id": "7111072004",
+    "kode": "71.11.07.2004",
+    "kode_tanpa_titik": "7111072004",
+    "nama": "MILANGODAA",
+    "nama_normal": "Milangodaa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7111",
+    "kecamatan_id": "711107",
+    "pos_code": "95778"
+  },
+  {
+    "id": "7111072005",
+    "kode": "71.11.07.2005",
+    "kode_tanpa_titik": "7111072005",
+    "nama": "MILANGODAA BARAT",
+    "nama_normal": "Milangodaa Barat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7111",
+    "kecamatan_id": "711107",
+    "pos_code": "95778"
+  },
+  {
+    "id": "7111072006",
+    "kode": "71.11.07.2006",
+    "kode_tanpa_titik": "7111072006",
+    "nama": "MILANGODAA UTARA (MILANGODA UTARA)",
+    "nama_normal": "Milangodaa Utara (milangoda Utara)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7111",
+    "kecamatan_id": "711107",
+    "pos_code": "95778"
+  },
+  {
+    "id": "7111072002",
+    "kode": "71.11.07.2002",
+    "kode_tanpa_titik": "7111072002",
+    "nama": "NUNUKA RAYA",
+    "nama_normal": "Nunuka Raya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7111",
+    "kecamatan_id": "711107",
+    "pos_code": "95778"
+  },
+  {
+    "id": "7111072007",
+    "kode": "71.11.07.2007",
+    "kode_tanpa_titik": "7111072007",
+    "nama": "PAKUKU JAYA",
+    "nama_normal": "Pakuku Jaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7111",
+    "kecamatan_id": "711107",
+    "pos_code": "95778"
+  },
+  {
+    "id": "7111072003",
+    "kode": "71.11.07.2003",
+    "kode_tanpa_titik": "7111072003",
+    "nama": "TOLUTU",
+    "nama_normal": "Tolutu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7111",
+    "kecamatan_id": "711107",
+    "pos_code": "95778"
+  }
+]

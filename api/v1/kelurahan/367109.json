@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3671091001",
+    "kode": "36.71.09.1001",
+    "kode_tanpa_titik": "3671091001",
+    "nama": "CIBODAS",
+    "nama_normal": "Cibodas",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3671",
+    "kecamatan_id": "367109",
+    "pos_code": "15138"
+  },
+  {
+    "id": "3671091003",
+    "kode": "36.71.09.1003",
+    "kode_tanpa_titik": "3671091003",
+    "nama": "CIBODAS BARU",
+    "nama_normal": "Cibodas Baru",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3671",
+    "kecamatan_id": "367109",
+    "pos_code": "15138"
+  },
+  {
+    "id": "3671091002",
+    "kode": "36.71.09.1002",
+    "kode_tanpa_titik": "3671091002",
+    "nama": "CIBODASARI (CIBODAS SARI)",
+    "nama_normal": "Cibodasari (cibodas Sari)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3671",
+    "kecamatan_id": "367109",
+    "pos_code": "15138"
+  },
+  {
+    "id": "3671091006",
+    "kode": "36.71.09.1006",
+    "kode_tanpa_titik": "3671091006",
+    "nama": "JATIUWUNG",
+    "nama_normal": "Jatiuwung",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3671",
+    "kecamatan_id": "367109",
+    "pos_code": "15134"
+  },
+  {
+    "id": "3671091004",
+    "kode": "36.71.09.1004",
+    "kode_tanpa_titik": "3671091004",
+    "nama": "PANUNGGANGAN BARAT",
+    "nama_normal": "Panunggangan Barat",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3671",
+    "kecamatan_id": "367109",
+    "pos_code": "15139"
+  },
+  {
+    "id": "3671091005",
+    "kode": "36.71.09.1005",
+    "kode_tanpa_titik": "3671091005",
+    "nama": "UWUNG JAYA",
+    "nama_normal": "Uwung Jaya",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3671",
+    "kecamatan_id": "367109",
+    "pos_code": "15138"
+  }
+]

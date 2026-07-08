@@ -1,0 +1,93 @@
+[
+  {
+    "id": "8205062001",
+    "kode": "82.05.06.2001",
+    "kode_tanpa_titik": "8205062001",
+    "nama": "DOFA",
+    "nama_normal": "Dofa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8205",
+    "kecamatan_id": "820506",
+    "pos_code": "97793"
+  },
+  {
+    "id": "8205062017",
+    "kode": "82.05.06.2017",
+    "kode_tanpa_titik": "8205062017",
+    "nama": "JOHOR (JOHOR PERDA)",
+    "nama_normal": "Johor (johor Perda)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8205",
+    "kecamatan_id": "820506",
+    "pos_code": "97793"
+  },
+  {
+    "id": "8205062002",
+    "kode": "82.05.06.2002",
+    "kode_tanpa_titik": "8205062002",
+    "nama": "LEKOKADAI",
+    "nama_normal": "Lekokadai",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8205",
+    "kecamatan_id": "820506",
+    "pos_code": "97793"
+  },
+  {
+    "id": "8205062003",
+    "kode": "82.05.06.2003",
+    "kode_tanpa_titik": "8205062003",
+    "nama": "LEKOSULA",
+    "nama_normal": "Lekosula",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8205",
+    "kecamatan_id": "820506",
+    "pos_code": "97793"
+  },
+  {
+    "id": "8205062018",
+    "kode": "82.05.06.2018",
+    "kode_tanpa_titik": "8205062018",
+    "nama": "LELYABA",
+    "nama_normal": "Lelyaba",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8205",
+    "kecamatan_id": "820506",
+    "pos_code": "97793"
+  },
+  {
+    "id": "8205062009",
+    "kode": "82.05.06.2009",
+    "kode_tanpa_titik": "8205062009",
+    "nama": "PAS IPA",
+    "nama_normal": "Pas Ipa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8205",
+    "kecamatan_id": "820506",
+    "pos_code": "97793"
+  },
+  {
+    "id": "8205062014",
+    "kode": "82.05.06.2014",
+    "kode_tanpa_titik": "8205062014",
+    "nama": "PELITA",
+    "nama_normal": "Pelita",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8205",
+    "kecamatan_id": "820506",
+    "pos_code": "97793"
+  }
+]

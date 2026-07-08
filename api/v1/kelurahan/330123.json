@@ -1,0 +1,67 @@
+[
+  {
+    "id": "3301231002",
+    "kode": "33.01.23.1002",
+    "kode_tanpa_titik": "3301231002",
+    "nama": "GUMILIR",
+    "nama_normal": "Gumilir",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3301",
+    "kecamatan_id": "330123",
+    "pos_code": "53231"
+  },
+  {
+    "id": "3301231003",
+    "kode": "33.01.23.1003",
+    "kode_tanpa_titik": "3301231003",
+    "nama": "KARANGTALUN",
+    "nama_normal": "Karangtalun",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3301",
+    "kecamatan_id": "330123",
+    "pos_code": "53234"
+  },
+  {
+    "id": "3301231005",
+    "kode": "33.01.23.1005",
+    "kode_tanpa_titik": "3301231005",
+    "nama": "KEBONMANIS",
+    "nama_normal": "Kebonmanis",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3301",
+    "kecamatan_id": "330123",
+    "pos_code": "53235"
+  },
+  {
+    "id": "3301231001",
+    "kode": "33.01.23.1001",
+    "kode_tanpa_titik": "3301231001",
+    "nama": "MERTASINGA",
+    "nama_normal": "Mertasinga",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3301",
+    "kecamatan_id": "330123",
+    "pos_code": "53232"
+  },
+  {
+    "id": "3301231004",
+    "kode": "33.01.23.1004",
+    "kode_tanpa_titik": "3301231004",
+    "nama": "TRITIH KULON",
+    "nama_normal": "Tritih Kulon",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3301",
+    "kecamatan_id": "330123",
+    "pos_code": "53233"
+  }
+]

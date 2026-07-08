@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1274061004",
+    "kode": "12.74.06.1004",
+    "kode_tanpa_titik": "1274061004",
+    "nama": "BUNGA TANJUNG",
+    "nama_normal": "Bunga Tanjung",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1274",
+    "kecamatan_id": "127406",
+    "pos_code": "21367"
+  },
+  {
+    "id": "1274061001",
+    "kode": "12.74.06.1001",
+    "kode_tanpa_titik": "1274061001",
+    "nama": "PULAU SIMARDAN",
+    "nama_normal": "Pulau Simardan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1274",
+    "kecamatan_id": "127406",
+    "pos_code": "21366"
+  },
+  {
+    "id": "1274061003",
+    "kode": "12.74.06.1003",
+    "kode_tanpa_titik": "1274061003",
+    "nama": "SELAT LANCANG",
+    "nama_normal": "Selat Lancang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1274",
+    "kecamatan_id": "127406",
+    "pos_code": "21364"
+  },
+  {
+    "id": "1274061005",
+    "kode": "12.74.06.1005",
+    "kode_tanpa_titik": "1274061005",
+    "nama": "SELAT TANJUNG MEDAN",
+    "nama_normal": "Selat Tanjung Medan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1274",
+    "kecamatan_id": "127406",
+    "pos_code": "21364"
+  },
+  {
+    "id": "1274061002",
+    "kode": "12.74.06.1002",
+    "kode_tanpa_titik": "1274061002",
+    "nama": "SEMULA JADI",
+    "nama_normal": "Semula Jadi",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1274",
+    "kecamatan_id": "127406",
+    "pos_code": "21365"
+  }
+]

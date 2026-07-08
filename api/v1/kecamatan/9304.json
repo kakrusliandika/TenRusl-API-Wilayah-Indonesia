@@ -1,0 +1,252 @@
+[
+  {
+    "id": "930422",
+    "kode": "93.04.22",
+    "kode_tanpa_titik": "930422",
+    "nama": "AWYU",
+    "nama_normal": "Awyu",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9304"
+  },
+  {
+    "id": "930404",
+    "kode": "93.04.04",
+    "kode_tanpa_titik": "930404",
+    "nama": "AKAT",
+    "nama_normal": "Akat",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9304"
+  },
+  {
+    "id": "930419",
+    "kode": "93.04.19",
+    "kode_tanpa_titik": "930419",
+    "nama": "BETCBAMU",
+    "nama_normal": "Betcbamu",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9304"
+  },
+  {
+    "id": "930418",
+    "kode": "93.04.18",
+    "kode_tanpa_titik": "930418",
+    "nama": "AYIP",
+    "nama_normal": "Ayip",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9304"
+  },
+  {
+    "id": "930421",
+    "kode": "93.04.21",
+    "kode_tanpa_titik": "930421",
+    "nama": "ASWI",
+    "nama_normal": "Aswi",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9304"
+  },
+  {
+    "id": "930402",
+    "kode": "93.04.02",
+    "kode_tanpa_titik": "930402",
+    "nama": "ATSJ (ATSY)",
+    "nama_normal": "Atsj (atsy)",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9304"
+  },
+  {
+    "id": "930414",
+    "kode": "93.04.14",
+    "kode_tanpa_titik": "930414",
+    "nama": "DER KOUMUR",
+    "nama_normal": "Der Koumur",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9304"
+  },
+  {
+    "id": "930405",
+    "kode": "93.04.05",
+    "kode_tanpa_titik": "930405",
+    "nama": "FAYIT",
+    "nama_normal": "Fayit",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9304"
+  },
+  {
+    "id": "930413",
+    "kode": "93.04.13",
+    "kode_tanpa_titik": "930413",
+    "nama": "JETSY",
+    "nama_normal": "Jetsy",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9304"
+  },
+  {
+    "id": "930411",
+    "kode": "93.04.11",
+    "kode_tanpa_titik": "930411",
+    "nama": "JOERAT",
+    "nama_normal": "Joerat",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9304"
+  },
+  {
+    "id": "930420",
+    "kode": "93.04.20",
+    "kode_tanpa_titik": "930420",
+    "nama": "JOUTU",
+    "nama_normal": "Joutu",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9304"
+  },
+  {
+    "id": "930423",
+    "kode": "93.04.23",
+    "kode_tanpa_titik": "930423",
+    "nama": "KOROWAY BULUANOP",
+    "nama_normal": "Koroway Buluanop",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9304"
+  },
+  {
+    "id": "930415",
+    "kode": "93.04.15",
+    "kode_tanpa_titik": "930415",
+    "nama": "KOPAY",
+    "nama_normal": "Kopay",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9304"
+  },
+  {
+    "id": "930401",
+    "kode": "93.04.01",
+    "kode_tanpa_titik": "930401",
+    "nama": "AGATS",
+    "nama_normal": "Agats",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9304"
+  },
+  {
+    "id": "930409",
+    "kode": "93.04.09",
+    "kode_tanpa_titik": "930409",
+    "nama": "KOLF BRAZA",
+    "nama_normal": "Kolf Braza",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9304"
+  },
+  {
+    "id": "930406",
+    "kode": "93.04.06",
+    "kode_tanpa_titik": "930406",
+    "nama": "PANTAI KASUARI",
+    "nama_normal": "Pantai Kasuari",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9304"
+  },
+  {
+    "id": "930403",
+    "kode": "93.04.03",
+    "kode_tanpa_titik": "930403",
+    "nama": "SAWA ERMA",
+    "nama_normal": "Sawa Erma",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9304"
+  },
+  {
+    "id": "930412",
+    "kode": "93.04.12",
+    "kode_tanpa_titik": "930412",
+    "nama": "PULAU TIGA",
+    "nama_normal": "Pulau Tiga",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9304"
+  },
+  {
+    "id": "930407",
+    "kode": "93.04.07",
+    "kode_tanpa_titik": "930407",
+    "nama": "SUATOR",
+    "nama_normal": "Suator",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9304"
+  },
+  {
+    "id": "930416",
+    "kode": "93.04.16",
+    "kode_tanpa_titik": "930416",
+    "nama": "SAFAN",
+    "nama_normal": "Safan",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9304"
+  },
+  {
+    "id": "930425",
+    "kode": "93.04.25",
+    "kode_tanpa_titik": "930425",
+    "nama": "SOR EP",
+    "nama_normal": "Sor Ep",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9304"
+  },
+  {
+    "id": "930417",
+    "kode": "93.04.17",
+    "kode_tanpa_titik": "930417",
+    "nama": "SIRETS",
+    "nama_normal": "Sirets",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9304"
+  },
+  {
+    "id": "930408",
+    "kode": "93.04.08",
+    "kode_tanpa_titik": "930408",
+    "nama": "SURU-SURU",
+    "nama_normal": "Suru-suru",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9304"
+  },
+  {
+    "id": "930410",
+    "kode": "93.04.10",
+    "kode_tanpa_titik": "930410",
+    "nama": "UNIR SIRAU",
+    "nama_normal": "Unir Sirau",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9304"
+  },
+  {
+    "id": "930424",
+    "kode": "93.04.24",
+    "kode_tanpa_titik": "930424",
+    "nama": "TOMOR BIRIP",
+    "nama_normal": "Tomor Birip",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9304"
+  }
+]

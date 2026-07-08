@@ -1,0 +1,80 @@
+[
+  {
+    "id": "9609032001",
+    "kode": "96.09.03.2001",
+    "kode_tanpa_titik": "9609032001",
+    "nama": "BAUN",
+    "nama_normal": "Baun",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609",
+    "kecamatan_id": "960903",
+    "pos_code": "98379"
+  },
+  {
+    "id": "9609032007",
+    "kode": "96.09.03.2007",
+    "kode_tanpa_titik": "9609032007",
+    "nama": "METBELUM",
+    "nama_normal": "Metbelum",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609",
+    "kecamatan_id": "960903",
+    "pos_code": "98379"
+  },
+  {
+    "id": "9609032013",
+    "kode": "96.09.03.2013",
+    "kode_tanpa_titik": "9609032013",
+    "nama": "METBESA",
+    "nama_normal": "Metbesa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609",
+    "kecamatan_id": "960903",
+    "pos_code": "98378"
+  },
+  {
+    "id": "9609032003",
+    "kode": "96.09.03.2003",
+    "kode_tanpa_titik": "9609032003",
+    "nama": "METNAYAM",
+    "nama_normal": "Metnayam",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609",
+    "kecamatan_id": "960903",
+    "pos_code": "98379"
+  },
+  {
+    "id": "9609032012",
+    "kode": "96.09.03.2012",
+    "kode_tanpa_titik": "9609032012",
+    "nama": "SALEM",
+    "nama_normal": "Salem",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609",
+    "kecamatan_id": "960903",
+    "pos_code": "98379"
+  },
+  {
+    "id": "9609032002",
+    "kode": "96.09.03.2002",
+    "kode_tanpa_titik": "9609032002",
+    "nama": "SUMBEKAS",
+    "nama_normal": "Sumbekas",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609",
+    "kecamatan_id": "960903",
+    "pos_code": "98379"
+  }
+]

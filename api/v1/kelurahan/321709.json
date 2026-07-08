@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3217092002",
+    "kode": "32.17.09.2002",
+    "kode_tanpa_titik": "3217092002",
+    "nama": "BATUJAJAR BARAT",
+    "nama_normal": "Batujajar Barat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3217",
+    "kecamatan_id": "321709",
+    "pos_code": "40561"
+  },
+  {
+    "id": "3217092001",
+    "kode": "32.17.09.2001",
+    "kode_tanpa_titik": "3217092001",
+    "nama": "BATUJAJAR TIMUR",
+    "nama_normal": "Batujajar Timur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3217",
+    "kecamatan_id": "321709",
+    "pos_code": "40561"
+  },
+  {
+    "id": "3217092005",
+    "kode": "32.17.09.2005",
+    "kode_tanpa_titik": "3217092005",
+    "nama": "CANGKORAH",
+    "nama_normal": "Cangkorah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3217",
+    "kecamatan_id": "321709",
+    "pos_code": "40561"
+  },
+  {
+    "id": "3217092004",
+    "kode": "32.17.09.2004",
+    "kode_tanpa_titik": "3217092004",
+    "nama": "GALANGGANG",
+    "nama_normal": "Galanggang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3217",
+    "kecamatan_id": "321709",
+    "pos_code": "40561"
+  },
+  {
+    "id": "3217092010",
+    "kode": "32.17.09.2010",
+    "kode_tanpa_titik": "3217092010",
+    "nama": "GIRIASIH",
+    "nama_normal": "Giriasih",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3217",
+    "kecamatan_id": "321709",
+    "pos_code": "40561"
+  },
+  {
+    "id": "3217092008",
+    "kode": "32.17.09.2008",
+    "kode_tanpa_titik": "3217092008",
+    "nama": "PANGAUBAN",
+    "nama_normal": "Pangauban",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3217",
+    "kecamatan_id": "321709",
+    "pos_code": "40561"
+  },
+  {
+    "id": "3217092007",
+    "kode": "32.17.09.2007",
+    "kode_tanpa_titik": "3217092007",
+    "nama": "SELACAU",
+    "nama_normal": "Selacau",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3217",
+    "kecamatan_id": "321709",
+    "pos_code": "40561"
+  }
+]

@@ -1,0 +1,172 @@
+[
+  {
+    "id": "351211",
+    "kode": "35.12.11",
+    "kode_tanpa_titik": "351211",
+    "nama": "ARJASA",
+    "nama_normal": "Arjasa",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512"
+  },
+  {
+    "id": "351202",
+    "kode": "35.12.02",
+    "kode_tanpa_titik": "351202",
+    "nama": "BESUKI",
+    "nama_normal": "Besuki",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512"
+  },
+  {
+    "id": "351216",
+    "kode": "35.12.16",
+    "kode_tanpa_titik": "351216",
+    "nama": "BANYUGLUGUR",
+    "nama_normal": "Banyuglugur",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512"
+  },
+  {
+    "id": "351213",
+    "kode": "35.12.13",
+    "kode_tanpa_titik": "351213",
+    "nama": "ASEMBAGUS",
+    "nama_normal": "Asembagus",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512"
+  },
+  {
+    "id": "351214",
+    "kode": "35.12.14",
+    "kode_tanpa_titik": "351214",
+    "nama": "BANYUPUTIH",
+    "nama_normal": "Banyuputih",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512"
+  },
+  {
+    "id": "351217",
+    "kode": "35.12.17",
+    "kode_tanpa_titik": "351217",
+    "nama": "BUNGATAN",
+    "nama_normal": "Bungatan",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512"
+  },
+  {
+    "id": "351201",
+    "kode": "35.12.01",
+    "kode_tanpa_titik": "351201",
+    "nama": "JATIBANTENG",
+    "nama_normal": "Jatibanteng",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512"
+  },
+  {
+    "id": "351212",
+    "kode": "35.12.12",
+    "kode_tanpa_titik": "351212",
+    "nama": "JANGKAR",
+    "nama_normal": "Jangkar",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512"
+  },
+  {
+    "id": "351210",
+    "kode": "35.12.10",
+    "kode_tanpa_titik": "351210",
+    "nama": "KAPONGAN",
+    "nama_normal": "Kapongan",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512"
+  },
+  {
+    "id": "351205",
+    "kode": "35.12.05",
+    "kode_tanpa_titik": "351205",
+    "nama": "KENDIT",
+    "nama_normal": "Kendit",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512"
+  },
+  {
+    "id": "351204",
+    "kode": "35.12.04",
+    "kode_tanpa_titik": "351204",
+    "nama": "MLANDINGAN",
+    "nama_normal": "Mlandingan",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512"
+  },
+  {
+    "id": "351208",
+    "kode": "35.12.08",
+    "kode_tanpa_titik": "351208",
+    "nama": "PANJI",
+    "nama_normal": "Panji",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512"
+  },
+  {
+    "id": "351209",
+    "kode": "35.12.09",
+    "kode_tanpa_titik": "351209",
+    "nama": "MANGARAN",
+    "nama_normal": "Mangaran",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512"
+  },
+  {
+    "id": "351206",
+    "kode": "35.12.06",
+    "kode_tanpa_titik": "351206",
+    "nama": "PANARUKAN",
+    "nama_normal": "Panarukan",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512"
+  },
+  {
+    "id": "351203",
+    "kode": "35.12.03",
+    "kode_tanpa_titik": "351203",
+    "nama": "SUBOH",
+    "nama_normal": "Suboh",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512"
+  },
+  {
+    "id": "351207",
+    "kode": "35.12.07",
+    "kode_tanpa_titik": "351207",
+    "nama": "SITUBONDO",
+    "nama_normal": "Situbondo",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512"
+  },
+  {
+    "id": "351215",
+    "kode": "35.12.15",
+    "kode_tanpa_titik": "351215",
+    "nama": "SUMBERMALANG",
+    "nama_normal": "Sumbermalang",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512"
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "3175051002",
+    "kode": "31.75.05.1002",
+    "kode_tanpa_titik": "3175051002",
+    "nama": "BARU",
+    "nama_normal": "Baru",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3175",
+    "kecamatan_id": "317505",
+    "pos_code": "13780"
+  },
+  {
+    "id": "3175051003",
+    "kode": "31.75.05.1003",
+    "kode_tanpa_titik": "3175051003",
+    "nama": "CIJANTUNG",
+    "nama_normal": "Cijantung",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3175",
+    "kecamatan_id": "317505",
+    "pos_code": "13770"
+  },
+  {
+    "id": "3175051001",
+    "kode": "31.75.05.1001",
+    "kode_tanpa_titik": "3175051001",
+    "nama": "GEDONG",
+    "nama_normal": "Gedong",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3175",
+    "kecamatan_id": "317505",
+    "pos_code": "13760"
+  },
+  {
+    "id": "3175051004",
+    "kode": "31.75.05.1004",
+    "kode_tanpa_titik": "3175051004",
+    "nama": "KALISARI",
+    "nama_normal": "Kalisari",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3175",
+    "kecamatan_id": "317505",
+    "pos_code": "13790"
+  },
+  {
+    "id": "3175051005",
+    "kode": "31.75.05.1005",
+    "kode_tanpa_titik": "3175051005",
+    "nama": "PEKAYON",
+    "nama_normal": "Pekayon",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3175",
+    "kecamatan_id": "317505",
+    "pos_code": "13710"
+  }
+]

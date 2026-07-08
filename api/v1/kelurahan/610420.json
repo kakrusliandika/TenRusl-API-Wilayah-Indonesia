@@ -1,0 +1,80 @@
+[
+  {
+    "id": "6104202005",
+    "kode": "61.04.20.2005",
+    "kode_tanpa_titik": "6104202005",
+    "nama": "BATU DAYA",
+    "nama_normal": "Batu Daya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6104",
+    "kecamatan_id": "610420",
+    "pos_code": "78854"
+  },
+  {
+    "id": "6104202002",
+    "kode": "61.04.20.2002",
+    "kode_tanpa_titik": "6104202002",
+    "nama": "GEMA",
+    "nama_normal": "Gema",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6104",
+    "kecamatan_id": "610420",
+    "pos_code": "78854"
+  },
+  {
+    "id": "6104202006",
+    "kode": "61.04.20.2006",
+    "kode_tanpa_titik": "6104202006",
+    "nama": "KAMORA",
+    "nama_normal": "Kamora",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6104",
+    "kecamatan_id": "610420",
+    "pos_code": "78854"
+  },
+  {
+    "id": "6104202004",
+    "kode": "61.04.20.2004",
+    "kode_tanpa_titik": "6104202004",
+    "nama": "KAMPAR SEBOMBAN",
+    "nama_normal": "Kampar Sebomban",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6104",
+    "kecamatan_id": "610420",
+    "pos_code": "78854"
+  },
+  {
+    "id": "6104202003",
+    "kode": "61.04.20.2003",
+    "kode_tanpa_titik": "6104202003",
+    "nama": "MEKAR RAYA",
+    "nama_normal": "Mekar Raya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6104",
+    "kecamatan_id": "610420",
+    "pos_code": "78854"
+  },
+  {
+    "id": "6104202001",
+    "kode": "61.04.20.2001",
+    "kode_tanpa_titik": "6104202001",
+    "nama": "SEMANDANG KANAN",
+    "nama_normal": "Semandang Kanan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6104",
+    "kecamatan_id": "610420",
+    "pos_code": "78854"
+  }
+]

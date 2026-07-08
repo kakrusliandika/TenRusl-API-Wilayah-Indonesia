@@ -1,0 +1,54 @@
+[
+  {
+    "id": "7373071001",
+    "kode": "73.73.07.1001",
+    "kode_tanpa_titik": "7373071001",
+    "nama": "MAWA",
+    "nama_normal": "Mawa",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7373",
+    "kecamatan_id": "737307",
+    "pos_code": "91925"
+  },
+  {
+    "id": "7373071003",
+    "kode": "73.73.07.1003",
+    "kode_tanpa_titik": "7373071003",
+    "nama": "PETA",
+    "nama_normal": "Peta",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7373",
+    "kecamatan_id": "737307",
+    "pos_code": "91959"
+  },
+  {
+    "id": "7373071002",
+    "kode": "73.73.07.1002",
+    "kode_tanpa_titik": "7373071002",
+    "nama": "PURANGI",
+    "nama_normal": "Purangi",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7373",
+    "kecamatan_id": "737307",
+    "pos_code": "91959"
+  },
+  {
+    "id": "7373071004",
+    "kode": "73.73.07.1004",
+    "kode_tanpa_titik": "7373071004",
+    "nama": "SENDANA",
+    "nama_normal": "Sendana",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7373",
+    "kecamatan_id": "737307",
+    "pos_code": "91959"
+  }
+]

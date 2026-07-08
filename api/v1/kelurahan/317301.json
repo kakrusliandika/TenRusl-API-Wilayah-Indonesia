@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3173011001",
+    "kode": "31.73.01.1001",
+    "kode_tanpa_titik": "3173011001",
+    "nama": "CENGKARENG BARAT",
+    "nama_normal": "Cengkareng Barat",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3173",
+    "kecamatan_id": "317301",
+    "pos_code": "11730"
+  },
+  {
+    "id": "3173011006",
+    "kode": "31.73.01.1006",
+    "kode_tanpa_titik": "3173011006",
+    "nama": "CENGKARENG TIMUR",
+    "nama_normal": "Cengkareng Timur",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3173",
+    "kecamatan_id": "317301",
+    "pos_code": "11730"
+  },
+  {
+    "id": "3173011002",
+    "kode": "31.73.01.1002",
+    "kode_tanpa_titik": "3173011002",
+    "nama": "DURI KOSAMBI",
+    "nama_normal": "Duri Kosambi",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3173",
+    "kecamatan_id": "317301",
+    "pos_code": "11750"
+  },
+  {
+    "id": "3173011005",
+    "kode": "31.73.01.1005",
+    "kode_tanpa_titik": "3173011005",
+    "nama": "KAPUK",
+    "nama_normal": "Kapuk",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3173",
+    "kecamatan_id": "317301",
+    "pos_code": "11720"
+  },
+  {
+    "id": "3173011004",
+    "kode": "31.73.01.1004",
+    "kode_tanpa_titik": "3173011004",
+    "nama": "KEDAUNG KALI ANGKE",
+    "nama_normal": "Kedaung Kali Angke",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3173",
+    "kecamatan_id": "317301",
+    "pos_code": "11710"
+  },
+  {
+    "id": "3173011003",
+    "kode": "31.73.01.1003",
+    "kode_tanpa_titik": "3173011003",
+    "nama": "RAWA BUAYA",
+    "nama_normal": "Rawa Buaya",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3173",
+    "kecamatan_id": "317301",
+    "pos_code": "11740"
+  }
+]

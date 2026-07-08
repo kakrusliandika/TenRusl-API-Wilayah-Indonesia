@@ -1,0 +1,93 @@
+[
+  {
+    "id": "9303041001",
+    "kode": "93.03.04.1001",
+    "kode_tanpa_titik": "9303041001",
+    "nama": "BADE",
+    "nama_normal": "Bade",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9303",
+    "kecamatan_id": "930304",
+    "pos_code": "99852"
+  },
+  {
+    "id": "9303042014",
+    "kode": "93.03.04.2014",
+    "kode_tanpa_titik": "9303042014",
+    "nama": "BANAMEPE",
+    "nama_normal": "Banamepe",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9303",
+    "kecamatan_id": "930304",
+    "pos_code": "99852"
+  },
+  {
+    "id": "9303042002",
+    "kode": "93.03.04.2002",
+    "kode_tanpa_titik": "9303042002",
+    "nama": "GETURKI",
+    "nama_normal": "Geturki",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9303",
+    "kecamatan_id": "930304",
+    "pos_code": "99852"
+  },
+  {
+    "id": "9303042013",
+    "kode": "93.03.04.2013",
+    "kode_tanpa_titik": "9303042013",
+    "nama": "GIMIKIA (GEMIKYA)",
+    "nama_normal": "Gimikia (gemikya)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9303",
+    "kecamatan_id": "930304",
+    "pos_code": "99852"
+  },
+  {
+    "id": "9303042016",
+    "kode": "93.03.04.2016",
+    "kode_tanpa_titik": "9303042016",
+    "nama": "ISYAMAN",
+    "nama_normal": "Isyaman",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9303",
+    "kecamatan_id": "930304",
+    "pos_code": "99852"
+  },
+  {
+    "id": "9303042012",
+    "kode": "93.03.04.2012",
+    "kode_tanpa_titik": "9303042012",
+    "nama": "MEMEMU",
+    "nama_normal": "Mememu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9303",
+    "kecamatan_id": "930304",
+    "pos_code": "99852"
+  },
+  {
+    "id": "9303042015",
+    "kode": "93.03.04.2015",
+    "kode_tanpa_titik": "9303042015",
+    "nama": "YODOM",
+    "nama_normal": "Yodom",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9303",
+    "kecamatan_id": "930304",
+    "pos_code": "99852"
+  }
+]

@@ -1,0 +1,202 @@
+[
+  {
+    "id": "180626",
+    "kode": "18.06.26",
+    "kode_tanpa_titik": "180626",
+    "nama": "AIR NANINGAN",
+    "nama_normal": "Air Naningan",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1806"
+  },
+  {
+    "id": "180627",
+    "kode": "18.06.27",
+    "kode_tanpa_titik": "180627",
+    "nama": "BULOK",
+    "nama_normal": "Bulok",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1806"
+  },
+  {
+    "id": "180625",
+    "kode": "18.06.25",
+    "kode_tanpa_titik": "180625",
+    "nama": "BANDAR NEGERI SEMUONG",
+    "nama_normal": "Bandar Negeri Semuong",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1806"
+  },
+  {
+    "id": "180620",
+    "kode": "18.06.20",
+    "kode_tanpa_titik": "180620",
+    "nama": "GISTING",
+    "nama_normal": "Gisting",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1806"
+  },
+  {
+    "id": "180621",
+    "kode": "18.06.21",
+    "kode_tanpa_titik": "180621",
+    "nama": "GUNUNG ALIP",
+    "nama_normal": "Gunung Alip",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1806"
+  },
+  {
+    "id": "180609",
+    "kode": "18.06.09",
+    "kode_tanpa_titik": "180609",
+    "nama": "CUKUH BALAK",
+    "nama_normal": "Cukuh Balak",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1806"
+  },
+  {
+    "id": "180617",
+    "kode": "18.06.17",
+    "kode_tanpa_titik": "180617",
+    "nama": "KELUMBAYAN (KLUMBAYAN)",
+    "nama_normal": "Kelumbayan (klumbayan)",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1806"
+  },
+  {
+    "id": "180628",
+    "kode": "18.06.28",
+    "kode_tanpa_titik": "180628",
+    "nama": "KELUMBAYAN BARAT (KLUMBAYAN BARAT)",
+    "nama_normal": "Kelumbayan Barat (klumbayan Barat)",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1806"
+  },
+  {
+    "id": "180601",
+    "kode": "18.06.01",
+    "kode_tanpa_titik": "180601",
+    "nama": "KOTA AGUNG (KOTA AGUNG PUSAT)",
+    "nama_normal": "Kota Agung (kota Agung Pusat)",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1806"
+  },
+  {
+    "id": "180618",
+    "kode": "18.06.18",
+    "kode_tanpa_titik": "180618",
+    "nama": "KOTA AGUNG BARAT",
+    "nama_normal": "Kota Agung Barat",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1806"
+  },
+  {
+    "id": "180619",
+    "kode": "18.06.19",
+    "kode_tanpa_titik": "180619",
+    "nama": "KOTA AGUNG TIMUR",
+    "nama_normal": "Kota Agung Timur",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1806"
+  },
+  {
+    "id": "180624",
+    "kode": "18.06.24",
+    "kode_tanpa_titik": "180624",
+    "nama": "LIMAU",
+    "nama_normal": "Limau",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1806"
+  },
+  {
+    "id": "180616",
+    "kode": "18.06.16",
+    "kode_tanpa_titik": "180616",
+    "nama": "PEMATANG SAWA",
+    "nama_normal": "Pematang Sawa",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1806"
+  },
+  {
+    "id": "180604",
+    "kode": "18.06.04",
+    "kode_tanpa_titik": "180604",
+    "nama": "PULAU PANGGUNG",
+    "nama_normal": "Pulau Panggung",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1806"
+  },
+  {
+    "id": "180611",
+    "kode": "18.06.11",
+    "kode_tanpa_titik": "180611",
+    "nama": "PUGUNG",
+    "nama_normal": "Pugung",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1806"
+  },
+  {
+    "id": "180612",
+    "kode": "18.06.12",
+    "kode_tanpa_titik": "180612",
+    "nama": "SEMAKA",
+    "nama_normal": "Semaka",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1806"
+  },
+  {
+    "id": "180613",
+    "kode": "18.06.13",
+    "kode_tanpa_titik": "180613",
+    "nama": "SUMBEREJO (SUMBER REJO)",
+    "nama_normal": "Sumberejo (sumber Rejo)",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1806"
+  },
+  {
+    "id": "180602",
+    "kode": "18.06.02",
+    "kode_tanpa_titik": "180602",
+    "nama": "TALANG PADANG",
+    "nama_normal": "Talang Padang",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1806"
+  },
+  {
+    "id": "180603",
+    "kode": "18.06.03",
+    "kode_tanpa_titik": "180603",
+    "nama": "WONOSOBO",
+    "nama_normal": "Wonosobo",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1806"
+  },
+  {
+    "id": "180615",
+    "kode": "18.06.15",
+    "kode_tanpa_titik": "180615",
+    "nama": "ULU BELU (ULUBELU)",
+    "nama_normal": "Ulu Belu (ulubelu)",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1806"
+  }
+]

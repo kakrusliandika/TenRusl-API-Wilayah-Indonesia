@@ -1,0 +1,80 @@
+[
+  {
+    "id": "7109062006",
+    "kode": "71.09.06.2006",
+    "kode_tanpa_titik": "7109062006",
+    "nama": "BAWO",
+    "nama_normal": "Bawo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7109",
+    "kecamatan_id": "710906",
+    "pos_code": "95865"
+  },
+  {
+    "id": "7109062004",
+    "kode": "71.09.06.2004",
+    "kode_tanpa_titik": "7109062004",
+    "nama": "BAWOLEU",
+    "nama_normal": "Bawoleu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7109",
+    "kecamatan_id": "710906",
+    "pos_code": "95865"
+  },
+  {
+    "id": "7109062001",
+    "kode": "71.09.06.2001",
+    "kode_tanpa_titik": "7109062001",
+    "nama": "BULANGAN",
+    "nama_normal": "Bulangan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7109",
+    "kecamatan_id": "710906",
+    "pos_code": "95865"
+  },
+  {
+    "id": "7109062005",
+    "kode": "71.09.06.2005",
+    "kode_tanpa_titik": "7109062005",
+    "nama": "LUMBO",
+    "nama_normal": "Lumbo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7109",
+    "kecamatan_id": "710906",
+    "pos_code": "95865"
+  },
+  {
+    "id": "7109062002",
+    "kode": "71.09.06.2002",
+    "kode_tanpa_titik": "7109062002",
+    "nama": "MINANGA",
+    "nama_normal": "Minanga",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7109",
+    "kecamatan_id": "710906",
+    "pos_code": "95865"
+  },
+  {
+    "id": "7109062003",
+    "kode": "71.09.06.2003",
+    "kode_tanpa_titik": "7109062003",
+    "nama": "WO (W O)",
+    "nama_normal": "Wo (w O)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7109",
+    "kecamatan_id": "710906",
+    "pos_code": "95865"
+  }
+]

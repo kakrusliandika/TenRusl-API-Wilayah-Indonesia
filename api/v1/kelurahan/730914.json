@@ -1,0 +1,93 @@
+[
+  {
+    "id": "7309141005",
+    "kode": "73.09.14.1005",
+    "kode_tanpa_titik": "7309141005",
+    "nama": "TAROADA",
+    "nama_normal": "Taroada",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7309",
+    "kecamatan_id": "730914",
+    "pos_code": "90516"
+  },
+  {
+    "id": "7309141004",
+    "kode": "73.09.14.1004",
+    "kode_tanpa_titik": "7309141004",
+    "nama": "TURIKALE",
+    "nama_normal": "Turikale",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7309",
+    "kecamatan_id": "730914",
+    "pos_code": "90511"
+  },
+  {
+    "id": "7309141007",
+    "kode": "73.09.14.1007",
+    "kode_tanpa_titik": "7309141007",
+    "nama": "ADATONGENG",
+    "nama_normal": "Adatongeng",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7309",
+    "kecamatan_id": "730914",
+    "pos_code": "90516"
+  },
+  {
+    "id": "7309141003",
+    "kode": "73.09.14.1003",
+    "kode_tanpa_titik": "7309141003",
+    "nama": "ALLIRI TENGAE (ALLIRITENGAE)",
+    "nama_normal": "Alliri Tengae (alliritengae)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7309",
+    "kecamatan_id": "730914",
+    "pos_code": "90511"
+  },
+  {
+    "id": "7309141002",
+    "kode": "73.09.14.1002",
+    "kode_tanpa_titik": "7309141002",
+    "nama": "BORI BELLAYA",
+    "nama_normal": "Bori Bellaya",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7309",
+    "kecamatan_id": "730914",
+    "pos_code": "90512"
+  },
+  {
+    "id": "7309141001",
+    "kode": "73.09.14.1001",
+    "kode_tanpa_titik": "7309141001",
+    "nama": "PETTUADAE",
+    "nama_normal": "Pettuadae",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7309",
+    "kecamatan_id": "730914",
+    "pos_code": "90516"
+  },
+  {
+    "id": "7309141006",
+    "kode": "73.09.14.1006",
+    "kode_tanpa_titik": "7309141006",
+    "nama": "RAYA",
+    "nama_normal": "Raya",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7309",
+    "kecamatan_id": "730914",
+    "pos_code": "90511"
+  }
+]

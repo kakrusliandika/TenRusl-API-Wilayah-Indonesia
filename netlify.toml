@@ -1,0 +1,64 @@
+[build]
+  # Build command
+  command = "npm run build"
+  
+  # Publish directory untuk static files
+  publish = "public"
+  
+  # Functions directory
+  functions = "netlify/functions"
+
+[build.environment]
+  NODE_VERSION = "20"
+  NPM_VERSION = "10"
+  TENRUSL_VERSION = "1.0.1"
+  TENRUSL_DATA_VERSION = "v1.0.1"
+  TENRUSL_DATA_DIR = "./public/data/v1.0.1"
+  TENRUSL_CACHE_ENABLED = "true"
+  TENRUSL_CACHE_TTL = "3600"
+
+# Edge Functions
+[[edge_functions]]
+  path = "/api/*"
+  function = "api"
+
+# Headers untuk API
+[[headers]]
+  for = "/api/*"
+  [headers.values]
+    Access-Control-Allow-Origin = "*"
+    Access-Control-Allow-Methods = "GET, HEAD, OPTIONS"
+    Access-Control-Allow-Headers = "Content-Type, Authorization"
+    Cache-Control = "public, max-age=3600, s-maxage=3600"
+
+# Headers untuk data files
+[[headers]]
+  for = "/data/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600, s-maxage=3600"
+
+# Headers keamanan
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+# Plugins
+[build.processing]
+  skip_processing = false
+
+[build.processing.html]
+  pretty_urls = true
+
+[build.processing.css]
+  bundle = true
+  minify = true
+
+[build.processing.js]
+  bundle = true
+  minify = true
+
+[build.processing.images]
+  compress = true

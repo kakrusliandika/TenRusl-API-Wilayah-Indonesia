@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3202462006",
+    "kode": "32.02.46.2006",
+    "kode_tanpa_titik": "3202462006",
+    "nama": "SUKAMANAH",
+    "nama_normal": "Sukamanah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3202",
+    "kecamatan_id": "320246",
+    "pos_code": "43178"
+  },
+  {
+    "id": "3202462005",
+    "kode": "32.02.46.2005",
+    "kode_tanpa_titik": "3202462005",
+    "nama": "BOREGAHINDAH (BOREGAH INDAH)",
+    "nama_normal": "Boregahindah (boregah Indah)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3202",
+    "kecamatan_id": "320246",
+    "pos_code": "43178"
+  },
+  {
+    "id": "3202462001",
+    "kode": "32.02.46.2001",
+    "kode_tanpa_titik": "3202462001",
+    "nama": "CIMANGGU",
+    "nama_normal": "Cimanggu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3202",
+    "kecamatan_id": "320246",
+    "pos_code": "43178"
+  },
+  {
+    "id": "3202462004",
+    "kode": "32.02.46.2004",
+    "kode_tanpa_titik": "3202462004",
+    "nama": "KARANGMEKAR",
+    "nama_normal": "Karangmekar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3202",
+    "kecamatan_id": "320246",
+    "pos_code": "43178"
+  },
+  {
+    "id": "3202462003",
+    "kode": "32.02.46.2003",
+    "kode_tanpa_titik": "3202462003",
+    "nama": "SUKAJADI",
+    "nama_normal": "Sukajadi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3202",
+    "kecamatan_id": "320246",
+    "pos_code": "43178"
+  },
+  {
+    "id": "3202462002",
+    "kode": "32.02.46.2002",
+    "kode_tanpa_titik": "3202462002",
+    "nama": "SUKAMAJU",
+    "nama_normal": "Sukamaju",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3202",
+    "kecamatan_id": "320246",
+    "pos_code": "43178"
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "id": "3471091003",
+    "kode": "34.71.09.1003",
+    "kode_tanpa_titik": "3471091003",
+    "nama": "KADIPATEN",
+    "nama_normal": "Kadipaten",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3471",
+    "kecamatan_id": "347109",
+    "pos_code": "55132"
+  },
+  {
+    "id": "3471091002",
+    "kode": "34.71.09.1002",
+    "kode_tanpa_titik": "3471091002",
+    "nama": "PANEMBAHAN",
+    "nama_normal": "Panembahan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3471",
+    "kecamatan_id": "347109",
+    "pos_code": "55131"
+  },
+  {
+    "id": "3471091001",
+    "kode": "34.71.09.1001",
+    "kode_tanpa_titik": "3471091001",
+    "nama": "PATEHAN",
+    "nama_normal": "Patehan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3471",
+    "kecamatan_id": "347109",
+    "pos_code": "55133"
+  }
+]

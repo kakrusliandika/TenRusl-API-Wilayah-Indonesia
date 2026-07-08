@@ -1,0 +1,142 @@
+[
+  {
+    "id": "6210",
+    "kode": "62.10",
+    "kode_tanpa_titik": "6210",
+    "nama": "GUNUNG MAS",
+    "nama_normal": "Gunung Mas",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "62"
+  },
+  {
+    "id": "6204",
+    "kode": "62.04",
+    "kode_tanpa_titik": "6204",
+    "nama": "BARITO SELATAN",
+    "nama_normal": "Barito Selatan",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "62"
+  },
+  {
+    "id": "6213",
+    "kode": "62.13",
+    "kode_tanpa_titik": "6213",
+    "nama": "BARITO TIMUR",
+    "nama_normal": "Barito Timur",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "62"
+  },
+  {
+    "id": "6205",
+    "kode": "62.05",
+    "kode_tanpa_titik": "6205",
+    "nama": "BARITO UTARA",
+    "nama_normal": "Barito Utara",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "62"
+  },
+  {
+    "id": "6207",
+    "kode": "62.07",
+    "kode_tanpa_titik": "6207",
+    "nama": "SERUYAN",
+    "nama_normal": "Seruyan",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "62"
+  },
+  {
+    "id": "6203",
+    "kode": "62.03",
+    "kode_tanpa_titik": "6203",
+    "nama": "KAPUAS",
+    "nama_normal": "Kapuas",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "62"
+  },
+  {
+    "id": "6206",
+    "kode": "62.06",
+    "kode_tanpa_titik": "6206",
+    "nama": "KATINGAN",
+    "nama_normal": "Katingan",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "62"
+  },
+  {
+    "id": "6208",
+    "kode": "62.08",
+    "kode_tanpa_titik": "6208",
+    "nama": "SUKAMARA",
+    "nama_normal": "Sukamara",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "62"
+  },
+  {
+    "id": "6201",
+    "kode": "62.01",
+    "kode_tanpa_titik": "6201",
+    "nama": "KOTAWARINGIN BARAT",
+    "nama_normal": "Kotawaringin Barat",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "62"
+  },
+  {
+    "id": "6202",
+    "kode": "62.02",
+    "kode_tanpa_titik": "6202",
+    "nama": "KOTAWARINGIN TIMUR",
+    "nama_normal": "Kotawaringin Timur",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "62"
+  },
+  {
+    "id": "6209",
+    "kode": "62.09",
+    "kode_tanpa_titik": "6209",
+    "nama": "LAMANDAU",
+    "nama_normal": "Lamandau",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "62"
+  },
+  {
+    "id": "6212",
+    "kode": "62.12",
+    "kode_tanpa_titik": "6212",
+    "nama": "MURUNG RAYA",
+    "nama_normal": "Murung Raya",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "62"
+  },
+  {
+    "id": "6271",
+    "kode": "62.71",
+    "kode_tanpa_titik": "6271",
+    "nama": "PALANGKARAYA",
+    "nama_normal": "Palangkaraya",
+    "jenis": "kota",
+    "level": "kabupaten",
+    "provinsi_id": "62"
+  },
+  {
+    "id": "6211",
+    "kode": "62.11",
+    "kode_tanpa_titik": "6211",
+    "nama": "PULANG PISAU",
+    "nama_normal": "Pulang Pisau",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "62"
+  }
+]

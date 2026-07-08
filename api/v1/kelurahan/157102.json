@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1571021006",
+    "kode": "15.71.02.1006",
+    "kode_tanpa_titik": "1571021006",
+    "nama": "PAKUAN BARU",
+    "nama_normal": "Pakuan Baru",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1571",
+    "kecamatan_id": "157102",
+    "pos_code": "36132"
+  },
+  {
+    "id": "1571021002",
+    "kode": "15.71.02.1002",
+    "kode_tanpa_titik": "1571021002",
+    "nama": "PASIR PUTIH",
+    "nama_normal": "Pasir Putih",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1571",
+    "kecamatan_id": "157102",
+    "pos_code": "36139"
+  },
+  {
+    "id": "1571021003",
+    "kode": "15.71.02.1003",
+    "kode_tanpa_titik": "1571021003",
+    "nama": "TAMBAK SARI",
+    "nama_normal": "Tambak Sari",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1571",
+    "kecamatan_id": "157102",
+    "pos_code": "36139"
+  },
+  {
+    "id": "1571021004",
+    "kode": "15.71.02.1004",
+    "kode_tanpa_titik": "1571021004",
+    "nama": "THEHOK (THE HOK)",
+    "nama_normal": "Thehok (the Hok)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1571",
+    "kecamatan_id": "157102",
+    "pos_code": "36138"
+  },
+  {
+    "id": "1571021005",
+    "kode": "15.71.02.1005",
+    "kode_tanpa_titik": "1571021005",
+    "nama": "WIJAYA PURA",
+    "nama_normal": "Wijaya Pura",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1571",
+    "kecamatan_id": "157102",
+    "pos_code": "36131"
+  }
+]

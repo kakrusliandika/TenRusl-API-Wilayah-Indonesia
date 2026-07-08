@@ -1,0 +1,93 @@
+[
+  {
+    "id": "7404292007",
+    "kode": "74.04.29.2007",
+    "kode_tanpa_titik": "7404292007",
+    "nama": "BAJO BAHARI",
+    "nama_normal": "Bajo Bahari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7404",
+    "kecamatan_id": "740429",
+    "pos_code": "93753"
+  },
+  {
+    "id": "7404292004",
+    "kode": "74.04.29.2004",
+    "kode_tanpa_titik": "7404292004",
+    "nama": "HOLIMOMBO",
+    "nama_normal": "Holimombo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7404",
+    "kecamatan_id": "740429",
+    "pos_code": "93753"
+  },
+  {
+    "id": "7404292005",
+    "kode": "74.04.29.2005",
+    "kode_tanpa_titik": "7404292005",
+    "nama": "KOHOLIMEMBONA (KOHOLIMOMBONA)",
+    "nama_normal": "Koholimembona (koholimombona)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7404",
+    "kecamatan_id": "740429",
+    "pos_code": "93753"
+  },
+  {
+    "id": "7404292002",
+    "kode": "74.04.29.2002",
+    "kode_tanpa_titik": "7404292002",
+    "nama": "WABULA",
+    "nama_normal": "Wabula",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7404",
+    "kecamatan_id": "740429",
+    "pos_code": "93753"
+  },
+  {
+    "id": "7404292006",
+    "kode": "74.04.29.2006",
+    "kode_tanpa_titik": "7404292006",
+    "nama": "WABULA SATU",
+    "nama_normal": "Wabula Satu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7404",
+    "kecamatan_id": "740429",
+    "pos_code": "93753"
+  },
+  {
+    "id": "7404292003",
+    "kode": "74.04.29.2003",
+    "kode_tanpa_titik": "7404292003",
+    "nama": "WASAMPELA",
+    "nama_normal": "Wasampela",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7404",
+    "kecamatan_id": "740429",
+    "pos_code": "93753"
+  },
+  {
+    "id": "7404292001",
+    "kode": "74.04.29.2001",
+    "kode_tanpa_titik": "7404292001",
+    "nama": "WASUEMBA",
+    "nama_normal": "Wasuemba",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7404",
+    "kecamatan_id": "740429",
+    "pos_code": "93753"
+  }
+]

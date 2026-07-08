@@ -1,0 +1,132 @@
+[
+  {
+    "id": "750409",
+    "kode": "75.04.09",
+    "kode_tanpa_titik": "750409",
+    "nama": "BUNTULIA",
+    "nama_normal": "Buntulia",
+    "level": "kecamatan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7504"
+  },
+  {
+    "id": "750408",
+    "kode": "75.04.08",
+    "kode_tanpa_titik": "750408",
+    "nama": "DENGILO",
+    "nama_normal": "Dengilo",
+    "level": "kecamatan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7504"
+  },
+  {
+    "id": "750410",
+    "kode": "75.04.10",
+    "kode_tanpa_titik": "750410",
+    "nama": "DUHIADAA",
+    "nama_normal": "Duhiadaa",
+    "level": "kecamatan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7504"
+  },
+  {
+    "id": "750402",
+    "kode": "75.04.02",
+    "kode_tanpa_titik": "750402",
+    "nama": "LEMITO",
+    "nama_normal": "Lemito",
+    "level": "kecamatan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7504"
+  },
+  {
+    "id": "750404",
+    "kode": "75.04.04",
+    "kode_tanpa_titik": "750404",
+    "nama": "MARISA",
+    "nama_normal": "Marisa",
+    "level": "kecamatan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7504"
+  },
+  {
+    "id": "750401",
+    "kode": "75.04.01",
+    "kode_tanpa_titik": "750401",
+    "nama": "POPAYATO",
+    "nama_normal": "Popayato",
+    "level": "kecamatan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7504"
+  },
+  {
+    "id": "750413",
+    "kode": "75.04.13",
+    "kode_tanpa_titik": "750413",
+    "nama": "POPAYATO BARAT",
+    "nama_normal": "Popayato Barat",
+    "level": "kecamatan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7504"
+  },
+  {
+    "id": "750412",
+    "kode": "75.04.12",
+    "kode_tanpa_titik": "750412",
+    "nama": "POPAYATO TIMUR",
+    "nama_normal": "Popayato Timur",
+    "level": "kecamatan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7504"
+  },
+  {
+    "id": "750406",
+    "kode": "75.04.06",
+    "kode_tanpa_titik": "750406",
+    "nama": "PATILANGGIO",
+    "nama_normal": "Patilanggio",
+    "level": "kecamatan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7504"
+  },
+  {
+    "id": "750405",
+    "kode": "75.04.05",
+    "kode_tanpa_titik": "750405",
+    "nama": "PAGUAT",
+    "nama_normal": "Paguat",
+    "level": "kecamatan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7504"
+  },
+  {
+    "id": "750403",
+    "kode": "75.04.03",
+    "kode_tanpa_titik": "750403",
+    "nama": "RANDANGAN",
+    "nama_normal": "Randangan",
+    "level": "kecamatan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7504"
+  },
+  {
+    "id": "750407",
+    "kode": "75.04.07",
+    "kode_tanpa_titik": "750407",
+    "nama": "TALUDITI (TALUDUTI)",
+    "nama_normal": "Taluditi (taluduti)",
+    "level": "kecamatan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7504"
+  },
+  {
+    "id": "750411",
+    "kode": "75.04.11",
+    "kode_tanpa_titik": "750411",
+    "nama": "WANGGARASI",
+    "nama_normal": "Wanggarasi",
+    "level": "kecamatan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7504"
+  }
+]

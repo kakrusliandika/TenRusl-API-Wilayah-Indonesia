@@ -1,0 +1,93 @@
+[
+  {
+    "id": "7601072001",
+    "kode": "76.01.07.2001",
+    "kode_tanpa_titik": "7601072001",
+    "nama": "LILIMORI (LELEMORI)",
+    "nama_normal": "Lilimori (lelemori)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601",
+    "kecamatan_id": "760107",
+    "pos_code": "91578"
+  },
+  {
+    "id": "7601072007",
+    "kode": "76.01.07.2007",
+    "kode_tanpa_titik": "7601072007",
+    "nama": "OMPI",
+    "nama_normal": "Ompi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601",
+    "kecamatan_id": "760107",
+    "pos_code": "91578"
+  },
+  {
+    "id": "7601072005",
+    "kode": "76.01.07.2005",
+    "kode_tanpa_titik": "7601072005",
+    "nama": "SUMBER SARI (SUMBERSARI)",
+    "nama_normal": "Sumber Sari (sumbersari)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601",
+    "kecamatan_id": "760107",
+    "pos_code": "91578"
+  },
+  {
+    "id": "7601072003",
+    "kode": "76.01.07.2003",
+    "kode_tanpa_titik": "7601072003",
+    "nama": "BUKIT HARAPAN",
+    "nama_normal": "Bukit Harapan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601",
+    "kecamatan_id": "760107",
+    "pos_code": "91578"
+  },
+  {
+    "id": "7601072002",
+    "kode": "76.01.07.2002",
+    "kode_tanpa_titik": "7601072002",
+    "nama": "KARAVE (KARABE)",
+    "nama_normal": "Karave (karabe)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601",
+    "kecamatan_id": "760107",
+    "pos_code": "91578"
+  },
+  {
+    "id": "7601072004",
+    "kode": "76.01.07.2004",
+    "kode_tanpa_titik": "7601072004",
+    "nama": "KASTABUANA (KASTA BUANA)",
+    "nama_normal": "Kastabuana (kasta Buana)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601",
+    "kecamatan_id": "760107",
+    "pos_code": "91578"
+  },
+  {
+    "id": "7601072006",
+    "kode": "76.01.07.2006",
+    "kode_tanpa_titik": "7601072006",
+    "nama": "LELEJAE",
+    "nama_normal": "Lelejae",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601",
+    "kecamatan_id": "760107",
+    "pos_code": "91578"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1376041006",
+    "kode": "13.76.04.1006",
+    "kode_tanpa_titik": "1376041006",
+    "nama": "KOTO PANJANG DALAM",
+    "nama_normal": "Koto Panjang Dalam",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1376",
+    "kecamatan_id": "137604",
+    "pos_code": "26219"
+  },
+  {
+    "id": "1376041005",
+    "kode": "13.76.04.1005",
+    "kode_tanpa_titik": "1376041005",
+    "nama": "KOTO PANJANG PADANG (KOTO PANJANG)",
+    "nama_normal": "Koto Panjang Padang (koto Panjang)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1376",
+    "kecamatan_id": "137604",
+    "pos_code": "26219"
+  },
+  {
+    "id": "1376041004",
+    "kode": "13.76.04.1004",
+    "kode_tanpa_titik": "1376041004",
+    "nama": "PADANG SIKABU",
+    "nama_normal": "Padang Sikabu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1376",
+    "kecamatan_id": "137604",
+    "pos_code": "26219"
+  },
+  {
+    "id": "1376041003",
+    "kode": "13.76.04.1003",
+    "kode_tanpa_titik": "1376041003",
+    "nama": "PARAMBAHAN",
+    "nama_normal": "Parambahan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1376",
+    "kecamatan_id": "137604",
+    "pos_code": "26219"
+  },
+  {
+    "id": "1376041002",
+    "kode": "13.76.04.1002",
+    "kode_tanpa_titik": "1376041002",
+    "nama": "PARIK MUKO AIE (PARIT MUKA AIR)",
+    "nama_normal": "Parik Muko Aie (parit Muka Air)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1376",
+    "kecamatan_id": "137604",
+    "pos_code": "26219"
+  },
+  {
+    "id": "1376041001",
+    "kode": "13.76.04.1001",
+    "kode_tanpa_titik": "1376041001",
+    "nama": "SEI/SUNGAI DURIAN",
+    "nama_normal": "Sei/sungai Durian",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1376",
+    "kecamatan_id": "137604",
+    "pos_code": "26219"
+  }
+]

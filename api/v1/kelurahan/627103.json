@@ -1,0 +1,54 @@
+[
+  {
+    "id": "6271031003",
+    "kode": "62.71.03.1003",
+    "kode_tanpa_titik": "6271031003",
+    "nama": "BUKIT TUNGGAL",
+    "nama_normal": "Bukit Tunggal",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6271",
+    "kecamatan_id": "627103",
+    "pos_code": "73112"
+  },
+  {
+    "id": "6271031002",
+    "kode": "62.71.03.1002",
+    "kode_tanpa_titik": "6271031002",
+    "nama": "MENTENG",
+    "nama_normal": "Menteng",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6271",
+    "kecamatan_id": "627103",
+    "pos_code": "73111"
+  },
+  {
+    "id": "6271031001",
+    "kode": "62.71.03.1001",
+    "kode_tanpa_titik": "6271031001",
+    "nama": "PALANGKA",
+    "nama_normal": "Palangka",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6271",
+    "kecamatan_id": "627103",
+    "pos_code": "73112"
+  },
+  {
+    "id": "6271031004",
+    "kode": "62.71.03.1004",
+    "kode_tanpa_titik": "6271031004",
+    "nama": "PETUK KATIMPUN",
+    "nama_normal": "Petuk Katimpun",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6271",
+    "kecamatan_id": "627103",
+    "pos_code": "73118"
+  }
+]

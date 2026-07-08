@@ -1,0 +1,80 @@
+[
+  {
+    "id": "9503482005",
+    "kode": "95.03.48.2005",
+    "kode_tanpa_titik": "9503482005",
+    "nama": "DENGAT",
+    "nama_normal": "Dengat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950348",
+    "pos_code": "99753"
+  },
+  {
+    "id": "9503482004",
+    "kode": "95.03.48.2004",
+    "kode_tanpa_titik": "9503482004",
+    "nama": "DIGITME",
+    "nama_normal": "Digitme",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950348",
+    "pos_code": "99753"
+  },
+  {
+    "id": "9503482001",
+    "kode": "95.03.48.2001",
+    "kode_tanpa_titik": "9503482001",
+    "nama": "DURAM",
+    "nama_normal": "Duram",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950348",
+    "pos_code": "99753"
+  },
+  {
+    "id": "9503482003",
+    "kode": "95.03.48.2003",
+    "kode_tanpa_titik": "9503482003",
+    "nama": "GOAK",
+    "nama_normal": "Goak",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950348",
+    "pos_code": "99753"
+  },
+  {
+    "id": "9503482006",
+    "kode": "95.03.48.2006",
+    "kode_tanpa_titik": "9503482006",
+    "nama": "NINIWI",
+    "nama_normal": "Niniwi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950348",
+    "pos_code": "99753"
+  },
+  {
+    "id": "9503482002",
+    "kode": "95.03.48.2002",
+    "kode_tanpa_titik": "9503482002",
+    "nama": "YAMINIKMA",
+    "nama_normal": "Yaminikma",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950348",
+    "pos_code": "99753"
+  }
+]

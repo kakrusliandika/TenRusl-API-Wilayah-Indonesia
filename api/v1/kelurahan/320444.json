@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3204442004",
+    "kode": "32.04.44.2004",
+    "kode_tanpa_titik": "3204442004",
+    "nama": "BANDASARI",
+    "nama_normal": "Bandasari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3204",
+    "kecamatan_id": "320444",
+    "pos_code": "40238"
+  },
+  {
+    "id": "3204442001",
+    "kode": "32.04.44.2001",
+    "kode_tanpa_titik": "3204442001",
+    "nama": "CANGKUANG",
+    "nama_normal": "Cangkuang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3204",
+    "kecamatan_id": "320444",
+    "pos_code": "40238"
+  },
+  {
+    "id": "3204442002",
+    "kode": "32.04.44.2002",
+    "kode_tanpa_titik": "3204442002",
+    "nama": "CILUNCAT",
+    "nama_normal": "Ciluncat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3204",
+    "kecamatan_id": "320444",
+    "pos_code": "40238"
+  },
+  {
+    "id": "3204442006",
+    "kode": "32.04.44.2006",
+    "kode_tanpa_titik": "3204442006",
+    "nama": "JATISARI",
+    "nama_normal": "Jatisari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3204",
+    "kecamatan_id": "320444",
+    "pos_code": "40238"
+  },
+  {
+    "id": "3204442003",
+    "kode": "32.04.44.2003",
+    "kode_tanpa_titik": "3204442003",
+    "nama": "NAGRAK",
+    "nama_normal": "Nagrak",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3204",
+    "kecamatan_id": "320444",
+    "pos_code": "40238"
+  },
+  {
+    "id": "3204442005",
+    "kode": "32.04.44.2005",
+    "kode_tanpa_titik": "3204442005",
+    "nama": "PANANJUNG",
+    "nama_normal": "Pananjung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3204",
+    "kecamatan_id": "320444",
+    "pos_code": "40238"
+  },
+  {
+    "id": "3204442007",
+    "kode": "32.04.44.2007",
+    "kode_tanpa_titik": "3204442007",
+    "nama": "TANJUNGSARI",
+    "nama_normal": "Tanjungsari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3204",
+    "kecamatan_id": "320444",
+    "pos_code": "40238"
+  }
+]

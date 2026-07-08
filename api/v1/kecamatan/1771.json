@@ -1,0 +1,92 @@
+[
+  {
+    "id": "177102",
+    "kode": "17.71.02",
+    "kode_tanpa_titik": "177102",
+    "nama": "GADING CEMPAKA",
+    "nama_normal": "Gading Cempaka",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771"
+  },
+  {
+    "id": "177105",
+    "kode": "17.71.05",
+    "kode_tanpa_titik": "177105",
+    "nama": "KAMPUNG MELAYU",
+    "nama_normal": "Kampung Melayu",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771"
+  },
+  {
+    "id": "177104",
+    "kode": "17.71.04",
+    "kode_tanpa_titik": "177104",
+    "nama": "MUARA BANGKA HULU",
+    "nama_normal": "Muara Bangka Hulu",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771"
+  },
+  {
+    "id": "177106",
+    "kode": "17.71.06",
+    "kode_tanpa_titik": "177106",
+    "nama": "RATU AGUNG",
+    "nama_normal": "Ratu Agung",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771"
+  },
+  {
+    "id": "177107",
+    "kode": "17.71.07",
+    "kode_tanpa_titik": "177107",
+    "nama": "RATU SAMBAN",
+    "nama_normal": "Ratu Samban",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771"
+  },
+  {
+    "id": "177101",
+    "kode": "17.71.01",
+    "kode_tanpa_titik": "177101",
+    "nama": "SELEBAR",
+    "nama_normal": "Selebar",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771"
+  },
+  {
+    "id": "177109",
+    "kode": "17.71.09",
+    "kode_tanpa_titik": "177109",
+    "nama": "SINGARAN PATI",
+    "nama_normal": "Singaran Pati",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771"
+  },
+  {
+    "id": "177108",
+    "kode": "17.71.08",
+    "kode_tanpa_titik": "177108",
+    "nama": "SUNGAI SERUT",
+    "nama_normal": "Sungai Serut",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771"
+  },
+  {
+    "id": "177103",
+    "kode": "17.71.03",
+    "kode_tanpa_titik": "177103",
+    "nama": "TELUK SEGARA",
+    "nama_normal": "Teluk Segara",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771"
+  }
+]

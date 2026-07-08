@@ -1,0 +1,80 @@
+[
+  {
+    "id": "7203252002",
+    "kode": "72.03.25.2002",
+    "kode_tanpa_titik": "7203252002",
+    "nama": "ALINDAU",
+    "nama_normal": "Alindau",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7203",
+    "kecamatan_id": "720325",
+    "pos_code": "94343"
+  },
+  {
+    "id": "7203252003",
+    "kode": "72.03.25.2003",
+    "kode_tanpa_titik": "7203252003",
+    "nama": "OTI",
+    "nama_normal": "Oti",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7203",
+    "kecamatan_id": "720325",
+    "pos_code": "94343"
+  },
+  {
+    "id": "7203252001",
+    "kode": "72.03.25.2001",
+    "kode_tanpa_titik": "7203252001",
+    "nama": "SIKARA TOBATA",
+    "nama_normal": "Sikara Tobata",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7203",
+    "kecamatan_id": "720325",
+    "pos_code": "94343"
+  },
+  {
+    "id": "7203252006",
+    "kode": "72.03.25.2006",
+    "kode_tanpa_titik": "7203252006",
+    "nama": "SINDOSA",
+    "nama_normal": "Sindosa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7203",
+    "kecamatan_id": "720325",
+    "pos_code": "94343"
+  },
+  {
+    "id": "7203252005",
+    "kode": "72.03.25.2005",
+    "kode_tanpa_titik": "7203252005",
+    "nama": "SIPESO",
+    "nama_normal": "Sipeso",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7203",
+    "kecamatan_id": "720325",
+    "pos_code": "94343"
+  },
+  {
+    "id": "7203252004",
+    "kode": "72.03.25.2004",
+    "kode_tanpa_titik": "7203252004",
+    "nama": "TAMARENJA",
+    "nama_normal": "Tamarenja",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7203",
+    "kecamatan_id": "720325",
+    "pos_code": "94343"
+  }
+]

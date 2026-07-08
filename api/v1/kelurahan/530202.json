@@ -1,0 +1,93 @@
+[
+  {
+    "id": "5302022013",
+    "kode": "53.02.02.2013",
+    "kode_tanpa_titik": "5302022013",
+    "nama": "BIKEKNENO",
+    "nama_normal": "Bikekneno",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302",
+    "kecamatan_id": "530202",
+    "pos_code": "85542"
+  },
+  {
+    "id": "5302022001",
+    "kode": "53.02.02.2001",
+    "kode_tanpa_titik": "5302022001",
+    "nama": "BILOTO",
+    "nama_normal": "Biloto",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302",
+    "kecamatan_id": "530202",
+    "pos_code": "85542"
+  },
+  {
+    "id": "5302022010",
+    "kode": "53.02.02.2010",
+    "kode_tanpa_titik": "5302022010",
+    "nama": "BISENE",
+    "nama_normal": "Bisene",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302",
+    "kecamatan_id": "530202",
+    "pos_code": "85542"
+  },
+  {
+    "id": "5302022003",
+    "kode": "53.02.02.2003",
+    "kode_tanpa_titik": "5302022003",
+    "nama": "KESETNANA",
+    "nama_normal": "Kesetnana",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302",
+    "kecamatan_id": "530202",
+    "pos_code": "85542"
+  },
+  {
+    "id": "5302022012",
+    "kode": "53.02.02.2012",
+    "kode_tanpa_titik": "5302022012",
+    "nama": "NOINBILA",
+    "nama_normal": "Noinbila",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302",
+    "kecamatan_id": "530202",
+    "pos_code": "85542"
+  },
+  {
+    "id": "5302022008",
+    "kode": "53.02.02.2008",
+    "kode_tanpa_titik": "5302022008",
+    "nama": "OINLASI",
+    "nama_normal": "Oinlasi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302",
+    "kecamatan_id": "530202",
+    "pos_code": "85542"
+  },
+  {
+    "id": "5302022006",
+    "kode": "53.02.02.2006",
+    "kode_tanpa_titik": "5302022006",
+    "nama": "TUASENE",
+    "nama_normal": "Tuasene",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302",
+    "kecamatan_id": "530202",
+    "pos_code": "85542"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "7602082001",
+    "kode": "76.02.08.2001",
+    "kode_tanpa_titik": "7602082001",
+    "nama": "BUNDE",
+    "nama_normal": "Bunde",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7602",
+    "kecamatan_id": "760208",
+    "pos_code": "91563"
+  },
+  {
+    "id": "7602082002",
+    "kode": "76.02.08.2002",
+    "kode_tanpa_titik": "7602082002",
+    "nama": "KALONDING",
+    "nama_normal": "Kalonding",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7602",
+    "kecamatan_id": "760208",
+    "pos_code": "91563"
+  },
+  {
+    "id": "7602082007",
+    "kode": "76.02.08.2007",
+    "kode_tanpa_titik": "7602082007",
+    "nama": "LOSSO",
+    "nama_normal": "Losso",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7602",
+    "kecamatan_id": "760208",
+    "pos_code": "91563"
+  },
+  {
+    "id": "7602082006",
+    "kode": "76.02.08.2006",
+    "kode_tanpa_titik": "7602082006",
+    "nama": "SALUBARANA",
+    "nama_normal": "Salubarana",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7602",
+    "kecamatan_id": "760208",
+    "pos_code": "91563"
+  },
+  {
+    "id": "7602082004",
+    "kode": "76.02.08.2004",
+    "kode_tanpa_titik": "7602082004",
+    "nama": "SAMPAGA",
+    "nama_normal": "Sampaga",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7602",
+    "kecamatan_id": "760208",
+    "pos_code": "91563"
+  },
+  {
+    "id": "7602082005",
+    "kode": "76.02.08.2005",
+    "kode_tanpa_titik": "7602082005",
+    "nama": "TANAMBUAH (TANAM BUAH / TANAMBUA)",
+    "nama_normal": "Tanambuah (tanam Buah / Tanambua)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7602",
+    "kecamatan_id": "760208",
+    "pos_code": "91563"
+  },
+  {
+    "id": "7602082003",
+    "kode": "76.02.08.2003",
+    "kode_tanpa_titik": "7602082003",
+    "nama": "TARAILU",
+    "nama_normal": "Tarailu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7602",
+    "kecamatan_id": "760208",
+    "pos_code": "91563"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "532112",
+    "kode": "53.21.12",
+    "kode_tanpa_titik": "532112",
+    "nama": "BOTIN LEOBELE",
+    "nama_normal": "Botin Leobele",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5321"
+  },
+  {
+    "id": "532106",
+    "kode": "53.21.06",
+    "kode_tanpa_titik": "532106",
+    "nama": "IO KUFEU",
+    "nama_normal": "Io Kufeu",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5321"
+  },
+  {
+    "id": "532108",
+    "kode": "53.21.08",
+    "kode_tanpa_titik": "532108",
+    "nama": "LAENMANEN",
+    "nama_normal": "Laenmanen",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5321"
+  },
+  {
+    "id": "532111",
+    "kode": "53.21.11",
+    "kode_tanpa_titik": "532111",
+    "nama": "KOBALIMA",
+    "nama_normal": "Kobalima",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5321"
+  },
+  {
+    "id": "532110",
+    "kode": "53.21.10",
+    "kode_tanpa_titik": "532110",
+    "nama": "KOBALIMA TIMUR",
+    "nama_normal": "Kobalima Timur",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5321"
+  },
+  {
+    "id": "532102",
+    "kode": "53.21.02",
+    "kode_tanpa_titik": "532102",
+    "nama": "MALAKA BARAT",
+    "nama_normal": "Malaka Barat",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5321"
+  },
+  {
+    "id": "532101",
+    "kode": "53.21.01",
+    "kode_tanpa_titik": "532101",
+    "nama": "MALAKA TENGAH",
+    "nama_normal": "Malaka Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5321"
+  },
+  {
+    "id": "532109",
+    "kode": "53.21.09",
+    "kode_tanpa_titik": "532109",
+    "nama": "MALAKA TIMUR",
+    "nama_normal": "Malaka Timur",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5321"
+  },
+  {
+    "id": "532105",
+    "kode": "53.21.05",
+    "kode_tanpa_titik": "532105",
+    "nama": "RINHAT",
+    "nama_normal": "Rinhat",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5321"
+  },
+  {
+    "id": "532107",
+    "kode": "53.21.07",
+    "kode_tanpa_titik": "532107",
+    "nama": "SASITAMEAN",
+    "nama_normal": "Sasitamean",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5321"
+  },
+  {
+    "id": "532103",
+    "kode": "53.21.03",
+    "kode_tanpa_titik": "532103",
+    "nama": "WEWIKU",
+    "nama_normal": "Wewiku",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5321"
+  },
+  {
+    "id": "532104",
+    "kode": "53.21.04",
+    "kode_tanpa_titik": "532104",
+    "nama": "WELIMAN",
+    "nama_normal": "Weliman",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5321"
+  }
+]

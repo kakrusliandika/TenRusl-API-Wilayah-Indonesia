@@ -1,0 +1,67 @@
+[
+  {
+    "id": "9302162005",
+    "kode": "93.02.16.2005",
+    "kode_tanpa_titik": "9302162005",
+    "nama": "DEMA",
+    "nama_normal": "Dema",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9302",
+    "kecamatan_id": "930216",
+    "pos_code": "99682"
+  },
+  {
+    "id": "9302162002",
+    "kode": "93.02.16.2002",
+    "kode_tanpa_titik": "9302162002",
+    "nama": "SINIMBURU",
+    "nama_normal": "Sinimburu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9302",
+    "kecamatan_id": "930216",
+    "pos_code": "99682"
+  },
+  {
+    "id": "9302162004",
+    "kode": "93.02.16.2004",
+    "kode_tanpa_titik": "9302162004",
+    "nama": "UGO",
+    "nama_normal": "Ugo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9302",
+    "kecamatan_id": "930216",
+    "pos_code": "99682"
+  },
+  {
+    "id": "9302162001",
+    "kode": "93.02.16.2001",
+    "kode_tanpa_titik": "9302162001",
+    "nama": "WANGGEMALO",
+    "nama_normal": "Wanggemalo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9302",
+    "kecamatan_id": "930216",
+    "pos_code": "99682"
+  },
+  {
+    "id": "9302162003",
+    "kode": "93.02.16.2003",
+    "kode_tanpa_titik": "9302162003",
+    "nama": "YAFUFLA",
+    "nama_normal": "Yafufla",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9302",
+    "kecamatan_id": "930216",
+    "pos_code": "99682"
+  }
+]

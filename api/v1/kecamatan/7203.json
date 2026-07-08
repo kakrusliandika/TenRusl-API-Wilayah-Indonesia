@@ -1,0 +1,162 @@
+[
+  {
+    "id": "720308",
+    "kode": "72.03.08",
+    "kode_tanpa_titik": "720308",
+    "nama": "BANAWA",
+    "nama_normal": "Banawa",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7203"
+  },
+  {
+    "id": "720318",
+    "kode": "72.03.18",
+    "kode_tanpa_titik": "720318",
+    "nama": "BANAWA SELATAN",
+    "nama_normal": "Banawa Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7203"
+  },
+  {
+    "id": "720327",
+    "kode": "72.03.27",
+    "kode_tanpa_titik": "720327",
+    "nama": "BANAWA TENGAH",
+    "nama_normal": "Banawa Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7203"
+  },
+  {
+    "id": "720312",
+    "kode": "72.03.12",
+    "kode_tanpa_titik": "720312",
+    "nama": "BALAESANG",
+    "nama_normal": "Balaesang",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7203"
+  },
+  {
+    "id": "720331",
+    "kode": "72.03.31",
+    "kode_tanpa_titik": "720331",
+    "nama": "BALAESANG TANJUNG",
+    "nama_normal": "Balaesang Tanjung",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7203"
+  },
+  {
+    "id": "720306",
+    "kode": "72.03.06",
+    "kode_tanpa_titik": "720306",
+    "nama": "DAMPELAS",
+    "nama_normal": "Dampelas",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7203"
+  },
+  {
+    "id": "720309",
+    "kode": "72.03.09",
+    "kode_tanpa_titik": "720309",
+    "nama": "LABUAN",
+    "nama_normal": "Labuan",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7203"
+  },
+  {
+    "id": "720304",
+    "kode": "72.03.04",
+    "kode_tanpa_titik": "720304",
+    "nama": "RIO PAKAVA",
+    "nama_normal": "Rio Pakava",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7203"
+  },
+  {
+    "id": "720321",
+    "kode": "72.03.21",
+    "kode_tanpa_titik": "720321",
+    "nama": "PINEMBANI (PANEMBANI)",
+    "nama_normal": "Pinembani (panembani)",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7203"
+  },
+  {
+    "id": "720310",
+    "kode": "72.03.10",
+    "kode_tanpa_titik": "720310",
+    "nama": "SINDUE",
+    "nama_normal": "Sindue",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7203"
+  },
+  {
+    "id": "720311",
+    "kode": "72.03.11",
+    "kode_tanpa_titik": "720311",
+    "nama": "SIRENJA",
+    "nama_normal": "Sirenja",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7203"
+  },
+  {
+    "id": "720325",
+    "kode": "72.03.25",
+    "kode_tanpa_titik": "720325",
+    "nama": "SINDUE TOBATA",
+    "nama_normal": "Sindue Tobata",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7203"
+  },
+  {
+    "id": "720324",
+    "kode": "72.03.24",
+    "kode_tanpa_titik": "720324",
+    "nama": "SINDUE TOMBUSABORA",
+    "nama_normal": "Sindue Tombusabora",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7203"
+  },
+  {
+    "id": "720314",
+    "kode": "72.03.14",
+    "kode_tanpa_titik": "720314",
+    "nama": "SOJOL",
+    "nama_normal": "Sojol",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7203"
+  },
+  {
+    "id": "720330",
+    "kode": "72.03.30",
+    "kode_tanpa_titik": "720330",
+    "nama": "SOJOL UTARA",
+    "nama_normal": "Sojol Utara",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7203"
+  },
+  {
+    "id": "720319",
+    "kode": "72.03.19",
+    "kode_tanpa_titik": "720319",
+    "nama": "TANANTOVEA",
+    "nama_normal": "Tanantovea",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7203"
+  }
+]

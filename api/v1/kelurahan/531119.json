@@ -1,0 +1,67 @@
+[
+  {
+    "id": "5311192001",
+    "kode": "53.11.19.2001",
+    "kode_tanpa_titik": "5311192001",
+    "nama": "KOMPA PARI (KOMBAPARI)",
+    "nama_normal": "Kompa Pari (kombapari)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5311",
+    "kecamatan_id": "531119",
+    "pos_code": "87152"
+  },
+  {
+    "id": "5311192004",
+    "kode": "53.11.19.2004",
+    "kode_tanpa_titik": "5311192004",
+    "nama": "LAILARA (LAI LARA)",
+    "nama_normal": "Lailara (lai Lara)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5311",
+    "kecamatan_id": "531119",
+    "pos_code": "87152"
+  },
+  {
+    "id": "5311192003",
+    "kode": "53.11.19.2003",
+    "kode_tanpa_titik": "5311192003",
+    "nama": "MANDAHU",
+    "nama_normal": "Mandahu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5311",
+    "kecamatan_id": "531119",
+    "pos_code": "87152"
+  },
+  {
+    "id": "5311192002",
+    "kode": "53.11.19.2002",
+    "kode_tanpa_titik": "5311192002",
+    "nama": "MATAWAI AMAHU",
+    "nama_normal": "Matawai Amahu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5311",
+    "kecamatan_id": "531119",
+    "pos_code": "87152"
+  },
+  {
+    "id": "5311192005",
+    "kode": "53.11.19.2005",
+    "kode_tanpa_titik": "5311192005",
+    "nama": "PRAIBAKUL (PRAI BAKUL)",
+    "nama_normal": "Praibakul (prai Bakul)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5311",
+    "kecamatan_id": "531119",
+    "pos_code": "87152"
+  }
+]

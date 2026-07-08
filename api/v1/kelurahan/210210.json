@@ -1,0 +1,54 @@
+[
+  {
+    "id": "2102102003",
+    "kode": "21.02.10.2003",
+    "kode_tanpa_titik": "2102102003",
+    "nama": "PANGKE",
+    "nama_normal": "Pangke",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102",
+    "kecamatan_id": "210210",
+    "pos_code": "29667"
+  },
+  {
+    "id": "2102102004",
+    "kode": "21.02.10.2004",
+    "kode_tanpa_titik": "2102102004",
+    "nama": "PANGKE BARAT",
+    "nama_normal": "Pangke Barat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102",
+    "kecamatan_id": "210210",
+    "pos_code": "29667"
+  },
+  {
+    "id": "2102101001",
+    "kode": "21.02.10.1001",
+    "kode_tanpa_titik": "2102101001",
+    "nama": "PASIR PANJANG",
+    "nama_normal": "Pasir Panjang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102",
+    "kecamatan_id": "210210",
+    "pos_code": "29667"
+  },
+  {
+    "id": "2102101002",
+    "kode": "21.02.10.1002",
+    "kode_tanpa_titik": "2102101002",
+    "nama": "DARUSSALAM",
+    "nama_normal": "Darussalam",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102",
+    "kecamatan_id": "210210",
+    "pos_code": "29667"
+  }
+]

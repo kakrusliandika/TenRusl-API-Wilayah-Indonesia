@@ -1,0 +1,152 @@
+[
+  {
+    "id": "140906",
+    "kode": "14.09.06",
+    "kode_tanpa_titik": "140906",
+    "nama": "BENAI",
+    "nama_normal": "Benai",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1409"
+  },
+  {
+    "id": "140905",
+    "kode": "14.09.05",
+    "kode_tanpa_titik": "140905",
+    "nama": "CERENTI",
+    "nama_normal": "Cerenti",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1409"
+  },
+  {
+    "id": "140911",
+    "kode": "14.09.11",
+    "kode_tanpa_titik": "140911",
+    "nama": "INUMAN",
+    "nama_normal": "Inuman",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1409"
+  },
+  {
+    "id": "140907",
+    "kode": "14.09.07",
+    "kode_tanpa_titik": "140907",
+    "nama": "GUNUNGTOAR (GUNUNG TOAR)",
+    "nama_normal": "Gunungtoar (gunung Toar)",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1409"
+  },
+  {
+    "id": "140912",
+    "kode": "14.09.12",
+    "kode_tanpa_titik": "140912",
+    "nama": "HULU KUANTAN",
+    "nama_normal": "Hulu Kuantan",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1409"
+  },
+  {
+    "id": "140910",
+    "kode": "14.09.10",
+    "kode_tanpa_titik": "140910",
+    "nama": "LOGAS TANAH DARAT",
+    "nama_normal": "Logas Tanah Darat",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1409"
+  },
+  {
+    "id": "140904",
+    "kode": "14.09.04",
+    "kode_tanpa_titik": "140904",
+    "nama": "KUANTAN HILIR",
+    "nama_normal": "Kuantan Hilir",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1409"
+  },
+  {
+    "id": "140913",
+    "kode": "14.09.13",
+    "kode_tanpa_titik": "140913",
+    "nama": "KUANTAN HILIR SEBERANG",
+    "nama_normal": "Kuantan Hilir Seberang",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1409"
+  },
+  {
+    "id": "140901",
+    "kode": "14.09.01",
+    "kode_tanpa_titik": "140901",
+    "nama": "KUANTAN MUDIK",
+    "nama_normal": "Kuantan Mudik",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1409"
+  },
+  {
+    "id": "140902",
+    "kode": "14.09.02",
+    "kode_tanpa_titik": "140902",
+    "nama": "KUANTAN TENGAH",
+    "nama_normal": "Kuantan Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1409"
+  },
+  {
+    "id": "140909",
+    "kode": "14.09.09",
+    "kode_tanpa_titik": "140909",
+    "nama": "PANGEAN",
+    "nama_normal": "Pangean",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1409"
+  },
+  {
+    "id": "140915",
+    "kode": "14.09.15",
+    "kode_tanpa_titik": "140915",
+    "nama": "PUCUK RANTAU",
+    "nama_normal": "Pucuk Rantau",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1409"
+  },
+  {
+    "id": "140903",
+    "kode": "14.09.03",
+    "kode_tanpa_titik": "140903",
+    "nama": "SINGINGI",
+    "nama_normal": "Singingi",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1409"
+  },
+  {
+    "id": "140908",
+    "kode": "14.09.08",
+    "kode_tanpa_titik": "140908",
+    "nama": "SINGINGI HILIR",
+    "nama_normal": "Singingi Hilir",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1409"
+  },
+  {
+    "id": "140914",
+    "kode": "14.09.14",
+    "kode_tanpa_titik": "140914",
+    "nama": "SENTAJO RAYA",
+    "nama_normal": "Sentajo Raya",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1409"
+  }
+]

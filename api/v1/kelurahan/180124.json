@@ -1,0 +1,54 @@
+[
+  {
+    "id": "1801242004",
+    "kode": "18.01.24.2004",
+    "kode_tanpa_titik": "1801242004",
+    "nama": "BALI NURAGA",
+    "nama_normal": "Bali Nuraga",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1801",
+    "kecamatan_id": "180124",
+    "pos_code": "35354"
+  },
+  {
+    "id": "1801242001",
+    "kode": "18.01.24.2001",
+    "kode_tanpa_titik": "1801242001",
+    "nama": "SIDOHARJO (SIDO HARJO)",
+    "nama_normal": "Sidoharjo (sido Harjo)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1801",
+    "kecamatan_id": "180124",
+    "pos_code": "35354"
+  },
+  {
+    "id": "1801242002",
+    "kode": "18.01.24.2002",
+    "kode_tanpa_titik": "1801242002",
+    "nama": "SIDOMAKMUR (SIDO MAKMUR)",
+    "nama_normal": "Sidomakmur (sido Makmur)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1801",
+    "kecamatan_id": "180124",
+    "pos_code": "35354"
+  },
+  {
+    "id": "1801242003",
+    "kode": "18.01.24.2003",
+    "kode_tanpa_titik": "1801242003",
+    "nama": "SIDORENO (SIDO RENO)",
+    "nama_normal": "Sidoreno (sido Reno)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1801",
+    "kecamatan_id": "180124",
+    "pos_code": "35354"
+  }
+]

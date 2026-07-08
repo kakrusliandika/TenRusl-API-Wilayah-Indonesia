@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3371011009",
+    "kode": "33.71.01.1009",
+    "kode_tanpa_titik": "3371011009",
+    "nama": "JURANGOMBO SELATAN",
+    "nama_normal": "Jurangombo Selatan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3371",
+    "kecamatan_id": "337101",
+    "pos_code": "56123"
+  },
+  {
+    "id": "3371011008",
+    "kode": "33.71.01.1008",
+    "kode_tanpa_titik": "3371011008",
+    "nama": "JURANGOMBO UTARA",
+    "nama_normal": "Jurangombo Utara",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3371",
+    "kecamatan_id": "337101",
+    "pos_code": "56123"
+  },
+  {
+    "id": "3371011007",
+    "kode": "33.71.01.1007",
+    "kode_tanpa_titik": "3371011007",
+    "nama": "MAGERSARI",
+    "nama_normal": "Magersari",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3371",
+    "kecamatan_id": "337101",
+    "pos_code": "56126"
+  },
+  {
+    "id": "3371011003",
+    "kode": "33.71.01.1003",
+    "kode_tanpa_titik": "3371011003",
+    "nama": "REJOWINANGUN SELATAN",
+    "nama_normal": "Rejowinangun Selatan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3371",
+    "kecamatan_id": "337101",
+    "pos_code": "56124"
+  },
+  {
+    "id": "3371011011",
+    "kode": "33.71.01.1011",
+    "kode_tanpa_titik": "3371011011",
+    "nama": "TIDAR SELATAN",
+    "nama_normal": "Tidar Selatan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3371",
+    "kecamatan_id": "337101",
+    "pos_code": "56125"
+  },
+  {
+    "id": "3371011010",
+    "kode": "33.71.01.1010",
+    "kode_tanpa_titik": "3371011010",
+    "nama": "TIDAR UTARA",
+    "nama_normal": "Tidar Utara",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3371",
+    "kecamatan_id": "337101",
+    "pos_code": "56125"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1707112005",
+    "kode": "17.07.11.2005",
+    "kode_tanpa_titik": "1707112005",
+    "nama": "LEMEU / LIMAU",
+    "nama_normal": "Lemeu / Limau",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1707",
+    "kecamatan_id": "170711",
+    "pos_code": "39268"
+  },
+  {
+    "id": "1707112006",
+    "kode": "17.07.11.2006",
+    "kode_tanpa_titik": "1707112006",
+    "nama": "PANGKALAN",
+    "nama_normal": "Pangkalan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1707",
+    "kecamatan_id": "170711",
+    "pos_code": "39268"
+  },
+  {
+    "id": "1707112007",
+    "kode": "17.07.11.2007",
+    "kode_tanpa_titik": "1707112007",
+    "nama": "TANGUA",
+    "nama_normal": "Tangua",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1707",
+    "kecamatan_id": "170711",
+    "pos_code": "39268"
+  },
+  {
+    "id": "1707112001",
+    "kode": "17.07.11.2001",
+    "kode_tanpa_titik": "1707112001",
+    "nama": "EMBONG",
+    "nama_normal": "Embong",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1707",
+    "kecamatan_id": "170711",
+    "pos_code": "39268"
+  },
+  {
+    "id": "1707112002",
+    "kode": "17.07.11.2002",
+    "kode_tanpa_titik": "1707112002",
+    "nama": "EMBONG I",
+    "nama_normal": "Embong I",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1707",
+    "kecamatan_id": "170711",
+    "pos_code": "39268"
+  },
+  {
+    "id": "1707112004",
+    "kode": "17.07.11.2004",
+    "kode_tanpa_titik": "1707112004",
+    "nama": "KOTA AGUNG",
+    "nama_normal": "Kota Agung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1707",
+    "kecamatan_id": "170711",
+    "pos_code": "39268"
+  },
+  {
+    "id": "1707112003",
+    "kode": "17.07.11.2003",
+    "kode_tanpa_titik": "1707112003",
+    "nama": "KOTA BARU",
+    "nama_normal": "Kota Baru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1707",
+    "kecamatan_id": "170711",
+    "pos_code": "39268"
+  }
+]

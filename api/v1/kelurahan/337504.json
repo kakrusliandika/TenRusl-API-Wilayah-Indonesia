@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3375041003",
+    "kode": "33.75.04.1003",
+    "kode_tanpa_titik": "3375041003",
+    "nama": "BUARAN KRADENAN",
+    "nama_normal": "Buaran Kradenan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3375",
+    "kecamatan_id": "337504",
+    "pos_code": "51132"
+  },
+  {
+    "id": "3375041004",
+    "kode": "33.75.04.1004",
+    "kode_tanpa_titik": "3375041004",
+    "nama": "JENGGOT",
+    "nama_normal": "Jenggot",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3375",
+    "kecamatan_id": "337504",
+    "pos_code": "51133"
+  },
+  {
+    "id": "3375041006",
+    "kode": "33.75.04.1006",
+    "kode_tanpa_titik": "3375041006",
+    "nama": "KURIPAN KERTOHARJO",
+    "nama_normal": "Kuripan Kertoharjo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3375",
+    "kecamatan_id": "337504",
+    "pos_code": "51134"
+  },
+  {
+    "id": "3375041008",
+    "kode": "33.75.04.1008",
+    "kode_tanpa_titik": "3375041008",
+    "nama": "KURIPAN YOSOREJO",
+    "nama_normal": "Kuripan Yosorejo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3375",
+    "kecamatan_id": "337504",
+    "pos_code": "51135"
+  },
+  {
+    "id": "3375041010",
+    "kode": "33.75.04.1010",
+    "kode_tanpa_titik": "3375041010",
+    "nama": "SOKODUWET",
+    "nama_normal": "Sokoduwet",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3375",
+    "kecamatan_id": "337504",
+    "pos_code": "51138"
+  },
+  {
+    "id": "3375041002",
+    "kode": "33.75.04.1002",
+    "kode_tanpa_titik": "3375041002",
+    "nama": "BANYURIP",
+    "nama_normal": "Banyurip",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3375",
+    "kecamatan_id": "337504",
+    "pos_code": "51139"
+  }
+]

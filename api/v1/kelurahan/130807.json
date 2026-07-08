@@ -1,0 +1,54 @@
+[
+  {
+    "id": "1308072001",
+    "kode": "13.08.07.2001",
+    "kode_tanpa_titik": "1308072001",
+    "nama": "PANTI",
+    "nama_normal": "Panti",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1308",
+    "kecamatan_id": "130807",
+    "pos_code": "26351"
+  },
+  {
+    "id": "1308072004",
+    "kode": "13.08.07.2004",
+    "kode_tanpa_titik": "1308072004",
+    "nama": "PANTI SELATAN",
+    "nama_normal": "Panti Selatan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1308",
+    "kecamatan_id": "130807",
+    "pos_code": "26351"
+  },
+  {
+    "id": "1308072003",
+    "kode": "13.08.07.2003",
+    "kode_tanpa_titik": "1308072003",
+    "nama": "PANTI TIMUR",
+    "nama_normal": "Panti Timur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1308",
+    "kecamatan_id": "130807",
+    "pos_code": "26351"
+  },
+  {
+    "id": "1308072005",
+    "kode": "13.08.07.2005",
+    "kode_tanpa_titik": "1308072005",
+    "nama": "PANTI UTARA",
+    "nama_normal": "Panti Utara",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1308",
+    "kecamatan_id": "130807",
+    "pos_code": "26351"
+  }
+]

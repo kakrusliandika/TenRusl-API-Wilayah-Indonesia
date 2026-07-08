@@ -1,0 +1,41 @@
+[
+  {
+    "id": "8108162001",
+    "kode": "81.08.16.2001",
+    "kode_tanpa_titik": "8108162001",
+    "nama": "HILA",
+    "nama_normal": "Hila",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8108",
+    "kecamatan_id": "810816",
+    "pos_code": "97440"
+  },
+  {
+    "id": "8108162002",
+    "kode": "81.08.16.2002",
+    "kode_tanpa_titik": "8108162002",
+    "nama": "JERUSU",
+    "nama_normal": "Jerusu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8108",
+    "kecamatan_id": "810816",
+    "pos_code": "97440"
+  },
+  {
+    "id": "8108162003",
+    "kode": "81.08.16.2003",
+    "kode_tanpa_titik": "8108162003",
+    "nama": "SOLATH",
+    "nama_normal": "Solath",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8108",
+    "kecamatan_id": "810816",
+    "pos_code": "97440"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3218042005",
+    "kode": "32.18.04.2005",
+    "kode_tanpa_titik": "3218042005",
+    "nama": "BUNISARI",
+    "nama_normal": "Bunisari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3218",
+    "kecamatan_id": "321804",
+    "pos_code": "46392"
+  },
+  {
+    "id": "3218042006",
+    "kode": "32.18.04.2006",
+    "kode_tanpa_titik": "3218042006",
+    "nama": "CAMPAKA",
+    "nama_normal": "Campaka",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3218",
+    "kecamatan_id": "321804",
+    "pos_code": "46392"
+  },
+  {
+    "id": "3218042001",
+    "kode": "32.18.04.2001",
+    "kode_tanpa_titik": "3218042001",
+    "nama": "CIGUGUR",
+    "nama_normal": "Cigugur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3218",
+    "kecamatan_id": "321804",
+    "pos_code": "46392"
+  },
+  {
+    "id": "3218042002",
+    "kode": "32.18.04.2002",
+    "kode_tanpa_titik": "3218042002",
+    "nama": "CIMINDI",
+    "nama_normal": "Cimindi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3218",
+    "kecamatan_id": "321804",
+    "pos_code": "46392"
+  },
+  {
+    "id": "3218042007",
+    "kode": "32.18.04.2007",
+    "kode_tanpa_titik": "3218042007",
+    "nama": "HARUMANDALA (HARUM MANDALA)",
+    "nama_normal": "Harumandala (harum Mandala)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3218",
+    "kecamatan_id": "321804",
+    "pos_code": "46392"
+  },
+  {
+    "id": "3218042004",
+    "kode": "32.18.04.2004",
+    "kode_tanpa_titik": "3218042004",
+    "nama": "KERTAJAYA",
+    "nama_normal": "Kertajaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3218",
+    "kecamatan_id": "321804",
+    "pos_code": "46392"
+  },
+  {
+    "id": "3218042003",
+    "kode": "32.18.04.2003",
+    "kode_tanpa_titik": "3218042003",
+    "nama": "PAGERBUMI",
+    "nama_normal": "Pagerbumi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3218",
+    "kecamatan_id": "321804",
+    "pos_code": "46392"
+  }
+]

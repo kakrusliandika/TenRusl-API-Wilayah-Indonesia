@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3276111001",
+    "kode": "32.76.11.1001",
+    "kode_tanpa_titik": "3276111001",
+    "nama": "BOJONGSARI (BOJONG SARI / LAMA)",
+    "nama_normal": "Bojongsari (bojong Sari / Lama)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3276",
+    "kecamatan_id": "327611",
+    "pos_code": "16516"
+  },
+  {
+    "id": "3276111002",
+    "kode": "32.76.11.1002",
+    "kode_tanpa_titik": "3276111002",
+    "nama": "BOJONGSARI BARU (BOJONG SARI BARU)",
+    "nama_normal": "Bojongsari Baru (bojong Sari Baru)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3276",
+    "kecamatan_id": "327611",
+    "pos_code": "16516"
+  },
+  {
+    "id": "3276111005",
+    "kode": "32.76.11.1005",
+    "kode_tanpa_titik": "3276111005",
+    "nama": "CURUG",
+    "nama_normal": "Curug",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3276",
+    "kecamatan_id": "327611",
+    "pos_code": "16517"
+  },
+  {
+    "id": "3276111006",
+    "kode": "32.76.11.1006",
+    "kode_tanpa_titik": "3276111006",
+    "nama": "DUREN MEKAR",
+    "nama_normal": "Duren Mekar",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3276",
+    "kecamatan_id": "327611",
+    "pos_code": "16518"
+  },
+  {
+    "id": "3276111007",
+    "kode": "32.76.11.1007",
+    "kode_tanpa_titik": "3276111007",
+    "nama": "DUREN SERIBU",
+    "nama_normal": "Duren Seribu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3276",
+    "kecamatan_id": "327611",
+    "pos_code": "16518"
+  },
+  {
+    "id": "3276111004",
+    "kode": "32.76.11.1004",
+    "kode_tanpa_titik": "3276111004",
+    "nama": "PONDOK PETIR",
+    "nama_normal": "Pondok Petir",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3276",
+    "kecamatan_id": "327611",
+    "pos_code": "16517"
+  },
+  {
+    "id": "3276111003",
+    "kode": "32.76.11.1003",
+    "kode_tanpa_titik": "3276111003",
+    "nama": "SERUA",
+    "nama_normal": "Serua",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3276",
+    "kecamatan_id": "327611",
+    "pos_code": "16517"
+  }
+]

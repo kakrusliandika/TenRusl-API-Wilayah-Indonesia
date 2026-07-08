@@ -1,0 +1,67 @@
+[
+  {
+    "id": "3207292002",
+    "kode": "32.07.29.2002",
+    "kode_tanpa_titik": "3207292002",
+    "nama": "BEBER",
+    "nama_normal": "Beber",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3207",
+    "kecamatan_id": "320729",
+    "pos_code": "46381"
+  },
+  {
+    "id": "3207292004",
+    "kode": "32.07.29.2004",
+    "kode_tanpa_titik": "3207292004",
+    "nama": "BOJONGMALANG",
+    "nama_normal": "Bojongmalang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3207",
+    "kecamatan_id": "320729",
+    "pos_code": "46381"
+  },
+  {
+    "id": "3207292001",
+    "kode": "32.07.29.2001",
+    "kode_tanpa_titik": "3207292001",
+    "nama": "CIMARAGAS",
+    "nama_normal": "Cimaragas",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3207",
+    "kecamatan_id": "320729",
+    "pos_code": "46381"
+  },
+  {
+    "id": "3207292005",
+    "kode": "32.07.29.2005",
+    "kode_tanpa_titik": "3207292005",
+    "nama": "JAYARAKSA",
+    "nama_normal": "Jayaraksa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3207",
+    "kecamatan_id": "320729",
+    "pos_code": "46381"
+  },
+  {
+    "id": "3207292003",
+    "kode": "32.07.29.2003",
+    "kode_tanpa_titik": "3207292003",
+    "nama": "RAKSABAYA",
+    "nama_normal": "Raksabaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3207",
+    "kecamatan_id": "320729",
+    "pos_code": "46381"
+  }
+]

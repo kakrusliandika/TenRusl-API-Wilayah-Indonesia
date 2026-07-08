@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1103242001",
+    "kode": "11.03.24.2001",
+    "kode_tanpa_titik": "1103242001",
+    "nama": "ARUL PINANG",
+    "nama_normal": "Arul Pinang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1103",
+    "kecamatan_id": "110324",
+    "pos_code": "24461"
+  },
+  {
+    "id": "1103242004",
+    "kode": "11.03.24.2004",
+    "kode_tanpa_titik": "1103242004",
+    "nama": "BUKIT TIGA",
+    "nama_normal": "Bukit Tiga",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1103",
+    "kecamatan_id": "110324",
+    "pos_code": "24461"
+  },
+  {
+    "id": "1103242002",
+    "kode": "11.03.24.2002",
+    "kode_tanpa_titik": "1103242002",
+    "nama": "PEUNARON BARU",
+    "nama_normal": "Peunaron Baru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1103",
+    "kecamatan_id": "110324",
+    "pos_code": "24461"
+  },
+  {
+    "id": "1103242003",
+    "kode": "11.03.24.2003",
+    "kode_tanpa_titik": "1103242003",
+    "nama": "PEUNARON LAMA",
+    "nama_normal": "Peunaron Lama",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1103",
+    "kecamatan_id": "110324",
+    "pos_code": "24461"
+  },
+  {
+    "id": "1103242006",
+    "kode": "11.03.24.2006",
+    "kode_tanpa_titik": "1103242006",
+    "nama": "SRI MULYA (SRIMULYA)",
+    "nama_normal": "Sri Mulya (srimulya)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1103",
+    "kecamatan_id": "110324",
+    "pos_code": "24461"
+  }
+]

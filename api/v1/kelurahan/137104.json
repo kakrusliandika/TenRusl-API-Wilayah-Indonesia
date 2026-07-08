@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1371041002",
+    "kode": "13.71.04.1002",
+    "kode_tanpa_titik": "1371041002",
+    "nama": "AIR TAWAR BARAT",
+    "nama_normal": "Air Tawar Barat",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1371",
+    "kecamatan_id": "137104",
+    "pos_code": "25132"
+  },
+  {
+    "id": "1371041001",
+    "kode": "13.71.04.1001",
+    "kode_tanpa_titik": "1371041001",
+    "nama": "AIR TAWAR TIMUR",
+    "nama_normal": "Air Tawar Timur",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1371",
+    "kecamatan_id": "137104",
+    "pos_code": "25132"
+  },
+  {
+    "id": "1371041006",
+    "kode": "13.71.04.1006",
+    "kode_tanpa_titik": "1371041006",
+    "nama": "ALAI PARAK KOPI",
+    "nama_normal": "Alai Parak Kopi",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1371",
+    "kecamatan_id": "137104",
+    "pos_code": "25139"
+  },
+  {
+    "id": "1371041007",
+    "kode": "13.71.04.1007",
+    "kode_tanpa_titik": "1371041007",
+    "nama": "GUNUNG PANGILUN",
+    "nama_normal": "Gunung Pangilun",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1371",
+    "kecamatan_id": "137104",
+    "pos_code": "25137"
+  },
+  {
+    "id": "1371041005",
+    "kode": "13.71.04.1005",
+    "kode_tanpa_titik": "1371041005",
+    "nama": "LOLONG BELANTI",
+    "nama_normal": "Lolong Belanti",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1371",
+    "kecamatan_id": "137104",
+    "pos_code": "25136"
+  },
+  {
+    "id": "1371041004",
+    "kode": "13.71.04.1004",
+    "kode_tanpa_titik": "1371041004",
+    "nama": "ULAK KARANG SELATAN",
+    "nama_normal": "Ulak Karang Selatan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1371",
+    "kecamatan_id": "137104",
+    "pos_code": "25134"
+  },
+  {
+    "id": "1371041003",
+    "kode": "13.71.04.1003",
+    "kode_tanpa_titik": "1371041003",
+    "nama": "ULAK KARANG UTARA",
+    "nama_normal": "Ulak Karang Utara",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1371",
+    "kecamatan_id": "137104",
+    "pos_code": "25133"
+  }
+]

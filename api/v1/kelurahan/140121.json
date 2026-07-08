@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1401212002",
+    "kode": "14.01.21.2002",
+    "kode_tanpa_titik": "1401212002",
+    "nama": "BANDUR PICAK",
+    "nama_normal": "Bandur Picak",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1401",
+    "kecamatan_id": "140121",
+    "pos_code": "28453"
+  },
+  {
+    "id": "1401212003",
+    "kode": "14.01.21.2003",
+    "kode_tanpa_titik": "1401212003",
+    "nama": "GUNUNG MALELO",
+    "nama_normal": "Gunung Malelo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1401",
+    "kecamatan_id": "140121",
+    "pos_code": "28453"
+  },
+  {
+    "id": "1401212005",
+    "kode": "14.01.21.2005",
+    "kode_tanpa_titik": "1401212005",
+    "nama": "PONGKAI",
+    "nama_normal": "Pongkai",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1401",
+    "kecamatan_id": "140121",
+    "pos_code": "28453"
+  },
+  {
+    "id": "1401212001",
+    "kode": "14.01.21.2001",
+    "kode_tanpa_titik": "1401212001",
+    "nama": "SIBERUANG",
+    "nama_normal": "Siberuang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1401",
+    "kecamatan_id": "140121",
+    "pos_code": "28453"
+  },
+  {
+    "id": "1401212004",
+    "kode": "14.01.21.2004",
+    "kode_tanpa_titik": "1401212004",
+    "nama": "TABING",
+    "nama_normal": "Tabing",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1401",
+    "kecamatan_id": "140121",
+    "pos_code": "28453"
+  },
+  {
+    "id": "1401212006",
+    "kode": "14.01.21.2006",
+    "kode_tanpa_titik": "1401212006",
+    "nama": "TANJUNG",
+    "nama_normal": "Tanjung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1401",
+    "kecamatan_id": "140121",
+    "pos_code": "28453"
+  }
+]

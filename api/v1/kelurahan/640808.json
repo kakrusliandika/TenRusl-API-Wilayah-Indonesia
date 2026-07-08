@@ -1,0 +1,93 @@
+[
+  {
+    "id": "6408082005",
+    "kode": "64.08.08.2005",
+    "kode_tanpa_titik": "6408082005",
+    "nama": "SRI PANTUN",
+    "nama_normal": "Sri Pantun",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6408",
+    "kecamatan_id": "640808",
+    "pos_code": "75555"
+  },
+  {
+    "id": "6408082003",
+    "kode": "64.08.08.2003",
+    "kode_tanpa_titik": "6408082003",
+    "nama": "SUKAMAJU (SUKA MAJU)",
+    "nama_normal": "Sukamaju (suka Maju)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6408",
+    "kecamatan_id": "640808",
+    "pos_code": "75555"
+  },
+  {
+    "id": "6408082006",
+    "kode": "64.08.08.2006",
+    "kode_tanpa_titik": "6408082006",
+    "nama": "KOMBENG INDAH (KONGBENG INDAH)",
+    "nama_normal": "Kombeng Indah (kongbeng Indah)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6408",
+    "kecamatan_id": "640808",
+    "pos_code": "75555"
+  },
+  {
+    "id": "6408082001",
+    "kode": "64.08.08.2001",
+    "kode_tanpa_titik": "6408082001",
+    "nama": "MAKMUR JAYA",
+    "nama_normal": "Makmur Jaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6408",
+    "kecamatan_id": "640808",
+    "pos_code": "75555"
+  },
+  {
+    "id": "6408082002",
+    "kode": "64.08.08.2002",
+    "kode_tanpa_titik": "6408082002",
+    "nama": "MARGA MULYA (MARGA MULIA)",
+    "nama_normal": "Marga Mulya (marga Mulia)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6408",
+    "kecamatan_id": "640808",
+    "pos_code": "75555"
+  },
+  {
+    "id": "6408082007",
+    "kode": "64.08.08.2007",
+    "kode_tanpa_titik": "6408082007",
+    "nama": "MIAU BARU",
+    "nama_normal": "Miau Baru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6408",
+    "kecamatan_id": "640808",
+    "pos_code": "75555"
+  },
+  {
+    "id": "6408082004",
+    "kode": "64.08.08.2004",
+    "kode_tanpa_titik": "6408082004",
+    "nama": "SIDOMULYO",
+    "nama_normal": "Sidomulyo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6408",
+    "kecamatan_id": "640808",
+    "pos_code": "75555"
+  }
+]

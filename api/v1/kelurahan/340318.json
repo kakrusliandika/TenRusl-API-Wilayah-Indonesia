@@ -1,0 +1,67 @@
+[
+  {
+    "id": "3403182004",
+    "kode": "34.03.18.2004",
+    "kode_tanpa_titik": "3403182004",
+    "nama": "GIRIASIH",
+    "nama_normal": "Giriasih",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3403",
+    "kecamatan_id": "340318",
+    "pos_code": "55873"
+  },
+  {
+    "id": "3403182002",
+    "kode": "34.03.18.2002",
+    "kode_tanpa_titik": "3403182002",
+    "nama": "GIRICAHYO",
+    "nama_normal": "Giricahyo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3403",
+    "kecamatan_id": "340318",
+    "pos_code": "55873"
+  },
+  {
+    "id": "3403182003",
+    "kode": "34.03.18.2003",
+    "kode_tanpa_titik": "3403182003",
+    "nama": "GIRIJATI",
+    "nama_normal": "Girijati",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3403",
+    "kecamatan_id": "340318",
+    "pos_code": "55873"
+  },
+  {
+    "id": "3403182001",
+    "kode": "34.03.18.2001",
+    "kode_tanpa_titik": "3403182001",
+    "nama": "GIRIPURWO",
+    "nama_normal": "Giripurwo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3403",
+    "kecamatan_id": "340318",
+    "pos_code": "55873"
+  },
+  {
+    "id": "3403182005",
+    "kode": "34.03.18.2005",
+    "kode_tanpa_titik": "3403182005",
+    "nama": "GIRITIRTO",
+    "nama_normal": "Giritirto",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3403",
+    "kecamatan_id": "340318",
+    "pos_code": "55873"
+  }
+]

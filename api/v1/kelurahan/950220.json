@@ -1,0 +1,54 @@
+[
+  {
+    "id": "9502202002",
+    "kode": "95.02.20.2002",
+    "kode_tanpa_titik": "9502202002",
+    "nama": "KOTYOBAKON",
+    "nama_normal": "Kotyobakon",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502",
+    "kecamatan_id": "950220",
+    "pos_code": "99424"
+  },
+  {
+    "id": "9502202001",
+    "kode": "95.02.20.2001",
+    "kode_tanpa_titik": "9502202001",
+    "nama": "OKELWEL",
+    "nama_normal": "Okelwel",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502",
+    "kecamatan_id": "950220",
+    "pos_code": "99424"
+  },
+  {
+    "id": "9502202003",
+    "kode": "95.02.20.2003",
+    "kode_tanpa_titik": "9502202003",
+    "nama": "OKTENENG",
+    "nama_normal": "Okteneng",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502",
+    "kecamatan_id": "950220",
+    "pos_code": "99424"
+  },
+  {
+    "id": "9502202004",
+    "kode": "95.02.20.2004",
+    "kode_tanpa_titik": "9502202004",
+    "nama": "TENGNONG",
+    "nama_normal": "Tengnong",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502",
+    "kecamatan_id": "950220",
+    "pos_code": "99424"
+  }
+]

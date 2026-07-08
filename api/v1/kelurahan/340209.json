@@ -1,0 +1,54 @@
+[
+  {
+    "id": "3402092002",
+    "kode": "34.02.09.2002",
+    "kode_tanpa_titik": "3402092002",
+    "nama": "CANDEN",
+    "nama_normal": "Canden",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3402",
+    "kecamatan_id": "340209",
+    "pos_code": "55781"
+  },
+  {
+    "id": "3402092003",
+    "kode": "34.02.09.2003",
+    "kode_tanpa_titik": "3402092003",
+    "nama": "SUMBERAGUNG (SUMBER AGUNG)",
+    "nama_normal": "Sumberagung (sumber Agung)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3402",
+    "kecamatan_id": "340209",
+    "pos_code": "55781"
+  },
+  {
+    "id": "3402092004",
+    "kode": "34.02.09.2004",
+    "kode_tanpa_titik": "3402092004",
+    "nama": "TRIMULYO",
+    "nama_normal": "Trimulyo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3402",
+    "kecamatan_id": "340209",
+    "pos_code": "55781"
+  },
+  {
+    "id": "3402092001",
+    "kode": "34.02.09.2001",
+    "kode_tanpa_titik": "3402092001",
+    "nama": "PATALAN",
+    "nama_normal": "Patalan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3402",
+    "kecamatan_id": "340209",
+    "pos_code": "55781"
+  }
+]

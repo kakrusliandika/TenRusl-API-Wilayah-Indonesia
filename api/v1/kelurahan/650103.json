@@ -1,0 +1,80 @@
+[
+  {
+    "id": "6501032005",
+    "kode": "65.01.03.2005",
+    "kode_tanpa_titik": "6501032005",
+    "nama": "ARDI MULYO (ARDI MULYA)",
+    "nama_normal": "Ardi Mulyo (ardi Mulya)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6501",
+    "kecamatan_id": "650103",
+    "pos_code": "77218"
+  },
+  {
+    "id": "6501032001",
+    "kode": "65.01.03.2001",
+    "kode_tanpa_titik": "6501032001",
+    "nama": "KARANG AGUNG",
+    "nama_normal": "Karang Agung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6501",
+    "kecamatan_id": "650103",
+    "pos_code": "77218"
+  },
+  {
+    "id": "6501032006",
+    "kode": "65.01.03.2006",
+    "kode_tanpa_titik": "6501032006",
+    "nama": "KELUBIR",
+    "nama_normal": "Kelubir",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6501",
+    "kecamatan_id": "650103",
+    "pos_code": "77218"
+  },
+  {
+    "id": "6501032003",
+    "kode": "65.01.03.2003",
+    "kode_tanpa_titik": "6501032003",
+    "nama": "PANCA AGUNG",
+    "nama_normal": "Panca Agung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6501",
+    "kecamatan_id": "650103",
+    "pos_code": "77218"
+  },
+  {
+    "id": "6501032002",
+    "kode": "65.01.03.2002",
+    "kode_tanpa_titik": "6501032002",
+    "nama": "PIMPING",
+    "nama_normal": "Pimping",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6501",
+    "kecamatan_id": "650103",
+    "pos_code": "77218"
+  },
+  {
+    "id": "6501032004",
+    "kode": "65.01.03.2004",
+    "kode_tanpa_titik": "6501032004",
+    "nama": "RUHUI RAHAYU",
+    "nama_normal": "Ruhui Rahayu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6501",
+    "kecamatan_id": "650103",
+    "pos_code": "77218"
+  }
+]

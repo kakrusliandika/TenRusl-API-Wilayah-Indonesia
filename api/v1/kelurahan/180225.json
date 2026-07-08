@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1802252006",
+    "kode": "18.02.25.2006",
+    "kode_tanpa_titik": "1802252006",
+    "nama": "SANGGA BUANA",
+    "nama_normal": "Sangga Buana",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1802",
+    "kecamatan_id": "180225",
+    "pos_code": "34179"
+  },
+  {
+    "id": "1802252002",
+    "kode": "18.02.25.2002",
+    "kode_tanpa_titik": "1802252002",
+    "nama": "SRI BAWONO",
+    "nama_normal": "Sri Bawono",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1802",
+    "kecamatan_id": "180225",
+    "pos_code": "34179"
+  },
+  {
+    "id": "1802252001",
+    "kode": "18.02.25.2001",
+    "kode_tanpa_titik": "1802252001",
+    "nama": "SRI BINANGUN",
+    "nama_normal": "Sri Binangun",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1802",
+    "kecamatan_id": "180225",
+    "pos_code": "34179"
+  },
+  {
+    "id": "1802252003",
+    "kode": "18.02.25.2003",
+    "kode_tanpa_titik": "1802252003",
+    "nama": "SRI BUDAYA",
+    "nama_normal": "Sri Budaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1802",
+    "kecamatan_id": "180225",
+    "pos_code": "34179"
+  },
+  {
+    "id": "1802252005",
+    "kode": "18.02.25.2005",
+    "kode_tanpa_titik": "1802252005",
+    "nama": "SRI BUSONO",
+    "nama_normal": "Sri Busono",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1802",
+    "kecamatan_id": "180225",
+    "pos_code": "34179"
+  },
+  {
+    "id": "1802252004",
+    "kode": "18.02.25.2004",
+    "kode_tanpa_titik": "1802252004",
+    "nama": "SUKO BINANGUN",
+    "nama_normal": "Suko Binangun",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1802",
+    "kecamatan_id": "180225",
+    "pos_code": "34179"
+  }
+]

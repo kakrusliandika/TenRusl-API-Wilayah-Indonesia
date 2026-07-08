@@ -1,0 +1,93 @@
+[
+  {
+    "id": "9601462007",
+    "kode": "96.01.46.2007",
+    "kode_tanpa_titik": "9601462007",
+    "nama": "BOUWOI (BOLWI)",
+    "nama_normal": "Bouwoi (bolwi)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960146",
+    "pos_code": "98459"
+  },
+  {
+    "id": "9601462001",
+    "kode": "96.01.46.2001",
+    "kode_tanpa_titik": "9601462001",
+    "nama": "DASRI",
+    "nama_normal": "Dasri",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960146",
+    "pos_code": "98459"
+  },
+  {
+    "id": "9601462003",
+    "kode": "96.01.46.2003",
+    "kode_tanpa_titik": "9601462003",
+    "nama": "KETAWAS",
+    "nama_normal": "Ketawas",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960146",
+    "pos_code": "98459"
+  },
+  {
+    "id": "9601462002",
+    "kode": "96.01.46.2002",
+    "kode_tanpa_titik": "9601462002",
+    "nama": "MASOS",
+    "nama_normal": "Masos",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960146",
+    "pos_code": "98459"
+  },
+  {
+    "id": "9601462006",
+    "kode": "96.01.46.2006",
+    "kode_tanpa_titik": "9601462006",
+    "nama": "SULYA",
+    "nama_normal": "Sulya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960146",
+    "pos_code": "98459"
+  },
+  {
+    "id": "9601462005",
+    "kode": "96.01.46.2005",
+    "kode_tanpa_titik": "9601462005",
+    "nama": "SUUS",
+    "nama_normal": "Suus",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960146",
+    "pos_code": "98459"
+  },
+  {
+    "id": "9601462004",
+    "kode": "96.01.46.2004",
+    "kode_tanpa_titik": "9601462004",
+    "nama": "WARBO",
+    "nama_normal": "Warbo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960146",
+    "pos_code": "98459"
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "6472011005",
+    "kode": "64.72.01.1005",
+    "kode_tanpa_titik": "6472011005",
+    "nama": "BANTUAS",
+    "nama_normal": "Bantuas",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472",
+    "kecamatan_id": "647201",
+    "pos_code": "75253"
+  },
+  {
+    "id": "6472011003",
+    "kode": "64.72.01.1003",
+    "kode_tanpa_titik": "6472011003",
+    "nama": "BUKUAN",
+    "nama_normal": "Bukuan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472",
+    "kecamatan_id": "647201",
+    "pos_code": "75241"
+  },
+  {
+    "id": "6472011002",
+    "kode": "64.72.01.1002",
+    "kode_tanpa_titik": "6472011002",
+    "nama": "HANDIL BAKTI",
+    "nama_normal": "Handil Bakti",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472",
+    "kecamatan_id": "647201",
+    "pos_code": "75242"
+  },
+  {
+    "id": "6472011001",
+    "kode": "64.72.01.1001",
+    "kode_tanpa_titik": "6472011001",
+    "nama": "RAWA MAKMUR",
+    "nama_normal": "Rawa Makmur",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472",
+    "kecamatan_id": "647201",
+    "pos_code": "75243"
+  },
+  {
+    "id": "6472011004",
+    "kode": "64.72.01.1004",
+    "kode_tanpa_titik": "6472011004",
+    "nama": "SIMPANG PASIR",
+    "nama_normal": "Simpang Pasir",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472",
+    "kecamatan_id": "647201",
+    "pos_code": "75243"
+  }
+]

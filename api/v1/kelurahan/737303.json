@@ -1,0 +1,54 @@
+[
+  {
+    "id": "7373031007",
+    "kode": "73.73.03.1007",
+    "kode_tanpa_titik": "7373031007",
+    "nama": "BINTURU",
+    "nama_normal": "Binturu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7373",
+    "kecamatan_id": "737303",
+    "pos_code": "91959"
+  },
+  {
+    "id": "7373031006",
+    "kode": "73.73.03.1006",
+    "kode_tanpa_titik": "7373031006",
+    "nama": "SAMPODDO",
+    "nama_normal": "Sampoddo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7373",
+    "kecamatan_id": "737303",
+    "pos_code": "91959"
+  },
+  {
+    "id": "7373031002",
+    "kode": "73.73.03.1002",
+    "kode_tanpa_titik": "7373031002",
+    "nama": "SONGKA",
+    "nama_normal": "Songka",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7373",
+    "kecamatan_id": "737303",
+    "pos_code": "91959"
+  },
+  {
+    "id": "7373031001",
+    "kode": "73.73.03.1001",
+    "kode_tanpa_titik": "7373031001",
+    "nama": "TAKKALALA",
+    "nama_normal": "Takkalala",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7373",
+    "kecamatan_id": "737303",
+    "pos_code": "91926"
+  }
+]

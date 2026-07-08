@@ -1,0 +1,93 @@
+[
+  {
+    "id": "6108122006",
+    "kode": "61.08.12.2006",
+    "kode_tanpa_titik": "6108122006",
+    "nama": "GAMANG",
+    "nama_normal": "Gamang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6108",
+    "kecamatan_id": "610812",
+    "pos_code": "79364"
+  },
+  {
+    "id": "6108122003",
+    "kode": "61.08.12.2003",
+    "kode_tanpa_titik": "6108122003",
+    "nama": "KAMPET",
+    "nama_normal": "Kampet",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6108",
+    "kecamatan_id": "610812",
+    "pos_code": "79364"
+  },
+  {
+    "id": "6108122001",
+    "kode": "61.08.12.2001",
+    "kode_tanpa_titik": "6108122001",
+    "nama": "PADANG PIO",
+    "nama_normal": "Padang Pio",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6108",
+    "kecamatan_id": "610812",
+    "pos_code": "79364"
+  },
+  {
+    "id": "6108122005",
+    "kode": "61.08.12.2005",
+    "kode_tanpa_titik": "6108122005",
+    "nama": "RINGO LOJOK",
+    "nama_normal": "Ringo Lojok",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6108",
+    "kecamatan_id": "610812",
+    "pos_code": "79364"
+  },
+  {
+    "id": "6108122007",
+    "kode": "61.08.12.2007",
+    "kode_tanpa_titik": "6108122007",
+    "nama": "SEMADE",
+    "nama_normal": "Semade",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6108",
+    "kecamatan_id": "610812",
+    "pos_code": "79364"
+  },
+  {
+    "id": "6108122002",
+    "kode": "61.08.12.2002",
+    "kode_tanpa_titik": "6108122002",
+    "nama": "TEMBAWANG BALE",
+    "nama_normal": "Tembawang Bale",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6108",
+    "kecamatan_id": "610812",
+    "pos_code": "79364"
+  },
+  {
+    "id": "6108122004",
+    "kode": "61.08.12.2004",
+    "kode_tanpa_titik": "6108122004",
+    "nama": "UNTANG",
+    "nama_normal": "Untang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6108",
+    "kecamatan_id": "610812",
+    "pos_code": "79364"
+  }
+]

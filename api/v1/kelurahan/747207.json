@@ -1,0 +1,67 @@
+[
+  {
+    "id": "7472071002",
+    "kode": "74.72.07.1002",
+    "kode_tanpa_titik": "7472071002",
+    "nama": "KALIA LIA",
+    "nama_normal": "Kalia Lia",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7472",
+    "kecamatan_id": "747207",
+    "pos_code": "93733"
+  },
+  {
+    "id": "7472071005",
+    "kode": "74.72.07.1005",
+    "kode_tanpa_titik": "7472071005",
+    "nama": "KANTALAI",
+    "nama_normal": "Kantalai",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7472",
+    "kecamatan_id": "747207",
+    "pos_code": "93733"
+  },
+  {
+    "id": "7472071004",
+    "kode": "74.72.07.1004",
+    "kode_tanpa_titik": "7472071004",
+    "nama": "KOLESE",
+    "nama_normal": "Kolese",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7472",
+    "kecamatan_id": "747207",
+    "pos_code": "93733"
+  },
+  {
+    "id": "7472071001",
+    "kode": "74.72.07.1001",
+    "kode_tanpa_titik": "7472071001",
+    "nama": "LOWU-LOWU",
+    "nama_normal": "Lowu-lowu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7472",
+    "kecamatan_id": "747207",
+    "pos_code": "93733"
+  },
+  {
+    "id": "7472071003",
+    "kode": "74.72.07.1003",
+    "kode_tanpa_titik": "7472071003",
+    "nama": "PALABUSA",
+    "nama_normal": "Palabusa",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7472",
+    "kecamatan_id": "747207",
+    "pos_code": "93733"
+  }
+]

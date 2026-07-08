@@ -1,0 +1,122 @@
+[
+  {
+    "id": "1404",
+    "kode": "14.04",
+    "kode_tanpa_titik": "1404",
+    "nama": "INDRAGIRI HILIR",
+    "nama_normal": "Indragiri Hilir",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "14"
+  },
+  {
+    "id": "1402",
+    "kode": "14.02",
+    "kode_tanpa_titik": "1402",
+    "nama": "INDRAGIRI HULU",
+    "nama_normal": "Indragiri Hulu",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "14"
+  },
+  {
+    "id": "1403",
+    "kode": "14.03",
+    "kode_tanpa_titik": "1403",
+    "nama": "BENGKALIS",
+    "nama_normal": "Bengkalis",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "14"
+  },
+  {
+    "id": "1408",
+    "kode": "14.08",
+    "kode_tanpa_titik": "1408",
+    "nama": "SIAK",
+    "nama_normal": "Siak",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "14"
+  },
+  {
+    "id": "1401",
+    "kode": "14.01",
+    "kode_tanpa_titik": "1401",
+    "nama": "KAMPAR",
+    "nama_normal": "Kampar",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "14"
+  },
+  {
+    "id": "1410",
+    "kode": "14.10",
+    "kode_tanpa_titik": "1410",
+    "nama": "KEPULAUAN MERANTI",
+    "nama_normal": "Kepulauan Meranti",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "14"
+  },
+  {
+    "id": "1409",
+    "kode": "14.09",
+    "kode_tanpa_titik": "1409",
+    "nama": "KUANTAN SINGINGI",
+    "nama_normal": "Kuantan Singingi",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "14"
+  },
+  {
+    "id": "1472",
+    "kode": "14.72",
+    "kode_tanpa_titik": "1472",
+    "nama": "DUMAI",
+    "nama_normal": "Dumai",
+    "jenis": "kota",
+    "level": "kabupaten",
+    "provinsi_id": "14"
+  },
+  {
+    "id": "1471",
+    "kode": "14.71",
+    "kode_tanpa_titik": "1471",
+    "nama": "PEKANBARU",
+    "nama_normal": "Pekanbaru",
+    "jenis": "kota",
+    "level": "kabupaten",
+    "provinsi_id": "14"
+  },
+  {
+    "id": "1405",
+    "kode": "14.05",
+    "kode_tanpa_titik": "1405",
+    "nama": "PELALAWAN",
+    "nama_normal": "Pelalawan",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "14"
+  },
+  {
+    "id": "1407",
+    "kode": "14.07",
+    "kode_tanpa_titik": "1407",
+    "nama": "ROKAN HILIR",
+    "nama_normal": "Rokan Hilir",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "14"
+  },
+  {
+    "id": "1406",
+    "kode": "14.06",
+    "kode_tanpa_titik": "1406",
+    "nama": "ROKAN HULU",
+    "nama_normal": "Rokan Hulu",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "14"
+  }
+]

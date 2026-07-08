@@ -1,0 +1,67 @@
+[
+  {
+    "id": "9403062002",
+    "kode": "94.03.06.2002",
+    "kode_tanpa_titik": "9403062002",
+    "nama": "BOMOSIGA",
+    "nama_normal": "Bomosiga",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9403",
+    "kecamatan_id": "940306",
+    "pos_code": "98743"
+  },
+  {
+    "id": "9403062001",
+    "kode": "94.03.06.2001",
+    "kode_tanpa_titik": "9403062001",
+    "nama": "DUMA",
+    "nama_normal": "Duma",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9403",
+    "kecamatan_id": "940306",
+    "pos_code": "98743"
+  },
+  {
+    "id": "9403062005",
+    "kode": "94.03.06.2005",
+    "kode_tanpa_titik": "9403062005",
+    "nama": "DUMA II",
+    "nama_normal": "Duma Ii",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9403",
+    "kecamatan_id": "940306",
+    "pos_code": "98743"
+  },
+  {
+    "id": "9403062003",
+    "kode": "94.03.06.2003",
+    "kode_tanpa_titik": "9403062003",
+    "nama": "JAPESIGAIWAKA",
+    "nama_normal": "Japesigaiwaka",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9403",
+    "kecamatan_id": "940306",
+    "pos_code": "98743"
+  },
+  {
+    "id": "9403062004",
+    "kode": "94.03.06.2004",
+    "kode_tanpa_titik": "9403062004",
+    "nama": "WAITAPA",
+    "nama_normal": "Waitapa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9403",
+    "kecamatan_id": "940306",
+    "pos_code": "98743"
+  }
+]

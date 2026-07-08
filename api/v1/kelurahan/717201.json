@@ -1,0 +1,93 @@
+[
+  {
+    "id": "7172011011",
+    "kode": "71.72.01.1011",
+    "kode_tanpa_titik": "7172011011",
+    "nama": "DORBOLAANG (DORBOLAAN)",
+    "nama_normal": "Dorbolaang (dorbolaan)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7172",
+    "kecamatan_id": "717201",
+    "pos_code": "95551"
+  },
+  {
+    "id": "7172011016",
+    "kode": "71.72.01.1016",
+    "kode_tanpa_titik": "7172011016",
+    "nama": "KELAPA DUA",
+    "nama_normal": "Kelapa Dua",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7172",
+    "kecamatan_id": "717201",
+    "pos_code": "95558"
+  },
+  {
+    "id": "7172011006",
+    "kode": "71.72.01.1006",
+    "kode_tanpa_titik": "7172011006",
+    "nama": "PANCURAN",
+    "nama_normal": "Pancuran",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7172",
+    "kecamatan_id": "717201",
+    "pos_code": "95556"
+  },
+  {
+    "id": "7172011004",
+    "kode": "71.72.01.1004",
+    "kode_tanpa_titik": "7172011004",
+    "nama": "PAPUSUNGAN",
+    "nama_normal": "Papusungan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7172",
+    "kecamatan_id": "717201",
+    "pos_code": "95554"
+  },
+  {
+    "id": "7172011001",
+    "kode": "71.72.01.1001",
+    "kode_tanpa_titik": "7172011001",
+    "nama": "PASIR PANJANG (PASIRPANJANG)",
+    "nama_normal": "Pasir Panjang (pasirpanjang)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7172",
+    "kecamatan_id": "717201",
+    "pos_code": "95553"
+  },
+  {
+    "id": "7172011002",
+    "kode": "71.72.01.1002",
+    "kode_tanpa_titik": "7172011002",
+    "nama": "PAUDEAN",
+    "nama_normal": "Paudean",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7172",
+    "kecamatan_id": "717201",
+    "pos_code": "95551"
+  },
+  {
+    "id": "7172011003",
+    "kode": "71.72.01.1003",
+    "kode_tanpa_titik": "7172011003",
+    "nama": "BATULUBANG",
+    "nama_normal": "Batulubang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7172",
+    "kecamatan_id": "717201",
+    "pos_code": "95552"
+  }
+]

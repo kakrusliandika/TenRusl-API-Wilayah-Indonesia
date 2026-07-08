@@ -1,0 +1,54 @@
+[
+  {
+    "id": "3205162001",
+    "kode": "32.05.16.2001",
+    "kode_tanpa_titik": "3205162001",
+    "nama": "CARINGIN",
+    "nama_normal": "Caringin",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3205",
+    "kecamatan_id": "320516",
+    "pos_code": "44184"
+  },
+  {
+    "id": "3205162003",
+    "kode": "32.05.16.2003",
+    "kode_tanpa_titik": "3205162003",
+    "nama": "CINTA",
+    "nama_normal": "Cinta",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3205",
+    "kecamatan_id": "320516",
+    "pos_code": "44184"
+  },
+  {
+    "id": "3205162002",
+    "kode": "32.05.16.2002",
+    "kode_tanpa_titik": "3205162002",
+    "nama": "CINTAMANIK",
+    "nama_normal": "Cintamanik",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3205",
+    "kecamatan_id": "320516",
+    "pos_code": "44184"
+  },
+  {
+    "id": "3205162004",
+    "kode": "32.05.16.2004",
+    "kode_tanpa_titik": "3205162004",
+    "nama": "SINDANGGALIH",
+    "nama_normal": "Sindanggalih",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3205",
+    "kecamatan_id": "320516",
+    "pos_code": "44184"
+  }
+]

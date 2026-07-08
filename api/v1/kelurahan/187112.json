@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1871121009",
+    "kode": "18.71.12.1009",
+    "kode_tanpa_titik": "1871121009",
+    "nama": "CAMPANG JAYA",
+    "nama_normal": "Campang Jaya",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187112",
+    "pos_code": "35122"
+  },
+  {
+    "id": "1871121007",
+    "kode": "18.71.12.1007",
+    "kode_tanpa_titik": "1871121007",
+    "nama": "CAMPANG RAYA",
+    "nama_normal": "Campang Raya",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187112",
+    "pos_code": "35122"
+  },
+  {
+    "id": "1871121008",
+    "kode": "18.71.12.1008",
+    "kode_tanpa_titik": "1871121008",
+    "nama": "NUSANTARA PERMAI",
+    "nama_normal": "Nusantara Permai",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187112",
+    "pos_code": "35122"
+  },
+  {
+    "id": "1871121002",
+    "kode": "18.71.12.1002",
+    "kode_tanpa_titik": "1871121002",
+    "nama": "SUKABUMI",
+    "nama_normal": "Sukabumi",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187112",
+    "pos_code": "35134"
+  },
+  {
+    "id": "1871121004",
+    "kode": "18.71.12.1004",
+    "kode_tanpa_titik": "1871121004",
+    "nama": "SUKABUMI INDAH",
+    "nama_normal": "Sukabumi Indah",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187112",
+    "pos_code": "35132"
+  },
+  {
+    "id": "1871121010",
+    "kode": "18.71.12.1010",
+    "kode_tanpa_titik": "1871121010",
+    "nama": "WAY GUBAK",
+    "nama_normal": "Way Gubak",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187112",
+    "pos_code": "35244"
+  },
+  {
+    "id": "1871121011",
+    "kode": "18.71.12.1011",
+    "kode_tanpa_titik": "1871121011",
+    "nama": "WAY LAGA",
+    "nama_normal": "Way Laga",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187112",
+    "pos_code": "35245"
+  }
+]

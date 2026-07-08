@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1508152001",
+    "kode": "15.08.15.2001",
+    "kode_tanpa_titik": "1508152001",
+    "nama": "PELAYANG",
+    "nama_normal": "Pelayang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1508",
+    "kecamatan_id": "150815",
+    "pos_code": "37254"
+  },
+  {
+    "id": "1508152002",
+    "kode": "15.08.15.2002",
+    "kode_tanpa_titik": "1508152002",
+    "nama": "PENINJAU",
+    "nama_normal": "Peninjau",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1508",
+    "kecamatan_id": "150815",
+    "pos_code": "37254"
+  },
+  {
+    "id": "1508152004",
+    "kode": "15.08.15.2004",
+    "kode_tanpa_titik": "1508152004",
+    "nama": "PULAU KERAKAP",
+    "nama_normal": "Pulau Kerakap",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1508",
+    "kecamatan_id": "150815",
+    "pos_code": "37254"
+  },
+  {
+    "id": "1508152005",
+    "kode": "15.08.15.2005",
+    "kode_tanpa_titik": "1508152005",
+    "nama": "SEBERANG JAYA",
+    "nama_normal": "Seberang Jaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1508",
+    "kecamatan_id": "150815",
+    "pos_code": "37254"
+  },
+  {
+    "id": "1508152003",
+    "kode": "15.08.15.2003",
+    "kode_tanpa_titik": "1508152003",
+    "nama": "TALANG SELUNGKO (TALANG SILUNGKO)",
+    "nama_normal": "Talang Selungko (talang Silungko)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1508",
+    "kecamatan_id": "150815",
+    "pos_code": "37254"
+  }
+]

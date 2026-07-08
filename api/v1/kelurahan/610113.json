@@ -1,0 +1,67 @@
+[
+  {
+    "id": "6101132005",
+    "kode": "61.01.13.2005",
+    "kode_tanpa_titik": "6101132005",
+    "nama": "SEBURING",
+    "nama_normal": "Seburing",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6101",
+    "kecamatan_id": "610113",
+    "pos_code": "79457"
+  },
+  {
+    "id": "6101132002",
+    "kode": "61.01.13.2002",
+    "kode_tanpa_titik": "6101132002",
+    "nama": "SEMPARUK",
+    "nama_normal": "Semparuk",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6101",
+    "kecamatan_id": "610113",
+    "pos_code": "79457"
+  },
+  {
+    "id": "6101132004",
+    "kode": "61.01.13.2004",
+    "kode_tanpa_titik": "6101132004",
+    "nama": "SEPADU",
+    "nama_normal": "Sepadu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6101",
+    "kecamatan_id": "610113",
+    "pos_code": "79457"
+  },
+  {
+    "id": "6101132003",
+    "kode": "61.01.13.2003",
+    "kode_tanpa_titik": "6101132003",
+    "nama": "SEPINGGAN",
+    "nama_normal": "Sepinggan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6101",
+    "kecamatan_id": "610113",
+    "pos_code": "79457"
+  },
+  {
+    "id": "6101132001",
+    "kode": "61.01.13.2001",
+    "kode_tanpa_titik": "6101132001",
+    "nama": "SINGA RAYA (SINGARAYA)",
+    "nama_normal": "Singa Raya (singaraya)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6101",
+    "kecamatan_id": "610113",
+    "pos_code": "79457"
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "3404012002",
+    "kode": "34.04.01.2002",
+    "kode_tanpa_titik": "3404012002",
+    "nama": "AMBARKETAWANG",
+    "nama_normal": "Ambarketawang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3404",
+    "kecamatan_id": "340401",
+    "pos_code": "55294"
+  },
+  {
+    "id": "3404012001",
+    "kode": "34.04.01.2001",
+    "kode_tanpa_titik": "3404012001",
+    "nama": "BALECATUR",
+    "nama_normal": "Balecatur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3404",
+    "kecamatan_id": "340401",
+    "pos_code": "55295"
+  },
+  {
+    "id": "3404012003",
+    "kode": "34.04.01.2003",
+    "kode_tanpa_titik": "3404012003",
+    "nama": "BANYURADEN",
+    "nama_normal": "Banyuraden",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3404",
+    "kecamatan_id": "340401",
+    "pos_code": "55293"
+  },
+  {
+    "id": "3404012004",
+    "kode": "34.04.01.2004",
+    "kode_tanpa_titik": "3404012004",
+    "nama": "NOGOTIRTO",
+    "nama_normal": "Nogotirto",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3404",
+    "kecamatan_id": "340401",
+    "pos_code": "55592"
+  },
+  {
+    "id": "3404012005",
+    "kode": "34.04.01.2005",
+    "kode_tanpa_titik": "3404012005",
+    "nama": "TRIHANGGO",
+    "nama_normal": "Trihanggo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3404",
+    "kecamatan_id": "340401",
+    "pos_code": "55291"
+  }
+]

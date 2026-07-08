@@ -1,0 +1,41 @@
+[
+  {
+    "id": "1309092003",
+    "kode": "13.09.09.2003",
+    "kode_tanpa_titik": "1309092003",
+    "nama": "MATOBE (MATOBEK)",
+    "nama_normal": "Matobe (matobek)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1309",
+    "kecamatan_id": "130909",
+    "pos_code": "25399"
+  },
+  {
+    "id": "1309092001",
+    "kode": "13.09.09.2001",
+    "kode_tanpa_titik": "1309092001",
+    "nama": "SIKAKAP",
+    "nama_normal": "Sikakap",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1309",
+    "kecamatan_id": "130909",
+    "pos_code": "25399"
+  },
+  {
+    "id": "1309092002",
+    "kode": "13.09.09.2002",
+    "kode_tanpa_titik": "1309092002",
+    "nama": "TAIKAKO",
+    "nama_normal": "Taikako",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1309",
+    "kecamatan_id": "130909",
+    "pos_code": "25399"
+  }
+]

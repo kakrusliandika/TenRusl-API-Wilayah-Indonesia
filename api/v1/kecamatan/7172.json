@@ -1,0 +1,82 @@
+[
+  {
+    "id": "717206",
+    "kode": "71.72.06",
+    "kode_tanpa_titik": "717206",
+    "nama": "GIRIAN",
+    "nama_normal": "Girian",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7172"
+  },
+  {
+    "id": "717204",
+    "kode": "71.72.04",
+    "kode_tanpa_titik": "717204",
+    "nama": "AERTEMBAGA (BITUNG TIMUR)",
+    "nama_normal": "Aertembaga (bitung Timur)",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7172"
+  },
+  {
+    "id": "717205",
+    "kode": "71.72.05",
+    "kode_tanpa_titik": "717205",
+    "nama": "MATUARI (BITUNG BARAT)",
+    "nama_normal": "Matuari (bitung Barat)",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7172"
+  },
+  {
+    "id": "717201",
+    "kode": "71.72.01",
+    "kode_tanpa_titik": "717201",
+    "nama": "LEMBEH SELATAN (BITUNG SELATAN)",
+    "nama_normal": "Lembeh Selatan (bitung Selatan)",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7172"
+  },
+  {
+    "id": "717208",
+    "kode": "71.72.08",
+    "kode_tanpa_titik": "717208",
+    "nama": "LEMBEH UTARA",
+    "nama_normal": "Lembeh Utara",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7172"
+  },
+  {
+    "id": "717207",
+    "kode": "71.72.07",
+    "kode_tanpa_titik": "717207",
+    "nama": "MAESA",
+    "nama_normal": "Maesa",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7172"
+  },
+  {
+    "id": "717202",
+    "kode": "71.72.02",
+    "kode_tanpa_titik": "717202",
+    "nama": "MADIDIR (BITUNG TENGAH)",
+    "nama_normal": "Madidir (bitung Tengah)",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7172"
+  },
+  {
+    "id": "717203",
+    "kode": "71.72.03",
+    "kode_tanpa_titik": "717203",
+    "nama": "RANOWULU (BITUNG UTARA)",
+    "nama_normal": "Ranowulu (bitung Utara)",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7172"
+  }
+]

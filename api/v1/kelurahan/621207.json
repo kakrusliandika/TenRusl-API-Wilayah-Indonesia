@@ -1,0 +1,93 @@
+[
+  {
+    "id": "6212072005",
+    "kode": "62.12.07.2005",
+    "kode_tanpa_titik": "6212072005",
+    "nama": "DATAH KOTOU",
+    "nama_normal": "Datah Kotou",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6212",
+    "kecamatan_id": "621207",
+    "pos_code": "73960"
+  },
+  {
+    "id": "6212072004",
+    "kode": "62.12.07.2004",
+    "kode_tanpa_titik": "6212072004",
+    "nama": "DIRUNG LINGKIN",
+    "nama_normal": "Dirung Lingkin",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6212",
+    "kecamatan_id": "621207",
+    "pos_code": "73960"
+  },
+  {
+    "id": "6212072003",
+    "kode": "62.12.07.2003",
+    "kode_tanpa_titik": "6212072003",
+    "nama": "OLUNG HANANGAN",
+    "nama_normal": "Olung Hanangan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6212",
+    "kecamatan_id": "621207",
+    "pos_code": "73960"
+  },
+  {
+    "id": "6212072002",
+    "kode": "62.12.07.2002",
+    "kode_tanpa_titik": "6212072002",
+    "nama": "OLUNG MURO",
+    "nama_normal": "Olung Muro",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6212",
+    "kecamatan_id": "621207",
+    "pos_code": "73960"
+  },
+  {
+    "id": "6212072001",
+    "kode": "62.12.07.2001",
+    "kode_tanpa_titik": "6212072001",
+    "nama": "ORENG",
+    "nama_normal": "Oreng",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6212",
+    "kecamatan_id": "621207",
+    "pos_code": "73960"
+  },
+  {
+    "id": "6212072007",
+    "kode": "62.12.07.2007",
+    "kode_tanpa_titik": "6212072007",
+    "nama": "PURUK KAMBANG",
+    "nama_normal": "Puruk Kambang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6212",
+    "kecamatan_id": "621207",
+    "pos_code": "73960"
+  },
+  {
+    "id": "6212072006",
+    "kode": "62.12.07.2006",
+    "kode_tanpa_titik": "6212072006",
+    "nama": "TAHUJAN ONTU",
+    "nama_normal": "Tahujan Ontu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6212",
+    "kecamatan_id": "621207",
+    "pos_code": "73960"
+  }
+]

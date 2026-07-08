@@ -1,0 +1,54 @@
+[
+  {
+    "id": "6503012002",
+    "kode": "65.03.01.2002",
+    "kode_tanpa_titik": "6503012002",
+    "nama": "BALANSIKU",
+    "nama_normal": "Balansiku",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6503",
+    "kecamatan_id": "650301",
+    "pos_code": "77483"
+  },
+  {
+    "id": "6503012004",
+    "kode": "65.03.01.2004",
+    "kode_tanpa_titik": "6503012004",
+    "nama": "PADAIDI",
+    "nama_normal": "Padaidi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6503",
+    "kecamatan_id": "650301",
+    "pos_code": "77483"
+  },
+  {
+    "id": "6503012003",
+    "kode": "65.03.01.2003",
+    "kode_tanpa_titik": "6503012003",
+    "nama": "SUNGAI MANURUNG",
+    "nama_normal": "Sungai Manurung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6503",
+    "kecamatan_id": "650301",
+    "pos_code": "77483"
+  },
+  {
+    "id": "6503012001",
+    "kode": "65.03.01.2001",
+    "kode_tanpa_titik": "6503012001",
+    "nama": "TANJUNGKARANG (TANJUNG KARANG)",
+    "nama_normal": "Tanjungkarang (tanjung Karang)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6503",
+    "kecamatan_id": "650301",
+    "pos_code": "77483"
+  }
+]

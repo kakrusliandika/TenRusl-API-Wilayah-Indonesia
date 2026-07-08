@@ -1,0 +1,54 @@
+[
+  {
+    "id": "1273041004",
+    "kode": "12.73.04.1004",
+    "kode_tanpa_titik": "1273041004",
+    "nama": "PANCURAN BAMBU",
+    "nama_normal": "Pancuran Bambu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1273",
+    "kecamatan_id": "127304",
+    "pos_code": "22535"
+  },
+  {
+    "id": "1273041002",
+    "kode": "12.73.04.1002",
+    "kode_tanpa_titik": "1273041002",
+    "nama": "PANCURAN DEWA",
+    "nama_normal": "Pancuran Dewa",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1273",
+    "kecamatan_id": "127304",
+    "pos_code": "22532"
+  },
+  {
+    "id": "1273041001",
+    "kode": "12.73.04.1001",
+    "kode_tanpa_titik": "1273041001",
+    "nama": "PANCURAN KERAMBIL",
+    "nama_normal": "Pancuran Kerambil",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1273",
+    "kecamatan_id": "127304",
+    "pos_code": "22531"
+  },
+  {
+    "id": "1273041003",
+    "kode": "12.73.04.1003",
+    "kode_tanpa_titik": "1273041003",
+    "nama": "PANCURAN PINANG",
+    "nama_normal": "Pancuran Pinang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1273",
+    "kecamatan_id": "127304",
+    "pos_code": "22534"
+  }
+]

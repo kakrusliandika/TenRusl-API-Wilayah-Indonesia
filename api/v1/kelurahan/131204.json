@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1312042001",
+    "kode": "13.12.04.2001",
+    "kode_tanpa_titik": "1312042001",
+    "nama": "KAJAI",
+    "nama_normal": "Kajai",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1312",
+    "kecamatan_id": "131204",
+    "pos_code": "26561"
+  },
+  {
+    "id": "1312042005",
+    "kode": "13.12.04.2005",
+    "kode_tanpa_titik": "1312042005",
+    "nama": "KAJAI SELATAN",
+    "nama_normal": "Kajai Selatan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1312",
+    "kecamatan_id": "131204",
+    "pos_code": "26561"
+  },
+  {
+    "id": "1312042004",
+    "kode": "13.12.04.2004",
+    "kode_tanpa_titik": "1312042004",
+    "nama": "SIMPANG TIMBO ABU KAJAI",
+    "nama_normal": "Simpang Timbo Abu Kajai",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1312",
+    "kecamatan_id": "131204",
+    "pos_code": "26561"
+  },
+  {
+    "id": "1312042003",
+    "kode": "13.12.04.2003",
+    "kode_tanpa_titik": "1312042003",
+    "nama": "SINURUIK",
+    "nama_normal": "Sinuruik",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1312",
+    "kecamatan_id": "131204",
+    "pos_code": "26561"
+  },
+  {
+    "id": "1312042006",
+    "kode": "13.12.04.2006",
+    "kode_tanpa_titik": "1312042006",
+    "nama": "SUNGAI JANIAH TALU",
+    "nama_normal": "Sungai Janiah Talu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1312",
+    "kecamatan_id": "131204",
+    "pos_code": "26561"
+  },
+  {
+    "id": "1312042007",
+    "kode": "13.12.04.2007",
+    "kode_tanpa_titik": "1312042007",
+    "nama": "TABEK SIRAH TALU",
+    "nama_normal": "Tabek Sirah Talu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1312",
+    "kecamatan_id": "131204",
+    "pos_code": "26561"
+  },
+  {
+    "id": "1312042002",
+    "kode": "13.12.04.2002",
+    "kode_tanpa_titik": "1312042002",
+    "nama": "TALU",
+    "nama_normal": "Talu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1312",
+    "kecamatan_id": "131204",
+    "pos_code": "26561"
+  }
+]

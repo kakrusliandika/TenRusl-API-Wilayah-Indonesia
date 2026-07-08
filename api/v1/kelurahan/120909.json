@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1209092002",
+    "kode": "12.09.09.2002",
+    "kode_tanpa_titik": "1209092002",
+    "nama": "AIR JOMAN",
+    "nama_normal": "Air Joman",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209",
+    "kecamatan_id": "120909",
+    "pos_code": "21263"
+  },
+  {
+    "id": "1209092003",
+    "kode": "12.09.09.2003",
+    "kode_tanpa_titik": "1209092003",
+    "nama": "AIR JOMAN BARU",
+    "nama_normal": "Air Joman Baru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209",
+    "kecamatan_id": "120909",
+    "pos_code": "21263"
+  },
+  {
+    "id": "1209092005",
+    "kode": "12.09.09.2005",
+    "kode_tanpa_titik": "1209092005",
+    "nama": "BANJAR",
+    "nama_normal": "Banjar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209",
+    "kecamatan_id": "120909",
+    "pos_code": "21263"
+  },
+  {
+    "id": "1209091001",
+    "kode": "12.09.09.1001",
+    "kode_tanpa_titik": "1209091001",
+    "nama": "BINJAI SERBANGAN",
+    "nama_normal": "Binjai Serbangan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209",
+    "kecamatan_id": "120909",
+    "pos_code": "21263"
+  },
+  {
+    "id": "1209092007",
+    "kode": "12.09.09.2007",
+    "kode_tanpa_titik": "1209092007",
+    "nama": "PASAR LEMBU",
+    "nama_normal": "Pasar Lembu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209",
+    "kecamatan_id": "120909",
+    "pos_code": "21263"
+  },
+  {
+    "id": "1209092008",
+    "kode": "12.09.09.2008",
+    "kode_tanpa_titik": "1209092008",
+    "nama": "PUNGGULAN",
+    "nama_normal": "Punggulan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209",
+    "kecamatan_id": "120909",
+    "pos_code": "21263"
+  },
+  {
+    "id": "1209092012",
+    "kode": "12.09.09.2012",
+    "kode_tanpa_titik": "1209092012",
+    "nama": "SUBUR",
+    "nama_normal": "Subur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209",
+    "kecamatan_id": "120909",
+    "pos_code": "21263"
+  }
+]

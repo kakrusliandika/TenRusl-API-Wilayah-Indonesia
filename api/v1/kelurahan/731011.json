@@ -1,0 +1,80 @@
+[
+  {
+    "id": "7310112001",
+    "kode": "73.10.11.2001",
+    "kode_tanpa_titik": "7310112001",
+    "nama": "BENTENG",
+    "nama_normal": "Benteng",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7310",
+    "kecamatan_id": "731011",
+    "pos_code": "90655"
+  },
+  {
+    "id": "7310112005",
+    "kode": "73.10.11.2005",
+    "kode_tanpa_titik": "7310112005",
+    "nama": "BODDIE",
+    "nama_normal": "Boddie",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7310",
+    "kecamatan_id": "731011",
+    "pos_code": "90655"
+  },
+  {
+    "id": "7310112006",
+    "kode": "73.10.11.2006",
+    "kode_tanpa_titik": "7310112006",
+    "nama": "COPPO TOMPONG",
+    "nama_normal": "Coppo Tompong",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7310",
+    "kecamatan_id": "731011",
+    "pos_code": "90655"
+  },
+  {
+    "id": "7310112004",
+    "kode": "73.10.11.2004",
+    "kode_tanpa_titik": "7310112004",
+    "nama": "MANDALLE",
+    "nama_normal": "Mandalle",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7310",
+    "kecamatan_id": "731011",
+    "pos_code": "90655"
+  },
+  {
+    "id": "7310112002",
+    "kode": "73.10.11.2002",
+    "kode_tanpa_titik": "7310112002",
+    "nama": "MANGGALUNG",
+    "nama_normal": "Manggalung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7310",
+    "kecamatan_id": "731011",
+    "pos_code": "90655"
+  },
+  {
+    "id": "7310112003",
+    "kode": "73.10.11.2003",
+    "kode_tanpa_titik": "7310112003",
+    "nama": "TAMA'RUPA",
+    "nama_normal": "Tama'rupa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7310",
+    "kecamatan_id": "731011",
+    "pos_code": "90655"
+  }
+]

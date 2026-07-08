@@ -1,0 +1,306 @@
+[
+  {
+    "id": "11",
+    "kode": "11",
+    "kode_tanpa_titik": "11",
+    "nama": "ACEH (NAD)",
+    "nama_normal": "Aceh (nad)",
+    "level": "provinsi"
+  },
+  {
+    "id": "51",
+    "kode": "51",
+    "kode_tanpa_titik": "51",
+    "nama": "BALI",
+    "nama_normal": "Bali",
+    "level": "provinsi"
+  },
+  {
+    "id": "36",
+    "kode": "36",
+    "kode_tanpa_titik": "36",
+    "nama": "BANTEN",
+    "nama_normal": "Banten",
+    "level": "provinsi"
+  },
+  {
+    "id": "17",
+    "kode": "17",
+    "kode_tanpa_titik": "17",
+    "nama": "BENGKULU",
+    "nama_normal": "Bengkulu",
+    "level": "provinsi"
+  },
+  {
+    "id": "34",
+    "kode": "34",
+    "kode_tanpa_titik": "34",
+    "nama": "DI YOGYAKARTA",
+    "nama_normal": "DI Yogyakarta",
+    "level": "provinsi"
+  },
+  {
+    "id": "31",
+    "kode": "31",
+    "kode_tanpa_titik": "31",
+    "nama": "DKI JAKARTA",
+    "nama_normal": "DKI Jakarta",
+    "level": "provinsi"
+  },
+  {
+    "id": "75",
+    "kode": "75",
+    "kode_tanpa_titik": "75",
+    "nama": "GORONTALO",
+    "nama_normal": "Gorontalo",
+    "level": "provinsi"
+  },
+  {
+    "id": "15",
+    "kode": "15",
+    "kode_tanpa_titik": "15",
+    "nama": "JAMBI",
+    "nama_normal": "Jambi",
+    "level": "provinsi"
+  },
+  {
+    "id": "32",
+    "kode": "32",
+    "kode_tanpa_titik": "32",
+    "nama": "JAWA BARAT",
+    "nama_normal": "Jawa Barat",
+    "level": "provinsi"
+  },
+  {
+    "id": "33",
+    "kode": "33",
+    "kode_tanpa_titik": "33",
+    "nama": "JAWA TENGAH",
+    "nama_normal": "Jawa Tengah",
+    "level": "provinsi"
+  },
+  {
+    "id": "35",
+    "kode": "35",
+    "kode_tanpa_titik": "35",
+    "nama": "JAWA TIMUR",
+    "nama_normal": "Jawa Timur",
+    "level": "provinsi"
+  },
+  {
+    "id": "61",
+    "kode": "61",
+    "kode_tanpa_titik": "61",
+    "nama": "KALIMANTAN BARAT",
+    "nama_normal": "Kalimantan Barat",
+    "level": "provinsi"
+  },
+  {
+    "id": "63",
+    "kode": "63",
+    "kode_tanpa_titik": "63",
+    "nama": "KALIMANTAN SELATAN",
+    "nama_normal": "Kalimantan Selatan",
+    "level": "provinsi"
+  },
+  {
+    "id": "62",
+    "kode": "62",
+    "kode_tanpa_titik": "62",
+    "nama": "KALIMANTAN TENGAH",
+    "nama_normal": "Kalimantan Tengah",
+    "level": "provinsi"
+  },
+  {
+    "id": "64",
+    "kode": "64",
+    "kode_tanpa_titik": "64",
+    "nama": "KALIMANTAN TIMUR",
+    "nama_normal": "Kalimantan Timur",
+    "level": "provinsi"
+  },
+  {
+    "id": "65",
+    "kode": "65",
+    "kode_tanpa_titik": "65",
+    "nama": "KALIMANTAN UTARA",
+    "nama_normal": "Kalimantan Utara",
+    "level": "provinsi"
+  },
+  {
+    "id": "19",
+    "kode": "19",
+    "kode_tanpa_titik": "19",
+    "nama": "KEPULAUAN BANGKA BELITUNG",
+    "nama_normal": "Kepulauan Bangka Belitung",
+    "level": "provinsi"
+  },
+  {
+    "id": "21",
+    "kode": "21",
+    "kode_tanpa_titik": "21",
+    "nama": "KEPULAUAN RIAU",
+    "nama_normal": "Kepulauan Riau",
+    "level": "provinsi"
+  },
+  {
+    "id": "18",
+    "kode": "18",
+    "kode_tanpa_titik": "18",
+    "nama": "LAMPUNG",
+    "nama_normal": "Lampung",
+    "level": "provinsi"
+  },
+  {
+    "id": "81",
+    "kode": "81",
+    "kode_tanpa_titik": "81",
+    "nama": "MALUKU",
+    "nama_normal": "Maluku",
+    "level": "provinsi"
+  },
+  {
+    "id": "82",
+    "kode": "82",
+    "kode_tanpa_titik": "82",
+    "nama": "MALUKU UTARA",
+    "nama_normal": "Maluku Utara",
+    "level": "provinsi"
+  },
+  {
+    "id": "52",
+    "kode": "52",
+    "kode_tanpa_titik": "52",
+    "nama": "NUSA TENGGARA BARAT (NTB)",
+    "nama_normal": "Nusa Tenggara Barat (ntb)",
+    "level": "provinsi"
+  },
+  {
+    "id": "53",
+    "kode": "53",
+    "kode_tanpa_titik": "53",
+    "nama": "NUSA TENGGARA TIMUR (NTT)",
+    "nama_normal": "Nusa Tenggara Timur (ntt)",
+    "level": "provinsi"
+  },
+  {
+    "id": "91",
+    "kode": "91",
+    "kode_tanpa_titik": "91",
+    "nama": "PAPUA",
+    "nama_normal": "Papua",
+    "level": "provinsi"
+  },
+  {
+    "id": "92",
+    "kode": "92",
+    "kode_tanpa_titik": "92",
+    "nama": "PAPUA BARAT",
+    "nama_normal": "Papua Barat",
+    "level": "provinsi"
+  },
+  {
+    "id": "96",
+    "kode": "96",
+    "kode_tanpa_titik": "96",
+    "nama": "PAPUA BARAT DAYA",
+    "nama_normal": "Papua Barat Daya",
+    "level": "provinsi"
+  },
+  {
+    "id": "95",
+    "kode": "95",
+    "kode_tanpa_titik": "95",
+    "nama": "PAPUA PEGUNUNGAN",
+    "nama_normal": "Papua Pegunungan",
+    "level": "provinsi"
+  },
+  {
+    "id": "93",
+    "kode": "93",
+    "kode_tanpa_titik": "93",
+    "nama": "PAPUA SELATAN",
+    "nama_normal": "Papua Selatan",
+    "level": "provinsi"
+  },
+  {
+    "id": "94",
+    "kode": "94",
+    "kode_tanpa_titik": "94",
+    "nama": "PAPUA TENGAH",
+    "nama_normal": "Papua Tengah",
+    "level": "provinsi"
+  },
+  {
+    "id": "14",
+    "kode": "14",
+    "kode_tanpa_titik": "14",
+    "nama": "RIAU",
+    "nama_normal": "Riau",
+    "level": "provinsi"
+  },
+  {
+    "id": "76",
+    "kode": "76",
+    "kode_tanpa_titik": "76",
+    "nama": "SULAWESI BARAT",
+    "nama_normal": "Sulawesi Barat",
+    "level": "provinsi"
+  },
+  {
+    "id": "73",
+    "kode": "73",
+    "kode_tanpa_titik": "73",
+    "nama": "SULAWESI SELATAN",
+    "nama_normal": "Sulawesi Selatan",
+    "level": "provinsi"
+  },
+  {
+    "id": "72",
+    "kode": "72",
+    "kode_tanpa_titik": "72",
+    "nama": "SULAWESI TENGAH",
+    "nama_normal": "Sulawesi Tengah",
+    "level": "provinsi"
+  },
+  {
+    "id": "74",
+    "kode": "74",
+    "kode_tanpa_titik": "74",
+    "nama": "SULAWESI TENGGARA",
+    "nama_normal": "Sulawesi Tenggara",
+    "level": "provinsi"
+  },
+  {
+    "id": "71",
+    "kode": "71",
+    "kode_tanpa_titik": "71",
+    "nama": "SULAWESI UTARA",
+    "nama_normal": "Sulawesi Utara",
+    "level": "provinsi"
+  },
+  {
+    "id": "13",
+    "kode": "13",
+    "kode_tanpa_titik": "13",
+    "nama": "SUMATERA BARAT",
+    "nama_normal": "Sumatera Barat",
+    "level": "provinsi"
+  },
+  {
+    "id": "16",
+    "kode": "16",
+    "kode_tanpa_titik": "16",
+    "nama": "SUMATERA SELATAN",
+    "nama_normal": "Sumatera Selatan",
+    "level": "provinsi"
+  },
+  {
+    "id": "12",
+    "kode": "12",
+    "kode_tanpa_titik": "12",
+    "nama": "SUMATERA UTARA",
+    "nama_normal": "Sumatera Utara",
+    "level": "provinsi"
+  }
+]

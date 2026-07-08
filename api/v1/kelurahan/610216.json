@@ -1,0 +1,67 @@
+[
+  {
+    "id": "6102162002",
+    "kode": "61.02.16.2002",
+    "kode_tanpa_titik": "6102162002",
+    "nama": "ANJUNGAN DALAM",
+    "nama_normal": "Anjungan Dalam",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6102",
+    "kecamatan_id": "610216",
+    "pos_code": "78353"
+  },
+  {
+    "id": "6102161001",
+    "kode": "61.02.16.1001",
+    "kode_tanpa_titik": "6102161001",
+    "nama": "ANJUNGAN MELANCAR",
+    "nama_normal": "Anjungan Melancar",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6102",
+    "kecamatan_id": "610216",
+    "pos_code": "78353"
+  },
+  {
+    "id": "6102162005",
+    "kode": "61.02.16.2005",
+    "kode_tanpa_titik": "6102162005",
+    "nama": "DEMA",
+    "nama_normal": "Dema",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6102",
+    "kecamatan_id": "610216",
+    "pos_code": "78353"
+  },
+  {
+    "id": "6102162003",
+    "kode": "61.02.16.2003",
+    "kode_tanpa_titik": "6102162003",
+    "nama": "KEPAYANG",
+    "nama_normal": "Kepayang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6102",
+    "kecamatan_id": "610216",
+    "pos_code": "78353"
+  },
+  {
+    "id": "6102162004",
+    "kode": "61.02.16.2004",
+    "kode_tanpa_titik": "6102162004",
+    "nama": "PAK BULU",
+    "nama_normal": "Pak Bulu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6102",
+    "kecamatan_id": "610216",
+    "pos_code": "78353"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "317105",
+    "kode": "31.71.05",
+    "kode_tanpa_titik": "317105",
+    "nama": "CEMPAKA PUTIH",
+    "nama_normal": "Cempaka Putih",
+    "level": "kecamatan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3171"
+  },
+  {
+    "id": "317108",
+    "kode": "31.71.08",
+    "kode_tanpa_titik": "317108",
+    "nama": "JOHAR BARU",
+    "nama_normal": "Johar Baru",
+    "level": "kecamatan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3171"
+  },
+  {
+    "id": "317103",
+    "kode": "31.71.03",
+    "kode_tanpa_titik": "317103",
+    "nama": "KEMAYORAN",
+    "nama_normal": "Kemayoran",
+    "level": "kecamatan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3171"
+  },
+  {
+    "id": "317101",
+    "kode": "31.71.01",
+    "kode_tanpa_titik": "317101",
+    "nama": "GAMBIR",
+    "nama_normal": "Gambir",
+    "level": "kecamatan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3171"
+  },
+  {
+    "id": "317106",
+    "kode": "31.71.06",
+    "kode_tanpa_titik": "317106",
+    "nama": "MENTENG",
+    "nama_normal": "Menteng",
+    "level": "kecamatan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3171"
+  },
+  {
+    "id": "317102",
+    "kode": "31.71.02",
+    "kode_tanpa_titik": "317102",
+    "nama": "SAWAH BESAR",
+    "nama_normal": "Sawah Besar",
+    "level": "kecamatan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3171"
+  },
+  {
+    "id": "317107",
+    "kode": "31.71.07",
+    "kode_tanpa_titik": "317107",
+    "nama": "TANAH ABANG",
+    "nama_normal": "Tanah Abang",
+    "level": "kecamatan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3171"
+  },
+  {
+    "id": "317104",
+    "kode": "31.71.04",
+    "kode_tanpa_titik": "317104",
+    "nama": "SENEN",
+    "nama_normal": "Senen",
+    "level": "kecamatan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3171"
+  }
+]

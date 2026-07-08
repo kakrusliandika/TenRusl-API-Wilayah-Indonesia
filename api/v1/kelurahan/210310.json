@@ -1,0 +1,41 @@
+[
+  {
+    "id": "2103102002",
+    "kode": "21.03.10.2002",
+    "kode_tanpa_titik": "2103102002",
+    "nama": "AIR PAYANG",
+    "nama_normal": "Air Payang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2103",
+    "kecamatan_id": "210310",
+    "pos_code": "29789"
+  },
+  {
+    "id": "2103102003",
+    "kode": "21.03.10.2003",
+    "kode_tanpa_titik": "2103102003",
+    "nama": "KADUR",
+    "nama_normal": "Kadur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2103",
+    "kecamatan_id": "210310",
+    "pos_code": "29789"
+  },
+  {
+    "id": "2103102001",
+    "kode": "21.03.10.2001",
+    "kode_tanpa_titik": "2103102001",
+    "nama": "TANJUNG PALA",
+    "nama_normal": "Tanjung Pala",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2103",
+    "kecamatan_id": "210310",
+    "pos_code": "29789"
+  }
+]

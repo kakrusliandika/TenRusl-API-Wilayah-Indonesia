@@ -1,0 +1,72 @@
+[
+  {
+    "id": "711002",
+    "kode": "71.10.02",
+    "kode_tanpa_titik": "711002",
+    "nama": "KOTABUNAN",
+    "nama_normal": "Kotabunan",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7110"
+  },
+  {
+    "id": "711004",
+    "kode": "71.10.04",
+    "kode_tanpa_titik": "711004",
+    "nama": "MODAYAG",
+    "nama_normal": "Modayag",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7110"
+  },
+  {
+    "id": "711005",
+    "kode": "71.10.05",
+    "kode_tanpa_titik": "711005",
+    "nama": "MODAYAG BARAT",
+    "nama_normal": "Modayag Barat",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7110"
+  },
+  {
+    "id": "711007",
+    "kode": "71.10.07",
+    "kode_tanpa_titik": "711007",
+    "nama": "MOOAT",
+    "nama_normal": "Mooat",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7110"
+  },
+  {
+    "id": "711006",
+    "kode": "71.10.06",
+    "kode_tanpa_titik": "711006",
+    "nama": "MOTONGKAD",
+    "nama_normal": "Motongkad",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7110"
+  },
+  {
+    "id": "711003",
+    "kode": "71.10.03",
+    "kode_tanpa_titik": "711003",
+    "nama": "NUANGAN",
+    "nama_normal": "Nuangan",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7110"
+  },
+  {
+    "id": "711001",
+    "kode": "71.10.01",
+    "kode_tanpa_titik": "711001",
+    "nama": "TUTUYAN",
+    "nama_normal": "Tutuyan",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7110"
+  }
+]

@@ -1,0 +1,252 @@
+[
+  {
+    "id": "120917",
+    "kode": "12.09.17",
+    "kode_tanpa_titik": "120917",
+    "nama": "BANDAR PASIR MANDOGE",
+    "nama_normal": "Bandar Pasir Mandoge",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209"
+  },
+  {
+    "id": "120915",
+    "kode": "12.09.15",
+    "kode_tanpa_titik": "120915",
+    "nama": "BANDAR PULAU",
+    "nama_normal": "Bandar Pulau",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209"
+  },
+  {
+    "id": "120916",
+    "kode": "12.09.16",
+    "kode_tanpa_titik": "120916",
+    "nama": "BUNTU PANE",
+    "nama_normal": "Buntu Pane",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209"
+  },
+  {
+    "id": "120919",
+    "kode": "12.09.19",
+    "kode_tanpa_titik": "120919",
+    "nama": "KOTA KISARAN BARAT",
+    "nama_normal": "Kota Kisaran Barat",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209"
+  },
+  {
+    "id": "120920",
+    "kode": "12.09.20",
+    "kode_tanpa_titik": "120920",
+    "nama": "KOTA KISARAN TIMUR",
+    "nama_normal": "Kota Kisaran Timur",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209"
+  },
+  {
+    "id": "120918",
+    "kode": "12.09.18",
+    "kode_tanpa_titik": "120918",
+    "nama": "AEK KUASAN",
+    "nama_normal": "Aek Kuasan",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209"
+  },
+  {
+    "id": "120932",
+    "kode": "12.09.32",
+    "kode_tanpa_titik": "120932",
+    "nama": "AEK LEDONG",
+    "nama_normal": "Aek Ledong",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209"
+  },
+  {
+    "id": "120921",
+    "kode": "12.09.21",
+    "kode_tanpa_titik": "120921",
+    "nama": "AEK SONGSONGAN",
+    "nama_normal": "Aek Songsongan",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209"
+  },
+  {
+    "id": "120913",
+    "kode": "12.09.13",
+    "kode_tanpa_titik": "120913",
+    "nama": "AIR BATU",
+    "nama_normal": "Air Batu",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209"
+  },
+  {
+    "id": "120909",
+    "kode": "12.09.09",
+    "kode_tanpa_titik": "120909",
+    "nama": "AIR JOMAN",
+    "nama_normal": "Air Joman",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209"
+  },
+  {
+    "id": "120908",
+    "kode": "12.09.08",
+    "kode_tanpa_titik": "120908",
+    "nama": "MERANTI",
+    "nama_normal": "Meranti",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209"
+  },
+  {
+    "id": "120914",
+    "kode": "12.09.14",
+    "kode_tanpa_titik": "120914",
+    "nama": "PULAU RAKYAT",
+    "nama_normal": "Pulau Rakyat",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209"
+  },
+  {
+    "id": "120929",
+    "kode": "12.09.29",
+    "kode_tanpa_titik": "120929",
+    "nama": "RAWANG PANCA ARGA",
+    "nama_normal": "Rawang Panca Arga",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209"
+  },
+  {
+    "id": "120922",
+    "kode": "12.09.22",
+    "kode_tanpa_titik": "120922",
+    "nama": "RAHUNING (RAHUNIG)",
+    "nama_normal": "Rahuning (rahunig)",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209"
+  },
+  {
+    "id": "120928",
+    "kode": "12.09.28",
+    "kode_tanpa_titik": "120928",
+    "nama": "SILAU LAUT",
+    "nama_normal": "Silau Laut",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209"
+  },
+  {
+    "id": "120930",
+    "kode": "12.09.30",
+    "kode_tanpa_titik": "120930",
+    "nama": "PULO BANDRING",
+    "nama_normal": "Pulo Bandring",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209"
+  },
+  {
+    "id": "120923",
+    "kode": "12.09.23",
+    "kode_tanpa_titik": "120923",
+    "nama": "SEI DADAP",
+    "nama_normal": "Sei Dadap",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209"
+  },
+  {
+    "id": "120911",
+    "kode": "12.09.11",
+    "kode_tanpa_titik": "120911",
+    "nama": "SEI KEPAYANG",
+    "nama_normal": "Sei Kepayang",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209"
+  },
+  {
+    "id": "120924",
+    "kode": "12.09.24",
+    "kode_tanpa_titik": "120924",
+    "nama": "SEI KEPAYANG BARAT",
+    "nama_normal": "Sei Kepayang Barat",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209"
+  },
+  {
+    "id": "120925",
+    "kode": "12.09.25",
+    "kode_tanpa_titik": "120925",
+    "nama": "SEI KEPAYANG TIMUR",
+    "nama_normal": "Sei Kepayang Timur",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209"
+  },
+  {
+    "id": "120927",
+    "kode": "12.09.27",
+    "kode_tanpa_titik": "120927",
+    "nama": "SETIA JANJI",
+    "nama_normal": "Setia Janji",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209"
+  },
+  {
+    "id": "120912",
+    "kode": "12.09.12",
+    "kode_tanpa_titik": "120912",
+    "nama": "SIMPANG EMPAT",
+    "nama_normal": "Simpang Empat",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209"
+  },
+  {
+    "id": "120926",
+    "kode": "12.09.26",
+    "kode_tanpa_titik": "120926",
+    "nama": "TINGGI RAJA",
+    "nama_normal": "Tinggi Raja",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209"
+  },
+  {
+    "id": "120931",
+    "kode": "12.09.31",
+    "kode_tanpa_titik": "120931",
+    "nama": "TELUK DALAM",
+    "nama_normal": "Teluk Dalam",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209"
+  },
+  {
+    "id": "120910",
+    "kode": "12.09.10",
+    "kode_tanpa_titik": "120910",
+    "nama": "TANJUNG BALAI",
+    "nama_normal": "Tanjung Balai",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209"
+  }
+]

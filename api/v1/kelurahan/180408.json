@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1804082008",
+    "kode": "18.04.08.2008",
+    "kode_tanpa_titik": "1804082008",
+    "nama": "GIHAM SUKAMAJU",
+    "nama_normal": "Giham Sukamaju",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1804",
+    "kecamatan_id": "180408",
+    "pos_code": "34886"
+  },
+  {
+    "id": "1804082001",
+    "kode": "18.04.08.2001",
+    "kode_tanpa_titik": "1804082001",
+    "nama": "PAMPANGAN",
+    "nama_normal": "Pampangan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1804",
+    "kecamatan_id": "180408",
+    "pos_code": "34886"
+  },
+  {
+    "id": "1804081005",
+    "kode": "18.04.08.1005",
+    "kode_tanpa_titik": "1804081005",
+    "nama": "SEKINCAU",
+    "nama_normal": "Sekincau",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1804",
+    "kecamatan_id": "180408",
+    "pos_code": "34886"
+  },
+  {
+    "id": "1804082007",
+    "kode": "18.04.08.2007",
+    "kode_tanpa_titik": "1804082007",
+    "nama": "TIGA JAYA",
+    "nama_normal": "Tiga Jaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1804",
+    "kecamatan_id": "180408",
+    "pos_code": "34886"
+  },
+  {
+    "id": "1804082006",
+    "kode": "18.04.08.2006",
+    "kode_tanpa_titik": "1804082006",
+    "nama": "WASPADA",
+    "nama_normal": "Waspada",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1804",
+    "kecamatan_id": "180408",
+    "pos_code": "34886"
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "3171021001",
+    "kode": "31.71.02.1001",
+    "kode_tanpa_titik": "3171021001",
+    "nama": "PASAR BARU",
+    "nama_normal": "Pasar Baru",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3171",
+    "kecamatan_id": "317102",
+    "pos_code": "10710"
+  },
+  {
+    "id": "3171021004",
+    "kode": "31.71.02.1004",
+    "kode_tanpa_titik": "3171021004",
+    "nama": "GUNUNG SAHARI UTARA",
+    "nama_normal": "Gunung Sahari Utara",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3171",
+    "kecamatan_id": "317102",
+    "pos_code": "10720"
+  },
+  {
+    "id": "3171021002",
+    "kode": "31.71.02.1002",
+    "kode_tanpa_titik": "3171021002",
+    "nama": "KARANG ANYAR",
+    "nama_normal": "Karang Anyar",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3171",
+    "kecamatan_id": "317102",
+    "pos_code": "10740"
+  },
+  {
+    "id": "3171021003",
+    "kode": "31.71.02.1003",
+    "kode_tanpa_titik": "3171021003",
+    "nama": "KARTINI",
+    "nama_normal": "Kartini",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3171",
+    "kecamatan_id": "317102",
+    "pos_code": "10750"
+  },
+  {
+    "id": "3171021005",
+    "kode": "31.71.02.1005",
+    "kode_tanpa_titik": "3171021005",
+    "nama": "MANGGA DUA SELATAN",
+    "nama_normal": "Mangga Dua Selatan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3171",
+    "kecamatan_id": "317102",
+    "pos_code": "10730"
+  }
+]

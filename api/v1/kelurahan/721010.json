@@ -1,0 +1,67 @@
+[
+  {
+    "id": "7210102001",
+    "kode": "72.10.10.2001",
+    "kode_tanpa_titik": "7210102001",
+    "nama": "LAMBARA",
+    "nama_normal": "Lambara",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7210",
+    "kecamatan_id": "721010",
+    "pos_code": "94368"
+  },
+  {
+    "id": "7210102005",
+    "kode": "72.10.10.2005",
+    "kode_tanpa_titik": "7210102005",
+    "nama": "SIBALAYA BARAT",
+    "nama_normal": "Sibalaya Barat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7210",
+    "kecamatan_id": "721010",
+    "pos_code": "94368"
+  },
+  {
+    "id": "7210102002",
+    "kode": "72.10.10.2002",
+    "kode_tanpa_titik": "7210102002",
+    "nama": "SIBALAYA SELATAN",
+    "nama_normal": "Sibalaya Selatan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7210",
+    "kecamatan_id": "721010",
+    "pos_code": "94368"
+  },
+  {
+    "id": "7210102003",
+    "kode": "72.10.10.2003",
+    "kode_tanpa_titik": "7210102003",
+    "nama": "SIBALAYA UTARA",
+    "nama_normal": "Sibalaya Utara",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7210",
+    "kecamatan_id": "721010",
+    "pos_code": "94368"
+  },
+  {
+    "id": "7210102004",
+    "kode": "72.10.10.2004",
+    "kode_tanpa_titik": "7210102004",
+    "nama": "SIBOWI",
+    "nama_normal": "Sibowi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7210",
+    "kecamatan_id": "721010",
+    "pos_code": "94368"
+  }
+]

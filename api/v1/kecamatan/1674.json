@@ -1,0 +1,62 @@
+[
+  {
+    "id": "167403",
+    "kode": "16.74.03",
+    "kode_tanpa_titik": "167403",
+    "nama": "CAMBAI",
+    "nama_normal": "Cambai",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1674"
+  },
+  {
+    "id": "167401",
+    "kode": "16.74.01",
+    "kode_tanpa_titik": "167401",
+    "nama": "PRABUMULIH BARAT",
+    "nama_normal": "Prabumulih Barat",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1674"
+  },
+  {
+    "id": "167406",
+    "kode": "16.74.06",
+    "kode_tanpa_titik": "167406",
+    "nama": "PRABUMULIH SELATAN",
+    "nama_normal": "Prabumulih Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1674"
+  },
+  {
+    "id": "167402",
+    "kode": "16.74.02",
+    "kode_tanpa_titik": "167402",
+    "nama": "PRABUMULIH TIMUR",
+    "nama_normal": "Prabumulih Timur",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1674"
+  },
+  {
+    "id": "167405",
+    "kode": "16.74.05",
+    "kode_tanpa_titik": "167405",
+    "nama": "PRABUMULIH UTARA",
+    "nama_normal": "Prabumulih Utara",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1674"
+  },
+  {
+    "id": "167404",
+    "kode": "16.74.04",
+    "kode_tanpa_titik": "167404",
+    "nama": "RAMBANG KAPAK TENGAH",
+    "nama_normal": "Rambang Kapak Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1674"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1271061004",
+    "kode": "12.71.06.1004",
+    "kode_tanpa_titik": "1271061004",
+    "nama": "KOTA BANGUN",
+    "nama_normal": "Kota Bangun",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1271",
+    "kecamatan_id": "127106",
+    "pos_code": "20243"
+  },
+  {
+    "id": "1271061005",
+    "kode": "12.71.06.1005",
+    "kode_tanpa_titik": "1271061005",
+    "nama": "MABAR",
+    "nama_normal": "Mabar",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1271",
+    "kecamatan_id": "127106",
+    "pos_code": "20242"
+  },
+  {
+    "id": "1271061006",
+    "kode": "12.71.06.1006",
+    "kode_tanpa_titik": "1271061006",
+    "nama": "MABAR HILIR",
+    "nama_normal": "Mabar Hilir",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1271",
+    "kecamatan_id": "127106",
+    "pos_code": "20242"
+  },
+  {
+    "id": "1271061002",
+    "kode": "12.71.06.1002",
+    "kode_tanpa_titik": "1271061002",
+    "nama": "TANJUNG MULIA HILIR",
+    "nama_normal": "Tanjung Mulia Hilir",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1271",
+    "kecamatan_id": "127106",
+    "pos_code": "20241"
+  },
+  {
+    "id": "1271061003",
+    "kode": "12.71.06.1003",
+    "kode_tanpa_titik": "1271061003",
+    "nama": "TANJUNG MULYA (TANJUNG MULIA)",
+    "nama_normal": "Tanjung Mulya (tanjung Mulia)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1271",
+    "kecamatan_id": "127106",
+    "pos_code": "20241"
+  },
+  {
+    "id": "1271061001",
+    "kode": "12.71.06.1001",
+    "kode_tanpa_titik": "1271061001",
+    "nama": "TITIPAPAN (TITI PAPAN)",
+    "nama_normal": "Titipapan (titi Papan)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1271",
+    "kecamatan_id": "127106",
+    "pos_code": "20244"
+  }
+]

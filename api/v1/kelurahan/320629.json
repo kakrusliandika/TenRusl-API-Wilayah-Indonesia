@@ -1,0 +1,67 @@
+[
+  {
+    "id": "3206292001",
+    "kode": "32.06.29.2001",
+    "kode_tanpa_titik": "3206292001",
+    "nama": "CILAMPUNGHILIR",
+    "nama_normal": "Cilampunghilir",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3206",
+    "kecamatan_id": "320629",
+    "pos_code": "46466"
+  },
+  {
+    "id": "3206292004",
+    "kode": "32.06.29.2004",
+    "kode_tanpa_titik": "3206292004",
+    "nama": "CISARUNI",
+    "nama_normal": "Cisaruni",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3206",
+    "kecamatan_id": "320629",
+    "pos_code": "46466"
+  },
+  {
+    "id": "3206292003",
+    "kode": "32.06.29.2003",
+    "kode_tanpa_titik": "3206292003",
+    "nama": "MEKARJAYA",
+    "nama_normal": "Mekarjaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3206",
+    "kecamatan_id": "320629",
+    "pos_code": "46466"
+  },
+  {
+    "id": "3206292005",
+    "kode": "32.06.29.2005",
+    "kode_tanpa_titik": "3206292005",
+    "nama": "PADAKEMBANG",
+    "nama_normal": "Padakembang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3206",
+    "kecamatan_id": "320629",
+    "pos_code": "46466"
+  },
+  {
+    "id": "3206292002",
+    "kode": "32.06.29.2002",
+    "kode_tanpa_titik": "3206292002",
+    "nama": "RANCAPAKU",
+    "nama_normal": "Rancapaku",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3206",
+    "kecamatan_id": "320629",
+    "pos_code": "46466"
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "1906062003",
+    "kode": "19.06.06.2003",
+    "kode_tanpa_titik": "1906062003",
+    "nama": "AIK MADU",
+    "nama_normal": "Aik Madu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1906",
+    "kecamatan_id": "190606",
+    "pos_code": "33563"
+  },
+  {
+    "id": "1906062004",
+    "kode": "19.06.06.2004",
+    "kode_tanpa_titik": "1906062004",
+    "nama": "LINTANG",
+    "nama_normal": "Lintang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1906",
+    "kecamatan_id": "190606",
+    "pos_code": "33563"
+  },
+  {
+    "id": "1906062002",
+    "kode": "19.06.06.2002",
+    "kode_tanpa_titik": "1906062002",
+    "nama": "RENGGIANG",
+    "nama_normal": "Renggiang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1906",
+    "kecamatan_id": "190606",
+    "pos_code": "33563"
+  },
+  {
+    "id": "1906062001",
+    "kode": "19.06.06.2001",
+    "kode_tanpa_titik": "1906062001",
+    "nama": "SIMPANG TIGA",
+    "nama_normal": "Simpang Tiga",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1906",
+    "kecamatan_id": "190606",
+    "pos_code": "33563"
+  }
+]

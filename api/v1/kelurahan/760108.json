@@ -1,0 +1,67 @@
+[
+  {
+    "id": "7601082001",
+    "kode": "76.01.08.2001",
+    "kode_tanpa_titik": "7601082001",
+    "nama": "TIKKE",
+    "nama_normal": "Tikke",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601",
+    "kecamatan_id": "760108",
+    "pos_code": "91579"
+  },
+  {
+    "id": "7601082003",
+    "kode": "76.01.08.2003",
+    "kode_tanpa_titik": "7601082003",
+    "nama": "LARIANG",
+    "nama_normal": "Lariang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601",
+    "kecamatan_id": "760108",
+    "pos_code": "91579"
+  },
+  {
+    "id": "7601082002",
+    "kode": "76.01.08.2002",
+    "kode_tanpa_titik": "7601082002",
+    "nama": "MAKMUR JAYA",
+    "nama_normal": "Makmur Jaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601",
+    "kecamatan_id": "760108",
+    "pos_code": "91579"
+  },
+  {
+    "id": "7601082005",
+    "kode": "76.01.08.2005",
+    "kode_tanpa_titik": "7601082005",
+    "nama": "JENGENG RAYA",
+    "nama_normal": "Jengeng Raya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601",
+    "kecamatan_id": "760108",
+    "pos_code": "91579"
+  },
+  {
+    "id": "7601082004",
+    "kode": "76.01.08.2004",
+    "kode_tanpa_titik": "7601082004",
+    "nama": "PAJALELE (PAKAWA)",
+    "nama_normal": "Pajalele (pakawa)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601",
+    "kecamatan_id": "760108",
+    "pos_code": "91579"
+  }
+]

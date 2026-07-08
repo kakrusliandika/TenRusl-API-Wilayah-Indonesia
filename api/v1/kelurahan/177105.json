@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1771051001",
+    "kode": "17.71.05.1001",
+    "kode_tanpa_titik": "1771051001",
+    "nama": "KANDANG",
+    "nama_normal": "Kandang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771",
+    "kecamatan_id": "177105",
+    "pos_code": "38216"
+  },
+  {
+    "id": "1771051002",
+    "kode": "17.71.05.1002",
+    "kode_tanpa_titik": "1771051002",
+    "nama": "KANDANG MAS",
+    "nama_normal": "Kandang Mas",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771",
+    "kecamatan_id": "177105",
+    "pos_code": "38215"
+  },
+  {
+    "id": "1771051006",
+    "kode": "17.71.05.1006",
+    "kode_tanpa_titik": "1771051006",
+    "nama": "MUARA DUA",
+    "nama_normal": "Muara Dua",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771",
+    "kecamatan_id": "177105",
+    "pos_code": "38215"
+  },
+  {
+    "id": "1771051005",
+    "kode": "17.71.05.1005",
+    "kode_tanpa_titik": "1771051005",
+    "nama": "PADANG SERAI",
+    "nama_normal": "Padang Serai",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771",
+    "kecamatan_id": "177105",
+    "pos_code": "38215"
+  },
+  {
+    "id": "1771051004",
+    "kode": "17.71.05.1004",
+    "kode_tanpa_titik": "1771051004",
+    "nama": "SUMBER JAYA",
+    "nama_normal": "Sumber Jaya",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771",
+    "kecamatan_id": "177105",
+    "pos_code": "38215"
+  },
+  {
+    "id": "1771051003",
+    "kode": "17.71.05.1003",
+    "kode_tanpa_titik": "1771051003",
+    "nama": "TELUK SEPANG",
+    "nama_normal": "Teluk Sepang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771",
+    "kecamatan_id": "177105",
+    "pos_code": "38215"
+  }
+]

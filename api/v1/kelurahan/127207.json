@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1272071002",
+    "kode": "12.72.07.1002",
+    "kode_tanpa_titik": "1272071002",
+    "nama": "BAH KAPUL",
+    "nama_normal": "Bah Kapul",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1272",
+    "kecamatan_id": "127207",
+    "pos_code": "21139"
+  },
+  {
+    "id": "1272071005",
+    "kode": "12.72.07.1005",
+    "kode_tanpa_titik": "1272071005",
+    "nama": "BAH SORMA",
+    "nama_normal": "Bah Sorma",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1272",
+    "kecamatan_id": "127207",
+    "pos_code": "21139"
+  },
+  {
+    "id": "1272071004",
+    "kode": "12.72.07.1004",
+    "kode_tanpa_titik": "1272071004",
+    "nama": "BUKIT SOFA/SHOFA",
+    "nama_normal": "Bukit Sofa/shofa",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1272",
+    "kecamatan_id": "127207",
+    "pos_code": "21137"
+  },
+  {
+    "id": "1272071001",
+    "kode": "12.72.07.1001",
+    "kode_tanpa_titik": "1272071001",
+    "nama": "GURILLA",
+    "nama_normal": "Gurilla",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1272",
+    "kecamatan_id": "127207",
+    "pos_code": "21137"
+  },
+  {
+    "id": "1272071003",
+    "kode": "12.72.07.1003",
+    "kode_tanpa_titik": "1272071003",
+    "nama": "SETIA NEGARA",
+    "nama_normal": "Setia Negara",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1272",
+    "kecamatan_id": "127207",
+    "pos_code": "21137"
+  }
+]

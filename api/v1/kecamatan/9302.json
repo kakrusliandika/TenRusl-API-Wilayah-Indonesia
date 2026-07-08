@@ -1,0 +1,202 @@
+[
+  {
+    "id": "930209",
+    "kode": "93.02.09",
+    "kode_tanpa_titik": "930209",
+    "nama": "ARIMOP",
+    "nama_normal": "Arimop",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9302"
+  },
+  {
+    "id": "930206",
+    "kode": "93.02.06",
+    "kode_tanpa_titik": "930206",
+    "nama": "BOMAKIA",
+    "nama_normal": "Bomakia",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9302"
+  },
+  {
+    "id": "930208",
+    "kode": "93.02.08",
+    "kode_tanpa_titik": "930208",
+    "nama": "INIYANDIT",
+    "nama_normal": "Iniyandit",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9302"
+  },
+  {
+    "id": "930205",
+    "kode": "93.02.05",
+    "kode_tanpa_titik": "930205",
+    "nama": "JAIR",
+    "nama_normal": "Jair",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9302"
+  },
+  {
+    "id": "930213",
+    "kode": "93.02.13",
+    "kode_tanpa_titik": "930213",
+    "nama": "FIRIWAGE",
+    "nama_normal": "Firiwage",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9302"
+  },
+  {
+    "id": "930210",
+    "kode": "93.02.10",
+    "kode_tanpa_titik": "930210",
+    "nama": "FOFI",
+    "nama_normal": "Fofi",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9302"
+  },
+  {
+    "id": "930216",
+    "kode": "93.02.16",
+    "kode_tanpa_titik": "930216",
+    "nama": "KOMBAY",
+    "nama_normal": "Kombay",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9302"
+  },
+  {
+    "id": "930207",
+    "kode": "93.02.07",
+    "kode_tanpa_titik": "930207",
+    "nama": "KOMBUT",
+    "nama_normal": "Kombut",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9302"
+  },
+  {
+    "id": "930211",
+    "kode": "93.02.11",
+    "kode_tanpa_titik": "930211",
+    "nama": "AMBATKWI (AMBATKUI)",
+    "nama_normal": "Ambatkwi (ambatkui)",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9302"
+  },
+  {
+    "id": "930204",
+    "kode": "93.02.04",
+    "kode_tanpa_titik": "930204",
+    "nama": "KOUH",
+    "nama_normal": "Kouh",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9302"
+  },
+  {
+    "id": "930219",
+    "kode": "93.02.19",
+    "kode_tanpa_titik": "930219",
+    "nama": "KI",
+    "nama_normal": "Ki",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9302"
+  },
+  {
+    "id": "930220",
+    "kode": "93.02.20",
+    "kode_tanpa_titik": "930220",
+    "nama": "KAWAGIT",
+    "nama_normal": "Kawagit",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9302"
+  },
+  {
+    "id": "930202",
+    "kode": "93.02.02",
+    "kode_tanpa_titik": "930202",
+    "nama": "MINDIPTANA",
+    "nama_normal": "Mindiptana",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9302"
+  },
+  {
+    "id": "930217",
+    "kode": "93.02.17",
+    "kode_tanpa_titik": "930217",
+    "nama": "NINATI",
+    "nama_normal": "Ninati",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9302"
+  },
+  {
+    "id": "930201",
+    "kode": "93.02.01",
+    "kode_tanpa_titik": "930201",
+    "nama": "MANDOBO",
+    "nama_normal": "Mandobo",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9302"
+  },
+  {
+    "id": "930212",
+    "kode": "93.02.12",
+    "kode_tanpa_titik": "930212",
+    "nama": "MANGGELUM",
+    "nama_normal": "Manggelum",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9302"
+  },
+  {
+    "id": "930215",
+    "kode": "93.02.15",
+    "kode_tanpa_titik": "930215",
+    "nama": "SUBUR",
+    "nama_normal": "Subur",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9302"
+  },
+  {
+    "id": "930218",
+    "kode": "93.02.18",
+    "kode_tanpa_titik": "930218",
+    "nama": "SESNUK",
+    "nama_normal": "Sesnuk",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9302"
+  },
+  {
+    "id": "930214",
+    "kode": "93.02.14",
+    "kode_tanpa_titik": "930214",
+    "nama": "YANIRUMA",
+    "nama_normal": "Yaniruma",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9302"
+  },
+  {
+    "id": "930203",
+    "kode": "93.02.03",
+    "kode_tanpa_titik": "930203",
+    "nama": "WAROPKO",
+    "nama_normal": "Waropko",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9302"
+  }
+]

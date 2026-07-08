@@ -1,0 +1,67 @@
+[
+  {
+    "id": "5321122001",
+    "kode": "53.21.12.2001",
+    "kode_tanpa_titik": "5321122001",
+    "nama": "BABOTIN",
+    "nama_normal": "Babotin",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5321",
+    "kecamatan_id": "532112",
+    "pos_code": "85765"
+  },
+  {
+    "id": "5321122003",
+    "kode": "53.21.12.2003",
+    "kode_tanpa_titik": "5321122003",
+    "nama": "BABOTIN MAEMINA",
+    "nama_normal": "Babotin Maemina",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5321",
+    "kecamatan_id": "532112",
+    "pos_code": "85765"
+  },
+  {
+    "id": "5321122004",
+    "kode": "53.21.12.2004",
+    "kode_tanpa_titik": "5321122004",
+    "nama": "BABOTIN SELATAN",
+    "nama_normal": "Babotin Selatan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5321",
+    "kecamatan_id": "532112",
+    "pos_code": "85765"
+  },
+  {
+    "id": "5321122002",
+    "kode": "53.21.12.2002",
+    "kode_tanpa_titik": "5321122002",
+    "nama": "KEREANA",
+    "nama_normal": "Kereana",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5321",
+    "kecamatan_id": "532112",
+    "pos_code": "85765"
+  },
+  {
+    "id": "5321122005",
+    "kode": "53.21.12.2005",
+    "kode_tanpa_titik": "5321122005",
+    "nama": "TAKARAI",
+    "nama_normal": "Takarai",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5321",
+    "kecamatan_id": "532112",
+    "pos_code": "85765"
+  }
+]

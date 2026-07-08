@@ -1,0 +1,92 @@
+[
+  {
+    "id": "111206",
+    "kode": "11.12.06",
+    "kode_tanpa_titik": "111206",
+    "nama": "BABAH ROT",
+    "nama_normal": "Babah Rot",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1112"
+  },
+  {
+    "id": "111201",
+    "kode": "11.12.01",
+    "kode_tanpa_titik": "111201",
+    "nama": "BLANGPIDIE (BLANG PIDIE)",
+    "nama_normal": "Blangpidie (blang Pidie)",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1112"
+  },
+  {
+    "id": "111208",
+    "kode": "11.12.08",
+    "kode_tanpa_titik": "111208",
+    "nama": "JEUMPA",
+    "nama_normal": "Jeumpa",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1112"
+  },
+  {
+    "id": "111205",
+    "kode": "11.12.05",
+    "kode_tanpa_titik": "111205",
+    "nama": "KUALA BATEE",
+    "nama_normal": "Kuala Batee",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1112"
+  },
+  {
+    "id": "111209",
+    "kode": "11.12.09",
+    "kode_tanpa_titik": "111209",
+    "nama": "LEMBAH SABIL",
+    "nama_normal": "Lembah Sabil",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1112"
+  },
+  {
+    "id": "111203",
+    "kode": "11.12.03",
+    "kode_tanpa_titik": "111203",
+    "nama": "MANGGENG",
+    "nama_normal": "Manggeng",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1112"
+  },
+  {
+    "id": "111207",
+    "kode": "11.12.07",
+    "kode_tanpa_titik": "111207",
+    "nama": "SETIA",
+    "nama_normal": "Setia",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1112"
+  },
+  {
+    "id": "111204",
+    "kode": "11.12.04",
+    "kode_tanpa_titik": "111204",
+    "nama": "SUSOH",
+    "nama_normal": "Susoh",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1112"
+  },
+  {
+    "id": "111202",
+    "kode": "11.12.02",
+    "kode_tanpa_titik": "111202",
+    "nama": "TANGAN-TANGAN",
+    "nama_normal": "Tangan-tangan",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1112"
+  }
+]

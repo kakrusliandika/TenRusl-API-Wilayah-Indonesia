@@ -1,0 +1,54 @@
+[
+  {
+    "id": "7171101004",
+    "kode": "71.71.10.1004",
+    "kode_tanpa_titik": "7171101004",
+    "nama": "ALUNG BANUA",
+    "nama_normal": "Alung Banua",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7171",
+    "kecamatan_id": "717110",
+    "pos_code": "95231"
+  },
+  {
+    "id": "7171101001",
+    "kode": "71.71.10.1001",
+    "kode_tanpa_titik": "7171101001",
+    "nama": "BUNAKEN",
+    "nama_normal": "Bunaken",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7171",
+    "kecamatan_id": "717110",
+    "pos_code": "95246"
+  },
+  {
+    "id": "7171101003",
+    "kode": "71.71.10.1003",
+    "kode_tanpa_titik": "7171101003",
+    "nama": "MANADO TUA DUA",
+    "nama_normal": "Manado Tua Dua",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7171",
+    "kecamatan_id": "717110",
+    "pos_code": "95231"
+  },
+  {
+    "id": "7171101002",
+    "kode": "71.71.10.1002",
+    "kode_tanpa_titik": "7171101002",
+    "nama": "MANADO TUA SATU",
+    "nama_normal": "Manado Tua Satu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7171",
+    "kecamatan_id": "717110",
+    "pos_code": "95231"
+  }
+]

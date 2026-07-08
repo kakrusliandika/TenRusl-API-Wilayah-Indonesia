@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3576031006",
+    "kode": "35.76.03.1006",
+    "kode_tanpa_titik": "3576031006",
+    "nama": "PURWOTENGAH",
+    "nama_normal": "Purwotengah",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3576",
+    "kecamatan_id": "357603",
+    "pos_code": "61311"
+  },
+  {
+    "id": "3576031005",
+    "kode": "35.76.03.1005",
+    "kode_tanpa_titik": "3576031005",
+    "nama": "SENTANAN",
+    "nama_normal": "Sentanan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3576",
+    "kecamatan_id": "357603",
+    "pos_code": "61312"
+  },
+  {
+    "id": "3576031004",
+    "kode": "35.76.03.1004",
+    "kode_tanpa_titik": "3576031004",
+    "nama": "JAGALAN",
+    "nama_normal": "Jagalan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3576",
+    "kecamatan_id": "357603",
+    "pos_code": "61313"
+  },
+  {
+    "id": "3576031001",
+    "kode": "35.76.03.1001",
+    "kode_tanpa_titik": "3576031001",
+    "nama": "KRANGGAN",
+    "nama_normal": "Kranggan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3576",
+    "kecamatan_id": "357603",
+    "pos_code": "61321"
+  },
+  {
+    "id": "3576031003",
+    "kode": "35.76.03.1003",
+    "kode_tanpa_titik": "3576031003",
+    "nama": "MERI",
+    "nama_normal": "Meri",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3576",
+    "kecamatan_id": "357603",
+    "pos_code": "61315"
+  },
+  {
+    "id": "3576031002",
+    "kode": "35.76.03.1002",
+    "kode_tanpa_titik": "3576031002",
+    "nama": "MIJI",
+    "nama_normal": "Miji",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3576",
+    "kecamatan_id": "357603",
+    "pos_code": "61322"
+  }
+]

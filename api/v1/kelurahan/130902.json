@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1309022002",
+    "kode": "13.09.02.2002",
+    "kode_tanpa_titik": "1309022002",
+    "nama": "BERIULOU",
+    "nama_normal": "Beriulou",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1309",
+    "kecamatan_id": "130902",
+    "pos_code": "25392"
+  },
+  {
+    "id": "1309022001",
+    "kode": "13.09.02.2001",
+    "kode_tanpa_titik": "1309022001",
+    "nama": "BOSUA",
+    "nama_normal": "Bosua",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1309",
+    "kecamatan_id": "130902",
+    "pos_code": "25392"
+  },
+  {
+    "id": "1309022004",
+    "kode": "13.09.02.2004",
+    "kode_tanpa_titik": "1309022004",
+    "nama": "MARA",
+    "nama_normal": "Mara",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1309",
+    "kecamatan_id": "130902",
+    "pos_code": "25392"
+  },
+  {
+    "id": "1309022007",
+    "kode": "13.09.02.2007",
+    "kode_tanpa_titik": "1309022007",
+    "nama": "MATOBE (MATOBEK)",
+    "nama_normal": "Matobe (matobek)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1309",
+    "kecamatan_id": "130902",
+    "pos_code": "25392"
+  },
+  {
+    "id": "1309022003",
+    "kode": "13.09.02.2003",
+    "kode_tanpa_titik": "1309022003",
+    "nama": "NEMNEMLELEU (NEM-NEM LELEU)",
+    "nama_normal": "Nemnemleleu (nem-nem Leleu)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1309",
+    "kecamatan_id": "130902",
+    "pos_code": "25392"
+  },
+  {
+    "id": "1309022008",
+    "kode": "13.09.02.2008",
+    "kode_tanpa_titik": "1309022008",
+    "nama": "SAUREINU (SAUREINUK)",
+    "nama_normal": "Saureinu (saureinuk)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1309",
+    "kecamatan_id": "130902",
+    "pos_code": "25392"
+  },
+  {
+    "id": "1309022006",
+    "kode": "13.09.02.2006",
+    "kode_tanpa_titik": "1309022006",
+    "nama": "SIOBAN",
+    "nama_normal": "Sioban",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1309",
+    "kecamatan_id": "130902",
+    "pos_code": "25392"
+  }
+]

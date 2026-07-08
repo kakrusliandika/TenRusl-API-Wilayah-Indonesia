@@ -1,0 +1,93 @@
+[
+  {
+    "id": "8101122001",
+    "kode": "81.01.12.2001",
+    "kode_tanpa_titik": "8101122001",
+    "nama": "BOOI",
+    "nama_normal": "Booi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8101",
+    "kecamatan_id": "810112",
+    "pos_code": "97584"
+  },
+  {
+    "id": "8101122004",
+    "kode": "81.01.12.2004",
+    "kode_tanpa_titik": "8101122004",
+    "nama": "HARIA",
+    "nama_normal": "Haria",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8101",
+    "kecamatan_id": "810112",
+    "pos_code": "97584"
+  },
+  {
+    "id": "8101122006",
+    "kode": "81.01.12.2006",
+    "kode_tanpa_titik": "8101122006",
+    "nama": "KULUR",
+    "nama_normal": "Kulur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8101",
+    "kecamatan_id": "810112",
+    "pos_code": "97584"
+  },
+  {
+    "id": "8101122002",
+    "kode": "81.01.12.2002",
+    "kode_tanpa_titik": "8101122002",
+    "nama": "PAPERU",
+    "nama_normal": "Paperu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8101",
+    "kecamatan_id": "810112",
+    "pos_code": "97584"
+  },
+  {
+    "id": "8101122005",
+    "kode": "81.01.12.2005",
+    "kode_tanpa_titik": "8101122005",
+    "nama": "PORTO (PORTHO)",
+    "nama_normal": "Porto (portho)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8101",
+    "kecamatan_id": "810112",
+    "pos_code": "97584"
+  },
+  {
+    "id": "8101122012",
+    "kode": "81.01.12.2012",
+    "kode_tanpa_titik": "8101122012",
+    "nama": "SAPARUA",
+    "nama_normal": "Saparua",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8101",
+    "kecamatan_id": "810112",
+    "pos_code": "97584"
+  },
+  {
+    "id": "8101122003",
+    "kode": "81.01.12.2003",
+    "kode_tanpa_titik": "8101122003",
+    "nama": "TIOUW",
+    "nama_normal": "Tiouw",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8101",
+    "kecamatan_id": "810112",
+    "pos_code": "97584"
+  }
+]

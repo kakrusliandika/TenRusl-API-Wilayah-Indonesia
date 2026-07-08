@@ -1,6 +1,6 @@
-MIT License
+# MIT License
 
-Copyright (c) 2026 Andika Rusli
+Copyright (c) 2024-2026 TenRusl
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +19,31 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+## Data Source Attribution
+
+The wilayah (regional) data used in this API is sourced from the official
+Indonesian government open data portal. The data is provided under the
+[Creative Commons Attribution (CC BY)](https://creativecommons.org/licenses/by/4.0/)
+license.
+
+When using this API or the underlying data, please provide appropriate
+attribution to the original data source.
+
+---
+
+## Third-Party Licenses
+
+This project uses the following open-source dependencies:
+
+- **TypeScript** - Apache-2.0
+- **Vitest** - MIT
+- **tsx** - MIT
+- **ts-node** - MIT
+- **Wrangler** - MIT
+- **@vercel/node** - MIT
+
+For full license texts of dependencies, please refer to their respective
+repositories.

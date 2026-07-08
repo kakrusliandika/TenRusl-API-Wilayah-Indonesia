@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3213122009",
+    "kode": "32.13.12.2009",
+    "kode_tanpa_titik": "3213122009",
+    "nama": "BUNIHAYU",
+    "nama_normal": "Bunihayu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3213",
+    "kecamatan_id": "321312",
+    "pos_code": "41281"
+  },
+  {
+    "id": "3213122007",
+    "kode": "32.13.12.2007",
+    "kode_tanpa_titik": "3213122007",
+    "nama": "CURUGRENDENG",
+    "nama_normal": "Curugrendeng",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3213",
+    "kecamatan_id": "321312",
+    "pos_code": "41281"
+  },
+  {
+    "id": "3213122017",
+    "kode": "32.13.12.2017",
+    "kode_tanpa_titik": "3213122017",
+    "nama": "JALANCAGAK",
+    "nama_normal": "Jalancagak",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3213",
+    "kecamatan_id": "321312",
+    "pos_code": "41281"
+  },
+  {
+    "id": "3213122011",
+    "kode": "32.13.12.2011",
+    "kode_tanpa_titik": "3213122011",
+    "nama": "KUMPAY",
+    "nama_normal": "Kumpay",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3213",
+    "kecamatan_id": "321312",
+    "pos_code": "41281"
+  },
+  {
+    "id": "3213122012",
+    "kode": "32.13.12.2012",
+    "kode_tanpa_titik": "3213122012",
+    "nama": "SARIREJA",
+    "nama_normal": "Sarireja",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3213",
+    "kecamatan_id": "321312",
+    "pos_code": "41281"
+  },
+  {
+    "id": "3213122008",
+    "kode": "32.13.12.2008",
+    "kode_tanpa_titik": "3213122008",
+    "nama": "TAMBAKAN",
+    "nama_normal": "Tambakan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3213",
+    "kecamatan_id": "321312",
+    "pos_code": "41281"
+  },
+  {
+    "id": "3213122014",
+    "kode": "32.13.12.2014",
+    "kode_tanpa_titik": "3213122014",
+    "nama": "TAMBAKMEKAR",
+    "nama_normal": "Tambakmekar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3213",
+    "kecamatan_id": "321312",
+    "pos_code": "41281"
+  }
+]

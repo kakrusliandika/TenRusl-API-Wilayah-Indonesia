@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1271041005",
+    "kode": "12.71.04.1005",
+    "kode_tanpa_titik": "1271041005",
+    "nama": "BINJAI",
+    "nama_normal": "Binjai",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1271",
+    "kecamatan_id": "127104",
+    "pos_code": "20228"
+  },
+  {
+    "id": "1271041004",
+    "kode": "12.71.04.1004",
+    "kode_tanpa_titik": "1271041004",
+    "nama": "DENAI",
+    "nama_normal": "Denai",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1271",
+    "kecamatan_id": "127104",
+    "pos_code": "20227"
+  },
+  {
+    "id": "1271041006",
+    "kode": "12.71.04.1006",
+    "kode_tanpa_titik": "1271041006",
+    "nama": "MEDAN TENGGARA",
+    "nama_normal": "Medan Tenggara",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1271",
+    "kecamatan_id": "127104",
+    "pos_code": "20228"
+  },
+  {
+    "id": "1271041001",
+    "kode": "12.71.04.1001",
+    "kode_tanpa_titik": "1271041001",
+    "nama": "TEGAL SARI MANDALA I",
+    "nama_normal": "Tegal Sari Mandala I",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1271",
+    "kecamatan_id": "127104",
+    "pos_code": "20226"
+  },
+  {
+    "id": "1271041002",
+    "kode": "12.71.04.1002",
+    "kode_tanpa_titik": "1271041002",
+    "nama": "TEGAL SARI MANDALA II",
+    "nama_normal": "Tegal Sari Mandala Ii",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1271",
+    "kecamatan_id": "127104",
+    "pos_code": "20226"
+  },
+  {
+    "id": "1271041003",
+    "kode": "12.71.04.1003",
+    "kode_tanpa_titik": "1271041003",
+    "nama": "TEGAL SARI MANDALA III",
+    "nama_normal": "Tegal Sari Mandala Iii",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1271",
+    "kecamatan_id": "127104",
+    "pos_code": "20226"
+  }
+]

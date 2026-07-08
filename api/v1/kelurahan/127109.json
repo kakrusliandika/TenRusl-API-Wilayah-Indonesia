@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1271091001",
+    "kode": "12.71.09.1001",
+    "kode_tanpa_titik": "1271091001",
+    "nama": "AMPLAS",
+    "nama_normal": "Amplas",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1271",
+    "kecamatan_id": "127109",
+    "pos_code": "20229"
+  },
+  {
+    "id": "1271091007",
+    "kode": "12.71.09.1007",
+    "kode_tanpa_titik": "1271091007",
+    "nama": "BANGUN MULIA",
+    "nama_normal": "Bangun Mulia",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1271",
+    "kecamatan_id": "127109",
+    "pos_code": "20149"
+  },
+  {
+    "id": "1271091004",
+    "kode": "12.71.09.1004",
+    "kode_tanpa_titik": "1271091004",
+    "nama": "HARJOSARI I",
+    "nama_normal": "Harjosari I",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1271",
+    "kecamatan_id": "127109",
+    "pos_code": "20147"
+  },
+  {
+    "id": "1271091005",
+    "kode": "12.71.09.1005",
+    "kode_tanpa_titik": "1271091005",
+    "nama": "HARJOSARI II",
+    "nama_normal": "Harjosari Ii",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1271",
+    "kecamatan_id": "127109",
+    "pos_code": "20147"
+  },
+  {
+    "id": "1271091002",
+    "kode": "12.71.09.1002",
+    "kode_tanpa_titik": "1271091002",
+    "nama": "SITIREJO II",
+    "nama_normal": "Sitirejo Ii",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1271",
+    "kecamatan_id": "127109",
+    "pos_code": "20219"
+  },
+  {
+    "id": "1271091003",
+    "kode": "12.71.09.1003",
+    "kode_tanpa_titik": "1271091003",
+    "nama": "SITIREJO III",
+    "nama_normal": "Sitirejo Iii",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1271",
+    "kecamatan_id": "127109",
+    "pos_code": "20219"
+  },
+  {
+    "id": "1271091006",
+    "kode": "12.71.09.1006",
+    "kode_tanpa_titik": "1271091006",
+    "nama": "TIMBANG DELI",
+    "nama_normal": "Timbang Deli",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1271",
+    "kecamatan_id": "127109",
+    "pos_code": "20148"
+  }
+]

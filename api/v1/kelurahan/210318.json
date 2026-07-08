@@ -1,0 +1,54 @@
+[
+  {
+    "id": "2103182001",
+    "kode": "21.03.18.2001",
+    "kode_tanpa_titik": "2103182001",
+    "nama": "CEMAGA",
+    "nama_normal": "Cemaga",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2103",
+    "kecamatan_id": "210318",
+    "pos_code": "29783"
+  },
+  {
+    "id": "2103182002",
+    "kode": "21.03.18.2002",
+    "kode_tanpa_titik": "2103182002",
+    "nama": "CEMAGA SELATAN",
+    "nama_normal": "Cemaga Selatan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2103",
+    "kecamatan_id": "210318",
+    "pos_code": "29783"
+  },
+  {
+    "id": "2103182004",
+    "kode": "21.03.18.2004",
+    "kode_tanpa_titik": "2103182004",
+    "nama": "CEMAGA TENGAH",
+    "nama_normal": "Cemaga Tengah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2103",
+    "kecamatan_id": "210318",
+    "pos_code": "29783"
+  },
+  {
+    "id": "2103182003",
+    "kode": "21.03.18.2003",
+    "kode_tanpa_titik": "2103182003",
+    "nama": "CEMAGA UTARA",
+    "nama_normal": "Cemaga Utara",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2103",
+    "kecamatan_id": "210318",
+    "pos_code": "29783"
+  }
+]

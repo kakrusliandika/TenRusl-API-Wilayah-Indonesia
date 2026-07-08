@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3215042004",
+    "kode": "32.15.04.2004",
+    "kode_tanpa_titik": "3215042004",
+    "nama": "KUTAMEKAR",
+    "nama_normal": "Kutamekar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3215",
+    "kecamatan_id": "321504",
+    "pos_code": "41363"
+  },
+  {
+    "id": "3215042005",
+    "kode": "32.15.04.2005",
+    "kode_tanpa_titik": "3215042005",
+    "nama": "KUTANEGARA",
+    "nama_normal": "Kutanegara",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3215",
+    "kecamatan_id": "321504",
+    "pos_code": "41363"
+  },
+  {
+    "id": "3215042001",
+    "kode": "32.15.04.2001",
+    "kode_tanpa_titik": "3215042001",
+    "nama": "KUTAPOHACI",
+    "nama_normal": "Kutapohaci",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3215",
+    "kecamatan_id": "321504",
+    "pos_code": "41363"
+  },
+  {
+    "id": "3215042006",
+    "kode": "32.15.04.2006",
+    "kode_tanpa_titik": "3215042006",
+    "nama": "MULYASARI",
+    "nama_normal": "Mulyasari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3215",
+    "kecamatan_id": "321504",
+    "pos_code": "41363"
+  },
+  {
+    "id": "3215042007",
+    "kode": "32.15.04.2007",
+    "kode_tanpa_titik": "3215042007",
+    "nama": "MULYASEJATI",
+    "nama_normal": "Mulyasejati",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3215",
+    "kecamatan_id": "321504",
+    "pos_code": "41363"
+  },
+  {
+    "id": "3215042003",
+    "kode": "32.15.04.2003",
+    "kode_tanpa_titik": "3215042003",
+    "nama": "PARUNGMULYA",
+    "nama_normal": "Parungmulya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3215",
+    "kecamatan_id": "321504",
+    "pos_code": "41363"
+  },
+  {
+    "id": "3215042008",
+    "kode": "32.15.04.2008",
+    "kode_tanpa_titik": "3215042008",
+    "nama": "TEGALLEGA (TEGALEGA)",
+    "nama_normal": "Tegallega (tegalega)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3215",
+    "kecamatan_id": "321504",
+    "pos_code": "41363"
+  }
+]

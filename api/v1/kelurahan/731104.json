@@ -1,0 +1,93 @@
+[
+  {
+    "id": "7311042005",
+    "kode": "73.11.04.2005",
+    "kode_tanpa_titik": "7311042005",
+    "nama": "AJAKKANG",
+    "nama_normal": "Ajakkang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7311",
+    "kecamatan_id": "731104",
+    "pos_code": "90752"
+  },
+  {
+    "id": "7311042007",
+    "kode": "73.11.04.2007",
+    "kode_tanpa_titik": "7311042007",
+    "nama": "BATUPUTE",
+    "nama_normal": "Batupute",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7311",
+    "kecamatan_id": "731104",
+    "pos_code": "90752"
+  },
+  {
+    "id": "7311041001",
+    "kode": "73.11.04.1001",
+    "kode_tanpa_titik": "7311041001",
+    "nama": "KIRU-KIRU",
+    "nama_normal": "Kiru-kiru",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7311",
+    "kecamatan_id": "731104",
+    "pos_code": "90752"
+  },
+  {
+    "id": "7311042003",
+    "kode": "73.11.04.2003",
+    "kode_tanpa_titik": "7311042003",
+    "nama": "LAWALLU",
+    "nama_normal": "Lawallu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7311",
+    "kecamatan_id": "731104",
+    "pos_code": "90752"
+  },
+  {
+    "id": "7311041002",
+    "kode": "73.11.04.1002",
+    "kode_tanpa_titik": "7311041002",
+    "nama": "MANGKOSO",
+    "nama_normal": "Mangkoso",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7311",
+    "kecamatan_id": "731104",
+    "pos_code": "90752"
+  },
+  {
+    "id": "7311042004",
+    "kode": "73.11.04.2004",
+    "kode_tanpa_titik": "7311042004",
+    "nama": "PACCEKKE",
+    "nama_normal": "Paccekke",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7311",
+    "kecamatan_id": "731104",
+    "pos_code": "90752"
+  },
+  {
+    "id": "7311042006",
+    "kode": "73.11.04.2006",
+    "kode_tanpa_titik": "7311042006",
+    "nama": "SIDDO",
+    "nama_normal": "Siddo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7311",
+    "kecamatan_id": "731104",
+    "pos_code": "90752"
+  }
+]

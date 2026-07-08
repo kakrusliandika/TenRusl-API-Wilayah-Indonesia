@@ -1,0 +1,242 @@
+[
+  {
+    "id": "7306",
+    "kode": "73.06",
+    "kode_tanpa_titik": "7306",
+    "nama": "GOWA",
+    "nama_normal": "Gowa",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "73"
+  },
+  {
+    "id": "7303",
+    "kode": "73.03",
+    "kode_tanpa_titik": "7303",
+    "nama": "BANTAENG",
+    "nama_normal": "Bantaeng",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "73"
+  },
+  {
+    "id": "7311",
+    "kode": "73.11",
+    "kode_tanpa_titik": "7311",
+    "nama": "BARRU",
+    "nama_normal": "Barru",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "73"
+  },
+  {
+    "id": "7314",
+    "kode": "73.14",
+    "kode_tanpa_titik": "7314",
+    "nama": "SIDENRENG RAPPANG",
+    "nama_normal": "Sidenreng Rappang",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "73"
+  },
+  {
+    "id": "7307",
+    "kode": "73.07",
+    "kode_tanpa_titik": "7307",
+    "nama": "SINJAI",
+    "nama_normal": "Sinjai",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "73"
+  },
+  {
+    "id": "7304",
+    "kode": "73.04",
+    "kode_tanpa_titik": "7304",
+    "nama": "JENEPONTO",
+    "nama_normal": "Jeneponto",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "73"
+  },
+  {
+    "id": "7312",
+    "kode": "73.12",
+    "kode_tanpa_titik": "7312",
+    "nama": "SOPPENG",
+    "nama_normal": "Soppeng",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "73"
+  },
+  {
+    "id": "7308",
+    "kode": "73.08",
+    "kode_tanpa_titik": "7308",
+    "nama": "BONE",
+    "nama_normal": "Bone",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "73"
+  },
+  {
+    "id": "7302",
+    "kode": "73.02",
+    "kode_tanpa_titik": "7302",
+    "nama": "BULUKUMBA",
+    "nama_normal": "Bulukumba",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "73"
+  },
+  {
+    "id": "7301",
+    "kode": "73.01",
+    "kode_tanpa_titik": "7301",
+    "nama": "KEPULAUAN SELAYAR",
+    "nama_normal": "Kepulauan Selayar",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "73"
+  },
+  {
+    "id": "7305",
+    "kode": "73.05",
+    "kode_tanpa_titik": "7305",
+    "nama": "TAKALAR",
+    "nama_normal": "Takalar",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "73"
+  },
+  {
+    "id": "7318",
+    "kode": "73.18",
+    "kode_tanpa_titik": "7318",
+    "nama": "TANA TORAJA",
+    "nama_normal": "Tana Toraja",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "73"
+  },
+  {
+    "id": "7316",
+    "kode": "73.16",
+    "kode_tanpa_titik": "7316",
+    "nama": "ENREKANG",
+    "nama_normal": "Enrekang",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "73"
+  },
+  {
+    "id": "7326",
+    "kode": "73.26",
+    "kode_tanpa_titik": "7326",
+    "nama": "TORAJA UTARA",
+    "nama_normal": "Toraja Utara",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "73"
+  },
+  {
+    "id": "7313",
+    "kode": "73.13",
+    "kode_tanpa_titik": "7313",
+    "nama": "WAJO",
+    "nama_normal": "Wajo",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "73"
+  },
+  {
+    "id": "7317",
+    "kode": "73.17",
+    "kode_tanpa_titik": "7317",
+    "nama": "LUWU",
+    "nama_normal": "Luwu",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "73"
+  },
+  {
+    "id": "7324",
+    "kode": "73.24",
+    "kode_tanpa_titik": "7324",
+    "nama": "LUWU TIMUR",
+    "nama_normal": "Luwu Timur",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "73"
+  },
+  {
+    "id": "7322",
+    "kode": "73.22",
+    "kode_tanpa_titik": "7322",
+    "nama": "LUWU UTARA",
+    "nama_normal": "Luwu Utara",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "73"
+  },
+  {
+    "id": "7371",
+    "kode": "73.71",
+    "kode_tanpa_titik": "7371",
+    "nama": "MAKASSAR",
+    "nama_normal": "Makassar",
+    "jenis": "kota",
+    "level": "kabupaten",
+    "provinsi_id": "73"
+  },
+  {
+    "id": "7309",
+    "kode": "73.09",
+    "kode_tanpa_titik": "7309",
+    "nama": "MAROS",
+    "nama_normal": "Maros",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "73"
+  },
+  {
+    "id": "7373",
+    "kode": "73.73",
+    "kode_tanpa_titik": "7373",
+    "nama": "PALOPO",
+    "nama_normal": "Palopo",
+    "jenis": "kota",
+    "level": "kabupaten",
+    "provinsi_id": "73"
+  },
+  {
+    "id": "7310",
+    "kode": "73.10",
+    "kode_tanpa_titik": "7310",
+    "nama": "PANGKAJENE KEPULAUAN",
+    "nama_normal": "Pangkajene Kepulauan",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "73"
+  },
+  {
+    "id": "7372",
+    "kode": "73.72",
+    "kode_tanpa_titik": "7372",
+    "nama": "PARE PARE",
+    "nama_normal": "Pare Pare",
+    "jenis": "kota",
+    "level": "kabupaten",
+    "provinsi_id": "73"
+  },
+  {
+    "id": "7315",
+    "kode": "73.15",
+    "kode_tanpa_titik": "7315",
+    "nama": "PINRANG",
+    "nama_normal": "Pinrang",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "73"
+  }
+]

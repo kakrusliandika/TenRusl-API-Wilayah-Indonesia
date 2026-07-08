@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1671021002",
+    "kode": "16.71.02.1002",
+    "kode_tanpa_titik": "1671021002",
+    "nama": "1 ULU",
+    "nama_normal": "1 Ulu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1671",
+    "kecamatan_id": "167102",
+    "pos_code": "30257"
+  },
+  {
+    "id": "1671021003",
+    "kode": "16.71.02.1003",
+    "kode_tanpa_titik": "1671021003",
+    "nama": "2 ULU",
+    "nama_normal": "2 Ulu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1671",
+    "kecamatan_id": "167102",
+    "pos_code": "30257"
+  },
+  {
+    "id": "1671021004",
+    "kode": "16.71.02.1004",
+    "kode_tanpa_titik": "1671021004",
+    "nama": "3 / 4 ULU (3-4 ULU)",
+    "nama_normal": "3 / 4 Ulu (3-4 Ulu)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1671",
+    "kecamatan_id": "167102",
+    "pos_code": "30255"
+  },
+  {
+    "id": "1671021005",
+    "kode": "16.71.02.1005",
+    "kode_tanpa_titik": "1671021005",
+    "nama": "5 ULU",
+    "nama_normal": "5 Ulu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1671",
+    "kecamatan_id": "167102",
+    "pos_code": "30254"
+  },
+  {
+    "id": "1671021006",
+    "kode": "16.71.02.1006",
+    "kode_tanpa_titik": "1671021006",
+    "nama": "7 ULU",
+    "nama_normal": "7 Ulu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1671",
+    "kecamatan_id": "167102",
+    "pos_code": "30253"
+  }
+]

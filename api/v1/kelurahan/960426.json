@@ -1,0 +1,93 @@
+[
+  {
+    "id": "9604262004",
+    "kode": "96.04.26.2004",
+    "kode_tanpa_titik": "9604262004",
+    "nama": "SIRANGGO",
+    "nama_normal": "Siranggo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9604",
+    "kecamatan_id": "960426",
+    "pos_code": "98226"
+  },
+  {
+    "id": "9604262003",
+    "kode": "96.04.26.2003",
+    "kode_tanpa_titik": "9604262003",
+    "nama": "HAEMARAN",
+    "nama_normal": "Haemaran",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9604",
+    "kecamatan_id": "960426",
+    "pos_code": "98226"
+  },
+  {
+    "id": "9604262002",
+    "kode": "96.04.26.2002",
+    "kode_tanpa_titik": "9604262002",
+    "nama": "IKANA",
+    "nama_normal": "Ikana",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9604",
+    "kecamatan_id": "960426",
+    "pos_code": "98226"
+  },
+  {
+    "id": "9604262007",
+    "kode": "96.04.26.2007",
+    "kode_tanpa_titik": "9604262007",
+    "nama": "MAKARORO",
+    "nama_normal": "Makaroro",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9604",
+    "kecamatan_id": "960426",
+    "pos_code": "98226"
+  },
+  {
+    "id": "9604262005",
+    "kode": "96.04.26.2005",
+    "kode_tanpa_titik": "9604262005",
+    "nama": "MOGATEMIN",
+    "nama_normal": "Mogatemin",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9604",
+    "kecamatan_id": "960426",
+    "pos_code": "98226"
+  },
+  {
+    "id": "9604262001",
+    "kode": "96.04.26.2001",
+    "kode_tanpa_titik": "9604262001",
+    "nama": "MUKAMAT",
+    "nama_normal": "Mukamat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9604",
+    "kecamatan_id": "960426",
+    "pos_code": "98226"
+  },
+  {
+    "id": "9604262006",
+    "kode": "96.04.26.2006",
+    "kode_tanpa_titik": "9604262006",
+    "nama": "ONIMSEFA",
+    "nama_normal": "Onimsefa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9604",
+    "kecamatan_id": "960426",
+    "pos_code": "98226"
+  }
+]

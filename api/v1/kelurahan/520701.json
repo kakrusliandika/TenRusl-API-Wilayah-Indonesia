@@ -1,0 +1,54 @@
+[
+  {
+    "id": "5207012002",
+    "kode": "52.07.01.2002",
+    "kode_tanpa_titik": "5207012002",
+    "nama": "BELO",
+    "nama_normal": "Belo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5207",
+    "kecamatan_id": "520701",
+    "pos_code": "84456"
+  },
+  {
+    "id": "5207012003",
+    "kode": "52.07.01.2003",
+    "kode_tanpa_titik": "5207012003",
+    "nama": "BERU",
+    "nama_normal": "Beru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5207",
+    "kecamatan_id": "520701",
+    "pos_code": "84456"
+  },
+  {
+    "id": "5207012009",
+    "kode": "52.07.01.2009",
+    "kode_tanpa_titik": "5207012009",
+    "nama": "DASAN ANYAR",
+    "nama_normal": "Dasan Anyar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5207",
+    "kecamatan_id": "520701",
+    "pos_code": "84456"
+  },
+  {
+    "id": "5207012001",
+    "kode": "52.07.01.2001",
+    "kode_tanpa_titik": "5207012001",
+    "nama": "GOA",
+    "nama_normal": "Goa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5207",
+    "kecamatan_id": "520701",
+    "pos_code": "84456"
+  }
+]

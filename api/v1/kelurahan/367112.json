@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3671121002",
+    "kode": "36.71.12.1002",
+    "kode_tanpa_titik": "3671121002",
+    "nama": "KARANG MULYA",
+    "nama_normal": "Karang Mulya",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3671",
+    "kecamatan_id": "367112",
+    "pos_code": "15157"
+  },
+  {
+    "id": "3671121001",
+    "kode": "36.71.12.1001",
+    "kode_tanpa_titik": "3671121001",
+    "nama": "KARANG TENGAH",
+    "nama_normal": "Karang Tengah",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3671",
+    "kecamatan_id": "367112",
+    "pos_code": "15157"
+  },
+  {
+    "id": "3671121005",
+    "kode": "36.71.12.1005",
+    "kode_tanpa_titik": "3671121005",
+    "nama": "KARANG TIMUR",
+    "nama_normal": "Karang Timur",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3671",
+    "kecamatan_id": "367112",
+    "pos_code": "15157"
+  },
+  {
+    "id": "3671121006",
+    "kode": "36.71.12.1006",
+    "kode_tanpa_titik": "3671121006",
+    "nama": "PADURENAN (PEDURENAN)",
+    "nama_normal": "Padurenan (pedurenan)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3671",
+    "kecamatan_id": "367112",
+    "pos_code": "15159"
+  },
+  {
+    "id": "3671121007",
+    "kode": "36.71.12.1007",
+    "kode_tanpa_titik": "3671121007",
+    "nama": "PARUNG JAYA",
+    "nama_normal": "Parung Jaya",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3671",
+    "kecamatan_id": "367112",
+    "pos_code": "15159"
+  },
+  {
+    "id": "3671121003",
+    "kode": "36.71.12.1003",
+    "kode_tanpa_titik": "3671121003",
+    "nama": "PONDOK BAHAR",
+    "nama_normal": "Pondok Bahar",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3671",
+    "kecamatan_id": "367112",
+    "pos_code": "15159"
+  },
+  {
+    "id": "3671121004",
+    "kode": "36.71.12.1004",
+    "kode_tanpa_titik": "3671121004",
+    "nama": "PONDOK PUCUNG",
+    "nama_normal": "Pondok Pucung",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3671",
+    "kecamatan_id": "367112",
+    "pos_code": "15158"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "810109",
+    "kode": "81.01.09",
+    "kode_tanpa_titik": "810109",
+    "nama": "BANDA",
+    "nama_normal": "Banda",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8101"
+  },
+  {
+    "id": "810101",
+    "kode": "81.01.01",
+    "kode_tanpa_titik": "810101",
+    "nama": "AMAHAI",
+    "nama_normal": "Amahai",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8101"
+  },
+  {
+    "id": "810117",
+    "kode": "81.01.17",
+    "kode_tanpa_titik": "810117",
+    "nama": "KOTA MASOHI",
+    "nama_normal": "Kota Masohi",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8101"
+  },
+  {
+    "id": "810115",
+    "kode": "81.01.15",
+    "kode_tanpa_titik": "810115",
+    "nama": "LEIHITU",
+    "nama_normal": "Leihitu",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8101"
+  },
+  {
+    "id": "810122",
+    "kode": "81.01.22",
+    "kode_tanpa_titik": "810122",
+    "nama": "LEIHITU BARAT",
+    "nama_normal": "Leihitu Barat",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8101"
+  },
+  {
+    "id": "810116",
+    "kode": "81.01.16",
+    "kode_tanpa_titik": "810116",
+    "nama": "NUSA LAUT",
+    "nama_normal": "Nusa Laut",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8101"
+  },
+  {
+    "id": "810113",
+    "kode": "81.01.13",
+    "kode_tanpa_titik": "810113",
+    "nama": "PULAU HARUKU",
+    "nama_normal": "Pulau Haruku",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8101"
+  },
+  {
+    "id": "810112",
+    "kode": "81.01.12",
+    "kode_tanpa_titik": "810112",
+    "nama": "SAPARUA",
+    "nama_normal": "Saparua",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8101"
+  },
+  {
+    "id": "810126",
+    "kode": "81.01.26",
+    "kode_tanpa_titik": "810126",
+    "nama": "SAPARUA TIMUR",
+    "nama_normal": "Saparua Timur",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8101"
+  },
+  {
+    "id": "810114",
+    "kode": "81.01.14",
+    "kode_tanpa_titik": "810114",
+    "nama": "SALAHUTU",
+    "nama_normal": "Salahutu",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8101"
+  },
+  {
+    "id": "810106",
+    "kode": "81.01.06",
+    "kode_tanpa_titik": "810106",
+    "nama": "SERAM UTARA",
+    "nama_normal": "Seram Utara",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8101"
+  },
+  {
+    "id": "810120",
+    "kode": "81.01.20",
+    "kode_tanpa_titik": "810120",
+    "nama": "SERAM UTARA BARAT",
+    "nama_normal": "Seram Utara Barat",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8101"
+  },
+  {
+    "id": "810125",
+    "kode": "81.01.25",
+    "kode_tanpa_titik": "810125",
+    "nama": "SERAM UTARA TIMUR KOBI",
+    "nama_normal": "Seram Utara Timur Kobi",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8101"
+  },
+  {
+    "id": "810124",
+    "kode": "81.01.24",
+    "kode_tanpa_titik": "810124",
+    "nama": "SERAM UTARA TIMUR SETI",
+    "nama_normal": "Seram Utara Timur Seti",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8101"
+  },
+  {
+    "id": "810121",
+    "kode": "81.01.21",
+    "kode_tanpa_titik": "810121",
+    "nama": "TELUK ELPAPUTIH",
+    "nama_normal": "Teluk Elpaputih",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8101"
+  },
+  {
+    "id": "810111",
+    "kode": "81.01.11",
+    "kode_tanpa_titik": "810111",
+    "nama": "TEHORU",
+    "nama_normal": "Tehoru",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8101"
+  },
+  {
+    "id": "810102",
+    "kode": "81.01.02",
+    "kode_tanpa_titik": "810102",
+    "nama": "TEON NILA SERUA",
+    "nama_normal": "Teon Nila Serua",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8101"
+  },
+  {
+    "id": "810123",
+    "kode": "81.01.23",
+    "kode_tanpa_titik": "810123",
+    "nama": "TELUTIH",
+    "nama_normal": "Telutih",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8101"
+  }
+]

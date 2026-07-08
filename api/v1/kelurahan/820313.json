@@ -1,0 +1,67 @@
+[
+  {
+    "id": "8203132004",
+    "kode": "82.03.13.2004",
+    "kode_tanpa_titik": "8203132004",
+    "nama": "BIRINOA",
+    "nama_normal": "Birinoa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8203",
+    "kecamatan_id": "820313",
+    "pos_code": "97762"
+  },
+  {
+    "id": "8203132001",
+    "kode": "82.03.13.2001",
+    "kode_tanpa_titik": "8203132001",
+    "nama": "KUSURI",
+    "nama_normal": "Kusuri",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8203",
+    "kecamatan_id": "820313",
+    "pos_code": "97762"
+  },
+  {
+    "id": "8203132002",
+    "kode": "82.03.13.2002",
+    "kode_tanpa_titik": "8203132002",
+    "nama": "SUKAMAJU",
+    "nama_normal": "Sukamaju",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8203",
+    "kecamatan_id": "820313",
+    "pos_code": "97762"
+  },
+  {
+    "id": "8203132003",
+    "kode": "82.03.13.2003",
+    "kode_tanpa_titik": "8203132003",
+    "nama": "TOGOLIUA",
+    "nama_normal": "Togoliua",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8203",
+    "kecamatan_id": "820313",
+    "pos_code": "97762"
+  },
+  {
+    "id": "8203132005",
+    "kode": "82.03.13.2005",
+    "kode_tanpa_titik": "8203132005",
+    "nama": "WANGONGIRA",
+    "nama_normal": "Wangongira",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8203",
+    "kecamatan_id": "820313",
+    "pos_code": "97762"
+  }
+]

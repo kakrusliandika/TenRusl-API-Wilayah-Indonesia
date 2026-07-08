@@ -1,0 +1,72 @@
+[
+  {
+    "id": "750206",
+    "kode": "75.02.06",
+    "kode_tanpa_titik": "750206",
+    "nama": "BOTUMOITO (BOTUMOITA)",
+    "nama_normal": "Botumoito (botumoita)",
+    "level": "kecamatan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7502"
+  },
+  {
+    "id": "750203",
+    "kode": "75.02.03",
+    "kode_tanpa_titik": "750203",
+    "nama": "DULUPI",
+    "nama_normal": "Dulupi",
+    "level": "kecamatan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7502"
+  },
+  {
+    "id": "750205",
+    "kode": "75.02.05",
+    "kode_tanpa_titik": "750205",
+    "nama": "MANANGGU",
+    "nama_normal": "Mananggu",
+    "level": "kecamatan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7502"
+  },
+  {
+    "id": "750201",
+    "kode": "75.02.01",
+    "kode_tanpa_titik": "750201",
+    "nama": "PAGUYAMAN",
+    "nama_normal": "Paguyaman",
+    "level": "kecamatan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7502"
+  },
+  {
+    "id": "750207",
+    "kode": "75.02.07",
+    "kode_tanpa_titik": "750207",
+    "nama": "PAGUYAMAN PANTAI",
+    "nama_normal": "Paguyaman Pantai",
+    "level": "kecamatan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7502"
+  },
+  {
+    "id": "750204",
+    "kode": "75.02.04",
+    "kode_tanpa_titik": "750204",
+    "nama": "TILAMUTA",
+    "nama_normal": "Tilamuta",
+    "level": "kecamatan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7502"
+  },
+  {
+    "id": "750202",
+    "kode": "75.02.02",
+    "kode_tanpa_titik": "750202",
+    "nama": "WONOSARI",
+    "nama_normal": "Wonosari",
+    "level": "kecamatan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7502"
+  }
+]

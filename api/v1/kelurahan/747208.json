@@ -1,0 +1,80 @@
+[
+  {
+    "id": "7472081001",
+    "kode": "74.72.08.1001",
+    "kode_tanpa_titik": "7472081001",
+    "nama": "BONEBONE (BONE-BONE)",
+    "nama_normal": "Bonebone (bone-bone)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7472",
+    "kecamatan_id": "747208",
+    "pos_code": "93721"
+  },
+  {
+    "id": "7472081004",
+    "kode": "74.72.08.1004",
+    "kode_tanpa_titik": "7472081004",
+    "nama": "KAOBULA",
+    "nama_normal": "Kaobula",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7472",
+    "kecamatan_id": "747208",
+    "pos_code": "93721"
+  },
+  {
+    "id": "7472081005",
+    "kode": "74.72.08.1005",
+    "kode_tanpa_titik": "7472081005",
+    "nama": "LANTO",
+    "nama_normal": "Lanto",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7472",
+    "kecamatan_id": "747208",
+    "pos_code": "93721"
+  },
+  {
+    "id": "7472081006",
+    "kode": "74.72.08.1006",
+    "kode_tanpa_titik": "7472081006",
+    "nama": "NGANGANAUMALA",
+    "nama_normal": "Nganganaumala",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7472",
+    "kecamatan_id": "747208",
+    "pos_code": "93721"
+  },
+  {
+    "id": "7472081002",
+    "kode": "74.72.08.1002",
+    "kode_tanpa_titik": "7472081002",
+    "nama": "TARAFU",
+    "nama_normal": "Tarafu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7472",
+    "kecamatan_id": "747208",
+    "pos_code": "93722"
+  },
+  {
+    "id": "7472081003",
+    "kode": "74.72.08.1003",
+    "kode_tanpa_titik": "7472081003",
+    "nama": "WAMEO",
+    "nama_normal": "Wameo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7472",
+    "kecamatan_id": "747208",
+    "pos_code": "93722"
+  }
+]

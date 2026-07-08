@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3672071003",
+    "kode": "36.72.07.1003",
+    "kode_tanpa_titik": "3672071003",
+    "nama": "KEBON DALEM (KEBONDALEM)",
+    "nama_normal": "Kebon Dalem (kebondalem)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3672",
+    "kecamatan_id": "367207",
+    "pos_code": "42433"
+  },
+  {
+    "id": "3672071002",
+    "kode": "36.72.07.1002",
+    "kode_tanpa_titik": "3672071002",
+    "nama": "KOTABUMI",
+    "nama_normal": "Kotabumi",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3672",
+    "kecamatan_id": "367207",
+    "pos_code": "42434"
+  },
+  {
+    "id": "3672071006",
+    "kode": "36.72.07.1006",
+    "kode_tanpa_titik": "3672071006",
+    "nama": "PABEAN",
+    "nama_normal": "Pabean",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3672",
+    "kecamatan_id": "367207",
+    "pos_code": "42437"
+  },
+  {
+    "id": "3672071004",
+    "kode": "36.72.07.1004",
+    "kode_tanpa_titik": "3672071004",
+    "nama": "PURWAKARTA",
+    "nama_normal": "Purwakarta",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3672",
+    "kecamatan_id": "367207",
+    "pos_code": "42437"
+  },
+  {
+    "id": "3672071001",
+    "kode": "36.72.07.1001",
+    "kode_tanpa_titik": "3672071001",
+    "nama": "RAMANUJU",
+    "nama_normal": "Ramanuju",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3672",
+    "kecamatan_id": "367207",
+    "pos_code": "42431"
+  },
+  {
+    "id": "3672071005",
+    "kode": "36.72.07.1005",
+    "kode_tanpa_titik": "3672071005",
+    "nama": "TEGAL BUNDER",
+    "nama_normal": "Tegal Bunder",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3672",
+    "kecamatan_id": "367207",
+    "pos_code": "42437"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "2102122006",
+    "kode": "21.02.12.2006",
+    "kode_tanpa_titik": "2102122006",
+    "nama": "DEGONG",
+    "nama_normal": "Degong",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102",
+    "kecamatan_id": "210212",
+    "pos_code": "29660"
+  },
+  {
+    "id": "2102122002",
+    "kode": "21.02.12.2002",
+    "kode_tanpa_titik": "2102122002",
+    "nama": "LEBUH",
+    "nama_normal": "Lebuh",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102",
+    "kecamatan_id": "210212",
+    "pos_code": "29660"
+  },
+  {
+    "id": "2102122003",
+    "kode": "21.02.12.2003",
+    "kode_tanpa_titik": "2102122003",
+    "nama": "PENARAH",
+    "nama_normal": "Penarah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102",
+    "kecamatan_id": "210212",
+    "pos_code": "29660"
+  },
+  {
+    "id": "2102122001",
+    "kode": "21.02.12.2001",
+    "kode_tanpa_titik": "2102122001",
+    "nama": "SEBELE",
+    "nama_normal": "Sebele",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102",
+    "kecamatan_id": "210212",
+    "pos_code": "29660"
+  },
+  {
+    "id": "2102122004",
+    "kode": "21.02.12.2004",
+    "kode_tanpa_titik": "2102122004",
+    "nama": "SUNGAI ASAM",
+    "nama_normal": "Sungai Asam",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102",
+    "kecamatan_id": "210212",
+    "pos_code": "29660"
+  },
+  {
+    "id": "2102122005",
+    "kode": "21.02.12.2005",
+    "kode_tanpa_titik": "2102122005",
+    "nama": "TEBIAS",
+    "nama_normal": "Tebias",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102",
+    "kecamatan_id": "210212",
+    "pos_code": "29660"
+  }
+]

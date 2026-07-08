@@ -1,0 +1,122 @@
+[
+  {
+    "id": "121903",
+    "kode": "12.19.03",
+    "kode_tanpa_titik": "121903",
+    "nama": "AIR PUTIH",
+    "nama_normal": "Air Putih",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1219"
+  },
+  {
+    "id": "121910",
+    "kode": "12.19.10",
+    "kode_tanpa_titik": "121910",
+    "nama": "DATUK LIMA PULUH",
+    "nama_normal": "Datuk Lima Puluh",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1219"
+  },
+  {
+    "id": "121911",
+    "kode": "12.19.11",
+    "kode_tanpa_titik": "121911",
+    "nama": "DATUK TANAH DATAR",
+    "nama_normal": "Datuk Tanah Datar",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1219"
+  },
+  {
+    "id": "121908",
+    "kode": "12.19.08",
+    "kode_tanpa_titik": "121908",
+    "nama": "LAUT TADOR",
+    "nama_normal": "Laut Tador",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1219"
+  },
+  {
+    "id": "121904",
+    "kode": "12.19.04",
+    "kode_tanpa_titik": "121904",
+    "nama": "LIMA PULUH (LIMAPULUH)",
+    "nama_normal": "Lima Puluh (limapuluh)",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1219"
+  },
+  {
+    "id": "121909",
+    "kode": "12.19.09",
+    "kode_tanpa_titik": "121909",
+    "nama": "LIMA PULUH PESISIR",
+    "nama_normal": "Lima Puluh Pesisir",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1219"
+  },
+  {
+    "id": "121901",
+    "kode": "12.19.01",
+    "kode_tanpa_titik": "121901",
+    "nama": "MEDANG DERAS",
+    "nama_normal": "Medang Deras",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1219"
+  },
+  {
+    "id": "121912",
+    "kode": "12.19.12",
+    "kode_tanpa_titik": "121912",
+    "nama": "NIBUNG HANGUS",
+    "nama_normal": "Nibung Hangus",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1219"
+  },
+  {
+    "id": "121902",
+    "kode": "12.19.02",
+    "kode_tanpa_titik": "121902",
+    "nama": "SEI SUKA",
+    "nama_normal": "Sei Suka",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1219"
+  },
+  {
+    "id": "121907",
+    "kode": "12.19.07",
+    "kode_tanpa_titik": "121907",
+    "nama": "SEI BALAI",
+    "nama_normal": "Sei Balai",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1219"
+  },
+  {
+    "id": "121906",
+    "kode": "12.19.06",
+    "kode_tanpa_titik": "121906",
+    "nama": "TANJUNG TIRAM",
+    "nama_normal": "Tanjung Tiram",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1219"
+  },
+  {
+    "id": "121905",
+    "kode": "12.19.05",
+    "kode_tanpa_titik": "121905",
+    "nama": "TALAWI",
+    "nama_normal": "Talawi",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1219"
+  }
+]

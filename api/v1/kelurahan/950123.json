@@ -1,0 +1,67 @@
+[
+  {
+    "id": "9501232003",
+    "kode": "95.01.23.2003",
+    "kode_tanpa_titik": "9501232003",
+    "nama": "KILUBAGA",
+    "nama_normal": "Kilubaga",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950123",
+    "pos_code": "99522"
+  },
+  {
+    "id": "9501232001",
+    "kode": "95.01.23.2001",
+    "kode_tanpa_titik": "9501232001",
+    "nama": "MULIAMA",
+    "nama_normal": "Muliama",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950123",
+    "pos_code": "99522"
+  },
+  {
+    "id": "9501232004",
+    "kode": "95.01.23.2004",
+    "kode_tanpa_titik": "9501232004",
+    "nama": "MUSALFAK",
+    "nama_normal": "Musalfak",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950123",
+    "pos_code": "99522"
+  },
+  {
+    "id": "9501232005",
+    "kode": "95.01.23.2005",
+    "kode_tanpa_titik": "9501232005",
+    "nama": "PUNAKUL",
+    "nama_normal": "Punakul",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950123",
+    "pos_code": "99522"
+  },
+  {
+    "id": "9501232002",
+    "kode": "95.01.23.2002",
+    "kode_tanpa_titik": "9501232002",
+    "nama": "WENABUBAGA",
+    "nama_normal": "Wenabubaga",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950123",
+    "pos_code": "99522"
+  }
+]

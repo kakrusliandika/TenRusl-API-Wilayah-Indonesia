@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3216232003",
+    "kode": "32.16.23.2003",
+    "kode_tanpa_titik": "3216232003",
+    "nama": "BOJONGMANGU (BOJONGMANGGU)",
+    "nama_normal": "Bojongmangu (bojongmanggu)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321623",
+    "pos_code": "17352"
+  },
+  {
+    "id": "3216232002",
+    "kode": "32.16.23.2002",
+    "kode_tanpa_titik": "3216232002",
+    "nama": "KARANGINDAH",
+    "nama_normal": "Karangindah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321623",
+    "pos_code": "17350"
+  },
+  {
+    "id": "3216232001",
+    "kode": "32.16.23.2001",
+    "kode_tanpa_titik": "3216232001",
+    "nama": "KARANGMULYA",
+    "nama_normal": "Karangmulya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321623",
+    "pos_code": "17356"
+  },
+  {
+    "id": "3216232006",
+    "kode": "32.16.23.2006",
+    "kode_tanpa_titik": "3216232006",
+    "nama": "MEDALKRISNA",
+    "nama_normal": "Medalkrisna",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321623",
+    "pos_code": "17350"
+  },
+  {
+    "id": "3216232004",
+    "kode": "32.16.23.2004",
+    "kode_tanpa_titik": "3216232004",
+    "nama": "SUKABUNGAH",
+    "nama_normal": "Sukabungah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321623",
+    "pos_code": "17350"
+  },
+  {
+    "id": "3216232005",
+    "kode": "32.16.23.2005",
+    "kode_tanpa_titik": "3216232005",
+    "nama": "SUKAMUKTI",
+    "nama_normal": "Sukamukti",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321623",
+    "pos_code": "17350"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3375021009",
+    "kode": "33.75.02.1009",
+    "kode_tanpa_titik": "3375021009",
+    "nama": "GAMER",
+    "nama_normal": "Gamer",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3375",
+    "kecamatan_id": "337502",
+    "pos_code": "51123"
+  },
+  {
+    "id": "3375021012",
+    "kode": "33.75.02.1012",
+    "kode_tanpa_titik": "3375021012",
+    "nama": "KALI BAROS",
+    "nama_normal": "Kali Baros",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3375",
+    "kecamatan_id": "337502",
+    "pos_code": "51128"
+  },
+  {
+    "id": "3375021004",
+    "kode": "33.75.02.1004",
+    "kode_tanpa_titik": "3375021004",
+    "nama": "KAUMAN",
+    "nama_normal": "Kauman",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3375",
+    "kecamatan_id": "337502",
+    "pos_code": "51127"
+  },
+  {
+    "id": "3375021008",
+    "kode": "33.75.02.1008",
+    "kode_tanpa_titik": "3375021008",
+    "nama": "KLEGO",
+    "nama_normal": "Klego",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3375",
+    "kecamatan_id": "337502",
+    "pos_code": "51124"
+  },
+  {
+    "id": "3375021002",
+    "kode": "33.75.02.1002",
+    "kode_tanpa_titik": "3375021002",
+    "nama": "NOYONTAANSARI",
+    "nama_normal": "Noyontaansari",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3375",
+    "kecamatan_id": "337502",
+    "pos_code": "51129"
+  },
+  {
+    "id": "3375021007",
+    "kode": "33.75.02.1007",
+    "kode_tanpa_titik": "3375021007",
+    "nama": "PONCOL",
+    "nama_normal": "Poncol",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3375",
+    "kecamatan_id": "337502",
+    "pos_code": "51122"
+  },
+  {
+    "id": "3375021010",
+    "kode": "33.75.02.1010",
+    "kode_tanpa_titik": "3375021010",
+    "nama": "SETONO",
+    "nama_normal": "Setono",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3375",
+    "kecamatan_id": "337502",
+    "pos_code": "51122"
+  }
+]

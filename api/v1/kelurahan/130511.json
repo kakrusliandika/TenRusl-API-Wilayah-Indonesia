@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1305112001",
+    "kode": "13.05.11.2001",
+    "kode_tanpa_titik": "1305112001",
+    "nama": "SINTUAK",
+    "nama_normal": "Sintuak",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1305",
+    "kecamatan_id": "130511",
+    "pos_code": "25582"
+  },
+  {
+    "id": "1305112002",
+    "kode": "13.05.11.2002",
+    "kode_tanpa_titik": "1305112002",
+    "nama": "TOBOH GADANG",
+    "nama_normal": "Toboh Gadang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1305",
+    "kecamatan_id": "130511",
+    "pos_code": "25582"
+  },
+  {
+    "id": "1305112004",
+    "kode": "13.05.11.2004",
+    "kode_tanpa_titik": "1305112004",
+    "nama": "TOBOH GADANG BARAT",
+    "nama_normal": "Toboh Gadang Barat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1305",
+    "kecamatan_id": "130511",
+    "pos_code": "25582"
+  },
+  {
+    "id": "1305112003",
+    "kode": "13.05.11.2003",
+    "kode_tanpa_titik": "1305112003",
+    "nama": "TOBOH GADANG SELATAN",
+    "nama_normal": "Toboh Gadang Selatan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1305",
+    "kecamatan_id": "130511",
+    "pos_code": "25582"
+  },
+  {
+    "id": "1305112005",
+    "kode": "13.05.11.2005",
+    "kode_tanpa_titik": "1305112005",
+    "nama": "TOBOH GADANG TIMUR",
+    "nama_normal": "Toboh Gadang Timur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1305",
+    "kecamatan_id": "130511",
+    "pos_code": "25582"
+  }
+]

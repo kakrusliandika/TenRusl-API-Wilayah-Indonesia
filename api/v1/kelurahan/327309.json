@@ -1,0 +1,41 @@
+[
+  {
+    "id": "3273091001",
+    "kode": "32.73.09.1001",
+    "kode_tanpa_titik": "3273091001",
+    "nama": "CIHAPIT",
+    "nama_normal": "Cihapit",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327309",
+    "pos_code": "40114"
+  },
+  {
+    "id": "3273091003",
+    "kode": "32.73.09.1003",
+    "kode_tanpa_titik": "3273091003",
+    "nama": "CITARUM",
+    "nama_normal": "Citarum",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327309",
+    "pos_code": "40115"
+  },
+  {
+    "id": "3273091002",
+    "kode": "32.73.09.1002",
+    "kode_tanpa_titik": "3273091002",
+    "nama": "TAMANSARI",
+    "nama_normal": "Tamansari",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327309",
+    "pos_code": "40116"
+  }
+]

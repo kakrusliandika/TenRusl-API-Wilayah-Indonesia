@@ -1,0 +1,93 @@
+[
+  {
+    "id": "9601522002",
+    "kode": "96.01.52.2002",
+    "kode_tanpa_titik": "9601522002",
+    "nama": "BRIANLO",
+    "nama_normal": "Brianlo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960152",
+    "pos_code": "98435"
+  },
+  {
+    "id": "9601522007",
+    "kode": "96.01.52.2007",
+    "kode_tanpa_titik": "9601522007",
+    "nama": "DAIS",
+    "nama_normal": "Dais",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960152",
+    "pos_code": "98435"
+  },
+  {
+    "id": "9601522003",
+    "kode": "96.01.52.2003",
+    "kode_tanpa_titik": "9601522003",
+    "nama": "FLOYI",
+    "nama_normal": "Floyi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960152",
+    "pos_code": "98435"
+  },
+  {
+    "id": "9601522001",
+    "kode": "96.01.52.2001",
+    "kode_tanpa_titik": "9601522001",
+    "nama": "HOBARD",
+    "nama_normal": "Hobard",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960152",
+    "pos_code": "98435"
+  },
+  {
+    "id": "9601522004",
+    "kode": "96.01.52.2004",
+    "kode_tanpa_titik": "9601522004",
+    "nama": "KLAZELT (KLAZELTH)",
+    "nama_normal": "Klazelt (klazelth)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960152",
+    "pos_code": "98435"
+  },
+  {
+    "id": "9601522006",
+    "kode": "96.01.52.2006",
+    "kode_tanpa_titik": "9601522006",
+    "nama": "SELOL",
+    "nama_normal": "Selol",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960152",
+    "pos_code": "98435"
+  },
+  {
+    "id": "9601522005",
+    "kode": "96.01.52.2005",
+    "kode_tanpa_titik": "9601522005",
+    "nama": "SFADON",
+    "nama_normal": "Sfadon",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960152",
+    "pos_code": "98435"
+  }
+]

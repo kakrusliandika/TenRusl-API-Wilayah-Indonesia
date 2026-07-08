@@ -1,0 +1,80 @@
+[
+  {
+    "id": "5103051004",
+    "kode": "51.03.05.1004",
+    "kode_tanpa_titik": "5103051004",
+    "nama": "BENOA",
+    "nama_normal": "Benoa",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "51",
+    "kabupaten_id": "5103",
+    "kecamatan_id": "510305",
+    "pos_code": "80362"
+  },
+  {
+    "id": "5103051006",
+    "kode": "51.03.05.1006",
+    "kode_tanpa_titik": "5103051006",
+    "nama": "JIMBARAN",
+    "nama_normal": "Jimbaran",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "51",
+    "kabupaten_id": "5103",
+    "kecamatan_id": "510305",
+    "pos_code": "80362"
+  },
+  {
+    "id": "5103052003",
+    "kode": "51.03.05.2003",
+    "kode_tanpa_titik": "5103052003",
+    "nama": "KUTUH",
+    "nama_normal": "Kutuh",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "51",
+    "kabupaten_id": "5103",
+    "kecamatan_id": "510305",
+    "pos_code": "80362"
+  },
+  {
+    "id": "5103052001",
+    "kode": "51.03.05.2001",
+    "kode_tanpa_titik": "5103052001",
+    "nama": "PECATU",
+    "nama_normal": "Pecatu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "51",
+    "kabupaten_id": "5103",
+    "kecamatan_id": "510305",
+    "pos_code": "80362"
+  },
+  {
+    "id": "5103051005",
+    "kode": "51.03.05.1005",
+    "kode_tanpa_titik": "5103051005",
+    "nama": "TANJUNG BENOA",
+    "nama_normal": "Tanjung Benoa",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "51",
+    "kabupaten_id": "5103",
+    "kecamatan_id": "510305",
+    "pos_code": "80362"
+  },
+  {
+    "id": "5103052002",
+    "kode": "51.03.05.2002",
+    "kode_tanpa_titik": "5103052002",
+    "nama": "UNGASAN",
+    "nama_normal": "Ungasan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "51",
+    "kabupaten_id": "5103",
+    "kecamatan_id": "510305",
+    "pos_code": "80362"
+  }
+]

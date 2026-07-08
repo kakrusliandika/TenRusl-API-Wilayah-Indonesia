@@ -1,0 +1,152 @@
+[
+  {
+    "id": "710325",
+    "kode": "71.03.25",
+    "kode_tanpa_titik": "710325",
+    "nama": "KEPULAUAN MARORE",
+    "nama_normal": "Kepulauan Marore",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7103"
+  },
+  {
+    "id": "710316",
+    "kode": "71.03.16",
+    "kode_tanpa_titik": "710316",
+    "nama": "KENDAHE",
+    "nama_normal": "Kendahe",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7103"
+  },
+  {
+    "id": "710313",
+    "kode": "71.03.13",
+    "kode_tanpa_titik": "710313",
+    "nama": "MANGANITU",
+    "nama_normal": "Manganitu",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7103"
+  },
+  {
+    "id": "710310",
+    "kode": "71.03.10",
+    "kode_tanpa_titik": "710310",
+    "nama": "MANGANITU SELATAN",
+    "nama_normal": "Manganitu Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7103"
+  },
+  {
+    "id": "710309",
+    "kode": "71.03.09",
+    "kode_tanpa_titik": "710309",
+    "nama": "NUSA TABUKAN",
+    "nama_normal": "Nusa Tabukan",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7103"
+  },
+  {
+    "id": "710312",
+    "kode": "71.03.12",
+    "kode_tanpa_titik": "710312",
+    "nama": "TAMAKO",
+    "nama_normal": "Tamako",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7103"
+  },
+  {
+    "id": "710315",
+    "kode": "71.03.15",
+    "kode_tanpa_titik": "710315",
+    "nama": "TABUKAN SELATAN",
+    "nama_normal": "Tabukan Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7103"
+  },
+  {
+    "id": "710319",
+    "kode": "71.03.19",
+    "kode_tanpa_titik": "710319",
+    "nama": "TABUKAN SELATAN TENGAH",
+    "nama_normal": "Tabukan Selatan Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7103"
+  },
+  {
+    "id": "710320",
+    "kode": "71.03.20",
+    "kode_tanpa_titik": "710320",
+    "nama": "TABUKAN SELATAN TENGGARA",
+    "nama_normal": "Tabukan Selatan Tenggara",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7103"
+  },
+  {
+    "id": "710314",
+    "kode": "71.03.14",
+    "kode_tanpa_titik": "710314",
+    "nama": "TABUKAN TENGAH",
+    "nama_normal": "Tabukan Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7103"
+  },
+  {
+    "id": "710308",
+    "kode": "71.03.08",
+    "kode_tanpa_titik": "710308",
+    "nama": "TABUKAN UTARA",
+    "nama_normal": "Tabukan Utara",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7103"
+  },
+  {
+    "id": "710317",
+    "kode": "71.03.17",
+    "kode_tanpa_titik": "710317",
+    "nama": "TAHUNA",
+    "nama_normal": "Tahuna",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7103"
+  },
+  {
+    "id": "710323",
+    "kode": "71.03.23",
+    "kode_tanpa_titik": "710323",
+    "nama": "TAHUNA BARAT",
+    "nama_normal": "Tahuna Barat",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7103"
+  },
+  {
+    "id": "710324",
+    "kode": "71.03.24",
+    "kode_tanpa_titik": "710324",
+    "nama": "TAHUNA TIMUR",
+    "nama_normal": "Tahuna Timur",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7103"
+  },
+  {
+    "id": "710311",
+    "kode": "71.03.11",
+    "kode_tanpa_titik": "710311",
+    "nama": "TATOARENG",
+    "nama_normal": "Tatoareng",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7103"
+  }
+]

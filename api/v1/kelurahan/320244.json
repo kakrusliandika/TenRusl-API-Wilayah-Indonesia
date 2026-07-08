@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3202442004",
+    "kode": "32.02.44.2004",
+    "kode_tanpa_titik": "3202442004",
+    "nama": "HEGARMULYA",
+    "nama_normal": "Hegarmulya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3202",
+    "kecamatan_id": "320244",
+    "pos_code": "43183"
+  },
+  {
+    "id": "3202442006",
+    "kode": "32.02.44.2006",
+    "kode_tanpa_titik": "3202442006",
+    "nama": "MEKARTANI",
+    "nama_normal": "Mekartani",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3202",
+    "kecamatan_id": "320244",
+    "pos_code": "43183"
+  },
+  {
+    "id": "3202442001",
+    "kode": "32.02.44.2001",
+    "kode_tanpa_titik": "3202442001",
+    "nama": "PADASENANG",
+    "nama_normal": "Padasenang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3202",
+    "kecamatan_id": "320244",
+    "pos_code": "43183"
+  },
+  {
+    "id": "3202442005",
+    "kode": "32.02.44.2005",
+    "kode_tanpa_titik": "3202442005",
+    "nama": "TENJOLAUT",
+    "nama_normal": "Tenjolaut",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3202",
+    "kecamatan_id": "320244",
+    "pos_code": "43183"
+  },
+  {
+    "id": "3202442003",
+    "kode": "32.02.44.2003",
+    "kode_tanpa_titik": "3202442003",
+    "nama": "BANJARSARI",
+    "nama_normal": "Banjarsari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3202",
+    "kecamatan_id": "320244",
+    "pos_code": "43183"
+  },
+  {
+    "id": "3202442002",
+    "kode": "32.02.44.2002",
+    "kode_tanpa_titik": "3202442002",
+    "nama": "CIDADAP",
+    "nama_normal": "Cidadap",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3202",
+    "kecamatan_id": "320244",
+    "pos_code": "43183"
+  }
+]

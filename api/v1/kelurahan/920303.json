@@ -1,0 +1,80 @@
+[
+  {
+    "id": "9203032012",
+    "kode": "92.03.03.2012",
+    "kode_tanpa_titik": "9203032012",
+    "nama": "KIRIA BISA",
+    "nama_normal": "Kiria Bisa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9203",
+    "kecamatan_id": "920303",
+    "pos_code": "98027"
+  },
+  {
+    "id": "9203032013",
+    "kode": "92.03.03.2013",
+    "kode_tanpa_titik": "9203032013",
+    "nama": "SAHAREI",
+    "nama_normal": "Saharei",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9203",
+    "kecamatan_id": "920303",
+    "pos_code": "98027"
+  },
+  {
+    "id": "9203032004",
+    "kode": "92.03.03.2004",
+    "kode_tanpa_titik": "9203032004",
+    "nama": "SANGGRAM",
+    "nama_normal": "Sanggram",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9203",
+    "kecamatan_id": "920303",
+    "pos_code": "98027"
+  },
+  {
+    "id": "9203032001",
+    "kode": "92.03.03.2001",
+    "kode_tanpa_titik": "9203032001",
+    "nama": "TUNAS GAIN",
+    "nama_normal": "Tunas Gain",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9203",
+    "kecamatan_id": "920303",
+    "pos_code": "98027"
+  },
+  {
+    "id": "9203032003",
+    "kode": "92.03.03.2003",
+    "kode_tanpa_titik": "9203032003",
+    "nama": "URAT",
+    "nama_normal": "Urat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9203",
+    "kecamatan_id": "920303",
+    "pos_code": "98027"
+  },
+  {
+    "id": "9203032010",
+    "kode": "92.03.03.2010",
+    "kode_tanpa_titik": "9203032010",
+    "nama": "WERI",
+    "nama_normal": "Weri",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9203",
+    "kecamatan_id": "920303",
+    "pos_code": "98027"
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "id": "1309012009",
+    "kode": "13.09.01.2009",
+    "kode_tanpa_titik": "1309012009",
+    "nama": "SAUMANGANYA (SAUMANGANYAK)",
+    "nama_normal": "Saumanganya (saumanganyak)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1309",
+    "kecamatan_id": "130901",
+    "pos_code": "25390"
+  },
+  {
+    "id": "1309012008",
+    "kode": "13.09.01.2008",
+    "kode_tanpa_titik": "1309012008",
+    "nama": "SILABU",
+    "nama_normal": "Silabu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1309",
+    "kecamatan_id": "130901",
+    "pos_code": "25390"
+  },
+  {
+    "id": "1309012007",
+    "kode": "13.09.01.2007",
+    "kode_tanpa_titik": "1309012007",
+    "nama": "BETUMONGA",
+    "nama_normal": "Betumonga",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1309",
+    "kecamatan_id": "130901",
+    "pos_code": "25390"
+  }
+]

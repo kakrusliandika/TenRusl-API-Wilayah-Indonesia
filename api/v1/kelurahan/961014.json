@@ -1,0 +1,80 @@
+[
+  {
+    "id": "9610142002",
+    "kode": "96.10.14.2002",
+    "kode_tanpa_titik": "9610142002",
+    "nama": "MAKIRI",
+    "nama_normal": "Makiri",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9610",
+    "kecamatan_id": "961014",
+    "pos_code": "98275"
+  },
+  {
+    "id": "9610142005",
+    "kode": "96.10.14.2005",
+    "kode_tanpa_titik": "9610142005",
+    "nama": "SRUMATE",
+    "nama_normal": "Srumate",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9610",
+    "kecamatan_id": "961014",
+    "pos_code": "98275"
+  },
+  {
+    "id": "9610142003",
+    "kode": "96.10.14.2003",
+    "kode_tanpa_titik": "9610142003",
+    "nama": "WARBA",
+    "nama_normal": "Warba",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9610",
+    "kecamatan_id": "961014",
+    "pos_code": "98275"
+  },
+  {
+    "id": "9610142004",
+    "kode": "96.10.14.2004",
+    "kode_tanpa_titik": "9610142004",
+    "nama": "WINUNI",
+    "nama_normal": "Winuni",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9610",
+    "kecamatan_id": "961014",
+    "pos_code": "98275"
+  },
+  {
+    "id": "9610142006",
+    "kode": "96.10.14.2006",
+    "kode_tanpa_titik": "9610142006",
+    "nama": "WOMBA",
+    "nama_normal": "Womba",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9610",
+    "kecamatan_id": "961014",
+    "pos_code": "98275"
+  },
+  {
+    "id": "9610142001",
+    "kode": "96.10.14.2001",
+    "kode_tanpa_titik": "9610142001",
+    "nama": "WORMU",
+    "nama_normal": "Wormu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9610",
+    "kecamatan_id": "961014",
+    "pos_code": "98275"
+  }
+]

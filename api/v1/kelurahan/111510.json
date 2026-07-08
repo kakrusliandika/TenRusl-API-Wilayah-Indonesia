@@ -1,0 +1,54 @@
+[
+  {
+    "id": "1115102002",
+    "kode": "11.15.10.2002",
+    "kode_tanpa_titik": "1115102002",
+    "nama": "BABAH SUAK",
+    "nama_normal": "Babah Suak",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1115",
+    "kecamatan_id": "111510",
+    "pos_code": "23673"
+  },
+  {
+    "id": "1115102004",
+    "kode": "11.15.10.2004",
+    "kode_tanpa_titik": "1115102004",
+    "nama": "BLANG MEURANDEH",
+    "nama_normal": "Blang Meurandeh",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1115",
+    "kecamatan_id": "111510",
+    "pos_code": "23673"
+  },
+  {
+    "id": "1115102001",
+    "kode": "11.15.10.2001",
+    "kode_tanpa_titik": "1115102001",
+    "nama": "BLANG PUUK",
+    "nama_normal": "Blang Puuk",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1115",
+    "kecamatan_id": "111510",
+    "pos_code": "23673"
+  },
+  {
+    "id": "1115102003",
+    "kode": "11.15.10.2003",
+    "kode_tanpa_titik": "1115102003",
+    "nama": "KUTA TEUNGOH",
+    "nama_normal": "Kuta Teungoh",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1115",
+    "kecamatan_id": "111510",
+    "pos_code": "23673"
+  }
+]

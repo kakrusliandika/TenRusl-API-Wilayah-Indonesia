@@ -1,0 +1,67 @@
+[
+  {
+    "id": "3403082004",
+    "kode": "34.03.08.2004",
+    "kode_tanpa_titik": "3403082004",
+    "nama": "CANDIREJO",
+    "nama_normal": "Candirejo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3403",
+    "kecamatan_id": "340308",
+    "pos_code": "55893"
+  },
+  {
+    "id": "3403082005",
+    "kode": "34.03.08.2005",
+    "kode_tanpa_titik": "3403082005",
+    "nama": "DADAPAYU",
+    "nama_normal": "Dadapayu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3403",
+    "kecamatan_id": "340308",
+    "pos_code": "55893"
+  },
+  {
+    "id": "3403082001",
+    "kode": "34.03.08.2001",
+    "kode_tanpa_titik": "3403082001",
+    "nama": "NGEPOSARI",
+    "nama_normal": "Ngeposari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3403",
+    "kecamatan_id": "340308",
+    "pos_code": "55893"
+  },
+  {
+    "id": "3403082003",
+    "kode": "34.03.08.2003",
+    "kode_tanpa_titik": "3403082003",
+    "nama": "PACAREJO",
+    "nama_normal": "Pacarejo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3403",
+    "kecamatan_id": "340308",
+    "pos_code": "55893"
+  },
+  {
+    "id": "3403082002",
+    "kode": "34.03.08.2002",
+    "kode_tanpa_titik": "3403082002",
+    "nama": "SEMANU",
+    "nama_normal": "Semanu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3403",
+    "kecamatan_id": "340308",
+    "pos_code": "55893"
+  }
+]

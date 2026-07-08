@@ -1,0 +1,222 @@
+[
+  {
+    "id": "630214",
+    "kode": "63.02.14",
+    "kode_tanpa_titik": "630214",
+    "nama": "HAMPANG",
+    "nama_normal": "Hampang",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6302"
+  },
+  {
+    "id": "630218",
+    "kode": "63.02.18",
+    "kode_tanpa_titik": "630218",
+    "nama": "KELUMPANG BARAT",
+    "nama_normal": "Kelumpang Barat",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6302"
+  },
+  {
+    "id": "630217",
+    "kode": "63.02.17",
+    "kode_tanpa_titik": "630217",
+    "nama": "KELUMPANG HILIR",
+    "nama_normal": "Kelumpang Hilir",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6302"
+  },
+  {
+    "id": "630208",
+    "kode": "63.02.08",
+    "kode_tanpa_titik": "630208",
+    "nama": "KELUMPANG HULU",
+    "nama_normal": "Kelumpang Hulu",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6302"
+  },
+  {
+    "id": "630207",
+    "kode": "63.02.07",
+    "kode_tanpa_titik": "630207",
+    "nama": "KELUMPANG SELATAN",
+    "nama_normal": "Kelumpang Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6302"
+  },
+  {
+    "id": "630209",
+    "kode": "63.02.09",
+    "kode_tanpa_titik": "630209",
+    "nama": "KELUMPANG TENGAH",
+    "nama_normal": "Kelumpang Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6302"
+  },
+  {
+    "id": "630210",
+    "kode": "63.02.10",
+    "kode_tanpa_titik": "630210",
+    "nama": "KELUMPANG UTARA",
+    "nama_normal": "Kelumpang Utara",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6302"
+  },
+  {
+    "id": "630219",
+    "kode": "63.02.19",
+    "kode_tanpa_titik": "630219",
+    "nama": "PAMUKAN BARAT",
+    "nama_normal": "Pamukan Barat",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6302"
+  },
+  {
+    "id": "630211",
+    "kode": "63.02.11",
+    "kode_tanpa_titik": "630211",
+    "nama": "PAMUKAN SELATAN",
+    "nama_normal": "Pamukan Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6302"
+  },
+  {
+    "id": "630213",
+    "kode": "63.02.13",
+    "kode_tanpa_titik": "630213",
+    "nama": "PAMUKAN UTARA",
+    "nama_normal": "Pamukan Utara",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6302"
+  },
+  {
+    "id": "630202",
+    "kode": "63.02.02",
+    "kode_tanpa_titik": "630202",
+    "nama": "PULAU LAUT BARAT (PULAULAUT BARAT)",
+    "nama_normal": "Pulau Laut Barat (pulaulaut Barat)",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6302"
+  },
+  {
+    "id": "630220",
+    "kode": "63.02.20",
+    "kode_tanpa_titik": "630220",
+    "nama": "PULAU LAUT KEPULAUAN (PULAULAUT KEPULAUAN)",
+    "nama_normal": "Pulau Laut Kepulauan (pulaulaut Kepulauan)",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6302"
+  },
+  {
+    "id": "630203",
+    "kode": "63.02.03",
+    "kode_tanpa_titik": "630203",
+    "nama": "PULAU LAUT SELATAN (PULAULAUT SELATAN)",
+    "nama_normal": "Pulau Laut Selatan (pulaulaut Selatan)",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6302"
+  },
+  {
+    "id": "630221",
+    "kode": "63.02.21",
+    "kode_tanpa_titik": "630221",
+    "nama": "PULAU LAUT TANJUNG SELAYAR",
+    "nama_normal": "Pulau Laut Tanjung Selayar",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6302"
+  },
+  {
+    "id": "630216",
+    "kode": "63.02.16",
+    "kode_tanpa_titik": "630216",
+    "nama": "PULAU LAUT TENGAH (PULAULAUT TENGAH)",
+    "nama_normal": "Pulau Laut Tengah (pulaulaut Tengah)",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6302"
+  },
+  {
+    "id": "630204",
+    "kode": "63.02.04",
+    "kode_tanpa_titik": "630204",
+    "nama": "PULAU LAUT TIMUR (PULAULAUT TIMUR)",
+    "nama_normal": "Pulau Laut Timur (pulaulaut Timur)",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6302"
+  },
+  {
+    "id": "630206",
+    "kode": "63.02.06",
+    "kode_tanpa_titik": "630206",
+    "nama": "PULAU LAUT UTARA (PULAULAUT UTARA)",
+    "nama_normal": "Pulau Laut Utara (pulaulaut Utara)",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6302"
+  },
+  {
+    "id": "630205",
+    "kode": "63.02.05",
+    "kode_tanpa_titik": "630205",
+    "nama": "PULAU SEBUKU (PULAUSEBUKU)",
+    "nama_normal": "Pulau Sebuku (pulausebuku)",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6302"
+  },
+  {
+    "id": "630201",
+    "kode": "63.02.01",
+    "kode_tanpa_titik": "630201",
+    "nama": "PULAU SEMBILAN (PULAUSEMBILAN)",
+    "nama_normal": "Pulau Sembilan (pulausembilan)",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6302"
+  },
+  {
+    "id": "630212",
+    "kode": "63.02.12",
+    "kode_tanpa_titik": "630212",
+    "nama": "SAMPANAHAN",
+    "nama_normal": "Sampanahan",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6302"
+  },
+  {
+    "id": "630222",
+    "kode": "63.02.22",
+    "kode_tanpa_titik": "630222",
+    "nama": "PULAULAUT SIGAM",
+    "nama_normal": "Pulaulaut Sigam",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6302"
+  },
+  {
+    "id": "630215",
+    "kode": "63.02.15",
+    "kode_tanpa_titik": "630215",
+    "nama": "SUNGAI DURIAN (SUNGAIDURIAN)",
+    "nama_normal": "Sungai Durian (sungaidurian)",
+    "level": "kecamatan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6302"
+  }
+]

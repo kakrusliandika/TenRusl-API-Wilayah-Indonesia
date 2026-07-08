@@ -1,0 +1,32 @@
+[
+  {
+    "id": "647403",
+    "kode": "64.74.03",
+    "kode_tanpa_titik": "647403",
+    "nama": "BONTANG BARAT",
+    "nama_normal": "Bontang Barat",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6474"
+  },
+  {
+    "id": "647402",
+    "kode": "64.74.02",
+    "kode_tanpa_titik": "647402",
+    "nama": "BONTANG SELATAN",
+    "nama_normal": "Bontang Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6474"
+  },
+  {
+    "id": "647401",
+    "kode": "64.74.01",
+    "kode_tanpa_titik": "647401",
+    "nama": "BONTANG UTARA",
+    "nama_normal": "Bontang Utara",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6474"
+  }
+]

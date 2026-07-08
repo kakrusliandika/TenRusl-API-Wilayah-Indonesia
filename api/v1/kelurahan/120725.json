@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1207252002",
+    "kode": "12.07.25.2002",
+    "kode_tanpa_titik": "1207252002",
+    "nama": "MANUNGGAL",
+    "nama_normal": "Manunggal",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1207",
+    "kecamatan_id": "120725",
+    "pos_code": "20373"
+  },
+  {
+    "id": "1207252003",
+    "kode": "12.07.25.2003",
+    "kode_tanpa_titik": "1207252003",
+    "nama": "PEMATANG JOHAR",
+    "nama_normal": "Pematang Johar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1207",
+    "kecamatan_id": "120725",
+    "pos_code": "20373"
+  },
+  {
+    "id": "1207252005",
+    "kode": "12.07.25.2005",
+    "kode_tanpa_titik": "1207252005",
+    "nama": "TELAGA TUJUH",
+    "nama_normal": "Telaga Tujuh",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1207",
+    "kecamatan_id": "120725",
+    "pos_code": "20373"
+  },
+  {
+    "id": "1207252001",
+    "kode": "12.07.25.2001",
+    "kode_tanpa_titik": "1207252001",
+    "nama": "HELVETIA",
+    "nama_normal": "Helvetia",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1207",
+    "kecamatan_id": "120725",
+    "pos_code": "20373"
+  },
+  {
+    "id": "1207252004",
+    "kode": "12.07.25.2004",
+    "kode_tanpa_titik": "1207252004",
+    "nama": "KARANG GADING",
+    "nama_normal": "Karang Gading",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1207",
+    "kecamatan_id": "120725",
+    "pos_code": "20373"
+  }
+]

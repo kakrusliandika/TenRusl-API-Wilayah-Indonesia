@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1871171001",
+    "kode": "18.71.17.1001",
+    "kode_tanpa_titik": "1871171001",
+    "nama": "ENGGAL",
+    "nama_normal": "Enggal",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187117",
+    "pos_code": "35118"
+  },
+  {
+    "id": "1871171004",
+    "kode": "18.71.17.1004",
+    "kode_tanpa_titik": "1871171004",
+    "nama": "GUNUNGSARI (GUNUNG SARI)",
+    "nama_normal": "Gunungsari (gunung Sari)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187117",
+    "pos_code": "35111"
+  },
+  {
+    "id": "1871171006",
+    "kode": "18.71.17.1006",
+    "kode_tanpa_titik": "1871171006",
+    "nama": "PAHOMAN",
+    "nama_normal": "Pahoman",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187117",
+    "pos_code": "35213"
+  },
+  {
+    "id": "1871171002",
+    "kode": "18.71.17.1002",
+    "kode_tanpa_titik": "1871171002",
+    "nama": "PELITA",
+    "nama_normal": "Pelita",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187117",
+    "pos_code": "35117"
+  },
+  {
+    "id": "1871171005",
+    "kode": "18.71.17.1005",
+    "kode_tanpa_titik": "1871171005",
+    "nama": "RAWALAUT (RAWA LAUT)",
+    "nama_normal": "Rawalaut (rawa Laut)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187117",
+    "pos_code": "35127"
+  },
+  {
+    "id": "1871171003",
+    "kode": "18.71.17.1003",
+    "kode_tanpa_titik": "1871171003",
+    "nama": "TANJUNGKARANG (TANJUNG KARANG)",
+    "nama_normal": "Tanjungkarang (tanjung Karang)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187117",
+    "pos_code": "35111"
+  }
+]

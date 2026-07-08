@@ -1,0 +1,132 @@
+[
+  {
+    "id": "160113",
+    "kode": "16.01.13",
+    "kode_tanpa_titik": "160113",
+    "nama": "BATURAJA BARAT",
+    "nama_normal": "Baturaja Barat",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1601"
+  },
+  {
+    "id": "160114",
+    "kode": "16.01.14",
+    "kode_tanpa_titik": "160114",
+    "nama": "BATURAJA TIMUR",
+    "nama_normal": "Baturaja Timur",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1601"
+  },
+  {
+    "id": "160132",
+    "kode": "16.01.32",
+    "kode_tanpa_titik": "160132",
+    "nama": "KEDATON PENINJAUAN RAYA",
+    "nama_normal": "Kedaton Peninjauan Raya",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1601"
+  },
+  {
+    "id": "160122",
+    "kode": "16.01.22",
+    "kode_tanpa_titik": "160122",
+    "nama": "LUBUK BATANG",
+    "nama_normal": "Lubuk Batang",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1601"
+  },
+  {
+    "id": "160130",
+    "kode": "16.01.30",
+    "kode_tanpa_titik": "160130",
+    "nama": "LUBUK RAJA",
+    "nama_normal": "Lubuk Raja",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1601"
+  },
+  {
+    "id": "160128",
+    "kode": "16.01.28",
+    "kode_tanpa_titik": "160128",
+    "nama": "LENGKITI",
+    "nama_normal": "Lengkiti",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1601"
+  },
+  {
+    "id": "160131",
+    "kode": "16.01.31",
+    "kode_tanpa_titik": "160131",
+    "nama": "MUARA JAYA",
+    "nama_normal": "Muara Jaya",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1601"
+  },
+  {
+    "id": "160108",
+    "kode": "16.01.08",
+    "kode_tanpa_titik": "160108",
+    "nama": "PENGANDONAN",
+    "nama_normal": "Pengandonan",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1601"
+  },
+  {
+    "id": "160109",
+    "kode": "16.01.09",
+    "kode_tanpa_titik": "160109",
+    "nama": "PENINJAUAN",
+    "nama_normal": "Peninjauan",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1601"
+  },
+  {
+    "id": "160121",
+    "kode": "16.01.21",
+    "kode_tanpa_titik": "160121",
+    "nama": "SEMIDANG AJI",
+    "nama_normal": "Semidang Aji",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1601"
+  },
+  {
+    "id": "160107",
+    "kode": "16.01.07",
+    "kode_tanpa_titik": "160107",
+    "nama": "SOSOH BUAY RAYAP",
+    "nama_normal": "Sosoh Buay Rayap",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1601"
+  },
+  {
+    "id": "160129",
+    "kode": "16.01.29",
+    "kode_tanpa_titik": "160129",
+    "nama": "SINAR PENINJAUAN",
+    "nama_normal": "Sinar Peninjauan",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1601"
+  },
+  {
+    "id": "160120",
+    "kode": "16.01.20",
+    "kode_tanpa_titik": "160120",
+    "nama": "ULU OGAN",
+    "nama_normal": "Ulu Ogan",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1601"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "7604142003",
+    "kode": "76.04.14.2003",
+    "kode_tanpa_titik": "7604142003",
+    "nama": "BARUMBUNG",
+    "nama_normal": "Barumbung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7604",
+    "kecamatan_id": "760414",
+    "pos_code": "91352"
+  },
+  {
+    "id": "7604142007",
+    "kode": "76.04.14.2007",
+    "kode_tanpa_titik": "7604142007",
+    "nama": "BUNGA-BUNGA",
+    "nama_normal": "Bunga-bunga",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7604",
+    "kecamatan_id": "760414",
+    "pos_code": "91352"
+  },
+  {
+    "id": "7604142006",
+    "kode": "76.04.14.2006",
+    "kode_tanpa_titik": "7604142006",
+    "nama": "INDOMAKKOMBONG (INDO MAKKOMBONG / INDOMAKKONDANG)",
+    "nama_normal": "Indomakkombong (indo Makkombong / Indomakkondang)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7604",
+    "kecamatan_id": "760414",
+    "pos_code": "91352"
+  },
+  {
+    "id": "7604141001",
+    "kode": "76.04.14.1001",
+    "kode_tanpa_titik": "7604141001",
+    "nama": "MATAKALI",
+    "nama_normal": "Matakali",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7604",
+    "kecamatan_id": "760414",
+    "pos_code": "91352"
+  },
+  {
+    "id": "7604142004",
+    "kode": "76.04.14.2004",
+    "kode_tanpa_titik": "7604142004",
+    "nama": "PASIANG",
+    "nama_normal": "Pasiang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7604",
+    "kecamatan_id": "760414",
+    "pos_code": "91352"
+  },
+  {
+    "id": "7604142002",
+    "kode": "76.04.14.2002",
+    "kode_tanpa_titik": "7604142002",
+    "nama": "PETAMPANUA (PATAMPANUA)",
+    "nama_normal": "Petampanua (patampanua)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7604",
+    "kecamatan_id": "760414",
+    "pos_code": "91352"
+  },
+  {
+    "id": "7604142005",
+    "kode": "76.04.14.2005",
+    "kode_tanpa_titik": "7604142005",
+    "nama": "TONROLIMA (TONRO LIMA)",
+    "nama_normal": "Tonrolima (tonro Lima)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7604",
+    "kecamatan_id": "760414",
+    "pos_code": "91352"
+  }
+]

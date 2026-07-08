@@ -1,0 +1,242 @@
+[
+  {
+    "id": "520405",
+    "kode": "52.04.05",
+    "kode_tanpa_titik": "520405",
+    "nama": "ALAS",
+    "nama_normal": "Alas",
+    "level": "kecamatan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5204"
+  },
+  {
+    "id": "520417",
+    "kode": "52.04.17",
+    "kode_tanpa_titik": "520417",
+    "nama": "ALAS BARAT",
+    "nama_normal": "Alas Barat",
+    "level": "kecamatan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5204"
+  },
+  {
+    "id": "520420",
+    "kode": "52.04.20",
+    "kode_tanpa_titik": "520420",
+    "nama": "BUER",
+    "nama_normal": "Buer",
+    "level": "kecamatan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5204"
+  },
+  {
+    "id": "520414",
+    "kode": "52.04.14",
+    "kode_tanpa_titik": "520414",
+    "nama": "EMPANG",
+    "nama_normal": "Empang",
+    "level": "kecamatan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5204"
+  },
+  {
+    "id": "520418",
+    "kode": "52.04.18",
+    "kode_tanpa_titik": "520418",
+    "nama": "LABUHAN BADAS",
+    "nama_normal": "Labuhan Badas",
+    "level": "kecamatan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5204"
+  },
+  {
+    "id": "520407",
+    "kode": "52.04.07",
+    "kode_tanpa_titik": "520407",
+    "nama": "BATU LANTEH (BATULANTEH)",
+    "nama_normal": "Batu Lanteh (batulanteh)",
+    "level": "kecamatan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5204"
+  },
+  {
+    "id": "520429",
+    "kode": "52.04.29",
+    "kode_tanpa_titik": "520429",
+    "nama": "LANTUNG",
+    "nama_normal": "Lantung",
+    "level": "kecamatan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5204"
+  },
+  {
+    "id": "520419",
+    "kode": "52.04.19",
+    "kode_tanpa_titik": "520419",
+    "nama": "LABANGKA",
+    "nama_normal": "Labangka",
+    "level": "kecamatan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5204"
+  },
+  {
+    "id": "520427",
+    "kode": "52.04.27",
+    "kode_tanpa_titik": "520427",
+    "nama": "LENANGGUAR",
+    "nama_normal": "Lenangguar",
+    "level": "kecamatan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5204"
+  },
+  {
+    "id": "520412",
+    "kode": "52.04.12",
+    "kode_tanpa_titik": "520412",
+    "nama": "LAPE (LAPE LOPOK)",
+    "nama_normal": "Lape (lape Lopok)",
+    "level": "kecamatan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5204"
+  },
+  {
+    "id": "520424",
+    "kode": "52.04.24",
+    "kode_tanpa_titik": "520424",
+    "nama": "MARONGE",
+    "nama_normal": "Maronge",
+    "level": "kecamatan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5204"
+  },
+  {
+    "id": "520426",
+    "kode": "52.04.26",
+    "kode_tanpa_titik": "520426",
+    "nama": "LOPOK",
+    "nama_normal": "Lopok",
+    "level": "kecamatan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5204"
+  },
+  {
+    "id": "520402",
+    "kode": "52.04.02",
+    "kode_tanpa_titik": "520402",
+    "nama": "LUNYUK",
+    "nama_normal": "Lunyuk",
+    "level": "kecamatan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5204"
+  },
+  {
+    "id": "520409",
+    "kode": "52.04.09",
+    "kode_tanpa_titik": "520409",
+    "nama": "MOYO HILIR",
+    "nama_normal": "Moyo Hilir",
+    "level": "kecamatan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5204"
+  },
+  {
+    "id": "520410",
+    "kode": "52.04.10",
+    "kode_tanpa_titik": "520410",
+    "nama": "MOYO HULU",
+    "nama_normal": "Moyo Hulu",
+    "level": "kecamatan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5204"
+  },
+  {
+    "id": "520423",
+    "kode": "52.04.23",
+    "kode_tanpa_titik": "520423",
+    "nama": "MOYO UTARA",
+    "nama_normal": "Moyo Utara",
+    "level": "kecamatan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5204"
+  },
+  {
+    "id": "520428",
+    "kode": "52.04.28",
+    "kode_tanpa_titik": "520428",
+    "nama": "ORONG TELU",
+    "nama_normal": "Orong Telu",
+    "level": "kecamatan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5204"
+  },
+  {
+    "id": "520421",
+    "kode": "52.04.21",
+    "kode_tanpa_titik": "520421",
+    "nama": "RHEE",
+    "nama_normal": "Rhee",
+    "level": "kecamatan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5204"
+  },
+  {
+    "id": "520411",
+    "kode": "52.04.11",
+    "kode_tanpa_titik": "520411",
+    "nama": "ROPANG",
+    "nama_normal": "Ropang",
+    "level": "kecamatan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5204"
+  },
+  {
+    "id": "520413",
+    "kode": "52.04.13",
+    "kode_tanpa_titik": "520413",
+    "nama": "PLAMPANG",
+    "nama_normal": "Plampang",
+    "level": "kecamatan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5204"
+  },
+  {
+    "id": "520408",
+    "kode": "52.04.08",
+    "kode_tanpa_titik": "520408",
+    "nama": "SUMBAWA",
+    "nama_normal": "Sumbawa",
+    "level": "kecamatan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5204"
+  },
+  {
+    "id": "520425",
+    "kode": "52.04.25",
+    "kode_tanpa_titik": "520425",
+    "nama": "TARANO",
+    "nama_normal": "Tarano",
+    "level": "kecamatan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5204"
+  },
+  {
+    "id": "520422",
+    "kode": "52.04.22",
+    "kode_tanpa_titik": "520422",
+    "nama": "UNTER IWES (UNTERWIRIS)",
+    "nama_normal": "Unter Iwes (unterwiris)",
+    "level": "kecamatan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5204"
+  },
+  {
+    "id": "520406",
+    "kode": "52.04.06",
+    "kode_tanpa_titik": "520406",
+    "nama": "UTAN",
+    "nama_normal": "Utan",
+    "level": "kecamatan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5204"
+  }
+]

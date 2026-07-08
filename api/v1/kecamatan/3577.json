@@ -1,0 +1,32 @@
+[
+  {
+    "id": "357701",
+    "kode": "35.77.01",
+    "kode_tanpa_titik": "357701",
+    "nama": "KARTOHARJO",
+    "nama_normal": "Kartoharjo",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3577"
+  },
+  {
+    "id": "357702",
+    "kode": "35.77.02",
+    "kode_tanpa_titik": "357702",
+    "nama": "MANGUHARJO",
+    "nama_normal": "Manguharjo",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3577"
+  },
+  {
+    "id": "357703",
+    "kode": "35.77.03",
+    "kode_tanpa_titik": "357703",
+    "nama": "TAMAN",
+    "nama_normal": "Taman",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3577"
+  }
+]

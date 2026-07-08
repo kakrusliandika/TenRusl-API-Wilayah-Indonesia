@@ -1,0 +1,112 @@
+[
+  {
+    "id": "181311",
+    "kode": "18.13.11",
+    "kode_tanpa_titik": "181311",
+    "nama": "BANGKUNAT (BENGKUNAT)",
+    "nama_normal": "Bangkunat (bengkunat)",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1813"
+  },
+  {
+    "id": "181305",
+    "kode": "18.13.05",
+    "kode_tanpa_titik": "181305",
+    "nama": "KARYA PENGGAWA",
+    "nama_normal": "Karya Penggawa",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1813"
+  },
+  {
+    "id": "181308",
+    "kode": "18.13.08",
+    "kode_tanpa_titik": "181308",
+    "nama": "KRUI SELATAN",
+    "nama_normal": "Krui Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1813"
+  },
+  {
+    "id": "181303",
+    "kode": "18.13.03",
+    "kode_tanpa_titik": "181303",
+    "nama": "LEMONG",
+    "nama_normal": "Lemong",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1813"
+  },
+  {
+    "id": "181309",
+    "kode": "18.13.09",
+    "kode_tanpa_titik": "181309",
+    "nama": "NGAMBUR",
+    "nama_normal": "Ngambur",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1813"
+  },
+  {
+    "id": "181310",
+    "kode": "18.13.10",
+    "kode_tanpa_titik": "181310",
+    "nama": "NGARAS (BENGKUNAT BELIMBING)",
+    "nama_normal": "Ngaras (bengkunat Belimbing)",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1813"
+  },
+  {
+    "id": "181302",
+    "kode": "18.13.02",
+    "kode_tanpa_titik": "181302",
+    "nama": "PESISIR SELATAN",
+    "nama_normal": "Pesisir Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1813"
+  },
+  {
+    "id": "181301",
+    "kode": "18.13.01",
+    "kode_tanpa_titik": "181301",
+    "nama": "PESISIR TENGAH",
+    "nama_normal": "Pesisir Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1813"
+  },
+  {
+    "id": "181304",
+    "kode": "18.13.04",
+    "kode_tanpa_titik": "181304",
+    "nama": "PESISIR UTARA",
+    "nama_normal": "Pesisir Utara",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1813"
+  },
+  {
+    "id": "181306",
+    "kode": "18.13.06",
+    "kode_tanpa_titik": "181306",
+    "nama": "PULAU PISANG (PULAUPISANG)",
+    "nama_normal": "Pulau Pisang (pulaupisang)",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1813"
+  },
+  {
+    "id": "181307",
+    "kode": "18.13.07",
+    "kode_tanpa_titik": "181307",
+    "nama": "WAY KRUI",
+    "nama_normal": "Way Krui",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1813"
+  }
+]

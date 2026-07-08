@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1303082006",
+    "kode": "13.03.08.2006",
+    "kode_tanpa_titik": "1303082006",
+    "nama": "BUKIT BUAL",
+    "nama_normal": "Bukit Bual",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1303",
+    "kecamatan_id": "130308",
+    "pos_code": "27562"
+  },
+  {
+    "id": "1303082003",
+    "kode": "13.03.08.2003",
+    "kode_tanpa_titik": "1303082003",
+    "nama": "GUGUAK (GUGUK)",
+    "nama_normal": "Guguak (guguk)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1303",
+    "kecamatan_id": "130308",
+    "pos_code": "27562"
+  },
+  {
+    "id": "1303082001",
+    "kode": "13.03.08.2001",
+    "kode_tanpa_titik": "1303082001",
+    "nama": "LIMO KOTO",
+    "nama_normal": "Limo Koto",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1303",
+    "kecamatan_id": "130308",
+    "pos_code": "27562"
+  },
+  {
+    "id": "1303082004",
+    "kode": "13.03.08.2004",
+    "kode_tanpa_titik": "1303082004",
+    "nama": "PADANG LAWEH",
+    "nama_normal": "Padang Laweh",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1303",
+    "kecamatan_id": "130308",
+    "pos_code": "27562"
+  },
+  {
+    "id": "1303082007",
+    "kode": "13.03.08.2007",
+    "kode_tanpa_titik": "1303082007",
+    "nama": "PADANG LAWEH SELATAN",
+    "nama_normal": "Padang Laweh Selatan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1303",
+    "kecamatan_id": "130308",
+    "pos_code": "27562"
+  },
+  {
+    "id": "1303082002",
+    "kode": "13.03.08.2002",
+    "kode_tanpa_titik": "1303082002",
+    "nama": "PALALUAR",
+    "nama_normal": "Palaluar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1303",
+    "kecamatan_id": "130308",
+    "pos_code": "27562"
+  },
+  {
+    "id": "1303082005",
+    "kode": "13.03.08.2005",
+    "kode_tanpa_titik": "1303082005",
+    "nama": "TANJUNG",
+    "nama_normal": "Tanjung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1303",
+    "kecamatan_id": "130308",
+    "pos_code": "27562"
+  }
+]

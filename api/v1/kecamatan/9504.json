@@ -1,0 +1,462 @@
+[
+  {
+    "id": "950442",
+    "kode": "95.04.42",
+    "kode_tanpa_titik": "950442",
+    "nama": "AWEKU",
+    "nama_normal": "Aweku",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  },
+  {
+    "id": "950428",
+    "kode": "95.04.28",
+    "kode_tanpa_titik": "950428",
+    "nama": "AIRGARAM",
+    "nama_normal": "Airgaram",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  },
+  {
+    "id": "950436",
+    "kode": "95.04.36",
+    "kode_tanpa_titik": "950436",
+    "nama": "ANAWI",
+    "nama_normal": "Anawi",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  },
+  {
+    "id": "950416",
+    "kode": "95.04.16",
+    "kode_tanpa_titik": "950416",
+    "nama": "BEWANI",
+    "nama_normal": "Bewani",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  },
+  {
+    "id": "950443",
+    "kode": "95.04.43",
+    "kode_tanpa_titik": "950443",
+    "nama": "BOGONUK",
+    "nama_normal": "Bogonuk",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  },
+  {
+    "id": "950445",
+    "kode": "95.04.45",
+    "kode_tanpa_titik": "950445",
+    "nama": "BIUK",
+    "nama_normal": "Biuk",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  },
+  {
+    "id": "950402",
+    "kode": "95.04.02",
+    "kode_tanpa_titik": "950402",
+    "nama": "BOKONDINI",
+    "nama_normal": "Bokondini",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  },
+  {
+    "id": "950415",
+    "kode": "95.04.15",
+    "kode_tanpa_titik": "950415",
+    "nama": "BOKONERI",
+    "nama_normal": "Bokoneri",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  },
+  {
+    "id": "950424",
+    "kode": "95.04.24",
+    "kode_tanpa_titik": "950424",
+    "nama": "GEYA",
+    "nama_normal": "Geya",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  },
+  {
+    "id": "950434",
+    "kode": "95.04.34",
+    "kode_tanpa_titik": "950434",
+    "nama": "GIKA",
+    "nama_normal": "Gika",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  },
+  {
+    "id": "950418",
+    "kode": "95.04.18",
+    "kode_tanpa_titik": "950418",
+    "nama": "GILUBANDU",
+    "nama_normal": "Gilubandu",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  },
+  {
+    "id": "950430",
+    "kode": "95.04.30",
+    "kode_tanpa_titik": "950430",
+    "nama": "DOW",
+    "nama_normal": "Dow",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  },
+  {
+    "id": "950423",
+    "kode": "95.04.23",
+    "kode_tanpa_titik": "950423",
+    "nama": "DUNDU",
+    "nama_normal": "Dundu",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  },
+  {
+    "id": "950420",
+    "kode": "95.04.20",
+    "kode_tanpa_titik": "950420",
+    "nama": "GUNDAGI",
+    "nama_normal": "Gundagi",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  },
+  {
+    "id": "950425",
+    "kode": "95.04.25",
+    "kode_tanpa_titik": "950425",
+    "nama": "EGIAM",
+    "nama_normal": "Egiam",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  },
+  {
+    "id": "950405",
+    "kode": "95.04.05",
+    "kode_tanpa_titik": "950405",
+    "nama": "GOYAGE",
+    "nama_normal": "Goyage",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  },
+  {
+    "id": "950439",
+    "kode": "95.04.39",
+    "kode_tanpa_titik": "950439",
+    "nama": "DANIME",
+    "nama_normal": "Danime",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  },
+  {
+    "id": "950403",
+    "kode": "95.04.03",
+    "kode_tanpa_titik": "950403",
+    "nama": "KANGGIME",
+    "nama_normal": "Kanggime",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  },
+  {
+    "id": "950427",
+    "kode": "95.04.27",
+    "kode_tanpa_titik": "950427",
+    "nama": "KAMBONERI",
+    "nama_normal": "Kamboneri",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  },
+  {
+    "id": "950441",
+    "kode": "95.04.41",
+    "kode_tanpa_titik": "950441",
+    "nama": "KAI",
+    "nama_normal": "Kai",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  },
+  {
+    "id": "950404",
+    "kode": "95.04.04",
+    "kode_tanpa_titik": "950404",
+    "nama": "KEMBU",
+    "nama_normal": "Kembu",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  },
+  {
+    "id": "950412",
+    "kode": "95.04.12",
+    "kode_tanpa_titik": "950412",
+    "nama": "KONDA/ KONDAGA",
+    "nama_normal": "Konda/ Kondaga",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  },
+  {
+    "id": "950401",
+    "kode": "95.04.01",
+    "kode_tanpa_titik": "950401",
+    "nama": "KARUBAGA",
+    "nama_normal": "Karubaga",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  },
+  {
+    "id": "950444",
+    "kode": "95.04.44",
+    "kode_tanpa_titik": "950444",
+    "nama": "LI ANOGOMMA",
+    "nama_normal": "Li Anogomma",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  },
+  {
+    "id": "950414",
+    "kode": "95.04.14",
+    "kode_tanpa_titik": "950414",
+    "nama": "KUARI",
+    "nama_normal": "Kuari",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  },
+  {
+    "id": "950411",
+    "kode": "95.04.11",
+    "kode_tanpa_titik": "950411",
+    "nama": "KUBU",
+    "nama_normal": "Kubu",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  },
+  {
+    "id": "950421",
+    "kode": "95.04.21",
+    "kode_tanpa_titik": "950421",
+    "nama": "NUMBA",
+    "nama_normal": "Numba",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  },
+  {
+    "id": "950419",
+    "kode": "95.04.19",
+    "kode_tanpa_titik": "950419",
+    "nama": "NUNGGAWI",
+    "nama_normal": "Nunggawi",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  },
+  {
+    "id": "950409",
+    "kode": "95.04.09",
+    "kode_tanpa_titik": "950409",
+    "nama": "PANAGA",
+    "nama_normal": "Panaga",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  },
+  {
+    "id": "950417",
+    "kode": "95.04.17",
+    "kode_tanpa_titik": "950417",
+    "nama": "NABUNAGE",
+    "nama_normal": "Nabunage",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  },
+  {
+    "id": "950413",
+    "kode": "95.04.13",
+    "kode_tanpa_titik": "950413",
+    "nama": "NELAWI",
+    "nama_normal": "Nelawi",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  },
+  {
+    "id": "950426",
+    "kode": "95.04.26",
+    "kode_tanpa_titik": "950426",
+    "nama": "POGANERI",
+    "nama_normal": "Poganeri",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  },
+  {
+    "id": "950440",
+    "kode": "95.04.40",
+    "kode_tanpa_titik": "950440",
+    "nama": "TAGIME",
+    "nama_normal": "Tagime",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  },
+  {
+    "id": "950431",
+    "kode": "95.04.31",
+    "kode_tanpa_titik": "950431",
+    "nama": "TAGINERI",
+    "nama_normal": "Tagineri",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  },
+  {
+    "id": "950408",
+    "kode": "95.04.08",
+    "kode_tanpa_titik": "950408",
+    "nama": "UMAGI",
+    "nama_normal": "Umagi",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  },
+  {
+    "id": "950422",
+    "kode": "95.04.22",
+    "kode_tanpa_titik": "950422",
+    "nama": "TIMORI",
+    "nama_normal": "Timori",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  },
+  {
+    "id": "950433",
+    "kode": "95.04.33",
+    "kode_tanpa_titik": "950433",
+    "nama": "WAKUWO",
+    "nama_normal": "Wakuwo",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  },
+  {
+    "id": "950407",
+    "kode": "95.04.07",
+    "kode_tanpa_titik": "950407",
+    "nama": "WINA",
+    "nama_normal": "Wina",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  },
+  {
+    "id": "950438",
+    "kode": "95.04.38",
+    "kode_tanpa_titik": "950438",
+    "nama": "WUGI",
+    "nama_normal": "Wugi",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  },
+  {
+    "id": "950410",
+    "kode": "95.04.10",
+    "kode_tanpa_titik": "950410",
+    "nama": "WONIKI",
+    "nama_normal": "Woniki",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  },
+  {
+    "id": "950435",
+    "kode": "95.04.35",
+    "kode_tanpa_titik": "950435",
+    "nama": "TELENGGEME",
+    "nama_normal": "Telenggeme",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  },
+  {
+    "id": "950406",
+    "kode": "95.04.06",
+    "kode_tanpa_titik": "950406",
+    "nama": "WUNIM",
+    "nama_normal": "Wunim",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  },
+  {
+    "id": "950429",
+    "kode": "95.04.29",
+    "kode_tanpa_titik": "950429",
+    "nama": "WARI/TAIYEVE II",
+    "nama_normal": "Wari/taiyeve Ii",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  },
+  {
+    "id": "950437",
+    "kode": "95.04.37",
+    "kode_tanpa_titik": "950437",
+    "nama": "WENAM",
+    "nama_normal": "Wenam",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  },
+  {
+    "id": "950446",
+    "kode": "95.04.46",
+    "kode_tanpa_titik": "950446",
+    "nama": "YUKO",
+    "nama_normal": "Yuko",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  },
+  {
+    "id": "950432",
+    "kode": "95.04.32",
+    "kode_tanpa_titik": "950432",
+    "nama": "YUNERI",
+    "nama_normal": "Yuneri",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9504"
+  }
+]

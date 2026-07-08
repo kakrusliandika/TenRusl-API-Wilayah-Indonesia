@@ -1,0 +1,122 @@
+[
+  {
+    "id": "340109",
+    "kode": "34.01.09",
+    "kode_tanpa_titik": "340109",
+    "nama": "GIRIMULYO",
+    "nama_normal": "Girimulyo",
+    "level": "kecamatan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3401"
+  },
+  {
+    "id": "340112",
+    "kode": "34.01.12",
+    "kode_tanpa_titik": "340112",
+    "nama": "KALIBAWANG",
+    "nama_normal": "Kalibawang",
+    "level": "kecamatan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3401"
+  },
+  {
+    "id": "340104",
+    "kode": "34.01.04",
+    "kode_tanpa_titik": "340104",
+    "nama": "GALUR",
+    "nama_normal": "Galur",
+    "level": "kecamatan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3401"
+  },
+  {
+    "id": "340108",
+    "kode": "34.01.08",
+    "kode_tanpa_titik": "340108",
+    "nama": "KOKAP",
+    "nama_normal": "Kokap",
+    "level": "kecamatan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3401"
+  },
+  {
+    "id": "340105",
+    "kode": "34.01.05",
+    "kode_tanpa_titik": "340105",
+    "nama": "LENDAH",
+    "nama_normal": "Lendah",
+    "level": "kecamatan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3401"
+  },
+  {
+    "id": "340103",
+    "kode": "34.01.03",
+    "kode_tanpa_titik": "340103",
+    "nama": "PANJATAN",
+    "nama_normal": "Panjatan",
+    "level": "kecamatan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3401"
+  },
+  {
+    "id": "340110",
+    "kode": "34.01.10",
+    "kode_tanpa_titik": "340110",
+    "nama": "NANGGULAN",
+    "nama_normal": "Nanggulan",
+    "level": "kecamatan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3401"
+  },
+  {
+    "id": "340107",
+    "kode": "34.01.07",
+    "kode_tanpa_titik": "340107",
+    "nama": "PENGASIH",
+    "nama_normal": "Pengasih",
+    "level": "kecamatan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3401"
+  },
+  {
+    "id": "340111",
+    "kode": "34.01.11",
+    "kode_tanpa_titik": "340111",
+    "nama": "SAMIGALUH",
+    "nama_normal": "Samigaluh",
+    "level": "kecamatan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3401"
+  },
+  {
+    "id": "340106",
+    "kode": "34.01.06",
+    "kode_tanpa_titik": "340106",
+    "nama": "SENTOLO",
+    "nama_normal": "Sentolo",
+    "level": "kecamatan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3401"
+  },
+  {
+    "id": "340101",
+    "kode": "34.01.01",
+    "kode_tanpa_titik": "340101",
+    "nama": "TEMON",
+    "nama_normal": "Temon",
+    "level": "kecamatan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3401"
+  },
+  {
+    "id": "340102",
+    "kode": "34.01.02",
+    "kode_tanpa_titik": "340102",
+    "nama": "WATES",
+    "nama_normal": "Wates",
+    "level": "kecamatan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3401"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "7326102006",
+    "kode": "73.26.10.2006",
+    "kode_tanpa_titik": "7326102006",
+    "nama": "AWA' KAWASIK",
+    "nama_normal": "Awa' Kawasik",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732610",
+    "pos_code": "91855"
+  },
+  {
+    "id": "7326101005",
+    "kode": "73.26.10.1005",
+    "kode_tanpa_titik": "7326101005",
+    "nama": "BALUSU",
+    "nama_normal": "Balusu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732610",
+    "pos_code": "91855"
+  },
+  {
+    "id": "7326102003",
+    "kode": "73.26.10.2003",
+    "kode_tanpa_titik": "7326102003",
+    "nama": "BALUSU AO GADING",
+    "nama_normal": "Balusu Ao Gading",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732610",
+    "pos_code": "91855"
+  },
+  {
+    "id": "7326102007",
+    "kode": "73.26.10.2007",
+    "kode_tanpa_titik": "7326102007",
+    "nama": "BALUSU BANGUN LIPU",
+    "nama_normal": "Balusu Bangun Lipu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732610",
+    "pos_code": "91855"
+  },
+  {
+    "id": "7326102004",
+    "kode": "73.26.10.2004",
+    "kode_tanpa_titik": "7326102004",
+    "nama": "KARUA",
+    "nama_normal": "Karua",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732610",
+    "pos_code": "91855"
+  },
+  {
+    "id": "7326102001",
+    "kode": "73.26.10.2001",
+    "kode_tanpa_titik": "7326102001",
+    "nama": "PALANGI'",
+    "nama_normal": "Palangi'",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732610",
+    "pos_code": "91855"
+  },
+  {
+    "id": "7326101002",
+    "kode": "73.26.10.1002",
+    "kode_tanpa_titik": "7326101002",
+    "nama": "TAGARI",
+    "nama_normal": "Tagari",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732610",
+    "pos_code": "91855"
+  }
+]

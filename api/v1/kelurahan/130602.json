@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1306022002",
+    "kode": "13.06.02.2002",
+    "kode_tanpa_titik": "1306022002",
+    "nama": "GARAGAHAN (GERAGAHAN)",
+    "nama_normal": "Garagahan (geragahan)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1306",
+    "kecamatan_id": "130602",
+    "pos_code": "26451"
+  },
+  {
+    "id": "1306022003",
+    "kode": "13.06.02.2003",
+    "kode_tanpa_titik": "1306022003",
+    "nama": "KAMPUNG PINANG",
+    "nama_normal": "Kampung Pinang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1306",
+    "kecamatan_id": "130602",
+    "pos_code": "26451"
+  },
+  {
+    "id": "1306022004",
+    "kode": "13.06.02.2004",
+    "kode_tanpa_titik": "1306022004",
+    "nama": "KAMPUNG TANGAH",
+    "nama_normal": "Kampung Tangah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1306",
+    "kecamatan_id": "130602",
+    "pos_code": "26451"
+  },
+  {
+    "id": "1306022001",
+    "kode": "13.06.02.2001",
+    "kode_tanpa_titik": "1306022001",
+    "nama": "LUBUK BASUNG",
+    "nama_normal": "Lubuk Basung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1306",
+    "kecamatan_id": "130602",
+    "pos_code": "26451"
+  },
+  {
+    "id": "1306022005",
+    "kode": "13.06.02.2005",
+    "kode_tanpa_titik": "1306022005",
+    "nama": "MANGGOPOH",
+    "nama_normal": "Manggopoh",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1306",
+    "kecamatan_id": "130602",
+    "pos_code": "26451"
+  }
+]

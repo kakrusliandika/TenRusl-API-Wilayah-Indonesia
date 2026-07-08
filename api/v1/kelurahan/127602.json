@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1276021007",
+    "kode": "12.76.02.1007",
+    "kode_tanpa_titik": "1276021007",
+    "nama": "KARYA JAYA",
+    "nama_normal": "Karya Jaya",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1276",
+    "kecamatan_id": "127602",
+    "pos_code": "20611"
+  },
+  {
+    "id": "1276021009",
+    "kode": "12.76.02.1009",
+    "kode_tanpa_titik": "1276021009",
+    "nama": "LALANG",
+    "nama_normal": "Lalang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1276",
+    "kecamatan_id": "127602",
+    "pos_code": "20614"
+  },
+  {
+    "id": "1276021013",
+    "kode": "12.76.02.1013",
+    "kode_tanpa_titik": "1276021013",
+    "nama": "MEKAR SENTOSA",
+    "nama_normal": "Mekar Sentosa",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1276",
+    "kecamatan_id": "127602",
+    "pos_code": "20616"
+  },
+  {
+    "id": "1276021004",
+    "kode": "12.76.02.1004",
+    "kode_tanpa_titik": "1276021004",
+    "nama": "RANTAU LABAN",
+    "nama_normal": "Rantau Laban",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1276",
+    "kecamatan_id": "127602",
+    "pos_code": "20614"
+  },
+  {
+    "id": "1276021011",
+    "kode": "12.76.02.1011",
+    "kode_tanpa_titik": "1276021011",
+    "nama": "SRI PADANG",
+    "nama_normal": "Sri Padang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1276",
+    "kecamatan_id": "127602",
+    "pos_code": "20616"
+  },
+  {
+    "id": "1276021010",
+    "kode": "12.76.02.1010",
+    "kode_tanpa_titik": "1276021010",
+    "nama": "TANJUNG MARULAK",
+    "nama_normal": "Tanjung Marulak",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1276",
+    "kecamatan_id": "127602",
+    "pos_code": "20616"
+  },
+  {
+    "id": "1276021012",
+    "kode": "12.76.02.1012",
+    "kode_tanpa_titik": "1276021012",
+    "nama": "TANJUNG MARULAK HILIR",
+    "nama_normal": "Tanjung Marulak Hilir",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1276",
+    "kecamatan_id": "127602",
+    "pos_code": "20616"
+  }
+]

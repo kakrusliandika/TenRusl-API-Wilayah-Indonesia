@@ -1,0 +1,80 @@
+[
+  {
+    "id": "9403192003",
+    "kode": "94.03.19.2003",
+    "kode_tanpa_titik": "9403192003",
+    "nama": "BAYA BIRU",
+    "nama_normal": "Baya Biru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9403",
+    "kecamatan_id": "940319",
+    "pos_code": "98735"
+  },
+  {
+    "id": "9403192004",
+    "kode": "94.03.19.2004",
+    "kode_tanpa_titik": "9403192004",
+    "nama": "JIGITOPA TIMUR",
+    "nama_normal": "Jigitopa Timur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9403",
+    "kecamatan_id": "940319",
+    "pos_code": "98735"
+  },
+  {
+    "id": "9403192005",
+    "kode": "94.03.19.2005",
+    "kode_tanpa_titik": "9403192005",
+    "nama": "MAATADI",
+    "nama_normal": "Maatadi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9403",
+    "kecamatan_id": "940319",
+    "pos_code": "98735"
+  },
+  {
+    "id": "9403192001",
+    "kode": "94.03.19.2001",
+    "kode_tanpa_titik": "9403192001",
+    "nama": "NOMOUWODIDE",
+    "nama_normal": "Nomouwodide",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9403",
+    "kecamatan_id": "940319",
+    "pos_code": "98735"
+  },
+  {
+    "id": "9403192002",
+    "kode": "94.03.19.2002",
+    "kode_tanpa_titik": "9403192002",
+    "nama": "PIKOKEBO",
+    "nama_normal": "Pikokebo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9403",
+    "kecamatan_id": "940319",
+    "pos_code": "98735"
+  },
+  {
+    "id": "9403192006",
+    "kode": "94.03.19.2006",
+    "kode_tanpa_titik": "9403192006",
+    "nama": "PUPEKEBO",
+    "nama_normal": "Pupekebo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9403",
+    "kecamatan_id": "940319",
+    "pos_code": "98735"
+  }
+]

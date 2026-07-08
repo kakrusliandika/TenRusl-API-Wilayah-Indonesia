@@ -1,0 +1,67 @@
+[
+  {
+    "id": "8205122004",
+    "kode": "82.05.12.2004",
+    "kode_tanpa_titik": "8205122004",
+    "nama": "AUPONHIA",
+    "nama_normal": "Auponhia",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8205",
+    "kecamatan_id": "820512",
+    "pos_code": "97793"
+  },
+  {
+    "id": "8205122003",
+    "kode": "82.05.12.2003",
+    "kode_tanpa_titik": "8205122003",
+    "nama": "BUYA",
+    "nama_normal": "Buya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8205",
+    "kecamatan_id": "820512",
+    "pos_code": "97793"
+  },
+  {
+    "id": "8205122001",
+    "kode": "82.05.12.2001",
+    "kode_tanpa_titik": "8205122001",
+    "nama": "KAPORO",
+    "nama_normal": "Kaporo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8205",
+    "kecamatan_id": "820512",
+    "pos_code": "97793"
+  },
+  {
+    "id": "8205122002",
+    "kode": "82.05.12.2002",
+    "kode_tanpa_titik": "8205122002",
+    "nama": "WAIKAFIA",
+    "nama_normal": "Waikafia",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8205",
+    "kecamatan_id": "820512",
+    "pos_code": "97793"
+  },
+  {
+    "id": "8205122005",
+    "kode": "82.05.12.2005",
+    "kode_tanpa_titik": "8205122005",
+    "nama": "WAILAB",
+    "nama_normal": "Wailab",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8205",
+    "kecamatan_id": "820512",
+    "pos_code": "97793"
+  }
+]

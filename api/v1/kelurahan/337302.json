@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3373021002",
+    "kode": "33.73.02.1002",
+    "kode_tanpa_titik": "3373021002",
+    "nama": "GENDONGAN",
+    "nama_normal": "Gendongan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3373",
+    "kecamatan_id": "337302",
+    "pos_code": "50743"
+  },
+  {
+    "id": "3373021004",
+    "kode": "33.73.02.1004",
+    "kode_tanpa_titik": "3373021004",
+    "nama": "KALIBENING",
+    "nama_normal": "Kalibening",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3373",
+    "kecamatan_id": "337302",
+    "pos_code": "50744"
+  },
+  {
+    "id": "3373021001",
+    "kode": "33.73.02.1001",
+    "kode_tanpa_titik": "3373021001",
+    "nama": "KUTOWINANGUN KIDUL",
+    "nama_normal": "Kutowinangun Kidul",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3373",
+    "kecamatan_id": "337302",
+    "pos_code": "50742"
+  },
+  {
+    "id": "3373021007",
+    "kode": "33.73.02.1007",
+    "kode_tanpa_titik": "3373021007",
+    "nama": "KUTOWINANGUN LOR",
+    "nama_normal": "Kutowinangun Lor",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3373",
+    "kecamatan_id": "337302",
+    "pos_code": "50742"
+  },
+  {
+    "id": "3373021003",
+    "kode": "33.73.02.1003",
+    "kode_tanpa_titik": "3373021003",
+    "nama": "SIDOREJO KIDUL",
+    "nama_normal": "Sidorejo Kidul",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3373",
+    "kecamatan_id": "337302",
+    "pos_code": "50741"
+  },
+  {
+    "id": "3373021005",
+    "kode": "33.73.02.1005",
+    "kode_tanpa_titik": "3373021005",
+    "nama": "TINGKIR LOR",
+    "nama_normal": "Tingkir Lor",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3373",
+    "kecamatan_id": "337302",
+    "pos_code": "50746"
+  },
+  {
+    "id": "3373021006",
+    "kode": "33.73.02.1006",
+    "kode_tanpa_titik": "3373021006",
+    "nama": "TINGKIR TENGAH",
+    "nama_normal": "Tingkir Tengah",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3373",
+    "kecamatan_id": "337302",
+    "pos_code": "50745"
+  }
+]

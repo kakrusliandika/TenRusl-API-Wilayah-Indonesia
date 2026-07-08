@@ -1,0 +1,80 @@
+[
+  {
+    "id": "6408062002",
+    "kode": "64.08.06.2002",
+    "kode_tanpa_titik": "6408062002",
+    "nama": "LONG PEJENG",
+    "nama_normal": "Long Pejeng",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6408",
+    "kecamatan_id": "640806",
+    "pos_code": "75556"
+  },
+  {
+    "id": "6408062004",
+    "kode": "64.08.06.2004",
+    "kode_tanpa_titik": "6408062004",
+    "nama": "MEKAR BARU",
+    "nama_normal": "Mekar Baru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6408",
+    "kecamatan_id": "640806",
+    "pos_code": "75556"
+  },
+  {
+    "id": "6408062005",
+    "kode": "64.08.06.2005",
+    "kode_tanpa_titik": "6408062005",
+    "nama": "RANTAU SENTOSA",
+    "nama_normal": "Rantau Sentosa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6408",
+    "kecamatan_id": "640806",
+    "pos_code": "75556"
+  },
+  {
+    "id": "6408062001",
+    "kode": "64.08.06.2001",
+    "kode_tanpa_titik": "6408062001",
+    "nama": "LONG BENTUQ (LONG BENTUK)",
+    "nama_normal": "Long Bentuq (long Bentuk)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6408",
+    "kecamatan_id": "640806",
+    "pos_code": "75556"
+  },
+  {
+    "id": "6408062003",
+    "kode": "64.08.06.2003",
+    "kode_tanpa_titik": "6408062003",
+    "nama": "LONG LEES",
+    "nama_normal": "Long Lees",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6408",
+    "kecamatan_id": "640806",
+    "pos_code": "75556"
+  },
+  {
+    "id": "6408062006",
+    "kode": "64.08.06.2006",
+    "kode_tanpa_titik": "6408062006",
+    "nama": "LONG NYELONG",
+    "nama_normal": "Long Nyelong",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6408",
+    "kecamatan_id": "640806",
+    "pos_code": "75556"
+  }
+]

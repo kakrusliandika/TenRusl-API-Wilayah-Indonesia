@@ -1,0 +1,54 @@
+[
+  {
+    "id": "1312112004",
+    "kode": "13.12.11.2004",
+    "kode_tanpa_titik": "1312112004",
+    "nama": "MALIGI",
+    "nama_normal": "Maligi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1312",
+    "kecamatan_id": "131211",
+    "pos_code": "26367"
+  },
+  {
+    "id": "1312112002",
+    "kode": "13.12.11.2002",
+    "kode_tanpa_titik": "1312112002",
+    "nama": "PADANG HARAPAN",
+    "nama_normal": "Padang Harapan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1312",
+    "kecamatan_id": "131211",
+    "pos_code": "26367"
+  },
+  {
+    "id": "1312112003",
+    "kode": "13.12.11.2003",
+    "kode_tanpa_titik": "1312112003",
+    "nama": "RANAH PASISIE",
+    "nama_normal": "Ranah Pasisie",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1312",
+    "kecamatan_id": "131211",
+    "pos_code": "26367"
+  },
+  {
+    "id": "1312112001",
+    "kode": "13.12.11.2001",
+    "kode_tanpa_titik": "1312112001",
+    "nama": "SASAK",
+    "nama_normal": "Sasak",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1312",
+    "kecamatan_id": "131211",
+    "pos_code": "26367"
+  }
+]

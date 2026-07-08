@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1304102003",
+    "kode": "13.04.10.2003",
+    "kode_tanpa_titik": "1304102003",
+    "nama": "LAWANG MANDAHILING/MANDAHILIANG",
+    "nama_normal": "Lawang Mandahiling/mandahiliang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1304",
+    "kecamatan_id": "130410",
+    "pos_code": "27263"
+  },
+  {
+    "id": "1304102005",
+    "kode": "13.04.10.2005",
+    "kode_tanpa_titik": "1304102005",
+    "nama": "SALIMPAUNG",
+    "nama_normal": "Salimpaung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1304",
+    "kecamatan_id": "130410",
+    "pos_code": "27263"
+  },
+  {
+    "id": "1304102002",
+    "kode": "13.04.10.2002",
+    "kode_tanpa_titik": "1304102002",
+    "nama": "SITUMBUK (SITUMBUAK)",
+    "nama_normal": "Situmbuk (situmbuak)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1304",
+    "kecamatan_id": "130410",
+    "pos_code": "27263"
+  },
+  {
+    "id": "1304102001",
+    "kode": "13.04.10.2001",
+    "kode_tanpa_titik": "1304102001",
+    "nama": "SUMANIK (SUMANIAK}",
+    "nama_normal": "Sumanik (sumaniak}",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1304",
+    "kecamatan_id": "130410",
+    "pos_code": "27263"
+  },
+  {
+    "id": "1304102004",
+    "kode": "13.04.10.2004",
+    "kode_tanpa_titik": "1304102004",
+    "nama": "SUPAYANG",
+    "nama_normal": "Supayang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1304",
+    "kecamatan_id": "130410",
+    "pos_code": "27263"
+  },
+  {
+    "id": "1304102006",
+    "kode": "13.04.10.2006",
+    "kode_tanpa_titik": "1304102006",
+    "nama": "TABEK PATAH",
+    "nama_normal": "Tabek Patah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1304",
+    "kecamatan_id": "130410",
+    "pos_code": "27262"
+  }
+]

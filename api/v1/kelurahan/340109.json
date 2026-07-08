@@ -1,0 +1,54 @@
+[
+  {
+    "id": "3401092002",
+    "kode": "34.01.09.2002",
+    "kode_tanpa_titik": "3401092002",
+    "nama": "GIRIPURWO",
+    "nama_normal": "Giripurwo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3401",
+    "kecamatan_id": "340109",
+    "pos_code": "55674"
+  },
+  {
+    "id": "3401092001",
+    "kode": "34.01.09.2001",
+    "kode_tanpa_titik": "3401092001",
+    "nama": "JATIMULYO",
+    "nama_normal": "Jatimulyo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3401",
+    "kecamatan_id": "340109",
+    "pos_code": "55674"
+  },
+  {
+    "id": "3401092003",
+    "kode": "34.01.09.2003",
+    "kode_tanpa_titik": "3401092003",
+    "nama": "PENDOWOREJO",
+    "nama_normal": "Pendoworejo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3401",
+    "kecamatan_id": "340109",
+    "pos_code": "55674"
+  },
+  {
+    "id": "3401092004",
+    "kode": "34.01.09.2004",
+    "kode_tanpa_titik": "3401092004",
+    "nama": "PURWOSARI",
+    "nama_normal": "Purwosari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3401",
+    "kecamatan_id": "340109",
+    "pos_code": "55674"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "530906",
+    "kode": "53.09.06",
+    "kode_tanpa_titik": "530906",
+    "nama": "BAJAWA",
+    "nama_normal": "Bajawa",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5309"
+  },
+  {
+    "id": "530915",
+    "kode": "53.09.15",
+    "kode_tanpa_titik": "530915",
+    "nama": "BAJAWA UTARA",
+    "nama_normal": "Bajawa Utara",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5309"
+  },
+  {
+    "id": "530920",
+    "kode": "53.09.20",
+    "kode_tanpa_titik": "530920",
+    "nama": "INERIE",
+    "nama_normal": "Inerie",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5309"
+  },
+  {
+    "id": "530902",
+    "kode": "53.09.02",
+    "kode_tanpa_titik": "530902",
+    "nama": "GOLEWA",
+    "nama_normal": "Golewa",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5309"
+  },
+  {
+    "id": "530919",
+    "kode": "53.09.19",
+    "kode_tanpa_titik": "530919",
+    "nama": "GOLEWA BARAT",
+    "nama_normal": "Golewa Barat",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5309"
+  },
+  {
+    "id": "530918",
+    "kode": "53.09.18",
+    "kode_tanpa_titik": "530918",
+    "nama": "GOLEWA SELATAN",
+    "nama_normal": "Golewa Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5309"
+  },
+  {
+    "id": "530912",
+    "kode": "53.09.12",
+    "kode_tanpa_titik": "530912",
+    "nama": "JEREBUU",
+    "nama_normal": "Jerebuu",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5309"
+  },
+  {
+    "id": "530901",
+    "kode": "53.09.01",
+    "kode_tanpa_titik": "530901",
+    "nama": "AIMERE",
+    "nama_normal": "Aimere",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5309"
+  },
+  {
+    "id": "530909",
+    "kode": "53.09.09",
+    "kode_tanpa_titik": "530909",
+    "nama": "RIUNG",
+    "nama_normal": "Riung",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5309"
+  },
+  {
+    "id": "530914",
+    "kode": "53.09.14",
+    "kode_tanpa_titik": "530914",
+    "nama": "RIUNG BARAT",
+    "nama_normal": "Riung Barat",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5309"
+  },
+  {
+    "id": "530907",
+    "kode": "53.09.07",
+    "kode_tanpa_titik": "530907",
+    "nama": "SOA",
+    "nama_normal": "Soa",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5309"
+  },
+  {
+    "id": "530916",
+    "kode": "53.09.16",
+    "kode_tanpa_titik": "530916",
+    "nama": "WOLOMEZE (RIUNG SELATAN)",
+    "nama_normal": "Wolomeze (riung Selatan)",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5309"
+  }
+]

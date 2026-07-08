@@ -1,0 +1,54 @@
+[
+  {
+    "id": "3273251002",
+    "kode": "32.73.25.1002",
+    "kode_tanpa_titik": "3273251002",
+    "nama": "CIPADUNG",
+    "nama_normal": "Cipadung",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327325",
+    "pos_code": "40614"
+  },
+  {
+    "id": "3273251004",
+    "kode": "32.73.25.1004",
+    "kode_tanpa_titik": "3273251004",
+    "nama": "CISURUPAN",
+    "nama_normal": "Cisurupan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327325",
+    "pos_code": "40614"
+  },
+  {
+    "id": "3273251001",
+    "kode": "32.73.25.1001",
+    "kode_tanpa_titik": "3273251001",
+    "nama": "PALASARI",
+    "nama_normal": "Palasari",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327325",
+    "pos_code": "40615"
+  },
+  {
+    "id": "3273251003",
+    "kode": "32.73.25.1003",
+    "kode_tanpa_titik": "3273251003",
+    "nama": "PASIR BIRU (PASIRBIRU)",
+    "nama_normal": "Pasir Biru (pasirbiru)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327325",
+    "pos_code": "40615"
+  }
+]

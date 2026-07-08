@@ -1,0 +1,54 @@
+[
+  {
+    "id": "7109092002",
+    "kode": "71.09.09.2002",
+    "kode_tanpa_titik": "7109092002",
+    "nama": "BEONG",
+    "nama_normal": "Beong",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7109",
+    "kecamatan_id": "710909",
+    "pos_code": "95860"
+  },
+  {
+    "id": "7109092004",
+    "kode": "71.09.09.2004",
+    "kode_tanpa_titik": "7109092004",
+    "nama": "DOMPASE",
+    "nama_normal": "Dompase",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7109",
+    "kecamatan_id": "710909",
+    "pos_code": "95860"
+  },
+  {
+    "id": "7109092003",
+    "kode": "71.09.09.2003",
+    "kode_tanpa_titik": "7109092003",
+    "nama": "LAI",
+    "nama_normal": "Lai",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7109",
+    "kecamatan_id": "710909",
+    "pos_code": "95860"
+  },
+  {
+    "id": "7109092001",
+    "kode": "71.09.09.2001",
+    "kode_tanpa_titik": "7109092001",
+    "nama": "SALILI",
+    "nama_normal": "Salili",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7109",
+    "kecamatan_id": "710909",
+    "pos_code": "95860"
+  }
+]

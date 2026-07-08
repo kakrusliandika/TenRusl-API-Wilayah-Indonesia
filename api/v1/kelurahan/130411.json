@@ -1,0 +1,28 @@
+[
+  {
+    "id": "1304112001",
+    "kode": "13.04.11.2001",
+    "kode_tanpa_titik": "1304112001",
+    "nama": "ATAR",
+    "nama_normal": "Atar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1304",
+    "kecamatan_id": "130411",
+    "pos_code": "27282"
+  },
+  {
+    "id": "1304112002",
+    "kode": "13.04.11.2002",
+    "kode_tanpa_titik": "1304112002",
+    "nama": "PADANG GANTING",
+    "nama_normal": "Padang Ganting",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1304",
+    "kecamatan_id": "130411",
+    "pos_code": "27282"
+  }
+]

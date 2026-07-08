@@ -1,0 +1,80 @@
+[
+  {
+    "id": "6106232003",
+    "kode": "61.06.23.2003",
+    "kode_tanpa_titik": "6106232003",
+    "nama": "KANTUK ASAM",
+    "nama_normal": "Kantuk Asam",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6106",
+    "kecamatan_id": "610623",
+    "pos_code": "78769"
+  },
+  {
+    "id": "6106232004",
+    "kode": "61.06.23.2004",
+    "kode_tanpa_titik": "6106232004",
+    "nama": "KANTUK BUNUT",
+    "nama_normal": "Kantuk Bunut",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6106",
+    "kecamatan_id": "610623",
+    "pos_code": "78769"
+  },
+  {
+    "id": "6106232006",
+    "kode": "61.06.23.2006",
+    "kode_tanpa_titik": "6106232006",
+    "nama": "LANGAU",
+    "nama_normal": "Langau",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6106",
+    "kecamatan_id": "610623",
+    "pos_code": "78769"
+  },
+  {
+    "id": "6106232002",
+    "kode": "61.06.23.2002",
+    "kode_tanpa_titik": "6106232002",
+    "nama": "MERAKAI PANJANG",
+    "nama_normal": "Merakai Panjang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6106",
+    "kecamatan_id": "610623",
+    "pos_code": "78769"
+  },
+  {
+    "id": "6106232001",
+    "kode": "61.06.23.2001",
+    "kode_tanpa_titik": "6106232001",
+    "nama": "SEI/SUNGAI ANTU",
+    "nama_normal": "Sei/sungai Antu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6106",
+    "kecamatan_id": "610623",
+    "pos_code": "78769"
+  },
+  {
+    "id": "6106232005",
+    "kode": "61.06.23.2005",
+    "kode_tanpa_titik": "6106232005",
+    "nama": "SUNGAI MAWANG",
+    "nama_normal": "Sungai Mawang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6106",
+    "kecamatan_id": "610623",
+    "pos_code": "78769"
+  }
+]

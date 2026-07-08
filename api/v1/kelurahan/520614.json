@@ -1,0 +1,93 @@
+[
+  {
+    "id": "5206142002",
+    "kode": "52.06.14.2002",
+    "kode_tanpa_titik": "5206142002",
+    "nama": "KAWINDA NAE",
+    "nama_normal": "Kawinda Nae",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5206",
+    "kecamatan_id": "520614",
+    "pos_code": "84190"
+  },
+  {
+    "id": "5206142003",
+    "kode": "52.06.14.2003",
+    "kode_tanpa_titik": "5206142003",
+    "nama": "KAWINDA TOI",
+    "nama_normal": "Kawinda Toi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5206",
+    "kecamatan_id": "520614",
+    "pos_code": "84190"
+  },
+  {
+    "id": "5206142001",
+    "kode": "52.06.14.2001",
+    "kode_tanpa_titik": "5206142001",
+    "nama": "LABUHAN KENANGA",
+    "nama_normal": "Labuhan Kenanga",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5206",
+    "kecamatan_id": "520614",
+    "pos_code": "84190"
+  },
+  {
+    "id": "5206142005",
+    "kode": "52.06.14.2005",
+    "kode_tanpa_titik": "5206142005",
+    "nama": "OI BURA",
+    "nama_normal": "Oi Bura",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5206",
+    "kecamatan_id": "520614",
+    "pos_code": "84190"
+  },
+  {
+    "id": "5206142006",
+    "kode": "52.06.14.2006",
+    "kode_tanpa_titik": "5206142006",
+    "nama": "OI KATUPA",
+    "nama_normal": "Oi Katupa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5206",
+    "kecamatan_id": "520614",
+    "pos_code": "84190"
+  },
+  {
+    "id": "5206142004",
+    "kode": "52.06.14.2004",
+    "kode_tanpa_titik": "5206142004",
+    "nama": "OI PANIHI",
+    "nama_normal": "Oi Panihi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5206",
+    "kecamatan_id": "520614",
+    "pos_code": "84190"
+  },
+  {
+    "id": "5206142007",
+    "kode": "52.06.14.2007",
+    "kode_tanpa_titik": "5206142007",
+    "nama": "RASABOU",
+    "nama_normal": "Rasabou",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5206",
+    "kecamatan_id": "520614",
+    "pos_code": "84190"
+  }
+]

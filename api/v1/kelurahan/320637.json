@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3206372005",
+    "kode": "32.06.37.2005",
+    "kode_tanpa_titik": "3206372005",
+    "nama": "BUNIASIH",
+    "nama_normal": "Buniasih",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3206",
+    "kecamatan_id": "320637",
+    "pos_code": "46157"
+  },
+  {
+    "id": "3206372003",
+    "kode": "32.06.37.2003",
+    "kode_tanpa_titik": "3206372003",
+    "nama": "CIBAHAYU",
+    "nama_normal": "Cibahayu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3206",
+    "kecamatan_id": "320637",
+    "pos_code": "46157"
+  },
+  {
+    "id": "3206372002",
+    "kode": "32.06.37.2002",
+    "kode_tanpa_titik": "3206372002",
+    "nama": "DIRGAHAYU",
+    "nama_normal": "Dirgahayu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3206",
+    "kecamatan_id": "320637",
+    "pos_code": "46157"
+  },
+  {
+    "id": "3206372001",
+    "kode": "32.06.37.2001",
+    "kode_tanpa_titik": "3206372001",
+    "nama": "KADIPATEN",
+    "nama_normal": "Kadipaten",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3206",
+    "kecamatan_id": "320637",
+    "pos_code": "46157"
+  },
+  {
+    "id": "3206372004",
+    "kode": "32.06.37.2004",
+    "kode_tanpa_titik": "3206372004",
+    "nama": "MEKARSARI",
+    "nama_normal": "Mekarsari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3206",
+    "kecamatan_id": "320637",
+    "pos_code": "46157"
+  },
+  {
+    "id": "3206372006",
+    "kode": "32.06.37.2006",
+    "kode_tanpa_titik": "3206372006",
+    "nama": "PAMOYANAN",
+    "nama_normal": "Pamoyanan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3206",
+    "kecamatan_id": "320637",
+    "pos_code": "46157"
+  }
+]

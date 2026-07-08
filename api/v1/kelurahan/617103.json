@@ -1,0 +1,54 @@
+[
+  {
+    "id": "6171031001",
+    "kode": "61.71.03.1001",
+    "kode_tanpa_titik": "6171031001",
+    "nama": "PALLIMA (PAL LIMA)",
+    "nama_normal": "Pallima (pal Lima)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6171",
+    "kecamatan_id": "617103",
+    "pos_code": "78114"
+  },
+  {
+    "id": "6171031004",
+    "kode": "61.71.03.1004",
+    "kode_tanpa_titik": "6171031004",
+    "nama": "SUNGAIBELIUNG (SEI / SUNGAI BELIUNG)",
+    "nama_normal": "Sungaibeliung (sei / Sungai Beliung)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6171",
+    "kecamatan_id": "617103",
+    "pos_code": "78117"
+  },
+  {
+    "id": "6171031002",
+    "kode": "61.71.03.1002",
+    "kode_tanpa_titik": "6171031002",
+    "nama": "SUNGAIJAWI DALAM (SEI / SUNGAI JAWI DALAM)",
+    "nama_normal": "Sungaijawi Dalam (sei / Sungai Jawi Dalam)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6171",
+    "kecamatan_id": "617103",
+    "pos_code": "78115"
+  },
+  {
+    "id": "6171031003",
+    "kode": "61.71.03.1003",
+    "kode_tanpa_titik": "6171031003",
+    "nama": "SUNGAIJAWI LUAR (SEI / SUNGAI JAWI LUAR)",
+    "nama_normal": "Sungaijawi Luar (sei / Sungai Jawi Luar)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6171",
+    "kecamatan_id": "617103",
+    "pos_code": "78113"
+  }
+]

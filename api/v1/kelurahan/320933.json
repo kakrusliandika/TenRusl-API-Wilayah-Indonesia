@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3209332006",
+    "kode": "32.09.33.2006",
+    "kode_tanpa_titik": "3209332006",
+    "nama": "HULUBANTENG",
+    "nama_normal": "Hulubanteng",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3209",
+    "kecamatan_id": "320933",
+    "pos_code": "45194"
+  },
+  {
+    "id": "3209332007",
+    "kode": "32.09.33.2007",
+    "kode_tanpa_titik": "3209332007",
+    "nama": "HULUBANTENG LOR",
+    "nama_normal": "Hulubanteng Lor",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3209",
+    "kecamatan_id": "320933",
+    "pos_code": "45194"
+  },
+  {
+    "id": "3209332005",
+    "kode": "32.09.33.2005",
+    "kode_tanpa_titik": "3209332005",
+    "nama": "JATIRENGGANG",
+    "nama_normal": "Jatirenggang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3209",
+    "kecamatan_id": "320933",
+    "pos_code": "45194"
+  },
+  {
+    "id": "3209332002",
+    "kode": "32.09.33.2002",
+    "kode_tanpa_titik": "3209332002",
+    "nama": "PABUARAN KIDUL",
+    "nama_normal": "Pabuaran Kidul",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3209",
+    "kecamatan_id": "320933",
+    "pos_code": "45194"
+  },
+  {
+    "id": "3209332004",
+    "kode": "32.09.33.2004",
+    "kode_tanpa_titik": "3209332004",
+    "nama": "PABUARAN LOR",
+    "nama_normal": "Pabuaran Lor",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3209",
+    "kecamatan_id": "320933",
+    "pos_code": "45194"
+  },
+  {
+    "id": "3209332003",
+    "kode": "32.09.33.2003",
+    "kode_tanpa_titik": "3209332003",
+    "nama": "PABUARAN WETAN",
+    "nama_normal": "Pabuaran Wetan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3209",
+    "kecamatan_id": "320933",
+    "pos_code": "45194"
+  },
+  {
+    "id": "3209332001",
+    "kode": "32.09.33.2001",
+    "kode_tanpa_titik": "3209332001",
+    "nama": "SUKADANA",
+    "nama_normal": "Sukadana",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3209",
+    "kecamatan_id": "320933",
+    "pos_code": "45194"
+  }
+]

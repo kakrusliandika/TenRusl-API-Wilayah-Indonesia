@@ -1,0 +1,54 @@
+[
+  {
+    "id": "2101142004",
+    "kode": "21.01.14.2004",
+    "kode_tanpa_titik": "2101142004",
+    "nama": "AIR GLUBI/GELUBI",
+    "nama_normal": "Air Glubi/gelubi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2101",
+    "kecamatan_id": "210114",
+    "pos_code": "29151"
+  },
+  {
+    "id": "2101142001",
+    "kode": "21.01.14.2001",
+    "kode_tanpa_titik": "2101142001",
+    "nama": "KELONG",
+    "nama_normal": "Kelong",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2101",
+    "kecamatan_id": "210114",
+    "pos_code": "29151"
+  },
+  {
+    "id": "2101142002",
+    "kode": "21.01.14.2002",
+    "kode_tanpa_titik": "2101142002",
+    "nama": "MAPUR",
+    "nama_normal": "Mapur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2101",
+    "kecamatan_id": "210114",
+    "pos_code": "29151"
+  },
+  {
+    "id": "2101142003",
+    "kode": "21.01.14.2003",
+    "kode_tanpa_titik": "2101142003",
+    "nama": "NUMBING",
+    "nama_normal": "Numbing",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2101",
+    "kecamatan_id": "210114",
+    "pos_code": "29151"
+  }
+]

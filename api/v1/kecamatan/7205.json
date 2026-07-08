@@ -1,0 +1,112 @@
+[
+  {
+    "id": "720506",
+    "kode": "72.05.06",
+    "kode_tanpa_titik": "720506",
+    "nama": "BIAU",
+    "nama_normal": "Biau",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7205"
+  },
+  {
+    "id": "720508",
+    "kode": "72.05.08",
+    "kode_tanpa_titik": "720508",
+    "nama": "BUKAL",
+    "nama_normal": "Bukal",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7205"
+  },
+  {
+    "id": "720504",
+    "kode": "72.05.04",
+    "kode_tanpa_titik": "720504",
+    "nama": "BUNOBOGU",
+    "nama_normal": "Bunobogu",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7205"
+  },
+  {
+    "id": "720503",
+    "kode": "72.05.03",
+    "kode_tanpa_titik": "720503",
+    "nama": "BOKAT",
+    "nama_normal": "Bokat",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7205"
+  },
+  {
+    "id": "720509",
+    "kode": "72.05.09",
+    "kode_tanpa_titik": "720509",
+    "nama": "GADUNG",
+    "nama_normal": "Gadung",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7205"
+  },
+  {
+    "id": "720510",
+    "kode": "72.05.10",
+    "kode_tanpa_titik": "720510",
+    "nama": "KARAMAT",
+    "nama_normal": "Karamat",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7205"
+  },
+  {
+    "id": "720502",
+    "kode": "72.05.02",
+    "kode_tanpa_titik": "720502",
+    "nama": "LAKEA (LIPUNOTO)",
+    "nama_normal": "Lakea (lipunoto)",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7205"
+  },
+  {
+    "id": "720501",
+    "kode": "72.05.01",
+    "kode_tanpa_titik": "720501",
+    "nama": "MOMUNU",
+    "nama_normal": "Momunu",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7205"
+  },
+  {
+    "id": "720505",
+    "kode": "72.05.05",
+    "kode_tanpa_titik": "720505",
+    "nama": "PALELEH",
+    "nama_normal": "Paleleh",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7205"
+  },
+  {
+    "id": "720511",
+    "kode": "72.05.11",
+    "kode_tanpa_titik": "720511",
+    "nama": "PALELEH BARAT",
+    "nama_normal": "Paleleh Barat",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7205"
+  },
+  {
+    "id": "720507",
+    "kode": "72.05.07",
+    "kode_tanpa_titik": "720507",
+    "nama": "TILOAN",
+    "nama_normal": "Tiloan",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7205"
+  }
+]

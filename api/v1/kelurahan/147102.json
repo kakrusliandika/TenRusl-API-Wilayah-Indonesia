@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1471021004",
+    "kode": "14.71.02.1004",
+    "kode_tanpa_titik": "1471021004",
+    "nama": "KOTA BARU",
+    "nama_normal": "Kota Baru",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1471",
+    "kecamatan_id": "147102",
+    "pos_code": "28114"
+  },
+  {
+    "id": "1471021006",
+    "kode": "14.71.02.1006",
+    "kode_tanpa_titik": "1471021006",
+    "nama": "KOTA TINGGI",
+    "nama_normal": "Kota Tinggi",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1471",
+    "kecamatan_id": "147102",
+    "pos_code": "28112"
+  },
+  {
+    "id": "1471021001",
+    "kode": "14.71.02.1001",
+    "kode_tanpa_titik": "1471021001",
+    "nama": "SIMPANG EMPAT",
+    "nama_normal": "Simpang Empat",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1471",
+    "kecamatan_id": "147102",
+    "pos_code": "28116"
+  },
+  {
+    "id": "1471021005",
+    "kode": "14.71.02.1005",
+    "kode_tanpa_titik": "1471021005",
+    "nama": "SUKARAMAI (SUKA RAMAI)",
+    "nama_normal": "Sukaramai (suka Ramai)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1471",
+    "kecamatan_id": "147102",
+    "pos_code": "28113"
+  },
+  {
+    "id": "1471021002",
+    "kode": "14.71.02.1002",
+    "kode_tanpa_titik": "1471021002",
+    "nama": "SUMAHILANG (SUMA HILANG)",
+    "nama_normal": "Sumahilang (suma Hilang)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1471",
+    "kecamatan_id": "147102",
+    "pos_code": "28111"
+  },
+  {
+    "id": "1471021003",
+    "kode": "14.71.02.1003",
+    "kode_tanpa_titik": "1471021003",
+    "nama": "TANAH DATAR",
+    "nama_normal": "Tanah Datar",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1471",
+    "kecamatan_id": "147102",
+    "pos_code": "28115"
+  }
+]

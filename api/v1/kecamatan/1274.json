@@ -1,0 +1,62 @@
+[
+  {
+    "id": "127405",
+    "kode": "12.74.05",
+    "kode_tanpa_titik": "127405",
+    "nama": "DATUK BANDAR",
+    "nama_normal": "Datuk Bandar",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1274"
+  },
+  {
+    "id": "127406",
+    "kode": "12.74.06",
+    "kode_tanpa_titik": "127406",
+    "nama": "DATUK BANDAR TIMUR",
+    "nama_normal": "Datuk Bandar Timur",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1274"
+  },
+  {
+    "id": "127403",
+    "kode": "12.74.03",
+    "kode_tanpa_titik": "127403",
+    "nama": "SEI TUALANG RASO",
+    "nama_normal": "Sei Tualang Raso",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1274"
+  },
+  {
+    "id": "127401",
+    "kode": "12.74.01",
+    "kode_tanpa_titik": "127401",
+    "nama": "TANJUNGBALAI SELATAN (TANJUNG BALAI SELATAN)",
+    "nama_normal": "Tanjungbalai Selatan (tanjung Balai Selatan)",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1274"
+  },
+  {
+    "id": "127402",
+    "kode": "12.74.02",
+    "kode_tanpa_titik": "127402",
+    "nama": "TANJUNGBALAI UTARA (TANJUNG BALAI UTARA)",
+    "nama_normal": "Tanjungbalai Utara (tanjung Balai Utara)",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1274"
+  },
+  {
+    "id": "127404",
+    "kode": "12.74.04",
+    "kode_tanpa_titik": "127404",
+    "nama": "TELUK NIBUNG",
+    "nama_normal": "Teluk Nibung",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1274"
+  }
+]

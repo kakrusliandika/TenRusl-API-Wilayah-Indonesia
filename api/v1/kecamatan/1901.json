@@ -1,0 +1,82 @@
+[
+  {
+    "id": "190102",
+    "kode": "19.01.02",
+    "kode_tanpa_titik": "190102",
+    "nama": "BELINYU",
+    "nama_normal": "Belinyu",
+    "level": "kecamatan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1901"
+  },
+  {
+    "id": "190106",
+    "kode": "19.01.06",
+    "kode_tanpa_titik": "190106",
+    "nama": "BAKAM",
+    "nama_normal": "Bakam",
+    "level": "kecamatan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1901"
+  },
+  {
+    "id": "190104",
+    "kode": "19.01.04",
+    "kode_tanpa_titik": "190104",
+    "nama": "MENDO BARAT",
+    "nama_normal": "Mendo Barat",
+    "level": "kecamatan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1901"
+  },
+  {
+    "id": "190103",
+    "kode": "19.01.03",
+    "kode_tanpa_titik": "190103",
+    "nama": "MERAWANG",
+    "nama_normal": "Merawang",
+    "level": "kecamatan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1901"
+  },
+  {
+    "id": "190105",
+    "kode": "19.01.05",
+    "kode_tanpa_titik": "190105",
+    "nama": "PEMALI",
+    "nama_normal": "Pemali",
+    "level": "kecamatan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1901"
+  },
+  {
+    "id": "190107",
+    "kode": "19.01.07",
+    "kode_tanpa_titik": "190107",
+    "nama": "RIAU SILIP",
+    "nama_normal": "Riau Silip",
+    "level": "kecamatan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1901"
+  },
+  {
+    "id": "190108",
+    "kode": "19.01.08",
+    "kode_tanpa_titik": "190108",
+    "nama": "PUDING BESAR",
+    "nama_normal": "Puding Besar",
+    "level": "kecamatan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1901"
+  },
+  {
+    "id": "190101",
+    "kode": "19.01.01",
+    "kode_tanpa_titik": "190101",
+    "nama": "SUNGAILIAT (SUNGAI LIAT)",
+    "nama_normal": "Sungailiat (sungai Liat)",
+    "level": "kecamatan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1901"
+  }
+]

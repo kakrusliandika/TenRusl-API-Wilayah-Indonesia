@@ -1,0 +1,67 @@
+[
+  {
+    "id": "9301122005",
+    "kode": "93.01.12.2005",
+    "kode_tanpa_titik": "9301122005",
+    "nama": "KONDO",
+    "nama_normal": "Kondo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9301",
+    "kecamatan_id": "930112",
+    "pos_code": "99621"
+  },
+  {
+    "id": "9301122001",
+    "kode": "93.01.12.2001",
+    "kode_tanpa_titik": "9301122001",
+    "nama": "KULER",
+    "nama_normal": "Kuler",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9301",
+    "kecamatan_id": "930112",
+    "pos_code": "99621"
+  },
+  {
+    "id": "9301122002",
+    "kode": "93.01.12.2002",
+    "kode_tanpa_titik": "9301122002",
+    "nama": "ONGGAYA",
+    "nama_normal": "Onggaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9301",
+    "kecamatan_id": "930112",
+    "pos_code": "99621"
+  },
+  {
+    "id": "9301122003",
+    "kode": "93.01.12.2003",
+    "kode_tanpa_titik": "9301122003",
+    "nama": "TOMER",
+    "nama_normal": "Tomer",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9301",
+    "kecamatan_id": "930112",
+    "pos_code": "99621"
+  },
+  {
+    "id": "9301122004",
+    "kode": "93.01.12.2004",
+    "kode_tanpa_titik": "9301122004",
+    "nama": "TOMERAU",
+    "nama_normal": "Tomerau",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9301",
+    "kecamatan_id": "930112",
+    "pos_code": "99621"
+  }
+]

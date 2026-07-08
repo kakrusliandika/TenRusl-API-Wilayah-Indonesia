@@ -1,0 +1,80 @@
+[
+  {
+    "id": "9501062010",
+    "kode": "95.01.06.2010",
+    "kode_tanpa_titik": "9501062010",
+    "nama": "ITLAY HALITOPO",
+    "nama_normal": "Itlay Halitopo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950106",
+    "pos_code": "99510"
+  },
+  {
+    "id": "9501062011",
+    "kode": "95.01.06.2011",
+    "kode_tanpa_titik": "9501062011",
+    "nama": "KUBULAKMA",
+    "nama_normal": "Kubulakma",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950106",
+    "pos_code": "99510"
+  },
+  {
+    "id": "9501062012",
+    "kode": "95.01.06.2012",
+    "kode_tanpa_titik": "9501062012",
+    "nama": "KULAKEN",
+    "nama_normal": "Kulaken",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950106",
+    "pos_code": "99510"
+  },
+  {
+    "id": "9501062002",
+    "kode": "95.01.06.2002",
+    "kode_tanpa_titik": "9501062002",
+    "nama": "PUGIMA",
+    "nama_normal": "Pugima",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950106",
+    "pos_code": "99510"
+  },
+  {
+    "id": "9501062001",
+    "kode": "95.01.06.2001",
+    "kode_tanpa_titik": "9501062001",
+    "nama": "WALELAGAMA",
+    "nama_normal": "Walelagama",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950106",
+    "pos_code": "99510"
+  },
+  {
+    "id": "9501062013",
+    "kode": "95.01.06.2013",
+    "kode_tanpa_titik": "9501062013",
+    "nama": "WAMUSAGE",
+    "nama_normal": "Wamusage",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950106",
+    "pos_code": "99510"
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "id": "730407",
+    "kode": "73.04.07",
+    "kode_tanpa_titik": "730407",
+    "nama": "BONTORAMBA",
+    "nama_normal": "Bontoramba",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7304"
+  },
+  {
+    "id": "730409",
+    "kode": "73.04.09",
+    "kode_tanpa_titik": "730409",
+    "nama": "ARUNGKEKE",
+    "nama_normal": "Arungkeke",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7304"
+  },
+  {
+    "id": "730401",
+    "kode": "73.04.01",
+    "kode_tanpa_titik": "730401",
+    "nama": "BANGKALA",
+    "nama_normal": "Bangkala",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7304"
+  },
+  {
+    "id": "730406",
+    "kode": "73.04.06",
+    "kode_tanpa_titik": "730406",
+    "nama": "BANGKALA BARAT",
+    "nama_normal": "Bangkala Barat",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7304"
+  },
+  {
+    "id": "730403",
+    "kode": "73.04.03",
+    "kode_tanpa_titik": "730403",
+    "nama": "BINAMU",
+    "nama_normal": "Binamu",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7304"
+  },
+  {
+    "id": "730404",
+    "kode": "73.04.04",
+    "kode_tanpa_titik": "730404",
+    "nama": "BATANG",
+    "nama_normal": "Batang",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7304"
+  },
+  {
+    "id": "730405",
+    "kode": "73.04.05",
+    "kode_tanpa_titik": "730405",
+    "nama": "KELARA",
+    "nama_normal": "Kelara",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7304"
+  },
+  {
+    "id": "730410",
+    "kode": "73.04.10",
+    "kode_tanpa_titik": "730410",
+    "nama": "RUMBIA",
+    "nama_normal": "Rumbia",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7304"
+  },
+  {
+    "id": "730402",
+    "kode": "73.04.02",
+    "kode_tanpa_titik": "730402",
+    "nama": "TAMALATEA",
+    "nama_normal": "Tamalatea",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7304"
+  },
+  {
+    "id": "730411",
+    "kode": "73.04.11",
+    "kode_tanpa_titik": "730411",
+    "nama": "TAROWANG",
+    "nama_normal": "Tarowang",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7304"
+  },
+  {
+    "id": "730408",
+    "kode": "73.04.08",
+    "kode_tanpa_titik": "730408",
+    "nama": "TURATEA",
+    "nama_normal": "Turatea",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7304"
+  }
+]

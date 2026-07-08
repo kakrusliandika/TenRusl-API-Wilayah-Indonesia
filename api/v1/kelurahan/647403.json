@@ -1,0 +1,41 @@
+[
+  {
+    "id": "6474031001",
+    "kode": "64.74.03.1001",
+    "kode_tanpa_titik": "6474031001",
+    "nama": "BELIMBING",
+    "nama_normal": "Belimbing",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6474",
+    "kecamatan_id": "647403",
+    "pos_code": "75313"
+  },
+  {
+    "id": "6474031003",
+    "kode": "64.74.03.1003",
+    "kode_tanpa_titik": "6474031003",
+    "nama": "KANAAN",
+    "nama_normal": "Kanaan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6474",
+    "kecamatan_id": "647403",
+    "pos_code": "75383"
+  },
+  {
+    "id": "6474031002",
+    "kode": "64.74.03.1002",
+    "kode_tanpa_titik": "6474031002",
+    "nama": "TELIHAN (GUNUNG TELIHAN)",
+    "nama_normal": "Telihan (gunung Telihan)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6474",
+    "kecamatan_id": "647403",
+    "pos_code": "75383"
+  }
+]

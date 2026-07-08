@@ -1,0 +1,80 @@
+[
+  {
+    "id": "7318112007",
+    "kode": "73.18.11.2007",
+    "kode_tanpa_titik": "7318112007",
+    "nama": "MADANDAN",
+    "nama_normal": "Madandan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7318",
+    "kecamatan_id": "731811",
+    "pos_code": "91863"
+  },
+  {
+    "id": "7318111013",
+    "kode": "73.18.11.1013",
+    "kode_tanpa_titik": "7318111013",
+    "nama": "PADANGIRING",
+    "nama_normal": "Padangiring",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7318",
+    "kecamatan_id": "731811",
+    "pos_code": "91863"
+  },
+  {
+    "id": "7318111012",
+    "kode": "73.18.11.1012",
+    "kode_tanpa_titik": "7318111012",
+    "nama": "RANTETAYO",
+    "nama_normal": "Rantetayo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7318",
+    "kecamatan_id": "731811",
+    "pos_code": "91863"
+  },
+  {
+    "id": "7318111003",
+    "kode": "73.18.11.1003",
+    "kode_tanpa_titik": "7318111003",
+    "nama": "TAPPARAN",
+    "nama_normal": "Tapparan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7318",
+    "kecamatan_id": "731811",
+    "pos_code": "91863"
+  },
+  {
+    "id": "7318112011",
+    "kode": "73.18.11.2011",
+    "kode_tanpa_titik": "7318112011",
+    "nama": "TAPPARAN UTARA (TAPARAN UTARA)",
+    "nama_normal": "Tapparan Utara (taparan Utara)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7318",
+    "kecamatan_id": "731811",
+    "pos_code": "91863"
+  },
+  {
+    "id": "7318112014",
+    "kode": "73.18.11.2014",
+    "kode_tanpa_titik": "7318112014",
+    "nama": "TONGLO",
+    "nama_normal": "Tonglo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7318",
+    "kecamatan_id": "731811",
+    "pos_code": "91863"
+  }
+]

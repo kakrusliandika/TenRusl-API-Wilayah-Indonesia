@@ -1,0 +1,41 @@
+[
+  {
+    "id": "3471141002",
+    "kode": "34.71.14.1002",
+    "kode_tanpa_titik": "3471141002",
+    "nama": "PRENGGAN",
+    "nama_normal": "Prenggan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3471",
+    "kecamatan_id": "347114",
+    "pos_code": "55172"
+  },
+  {
+    "id": "3471141003",
+    "kode": "34.71.14.1003",
+    "kode_tanpa_titik": "3471141003",
+    "nama": "PURBAYAN",
+    "nama_normal": "Purbayan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3471",
+    "kecamatan_id": "347114",
+    "pos_code": "55173"
+  },
+  {
+    "id": "3471141001",
+    "kode": "34.71.14.1001",
+    "kode_tanpa_titik": "3471141001",
+    "nama": "REJOWINANGUN",
+    "nama_normal": "Rejowinangun",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3471",
+    "kecamatan_id": "347114",
+    "pos_code": "55171"
+  }
+]

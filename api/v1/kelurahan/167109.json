@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1671091001",
+    "kode": "16.71.09.1001",
+    "kode_tanpa_titik": "1671091001",
+    "nama": "20 ILIR D II (20 ILIR II)",
+    "nama_normal": "20 Ilir D Ii (20 Ilir Ii)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1671",
+    "kecamatan_id": "167109",
+    "pos_code": "30127"
+  },
+  {
+    "id": "1671091002",
+    "kode": "16.71.09.1002",
+    "kode_tanpa_titik": "1671091002",
+    "nama": "ARIO KEMUNING",
+    "nama_normal": "Ario Kemuning",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1671",
+    "kecamatan_id": "167109",
+    "pos_code": "30128"
+  },
+  {
+    "id": "1671091004",
+    "kode": "16.71.09.1004",
+    "kode_tanpa_titik": "1671091004",
+    "nama": "PAHLAWAN",
+    "nama_normal": "Pahlawan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1671",
+    "kecamatan_id": "167109",
+    "pos_code": "30128"
+  },
+  {
+    "id": "1671091005",
+    "kode": "16.71.09.1005",
+    "kode_tanpa_titik": "1671091005",
+    "nama": "PIPA REJA",
+    "nama_normal": "Pipa Reja",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1671",
+    "kecamatan_id": "167109",
+    "pos_code": "30128"
+  },
+  {
+    "id": "1671091003",
+    "kode": "16.71.09.1003",
+    "kode_tanpa_titik": "1671091003",
+    "nama": "SEKIP JAYA",
+    "nama_normal": "Sekip Jaya",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1671",
+    "kecamatan_id": "167109",
+    "pos_code": "30128"
+  },
+  {
+    "id": "1671091006",
+    "kode": "16.71.09.1006",
+    "kode_tanpa_titik": "1671091006",
+    "nama": "TALANG AMAN",
+    "nama_normal": "Talang Aman",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1671",
+    "kecamatan_id": "167109",
+    "pos_code": "30128"
+  }
+]

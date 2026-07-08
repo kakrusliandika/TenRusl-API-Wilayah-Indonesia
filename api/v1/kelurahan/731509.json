@@ -1,0 +1,80 @@
+[
+  {
+    "id": "7315091004",
+    "kode": "73.15.09.1004",
+    "kode_tanpa_titik": "7315091004",
+    "nama": "TIROANG",
+    "nama_normal": "Tiroang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7315",
+    "kecamatan_id": "731509",
+    "pos_code": "91256"
+  },
+  {
+    "id": "7315091003",
+    "kode": "73.15.09.1003",
+    "kode_tanpa_titik": "7315091003",
+    "nama": "FAKKIE (PAKKIE)",
+    "nama_normal": "Fakkie (pakkie)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7315",
+    "kecamatan_id": "731509",
+    "pos_code": "91256"
+  },
+  {
+    "id": "7315091002",
+    "kode": "73.15.09.1002",
+    "kode_tanpa_titik": "7315091002",
+    "nama": "MARAWI",
+    "nama_normal": "Marawi",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7315",
+    "kecamatan_id": "731509",
+    "pos_code": "91256"
+  },
+  {
+    "id": "7315091005",
+    "kode": "73.15.09.1005",
+    "kode_tanpa_titik": "7315091005",
+    "nama": "MATTIRO DECENG",
+    "nama_normal": "Mattiro Deceng",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7315",
+    "kecamatan_id": "731509",
+    "pos_code": "91256"
+  },
+  {
+    "id": "7315091001",
+    "kode": "73.15.09.1001",
+    "kode_tanpa_titik": "7315091001",
+    "nama": "PAMMASE",
+    "nama_normal": "Pammase",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7315",
+    "kecamatan_id": "731509",
+    "pos_code": "91256"
+  },
+  {
+    "id": "7315091006",
+    "kode": "73.15.09.1006",
+    "kode_tanpa_titik": "7315091006",
+    "nama": "SAMATURUE",
+    "nama_normal": "Samaturue",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7315",
+    "kecamatan_id": "731509",
+    "pos_code": "91256"
+  }
+]

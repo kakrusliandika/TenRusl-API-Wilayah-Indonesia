@@ -1,0 +1,67 @@
+[
+  {
+    "id": "7208192001",
+    "kode": "72.08.19.2001",
+    "kode_tanpa_titik": "7208192001",
+    "nama": "AVOLUA",
+    "nama_normal": "Avolua",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7208",
+    "kecamatan_id": "720819",
+    "pos_code": "94463"
+  },
+  {
+    "id": "7208192004",
+    "kode": "72.08.19.2004",
+    "kode_tanpa_titik": "7208192004",
+    "nama": "PANGI",
+    "nama_normal": "Pangi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7208",
+    "kecamatan_id": "720819",
+    "pos_code": "94463"
+  },
+  {
+    "id": "7208192005",
+    "kode": "72.08.19.2005",
+    "kode_tanpa_titik": "7208192005",
+    "nama": "SAKINAH JAYA (SAKINA JAYA)",
+    "nama_normal": "Sakinah Jaya (sakina Jaya)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7208",
+    "kecamatan_id": "720819",
+    "pos_code": "94463"
+  },
+  {
+    "id": "7208192002",
+    "kode": "72.08.19.2002",
+    "kode_tanpa_titik": "7208192002",
+    "nama": "TOBOLI",
+    "nama_normal": "Toboli",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7208",
+    "kecamatan_id": "720819",
+    "pos_code": "94463"
+  },
+  {
+    "id": "7208192003",
+    "kode": "72.08.19.2003",
+    "kode_tanpa_titik": "7208192003",
+    "nama": "TOBOLI BARAT",
+    "nama_normal": "Toboli Barat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7208",
+    "kecamatan_id": "720819",
+    "pos_code": "94463"
+  }
+]

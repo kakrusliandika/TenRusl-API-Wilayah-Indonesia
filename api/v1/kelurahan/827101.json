@@ -1,0 +1,80 @@
+[
+  {
+    "id": "8271011005",
+    "kode": "82.71.01.1005",
+    "kode_tanpa_titik": "8271011005",
+    "nama": "AFE TADUMA",
+    "nama_normal": "Afe Taduma",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8271",
+    "kecamatan_id": "827101",
+    "pos_code": "97747"
+  },
+  {
+    "id": "8271011019",
+    "kode": "82.71.01.1019",
+    "kode_tanpa_titik": "8271011019",
+    "nama": "DORPEDU",
+    "nama_normal": "Dorpedu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8271",
+    "kecamatan_id": "827101",
+    "pos_code": "97747"
+  },
+  {
+    "id": "8271011002",
+    "kode": "82.71.01.1002",
+    "kode_tanpa_titik": "8271011002",
+    "nama": "FORAMADIAHI",
+    "nama_normal": "Foramadiahi",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8271",
+    "kecamatan_id": "827101",
+    "pos_code": "97747"
+  },
+  {
+    "id": "8271011001",
+    "kode": "82.71.01.1001",
+    "kode_tanpa_titik": "8271011001",
+    "nama": "JAMBULA",
+    "nama_normal": "Jambula",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8271",
+    "kecamatan_id": "827101",
+    "pos_code": "97747"
+  },
+  {
+    "id": "8271011003",
+    "kode": "82.71.01.1003",
+    "kode_tanpa_titik": "8271011003",
+    "nama": "KASTELA",
+    "nama_normal": "Kastela",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8271",
+    "kecamatan_id": "827101",
+    "pos_code": "97747"
+  },
+  {
+    "id": "8271011004",
+    "kode": "82.71.01.1004",
+    "kode_tanpa_titik": "8271011004",
+    "nama": "RUA",
+    "nama_normal": "Rua",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8271",
+    "kecamatan_id": "827101",
+    "pos_code": "97747"
+  }
+]

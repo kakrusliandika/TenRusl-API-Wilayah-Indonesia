@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1771021027",
+    "kode": "17.71.02.1027",
+    "kode_tanpa_titik": "1771021027",
+    "nama": "CEMPAKA PERMAI",
+    "nama_normal": "Cempaka Permai",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771",
+    "kecamatan_id": "177102",
+    "pos_code": "38221"
+  },
+  {
+    "id": "1771021002",
+    "kode": "17.71.02.1002",
+    "kode_tanpa_titik": "1771021002",
+    "nama": "JALAN GEDANG",
+    "nama_normal": "Jalan Gedang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771",
+    "kecamatan_id": "177102",
+    "pos_code": "38225"
+  },
+  {
+    "id": "1771021024",
+    "kode": "17.71.02.1024",
+    "kode_tanpa_titik": "1771021024",
+    "nama": "LINGKAR BARAT",
+    "nama_normal": "Lingkar Barat",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771",
+    "kecamatan_id": "177102",
+    "pos_code": "38221"
+  },
+  {
+    "id": "1771021001",
+    "kode": "17.71.02.1001",
+    "kode_tanpa_titik": "1771021001",
+    "nama": "PADANG HARAPAN",
+    "nama_normal": "Padang Harapan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771",
+    "kecamatan_id": "177102",
+    "pos_code": "38225"
+  },
+  {
+    "id": "1771021021",
+    "kode": "17.71.02.1021",
+    "kode_tanpa_titik": "1771021021",
+    "nama": "SIDOMULYO (SIDO MULYO)",
+    "nama_normal": "Sidomulyo (sido Mulyo)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771",
+    "kecamatan_id": "177102",
+    "pos_code": "38229"
+  }
+]

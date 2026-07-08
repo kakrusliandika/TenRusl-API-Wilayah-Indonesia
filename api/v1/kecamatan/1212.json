@@ -1,0 +1,162 @@
+[
+  {
+    "id": "121223",
+    "kode": "12.12.23",
+    "kode_tanpa_titik": "121223",
+    "nama": "BONATUA LUNASI",
+    "nama_normal": "Bonatua Lunasi",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1212"
+  },
+  {
+    "id": "121208",
+    "kode": "12.12.08",
+    "kode_tanpa_titik": "121208",
+    "nama": "AJIBATA",
+    "nama_normal": "Ajibata",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1212"
+  },
+  {
+    "id": "121206",
+    "kode": "12.12.06",
+    "kode_tanpa_titik": "121206",
+    "nama": "BORBOR",
+    "nama_normal": "Borbor",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1212"
+  },
+  {
+    "id": "121201",
+    "kode": "12.12.01",
+    "kode_tanpa_titik": "121201",
+    "nama": "BALIGE",
+    "nama_normal": "Balige",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1212"
+  },
+  {
+    "id": "121204",
+    "kode": "12.12.04",
+    "kode_tanpa_titik": "121204",
+    "nama": "HABINSARAN",
+    "nama_normal": "Habinsaran",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1212"
+  },
+  {
+    "id": "121202",
+    "kode": "12.12.02",
+    "kode_tanpa_titik": "121202",
+    "nama": "LAGUBOTI",
+    "nama_normal": "Laguboti",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1212"
+  },
+  {
+    "id": "121209",
+    "kode": "12.12.09",
+    "kode_tanpa_titik": "121209",
+    "nama": "LUMBAN JULU",
+    "nama_normal": "Lumban Julu",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1212"
+  },
+  {
+    "id": "121207",
+    "kode": "12.12.07",
+    "kode_tanpa_titik": "121207",
+    "nama": "PORSEA",
+    "nama_normal": "Porsea",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1212"
+  },
+  {
+    "id": "121224",
+    "kode": "12.12.24",
+    "kode_tanpa_titik": "121224",
+    "nama": "PARMAKSIAN",
+    "nama_normal": "Parmaksian",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1212"
+  },
+  {
+    "id": "121221",
+    "kode": "12.12.21",
+    "kode_tanpa_titik": "121221",
+    "nama": "NASSAU",
+    "nama_normal": "Nassau",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1212"
+  },
+  {
+    "id": "121205",
+    "kode": "12.12.05",
+    "kode_tanpa_titik": "121205",
+    "nama": "PINTU POHAN MERANTI",
+    "nama_normal": "Pintu Pohan Meranti",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1212"
+  },
+  {
+    "id": "121220",
+    "kode": "12.12.20",
+    "kode_tanpa_titik": "121220",
+    "nama": "SIANTAR NARUMONDA",
+    "nama_normal": "Siantar Narumonda",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1212"
+  },
+  {
+    "id": "121203",
+    "kode": "12.12.03",
+    "kode_tanpa_titik": "121203",
+    "nama": "SILAEN",
+    "nama_normal": "Silaen",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1212"
+  },
+  {
+    "id": "121219",
+    "kode": "12.12.19",
+    "kode_tanpa_titik": "121219",
+    "nama": "SIGUMPAR",
+    "nama_normal": "Sigumpar",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1212"
+  },
+  {
+    "id": "121222",
+    "kode": "12.12.22",
+    "kode_tanpa_titik": "121222",
+    "nama": "TAMPAHAN",
+    "nama_normal": "Tampahan",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1212"
+  },
+  {
+    "id": "121210",
+    "kode": "12.12.10",
+    "kode_tanpa_titik": "121210",
+    "nama": "ULUAN",
+    "nama_normal": "Uluan",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1212"
+  }
+]

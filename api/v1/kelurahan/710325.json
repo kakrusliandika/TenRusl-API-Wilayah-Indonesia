@@ -1,0 +1,41 @@
+[
+  {
+    "id": "7103252002",
+    "kode": "71.03.25.2002",
+    "kode_tanpa_titik": "7103252002",
+    "nama": "KAWIO",
+    "nama_normal": "Kawio",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7103",
+    "kecamatan_id": "710325",
+    "pos_code": "95841"
+  },
+  {
+    "id": "7103252001",
+    "kode": "71.03.25.2001",
+    "kode_tanpa_titik": "7103252001",
+    "nama": "MARORE",
+    "nama_normal": "Marore",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7103",
+    "kecamatan_id": "710325",
+    "pos_code": "95841"
+  },
+  {
+    "id": "7103252003",
+    "kode": "71.03.25.2003",
+    "kode_tanpa_titik": "7103252003",
+    "nama": "MATUTUANG",
+    "nama_normal": "Matutuang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7103",
+    "kecamatan_id": "710325",
+    "pos_code": "95841"
+  }
+]

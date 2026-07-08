@@ -1,0 +1,54 @@
+[
+  {
+    "id": "1310082003",
+    "kode": "13.10.08.2003",
+    "kode_tanpa_titik": "1310082003",
+    "nama": "KOTO BERINGIN (KOTO BARINGIN)",
+    "nama_normal": "Koto Beringin (koto Baringin)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1310",
+    "kecamatan_id": "131008",
+    "pos_code": "27687"
+  },
+  {
+    "id": "1310082002",
+    "kode": "13.10.08.2002",
+    "kode_tanpa_titik": "1310082002",
+    "nama": "SEI/SUNGAI LANGKOK",
+    "nama_normal": "Sei/sungai Langkok",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1310",
+    "kecamatan_id": "131008",
+    "pos_code": "27687"
+  },
+  {
+    "id": "1310082004",
+    "kode": "13.10.08.2004",
+    "kode_tanpa_titik": "1310082004",
+    "nama": "SIPANGKUR",
+    "nama_normal": "Sipangkur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1310",
+    "kecamatan_id": "131008",
+    "pos_code": "27687"
+  },
+  {
+    "id": "1310082001",
+    "kode": "13.10.08.2001",
+    "kode_tanpa_titik": "1310082001",
+    "nama": "TIUMANG",
+    "nama_normal": "Tiumang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1310",
+    "kecamatan_id": "131008",
+    "pos_code": "27687"
+  }
+]

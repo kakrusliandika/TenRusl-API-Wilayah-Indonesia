@@ -1,0 +1,54 @@
+[
+  {
+    "id": "2101061010",
+    "kode": "21.01.06.1010",
+    "kode_tanpa_titik": "2101061010",
+    "nama": "GUNUNG LENGKUAS",
+    "nama_normal": "Gunung Lengkuas",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2101",
+    "kecamatan_id": "210106",
+    "pos_code": "29150"
+  },
+  {
+    "id": "2101061008",
+    "kode": "21.01.06.1008",
+    "kode_tanpa_titik": "2101061008",
+    "nama": "KIJANG KOTA",
+    "nama_normal": "Kijang Kota",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2101",
+    "kecamatan_id": "210106",
+    "pos_code": "29150"
+  },
+  {
+    "id": "2101061011",
+    "kode": "21.01.06.1011",
+    "kode_tanpa_titik": "2101061011",
+    "nama": "SUNGAI ENAM",
+    "nama_normal": "Sungai Enam",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2101",
+    "kecamatan_id": "210106",
+    "pos_code": "29150"
+  },
+  {
+    "id": "2101061009",
+    "kode": "21.01.06.1009",
+    "kode_tanpa_titik": "2101061009",
+    "nama": "SUNGAI LEKOP",
+    "nama_normal": "Sungai Lekop",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2101",
+    "kecamatan_id": "210106",
+    "pos_code": "29150"
+  }
+]

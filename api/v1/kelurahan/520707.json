@@ -1,0 +1,80 @@
+[
+  {
+    "id": "5207072002",
+    "kode": "52.07.07.2002",
+    "kode_tanpa_titik": "5207072002",
+    "nama": "KALIMANTONG",
+    "nama_normal": "Kalimantong",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5207",
+    "kecamatan_id": "520707",
+    "pos_code": "84455"
+  },
+  {
+    "id": "5207072003",
+    "kode": "52.07.07.2003",
+    "kode_tanpa_titik": "5207072003",
+    "nama": "LAMPOK",
+    "nama_normal": "Lampok",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5207",
+    "kecamatan_id": "520707",
+    "pos_code": "84455"
+  },
+  {
+    "id": "5207072004",
+    "kode": "52.07.07.2004",
+    "kode_tanpa_titik": "5207072004",
+    "nama": "MANEMENG",
+    "nama_normal": "Manemeng",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5207",
+    "kecamatan_id": "520707",
+    "pos_code": "84455"
+  },
+  {
+    "id": "5207072006",
+    "kode": "52.07.07.2006",
+    "kode_tanpa_titik": "5207072006",
+    "nama": "MATAIYANG",
+    "nama_normal": "Mataiyang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5207",
+    "kecamatan_id": "520707",
+    "pos_code": "84455"
+  },
+  {
+    "id": "5207072005",
+    "kode": "52.07.07.2005",
+    "kode_tanpa_titik": "5207072005",
+    "nama": "MUJAHIDDIN",
+    "nama_normal": "Mujahiddin",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5207",
+    "kecamatan_id": "520707",
+    "pos_code": "84455"
+  },
+  {
+    "id": "5207072001",
+    "kode": "52.07.07.2001",
+    "kode_tanpa_titik": "5207072001",
+    "nama": "MURA",
+    "nama_normal": "Mura",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5207",
+    "kecamatan_id": "520707",
+    "pos_code": "84455"
+  }
+]

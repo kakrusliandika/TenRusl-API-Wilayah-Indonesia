@@ -1,0 +1,202 @@
+[
+  {
+    "id": "332409",
+    "kode": "33.24.09",
+    "kode_tanpa_titik": "332409",
+    "nama": "BRANGSONG",
+    "nama_normal": "Brangsong",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3324"
+  },
+  {
+    "id": "332407",
+    "kode": "33.24.07",
+    "kode_tanpa_titik": "332407",
+    "nama": "BOJA",
+    "nama_normal": "Boja",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3324"
+  },
+  {
+    "id": "332413",
+    "kode": "33.24.13",
+    "kode_tanpa_titik": "332413",
+    "nama": "CEPIRING",
+    "nama_normal": "Cepiring",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3324"
+  },
+  {
+    "id": "332411",
+    "kode": "33.24.11",
+    "kode_tanpa_titik": "332411",
+    "nama": "GEMUH",
+    "nama_normal": "Gemuh",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3324"
+  },
+  {
+    "id": "332417",
+    "kode": "33.24.17",
+    "kode_tanpa_titik": "332417",
+    "nama": "KANGKUNG",
+    "nama_normal": "Kangkung",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3324"
+  },
+  {
+    "id": "332408",
+    "kode": "33.24.08",
+    "kode_tanpa_titik": "332408",
+    "nama": "KALIWUNGU",
+    "nama_normal": "Kaliwungu",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3324"
+  },
+  {
+    "id": "332420",
+    "kode": "33.24.20",
+    "kode_tanpa_titik": "332420",
+    "nama": "KALIWUNGU SELATAN",
+    "nama_normal": "Kaliwungu Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3324"
+  },
+  {
+    "id": "332415",
+    "kode": "33.24.15",
+    "kode_tanpa_titik": "332415",
+    "nama": "KENDAL",
+    "nama_normal": "Kendal",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3324"
+  },
+  {
+    "id": "332406",
+    "kode": "33.24.06",
+    "kode_tanpa_titik": "332406",
+    "nama": "LIMBANGAN",
+    "nama_normal": "Limbangan",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3324"
+  },
+  {
+    "id": "332419",
+    "kode": "33.24.19",
+    "kode_tanpa_titik": "332419",
+    "nama": "NGAMPEL",
+    "nama_normal": "Ngampel",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3324"
+  },
+  {
+    "id": "332410",
+    "kode": "33.24.10",
+    "kode_tanpa_titik": "332410",
+    "nama": "PEGANDON",
+    "nama_normal": "Pegandon",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3324"
+  },
+  {
+    "id": "332404",
+    "kode": "33.24.04",
+    "kode_tanpa_titik": "332404",
+    "nama": "PATEAN",
+    "nama_normal": "Patean",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3324"
+  },
+  {
+    "id": "332414",
+    "kode": "33.24.14",
+    "kode_tanpa_titik": "332414",
+    "nama": "PATEBON",
+    "nama_normal": "Patebon",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3324"
+  },
+  {
+    "id": "332402",
+    "kode": "33.24.02",
+    "kode_tanpa_titik": "332402",
+    "nama": "PAGERUYUNG (PAGERRUYUNG)",
+    "nama_normal": "Pageruyung (pagerruyung)",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3324"
+  },
+  {
+    "id": "332418",
+    "kode": "33.24.18",
+    "kode_tanpa_titik": "332418",
+    "nama": "RINGINARUM",
+    "nama_normal": "Ringinarum",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3324"
+  },
+  {
+    "id": "332401",
+    "kode": "33.24.01",
+    "kode_tanpa_titik": "332401",
+    "nama": "PLANTUNGAN",
+    "nama_normal": "Plantungan",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3324"
+  },
+  {
+    "id": "332416",
+    "kode": "33.24.16",
+    "kode_tanpa_titik": "332416",
+    "nama": "ROWOSARI",
+    "nama_normal": "Rowosari",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3324"
+  },
+  {
+    "id": "332403",
+    "kode": "33.24.03",
+    "kode_tanpa_titik": "332403",
+    "nama": "SUKOREJO",
+    "nama_normal": "Sukorejo",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3324"
+  },
+  {
+    "id": "332405",
+    "kode": "33.24.05",
+    "kode_tanpa_titik": "332405",
+    "nama": "SINGOROJO",
+    "nama_normal": "Singorojo",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3324"
+  },
+  {
+    "id": "332412",
+    "kode": "33.24.12",
+    "kode_tanpa_titik": "332412",
+    "nama": "WELERI",
+    "nama_normal": "Weleri",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3324"
+  }
+]

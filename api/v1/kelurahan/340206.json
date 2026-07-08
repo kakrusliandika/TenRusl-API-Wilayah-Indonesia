@@ -1,0 +1,54 @@
+[
+  {
+    "id": "3402062001",
+    "kode": "34.02.06.2001",
+    "kode_tanpa_titik": "3402062001",
+    "nama": "CATUHARJO (CATURHARJO)",
+    "nama_normal": "Catuharjo (caturharjo)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3402",
+    "kecamatan_id": "340206",
+    "pos_code": "55761"
+  },
+  {
+    "id": "3402062003",
+    "kode": "34.02.06.2003",
+    "kode_tanpa_titik": "3402062003",
+    "nama": "GILANGHARJO",
+    "nama_normal": "Gilangharjo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3402",
+    "kecamatan_id": "340206",
+    "pos_code": "55761"
+  },
+  {
+    "id": "3402062002",
+    "kode": "34.02.06.2002",
+    "kode_tanpa_titik": "3402062002",
+    "nama": "TRIHARJO",
+    "nama_normal": "Triharjo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3402",
+    "kecamatan_id": "340206",
+    "pos_code": "55761"
+  },
+  {
+    "id": "3402062004",
+    "kode": "34.02.06.2004",
+    "kode_tanpa_titik": "3402062004",
+    "nama": "WIJIREJO",
+    "nama_normal": "Wijirejo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3402",
+    "kecamatan_id": "340206",
+    "pos_code": "55761"
+  }
+]

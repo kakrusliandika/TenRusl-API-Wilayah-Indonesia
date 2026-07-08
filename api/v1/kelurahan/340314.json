@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3403142001",
+    "kode": "34.03.14.2001",
+    "kode_tanpa_titik": "3403142001",
+    "nama": "HARGOMULYO (HARGO MULYO)",
+    "nama_normal": "Hargomulyo (hargo Mulyo)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3403",
+    "kecamatan_id": "340314",
+    "pos_code": "55863"
+  },
+  {
+    "id": "3403142002",
+    "kode": "34.03.14.2002",
+    "kode_tanpa_titik": "3403142002",
+    "nama": "MERTELU",
+    "nama_normal": "Mertelu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3403",
+    "kecamatan_id": "340314",
+    "pos_code": "55863"
+  },
+  {
+    "id": "3403142006",
+    "kode": "34.03.14.2006",
+    "kode_tanpa_titik": "3403142006",
+    "nama": "NGALANG",
+    "nama_normal": "Ngalang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3403",
+    "kecamatan_id": "340314",
+    "pos_code": "55863"
+  },
+  {
+    "id": "3403142004",
+    "kode": "34.03.14.2004",
+    "kode_tanpa_titik": "3403142004",
+    "nama": "SAMPANG",
+    "nama_normal": "Sampang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3403",
+    "kecamatan_id": "340314",
+    "pos_code": "55863"
+  },
+  {
+    "id": "3403142005",
+    "kode": "34.03.14.2005",
+    "kode_tanpa_titik": "3403142005",
+    "nama": "SERUT",
+    "nama_normal": "Serut",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3403",
+    "kecamatan_id": "340314",
+    "pos_code": "55863"
+  },
+  {
+    "id": "3403142007",
+    "kode": "34.03.14.2007",
+    "kode_tanpa_titik": "3403142007",
+    "nama": "TEGALREJO",
+    "nama_normal": "Tegalrejo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3403",
+    "kecamatan_id": "340314",
+    "pos_code": "55863"
+  },
+  {
+    "id": "3403142003",
+    "kode": "34.03.14.2003",
+    "kode_tanpa_titik": "3403142003",
+    "nama": "WATUGAJAH (WATU GAJAH)",
+    "nama_normal": "Watugajah (watu Gajah)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3403",
+    "kecamatan_id": "340314",
+    "pos_code": "55863"
+  }
+]

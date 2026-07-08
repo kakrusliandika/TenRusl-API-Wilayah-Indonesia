@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3278011004",
+    "kode": "32.78.01.1004",
+    "kode_tanpa_titik": "3278011004",
+    "nama": "ARGASARI",
+    "nama_normal": "Argasari",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3278",
+    "kecamatan_id": "327801",
+    "pos_code": "46122"
+  },
+  {
+    "id": "3278011003",
+    "kode": "32.78.01.1003",
+    "kode_tanpa_titik": "3278011003",
+    "nama": "CILEMBANG",
+    "nama_normal": "Cilembang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3278",
+    "kecamatan_id": "327801",
+    "pos_code": "46123"
+  },
+  {
+    "id": "3278011002",
+    "kode": "32.78.01.1002",
+    "kode_tanpa_titik": "3278011002",
+    "nama": "NAGARAWANGI",
+    "nama_normal": "Nagarawangi",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3278",
+    "kecamatan_id": "327801",
+    "pos_code": "46124"
+  },
+  {
+    "id": "3278011005",
+    "kode": "32.78.01.1005",
+    "kode_tanpa_titik": "3278011005",
+    "nama": "TUGUJAYA",
+    "nama_normal": "Tugujaya",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3278",
+    "kecamatan_id": "327801",
+    "pos_code": "46126"
+  },
+  {
+    "id": "3278011006",
+    "kode": "32.78.01.1006",
+    "kode_tanpa_titik": "3278011006",
+    "nama": "TUGURAJA",
+    "nama_normal": "Tuguraja",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3278",
+    "kecamatan_id": "327801",
+    "pos_code": "46125"
+  },
+  {
+    "id": "3278011001",
+    "kode": "32.78.01.1001",
+    "kode_tanpa_titik": "3278011001",
+    "nama": "YUDANAGARA",
+    "nama_normal": "Yudanagara",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3278",
+    "kecamatan_id": "327801",
+    "pos_code": "46121"
+  }
+]

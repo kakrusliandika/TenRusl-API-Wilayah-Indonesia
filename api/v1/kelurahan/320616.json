@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3206162007",
+    "kode": "32.06.16.2007",
+    "kode_tanpa_titik": "3206162007",
+    "nama": "SUKASENANG",
+    "nama_normal": "Sukasenang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3206",
+    "kecamatan_id": "320616",
+    "pos_code": "46184"
+  },
+  {
+    "id": "3206162004",
+    "kode": "32.06.16.2004",
+    "kode_tanpa_titik": "3206162004",
+    "nama": "TANJUNGJAYA",
+    "nama_normal": "Tanjungjaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3206",
+    "kecamatan_id": "320616",
+    "pos_code": "46184"
+  },
+  {
+    "id": "3206162002",
+    "kode": "32.06.16.2002",
+    "kode_tanpa_titik": "3206162002",
+    "nama": "CIBALANARIK",
+    "nama_normal": "Cibalanarik",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3206",
+    "kecamatan_id": "320616",
+    "pos_code": "46184"
+  },
+  {
+    "id": "3206162001",
+    "kode": "32.06.16.2001",
+    "kode_tanpa_titik": "3206162001",
+    "nama": "CIKEUSAL",
+    "nama_normal": "Cikeusal",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3206",
+    "kecamatan_id": "320616",
+    "pos_code": "46184"
+  },
+  {
+    "id": "3206162005",
+    "kode": "32.06.16.2005",
+    "kode_tanpa_titik": "3206162005",
+    "nama": "CILOLOHAN",
+    "nama_normal": "Cilolohan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3206",
+    "kecamatan_id": "320616",
+    "pos_code": "46184"
+  },
+  {
+    "id": "3206162006",
+    "kode": "32.06.16.2006",
+    "kode_tanpa_titik": "3206162006",
+    "nama": "CINTAJAYA",
+    "nama_normal": "Cintajaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3206",
+    "kecamatan_id": "320616",
+    "pos_code": "46184"
+  },
+  {
+    "id": "3206162003",
+    "kode": "32.06.16.2003",
+    "kode_tanpa_titik": "3206162003",
+    "nama": "SUKANAGARA",
+    "nama_normal": "Sukanagara",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3206",
+    "kecamatan_id": "320616",
+    "pos_code": "46184"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1223022006",
+    "kode": "12.23.02.2006",
+    "kode_tanpa_titik": "1223022006",
+    "nama": "AIR HITAM",
+    "nama_normal": "Air Hitam",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1223",
+    "kecamatan_id": "122302",
+    "pos_code": "21475"
+  },
+  {
+    "id": "1223022004",
+    "kode": "12.23.02.2004",
+    "kode_tanpa_titik": "1223022004",
+    "nama": "KELAPA SEBATANG",
+    "nama_normal": "Kelapa Sebatang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1223",
+    "kecamatan_id": "122302",
+    "pos_code": "21475"
+  },
+  {
+    "id": "1223022007",
+    "kode": "12.23.02.2007",
+    "kode_tanpa_titik": "1223022007",
+    "nama": "PANGKALAN LUNANG",
+    "nama_normal": "Pangkalan Lunang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1223",
+    "kecamatan_id": "122302",
+    "pos_code": "21475"
+  },
+  {
+    "id": "1223022005",
+    "kode": "12.23.02.2005",
+    "kode_tanpa_titik": "1223022005",
+    "nama": "SIMANDULANG",
+    "nama_normal": "Simandulang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1223",
+    "kecamatan_id": "122302",
+    "pos_code": "21475"
+  },
+  {
+    "id": "1223021001",
+    "kode": "12.23.02.1001",
+    "kode_tanpa_titik": "1223021001",
+    "nama": "TANJUNG LEIDONG",
+    "nama_normal": "Tanjung Leidong",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1223",
+    "kecamatan_id": "122302",
+    "pos_code": "21475"
+  },
+  {
+    "id": "1223022002",
+    "kode": "12.23.02.2002",
+    "kode_tanpa_titik": "1223022002",
+    "nama": "TELUK PULAI DALAM",
+    "nama_normal": "Teluk Pulai Dalam",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1223",
+    "kecamatan_id": "122302",
+    "pos_code": "21475"
+  },
+  {
+    "id": "1223022003",
+    "kode": "12.23.02.2003",
+    "kode_tanpa_titik": "1223022003",
+    "nama": "TELUK PULAI LUAR",
+    "nama_normal": "Teluk Pulai Luar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1223",
+    "kecamatan_id": "122302",
+    "pos_code": "21475"
+  }
+]

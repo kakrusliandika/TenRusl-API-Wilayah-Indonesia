@@ -1,0 +1,80 @@
+[
+  {
+    "id": "7309121003",
+    "kode": "73.09.12.1003",
+    "kode_tanpa_titik": "7309121003",
+    "nama": "SOREANG",
+    "nama_normal": "Soreang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7309",
+    "kecamatan_id": "730912",
+    "pos_code": "90513"
+  },
+  {
+    "id": "7309121001",
+    "kode": "73.09.12.1001",
+    "kode_tanpa_titik": "7309121001",
+    "nama": "ALLEPOLEA",
+    "nama_normal": "Allepolea",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7309",
+    "kecamatan_id": "730912",
+    "pos_code": "90514"
+  },
+  {
+    "id": "7309122006",
+    "kode": "73.09.12.2006",
+    "kode_tanpa_titik": "7309122006",
+    "nama": "BONTO MARRANNU",
+    "nama_normal": "Bonto Marrannu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7309",
+    "kecamatan_id": "730912",
+    "pos_code": "90513"
+  },
+  {
+    "id": "7309121002",
+    "kode": "73.09.12.1002",
+    "kode_tanpa_titik": "7309121002",
+    "nama": "MACCINI BAJI",
+    "nama_normal": "Maccini Baji",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7309",
+    "kecamatan_id": "730912",
+    "pos_code": "90513"
+  },
+  {
+    "id": "7309122005",
+    "kode": "73.09.12.2005",
+    "kode_tanpa_titik": "7309122005",
+    "nama": "MARANNU (MARRANNU)",
+    "nama_normal": "Marannu (marrannu)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7309",
+    "kecamatan_id": "730912",
+    "pos_code": "90513"
+  },
+  {
+    "id": "7309121004",
+    "kode": "73.09.12.1004",
+    "kode_tanpa_titik": "7309121004",
+    "nama": "MATTIRODECENG (MATTIRO DECENG)",
+    "nama_normal": "Mattirodeceng (mattiro Deceng)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7309",
+    "kecamatan_id": "730912",
+    "pos_code": "90513"
+  }
+]

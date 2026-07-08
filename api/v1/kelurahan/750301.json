@@ -1,0 +1,93 @@
+[
+  {
+    "id": "7503012006",
+    "kode": "75.03.01.2006",
+    "kode_tanpa_titik": "7503012006",
+    "nama": "DUNGGALA",
+    "nama_normal": "Dunggala",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7503",
+    "kecamatan_id": "750301",
+    "pos_code": "96545"
+  },
+  {
+    "id": "7503012028",
+    "kode": "75.03.01.2028",
+    "kode_tanpa_titik": "7503012028",
+    "nama": "KERAMAT",
+    "nama_normal": "Keramat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7503",
+    "kecamatan_id": "750301",
+    "pos_code": "96545"
+  },
+  {
+    "id": "7503012007",
+    "kode": "75.03.01.2007",
+    "kode_tanpa_titik": "7503012007",
+    "nama": "LANGGE",
+    "nama_normal": "Langge",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7503",
+    "kecamatan_id": "750301",
+    "pos_code": "96545"
+  },
+  {
+    "id": "7503012029",
+    "kode": "75.03.01.2029",
+    "kode_tanpa_titik": "7503012029",
+    "nama": "MERANTI",
+    "nama_normal": "Meranti",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7503",
+    "kecamatan_id": "750301",
+    "pos_code": "96545"
+  },
+  {
+    "id": "7503012005",
+    "kode": "75.03.01.2005",
+    "kode_tanpa_titik": "7503012005",
+    "nama": "TALULOBUTU",
+    "nama_normal": "Talulobutu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7503",
+    "kecamatan_id": "750301",
+    "pos_code": "96545"
+  },
+  {
+    "id": "7503012027",
+    "kode": "75.03.01.2027",
+    "kode_tanpa_titik": "7503012027",
+    "nama": "TALULOBUTU SELATAN",
+    "nama_normal": "Talulobutu Selatan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7503",
+    "kecamatan_id": "750301",
+    "pos_code": "96545"
+  },
+  {
+    "id": "7503012004",
+    "kode": "75.03.01.2004",
+    "kode_tanpa_titik": "7503012004",
+    "nama": "TALUMOPATU",
+    "nama_normal": "Talumopatu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7503",
+    "kecamatan_id": "750301",
+    "pos_code": "96545"
+  }
+]

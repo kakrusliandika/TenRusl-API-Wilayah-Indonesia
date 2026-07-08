@@ -1,0 +1,93 @@
+[
+  {
+    "id": "9508222002",
+    "kode": "95.08.22.2002",
+    "kode_tanpa_titik": "9508222002",
+    "nama": "KABOLILANGEN",
+    "nama_normal": "Kabolilangen",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9508",
+    "kecamatan_id": "950822",
+    "pos_code": "99911"
+  },
+  {
+    "id": "9508222006",
+    "kode": "95.08.22.2006",
+    "kode_tanpa_titik": "9508222006",
+    "nama": "KIBISIM",
+    "nama_normal": "Kibisim",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9508",
+    "kecamatan_id": "950822",
+    "pos_code": "99911"
+  },
+  {
+    "id": "9508222005",
+    "kode": "95.08.22.2005",
+    "kode_tanpa_titik": "9508222005",
+    "nama": "KLABYPMA (KIABYPMA)",
+    "nama_normal": "Klabypma (kiabypma)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9508",
+    "kecamatan_id": "950822",
+    "pos_code": "99911"
+  },
+  {
+    "id": "9508222003",
+    "kode": "95.08.22.2003",
+    "kode_tanpa_titik": "9508222003",
+    "nama": "KOLMA",
+    "nama_normal": "Kolma",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9508",
+    "kecamatan_id": "950822",
+    "pos_code": "99911"
+  },
+  {
+    "id": "9508222007",
+    "kode": "95.08.22.2007",
+    "kode_tanpa_titik": "9508222007",
+    "nama": "LABRIK",
+    "nama_normal": "Labrik",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9508",
+    "kecamatan_id": "950822",
+    "pos_code": "99911"
+  },
+  {
+    "id": "9508222001",
+    "kode": "95.08.22.2001",
+    "kode_tanpa_titik": "9508222001",
+    "nama": "UBURU",
+    "nama_normal": "Uburu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9508",
+    "kecamatan_id": "950822",
+    "pos_code": "99911"
+  },
+  {
+    "id": "9508222004",
+    "kode": "95.08.22.2004",
+    "kode_tanpa_titik": "9508222004",
+    "nama": "BRAMBEL",
+    "nama_normal": "Brambel",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9508",
+    "kecamatan_id": "950822",
+    "pos_code": "99911"
+  }
+]

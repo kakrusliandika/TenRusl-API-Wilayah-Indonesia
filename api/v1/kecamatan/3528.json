@@ -1,0 +1,132 @@
+[
+  {
+    "id": "352811",
+    "kode": "35.28.11",
+    "kode_tanpa_titik": "352811",
+    "nama": "BATUMARMAR",
+    "nama_normal": "Batumarmar",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3528"
+  },
+  {
+    "id": "352812",
+    "kode": "35.28.12",
+    "kode_tanpa_titik": "352812",
+    "nama": "KADUR",
+    "nama_normal": "Kadur",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3528"
+  },
+  {
+    "id": "352803",
+    "kode": "35.28.03",
+    "kode_tanpa_titik": "352803",
+    "nama": "GALIS",
+    "nama_normal": "Galis",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3528"
+  },
+  {
+    "id": "352808",
+    "kode": "35.28.08",
+    "kode_tanpa_titik": "352808",
+    "nama": "LARANGAN",
+    "nama_normal": "Larangan",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3528"
+  },
+  {
+    "id": "352806",
+    "kode": "35.28.06",
+    "kode_tanpa_titik": "352806",
+    "nama": "PALENGAAN (PALENGGAAN, PALENGA'AN)",
+    "nama_normal": "Palengaan (palenggaan, Palenga'an)",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3528"
+  },
+  {
+    "id": "352804",
+    "kode": "35.28.04",
+    "kode_tanpa_titik": "352804",
+    "nama": "PAMEKASAN",
+    "nama_normal": "Pamekasan",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3528"
+  },
+  {
+    "id": "352813",
+    "kode": "35.28.13",
+    "kode_tanpa_titik": "352813",
+    "nama": "PASEAN",
+    "nama_normal": "Pasean",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3528"
+  },
+  {
+    "id": "352807",
+    "kode": "35.28.07",
+    "kode_tanpa_titik": "352807",
+    "nama": "PEGANTENAN",
+    "nama_normal": "Pegantenan",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3528"
+  },
+  {
+    "id": "352802",
+    "kode": "35.28.02",
+    "kode_tanpa_titik": "352802",
+    "nama": "PADEMAWU",
+    "nama_normal": "Pademawu",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3528"
+  },
+  {
+    "id": "352805",
+    "kode": "35.28.05",
+    "kode_tanpa_titik": "352805",
+    "nama": "PROPPO",
+    "nama_normal": "Proppo",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3528"
+  },
+  {
+    "id": "352809",
+    "kode": "35.28.09",
+    "kode_tanpa_titik": "352809",
+    "nama": "PAKONG",
+    "nama_normal": "Pakong",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3528"
+  },
+  {
+    "id": "352801",
+    "kode": "35.28.01",
+    "kode_tanpa_titik": "352801",
+    "nama": "TLANAKAN",
+    "nama_normal": "Tlanakan",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3528"
+  },
+  {
+    "id": "352810",
+    "kode": "35.28.10",
+    "kode_tanpa_titik": "352810",
+    "nama": "WARU",
+    "nama_normal": "Waru",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3528"
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "3510092003",
+    "kode": "35.10.09.2003",
+    "kode_tanpa_titik": "3510092003",
+    "nama": "GENTENGKULON (GENTENG KULON)",
+    "nama_normal": "Gentengkulon (genteng Kulon)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3510",
+    "kecamatan_id": "351009",
+    "pos_code": "68465"
+  },
+  {
+    "id": "3510092002",
+    "kode": "35.10.09.2002",
+    "kode_tanpa_titik": "3510092002",
+    "nama": "GENTENGWETAN (GENTENG WETAN)",
+    "nama_normal": "Gentengwetan (genteng Wetan)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3510",
+    "kecamatan_id": "351009",
+    "pos_code": "68465"
+  },
+  {
+    "id": "3510092005",
+    "kode": "35.10.09.2005",
+    "kode_tanpa_titik": "3510092005",
+    "nama": "KALIGONDO",
+    "nama_normal": "Kaligondo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3510",
+    "kecamatan_id": "351009",
+    "pos_code": "68465"
+  },
+  {
+    "id": "3510092001",
+    "kode": "35.10.09.2001",
+    "kode_tanpa_titik": "3510092001",
+    "nama": "KEMBIRITAN",
+    "nama_normal": "Kembiritan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3510",
+    "kecamatan_id": "351009",
+    "pos_code": "68465"
+  },
+  {
+    "id": "3510092004",
+    "kode": "35.10.09.2004",
+    "kode_tanpa_titik": "3510092004",
+    "nama": "SETAIL",
+    "nama_normal": "Setail",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3510",
+    "kecamatan_id": "351009",
+    "pos_code": "68465"
+  }
+]

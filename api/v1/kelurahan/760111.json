@@ -1,0 +1,54 @@
+[
+  {
+    "id": "7601112003",
+    "kode": "76.01.11.2003",
+    "kode_tanpa_titik": "7601112003",
+    "nama": "LETAWA",
+    "nama_normal": "Letawa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601",
+    "kecamatan_id": "760111",
+    "pos_code": "91591"
+  },
+  {
+    "id": "7601112002",
+    "kode": "76.01.11.2002",
+    "kode_tanpa_titik": "7601112002",
+    "nama": "MAPONU",
+    "nama_normal": "Maponu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601",
+    "kecamatan_id": "760111",
+    "pos_code": "91591"
+  },
+  {
+    "id": "7601112001",
+    "kode": "76.01.11.2001",
+    "kode_tanpa_titik": "7601112001",
+    "nama": "SARJO",
+    "nama_normal": "Sarjo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601",
+    "kecamatan_id": "760111",
+    "pos_code": "91591"
+  },
+  {
+    "id": "7601112004",
+    "kode": "76.01.11.2004",
+    "kode_tanpa_titik": "7601112004",
+    "nama": "SARUDE",
+    "nama_normal": "Sarude",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601",
+    "kecamatan_id": "760111",
+    "pos_code": "91591"
+  }
+]

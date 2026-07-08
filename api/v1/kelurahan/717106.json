@@ -1,0 +1,93 @@
+[
+  {
+    "id": "7171061007",
+    "kode": "71.71.06.1007",
+    "kode_tanpa_titik": "7171061007",
+    "nama": "RANOTANA",
+    "nama_normal": "Ranotana",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7171",
+    "kecamatan_id": "717106",
+    "pos_code": "95116"
+  },
+  {
+    "id": "7171061004",
+    "kode": "71.71.06.1004",
+    "kode_tanpa_titik": "7171061004",
+    "nama": "SARIO",
+    "nama_normal": "Sario",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7171",
+    "kecamatan_id": "717106",
+    "pos_code": "95114"
+  },
+  {
+    "id": "7171061002",
+    "kode": "71.71.06.1002",
+    "kode_tanpa_titik": "7171061002",
+    "nama": "SARIO KOTABARU (SARIO KOTA BARU)",
+    "nama_normal": "Sario Kotabaru (sario Kota Baru)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7171",
+    "kecamatan_id": "717106",
+    "pos_code": "95113"
+  },
+  {
+    "id": "7171061003",
+    "kode": "71.71.06.1003",
+    "kode_tanpa_titik": "7171061003",
+    "nama": "SARIO TUMPAAN",
+    "nama_normal": "Sario Tumpaan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7171",
+    "kecamatan_id": "717106",
+    "pos_code": "95114"
+  },
+  {
+    "id": "7171061001",
+    "kode": "71.71.06.1001",
+    "kode_tanpa_titik": "7171061001",
+    "nama": "SARIO UTARA",
+    "nama_normal": "Sario Utara",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7171",
+    "kecamatan_id": "717106",
+    "pos_code": "95114"
+  },
+  {
+    "id": "7171061006",
+    "kode": "71.71.06.1006",
+    "kode_tanpa_titik": "7171061006",
+    "nama": "TITIWUNGAN SELATAN (TITIWUNGEN SELATAN)",
+    "nama_normal": "Titiwungan Selatan (titiwungen Selatan)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7171",
+    "kecamatan_id": "717106",
+    "pos_code": "95113"
+  },
+  {
+    "id": "7171061005",
+    "kode": "71.71.06.1005",
+    "kode_tanpa_titik": "7171061005",
+    "nama": "TITIWUNGAN UTARA (TITIWUNGEN UTARA)",
+    "nama_normal": "Titiwungan Utara (titiwungen Utara)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7171",
+    "kecamatan_id": "717106",
+    "pos_code": "95113"
+  }
+]

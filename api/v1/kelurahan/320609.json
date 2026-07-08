@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3206092003",
+    "kode": "32.06.09.2003",
+    "kode_tanpa_titik": "3206092003",
+    "nama": "BOJONGASIH",
+    "nama_normal": "Bojongasih",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3206",
+    "kecamatan_id": "320609",
+    "pos_code": "46475"
+  },
+  {
+    "id": "3206092002",
+    "kode": "32.06.09.2002",
+    "kode_tanpa_titik": "3206092002",
+    "nama": "CIKADONGDONG",
+    "nama_normal": "Cikadongdong",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3206",
+    "kecamatan_id": "320609",
+    "pos_code": "46475"
+  },
+  {
+    "id": "3206092005",
+    "kode": "32.06.09.2005",
+    "kode_tanpa_titik": "3206092005",
+    "nama": "GIRIJAYA",
+    "nama_normal": "Girijaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3206",
+    "kecamatan_id": "320609",
+    "pos_code": "46475"
+  },
+  {
+    "id": "3206092001",
+    "kode": "32.06.09.2001",
+    "kode_tanpa_titik": "3206092001",
+    "nama": "MERTAJAYA",
+    "nama_normal": "Mertajaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3206",
+    "kecamatan_id": "320609",
+    "pos_code": "46475"
+  },
+  {
+    "id": "3206092004",
+    "kode": "32.06.09.2004",
+    "kode_tanpa_titik": "3206092004",
+    "nama": "SINDANGSARI",
+    "nama_normal": "Sindangsari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3206",
+    "kecamatan_id": "320609",
+    "pos_code": "46475"
+  },
+  {
+    "id": "3206092006",
+    "kode": "32.06.09.2006",
+    "kode_tanpa_titik": "3206092006",
+    "nama": "TOBLONGAN",
+    "nama_normal": "Toblongan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3206",
+    "kecamatan_id": "320609",
+    "pos_code": "46475"
+  }
+]

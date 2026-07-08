@@ -1,0 +1,80 @@
+[
+  {
+    "id": "7303072004",
+    "kode": "73.03.07.2004",
+    "kode_tanpa_titik": "7303072004",
+    "nama": "BAJIMINASA",
+    "nama_normal": "Bajiminasa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7303",
+    "kecamatan_id": "730307",
+    "pos_code": "92461"
+  },
+  {
+    "id": "7303071001",
+    "kode": "73.03.07.1001",
+    "kode_tanpa_titik": "7303071001",
+    "nama": "GANTARANG KEKE (GANTARANGKEKE)",
+    "nama_normal": "Gantarang Keke (gantarangkeke)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7303",
+    "kecamatan_id": "730307",
+    "pos_code": "92461"
+  },
+  {
+    "id": "7303072006",
+    "kode": "73.03.07.2006",
+    "kode_tanpa_titik": "7303072006",
+    "nama": "KALOLING",
+    "nama_normal": "Kaloling",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7303",
+    "kecamatan_id": "730307",
+    "pos_code": "92461"
+  },
+  {
+    "id": "7303072003",
+    "kode": "73.03.07.2003",
+    "kode_tanpa_titik": "7303072003",
+    "nama": "LAYOA",
+    "nama_normal": "Layoa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7303",
+    "kecamatan_id": "730307",
+    "pos_code": "92461"
+  },
+  {
+    "id": "7303071002",
+    "kode": "73.03.07.1002",
+    "kode_tanpa_titik": "7303071002",
+    "nama": "TANAH LOE (TANAHLOE)",
+    "nama_normal": "Tanah Loe (tanahloe)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7303",
+    "kecamatan_id": "730307",
+    "pos_code": "92461"
+  },
+  {
+    "id": "7303072005",
+    "kode": "73.03.07.2005",
+    "kode_tanpa_titik": "7303072005",
+    "nama": "TOMBOLO",
+    "nama_normal": "Tombolo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7303",
+    "kecamatan_id": "730307",
+    "pos_code": "92461"
+  }
+]

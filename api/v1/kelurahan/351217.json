@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3512172006",
+    "kode": "35.12.17.2006",
+    "kode_tanpa_titik": "3512172006",
+    "nama": "BLETOK",
+    "nama_normal": "Bletok",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512",
+    "kecamatan_id": "351217",
+    "pos_code": "68358"
+  },
+  {
+    "id": "3512172005",
+    "kode": "35.12.17.2005",
+    "kode_tanpa_titik": "3512172005",
+    "nama": "BUNGATAN",
+    "nama_normal": "Bungatan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512",
+    "kecamatan_id": "351217",
+    "pos_code": "68358"
+  },
+  {
+    "id": "3512172004",
+    "kode": "35.12.17.2004",
+    "kode_tanpa_titik": "3512172004",
+    "nama": "MLANDINGAN WETAN",
+    "nama_normal": "Mlandingan Wetan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512",
+    "kecamatan_id": "351217",
+    "pos_code": "68358"
+  },
+  {
+    "id": "3512172007",
+    "kode": "35.12.17.2007",
+    "kode_tanpa_titik": "3512172007",
+    "nama": "PASIR PUTIH",
+    "nama_normal": "Pasir Putih",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512",
+    "kecamatan_id": "351217",
+    "pos_code": "68358"
+  },
+  {
+    "id": "3512172001",
+    "kode": "35.12.17.2001",
+    "kode_tanpa_titik": "3512172001",
+    "nama": "PATEMON",
+    "nama_normal": "Patemon",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512",
+    "kecamatan_id": "351217",
+    "pos_code": "68358"
+  },
+  {
+    "id": "3512172003",
+    "kode": "35.12.17.2003",
+    "kode_tanpa_titik": "3512172003",
+    "nama": "SELOWOGO",
+    "nama_normal": "Selowogo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512",
+    "kecamatan_id": "351217",
+    "pos_code": "68358"
+  },
+  {
+    "id": "3512172002",
+    "kode": "35.12.17.2002",
+    "kode_tanpa_titik": "3512172002",
+    "nama": "SUMBERTENGAH",
+    "nama_normal": "Sumbertengah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512",
+    "kecamatan_id": "351217",
+    "pos_code": "68358"
+  }
+]

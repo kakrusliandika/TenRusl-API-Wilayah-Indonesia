@@ -1,0 +1,80 @@
+[
+  {
+    "id": "7104022011",
+    "kode": "71.04.02.2011",
+    "kode_tanpa_titik": "7104022011",
+    "nama": "BANTIK (BEO BANTIK)",
+    "nama_normal": "Bantik (beo Bantik)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7104",
+    "kecamatan_id": "710402",
+    "pos_code": "95876"
+  },
+  {
+    "id": "7104022020",
+    "kode": "71.04.02.2020",
+    "kode_tanpa_titik": "7104022020",
+    "nama": "BANTIK LAMA",
+    "nama_normal": "Bantik Lama",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7104",
+    "kecamatan_id": "710402",
+    "pos_code": "95876"
+  },
+  {
+    "id": "7104022019",
+    "kode": "71.04.02.2019",
+    "kode_tanpa_titik": "7104022019",
+    "nama": "BENGEL",
+    "nama_normal": "Bengel",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7104",
+    "kecamatan_id": "710402",
+    "pos_code": "95876"
+  },
+  {
+    "id": "7104021005",
+    "kode": "71.04.02.1005",
+    "kode_tanpa_titik": "7104021005",
+    "nama": "BEO",
+    "nama_normal": "Beo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7104",
+    "kecamatan_id": "710402",
+    "pos_code": "95876"
+  },
+  {
+    "id": "7104021018",
+    "kode": "71.04.02.1018",
+    "kode_tanpa_titik": "7104021018",
+    "nama": "BEO BARAT",
+    "nama_normal": "Beo Barat",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7104",
+    "kecamatan_id": "710402",
+    "pos_code": "95876"
+  },
+  {
+    "id": "7104021017",
+    "kode": "71.04.02.1017",
+    "kode_tanpa_titik": "7104021017",
+    "nama": "BEO TIMUR",
+    "nama_normal": "Beo Timur",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7104",
+    "kecamatan_id": "710402",
+    "pos_code": "95876"
+  }
+]

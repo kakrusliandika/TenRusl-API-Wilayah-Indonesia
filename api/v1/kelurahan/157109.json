@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1571091004",
+    "kode": "15.71.09.1004",
+    "kode_tanpa_titik": "1571091004",
+    "nama": "BAGAN PETE",
+    "nama_normal": "Bagan Pete",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1571",
+    "kecamatan_id": "157109",
+    "pos_code": "36129"
+  },
+  {
+    "id": "1571091005",
+    "kode": "15.71.09.1005",
+    "kode_tanpa_titik": "1571091005",
+    "nama": "BELIUNG",
+    "nama_normal": "Beliung",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1571",
+    "kecamatan_id": "157109",
+    "pos_code": "36129"
+  },
+  {
+    "id": "1571091001",
+    "kode": "15.71.09.1001",
+    "kode_tanpa_titik": "1571091001",
+    "nama": "KENALI BESAR",
+    "nama_normal": "Kenali Besar",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1571",
+    "kecamatan_id": "157109",
+    "pos_code": "36129"
+  },
+  {
+    "id": "1571091003",
+    "kode": "15.71.09.1003",
+    "kode_tanpa_titik": "1571091003",
+    "nama": "MAYANG MANGURAI",
+    "nama_normal": "Mayang Mangurai",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1571",
+    "kecamatan_id": "157109",
+    "pos_code": "36129"
+  },
+  {
+    "id": "1571091007",
+    "kode": "15.71.09.1007",
+    "kode_tanpa_titik": "1571091007",
+    "nama": "PINANG MERAH",
+    "nama_normal": "Pinang Merah",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1571",
+    "kecamatan_id": "157109",
+    "pos_code": "36129"
+  },
+  {
+    "id": "1571091002",
+    "kode": "15.71.09.1002",
+    "kode_tanpa_titik": "1571091002",
+    "nama": "RAWA SARI",
+    "nama_normal": "Rawa Sari",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1571",
+    "kecamatan_id": "157109",
+    "pos_code": "36125"
+  },
+  {
+    "id": "1571091006",
+    "kode": "15.71.09.1006",
+    "kode_tanpa_titik": "1571091006",
+    "nama": "SIMPANG RIMBO",
+    "nama_normal": "Simpang Rimbo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1571",
+    "kecamatan_id": "157109",
+    "pos_code": "36129"
+  }
+]

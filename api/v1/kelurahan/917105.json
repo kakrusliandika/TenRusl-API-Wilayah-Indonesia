@@ -1,0 +1,67 @@
+[
+  {
+    "id": "9171051001",
+    "kode": "91.71.05.1001",
+    "kode_tanpa_titik": "9171051001",
+    "nama": "HEDAM",
+    "nama_normal": "Hedam",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9171",
+    "kecamatan_id": "917105",
+    "pos_code": "99331"
+  },
+  {
+    "id": "9171051002",
+    "kode": "91.71.05.1002",
+    "kode_tanpa_titik": "9171051002",
+    "nama": "WAENA",
+    "nama_normal": "Waena",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9171",
+    "kecamatan_id": "917105",
+    "pos_code": "99332"
+  },
+  {
+    "id": "9171052005",
+    "kode": "91.71.05.2005",
+    "kode_tanpa_titik": "9171052005",
+    "nama": "WAENA II",
+    "nama_normal": "Waena Ii",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9171",
+    "kecamatan_id": "917105",
+    "pos_code": "99328"
+  },
+  {
+    "id": "9171051004",
+    "kode": "91.71.05.1004",
+    "kode_tanpa_titik": "9171051004",
+    "nama": "YABANSAI",
+    "nama_normal": "Yabansai",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9171",
+    "kecamatan_id": "917105",
+    "pos_code": "99333"
+  },
+  {
+    "id": "9171052003",
+    "kode": "91.71.05.2003",
+    "kode_tanpa_titik": "9171052003",
+    "nama": "YOKA",
+    "nama_normal": "Yoka",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9171",
+    "kecamatan_id": "917105",
+    "pos_code": "99334"
+  }
+]

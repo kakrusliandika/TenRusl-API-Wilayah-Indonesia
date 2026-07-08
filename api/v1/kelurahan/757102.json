@@ -1,0 +1,67 @@
+[
+  {
+    "id": "7571021010",
+    "kode": "75.71.02.1010",
+    "kode_tanpa_titik": "7571021010",
+    "nama": "BIAWAO",
+    "nama_normal": "Biawao",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7571",
+    "kecamatan_id": "757102",
+    "pos_code": "96111"
+  },
+  {
+    "id": "7571021012",
+    "kode": "75.71.02.1012",
+    "kode_tanpa_titik": "7571021012",
+    "nama": "BIAWU",
+    "nama_normal": "Biawu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7571",
+    "kecamatan_id": "757102",
+    "pos_code": "96111"
+  },
+  {
+    "id": "7571021013",
+    "kode": "75.71.02.1013",
+    "kode_tanpa_titik": "7571021013",
+    "nama": "LIMBA B",
+    "nama_normal": "Limba B",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7571",
+    "kecamatan_id": "757102",
+    "pos_code": "96115"
+  },
+  {
+    "id": "7571021020",
+    "kode": "75.71.02.1020",
+    "kode_tanpa_titik": "7571021020",
+    "nama": "LIMBA U DUA (LIMBA U II)",
+    "nama_normal": "Limba U Dua (limba U Ii)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7571",
+    "kecamatan_id": "757102",
+    "pos_code": "96115"
+  },
+  {
+    "id": "7571021019",
+    "kode": "75.71.02.1019",
+    "kode_tanpa_titik": "7571021019",
+    "nama": "LIMBA U SATU (LIMBA U I)",
+    "nama_normal": "Limba U Satu (limba U I)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7571",
+    "kecamatan_id": "757102",
+    "pos_code": "96115"
+  }
+]

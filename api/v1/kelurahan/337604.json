@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3376041003",
+    "kode": "33.76.04.1003",
+    "kode_tanpa_titik": "3376041003",
+    "nama": "CABAWAN",
+    "nama_normal": "Cabawan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3376",
+    "kecamatan_id": "337604",
+    "pos_code": "52147"
+  },
+  {
+    "id": "3376041001",
+    "kode": "33.76.04.1001",
+    "kode_tanpa_titik": "3376041001",
+    "nama": "KALIGANGSA",
+    "nama_normal": "Kaligangsa",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3376",
+    "kecamatan_id": "337604",
+    "pos_code": "52147"
+  },
+  {
+    "id": "3376041004",
+    "kode": "33.76.04.1004",
+    "kode_tanpa_titik": "3376041004",
+    "nama": "KALINYAMAT KULON",
+    "nama_normal": "Kalinyamat Kulon",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3376",
+    "kecamatan_id": "337604",
+    "pos_code": "52144"
+  },
+  {
+    "id": "3376041002",
+    "kode": "33.76.04.1002",
+    "kode_tanpa_titik": "3376041002",
+    "nama": "KRANDON",
+    "nama_normal": "Krandon",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3376",
+    "kecamatan_id": "337604",
+    "pos_code": "52146"
+  },
+  {
+    "id": "3376041005",
+    "kode": "33.76.04.1005",
+    "kode_tanpa_titik": "3376041005",
+    "nama": "MARGADANA",
+    "nama_normal": "Margadana",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3376",
+    "kecamatan_id": "337604",
+    "pos_code": "52143"
+  },
+  {
+    "id": "3376041007",
+    "kode": "33.76.04.1007",
+    "kode_tanpa_titik": "3376041007",
+    "nama": "PESURUNGAN LOR",
+    "nama_normal": "Pesurungan Lor",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3376",
+    "kecamatan_id": "337604",
+    "pos_code": "52147"
+  },
+  {
+    "id": "3376041006",
+    "kode": "33.76.04.1006",
+    "kode_tanpa_titik": "3376041006",
+    "nama": "SUMURPANGGANG",
+    "nama_normal": "Sumurpanggang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3376",
+    "kecamatan_id": "337604",
+    "pos_code": "52141"
+  }
+]

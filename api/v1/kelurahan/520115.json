@@ -1,0 +1,80 @@
+[
+  {
+    "id": "5201152006",
+    "kode": "52.01.15.2006",
+    "kode_tanpa_titik": "5201152006",
+    "nama": "GIRI SASAK",
+    "nama_normal": "Giri Sasak",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5201",
+    "kecamatan_id": "520115",
+    "pos_code": "83360"
+  },
+  {
+    "id": "5201152002",
+    "kode": "52.01.15.2002",
+    "kode_tanpa_titik": "5201152002",
+    "nama": "JAGARAGA",
+    "nama_normal": "Jagaraga",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5201",
+    "kecamatan_id": "520115",
+    "pos_code": "83360"
+  },
+  {
+    "id": "5201152001",
+    "kode": "52.01.15.2001",
+    "kode_tanpa_titik": "5201152001",
+    "nama": "KURIPAN",
+    "nama_normal": "Kuripan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5201",
+    "kecamatan_id": "520115",
+    "pos_code": "83360"
+  },
+  {
+    "id": "5201152004",
+    "kode": "52.01.15.2004",
+    "kode_tanpa_titik": "5201152004",
+    "nama": "KURIPAN SELATAN",
+    "nama_normal": "Kuripan Selatan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5201",
+    "kecamatan_id": "520115",
+    "pos_code": "83360"
+  },
+  {
+    "id": "5201152005",
+    "kode": "52.01.15.2005",
+    "kode_tanpa_titik": "5201152005",
+    "nama": "KURIPAN TIMUR",
+    "nama_normal": "Kuripan Timur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5201",
+    "kecamatan_id": "520115",
+    "pos_code": "83360"
+  },
+  {
+    "id": "5201152003",
+    "kode": "52.01.15.2003",
+    "kode_tanpa_titik": "5201152003",
+    "nama": "KURIPAN UTARA",
+    "nama_normal": "Kuripan Utara",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5201",
+    "kecamatan_id": "520115",
+    "pos_code": "83360"
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "2171041002",
+    "kode": "21.71.04.1002",
+    "kode_tanpa_titik": "2171041002",
+    "nama": "BATU BESAR",
+    "nama_normal": "Batu Besar",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2171",
+    "kecamatan_id": "217104",
+    "pos_code": "29466"
+  },
+  {
+    "id": "2171041003",
+    "kode": "21.71.04.1003",
+    "kode_tanpa_titik": "2171041003",
+    "nama": "KABIL",
+    "nama_normal": "Kabil",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2171",
+    "kecamatan_id": "217104",
+    "pos_code": "29467"
+  },
+  {
+    "id": "2171041004",
+    "kode": "21.71.04.1004",
+    "kode_tanpa_titik": "2171041004",
+    "nama": "NGENANG",
+    "nama_normal": "Ngenang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2171",
+    "kecamatan_id": "217104",
+    "pos_code": "29468"
+  },
+  {
+    "id": "2171041001",
+    "kode": "21.71.04.1001",
+    "kode_tanpa_titik": "2171041001",
+    "nama": "SAMBAU",
+    "nama_normal": "Sambau",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2171",
+    "kecamatan_id": "217104",
+    "pos_code": "29465"
+  }
+]

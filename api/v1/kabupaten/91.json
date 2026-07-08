@@ -1,0 +1,92 @@
+[
+  {
+    "id": "9110",
+    "kode": "91.10",
+    "kode_tanpa_titik": "9110",
+    "nama": "SARMI",
+    "nama_normal": "Sarmi",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "91"
+  },
+  {
+    "id": "9106",
+    "kode": "91.06",
+    "kode_tanpa_titik": "9106",
+    "nama": "BIAK NUMFOR",
+    "nama_normal": "Biak Numfor",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "91"
+  },
+  {
+    "id": "9103",
+    "kode": "91.03",
+    "kode_tanpa_titik": "9103",
+    "nama": "JAYAPURA",
+    "nama_normal": "Jayapura",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "91"
+  },
+  {
+    "id": "9171",
+    "kode": "91.71",
+    "kode_tanpa_titik": "9171",
+    "nama": "JAYAPURA",
+    "nama_normal": "Jayapura",
+    "jenis": "kota",
+    "level": "kabupaten",
+    "provinsi_id": "91"
+  },
+  {
+    "id": "9111",
+    "kode": "91.11",
+    "kode_tanpa_titik": "9111",
+    "nama": "KEEROM",
+    "nama_normal": "Keerom",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "91"
+  },
+  {
+    "id": "9119",
+    "kode": "91.19",
+    "kode_tanpa_titik": "9119",
+    "nama": "SUPIORI",
+    "nama_normal": "Supiori",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "91"
+  },
+  {
+    "id": "9105",
+    "kode": "91.05",
+    "kode_tanpa_titik": "9105",
+    "nama": "KEPULAUAN YAPEN",
+    "nama_normal": "Kepulauan Yapen",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "91"
+  },
+  {
+    "id": "9115",
+    "kode": "91.15",
+    "kode_tanpa_titik": "9115",
+    "nama": "WAROPEN",
+    "nama_normal": "Waropen",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "91"
+  },
+  {
+    "id": "9120",
+    "kode": "91.20",
+    "kode_tanpa_titik": "9120",
+    "nama": "MAMBERAMO RAYA",
+    "nama_normal": "Mamberamo Raya",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "91"
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "3672031002",
+    "kode": "36.72.03.1002",
+    "kode_tanpa_titik": "3672031002",
+    "nama": "LEBAKGEDE (LEBAK GEDE)",
+    "nama_normal": "Lebakgede (lebak Gede)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3672",
+    "kecamatan_id": "367203",
+    "pos_code": "42431"
+  },
+  {
+    "id": "3672031003",
+    "kode": "36.72.03.1003",
+    "kode_tanpa_titik": "3672031003",
+    "nama": "MEKARSARI",
+    "nama_normal": "Mekarsari",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3672",
+    "kecamatan_id": "367203",
+    "pos_code": "42438"
+  },
+  {
+    "id": "3672031004",
+    "kode": "36.72.03.1004",
+    "kode_tanpa_titik": "3672031004",
+    "nama": "SURALAYA",
+    "nama_normal": "Suralaya",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3672",
+    "kecamatan_id": "367203",
+    "pos_code": "42439"
+  },
+  {
+    "id": "3672031001",
+    "kode": "36.72.03.1001",
+    "kode_tanpa_titik": "3672031001",
+    "nama": "TAMANSARI",
+    "nama_normal": "Tamansari",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3672",
+    "kecamatan_id": "367203",
+    "pos_code": "42438"
+  }
+]

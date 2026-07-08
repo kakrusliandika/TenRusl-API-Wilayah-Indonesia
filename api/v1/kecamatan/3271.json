@@ -1,0 +1,62 @@
+[
+  {
+    "id": "327104",
+    "kode": "32.71.04",
+    "kode_tanpa_titik": "327104",
+    "nama": "BOGOR BARAT",
+    "nama_normal": "Bogor Barat",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3271"
+  },
+  {
+    "id": "327101",
+    "kode": "32.71.01",
+    "kode_tanpa_titik": "327101",
+    "nama": "BOGOR SELATAN",
+    "nama_normal": "Bogor Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3271"
+  },
+  {
+    "id": "327103",
+    "kode": "32.71.03",
+    "kode_tanpa_titik": "327103",
+    "nama": "BOGOR TENGAH",
+    "nama_normal": "Bogor Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3271"
+  },
+  {
+    "id": "327102",
+    "kode": "32.71.02",
+    "kode_tanpa_titik": "327102",
+    "nama": "BOGOR TIMUR",
+    "nama_normal": "Bogor Timur",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3271"
+  },
+  {
+    "id": "327105",
+    "kode": "32.71.05",
+    "kode_tanpa_titik": "327105",
+    "nama": "BOGOR UTARA",
+    "nama_normal": "Bogor Utara",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3271"
+  },
+  {
+    "id": "327106",
+    "kode": "32.71.06",
+    "kode_tanpa_titik": "327106",
+    "nama": "TANAH SAREAL (TANAH SEREAL)",
+    "nama_normal": "Tanah Sareal (tanah Sereal)",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3271"
+  }
+]

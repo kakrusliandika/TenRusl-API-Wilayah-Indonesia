@@ -1,0 +1,42 @@
+[
+  {
+    "id": "137703",
+    "kode": "13.77.03",
+    "kode_tanpa_titik": "137703",
+    "nama": "PARIAMAN SELATAN",
+    "nama_normal": "Pariaman Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1377"
+  },
+  {
+    "id": "137701",
+    "kode": "13.77.01",
+    "kode_tanpa_titik": "137701",
+    "nama": "PARIAMAN TENGAH",
+    "nama_normal": "Pariaman Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1377"
+  },
+  {
+    "id": "137704",
+    "kode": "13.77.04",
+    "kode_tanpa_titik": "137704",
+    "nama": "PARIAMAN TIMUR",
+    "nama_normal": "Pariaman Timur",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1377"
+  },
+  {
+    "id": "137702",
+    "kode": "13.77.02",
+    "kode_tanpa_titik": "137702",
+    "nama": "PARIAMAN UTARA",
+    "nama_normal": "Pariaman Utara",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1377"
+  }
+]

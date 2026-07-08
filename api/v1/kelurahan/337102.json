@@ -1,0 +1,67 @@
+[
+  {
+    "id": "3371021009",
+    "kode": "33.71.02.1009",
+    "kode_tanpa_titik": "3371021009",
+    "nama": "KRAMAT SELATAN",
+    "nama_normal": "Kramat Selatan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3371",
+    "kecamatan_id": "337102",
+    "pos_code": "56115"
+  },
+  {
+    "id": "3371021008",
+    "kode": "33.71.02.1008",
+    "kode_tanpa_titik": "3371021008",
+    "nama": "KRAMAT UTARA",
+    "nama_normal": "Kramat Utara",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3371",
+    "kecamatan_id": "337102",
+    "pos_code": "56115"
+  },
+  {
+    "id": "3371021004",
+    "kode": "33.71.02.1004",
+    "kode_tanpa_titik": "3371021004",
+    "nama": "POTROBANGSAN",
+    "nama_normal": "Potrobangsan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3371",
+    "kecamatan_id": "337102",
+    "pos_code": "56116"
+  },
+  {
+    "id": "3371021003",
+    "kode": "33.71.02.1003",
+    "kode_tanpa_titik": "3371021003",
+    "nama": "WATES",
+    "nama_normal": "Wates",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3371",
+    "kecamatan_id": "337102",
+    "pos_code": "56113"
+  },
+  {
+    "id": "3371021005",
+    "kode": "33.71.02.1005",
+    "kode_tanpa_titik": "3371021005",
+    "nama": "KEDUNGSARI",
+    "nama_normal": "Kedungsari",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3371",
+    "kecamatan_id": "337102",
+    "pos_code": "56114"
+  }
+]

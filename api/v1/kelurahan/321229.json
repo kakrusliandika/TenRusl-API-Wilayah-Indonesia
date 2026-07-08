@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3212292001",
+    "kode": "32.12.29.2001",
+    "kode_tanpa_titik": "3212292001",
+    "nama": "BRONDONG",
+    "nama_normal": "Brondong",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212",
+    "kecamatan_id": "321229",
+    "pos_code": "45219"
+  },
+  {
+    "id": "3212292005",
+    "kode": "32.12.29.2005",
+    "kode_tanpa_titik": "3212292005",
+    "nama": "KARANGANYAR",
+    "nama_normal": "Karanganyar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212",
+    "kecamatan_id": "321229",
+    "pos_code": "45213"
+  },
+  {
+    "id": "3212292002",
+    "kode": "32.12.29.2002",
+    "kode_tanpa_titik": "3212292002",
+    "nama": "PABEAN ILIR (PABEANILIR)",
+    "nama_normal": "Pabean Ilir (pabeanilir)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212",
+    "kecamatan_id": "321229",
+    "pos_code": "45219"
+  },
+  {
+    "id": "3212292003",
+    "kode": "32.12.29.2003",
+    "kode_tanpa_titik": "3212292003",
+    "nama": "PAGIRIKAN",
+    "nama_normal": "Pagirikan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212",
+    "kecamatan_id": "321229",
+    "pos_code": "45227"
+  },
+  {
+    "id": "3212292004",
+    "kode": "32.12.29.2004",
+    "kode_tanpa_titik": "3212292004",
+    "nama": "PASEKAN",
+    "nama_normal": "Pasekan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212",
+    "kecamatan_id": "321229",
+    "pos_code": "45228"
+  },
+  {
+    "id": "3212292006",
+    "kode": "32.12.29.2006",
+    "kode_tanpa_titik": "3212292006",
+    "nama": "TOTORAN",
+    "nama_normal": "Totoran",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212",
+    "kecamatan_id": "321229",
+    "pos_code": "45229"
+  }
+]

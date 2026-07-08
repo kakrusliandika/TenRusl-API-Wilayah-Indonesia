@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3572021002",
+    "kode": "35.72.02.1002",
+    "kode_tanpa_titik": "3572021002",
+    "nama": "BLITAR",
+    "nama_normal": "Blitar",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3572",
+    "kecamatan_id": "357202",
+    "pos_code": "66126"
+  },
+  {
+    "id": "3572021007",
+    "kode": "35.72.02.1007",
+    "kode_tanpa_titik": "3572021007",
+    "nama": "TANJUNGSARI (TANJUNG SARI)",
+    "nama_normal": "Tanjungsari (tanjung Sari)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3572",
+    "kecamatan_id": "357202",
+    "pos_code": "66126"
+  },
+  {
+    "id": "3572021003",
+    "kode": "35.72.02.1003",
+    "kode_tanpa_titik": "3572021003",
+    "nama": "TLUMPU",
+    "nama_normal": "Tlumpu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3572",
+    "kecamatan_id": "357202",
+    "pos_code": "66124"
+  },
+  {
+    "id": "3572021004",
+    "kode": "35.72.02.1004",
+    "kode_tanpa_titik": "3572021004",
+    "nama": "TURI",
+    "nama_normal": "Turi",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3572",
+    "kecamatan_id": "357202",
+    "pos_code": "66126"
+  },
+  {
+    "id": "3572021005",
+    "kode": "35.72.02.1005",
+    "kode_tanpa_titik": "3572021005",
+    "nama": "KARANGSARI (KARANG SARI)",
+    "nama_normal": "Karangsari (karang Sari)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3572",
+    "kecamatan_id": "357202",
+    "pos_code": "66125"
+  },
+  {
+    "id": "3572021001",
+    "kode": "35.72.02.1001",
+    "kode_tanpa_titik": "3572021001",
+    "nama": "PAKUNDEN",
+    "nama_normal": "Pakunden",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3572",
+    "kecamatan_id": "357202",
+    "pos_code": "66122"
+  },
+  {
+    "id": "3572021006",
+    "kode": "35.72.02.1006",
+    "kode_tanpa_titik": "3572021006",
+    "nama": "SUKOREJO",
+    "nama_normal": "Sukorejo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3572",
+    "kecamatan_id": "357202",
+    "pos_code": "66121"
+  }
+]

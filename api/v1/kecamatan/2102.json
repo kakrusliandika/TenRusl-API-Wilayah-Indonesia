@@ -1,0 +1,142 @@
+[
+  {
+    "id": "210206",
+    "kode": "21.02.06",
+    "kode_tanpa_titik": "210206",
+    "nama": "BURU",
+    "nama_normal": "Buru",
+    "level": "kecamatan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102"
+  },
+  {
+    "id": "210212",
+    "kode": "21.02.12",
+    "kode_tanpa_titik": "210212",
+    "nama": "BELAT",
+    "nama_normal": "Belat",
+    "level": "kecamatan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102"
+  },
+  {
+    "id": "210209",
+    "kode": "21.02.09",
+    "kode_tanpa_titik": "210209",
+    "nama": "DURAI",
+    "nama_normal": "Durai",
+    "level": "kecamatan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102"
+  },
+  {
+    "id": "210203",
+    "kode": "21.02.03",
+    "kode_tanpa_titik": "210203",
+    "nama": "KARIMUN",
+    "nama_normal": "Karimun",
+    "level": "kecamatan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102"
+  },
+  {
+    "id": "210202",
+    "kode": "21.02.02",
+    "kode_tanpa_titik": "210202",
+    "nama": "KUNDUR",
+    "nama_normal": "Kundur",
+    "level": "kecamatan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102"
+  },
+  {
+    "id": "210208",
+    "kode": "21.02.08",
+    "kode_tanpa_titik": "210208",
+    "nama": "KUNDUR BARAT",
+    "nama_normal": "Kundur Barat",
+    "level": "kecamatan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102"
+  },
+  {
+    "id": "210207",
+    "kode": "21.02.07",
+    "kode_tanpa_titik": "210207",
+    "nama": "KUNDUR UTARA",
+    "nama_normal": "Kundur Utara",
+    "level": "kecamatan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102"
+  },
+  {
+    "id": "210204",
+    "kode": "21.02.04",
+    "kode_tanpa_titik": "210204",
+    "nama": "MERAL",
+    "nama_normal": "Meral",
+    "level": "kecamatan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102"
+  },
+  {
+    "id": "210210",
+    "kode": "21.02.10",
+    "kode_tanpa_titik": "210210",
+    "nama": "MERAL BARAT",
+    "nama_normal": "Meral Barat",
+    "level": "kecamatan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102"
+  },
+  {
+    "id": "210201",
+    "kode": "21.02.01",
+    "kode_tanpa_titik": "210201",
+    "nama": "MORO",
+    "nama_normal": "Moro",
+    "level": "kecamatan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102"
+  },
+  {
+    "id": "210214",
+    "kode": "21.02.14",
+    "kode_tanpa_titik": "210214",
+    "nama": "SUGIE BESAR",
+    "nama_normal": "Sugie Besar",
+    "level": "kecamatan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102"
+  },
+  {
+    "id": "210213",
+    "kode": "21.02.13",
+    "kode_tanpa_titik": "210213",
+    "nama": "SELAT GELAM",
+    "nama_normal": "Selat Gelam",
+    "level": "kecamatan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102"
+  },
+  {
+    "id": "210205",
+    "kode": "21.02.05",
+    "kode_tanpa_titik": "210205",
+    "nama": "TEBING",
+    "nama_normal": "Tebing",
+    "level": "kecamatan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102"
+  },
+  {
+    "id": "210211",
+    "kode": "21.02.11",
+    "kode_tanpa_titik": "210211",
+    "nama": "UNGAR",
+    "nama_normal": "Ungar",
+    "level": "kecamatan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102"
+  }
+]

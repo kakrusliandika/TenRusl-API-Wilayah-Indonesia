@@ -1,0 +1,67 @@
+[
+  {
+    "id": "8101171003",
+    "kode": "81.01.17.1003",
+    "kode_tanpa_titik": "8101171003",
+    "nama": "AMPERA",
+    "nama_normal": "Ampera",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8101",
+    "kecamatan_id": "810117",
+    "pos_code": "97513"
+  },
+  {
+    "id": "8101171004",
+    "kode": "81.01.17.1004",
+    "kode_tanpa_titik": "8101171004",
+    "nama": "LESANE",
+    "nama_normal": "Lesane",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8101",
+    "kecamatan_id": "810117",
+    "pos_code": "97514"
+  },
+  {
+    "id": "8101171005",
+    "kode": "81.01.17.1005",
+    "kode_tanpa_titik": "8101171005",
+    "nama": "LETWARU",
+    "nama_normal": "Letwaru",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8101",
+    "kecamatan_id": "810117",
+    "pos_code": "97515"
+  },
+  {
+    "id": "8101171001",
+    "kode": "81.01.17.1001",
+    "kode_tanpa_titik": "8101171001",
+    "nama": "NAMAELO",
+    "nama_normal": "Namaelo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8101",
+    "kecamatan_id": "810117",
+    "pos_code": "97511"
+  },
+  {
+    "id": "8101171002",
+    "kode": "81.01.17.1002",
+    "kode_tanpa_titik": "8101171002",
+    "nama": "NAMASINA",
+    "nama_normal": "Namasina",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8101",
+    "kecamatan_id": "810117",
+    "pos_code": "97512"
+  }
+]

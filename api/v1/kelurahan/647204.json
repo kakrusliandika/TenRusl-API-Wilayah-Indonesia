@@ -1,0 +1,67 @@
+[
+  {
+    "id": "6472041014",
+    "kode": "64.72.04.1014",
+    "kode_tanpa_titik": "6472041014",
+    "nama": "PELITA",
+    "nama_normal": "Pelita",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472",
+    "kecamatan_id": "647204",
+    "pos_code": "75117"
+  },
+  {
+    "id": "6472041001",
+    "kode": "64.72.04.1001",
+    "kode_tanpa_titik": "6472041001",
+    "nama": "SELILI",
+    "nama_normal": "Selili",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472",
+    "kecamatan_id": "647204",
+    "pos_code": "75114"
+  },
+  {
+    "id": "6472041013",
+    "kode": "64.72.04.1013",
+    "kode_tanpa_titik": "6472041013",
+    "nama": "SIDODAMAI",
+    "nama_normal": "Sidodamai",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472",
+    "kecamatan_id": "647204",
+    "pos_code": "75116"
+  },
+  {
+    "id": "6472041003",
+    "kode": "64.72.04.1003",
+    "kode_tanpa_titik": "6472041003",
+    "nama": "SIDOMULYO",
+    "nama_normal": "Sidomulyo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472",
+    "kecamatan_id": "647204",
+    "pos_code": "75116"
+  },
+  {
+    "id": "6472041002",
+    "kode": "64.72.04.1002",
+    "kode_tanpa_titik": "6472041002",
+    "nama": "SUNGAI DAMA",
+    "nama_normal": "Sungai Dama",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472",
+    "kecamatan_id": "647204",
+    "pos_code": "75115"
+  }
+]

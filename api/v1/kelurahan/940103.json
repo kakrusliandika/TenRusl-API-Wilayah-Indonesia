@@ -1,0 +1,54 @@
+[
+  {
+    "id": "9401032002",
+    "kode": "94.01.03.2002",
+    "kode_tanpa_titik": "9401032002",
+    "nama": "AKUDIOMI (AKUIDIOMI)",
+    "nama_normal": "Akudiomi (akuidiomi)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9401",
+    "kecamatan_id": "940103",
+    "pos_code": "98852"
+  },
+  {
+    "id": "9401032004",
+    "kode": "94.01.03.2004",
+    "kode_tanpa_titik": "9401032004",
+    "nama": "SIMA",
+    "nama_normal": "Sima",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9401",
+    "kecamatan_id": "940103",
+    "pos_code": "98852"
+  },
+  {
+    "id": "9401032008",
+    "kode": "94.01.03.2008",
+    "kode_tanpa_titik": "9401032008",
+    "nama": "WAMI (WAMIJAYA)",
+    "nama_normal": "Wami (wamijaya)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9401",
+    "kecamatan_id": "940103",
+    "pos_code": "98852"
+  },
+  {
+    "id": "9401032001",
+    "kode": "94.01.03.2001",
+    "kode_tanpa_titik": "9401032001",
+    "nama": "YAUR",
+    "nama_normal": "Yaur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9401",
+    "kecamatan_id": "940103",
+    "pos_code": "98852"
+  }
+]

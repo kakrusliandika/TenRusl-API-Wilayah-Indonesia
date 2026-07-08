@@ -1,0 +1,162 @@
+[
+  {
+    "id": "161004",
+    "kode": "16.10.04",
+    "kode_tanpa_titik": "161004",
+    "nama": "INDRALAYA",
+    "nama_normal": "Indralaya",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1610"
+  },
+  {
+    "id": "161008",
+    "kode": "16.10.08",
+    "kode_tanpa_titik": "161008",
+    "nama": "INDRALAYA SELATAN",
+    "nama_normal": "Indralaya Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1610"
+  },
+  {
+    "id": "161007",
+    "kode": "16.10.07",
+    "kode_tanpa_titik": "161007",
+    "nama": "INDRALAYA UTARA",
+    "nama_normal": "Indralaya Utara",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1610"
+  },
+  {
+    "id": "161013",
+    "kode": "16.10.13",
+    "kode_tanpa_titik": "161013",
+    "nama": "KANDIS",
+    "nama_normal": "Kandis",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1610"
+  },
+  {
+    "id": "161015",
+    "kode": "16.10.15",
+    "kode_tanpa_titik": "161015",
+    "nama": "LUBUK KELIAT",
+    "nama_normal": "Lubuk Keliat",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1610"
+  },
+  {
+    "id": "161001",
+    "kode": "16.10.01",
+    "kode_tanpa_titik": "161001",
+    "nama": "MUARA KUANG",
+    "nama_normal": "Muara Kuang",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1610"
+  },
+  {
+    "id": "161016",
+    "kode": "16.10.16",
+    "kode_tanpa_titik": "161016",
+    "nama": "PAYARAMAN",
+    "nama_normal": "Payaraman",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1610"
+  },
+  {
+    "id": "161006",
+    "kode": "16.10.06",
+    "kode_tanpa_titik": "161006",
+    "nama": "RANTAU ALAI",
+    "nama_normal": "Rantau Alai",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1610"
+  },
+  {
+    "id": "161011",
+    "kode": "16.10.11",
+    "kode_tanpa_titik": "161011",
+    "nama": "RANTAU PANJANG",
+    "nama_normal": "Rantau Panjang",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1610"
+  },
+  {
+    "id": "161005",
+    "kode": "16.10.05",
+    "kode_tanpa_titik": "161005",
+    "nama": "PEMULUTAN",
+    "nama_normal": "Pemulutan",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1610"
+  },
+  {
+    "id": "161010",
+    "kode": "16.10.10",
+    "kode_tanpa_titik": "161010",
+    "nama": "PEMULUTAN BARAT",
+    "nama_normal": "Pemulutan Barat",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1610"
+  },
+  {
+    "id": "161009",
+    "kode": "16.10.09",
+    "kode_tanpa_titik": "161009",
+    "nama": "PEMULUTAN SELATAN",
+    "nama_normal": "Pemulutan Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1610"
+  },
+  {
+    "id": "161014",
+    "kode": "16.10.14",
+    "kode_tanpa_titik": "161014",
+    "nama": "RAMBANG KUANG",
+    "nama_normal": "Rambang Kuang",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1610"
+  },
+  {
+    "id": "161003",
+    "kode": "16.10.03",
+    "kode_tanpa_titik": "161003",
+    "nama": "TANJUNG RAJA",
+    "nama_normal": "Tanjung Raja",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1610"
+  },
+  {
+    "id": "161012",
+    "kode": "16.10.12",
+    "kode_tanpa_titik": "161012",
+    "nama": "SUNGAI PINANG",
+    "nama_normal": "Sungai Pinang",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1610"
+  },
+  {
+    "id": "161002",
+    "kode": "16.10.02",
+    "kode_tanpa_titik": "161002",
+    "nama": "TANJUNG BATU",
+    "nama_normal": "Tanjung Batu",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1610"
+  }
+]

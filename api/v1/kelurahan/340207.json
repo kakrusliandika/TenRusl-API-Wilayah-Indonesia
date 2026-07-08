@@ -1,0 +1,41 @@
+[
+  {
+    "id": "3402072003",
+    "kode": "34.02.07.2003",
+    "kode_tanpa_titik": "3402072003",
+    "nama": "GUWOSARI",
+    "nama_normal": "Guwosari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3402",
+    "kecamatan_id": "340207",
+    "pos_code": "55751"
+  },
+  {
+    "id": "3402072002",
+    "kode": "34.02.07.2002",
+    "kode_tanpa_titik": "3402072002",
+    "nama": "SENDANGSARI",
+    "nama_normal": "Sendangsari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3402",
+    "kecamatan_id": "340207",
+    "pos_code": "55751"
+  },
+  {
+    "id": "3402072001",
+    "kode": "34.02.07.2001",
+    "kode_tanpa_titik": "3402072001",
+    "nama": "TRIWIDADI",
+    "nama_normal": "Triwidadi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3402",
+    "kecamatan_id": "340207",
+    "pos_code": "55751"
+  }
+]

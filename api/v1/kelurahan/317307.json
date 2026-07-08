@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3173071004",
+    "kode": "31.73.07.1004",
+    "kode_tanpa_titik": "3173071004",
+    "nama": "JATIPULO",
+    "nama_normal": "Jatipulo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3173",
+    "kecamatan_id": "317307",
+    "pos_code": "11430"
+  },
+  {
+    "id": "3173071005",
+    "kode": "31.73.07.1005",
+    "kode_tanpa_titik": "3173071005",
+    "nama": "KEMANGGISAN",
+    "nama_normal": "Kemanggisan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3173",
+    "kecamatan_id": "317307",
+    "pos_code": "11480"
+  },
+  {
+    "id": "3173071006",
+    "kode": "31.73.07.1006",
+    "kode_tanpa_titik": "3173071006",
+    "nama": "KOTA BAMBU SELATAN",
+    "nama_normal": "Kota Bambu Selatan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3173",
+    "kecamatan_id": "317307",
+    "pos_code": "11420"
+  },
+  {
+    "id": "3173071003",
+    "kode": "31.73.07.1003",
+    "kode_tanpa_titik": "3173071003",
+    "nama": "KOTA BAMBU UTARA",
+    "nama_normal": "Kota Bambu Utara",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3173",
+    "kecamatan_id": "317307",
+    "pos_code": "11420"
+  },
+  {
+    "id": "3173071001",
+    "kode": "31.73.07.1001",
+    "kode_tanpa_titik": "3173071001",
+    "nama": "PALMERAH",
+    "nama_normal": "Palmerah",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3173",
+    "kecamatan_id": "317307",
+    "pos_code": "11480"
+  },
+  {
+    "id": "3173071002",
+    "kode": "31.73.07.1002",
+    "kode_tanpa_titik": "3173071002",
+    "nama": "SLIPI",
+    "nama_normal": "Slipi",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3173",
+    "kecamatan_id": "317307",
+    "pos_code": "11410"
+  }
+]

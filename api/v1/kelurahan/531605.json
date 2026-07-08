@@ -1,0 +1,67 @@
+[
+  {
+    "id": "5316052005",
+    "kode": "53.16.05.2005",
+    "kode_tanpa_titik": "5316052005",
+    "nama": "NATATOTO",
+    "nama_normal": "Natatoto",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5316",
+    "kecamatan_id": "531605",
+    "pos_code": "86471"
+  },
+  {
+    "id": "5316052003",
+    "kode": "53.16.05.2003",
+    "kode_tanpa_titik": "5316052003",
+    "nama": "TENDAKINDE (TENDA KINDE)",
+    "nama_normal": "Tendakinde (tenda Kinde)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5316",
+    "kecamatan_id": "531605",
+    "pos_code": "86471"
+  },
+  {
+    "id": "5316052001",
+    "kode": "53.16.05.2001",
+    "kode_tanpa_titik": "5316052001",
+    "nama": "TENDATOTO",
+    "nama_normal": "Tendatoto",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5316",
+    "kecamatan_id": "531605",
+    "pos_code": "86471"
+  },
+  {
+    "id": "5316052002",
+    "kode": "53.16.05.2002",
+    "kode_tanpa_titik": "5316052002",
+    "nama": "TOTOMALA",
+    "nama_normal": "Totomala",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5316",
+    "kecamatan_id": "531605",
+    "pos_code": "86471"
+  },
+  {
+    "id": "5316052004",
+    "kode": "53.16.05.2004",
+    "kode_tanpa_titik": "5316052004",
+    "nama": "ANAKOLI",
+    "nama_normal": "Anakoli",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5316",
+    "kecamatan_id": "531605",
+    "pos_code": "86471"
+  }
+]

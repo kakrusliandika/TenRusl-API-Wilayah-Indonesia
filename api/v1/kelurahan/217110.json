@@ -1,0 +1,80 @@
+[
+  {
+    "id": "2171101001",
+    "kode": "21.71.10.1001",
+    "kode_tanpa_titik": "2171101001",
+    "nama": "BALOI PERMAI",
+    "nama_normal": "Baloi Permai",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2171",
+    "kecamatan_id": "217110",
+    "pos_code": "29431"
+  },
+  {
+    "id": "2171101004",
+    "kode": "21.71.10.1004",
+    "kode_tanpa_titik": "2171101004",
+    "nama": "BELIAN",
+    "nama_normal": "Belian",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2171",
+    "kecamatan_id": "217110",
+    "pos_code": "29464"
+  },
+  {
+    "id": "2171101005",
+    "kode": "21.71.10.1005",
+    "kode_tanpa_titik": "2171101005",
+    "nama": "SUKAJADI",
+    "nama_normal": "Sukajadi",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2171",
+    "kecamatan_id": "217110",
+    "pos_code": "29432"
+  },
+  {
+    "id": "2171101006",
+    "kode": "21.71.10.1006",
+    "kode_tanpa_titik": "2171101006",
+    "nama": "SUNGAI PANAS",
+    "nama_normal": "Sungai Panas",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2171",
+    "kecamatan_id": "217110",
+    "pos_code": "29433"
+  },
+  {
+    "id": "2171101002",
+    "kode": "21.71.10.1002",
+    "kode_tanpa_titik": "2171101002",
+    "nama": "TAMAN BALOI",
+    "nama_normal": "Taman Baloi",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2171",
+    "kecamatan_id": "217110",
+    "pos_code": "29432"
+  },
+  {
+    "id": "2171101003",
+    "kode": "21.71.10.1003",
+    "kode_tanpa_titik": "2171101003",
+    "nama": "TELUK TERING",
+    "nama_normal": "Teluk Tering",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2171",
+    "kecamatan_id": "217110",
+    "pos_code": "29461"
+  }
+]

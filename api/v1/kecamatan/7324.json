@@ -1,0 +1,112 @@
+[
+  {
+    "id": "732405",
+    "kode": "73.24.05",
+    "kode_tanpa_titik": "732405",
+    "nama": "ANGKONA",
+    "nama_normal": "Angkona",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7324"
+  },
+  {
+    "id": "732407",
+    "kode": "73.24.07",
+    "kode_tanpa_titik": "732407",
+    "nama": "BURAU",
+    "nama_normal": "Burau",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7324"
+  },
+  {
+    "id": "732410",
+    "kode": "73.24.10",
+    "kode_tanpa_titik": "732410",
+    "nama": "KALAENA",
+    "nama_normal": "Kalaena",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7324"
+  },
+  {
+    "id": "732401",
+    "kode": "73.24.01",
+    "kode_tanpa_titik": "732401",
+    "nama": "MANGKUTANA",
+    "nama_normal": "Mangkutana",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7324"
+  },
+  {
+    "id": "732404",
+    "kode": "73.24.04",
+    "kode_tanpa_titik": "732404",
+    "nama": "MALILI",
+    "nama_normal": "Malili",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7324"
+  },
+  {
+    "id": "732402",
+    "kode": "73.24.02",
+    "kode_tanpa_titik": "732402",
+    "nama": "NUHA",
+    "nama_normal": "Nuha",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7324"
+  },
+  {
+    "id": "732408",
+    "kode": "73.24.08",
+    "kode_tanpa_titik": "732408",
+    "nama": "TOMONI",
+    "nama_normal": "Tomoni",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7324"
+  },
+  {
+    "id": "732409",
+    "kode": "73.24.09",
+    "kode_tanpa_titik": "732409",
+    "nama": "TOMONI TIMUR",
+    "nama_normal": "Tomoni Timur",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7324"
+  },
+  {
+    "id": "732406",
+    "kode": "73.24.06",
+    "kode_tanpa_titik": "732406",
+    "nama": "WOTU",
+    "nama_normal": "Wotu",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7324"
+  },
+  {
+    "id": "732403",
+    "kode": "73.24.03",
+    "kode_tanpa_titik": "732403",
+    "nama": "TOWUTI",
+    "nama_normal": "Towuti",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7324"
+  },
+  {
+    "id": "732411",
+    "kode": "73.24.11",
+    "kode_tanpa_titik": "732411",
+    "nama": "WASUPONDA",
+    "nama_normal": "Wasuponda",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7324"
+  }
+]

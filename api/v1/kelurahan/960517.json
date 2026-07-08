@@ -1,0 +1,54 @@
+[
+  {
+    "id": "9605172004",
+    "kode": "96.05.17.2004",
+    "kode_tanpa_titik": "9605172004",
+    "nama": "PULAU TIKUS",
+    "nama_normal": "Pulau Tikus",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605",
+    "kecamatan_id": "960517",
+    "pos_code": "98481"
+  },
+  {
+    "id": "9605172003",
+    "kode": "96.05.17.2003",
+    "kode_tanpa_titik": "9605172003",
+    "nama": "SATUKURANO",
+    "nama_normal": "Satukurano",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605",
+    "kecamatan_id": "960517",
+    "pos_code": "98481"
+  },
+  {
+    "id": "9605172001",
+    "kode": "96.05.17.2001",
+    "kode_tanpa_titik": "9605172001",
+    "nama": "WEJIM BARAT",
+    "nama_normal": "Wejim Barat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605",
+    "kecamatan_id": "960517",
+    "pos_code": "98481"
+  },
+  {
+    "id": "9605172002",
+    "kode": "96.05.17.2002",
+    "kode_tanpa_titik": "9605172002",
+    "nama": "WEJIM TIMUR",
+    "nama_normal": "Wejim Timur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605",
+    "kecamatan_id": "960517",
+    "pos_code": "98481"
+  }
+]

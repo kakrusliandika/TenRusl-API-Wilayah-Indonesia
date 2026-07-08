@@ -1,0 +1,93 @@
+[
+  {
+    "id": "7306052011",
+    "kode": "73.06.05.2011",
+    "kode_tanpa_titik": "7306052011",
+    "nama": "BELABORI",
+    "nama_normal": "Belabori",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7306",
+    "kecamatan_id": "730605",
+    "pos_code": "92179"
+  },
+  {
+    "id": "7306052009",
+    "kode": "73.06.05.2009",
+    "kode_tanpa_titik": "7306052009",
+    "nama": "BELAPUNRANGA",
+    "nama_normal": "Belapunranga",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7306",
+    "kecamatan_id": "730605",
+    "pos_code": "92179"
+  },
+  {
+    "id": "7306052010",
+    "kode": "73.06.05.2010",
+    "kode_tanpa_titik": "7306052010",
+    "nama": "BONTOKASSI",
+    "nama_normal": "Bontokassi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7306",
+    "kecamatan_id": "730605",
+    "pos_code": "92179"
+  },
+  {
+    "id": "7306051002",
+    "kode": "73.06.05.1002",
+    "kode_tanpa_titik": "7306051002",
+    "nama": "BONTOPARANG",
+    "nama_normal": "Bontoparang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7306",
+    "kecamatan_id": "730605",
+    "pos_code": "92179"
+  },
+  {
+    "id": "7306052008",
+    "kode": "73.06.05.2008",
+    "kode_tanpa_titik": "7306052008",
+    "nama": "BORISALO (BORISALLO)",
+    "nama_normal": "Borisalo (borisallo)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7306",
+    "kecamatan_id": "730605",
+    "pos_code": "92179"
+  },
+  {
+    "id": "7306051001",
+    "kode": "73.06.05.1001",
+    "kode_tanpa_titik": "7306051001",
+    "nama": "LANNA",
+    "nama_normal": "Lanna",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7306",
+    "kecamatan_id": "730605",
+    "pos_code": "92179"
+  },
+  {
+    "id": "7306052006",
+    "kode": "73.06.05.2006",
+    "kode_tanpa_titik": "7306052006",
+    "nama": "LONJOBOKO",
+    "nama_normal": "Lonjoboko",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7306",
+    "kecamatan_id": "730605",
+    "pos_code": "92179"
+  }
+]

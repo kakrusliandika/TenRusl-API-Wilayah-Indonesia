@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1307122002",
+    "kode": "13.07.12.2002",
+    "kode_tanpa_titik": "1307122002",
+    "nama": "BANJA LOWEH (BANJA LAWEH)",
+    "nama_normal": "Banja Loweh (banja Laweh)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1307",
+    "kecamatan_id": "130712",
+    "pos_code": "26257"
+  },
+  {
+    "id": "1307122003",
+    "kode": "13.07.12.2003",
+    "kode_tanpa_titik": "1307122003",
+    "nama": "BARUAH GUNUANG",
+    "nama_normal": "Baruah Gunuang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1307",
+    "kecamatan_id": "130712",
+    "pos_code": "26257"
+  },
+  {
+    "id": "1307122005",
+    "kode": "13.07.12.2005",
+    "kode_tanpa_titik": "1307122005",
+    "nama": "KOTO TANGAH",
+    "nama_normal": "Koto Tangah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1307",
+    "kecamatan_id": "130712",
+    "pos_code": "26257"
+  },
+  {
+    "id": "1307122001",
+    "kode": "13.07.12.2001",
+    "kode_tanpa_titik": "1307122001",
+    "nama": "MAEK",
+    "nama_normal": "Maek",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1307",
+    "kecamatan_id": "130712",
+    "pos_code": "26257"
+  },
+  {
+    "id": "1307122004",
+    "kode": "13.07.12.2004",
+    "kode_tanpa_titik": "1307122004",
+    "nama": "SUNGAI NANIANG",
+    "nama_normal": "Sungai Naniang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1307",
+    "kecamatan_id": "130712",
+    "pos_code": "26257"
+  }
+]

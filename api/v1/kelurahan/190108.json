@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1901082007",
+    "kode": "19.01.08.2007",
+    "kode_tanpa_titik": "1901082007",
+    "nama": "KAYU BESI",
+    "nama_normal": "Kayu Besi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1901",
+    "kecamatan_id": "190108",
+    "pos_code": "33179"
+  },
+  {
+    "id": "1901082006",
+    "kode": "19.01.08.2006",
+    "kode_tanpa_titik": "1901082006",
+    "nama": "KOTA WARINGIN",
+    "nama_normal": "Kota Waringin",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1901",
+    "kecamatan_id": "190108",
+    "pos_code": "33179"
+  },
+  {
+    "id": "1901082002",
+    "kode": "19.01.08.2002",
+    "kode_tanpa_titik": "1901082002",
+    "nama": "LABU",
+    "nama_normal": "Labu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1901",
+    "kecamatan_id": "190108",
+    "pos_code": "33179"
+  },
+  {
+    "id": "1901082003",
+    "kode": "19.01.08.2003",
+    "kode_tanpa_titik": "1901082003",
+    "nama": "NIBUNG",
+    "nama_normal": "Nibung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1901",
+    "kecamatan_id": "190108",
+    "pos_code": "33179"
+  },
+  {
+    "id": "1901082001",
+    "kode": "19.01.08.2001",
+    "kode_tanpa_titik": "1901082001",
+    "nama": "PUDING BESAR (PUDINGBESAR)",
+    "nama_normal": "Puding Besar (pudingbesar)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1901",
+    "kecamatan_id": "190108",
+    "pos_code": "33179"
+  },
+  {
+    "id": "1901082005",
+    "kode": "19.01.08.2005",
+    "kode_tanpa_titik": "1901082005",
+    "nama": "SAING",
+    "nama_normal": "Saing",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1901",
+    "kecamatan_id": "190108",
+    "pos_code": "33179"
+  },
+  {
+    "id": "1901082004",
+    "kode": "19.01.08.2004",
+    "kode_tanpa_titik": "1901082004",
+    "nama": "TANAH BAWAH",
+    "nama_normal": "Tanah Bawah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1901",
+    "kecamatan_id": "190108",
+    "pos_code": "33179"
+  }
+]

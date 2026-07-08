@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3204142004",
+    "kode": "32.04.14.2004",
+    "kode_tanpa_titik": "3204142004",
+    "nama": "BOJONGKUNCI",
+    "nama_normal": "Bojongkunci",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3204",
+    "kecamatan_id": "320414",
+    "pos_code": "40376"
+  },
+  {
+    "id": "3204142002",
+    "kode": "32.04.14.2002",
+    "kode_tanpa_titik": "3204142002",
+    "nama": "BOJONGMANGGU",
+    "nama_normal": "Bojongmanggu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3204",
+    "kecamatan_id": "320414",
+    "pos_code": "40376"
+  },
+  {
+    "id": "3204142006",
+    "kode": "32.04.14.2006",
+    "kode_tanpa_titik": "3204142006",
+    "nama": "LANGONSARI",
+    "nama_normal": "Langonsari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3204",
+    "kecamatan_id": "320414",
+    "pos_code": "40376"
+  },
+  {
+    "id": "3204142005",
+    "kode": "32.04.14.2005",
+    "kode_tanpa_titik": "3204142005",
+    "nama": "RANCAMULYA",
+    "nama_normal": "Rancamulya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3204",
+    "kecamatan_id": "320414",
+    "pos_code": "40376"
+  },
+  {
+    "id": "3204142003",
+    "kode": "32.04.14.2003",
+    "kode_tanpa_titik": "3204142003",
+    "nama": "RANCATUNGKU",
+    "nama_normal": "Rancatungku",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3204",
+    "kecamatan_id": "320414",
+    "pos_code": "40376"
+  },
+  {
+    "id": "3204142001",
+    "kode": "32.04.14.2001",
+    "kode_tanpa_titik": "3204142001",
+    "nama": "SUKASARI",
+    "nama_normal": "Sukasari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3204",
+    "kecamatan_id": "320414",
+    "pos_code": "40376"
+  }
+]

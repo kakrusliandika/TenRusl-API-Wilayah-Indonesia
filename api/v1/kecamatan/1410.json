@@ -1,0 +1,92 @@
+[
+  {
+    "id": "141005",
+    "kode": "14.10.05",
+    "kode_tanpa_titik": "141005",
+    "nama": "MERBAU",
+    "nama_normal": "Merbau",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1410"
+  },
+  {
+    "id": "141003",
+    "kode": "14.10.03",
+    "kode_tanpa_titik": "141003",
+    "nama": "RANGSANG",
+    "nama_normal": "Rangsang",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1410"
+  },
+  {
+    "id": "141002",
+    "kode": "14.10.02",
+    "kode_tanpa_titik": "141002",
+    "nama": "RANGSANG BARAT",
+    "nama_normal": "Rangsang Barat",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1410"
+  },
+  {
+    "id": "141009",
+    "kode": "14.10.09",
+    "kode_tanpa_titik": "141009",
+    "nama": "RANGSANG PESISIR",
+    "nama_normal": "Rangsang Pesisir",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1410"
+  },
+  {
+    "id": "141006",
+    "kode": "14.10.06",
+    "kode_tanpa_titik": "141006",
+    "nama": "PULAUMERBAU",
+    "nama_normal": "Pulaumerbau",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1410"
+  },
+  {
+    "id": "141001",
+    "kode": "14.10.01",
+    "kode_tanpa_titik": "141001",
+    "nama": "TEBING TINGGI",
+    "nama_normal": "Tebing Tinggi",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1410"
+  },
+  {
+    "id": "141004",
+    "kode": "14.10.04",
+    "kode_tanpa_titik": "141004",
+    "nama": "TEBING TINGGI BARAT",
+    "nama_normal": "Tebing Tinggi Barat",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1410"
+  },
+  {
+    "id": "141007",
+    "kode": "14.10.07",
+    "kode_tanpa_titik": "141007",
+    "nama": "TEBING TINGGI TIMUR",
+    "nama_normal": "Tebing Tinggi Timur",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1410"
+  },
+  {
+    "id": "141008",
+    "kode": "14.10.08",
+    "kode_tanpa_titik": "141008",
+    "nama": "TASIK PUTRI PUYU",
+    "nama_normal": "Tasik Putri Puyu",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1410"
+  }
+]

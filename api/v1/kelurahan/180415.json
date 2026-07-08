@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1804152003",
+    "kode": "18.04.15.2003",
+    "kode_tanpa_titik": "1804152003",
+    "nama": "CIPTA WARAS",
+    "nama_normal": "Cipta Waras",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1804",
+    "kecamatan_id": "180415",
+    "pos_code": "34871"
+  },
+  {
+    "id": "1804152001",
+    "kode": "18.04.15.2001",
+    "kode_tanpa_titik": "1804152001",
+    "nama": "GEDUNG SURIAN",
+    "nama_normal": "Gedung Surian",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1804",
+    "kecamatan_id": "180415",
+    "pos_code": "34871"
+  },
+  {
+    "id": "1804152005",
+    "kode": "18.04.15.2005",
+    "kode_tanpa_titik": "1804152005",
+    "nama": "MEKAR JAYA (MEKARJAYA)",
+    "nama_normal": "Mekar Jaya (mekarjaya)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1804",
+    "kecamatan_id": "180415",
+    "pos_code": "34871"
+  },
+  {
+    "id": "1804152002",
+    "kode": "18.04.15.2002",
+    "kode_tanpa_titik": "1804152002",
+    "nama": "PURA MEKAR (PURAMEKAR)",
+    "nama_normal": "Pura Mekar (puramekar)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1804",
+    "kecamatan_id": "180415",
+    "pos_code": "34871"
+  },
+  {
+    "id": "1804152004",
+    "kode": "18.04.15.2004",
+    "kode_tanpa_titik": "1804152004",
+    "nama": "TRI MULYO (TRIMULYO)",
+    "nama_normal": "Tri Mulyo (trimulyo)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1804",
+    "kecamatan_id": "180415",
+    "pos_code": "34871"
+  }
+]

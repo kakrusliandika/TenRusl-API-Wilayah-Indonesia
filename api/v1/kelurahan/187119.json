@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1871191004",
+    "kode": "18.71.19.1004",
+    "kode_tanpa_titik": "1871191004",
+    "nama": "KETEGUHAN",
+    "nama_normal": "Keteguhan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187119",
+    "pos_code": "35235"
+  },
+  {
+    "id": "1871191001",
+    "kode": "18.71.19.1001",
+    "kode_tanpa_titik": "1871191001",
+    "nama": "KOTA KARANG",
+    "nama_normal": "Kota Karang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187119",
+    "pos_code": "35231"
+  },
+  {
+    "id": "1871191002",
+    "kode": "18.71.19.1002",
+    "kode_tanpa_titik": "1871191002",
+    "nama": "KOTA KARANG RAYA",
+    "nama_normal": "Kota Karang Raya",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187119",
+    "pos_code": "35231"
+  },
+  {
+    "id": "1871191003",
+    "kode": "18.71.19.1003",
+    "kode_tanpa_titik": "1871191003",
+    "nama": "PARWATA (PERWATA)",
+    "nama_normal": "Parwata (perwata)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187119",
+    "pos_code": "35237"
+  },
+  {
+    "id": "1871191005",
+    "kode": "18.71.19.1005",
+    "kode_tanpa_titik": "1871191005",
+    "nama": "SUKAMAJU",
+    "nama_normal": "Sukamaju",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187119",
+    "pos_code": "35236"
+  },
+  {
+    "id": "1871191006",
+    "kode": "18.71.19.1006",
+    "kode_tanpa_titik": "1871191006",
+    "nama": "WAY TATAAN",
+    "nama_normal": "Way Tataan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187119",
+    "pos_code": "35236"
+  }
+]

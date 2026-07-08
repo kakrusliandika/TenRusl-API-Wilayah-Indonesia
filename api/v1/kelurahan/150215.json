@@ -1,0 +1,54 @@
+[
+  {
+    "id": "1502152003",
+    "kode": "15.02.15.2003",
+    "kode_tanpa_titik": "1502152003",
+    "nama": "SRI SEMBILAN",
+    "nama_normal": "Sri Sembilan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1502",
+    "kecamatan_id": "150215",
+    "pos_code": "37355"
+  },
+  {
+    "id": "1502152002",
+    "kode": "15.02.15.2002",
+    "kode_tanpa_titik": "1502152002",
+    "nama": "SUNGAI BULIAN",
+    "nama_normal": "Sungai Bulian",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1502",
+    "kecamatan_id": "150215",
+    "pos_code": "37355"
+  },
+  {
+    "id": "1502152001",
+    "kode": "15.02.15.2001",
+    "kode_tanpa_titik": "1502152001",
+    "nama": "SUNGAI LIMAU",
+    "nama_normal": "Sungai Limau",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1502",
+    "kecamatan_id": "150215",
+    "pos_code": "37355"
+  },
+  {
+    "id": "1502152004",
+    "kode": "15.02.15.2004",
+    "kode_tanpa_titik": "1502152004",
+    "nama": "BUKIT SUBUR",
+    "nama_normal": "Bukit Subur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1502",
+    "kecamatan_id": "150215",
+    "pos_code": "37355"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "747208",
+    "kode": "74.72.08",
+    "kode_tanpa_titik": "747208",
+    "nama": "BATUPOARO",
+    "nama_normal": "Batupoaro",
+    "level": "kecamatan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7472"
+  },
+  {
+    "id": "747201",
+    "kode": "74.72.01",
+    "kode_tanpa_titik": "747201",
+    "nama": "BETOAMBARI",
+    "nama_normal": "Betoambari",
+    "level": "kecamatan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7472"
+  },
+  {
+    "id": "747204",
+    "kode": "74.72.04",
+    "kode_tanpa_titik": "747204",
+    "nama": "BUNGI",
+    "nama_normal": "Bungi",
+    "level": "kecamatan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7472"
+  },
+  {
+    "id": "747205",
+    "kode": "74.72.05",
+    "kode_tanpa_titik": "747205",
+    "nama": "KOKALUKUNA",
+    "nama_normal": "Kokalukuna",
+    "level": "kecamatan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7472"
+  },
+  {
+    "id": "747207",
+    "kode": "74.72.07",
+    "kode_tanpa_titik": "747207",
+    "nama": "LEA-LEA",
+    "nama_normal": "Lea-lea",
+    "level": "kecamatan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7472"
+  },
+  {
+    "id": "747206",
+    "kode": "74.72.06",
+    "kode_tanpa_titik": "747206",
+    "nama": "MURHUM",
+    "nama_normal": "Murhum",
+    "level": "kecamatan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7472"
+  },
+  {
+    "id": "747203",
+    "kode": "74.72.03",
+    "kode_tanpa_titik": "747203",
+    "nama": "SORAWOLIO (SORA WALIO / SOROWALIO)",
+    "nama_normal": "Sorawolio (sora Walio / Sorowalio)",
+    "level": "kecamatan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7472"
+  },
+  {
+    "id": "747202",
+    "kode": "74.72.02",
+    "kode_tanpa_titik": "747202",
+    "nama": "WOLIO",
+    "nama_normal": "Wolio",
+    "level": "kecamatan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7472"
+  }
+]

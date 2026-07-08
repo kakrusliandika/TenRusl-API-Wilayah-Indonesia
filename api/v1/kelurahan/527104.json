@@ -1,0 +1,67 @@
+[
+  {
+    "id": "5271041003",
+    "kode": "52.71.04.1003",
+    "kode_tanpa_titik": "5271041003",
+    "nama": "JEMPONG BARU (JEMPANG BARU)",
+    "nama_normal": "Jempong Baru (jempang Baru)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5271",
+    "kecamatan_id": "527104",
+    "pos_code": "83116"
+  },
+  {
+    "id": "5271041001",
+    "kode": "52.71.04.1001",
+    "kode_tanpa_titik": "5271041001",
+    "nama": "KARANG PULE",
+    "nama_normal": "Karang Pule",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5271",
+    "kecamatan_id": "527104",
+    "pos_code": "83116"
+  },
+  {
+    "id": "5271041005",
+    "kode": "52.71.04.1005",
+    "kode_tanpa_titik": "5271041005",
+    "nama": "KEKALIK JAYA",
+    "nama_normal": "Kekalik Jaya",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5271",
+    "kecamatan_id": "527104",
+    "pos_code": "83116"
+  },
+  {
+    "id": "5271041002",
+    "kode": "52.71.04.1002",
+    "kode_tanpa_titik": "5271041002",
+    "nama": "TANJUNG KARANG",
+    "nama_normal": "Tanjung Karang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5271",
+    "kecamatan_id": "527104",
+    "pos_code": "83115"
+  },
+  {
+    "id": "5271041004",
+    "kode": "52.71.04.1004",
+    "kode_tanpa_titik": "5271041004",
+    "nama": "TANJUNG KARANG PERMAI",
+    "nama_normal": "Tanjung Karang Permai",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5271",
+    "kecamatan_id": "527104",
+    "pos_code": "83116"
+  }
+]

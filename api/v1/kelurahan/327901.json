@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3279012003",
+    "kode": "32.79.01.2003",
+    "kode_tanpa_titik": "3279012003",
+    "nama": "BALOKANG",
+    "nama_normal": "Balokang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3279",
+    "kecamatan_id": "327901",
+    "pos_code": "46312"
+  },
+  {
+    "id": "3279011001",
+    "kode": "32.79.01.1001",
+    "kode_tanpa_titik": "3279011001",
+    "nama": "BANJAR",
+    "nama_normal": "Banjar",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3279",
+    "kecamatan_id": "327901",
+    "pos_code": "46311"
+  },
+  {
+    "id": "3279012004",
+    "kode": "32.79.01.2004",
+    "kode_tanpa_titik": "3279012004",
+    "nama": "CIBEUREUM",
+    "nama_normal": "Cibeureum",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3279",
+    "kecamatan_id": "327901",
+    "pos_code": "46313"
+  },
+  {
+    "id": "3279012007",
+    "kode": "32.79.01.2007",
+    "kode_tanpa_titik": "3279012007",
+    "nama": "JAJAWAR",
+    "nama_normal": "Jajawar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3279",
+    "kecamatan_id": "327901",
+    "pos_code": "46317"
+  },
+  {
+    "id": "3279011002",
+    "kode": "32.79.01.1002",
+    "kode_tanpa_titik": "3279011002",
+    "nama": "MEKARSARI",
+    "nama_normal": "Mekarsari",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3279",
+    "kecamatan_id": "327901",
+    "pos_code": "46321"
+  },
+  {
+    "id": "3279012005",
+    "kode": "32.79.01.2005",
+    "kode_tanpa_titik": "3279012005",
+    "nama": "NEGLASARI",
+    "nama_normal": "Neglasari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3279",
+    "kecamatan_id": "327901",
+    "pos_code": "46315"
+  },
+  {
+    "id": "3279011006",
+    "kode": "32.79.01.1006",
+    "kode_tanpa_titik": "3279011006",
+    "nama": "SITUBATU",
+    "nama_normal": "Situbatu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3279",
+    "kecamatan_id": "327901",
+    "pos_code": "46314"
+  }
+]

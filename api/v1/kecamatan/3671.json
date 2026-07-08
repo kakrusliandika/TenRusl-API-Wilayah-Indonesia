@@ -1,0 +1,132 @@
+[
+  {
+    "id": "367104",
+    "kode": "36.71.04",
+    "kode_tanpa_titik": "367104",
+    "nama": "BENDA",
+    "nama_normal": "Benda",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3671"
+  },
+  {
+    "id": "367109",
+    "kode": "36.71.09",
+    "kode_tanpa_titik": "367109",
+    "nama": "CIBODAS",
+    "nama_normal": "Cibodas",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3671"
+  },
+  {
+    "id": "367106",
+    "kode": "36.71.06",
+    "kode_tanpa_titik": "367106",
+    "nama": "CILEDUG",
+    "nama_normal": "Ciledug",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3671"
+  },
+  {
+    "id": "367105",
+    "kode": "36.71.05",
+    "kode_tanpa_titik": "367105",
+    "nama": "CIPONDOH",
+    "nama_normal": "Cipondoh",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3671"
+  },
+  {
+    "id": "367102",
+    "kode": "36.71.02",
+    "kode_tanpa_titik": "367102",
+    "nama": "JATIUWUNG",
+    "nama_normal": "Jatiuwung",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3671"
+  },
+  {
+    "id": "367112",
+    "kode": "36.71.12",
+    "kode_tanpa_titik": "367112",
+    "nama": "KARANG TENGAH",
+    "nama_normal": "Karang Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3671"
+  },
+  {
+    "id": "367107",
+    "kode": "36.71.07",
+    "kode_tanpa_titik": "367107",
+    "nama": "KARAWACI",
+    "nama_normal": "Karawaci",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3671"
+  },
+  {
+    "id": "367103",
+    "kode": "36.71.03",
+    "kode_tanpa_titik": "367103",
+    "nama": "BATUCEPER",
+    "nama_normal": "Batuceper",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3671"
+  },
+  {
+    "id": "367113",
+    "kode": "36.71.13",
+    "kode_tanpa_titik": "367113",
+    "nama": "LARANGAN",
+    "nama_normal": "Larangan",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3671"
+  },
+  {
+    "id": "367108",
+    "kode": "36.71.08",
+    "kode_tanpa_titik": "367108",
+    "nama": "PERIUK",
+    "nama_normal": "Periuk",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3671"
+  },
+  {
+    "id": "367111",
+    "kode": "36.71.11",
+    "kode_tanpa_titik": "367111",
+    "nama": "PINANG (PENANG)",
+    "nama_normal": "Pinang (penang)",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3671"
+  },
+  {
+    "id": "367110",
+    "kode": "36.71.10",
+    "kode_tanpa_titik": "367110",
+    "nama": "NEGLASARI",
+    "nama_normal": "Neglasari",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3671"
+  },
+  {
+    "id": "367101",
+    "kode": "36.71.01",
+    "kode_tanpa_titik": "367101",
+    "nama": "TANGERANG",
+    "nama_normal": "Tangerang",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3671"
+  }
+]

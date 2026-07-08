@@ -1,0 +1,122 @@
+[
+  {
+    "id": "122002",
+    "kode": "12.20.02",
+    "kode_tanpa_titik": "122002",
+    "nama": "DOLOK",
+    "nama_normal": "Dolok",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1220"
+  },
+  {
+    "id": "122007",
+    "kode": "12.20.07",
+    "kode_tanpa_titik": "122007",
+    "nama": "BATANG ONANG",
+    "nama_normal": "Batang Onang",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1220"
+  },
+  {
+    "id": "122001",
+    "kode": "12.20.01",
+    "kode_tanpa_titik": "122001",
+    "nama": "DOLOK SIGOMPULON",
+    "nama_normal": "Dolok Sigompulon",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1220"
+  },
+  {
+    "id": "122009",
+    "kode": "12.20.09",
+    "kode_tanpa_titik": "122009",
+    "nama": "HULU SIHAPAS",
+    "nama_normal": "Hulu Sihapas",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1220"
+  },
+  {
+    "id": "122003",
+    "kode": "12.20.03",
+    "kode_tanpa_titik": "122003",
+    "nama": "HALONGONAN",
+    "nama_normal": "Halongonan",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1220"
+  },
+  {
+    "id": "122011",
+    "kode": "12.20.11",
+    "kode_tanpa_titik": "122011",
+    "nama": "HALONGONAN TIMUR",
+    "nama_normal": "Halongonan Timur",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1220"
+  },
+  {
+    "id": "122006",
+    "kode": "12.20.06",
+    "kode_tanpa_titik": "122006",
+    "nama": "PORTIBI",
+    "nama_normal": "Portibi",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1220"
+  },
+  {
+    "id": "122004",
+    "kode": "12.20.04",
+    "kode_tanpa_titik": "122004",
+    "nama": "PADANG BOLAK",
+    "nama_normal": "Padang Bolak",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1220"
+  },
+  {
+    "id": "122005",
+    "kode": "12.20.05",
+    "kode_tanpa_titik": "122005",
+    "nama": "PADANG BOLAK JULU",
+    "nama_normal": "Padang Bolak Julu",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1220"
+  },
+  {
+    "id": "122010",
+    "kode": "12.20.10",
+    "kode_tanpa_titik": "122010",
+    "nama": "PADANG BOLAK TENGGARA",
+    "nama_normal": "Padang Bolak Tenggara",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1220"
+  },
+  {
+    "id": "122008",
+    "kode": "12.20.08",
+    "kode_tanpa_titik": "122008",
+    "nama": "SIMANGAMBAT",
+    "nama_normal": "Simangambat",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1220"
+  },
+  {
+    "id": "122012",
+    "kode": "12.20.12",
+    "kode_tanpa_titik": "122012",
+    "nama": "UJUNG BATU",
+    "nama_normal": "Ujung Batu",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1220"
+  }
+]

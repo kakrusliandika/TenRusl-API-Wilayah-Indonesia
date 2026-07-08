@@ -1,0 +1,67 @@
+[
+  {
+    "id": "6502042001",
+    "kode": "65.02.04.2001",
+    "kode_tanpa_titik": "6502042001",
+    "nama": "DATA DIAN",
+    "nama_normal": "Data Dian",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6502",
+    "kecamatan_id": "650204",
+    "pos_code": "77571"
+  },
+  {
+    "id": "6502042005",
+    "kode": "65.02.04.2005",
+    "kode_tanpa_titik": "6502042005",
+    "nama": "LONG METUN (LONG METUN II)",
+    "nama_normal": "Long Metun (long Metun Ii)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6502",
+    "kecamatan_id": "650204",
+    "pos_code": "77571"
+  },
+  {
+    "id": "6502042002",
+    "kode": "65.02.04.2002",
+    "kode_tanpa_titik": "6502042002",
+    "nama": "LONG PIPA",
+    "nama_normal": "Long Pipa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6502",
+    "kecamatan_id": "650204",
+    "pos_code": "77571"
+  },
+  {
+    "id": "6502042003",
+    "kode": "65.02.04.2003",
+    "kode_tanpa_titik": "6502042003",
+    "nama": "LONG SULE",
+    "nama_normal": "Long Sule",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6502",
+    "kecamatan_id": "650204",
+    "pos_code": "77571"
+  },
+  {
+    "id": "6502042004",
+    "kode": "65.02.04.2004",
+    "kode_tanpa_titik": "6502042004",
+    "nama": "SUNGAI ANAI",
+    "nama_normal": "Sungai Anai",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6502",
+    "kecamatan_id": "650204",
+    "pos_code": "77571"
+  }
+]

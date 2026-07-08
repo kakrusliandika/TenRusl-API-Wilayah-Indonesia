@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1271051003",
+    "kode": "12.71.05.1003",
+    "kode_tanpa_titik": "1271051003",
+    "nama": "GLUGUR KOTA",
+    "nama_normal": "Glugur Kota",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1271",
+    "kecamatan_id": "127105",
+    "pos_code": "20115"
+  },
+  {
+    "id": "1271051006",
+    "kode": "12.71.05.1006",
+    "kode_tanpa_titik": "1271051006",
+    "nama": "KARANG BEROMBAK",
+    "nama_normal": "Karang Berombak",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1271",
+    "kecamatan_id": "127105",
+    "pos_code": "20117"
+  },
+  {
+    "id": "1271051001",
+    "kode": "12.71.05.1001",
+    "kode_tanpa_titik": "1271051001",
+    "nama": "KESAWAN",
+    "nama_normal": "Kesawan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1271",
+    "kecamatan_id": "127105",
+    "pos_code": "20111"
+  },
+  {
+    "id": "1271051004",
+    "kode": "12.71.05.1004",
+    "kode_tanpa_titik": "1271051004",
+    "nama": "PULO BERAYAN KOTA (PULO BRAYAN KOTA)",
+    "nama_normal": "Pulo Berayan Kota (pulo Brayan Kota)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1271",
+    "kecamatan_id": "127105",
+    "pos_code": "20116"
+  },
+  {
+    "id": "1271051005",
+    "kode": "12.71.05.1005",
+    "kode_tanpa_titik": "1271051005",
+    "nama": "SEI AGUL",
+    "nama_normal": "Sei Agul",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1271",
+    "kecamatan_id": "127105",
+    "pos_code": "20117"
+  },
+  {
+    "id": "1271051002",
+    "kode": "12.71.05.1002",
+    "kode_tanpa_titik": "1271051002",
+    "nama": "SILALAS",
+    "nama_normal": "Silalas",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1271",
+    "kecamatan_id": "127105",
+    "pos_code": "20114"
+  }
+]

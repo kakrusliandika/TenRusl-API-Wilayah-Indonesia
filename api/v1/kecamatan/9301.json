@@ -1,0 +1,222 @@
+[
+  {
+    "id": "930113",
+    "kode": "93.01.13",
+    "kode_tanpa_titik": "930113",
+    "nama": "ANIMHA",
+    "nama_normal": "Animha",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9301"
+  },
+  {
+    "id": "930107",
+    "kode": "93.01.07",
+    "kode_tanpa_titik": "930107",
+    "nama": "JAGEBOB",
+    "nama_normal": "Jagebob",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9301"
+  },
+  {
+    "id": "930120",
+    "kode": "93.01.20",
+    "kode_tanpa_titik": "930120",
+    "nama": "ILWAYAB (ILYAWAB)",
+    "nama_normal": "Ilwayab (ilyawab)",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9301"
+  },
+  {
+    "id": "930110",
+    "kode": "93.01.10",
+    "kode_tanpa_titik": "930110",
+    "nama": "ELIKOBAL",
+    "nama_normal": "Elikobal",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9301"
+  },
+  {
+    "id": "930117",
+    "kode": "93.01.17",
+    "kode_tanpa_titik": "930117",
+    "nama": "KAPTEL",
+    "nama_normal": "Kaptel",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9301"
+  },
+  {
+    "id": "930122",
+    "kode": "93.01.22",
+    "kode_tanpa_titik": "930122",
+    "nama": "KONTUAR",
+    "nama_normal": "Kontuar",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9301"
+  },
+  {
+    "id": "930104",
+    "kode": "93.01.04",
+    "kode_tanpa_titik": "930104",
+    "nama": "KIMAAM",
+    "nama_normal": "Kimaam",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9301"
+  },
+  {
+    "id": "930111",
+    "kode": "93.01.11",
+    "kode_tanpa_titik": "930111",
+    "nama": "KURIK",
+    "nama_normal": "Kurik",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9301"
+  },
+  {
+    "id": "930101",
+    "kode": "93.01.01",
+    "kode_tanpa_titik": "930101",
+    "nama": "MERAUKE",
+    "nama_normal": "Merauke",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9301"
+  },
+  {
+    "id": "930114",
+    "kode": "93.01.14",
+    "kode_tanpa_titik": "930114",
+    "nama": "MALIND",
+    "nama_normal": "Malind",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9301"
+  },
+  {
+    "id": "930103",
+    "kode": "93.01.03",
+    "kode_tanpa_titik": "930103",
+    "nama": "OKABA",
+    "nama_normal": "Okaba",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9301"
+  },
+  {
+    "id": "930116",
+    "kode": "93.01.16",
+    "kode_tanpa_titik": "930116",
+    "nama": "NGGUTI",
+    "nama_normal": "Ngguti",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9301"
+  },
+  {
+    "id": "930102",
+    "kode": "93.01.02",
+    "kode_tanpa_titik": "930102",
+    "nama": "MUTING",
+    "nama_normal": "Muting",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9301"
+  },
+  {
+    "id": "930121",
+    "kode": "93.01.21",
+    "kode_tanpa_titik": "930121",
+    "nama": "PADUA",
+    "nama_normal": "Padua",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9301"
+  },
+  {
+    "id": "930112",
+    "kode": "93.01.12",
+    "kode_tanpa_titik": "930112",
+    "nama": "NAUKENJERAI",
+    "nama_normal": "Naukenjerai",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9301"
+  },
+  {
+    "id": "930118",
+    "kode": "93.01.18",
+    "kode_tanpa_titik": "930118",
+    "nama": "TABONJI",
+    "nama_normal": "Tabonji",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9301"
+  },
+  {
+    "id": "930105",
+    "kode": "93.01.05",
+    "kode_tanpa_titik": "930105",
+    "nama": "SEMANGGA",
+    "nama_normal": "Semangga",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9301"
+  },
+  {
+    "id": "930108",
+    "kode": "93.01.08",
+    "kode_tanpa_titik": "930108",
+    "nama": "SOTA",
+    "nama_normal": "Sota",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9301"
+  },
+  {
+    "id": "930106",
+    "kode": "93.01.06",
+    "kode_tanpa_titik": "930106",
+    "nama": "TANAH MIRING",
+    "nama_normal": "Tanah Miring",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9301"
+  },
+  {
+    "id": "930115",
+    "kode": "93.01.15",
+    "kode_tanpa_titik": "930115",
+    "nama": "TUBANG",
+    "nama_normal": "Tubang",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9301"
+  },
+  {
+    "id": "930119",
+    "kode": "93.01.19",
+    "kode_tanpa_titik": "930119",
+    "nama": "WAAN",
+    "nama_normal": "Waan",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9301"
+  },
+  {
+    "id": "930109",
+    "kode": "93.01.09",
+    "kode_tanpa_titik": "930109",
+    "nama": "ULILIN",
+    "nama_normal": "Ulilin",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9301"
+  }
+]

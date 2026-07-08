@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3208152006",
+    "kode": "32.08.15.2006",
+    "kode_tanpa_titik": "3208152006",
+    "nama": "BAGAWAT",
+    "nama_normal": "Bagawat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3208",
+    "kecamatan_id": "320815",
+    "pos_code": "45566"
+  },
+  {
+    "id": "3208152002",
+    "kode": "32.08.15.2002",
+    "kode_tanpa_titik": "3208152002",
+    "nama": "CANTILAN",
+    "nama_normal": "Cantilan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3208",
+    "kecamatan_id": "320815",
+    "pos_code": "45566"
+  },
+  {
+    "id": "3208152003",
+    "kode": "32.08.15.2003",
+    "kode_tanpa_titik": "3208152003",
+    "nama": "CIBERUNG",
+    "nama_normal": "Ciberung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3208",
+    "kecamatan_id": "320815",
+    "pos_code": "45566"
+  },
+  {
+    "id": "3208152005",
+    "kode": "32.08.15.2005",
+    "kode_tanpa_titik": "3208152005",
+    "nama": "JAMBERAMA",
+    "nama_normal": "Jamberama",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3208",
+    "kecamatan_id": "320815",
+    "pos_code": "45566"
+  },
+  {
+    "id": "3208152004",
+    "kode": "32.08.15.2004",
+    "kode_tanpa_titik": "3208152004",
+    "nama": "KUTAWARINGIN",
+    "nama_normal": "Kutawaringin",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3208",
+    "kecamatan_id": "320815",
+    "pos_code": "45566"
+  },
+  {
+    "id": "3208152007",
+    "kode": "32.08.15.2007",
+    "kode_tanpa_titik": "3208152007",
+    "nama": "PADAHURIP",
+    "nama_normal": "Padahurip",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3208",
+    "kecamatan_id": "320815",
+    "pos_code": "45566"
+  },
+  {
+    "id": "3208152001",
+    "kode": "32.08.15.2001",
+    "kode_tanpa_titik": "3208152001",
+    "nama": "SELAJAMBE",
+    "nama_normal": "Selajambe",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3208",
+    "kecamatan_id": "320815",
+    "pos_code": "45566"
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "3578021002",
+    "kode": "35.78.02.1002",
+    "kode_tanpa_titik": "3578021002",
+    "nama": "BENDUL MERISI",
+    "nama_normal": "Bendul Merisi",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357802",
+    "pos_code": "60239"
+  },
+  {
+    "id": "3578021004",
+    "kode": "35.78.02.1004",
+    "kode_tanpa_titik": "3578021004",
+    "nama": "JEMUR WONOSARI",
+    "nama_normal": "Jemur Wonosari",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357802",
+    "pos_code": "60237"
+  },
+  {
+    "id": "3578021003",
+    "kode": "35.78.02.1003",
+    "kode_tanpa_titik": "3578021003",
+    "nama": "MARGOREJO",
+    "nama_normal": "Margorejo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357802",
+    "pos_code": "60238"
+  },
+  {
+    "id": "3578021001",
+    "kode": "35.78.02.1001",
+    "kode_tanpa_titik": "3578021001",
+    "nama": "SIDOSERMO",
+    "nama_normal": "Sidosermo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357802",
+    "pos_code": "60239"
+  },
+  {
+    "id": "3578021005",
+    "kode": "35.78.02.1005",
+    "kode_tanpa_titik": "3578021005",
+    "nama": "SIWALANKERTO",
+    "nama_normal": "Siwalankerto",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357802",
+    "pos_code": "60236"
+  }
+]

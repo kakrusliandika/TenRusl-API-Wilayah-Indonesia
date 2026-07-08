@@ -1,0 +1,54 @@
+[
+  {
+    "id": "9502242001",
+    "kode": "95.02.24.2001",
+    "kode_tanpa_titik": "9502242001",
+    "nama": "KUBIPHKOP (KUBIBKOP)",
+    "nama_normal": "Kubiphkop (kubibkop)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502",
+    "kecamatan_id": "950224",
+    "pos_code": "99427"
+  },
+  {
+    "id": "9502242004",
+    "kode": "95.02.24.2004",
+    "kode_tanpa_titik": "9502242004",
+    "nama": "MANGABIP",
+    "nama_normal": "Mangabip",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502",
+    "kecamatan_id": "950224",
+    "pos_code": "99427"
+  },
+  {
+    "id": "9502242002",
+    "kode": "95.02.24.2002",
+    "kode_tanpa_titik": "9502242002",
+    "nama": "OKANO",
+    "nama_normal": "Okano",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502",
+    "kecamatan_id": "950224",
+    "pos_code": "99427"
+  },
+  {
+    "id": "9502242003",
+    "kode": "95.02.24.2003",
+    "kode_tanpa_titik": "9502242003",
+    "nama": "SEBUL",
+    "nama_normal": "Sebul",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502",
+    "kecamatan_id": "950224",
+    "pos_code": "99427"
+  }
+]

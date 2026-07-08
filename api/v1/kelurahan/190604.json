@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1906042005",
+    "kode": "19.06.04.2005",
+    "kode_tanpa_titik": "1906042005",
+    "nama": "BUDING",
+    "nama_normal": "Buding",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1906",
+    "kecamatan_id": "190604",
+    "pos_code": "33572"
+  },
+  {
+    "id": "1906042003",
+    "kode": "19.06.04.2003",
+    "kode_tanpa_titik": "1906042003",
+    "nama": "CENDIL",
+    "nama_normal": "Cendil",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1906",
+    "kecamatan_id": "190604",
+    "pos_code": "33572"
+  },
+  {
+    "id": "1906042006",
+    "kode": "19.06.04.2006",
+    "kode_tanpa_titik": "1906042006",
+    "nama": "MAYANG",
+    "nama_normal": "Mayang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1906",
+    "kecamatan_id": "190604",
+    "pos_code": "33572"
+  },
+  {
+    "id": "1906042001",
+    "kode": "19.06.04.2001",
+    "kode_tanpa_titik": "1906042001",
+    "nama": "MENTAWAK",
+    "nama_normal": "Mentawak",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1906",
+    "kecamatan_id": "190604",
+    "pos_code": "33572"
+  },
+  {
+    "id": "1906042007",
+    "kode": "19.06.04.2007",
+    "kode_tanpa_titik": "1906042007",
+    "nama": "PEMBAHARUAN",
+    "nama_normal": "Pembaharuan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1906",
+    "kecamatan_id": "190604",
+    "pos_code": "33572"
+  },
+  {
+    "id": "1906042002",
+    "kode": "19.06.04.2002",
+    "kode_tanpa_titik": "1906042002",
+    "nama": "SENYUBUK",
+    "nama_normal": "Senyubuk",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1906",
+    "kecamatan_id": "190604",
+    "pos_code": "33572"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "6107112004",
+    "kode": "61.07.11.2004",
+    "kode_tanpa_titik": "6107112004",
+    "nama": "ARIS",
+    "nama_normal": "Aris",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6107",
+    "kecamatan_id": "610711",
+    "pos_code": "79271"
+  },
+  {
+    "id": "6107112001",
+    "kode": "61.07.11.2001",
+    "kode_tanpa_titik": "6107112001",
+    "nama": "CAPKALA",
+    "nama_normal": "Capkala",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6107",
+    "kecamatan_id": "610711",
+    "pos_code": "79271"
+  },
+  {
+    "id": "6107112002",
+    "kode": "61.07.11.2002",
+    "kode_tanpa_titik": "6107112002",
+    "nama": "MANDOR",
+    "nama_normal": "Mandor",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6107",
+    "kecamatan_id": "610711",
+    "pos_code": "79271"
+  },
+  {
+    "id": "6107112006",
+    "kode": "61.07.11.2006",
+    "kode_tanpa_titik": "6107112006",
+    "nama": "PAWANGI",
+    "nama_normal": "Pawangi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6107",
+    "kecamatan_id": "610711",
+    "pos_code": "79271"
+  },
+  {
+    "id": "6107112005",
+    "kode": "61.07.11.2005",
+    "kode_tanpa_titik": "6107112005",
+    "nama": "SEBANDUT (SABANDUT)",
+    "nama_normal": "Sebandut (sabandut)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6107",
+    "kecamatan_id": "610711",
+    "pos_code": "79271"
+  },
+  {
+    "id": "6107112003",
+    "kode": "61.07.11.2003",
+    "kode_tanpa_titik": "6107112003",
+    "nama": "SETANDUK",
+    "nama_normal": "Setanduk",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6107",
+    "kecamatan_id": "610711",
+    "pos_code": "79271"
+  }
+]

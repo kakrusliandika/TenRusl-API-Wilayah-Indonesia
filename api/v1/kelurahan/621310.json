@@ -1,0 +1,93 @@
+[
+  {
+    "id": "6213102001",
+    "kode": "62.13.10.2001",
+    "kode_tanpa_titik": "6213102001",
+    "nama": "DAYU",
+    "nama_normal": "Dayu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6213",
+    "kecamatan_id": "621310",
+    "pos_code": "73650"
+  },
+  {
+    "id": "6213102003",
+    "kode": "62.13.10.2003",
+    "kode_tanpa_titik": "6213102003",
+    "nama": "IPU MEA",
+    "nama_normal": "Ipu Mea",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6213",
+    "kecamatan_id": "621310",
+    "pos_code": "73650"
+  },
+  {
+    "id": "6213102007",
+    "kode": "62.13.10.2007",
+    "kode_tanpa_titik": "6213102007",
+    "nama": "KANDRIS",
+    "nama_normal": "Kandris",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6213",
+    "kecamatan_id": "621310",
+    "pos_code": "73650"
+  },
+  {
+    "id": "6213102004",
+    "kode": "62.13.10.2004",
+    "kode_tanpa_titik": "6213102004",
+    "nama": "LAGAN",
+    "nama_normal": "Lagan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6213",
+    "kecamatan_id": "621310",
+    "pos_code": "73650"
+  },
+  {
+    "id": "6213102005",
+    "kode": "62.13.10.2005",
+    "kode_tanpa_titik": "6213102005",
+    "nama": "PUTUT TAWULUH",
+    "nama_normal": "Putut Tawuluh",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6213",
+    "kecamatan_id": "621310",
+    "pos_code": "73650"
+  },
+  {
+    "id": "6213102006",
+    "kode": "62.13.10.2006",
+    "kode_tanpa_titik": "6213102006",
+    "nama": "SIMPANG NANENG",
+    "nama_normal": "Simpang Naneng",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6213",
+    "kecamatan_id": "621310",
+    "pos_code": "73650"
+  },
+  {
+    "id": "6213102002",
+    "kode": "62.13.10.2002",
+    "kode_tanpa_titik": "6213102002",
+    "nama": "WURAN",
+    "nama_normal": "Wuran",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6213",
+    "kecamatan_id": "621310",
+    "pos_code": "73650"
+  }
+]

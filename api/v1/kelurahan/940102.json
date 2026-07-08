@@ -1,0 +1,41 @@
+[
+  {
+    "id": "9401022004",
+    "kode": "94.01.02.2004",
+    "kode_tanpa_titik": "9401022004",
+    "nama": "MASIPAWA",
+    "nama_normal": "Masipawa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9401",
+    "kecamatan_id": "940102",
+    "pos_code": "98862"
+  },
+  {
+    "id": "9401022001",
+    "kode": "94.01.02.2001",
+    "kode_tanpa_titik": "9401022001",
+    "nama": "NAPAN",
+    "nama_normal": "Napan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9401",
+    "kecamatan_id": "940102",
+    "pos_code": "98862"
+  },
+  {
+    "id": "9401022005",
+    "kode": "94.01.02.2005",
+    "kode_tanpa_titik": "9401022005",
+    "nama": "WEINAMI",
+    "nama_normal": "Weinami",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9401",
+    "kecamatan_id": "940102",
+    "pos_code": "98862"
+  }
+]

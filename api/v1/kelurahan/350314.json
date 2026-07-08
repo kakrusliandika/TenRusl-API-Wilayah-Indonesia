@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3503142005",
+    "kode": "35.03.14.2005",
+    "kode_tanpa_titik": "3503142005",
+    "nama": "GAMPING",
+    "nama_normal": "Gamping",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3503",
+    "kecamatan_id": "350314",
+    "pos_code": "66360"
+  },
+  {
+    "id": "3503142007",
+    "kode": "35.03.14.2007",
+    "kode_tanpa_titik": "3503142007",
+    "nama": "MLINJON",
+    "nama_normal": "Mlinjon",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3503",
+    "kecamatan_id": "350314",
+    "pos_code": "66360"
+  },
+  {
+    "id": "3503142003",
+    "kode": "35.03.14.2003",
+    "kode_tanpa_titik": "3503142003",
+    "nama": "NGLEBO",
+    "nama_normal": "Nglebo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3503",
+    "kecamatan_id": "350314",
+    "pos_code": "66360"
+  },
+  {
+    "id": "3503142004",
+    "kode": "35.03.14.2004",
+    "kode_tanpa_titik": "3503142004",
+    "nama": "NGRANDU",
+    "nama_normal": "Ngrandu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3503",
+    "kecamatan_id": "350314",
+    "pos_code": "66360"
+  },
+  {
+    "id": "3503142001",
+    "kode": "35.03.14.2001",
+    "kode_tanpa_titik": "3503142001",
+    "nama": "PURU",
+    "nama_normal": "Puru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3503",
+    "kecamatan_id": "350314",
+    "pos_code": "66360"
+  },
+  {
+    "id": "3503142006",
+    "kode": "35.03.14.2006",
+    "kode_tanpa_titik": "3503142006",
+    "nama": "SURUH",
+    "nama_normal": "Suruh",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3503",
+    "kecamatan_id": "350314",
+    "pos_code": "66360"
+  },
+  {
+    "id": "3503142002",
+    "kode": "35.03.14.2002",
+    "kode_tanpa_titik": "3503142002",
+    "nama": "WONOKERTO",
+    "nama_normal": "Wonokerto",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3503",
+    "kecamatan_id": "350314",
+    "pos_code": "66360"
+  }
+]

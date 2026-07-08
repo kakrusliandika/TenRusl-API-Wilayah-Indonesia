@@ -1,0 +1,41 @@
+[
+  {
+    "id": "1110012002",
+    "kode": "11.10.01.2002",
+    "kode_tanpa_titik": "1110012002",
+    "nama": "PULAU BAGUK",
+    "nama_normal": "Pulau Baguk",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1110",
+    "kecamatan_id": "111001",
+    "pos_code": "24791"
+  },
+  {
+    "id": "1110012001",
+    "kode": "11.10.01.2001",
+    "kode_tanpa_titik": "1110012001",
+    "nama": "PULAU BALAI",
+    "nama_normal": "Pulau Balai",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1110",
+    "kecamatan_id": "111001",
+    "pos_code": "24791"
+  },
+  {
+    "id": "1110012004",
+    "kode": "11.10.01.2004",
+    "kode_tanpa_titik": "1110012004",
+    "nama": "TELUK NIBUNG",
+    "nama_normal": "Teluk Nibung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1110",
+    "kecamatan_id": "111001",
+    "pos_code": "24791"
+  }
+]

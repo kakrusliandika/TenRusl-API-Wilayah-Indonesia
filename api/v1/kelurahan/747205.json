@@ -1,0 +1,80 @@
+[
+  {
+    "id": "7472051006",
+    "kode": "74.72.05.1006",
+    "kode_tanpa_titik": "7472051006",
+    "nama": "KADOLO",
+    "nama_normal": "Kadolo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7472",
+    "kecamatan_id": "747205",
+    "pos_code": "93716"
+  },
+  {
+    "id": "7472051005",
+    "kode": "74.72.05.1005",
+    "kode_tanpa_titik": "7472051005",
+    "nama": "KADOLOMOKO",
+    "nama_normal": "Kadolomoko",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7472",
+    "kecamatan_id": "747205",
+    "pos_code": "93716"
+  },
+  {
+    "id": "7472051003",
+    "kode": "74.72.05.1003",
+    "kode_tanpa_titik": "7472051003",
+    "nama": "LAKOLOGOU (LAKOLOGUO)",
+    "nama_normal": "Lakologou (lakologuo)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7472",
+    "kecamatan_id": "747205",
+    "pos_code": "93719"
+  },
+  {
+    "id": "7472051001",
+    "kode": "74.72.05.1001",
+    "kode_tanpa_titik": "7472051001",
+    "nama": "LIWUTO",
+    "nama_normal": "Liwuto",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7472",
+    "kecamatan_id": "747205",
+    "pos_code": "93711"
+  },
+  {
+    "id": "7472051002",
+    "kode": "74.72.05.1002",
+    "kode_tanpa_titik": "7472051002",
+    "nama": "SUKANAYO (SUKANAEYO)",
+    "nama_normal": "Sukanayo (sukanaeyo)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7472",
+    "kecamatan_id": "747205",
+    "pos_code": "93711"
+  },
+  {
+    "id": "7472051004",
+    "kode": "74.72.05.1004",
+    "kode_tanpa_titik": "7472051004",
+    "nama": "WARURUMA",
+    "nama_normal": "Waruruma",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7472",
+    "kecamatan_id": "747205",
+    "pos_code": "93719"
+  }
+]

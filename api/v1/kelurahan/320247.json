@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3202472005",
+    "kode": "32.02.47.2005",
+    "kode_tanpa_titik": "3202472005",
+    "nama": "AMBARJAYA",
+    "nama_normal": "Ambarjaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3202",
+    "kecamatan_id": "320247",
+    "pos_code": "43356"
+  },
+  {
+    "id": "3202472001",
+    "kode": "32.02.47.2001",
+    "kode_tanpa_titik": "3202472001",
+    "nama": "CIAMBAR",
+    "nama_normal": "Ciambar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3202",
+    "kecamatan_id": "320247",
+    "pos_code": "43356"
+  },
+  {
+    "id": "3202472006",
+    "kode": "32.02.47.2006",
+    "kode_tanpa_titik": "3202472006",
+    "nama": "CIBUNARJAYA",
+    "nama_normal": "Cibunarjaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3202",
+    "kecamatan_id": "320247",
+    "pos_code": "43356"
+  },
+  {
+    "id": "3202472002",
+    "kode": "32.02.47.2002",
+    "kode_tanpa_titik": "3202472002",
+    "nama": "GINANJAR",
+    "nama_normal": "Ginanjar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3202",
+    "kecamatan_id": "320247",
+    "pos_code": "43356"
+  },
+  {
+    "id": "3202472004",
+    "kode": "32.02.47.2004",
+    "kode_tanpa_titik": "3202472004",
+    "nama": "MUNJUL",
+    "nama_normal": "Munjul",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3202",
+    "kecamatan_id": "320247",
+    "pos_code": "43356"
+  },
+  {
+    "id": "3202472003",
+    "kode": "32.02.47.2003",
+    "kode_tanpa_titik": "3202472003",
+    "nama": "WANGUNJAYA",
+    "nama_normal": "Wangunjaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3202",
+    "kecamatan_id": "320247",
+    "pos_code": "43356"
+  }
+]

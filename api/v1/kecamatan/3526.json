@@ -1,0 +1,182 @@
+[
+  {
+    "id": "352605",
+    "kode": "35.26.05",
+    "kode_tanpa_titik": "352605",
+    "nama": "AROSBAYA",
+    "nama_normal": "Arosbaya",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3526"
+  },
+  {
+    "id": "352601",
+    "kode": "35.26.01",
+    "kode_tanpa_titik": "352601",
+    "nama": "BANGKALAN",
+    "nama_normal": "Bangkalan",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3526"
+  },
+  {
+    "id": "352603",
+    "kode": "35.26.03",
+    "kode_tanpa_titik": "352603",
+    "nama": "BURNEH",
+    "nama_normal": "Burneh",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3526"
+  },
+  {
+    "id": "352615",
+    "kode": "35.26.15",
+    "kode_tanpa_titik": "352615",
+    "nama": "BLEGA",
+    "nama_normal": "Blega",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3526"
+  },
+  {
+    "id": "352606",
+    "kode": "35.26.06",
+    "kode_tanpa_titik": "352606",
+    "nama": "GEGER",
+    "nama_normal": "Geger",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3526"
+  },
+  {
+    "id": "352604",
+    "kode": "35.26.04",
+    "kode_tanpa_titik": "352604",
+    "nama": "KAMAL",
+    "nama_normal": "Kamal",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3526"
+  },
+  {
+    "id": "352618",
+    "kode": "35.26.18",
+    "kode_tanpa_titik": "352618",
+    "nama": "GALIS",
+    "nama_normal": "Galis",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3526"
+  },
+  {
+    "id": "352617",
+    "kode": "35.26.17",
+    "kode_tanpa_titik": "352617",
+    "nama": "KONANG",
+    "nama_normal": "Konang",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3526"
+  },
+  {
+    "id": "352607",
+    "kode": "35.26.07",
+    "kode_tanpa_titik": "352607",
+    "nama": "KLAMPIS",
+    "nama_normal": "Klampis",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3526"
+  },
+  {
+    "id": "352610",
+    "kode": "35.26.10",
+    "kode_tanpa_titik": "352610",
+    "nama": "KOKOP",
+    "nama_normal": "Kokop",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3526"
+  },
+  {
+    "id": "352616",
+    "kode": "35.26.16",
+    "kode_tanpa_titik": "352616",
+    "nama": "MODUNG",
+    "nama_normal": "Modung",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3526"
+  },
+  {
+    "id": "352611",
+    "kode": "35.26.11",
+    "kode_tanpa_titik": "352611",
+    "nama": "KWANYAR",
+    "nama_normal": "Kwanyar",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3526"
+  },
+  {
+    "id": "352612",
+    "kode": "35.26.12",
+    "kode_tanpa_titik": "352612",
+    "nama": "LABANG",
+    "nama_normal": "Labang",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3526"
+  },
+  {
+    "id": "352608",
+    "kode": "35.26.08",
+    "kode_tanpa_titik": "352608",
+    "nama": "SEPULU",
+    "nama_normal": "Sepulu",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3526"
+  },
+  {
+    "id": "352613",
+    "kode": "35.26.13",
+    "kode_tanpa_titik": "352613",
+    "nama": "TANAH MERAH",
+    "nama_normal": "Tanah Merah",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3526"
+  },
+  {
+    "id": "352602",
+    "kode": "35.26.02",
+    "kode_tanpa_titik": "352602",
+    "nama": "SOCAH",
+    "nama_normal": "Socah",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3526"
+  },
+  {
+    "id": "352609",
+    "kode": "35.26.09",
+    "kode_tanpa_titik": "352609",
+    "nama": "TANJUNG BUMI (TANJUNGBUMI)",
+    "nama_normal": "Tanjung Bumi (tanjungbumi)",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3526"
+  },
+  {
+    "id": "352614",
+    "kode": "35.26.14",
+    "kode_tanpa_titik": "352614",
+    "nama": "TRAGAH",
+    "nama_normal": "Tragah",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3526"
+  }
+]

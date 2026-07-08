@@ -1,0 +1,67 @@
+[
+  {
+    "id": "9604152003",
+    "kode": "96.04.15.2003",
+    "kode_tanpa_titik": "9604152003",
+    "nama": "BARIAT",
+    "nama_normal": "Bariat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9604",
+    "kecamatan_id": "960415",
+    "pos_code": "98211"
+  },
+  {
+    "id": "9604152001",
+    "kode": "96.04.15.2001",
+    "kode_tanpa_titik": "9604152001",
+    "nama": "KONDA",
+    "nama_normal": "Konda",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9604",
+    "kecamatan_id": "960415",
+    "pos_code": "98211"
+  },
+  {
+    "id": "9604152004",
+    "kode": "96.04.15.2004",
+    "kode_tanpa_titik": "9604152004",
+    "nama": "MANELEK",
+    "nama_normal": "Manelek",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9604",
+    "kecamatan_id": "960415",
+    "pos_code": "98211"
+  },
+  {
+    "id": "9604152005",
+    "kode": "96.04.15.2005",
+    "kode_tanpa_titik": "9604152005",
+    "nama": "NAGNA",
+    "nama_normal": "Nagna",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9604",
+    "kecamatan_id": "960415",
+    "pos_code": "98211"
+  },
+  {
+    "id": "9604152002",
+    "kode": "96.04.15.2002",
+    "kode_tanpa_titik": "9604152002",
+    "nama": "WAMARGEGE",
+    "nama_normal": "Wamargege",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9604",
+    "kecamatan_id": "960415",
+    "pos_code": "98211"
+  }
+]

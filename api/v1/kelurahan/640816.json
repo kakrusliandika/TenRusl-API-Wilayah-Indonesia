@@ -1,0 +1,93 @@
+[
+  {
+    "id": "6408162005",
+    "kode": "64.08.16.2005",
+    "kode_tanpa_titik": "6408162005",
+    "nama": "MUKTI LESTARI",
+    "nama_normal": "Mukti Lestari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6408",
+    "kecamatan_id": "640816",
+    "pos_code": "75684"
+  },
+  {
+    "id": "6408162003",
+    "kode": "64.08.16.2003",
+    "kode_tanpa_titik": "6408162003",
+    "nama": "PENGADAN (PENGADAAN BARU)",
+    "nama_normal": "Pengadan (pengadaan Baru)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6408",
+    "kecamatan_id": "640816",
+    "pos_code": "75684"
+  },
+  {
+    "id": "6408162004",
+    "kode": "64.08.16.2004",
+    "kode_tanpa_titik": "6408162004",
+    "nama": "BAAY",
+    "nama_normal": "Baay",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6408",
+    "kecamatan_id": "640816",
+    "pos_code": "75684"
+  },
+  {
+    "id": "6408162002",
+    "kode": "64.08.16.2002",
+    "kode_tanpa_titik": "6408162002",
+    "nama": "BATU LEPOQ",
+    "nama_normal": "Batu Lepoq",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6408",
+    "kecamatan_id": "640816",
+    "pos_code": "75684"
+  },
+  {
+    "id": "6408162001",
+    "kode": "64.08.16.2001",
+    "kode_tanpa_titik": "6408162001",
+    "nama": "KARANGAN DALAM",
+    "nama_normal": "Karangan Dalam",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6408",
+    "kecamatan_id": "640816",
+    "pos_code": "75684"
+  },
+  {
+    "id": "6408162007",
+    "kode": "64.08.16.2007",
+    "kode_tanpa_titik": "6408162007",
+    "nama": "KARANGAN HILIR",
+    "nama_normal": "Karangan Hilir",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6408",
+    "kecamatan_id": "640816",
+    "pos_code": "75684"
+  },
+  {
+    "id": "6408162006",
+    "kode": "64.08.16.2006",
+    "kode_tanpa_titik": "6408162006",
+    "nama": "KARANGAN SEBERANG",
+    "nama_normal": "Karangan Seberang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6408",
+    "kecamatan_id": "640816",
+    "pos_code": "75684"
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "1305072003",
+    "kode": "13.05.07.2003",
+    "kode_tanpa_titik": "1305072003",
+    "nama": "BATU GADANG KURANJI HULU",
+    "nama_normal": "Batu Gadang Kuranji Hulu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1305",
+    "kecamatan_id": "130507",
+    "pos_code": "25562"
+  },
+  {
+    "id": "1305072001",
+    "kode": "13.05.07.2001",
+    "kode_tanpa_titik": "1305072001",
+    "nama": "KURANJI HULU",
+    "nama_normal": "Kuranji Hulu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1305",
+    "kecamatan_id": "130507",
+    "pos_code": "25562"
+  },
+  {
+    "id": "1305072002",
+    "kode": "13.05.07.2002",
+    "kode_tanpa_titik": "1305072002",
+    "nama": "MALAI III KOTO",
+    "nama_normal": "Malai Iii Koto",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1305",
+    "kecamatan_id": "130507",
+    "pos_code": "25562"
+  },
+  {
+    "id": "1305072004",
+    "kode": "13.05.07.2004",
+    "kode_tanpa_titik": "1305072004",
+    "nama": "SUNGAI SIRAH KURANJI HULU",
+    "nama_normal": "Sungai Sirah Kuranji Hulu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1305",
+    "kecamatan_id": "130507",
+    "pos_code": "25562"
+  }
+]

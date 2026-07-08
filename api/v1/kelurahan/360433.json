@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3604332002",
+    "kode": "36.04.33.2002",
+    "kode_tanpa_titik": "3604332002",
+    "nama": "CIHERANG",
+    "nama_normal": "Ciherang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3604",
+    "kecamatan_id": "360433",
+    "pos_code": "42160"
+  },
+  {
+    "id": "3604332007",
+    "kode": "36.04.33.2007",
+    "kode_tanpa_titik": "3604332007",
+    "nama": "CURUG SULANJANA",
+    "nama_normal": "Curug Sulanjana",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3604",
+    "kecamatan_id": "360433",
+    "pos_code": "42160"
+  },
+  {
+    "id": "3604332001",
+    "kode": "36.04.33.2001",
+    "kode_tanpa_titik": "3604332001",
+    "nama": "GUNUNGSARI",
+    "nama_normal": "Gunungsari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3604",
+    "kecamatan_id": "360433",
+    "pos_code": "42160"
+  },
+  {
+    "id": "3604332005",
+    "kode": "36.04.33.2005",
+    "kode_tanpa_titik": "3604332005",
+    "nama": "KADU AGUNG",
+    "nama_normal": "Kadu Agung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3604",
+    "kecamatan_id": "360433",
+    "pos_code": "42160"
+  },
+  {
+    "id": "3604332006",
+    "kode": "36.04.33.2006",
+    "kode_tanpa_titik": "3604332006",
+    "nama": "LUWUK",
+    "nama_normal": "Luwuk",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3604",
+    "kecamatan_id": "360433",
+    "pos_code": "42160"
+  },
+  {
+    "id": "3604332004",
+    "kode": "36.04.33.2004",
+    "kode_tanpa_titik": "3604332004",
+    "nama": "SUKALABA",
+    "nama_normal": "Sukalaba",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3604",
+    "kecamatan_id": "360433",
+    "pos_code": "42160"
+  },
+  {
+    "id": "3604332003",
+    "kode": "36.04.33.2003",
+    "kode_tanpa_titik": "3604332003",
+    "nama": "TAMIANG",
+    "nama_normal": "Tamiang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3604",
+    "kecamatan_id": "360433",
+    "pos_code": "42160"
+  }
+]

@@ -1,0 +1,382 @@
+[
+  {
+    "id": "3527",
+    "kode": "35.27",
+    "kode_tanpa_titik": "3527",
+    "nama": "SAMPANG",
+    "nama_normal": "Sampang",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "35"
+  },
+  {
+    "id": "3525",
+    "kode": "35.25",
+    "kode_tanpa_titik": "3525",
+    "nama": "GRESIK",
+    "nama_normal": "Gresik",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "35"
+  },
+  {
+    "id": "3526",
+    "kode": "35.26",
+    "kode_tanpa_titik": "3526",
+    "nama": "BANGKALAN",
+    "nama_normal": "Bangkalan",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "35"
+  },
+  {
+    "id": "3510",
+    "kode": "35.10",
+    "kode_tanpa_titik": "3510",
+    "nama": "BANYUWANGI",
+    "nama_normal": "Banyuwangi",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "35"
+  },
+  {
+    "id": "3579",
+    "kode": "35.79",
+    "kode_tanpa_titik": "3579",
+    "nama": "BATU",
+    "nama_normal": "Batu",
+    "jenis": "kota",
+    "level": "kabupaten",
+    "provinsi_id": "35"
+  },
+  {
+    "id": "3515",
+    "kode": "35.15",
+    "kode_tanpa_titik": "3515",
+    "nama": "SIDOARJO",
+    "nama_normal": "Sidoarjo",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "35"
+  },
+  {
+    "id": "3509",
+    "kode": "35.09",
+    "kode_tanpa_titik": "3509",
+    "nama": "JEMBER",
+    "nama_normal": "Jember",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "35"
+  },
+  {
+    "id": "3505",
+    "kode": "35.05",
+    "kode_tanpa_titik": "3505",
+    "nama": "BLITAR",
+    "nama_normal": "Blitar",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "35"
+  },
+  {
+    "id": "3572",
+    "kode": "35.72",
+    "kode_tanpa_titik": "3572",
+    "nama": "BLITAR",
+    "nama_normal": "Blitar",
+    "jenis": "kota",
+    "level": "kabupaten",
+    "provinsi_id": "35"
+  },
+  {
+    "id": "3517",
+    "kode": "35.17",
+    "kode_tanpa_titik": "3517",
+    "nama": "JOMBANG",
+    "nama_normal": "Jombang",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "35"
+  },
+  {
+    "id": "3512",
+    "kode": "35.12",
+    "kode_tanpa_titik": "3512",
+    "nama": "SITUBONDO",
+    "nama_normal": "Situbondo",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "35"
+  },
+  {
+    "id": "3522",
+    "kode": "35.22",
+    "kode_tanpa_titik": "3522",
+    "nama": "BOJONEGORO",
+    "nama_normal": "Bojonegoro",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "35"
+  },
+  {
+    "id": "3511",
+    "kode": "35.11",
+    "kode_tanpa_titik": "3511",
+    "nama": "BONDOWOSO",
+    "nama_normal": "Bondowoso",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "35"
+  },
+  {
+    "id": "3506",
+    "kode": "35.06",
+    "kode_tanpa_titik": "3506",
+    "nama": "KEDIRI",
+    "nama_normal": "Kediri",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "35"
+  },
+  {
+    "id": "3571",
+    "kode": "35.71",
+    "kode_tanpa_titik": "3571",
+    "nama": "KEDIRI",
+    "nama_normal": "Kediri",
+    "jenis": "kota",
+    "level": "kabupaten",
+    "provinsi_id": "35"
+  },
+  {
+    "id": "3529",
+    "kode": "35.29",
+    "kode_tanpa_titik": "3529",
+    "nama": "SUMENEP",
+    "nama_normal": "Sumenep",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "35"
+  },
+  {
+    "id": "3578",
+    "kode": "35.78",
+    "kode_tanpa_titik": "3578",
+    "nama": "SURABAYA",
+    "nama_normal": "Surabaya",
+    "jenis": "kota",
+    "level": "kabupaten",
+    "provinsi_id": "35"
+  },
+  {
+    "id": "3524",
+    "kode": "35.24",
+    "kode_tanpa_titik": "3524",
+    "nama": "LAMONGAN",
+    "nama_normal": "Lamongan",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "35"
+  },
+  {
+    "id": "3503",
+    "kode": "35.03",
+    "kode_tanpa_titik": "3503",
+    "nama": "TRENGGALEK",
+    "nama_normal": "Trenggalek",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "35"
+  },
+  {
+    "id": "3523",
+    "kode": "35.23",
+    "kode_tanpa_titik": "3523",
+    "nama": "TUBAN",
+    "nama_normal": "Tuban",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "35"
+  },
+  {
+    "id": "3504",
+    "kode": "35.04",
+    "kode_tanpa_titik": "3504",
+    "nama": "TULUNGAGUNG",
+    "nama_normal": "Tulungagung",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "35"
+  },
+  {
+    "id": "3508",
+    "kode": "35.08",
+    "kode_tanpa_titik": "3508",
+    "nama": "LUMAJANG",
+    "nama_normal": "Lumajang",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "35"
+  },
+  {
+    "id": "3519",
+    "kode": "35.19",
+    "kode_tanpa_titik": "3519",
+    "nama": "MADIUN",
+    "nama_normal": "Madiun",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "35"
+  },
+  {
+    "id": "3577",
+    "kode": "35.77",
+    "kode_tanpa_titik": "3577",
+    "nama": "MADIUN",
+    "nama_normal": "Madiun",
+    "jenis": "kota",
+    "level": "kabupaten",
+    "provinsi_id": "35"
+  },
+  {
+    "id": "3520",
+    "kode": "35.20",
+    "kode_tanpa_titik": "3520",
+    "nama": "MAGETAN",
+    "nama_normal": "Magetan",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "35"
+  },
+  {
+    "id": "3507",
+    "kode": "35.07",
+    "kode_tanpa_titik": "3507",
+    "nama": "MALANG",
+    "nama_normal": "Malang",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "35"
+  },
+  {
+    "id": "3573",
+    "kode": "35.73",
+    "kode_tanpa_titik": "3573",
+    "nama": "MALANG",
+    "nama_normal": "Malang",
+    "jenis": "kota",
+    "level": "kabupaten",
+    "provinsi_id": "35"
+  },
+  {
+    "id": "3516",
+    "kode": "35.16",
+    "kode_tanpa_titik": "3516",
+    "nama": "MOJOKERTO",
+    "nama_normal": "Mojokerto",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "35"
+  },
+  {
+    "id": "3576",
+    "kode": "35.76",
+    "kode_tanpa_titik": "3576",
+    "nama": "MOJOKERTO",
+    "nama_normal": "Mojokerto",
+    "jenis": "kota",
+    "level": "kabupaten",
+    "provinsi_id": "35"
+  },
+  {
+    "id": "3518",
+    "kode": "35.18",
+    "kode_tanpa_titik": "3518",
+    "nama": "NGANJUK",
+    "nama_normal": "Nganjuk",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "35"
+  },
+  {
+    "id": "3521",
+    "kode": "35.21",
+    "kode_tanpa_titik": "3521",
+    "nama": "NGAWI",
+    "nama_normal": "Ngawi",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "35"
+  },
+  {
+    "id": "3501",
+    "kode": "35.01",
+    "kode_tanpa_titik": "3501",
+    "nama": "PACITAN",
+    "nama_normal": "Pacitan",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "35"
+  },
+  {
+    "id": "3528",
+    "kode": "35.28",
+    "kode_tanpa_titik": "3528",
+    "nama": "PAMEKASAN",
+    "nama_normal": "Pamekasan",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "35"
+  },
+  {
+    "id": "3514",
+    "kode": "35.14",
+    "kode_tanpa_titik": "3514",
+    "nama": "PASURUAN",
+    "nama_normal": "Pasuruan",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "35"
+  },
+  {
+    "id": "3575",
+    "kode": "35.75",
+    "kode_tanpa_titik": "3575",
+    "nama": "PASURUAN",
+    "nama_normal": "Pasuruan",
+    "jenis": "kota",
+    "level": "kabupaten",
+    "provinsi_id": "35"
+  },
+  {
+    "id": "3502",
+    "kode": "35.02",
+    "kode_tanpa_titik": "3502",
+    "nama": "PONOROGO",
+    "nama_normal": "Ponorogo",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "35"
+  },
+  {
+    "id": "3513",
+    "kode": "35.13",
+    "kode_tanpa_titik": "3513",
+    "nama": "PROBOLINGGO",
+    "nama_normal": "Probolinggo",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "35"
+  },
+  {
+    "id": "3574",
+    "kode": "35.74",
+    "kode_tanpa_titik": "3574",
+    "nama": "PROBOLINGGO",
+    "nama_normal": "Probolinggo",
+    "jenis": "kota",
+    "level": "kabupaten",
+    "provinsi_id": "35"
+  }
+]

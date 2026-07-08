@@ -1,0 +1,82 @@
+[
+  {
+    "id": "127205",
+    "kode": "12.72.05",
+    "kode_tanpa_titik": "127205",
+    "nama": "SIANTAR MARIHAT",
+    "nama_normal": "Siantar Marihat",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1272"
+  },
+  {
+    "id": "127208",
+    "kode": "12.72.08",
+    "kode_tanpa_titik": "127208",
+    "nama": "SIANTAR MARIMBUN",
+    "nama_normal": "Siantar Marimbun",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1272"
+  },
+  {
+    "id": "127206",
+    "kode": "12.72.06",
+    "kode_tanpa_titik": "127206",
+    "nama": "SIANTAR MARTOBA",
+    "nama_normal": "Siantar Martoba",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1272"
+  },
+  {
+    "id": "127204",
+    "kode": "12.72.04",
+    "kode_tanpa_titik": "127204",
+    "nama": "SIANTAR SELATAN",
+    "nama_normal": "Siantar Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1272"
+  },
+  {
+    "id": "127207",
+    "kode": "12.72.07",
+    "kode_tanpa_titik": "127207",
+    "nama": "SIANTAR SITALASARI",
+    "nama_normal": "Siantar Sitalasari",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1272"
+  },
+  {
+    "id": "127201",
+    "kode": "12.72.01",
+    "kode_tanpa_titik": "127201",
+    "nama": "SIANTAR TIMUR",
+    "nama_normal": "Siantar Timur",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1272"
+  },
+  {
+    "id": "127203",
+    "kode": "12.72.03",
+    "kode_tanpa_titik": "127203",
+    "nama": "SIANTAR UTARA",
+    "nama_normal": "Siantar Utara",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1272"
+  },
+  {
+    "id": "127202",
+    "kode": "12.72.02",
+    "kode_tanpa_titik": "127202",
+    "nama": "SIANTAR BARAT",
+    "nama_normal": "Siantar Barat",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1272"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "7306182007",
+    "kode": "73.06.18.2007",
+    "kode_tanpa_titik": "7306182007",
+    "nama": "BONTOMANAI",
+    "nama_normal": "Bontomanai",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7306",
+    "kecamatan_id": "730618",
+    "pos_code": "92151"
+  },
+  {
+    "id": "7306182001",
+    "kode": "73.06.18.2001",
+    "kode_tanpa_titik": "7306182001",
+    "nama": "BORIMATANGKASA",
+    "nama_normal": "Borimatangkasa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7306",
+    "kecamatan_id": "730618",
+    "pos_code": "92151"
+  },
+  {
+    "id": "7306182004",
+    "kode": "73.06.18.2004",
+    "kode_tanpa_titik": "7306182004",
+    "nama": "GENTUNGANG",
+    "nama_normal": "Gentungang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7306",
+    "kecamatan_id": "730618",
+    "pos_code": "92151"
+  },
+  {
+    "id": "7306182006",
+    "kode": "73.06.18.2006",
+    "kode_tanpa_titik": "7306182006",
+    "nama": "KALEMANDELLE (KALEMANDALLE)",
+    "nama_normal": "Kalemandelle (kalemandalle)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7306",
+    "kecamatan_id": "730618",
+    "pos_code": "92151"
+  },
+  {
+    "id": "7306182002",
+    "kode": "73.06.18.2002",
+    "kode_tanpa_titik": "7306182002",
+    "nama": "MANDALLE (MANDALE)",
+    "nama_normal": "Mandalle (mandale)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7306",
+    "kecamatan_id": "730618",
+    "pos_code": "92151"
+  },
+  {
+    "id": "7306182003",
+    "kode": "73.06.18.2003",
+    "kode_tanpa_titik": "7306182003",
+    "nama": "MANJALLING",
+    "nama_normal": "Manjalling",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7306",
+    "kecamatan_id": "730618",
+    "pos_code": "92151"
+  },
+  {
+    "id": "7306182005",
+    "kode": "73.06.18.2005",
+    "kode_tanpa_titik": "7306182005",
+    "nama": "TANABANGKA",
+    "nama_normal": "Tanabangka",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7306",
+    "kecamatan_id": "730618",
+    "pos_code": "92151"
+  }
+]

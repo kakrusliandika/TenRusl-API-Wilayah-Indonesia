@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3218102002",
+    "kode": "32.18.10.2002",
+    "kode_tanpa_titik": "3218102002",
+    "nama": "CIKALONG",
+    "nama_normal": "Cikalong",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3218",
+    "kecamatan_id": "321810",
+    "pos_code": "46365"
+  },
+  {
+    "id": "3218102004",
+    "kode": "32.18.10.2004",
+    "kode_tanpa_titik": "3218102004",
+    "nama": "CIKEMBULAN",
+    "nama_normal": "Cikembulan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3218",
+    "kecamatan_id": "321810",
+    "pos_code": "46365"
+  },
+  {
+    "id": "3218102007",
+    "kode": "32.18.10.2007",
+    "kode_tanpa_titik": "3218102007",
+    "nama": "KALIJATI",
+    "nama_normal": "Kalijati",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3218",
+    "kecamatan_id": "321810",
+    "pos_code": "46365"
+  },
+  {
+    "id": "3218102006",
+    "kode": "32.18.10.2006",
+    "kode_tanpa_titik": "3218102006",
+    "nama": "KERSARATU",
+    "nama_normal": "Kersaratu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3218",
+    "kecamatan_id": "321810",
+    "pos_code": "46365"
+  },
+  {
+    "id": "3218102005",
+    "kode": "32.18.10.2005",
+    "kode_tanpa_titik": "3218102005",
+    "nama": "PAJATEN",
+    "nama_normal": "Pajaten",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3218",
+    "kecamatan_id": "321810",
+    "pos_code": "46365"
+  },
+  {
+    "id": "3218102001",
+    "kode": "32.18.10.2001",
+    "kode_tanpa_titik": "3218102001",
+    "nama": "SIDAMULIH",
+    "nama_normal": "Sidamulih",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3218",
+    "kecamatan_id": "321810",
+    "pos_code": "46365"
+  },
+  {
+    "id": "3218102003",
+    "kode": "32.18.10.2003",
+    "kode_tanpa_titik": "3218102003",
+    "nama": "SUKARESIK",
+    "nama_normal": "Sukaresik",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3218",
+    "kecamatan_id": "321810",
+    "pos_code": "46365"
+  }
+]

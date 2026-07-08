@@ -1,0 +1,93 @@
+[
+  {
+    "id": "6172041002",
+    "kode": "61.72.04.1002",
+    "kode_tanpa_titik": "6172041002",
+    "nama": "NARAM",
+    "nama_normal": "Naram",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6172",
+    "kecamatan_id": "617204",
+    "pos_code": "79151"
+  },
+  {
+    "id": "6172041003",
+    "kode": "61.72.04.1003",
+    "kode_tanpa_titik": "6172041003",
+    "nama": "SEI/SUNGAI BULAN",
+    "nama_normal": "Sei/sungai Bulan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6172",
+    "kecamatan_id": "617204",
+    "pos_code": "79151"
+  },
+  {
+    "id": "6172041001",
+    "kode": "61.72.04.1001",
+    "kode_tanpa_titik": "6172041001",
+    "nama": "SEI/SUNGAI GARAM HILIR",
+    "nama_normal": "Sei/sungai Garam Hilir",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6172",
+    "kecamatan_id": "617204",
+    "pos_code": "79151"
+  },
+  {
+    "id": "6172041004",
+    "kode": "61.72.04.1004",
+    "kode_tanpa_titik": "6172041004",
+    "nama": "SEI/SUNGAI RASAU",
+    "nama_normal": "Sei/sungai Rasau",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6172",
+    "kecamatan_id": "617204",
+    "pos_code": "79151"
+  },
+  {
+    "id": "6172041007",
+    "kode": "61.72.04.1007",
+    "kode_tanpa_titik": "6172041007",
+    "nama": "SEMELAGI KECIL",
+    "nama_normal": "Semelagi Kecil",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6172",
+    "kecamatan_id": "617204",
+    "pos_code": "79151"
+  },
+  {
+    "id": "6172041006",
+    "kode": "61.72.04.1006",
+    "kode_tanpa_titik": "6172041006",
+    "nama": "SETAPUK BESAR",
+    "nama_normal": "Setapuk Besar",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6172",
+    "kecamatan_id": "617204",
+    "pos_code": "79151"
+  },
+  {
+    "id": "6172041005",
+    "kode": "61.72.04.1005",
+    "kode_tanpa_titik": "6172041005",
+    "nama": "SETAPUK KECIL",
+    "nama_normal": "Setapuk Kecil",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6172",
+    "kecamatan_id": "617204",
+    "pos_code": "79151"
+  }
+]

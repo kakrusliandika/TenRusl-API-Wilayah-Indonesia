@@ -1,0 +1,93 @@
+[
+  {
+    "id": "9503472006",
+    "kode": "95.03.47.2006",
+    "kode_tanpa_titik": "9503472006",
+    "nama": "DINDOK",
+    "nama_normal": "Dindok",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950347",
+    "pos_code": "99732"
+  },
+  {
+    "id": "9503472001",
+    "kode": "95.03.47.2001",
+    "kode_tanpa_titik": "9503472001",
+    "nama": "HILIPUK",
+    "nama_normal": "Hilipuk",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950347",
+    "pos_code": "99732"
+  },
+  {
+    "id": "9503472002",
+    "kode": "95.03.47.2002",
+    "kode_tanpa_titik": "9503472002",
+    "nama": "HOMIDIPMU",
+    "nama_normal": "Homidipmu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950347",
+    "pos_code": "99732"
+  },
+  {
+    "id": "9503472005",
+    "kode": "95.03.47.2005",
+    "kode_tanpa_titik": "9503472005",
+    "nama": "JAMIN (YAMIN)",
+    "nama_normal": "Jamin (yamin)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950347",
+    "pos_code": "99732"
+  },
+  {
+    "id": "9503472003",
+    "kode": "95.03.47.2003",
+    "kode_tanpa_titik": "9503472003",
+    "nama": "KINI",
+    "nama_normal": "Kini",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950347",
+    "pos_code": "99732"
+  },
+  {
+    "id": "9503472007",
+    "kode": "95.03.47.2007",
+    "kode_tanpa_titik": "9503472007",
+    "nama": "SOHONDIPMU",
+    "nama_normal": "Sohondipmu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950347",
+    "pos_code": "99732"
+  },
+  {
+    "id": "9503472004",
+    "kode": "95.03.47.2004",
+    "kode_tanpa_titik": "9503472004",
+    "nama": "YARUHUK",
+    "nama_normal": "Yaruhuk",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950347",
+    "pos_code": "99732"
+  }
+]

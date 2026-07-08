@@ -1,0 +1,93 @@
+[
+  {
+    "id": "8104012012",
+    "kode": "81.04.01.2012",
+    "kode_tanpa_titik": "8104012012",
+    "nama": "BATU BOY",
+    "nama_normal": "Batu Boy",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8104",
+    "kecamatan_id": "810401",
+    "pos_code": "97571"
+  },
+  {
+    "id": "8104012010",
+    "kode": "81.04.01.2010",
+    "kode_tanpa_titik": "8104012010",
+    "nama": "JAMILU",
+    "nama_normal": "Jamilu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8104",
+    "kecamatan_id": "810401",
+    "pos_code": "97571"
+  },
+  {
+    "id": "8104012003",
+    "kode": "81.04.01.2003",
+    "kode_tanpa_titik": "8104012003",
+    "nama": "KARANG JAYA",
+    "nama_normal": "Karang Jaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8104",
+    "kecamatan_id": "810401",
+    "pos_code": "97571"
+  },
+  {
+    "id": "8104012002",
+    "kode": "81.04.01.2002",
+    "kode_tanpa_titik": "8104012002",
+    "nama": "LALA",
+    "nama_normal": "Lala",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8104",
+    "kecamatan_id": "810401",
+    "pos_code": "97571"
+  },
+  {
+    "id": "8104012001",
+    "kode": "81.04.01.2001",
+    "kode_tanpa_titik": "8104012001",
+    "nama": "NAMLEA",
+    "nama_normal": "Namlea",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8104",
+    "kecamatan_id": "810401",
+    "pos_code": "97571"
+  },
+  {
+    "id": "8104012011",
+    "kode": "81.04.01.2011",
+    "kode_tanpa_titik": "8104012011",
+    "nama": "SANLEKO",
+    "nama_normal": "Sanleko",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8104",
+    "kecamatan_id": "810401",
+    "pos_code": "97571"
+  },
+  {
+    "id": "8104012009",
+    "kode": "81.04.01.2009",
+    "kode_tanpa_titik": "8104012009",
+    "nama": "SIAHONI",
+    "nama_normal": "Siahoni",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8104",
+    "kecamatan_id": "810401",
+    "pos_code": "97571"
+  }
+]

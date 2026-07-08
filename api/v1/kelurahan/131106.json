@@ -1,0 +1,54 @@
+[
+  {
+    "id": "1311062001",
+    "kode": "13.11.06.2001",
+    "kode_tanpa_titik": "1311062001",
+    "nama": "ALAM PAUH DUO",
+    "nama_normal": "Alam Pauh Duo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1311",
+    "kecamatan_id": "131106",
+    "pos_code": "27776"
+  },
+  {
+    "id": "1311062002",
+    "kode": "13.11.06.2002",
+    "kode_tanpa_titik": "1311062002",
+    "nama": "KAPAU ALAM PAUH DUO",
+    "nama_normal": "Kapau Alam Pauh Duo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1311",
+    "kecamatan_id": "131106",
+    "pos_code": "27776"
+  },
+  {
+    "id": "1311062003",
+    "kode": "13.11.06.2003",
+    "kode_tanpa_titik": "1311062003",
+    "nama": "LUAK KAPAU ALAM PAUH DUO",
+    "nama_normal": "Luak Kapau Alam Pauh Duo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1311",
+    "kecamatan_id": "131106",
+    "pos_code": "27776"
+  },
+  {
+    "id": "1311062004",
+    "kode": "13.11.06.2004",
+    "kode_tanpa_titik": "1311062004",
+    "nama": "PAUH DUO NAN BATIGO",
+    "nama_normal": "Pauh Duo Nan Batigo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1311",
+    "kecamatan_id": "131106",
+    "pos_code": "27776"
+  }
+]

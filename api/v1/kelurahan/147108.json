@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1471081010",
+    "kode": "14.71.08.1010",
+    "kode_tanpa_titik": "1471081010",
+    "nama": "BINAWIDYA",
+    "nama_normal": "Binawidya",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1471",
+    "kecamatan_id": "147108",
+    "pos_code": "28295"
+  },
+  {
+    "id": "1471081008",
+    "kode": "14.71.08.1008",
+    "kode_tanpa_titik": "1471081008",
+    "nama": "DELIMA",
+    "nama_normal": "Delima",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1471",
+    "kecamatan_id": "147108",
+    "pos_code": "28290"
+  },
+  {
+    "id": "1471081001",
+    "kode": "14.71.08.1001",
+    "kode_tanpa_titik": "1471081001",
+    "nama": "SIMPANGBARU",
+    "nama_normal": "Simpangbaru",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1471",
+    "kecamatan_id": "147108",
+    "pos_code": "28293"
+  },
+  {
+    "id": "1471081014",
+    "kode": "14.71.08.1014",
+    "kode_tanpa_titik": "1471081014",
+    "nama": "SUNGAISIBAM",
+    "nama_normal": "Sungaisibam",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1471",
+    "kecamatan_id": "147108",
+    "pos_code": "28292"
+  },
+  {
+    "id": "1471081009",
+    "kode": "14.71.08.1009",
+    "kode_tanpa_titik": "1471081009",
+    "nama": "TOBEKGODANG",
+    "nama_normal": "Tobekgodang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1471",
+    "kecamatan_id": "147108",
+    "pos_code": "28297"
+  }
+]

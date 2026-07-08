@@ -1,0 +1,82 @@
+[
+  {
+    "id": "122501",
+    "kode": "12.25.01",
+    "kode_tanpa_titik": "122501",
+    "nama": "LAHOMI (GAHORI)",
+    "nama_normal": "Lahomi (gahori)",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1225"
+  },
+  {
+    "id": "122507",
+    "kode": "12.25.07",
+    "kode_tanpa_titik": "122507",
+    "nama": "LOLOFITU MOI",
+    "nama_normal": "Lolofitu Moi",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1225"
+  },
+  {
+    "id": "122504",
+    "kode": "12.25.04",
+    "kode_tanpa_titik": "122504",
+    "nama": "MORO'O",
+    "nama_normal": "Moro'o",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1225"
+  },
+  {
+    "id": "122505",
+    "kode": "12.25.05",
+    "kode_tanpa_titik": "122505",
+    "nama": "MANDREHE",
+    "nama_normal": "Mandrehe",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1225"
+  },
+  {
+    "id": "122503",
+    "kode": "12.25.03",
+    "kode_tanpa_titik": "122503",
+    "nama": "MANDREHE BARAT",
+    "nama_normal": "Mandrehe Barat",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1225"
+  },
+  {
+    "id": "122506",
+    "kode": "12.25.06",
+    "kode_tanpa_titik": "122506",
+    "nama": "MANDREHE UTARA",
+    "nama_normal": "Mandrehe Utara",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1225"
+  },
+  {
+    "id": "122502",
+    "kode": "12.25.02",
+    "kode_tanpa_titik": "122502",
+    "nama": "SIROMBU",
+    "nama_normal": "Sirombu",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1225"
+  },
+  {
+    "id": "122508",
+    "kode": "12.25.08",
+    "kode_tanpa_titik": "122508",
+    "nama": "ULU MORO'O (ULU NARWO)",
+    "nama_normal": "Ulu Moro'o (ulu Narwo)",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1225"
+  }
+]

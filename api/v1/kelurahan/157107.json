@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1571071012",
+    "kode": "15.71.07.1012",
+    "kode_tanpa_titik": "1571071012",
+    "nama": "KENALI ASAM",
+    "nama_normal": "Kenali Asam",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1571",
+    "kecamatan_id": "157107",
+    "pos_code": "36128"
+  },
+  {
+    "id": "1571071006",
+    "kode": "15.71.07.1006",
+    "kode_tanpa_titik": "1571071006",
+    "nama": "KENALI ASAM ATAS",
+    "nama_normal": "Kenali Asam Atas",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1571",
+    "kecamatan_id": "157107",
+    "pos_code": "36128"
+  },
+  {
+    "id": "1571071005",
+    "kode": "15.71.07.1005",
+    "kode_tanpa_titik": "1571071005",
+    "nama": "KENALI ASAM BAWAH",
+    "nama_normal": "Kenali Asam Bawah",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1571",
+    "kecamatan_id": "157107",
+    "pos_code": "36128"
+  },
+  {
+    "id": "1571071004",
+    "kode": "15.71.07.1004",
+    "kode_tanpa_titik": "1571071004",
+    "nama": "PAAL LIMA",
+    "nama_normal": "Paal Lima",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1571",
+    "kecamatan_id": "157107",
+    "pos_code": "36128"
+  },
+  {
+    "id": "1571071002",
+    "kode": "15.71.07.1002",
+    "kode_tanpa_titik": "1571071002",
+    "nama": "SIMPANG III SIPIN (SIMPANG TIGA SIPIN)",
+    "nama_normal": "Simpang Iii Sipin (simpang Tiga Sipin)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1571",
+    "kecamatan_id": "157107",
+    "pos_code": "36126"
+  },
+  {
+    "id": "1571071001",
+    "kode": "15.71.07.1001",
+    "kode_tanpa_titik": "1571071001",
+    "nama": "SUKA KARYA",
+    "nama_normal": "Suka Karya",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1571",
+    "kecamatan_id": "157107",
+    "pos_code": "36127"
+  },
+  {
+    "id": "1571071011",
+    "kode": "15.71.07.1011",
+    "kode_tanpa_titik": "1571071011",
+    "nama": "TALANG GULO",
+    "nama_normal": "Talang Gulo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1571",
+    "kecamatan_id": "157107",
+    "pos_code": "36128"
+  }
+]

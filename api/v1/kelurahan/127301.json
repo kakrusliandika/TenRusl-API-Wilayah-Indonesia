@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1273011002",
+    "kode": "12.73.01.1002",
+    "kode_tanpa_titik": "1273011002",
+    "nama": "ANGIN NAULI",
+    "nama_normal": "Angin Nauli",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1273",
+    "kecamatan_id": "127301",
+    "pos_code": "22511"
+  },
+  {
+    "id": "1273011001",
+    "kode": "12.73.01.1001",
+    "kode_tanpa_titik": "1273011001",
+    "nama": "HUTA BARANGAN",
+    "nama_normal": "Huta Barangan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1273",
+    "kecamatan_id": "127301",
+    "pos_code": "22514"
+  },
+  {
+    "id": "1273011003",
+    "kode": "12.73.01.1003",
+    "kode_tanpa_titik": "1273011003",
+    "nama": "HUTA TONGA TONGA",
+    "nama_normal": "Huta Tonga Tonga",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1273",
+    "kecamatan_id": "127301",
+    "pos_code": "22512"
+  },
+  {
+    "id": "1273011004",
+    "kode": "12.73.01.1004",
+    "kode_tanpa_titik": "1273011004",
+    "nama": "SIBOLGA ILIR",
+    "nama_normal": "Sibolga Ilir",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1273",
+    "kecamatan_id": "127301",
+    "pos_code": "22513"
+  },
+  {
+    "id": "1273011005",
+    "kode": "12.73.01.1005",
+    "kode_tanpa_titik": "1273011005",
+    "nama": "SIMARE-MARE (SIMAREMARE)",
+    "nama_normal": "Simare-mare (simaremare)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1273",
+    "kecamatan_id": "127301",
+    "pos_code": "22513"
+  }
+]

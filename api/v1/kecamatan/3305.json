@@ -1,0 +1,262 @@
+[
+  {
+    "id": "330523",
+    "kode": "33.05.23",
+    "kode_tanpa_titik": "330523",
+    "nama": "BONOROWO",
+    "nama_normal": "Bonorowo",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3305"
+  },
+  {
+    "id": "330501",
+    "kode": "33.05.01",
+    "kode_tanpa_titik": "330501",
+    "nama": "AYAH",
+    "nama_normal": "Ayah",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3305"
+  },
+  {
+    "id": "330506",
+    "kode": "33.05.06",
+    "kode_tanpa_titik": "330506",
+    "nama": "BULUSPESANTREN",
+    "nama_normal": "Buluspesantren",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3305"
+  },
+  {
+    "id": "330511",
+    "kode": "33.05.11",
+    "kode_tanpa_titik": "330511",
+    "nama": "ALIAN (ALIYAN)",
+    "nama_normal": "Alian (aliyan)",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3305"
+  },
+  {
+    "id": "330502",
+    "kode": "33.05.02",
+    "kode_tanpa_titik": "330502",
+    "nama": "BUAYAN",
+    "nama_normal": "Buayan",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3305"
+  },
+  {
+    "id": "330519",
+    "kode": "33.05.19",
+    "kode_tanpa_titik": "330519",
+    "nama": "GOMBONG",
+    "nama_normal": "Gombong",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3305"
+  },
+  {
+    "id": "330512",
+    "kode": "33.05.12",
+    "kode_tanpa_titik": "330512",
+    "nama": "KEBUMEN",
+    "nama_normal": "Kebumen",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3305"
+  },
+  {
+    "id": "330520",
+    "kode": "33.05.20",
+    "kode_tanpa_titik": "330520",
+    "nama": "KARANGANYAR",
+    "nama_normal": "Karanganyar",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3305"
+  },
+  {
+    "id": "330526",
+    "kode": "33.05.26",
+    "kode_tanpa_titik": "330526",
+    "nama": "KARANGSAMBUNG",
+    "nama_normal": "Karangsambung",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3305"
+  },
+  {
+    "id": "330521",
+    "kode": "33.05.21",
+    "kode_tanpa_titik": "330521",
+    "nama": "KARANGGAYAM",
+    "nama_normal": "Karanggayam",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3305"
+  },
+  {
+    "id": "330507",
+    "kode": "33.05.07",
+    "kode_tanpa_titik": "330507",
+    "nama": "AMBAL",
+    "nama_normal": "Ambal",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3305"
+  },
+  {
+    "id": "330515",
+    "kode": "33.05.15",
+    "kode_tanpa_titik": "330515",
+    "nama": "ADIMULYO",
+    "nama_normal": "Adimulyo",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3305"
+  },
+  {
+    "id": "330510",
+    "kode": "33.05.10",
+    "kode_tanpa_titik": "330510",
+    "nama": "KUTOWINANGUN",
+    "nama_normal": "Kutowinangun",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3305"
+  },
+  {
+    "id": "330516",
+    "kode": "33.05.16",
+    "kode_tanpa_titik": "330516",
+    "nama": "KUWARASAN",
+    "nama_normal": "Kuwarasan",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3305"
+  },
+  {
+    "id": "330505",
+    "kode": "33.05.05",
+    "kode_tanpa_titik": "330505",
+    "nama": "KLIRONG",
+    "nama_normal": "Klirong",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3305"
+  },
+  {
+    "id": "330508",
+    "kode": "33.05.08",
+    "kode_tanpa_titik": "330508",
+    "nama": "MIRIT",
+    "nama_normal": "Mirit",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3305"
+  },
+  {
+    "id": "330513",
+    "kode": "33.05.13",
+    "kode_tanpa_titik": "330513",
+    "nama": "PEJAGOAN",
+    "nama_normal": "Pejagoan",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3305"
+  },
+  {
+    "id": "330504",
+    "kode": "33.05.04",
+    "kode_tanpa_titik": "330504",
+    "nama": "PETANAHAN",
+    "nama_normal": "Petanahan",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3305"
+  },
+  {
+    "id": "330509",
+    "kode": "33.05.09",
+    "kode_tanpa_titik": "330509",
+    "nama": "PREMBUN",
+    "nama_normal": "Prembun",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3305"
+  },
+  {
+    "id": "330524",
+    "kode": "33.05.24",
+    "kode_tanpa_titik": "330524",
+    "nama": "PADURESO",
+    "nama_normal": "Padureso",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3305"
+  },
+  {
+    "id": "330525",
+    "kode": "33.05.25",
+    "kode_tanpa_titik": "330525",
+    "nama": "PONCOWARNO",
+    "nama_normal": "Poncowarno",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3305"
+  },
+  {
+    "id": "330517",
+    "kode": "33.05.17",
+    "kode_tanpa_titik": "330517",
+    "nama": "ROWOKELE",
+    "nama_normal": "Rowokele",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3305"
+  },
+  {
+    "id": "330503",
+    "kode": "33.05.03",
+    "kode_tanpa_titik": "330503",
+    "nama": "PURING",
+    "nama_normal": "Puring",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3305"
+  },
+  {
+    "id": "330514",
+    "kode": "33.05.14",
+    "kode_tanpa_titik": "330514",
+    "nama": "SRUWENG",
+    "nama_normal": "Sruweng",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3305"
+  },
+  {
+    "id": "330522",
+    "kode": "33.05.22",
+    "kode_tanpa_titik": "330522",
+    "nama": "SADANG",
+    "nama_normal": "Sadang",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3305"
+  },
+  {
+    "id": "330518",
+    "kode": "33.05.18",
+    "kode_tanpa_titik": "330518",
+    "nama": "SEMPOR",
+    "nama_normal": "Sempor",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3305"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "7504122005",
+    "kode": "75.04.12.2005",
+    "kode_tanpa_titik": "7504122005",
+    "nama": "BUNTO",
+    "nama_normal": "Bunto",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7504",
+    "kecamatan_id": "750412",
+    "pos_code": "96367"
+  },
+  {
+    "id": "7504122007",
+    "kode": "75.04.12.2007",
+    "kode_tanpa_titik": "7504122007",
+    "nama": "KELAPA LIMA",
+    "nama_normal": "Kelapa Lima",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7504",
+    "kecamatan_id": "750412",
+    "pos_code": "96367"
+  },
+  {
+    "id": "7504122002",
+    "kode": "75.04.12.2002",
+    "kode_tanpa_titik": "7504122002",
+    "nama": "LONDOUN (LONDUUN)",
+    "nama_normal": "Londoun (londuun)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7504",
+    "kecamatan_id": "750412",
+    "pos_code": "96367"
+  },
+  {
+    "id": "7504122006",
+    "kode": "75.04.12.2006",
+    "kode_tanpa_titik": "7504122006",
+    "nama": "MALEO",
+    "nama_normal": "Maleo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7504",
+    "kecamatan_id": "750412",
+    "pos_code": "96367"
+  },
+  {
+    "id": "7504122003",
+    "kode": "75.04.12.2003",
+    "kode_tanpa_titik": "7504122003",
+    "nama": "MARISA",
+    "nama_normal": "Marisa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7504",
+    "kecamatan_id": "750412",
+    "pos_code": "96367"
+  },
+  {
+    "id": "7504122001",
+    "kode": "75.04.12.2001",
+    "kode_tanpa_titik": "7504122001",
+    "nama": "MILANGODAA",
+    "nama_normal": "Milangodaa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7504",
+    "kecamatan_id": "750412",
+    "pos_code": "96367"
+  },
+  {
+    "id": "7504122004",
+    "kode": "75.04.12.2004",
+    "kode_tanpa_titik": "7504122004",
+    "nama": "TAHELE",
+    "nama_normal": "Tahele",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7504",
+    "kecamatan_id": "750412",
+    "pos_code": "96367"
+  }
+]

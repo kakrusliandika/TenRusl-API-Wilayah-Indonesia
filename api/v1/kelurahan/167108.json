@@ -1,0 +1,54 @@
+[
+  {
+    "id": "1671081002",
+    "kode": "16.71.08.1002",
+    "kode_tanpa_titik": "1671081002",
+    "nama": "SAKO",
+    "nama_normal": "Sako",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1671",
+    "kecamatan_id": "167108",
+    "pos_code": "30163"
+  },
+  {
+    "id": "1671081007",
+    "kode": "16.71.08.1007",
+    "kode_tanpa_titik": "1671081007",
+    "nama": "SAKO BARU",
+    "nama_normal": "Sako Baru",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1671",
+    "kecamatan_id": "167108",
+    "pos_code": "30165"
+  },
+  {
+    "id": "1671081006",
+    "kode": "16.71.08.1006",
+    "kode_tanpa_titik": "1671081006",
+    "nama": "SIALANG",
+    "nama_normal": "Sialang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1671",
+    "kecamatan_id": "167108",
+    "pos_code": "30161"
+  },
+  {
+    "id": "1671081001",
+    "kode": "16.71.08.1001",
+    "kode_tanpa_titik": "1671081001",
+    "nama": "SUKA MAJU (SUKAMAJU)",
+    "nama_normal": "Suka Maju (sukamaju)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1671",
+    "kecamatan_id": "167108",
+    "pos_code": "30164"
+  }
+]

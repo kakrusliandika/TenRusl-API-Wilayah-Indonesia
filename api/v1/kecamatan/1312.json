@@ -1,0 +1,112 @@
+[
+  {
+    "id": "131206",
+    "kode": "13.12.06",
+    "kode_tanpa_titik": "131206",
+    "nama": "GUNUNG TULEH (GUNUNGTULEH)",
+    "nama_normal": "Gunung Tuleh (gunungtuleh)",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1312"
+  },
+  {
+    "id": "131208",
+    "kode": "13.12.08",
+    "kode_tanpa_titik": "131208",
+    "nama": "KOTO BALINGKA",
+    "nama_normal": "Koto Balingka",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1312"
+  },
+  {
+    "id": "131205",
+    "kode": "13.12.05",
+    "kode_tanpa_titik": "131205",
+    "nama": "KINALI",
+    "nama_normal": "Kinali",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1312"
+  },
+  {
+    "id": "131202",
+    "kode": "13.12.02",
+    "kode_tanpa_titik": "131202",
+    "nama": "LEMBAH MELINTANG",
+    "nama_normal": "Lembah Melintang",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1312"
+  },
+  {
+    "id": "131210",
+    "kode": "13.12.10",
+    "kode_tanpa_titik": "131210",
+    "nama": "LUHAK NAN DUO",
+    "nama_normal": "Luhak Nan Duo",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1312"
+  },
+  {
+    "id": "131203",
+    "kode": "13.12.03",
+    "kode_tanpa_titik": "131203",
+    "nama": "PASAMAN",
+    "nama_normal": "Pasaman",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1312"
+  },
+  {
+    "id": "131211",
+    "kode": "13.12.11",
+    "kode_tanpa_titik": "131211",
+    "nama": "SASAK RANAH PASISIE (PESISIR, PASISIR, PESISIE)",
+    "nama_normal": "Sasak Ranah Pasisie (pesisir, Pasisir, Pesisie)",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1312"
+  },
+  {
+    "id": "131209",
+    "kode": "13.12.09",
+    "kode_tanpa_titik": "131209",
+    "nama": "SUNGAI AUR (SUNGAIAUR)",
+    "nama_normal": "Sungai Aur (sungaiaur)",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1312"
+  },
+  {
+    "id": "131201",
+    "kode": "13.12.01",
+    "kode_tanpa_titik": "131201",
+    "nama": "SUNGAI BEREMAS (SEI BEREMAS)",
+    "nama_normal": "Sungai Beremas (sei Beremas)",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1312"
+  },
+  {
+    "id": "131207",
+    "kode": "13.12.07",
+    "kode_tanpa_titik": "131207",
+    "nama": "RANAH BATAHAN",
+    "nama_normal": "Ranah Batahan",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1312"
+  },
+  {
+    "id": "131204",
+    "kode": "13.12.04",
+    "kode_tanpa_titik": "131204",
+    "nama": "TALAMAU",
+    "nama_normal": "Talamau",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1312"
+  }
+]

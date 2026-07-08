@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1110102006",
+    "kode": "11.10.10.2006",
+    "kode_tanpa_titik": "1110102006",
+    "nama": "GOSONG TELAGA BARAT",
+    "nama_normal": "Gosong Telaga Barat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1110",
+    "kecamatan_id": "111010",
+    "pos_code": "24791"
+  },
+  {
+    "id": "1110102002",
+    "kode": "11.10.10.2002",
+    "kode_tanpa_titik": "1110102002",
+    "nama": "GOSONG TELAGA SELATAN",
+    "nama_normal": "Gosong Telaga Selatan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1110",
+    "kecamatan_id": "111010",
+    "pos_code": "24791"
+  },
+  {
+    "id": "1110102005",
+    "kode": "11.10.10.2005",
+    "kode_tanpa_titik": "1110102005",
+    "nama": "GOSONG TELAGA TIMUR",
+    "nama_normal": "Gosong Telaga Timur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1110",
+    "kecamatan_id": "111010",
+    "pos_code": "24791"
+  },
+  {
+    "id": "1110102001",
+    "kode": "11.10.10.2001",
+    "kode_tanpa_titik": "1110102001",
+    "nama": "GOSONG TELAGA UTARA",
+    "nama_normal": "Gosong Telaga Utara",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1110",
+    "kecamatan_id": "111010",
+    "pos_code": "24791"
+  },
+  {
+    "id": "1110102003",
+    "kode": "11.10.10.2003",
+    "kode_tanpa_titik": "1110102003",
+    "nama": "KAMPUNG BARU",
+    "nama_normal": "Kampung Baru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1110",
+    "kecamatan_id": "111010",
+    "pos_code": "24791"
+  },
+  {
+    "id": "1110102004",
+    "kode": "11.10.10.2004",
+    "kode_tanpa_titik": "1110102004",
+    "nama": "KETAPANG INDAH",
+    "nama_normal": "Ketapang Indah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1110",
+    "kecamatan_id": "111010",
+    "pos_code": "24791"
+  },
+  {
+    "id": "1110102007",
+    "kode": "11.10.10.2007",
+    "kode_tanpa_titik": "1110102007",
+    "nama": "TELAGA BAKTI (TELAGA SAKTI)",
+    "nama_normal": "Telaga Bakti (telaga Sakti)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1110",
+    "kecamatan_id": "111010",
+    "pos_code": "24791"
+  }
+]

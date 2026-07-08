@@ -1,0 +1,93 @@
+[
+  {
+    "id": "7373041007",
+    "kode": "73.73.04.1007",
+    "kode_tanpa_titik": "7373041007",
+    "nama": "BATU WALENRENG",
+    "nama_normal": "Batu Walenreng",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7373",
+    "kecamatan_id": "737304",
+    "pos_code": "91958"
+  },
+  {
+    "id": "7373041006",
+    "kode": "73.73.04.1006",
+    "kode_tanpa_titik": "7373041006",
+    "nama": "JAYA",
+    "nama_normal": "Jaya",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7373",
+    "kecamatan_id": "737304",
+    "pos_code": "91958"
+  },
+  {
+    "id": "7373041003",
+    "kode": "73.73.04.1003",
+    "kode_tanpa_titik": "7373041003",
+    "nama": "MANCANI (MACCANI)",
+    "nama_normal": "Mancani (maccani)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7373",
+    "kecamatan_id": "737304",
+    "pos_code": "91958"
+  },
+  {
+    "id": "7373041002",
+    "kode": "73.73.04.1002",
+    "kode_tanpa_titik": "7373041002",
+    "nama": "MAROANGIN",
+    "nama_normal": "Maroangin",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7373",
+    "kecamatan_id": "737304",
+    "pos_code": "91958"
+  },
+  {
+    "id": "7373041008",
+    "kode": "73.73.04.1008",
+    "kode_tanpa_titik": "7373041008",
+    "nama": "PETONJANGAN",
+    "nama_normal": "Petonjangan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7373",
+    "kecamatan_id": "737304",
+    "pos_code": "91958"
+  },
+  {
+    "id": "7373041005",
+    "kode": "73.73.04.1005",
+    "kode_tanpa_titik": "7373041005",
+    "nama": "SALUBATTANG",
+    "nama_normal": "Salubattang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7373",
+    "kecamatan_id": "737304",
+    "pos_code": "91958"
+  },
+  {
+    "id": "7373041004",
+    "kode": "73.73.04.1004",
+    "kode_tanpa_titik": "7373041004",
+    "nama": "SUMARAMBU",
+    "nama_normal": "Sumarambu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7373",
+    "kecamatan_id": "737304",
+    "pos_code": "91958"
+  }
+]

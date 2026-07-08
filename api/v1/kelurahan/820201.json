@@ -1,0 +1,93 @@
+[
+  {
+    "id": "8202012020",
+    "kode": "82.02.01.2020",
+    "kode_tanpa_titik": "8202012020",
+    "nama": "FIDY JAYA",
+    "nama_normal": "Fidy Jaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8202",
+    "kecamatan_id": "820201",
+    "pos_code": "97850"
+  },
+  {
+    "id": "8202012024",
+    "kode": "82.02.01.2024",
+    "kode_tanpa_titik": "8202012024",
+    "nama": "GOENG",
+    "nama_normal": "Goeng",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8202",
+    "kecamatan_id": "820201",
+    "pos_code": "97850"
+  },
+  {
+    "id": "8202012022",
+    "kode": "82.02.01.2022",
+    "kode_tanpa_titik": "8202012022",
+    "nama": "NURWEDA",
+    "nama_normal": "Nurweda",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8202",
+    "kecamatan_id": "820201",
+    "pos_code": "97850"
+  },
+  {
+    "id": "8202012004",
+    "kode": "82.02.01.2004",
+    "kode_tanpa_titik": "8202012004",
+    "nama": "NUSLIKO",
+    "nama_normal": "Nusliko",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8202",
+    "kecamatan_id": "820201",
+    "pos_code": "97850"
+  },
+  {
+    "id": "8202012021",
+    "kode": "82.02.01.2021",
+    "kode_tanpa_titik": "8202012021",
+    "nama": "SIDANGA",
+    "nama_normal": "Sidanga",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8202",
+    "kecamatan_id": "820201",
+    "pos_code": "97850"
+  },
+  {
+    "id": "8202012023",
+    "kode": "82.02.01.2023",
+    "kode_tanpa_titik": "8202012023",
+    "nama": "WEDA / WEDANA",
+    "nama_normal": "Weda / Wedana",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8202",
+    "kecamatan_id": "820201",
+    "pos_code": "97850"
+  },
+  {
+    "id": "8202012005",
+    "kode": "82.02.01.2005",
+    "kode_tanpa_titik": "8202012005",
+    "nama": "WERE",
+    "nama_normal": "Were",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8202",
+    "kecamatan_id": "820201",
+    "pos_code": "97850"
+  }
+]

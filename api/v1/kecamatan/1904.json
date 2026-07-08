@@ -1,0 +1,62 @@
+[
+  {
+    "id": "190406",
+    "kode": "19.04.06",
+    "kode_tanpa_titik": "190406",
+    "nama": "LUBUK BESAR",
+    "nama_normal": "Lubuk Besar",
+    "level": "kecamatan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1904"
+  },
+  {
+    "id": "190401",
+    "kode": "19.04.01",
+    "kode_tanpa_titik": "190401",
+    "nama": "KOBA",
+    "nama_normal": "Koba",
+    "level": "kecamatan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1904"
+  },
+  {
+    "id": "190402",
+    "kode": "19.04.02",
+    "kode_tanpa_titik": "190402",
+    "nama": "PANGKALAN BARU",
+    "nama_normal": "Pangkalan Baru",
+    "level": "kecamatan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1904"
+  },
+  {
+    "id": "190405",
+    "kode": "19.04.05",
+    "kode_tanpa_titik": "190405",
+    "nama": "NAMANG",
+    "nama_normal": "Namang",
+    "level": "kecamatan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1904"
+  },
+  {
+    "id": "190404",
+    "kode": "19.04.04",
+    "kode_tanpa_titik": "190404",
+    "nama": "SIMPANG KATIS",
+    "nama_normal": "Simpang Katis",
+    "level": "kecamatan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1904"
+  },
+  {
+    "id": "190403",
+    "kode": "19.04.03",
+    "kode_tanpa_titik": "190403",
+    "nama": "SUNGAI SELAN",
+    "nama_normal": "Sungai Selan",
+    "level": "kecamatan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1904"
+  }
+]

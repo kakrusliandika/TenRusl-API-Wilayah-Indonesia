@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1902052002",
+    "kode": "19.02.05.2002",
+    "kode_tanpa_titik": "1902052002",
+    "nama": "AIR BATU BUDING (AIR BATU)",
+    "nama_normal": "Air Batu Buding (air Batu)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1902",
+    "kecamatan_id": "190205",
+    "pos_code": "33451"
+  },
+  {
+    "id": "1902052001",
+    "kode": "19.02.05.2001",
+    "kode_tanpa_titik": "1902052001",
+    "nama": "BADAU",
+    "nama_normal": "Badau",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1902",
+    "kecamatan_id": "190205",
+    "pos_code": "33451"
+  },
+  {
+    "id": "1902052005",
+    "kode": "19.02.05.2005",
+    "kode_tanpa_titik": "1902052005",
+    "nama": "CERUCUK",
+    "nama_normal": "Cerucuk",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1902",
+    "kecamatan_id": "190205",
+    "pos_code": "33451"
+  },
+  {
+    "id": "1902052007",
+    "kode": "19.02.05.2007",
+    "kode_tanpa_titik": "1902052007",
+    "nama": "IBUL",
+    "nama_normal": "Ibul",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1902",
+    "kecamatan_id": "190205",
+    "pos_code": "33451"
+  },
+  {
+    "id": "1902052004",
+    "kode": "19.02.05.2004",
+    "kode_tanpa_titik": "1902052004",
+    "nama": "KACANG BUTOR (KACANG BOTOR)",
+    "nama_normal": "Kacang Butor (kacang Botor)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1902",
+    "kecamatan_id": "190205",
+    "pos_code": "33451"
+  },
+  {
+    "id": "1902052006",
+    "kode": "19.02.05.2006",
+    "kode_tanpa_titik": "1902052006",
+    "nama": "PEGANTUNGAN",
+    "nama_normal": "Pegantungan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1902",
+    "kecamatan_id": "190205",
+    "pos_code": "33451"
+  },
+  {
+    "id": "1902052003",
+    "kode": "19.02.05.2003",
+    "kode_tanpa_titik": "1902052003",
+    "nama": "SUNGAI SAMAK",
+    "nama_normal": "Sungai Samak",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1902",
+    "kecamatan_id": "190205",
+    "pos_code": "33451"
+  }
+]

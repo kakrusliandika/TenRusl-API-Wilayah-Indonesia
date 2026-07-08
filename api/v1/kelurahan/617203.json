@@ -1,0 +1,67 @@
+[
+  {
+    "id": "6172031004",
+    "kode": "61.72.03.1004",
+    "kode_tanpa_titik": "6172031004",
+    "nama": "BAGAK SAHWA",
+    "nama_normal": "Bagak Sahwa",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6172",
+    "kecamatan_id": "617203",
+    "pos_code": "79251"
+  },
+  {
+    "id": "6172031003",
+    "kode": "61.72.03.1003",
+    "kode_tanpa_titik": "6172031003",
+    "nama": "MAYA SOPA (MAYASOPA)",
+    "nama_normal": "Maya Sopa (mayasopa)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6172",
+    "kecamatan_id": "617203",
+    "pos_code": "79251"
+  },
+  {
+    "id": "6172031002",
+    "kode": "61.72.03.1002",
+    "kode_tanpa_titik": "6172031002",
+    "nama": "NYARUMKOP (NYARUNGKOP)",
+    "nama_normal": "Nyarumkop (nyarungkop)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6172",
+    "kecamatan_id": "617203",
+    "pos_code": "79251"
+  },
+  {
+    "id": "6172031001",
+    "kode": "61.72.03.1001",
+    "kode_tanpa_titik": "6172031001",
+    "nama": "PAJINTAN",
+    "nama_normal": "Pajintan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6172",
+    "kecamatan_id": "617203",
+    "pos_code": "79251"
+  },
+  {
+    "id": "6172031005",
+    "kode": "61.72.03.1005",
+    "kode_tanpa_titik": "6172031005",
+    "nama": "SANGGAU KULOR (SANGGAU KOLOR)",
+    "nama_normal": "Sanggau Kulor (sanggau Kolor)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6172",
+    "kecamatan_id": "617203",
+    "pos_code": "79251"
+  }
+]

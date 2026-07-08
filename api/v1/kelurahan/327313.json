@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3273131003",
+    "kode": "32.73.13.1003",
+    "kode_tanpa_titik": "3273131003",
+    "nama": "BURANGRANG",
+    "nama_normal": "Burangrang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327313",
+    "pos_code": "40262"
+  },
+  {
+    "id": "3273131001",
+    "kode": "32.73.13.1001",
+    "kode_tanpa_titik": "3273131001",
+    "nama": "CIJAGRA",
+    "nama_normal": "Cijagra",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327313",
+    "pos_code": "40265"
+  },
+  {
+    "id": "3273131007",
+    "kode": "32.73.13.1007",
+    "kode_tanpa_titik": "3273131007",
+    "nama": "CIKAWAO",
+    "nama_normal": "Cikawao",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327313",
+    "pos_code": "40261"
+  },
+  {
+    "id": "3273131002",
+    "kode": "32.73.13.1002",
+    "kode_tanpa_titik": "3273131002",
+    "nama": "LINGKAR SELATAN",
+    "nama_normal": "Lingkar Selatan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327313",
+    "pos_code": "40263"
+  },
+  {
+    "id": "3273131006",
+    "kode": "32.73.13.1006",
+    "kode_tanpa_titik": "3273131006",
+    "nama": "MALABAR",
+    "nama_normal": "Malabar",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327313",
+    "pos_code": "40262"
+  },
+  {
+    "id": "3273131004",
+    "kode": "32.73.13.1004",
+    "kode_tanpa_titik": "3273131004",
+    "nama": "PALEDANG",
+    "nama_normal": "Paledang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327313",
+    "pos_code": "40261"
+  },
+  {
+    "id": "3273131005",
+    "kode": "32.73.13.1005",
+    "kode_tanpa_titik": "3273131005",
+    "nama": "TURANGGA",
+    "nama_normal": "Turangga",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327313",
+    "pos_code": "40264"
+  }
+]

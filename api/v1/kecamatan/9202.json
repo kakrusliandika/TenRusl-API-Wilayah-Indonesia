@@ -1,0 +1,92 @@
+[
+  {
+    "id": "920205",
+    "kode": "92.02.05",
+    "kode_tanpa_titik": "920205",
+    "nama": "MASNI",
+    "nama_normal": "Masni",
+    "level": "kecamatan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9202"
+  },
+  {
+    "id": "920212",
+    "kode": "92.02.12",
+    "kode_tanpa_titik": "920212",
+    "nama": "MANOKWARI BARAT",
+    "nama_normal": "Manokwari Barat",
+    "level": "kecamatan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9202"
+  },
+  {
+    "id": "920215",
+    "kode": "92.02.15",
+    "kode_tanpa_titik": "920215",
+    "nama": "MANOKWARI SELATAN",
+    "nama_normal": "Manokwari Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9202"
+  },
+  {
+    "id": "920213",
+    "kode": "92.02.13",
+    "kode_tanpa_titik": "920213",
+    "nama": "MANOKWARI TIMUR",
+    "nama_normal": "Manokwari Timur",
+    "level": "kecamatan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9202"
+  },
+  {
+    "id": "920214",
+    "kode": "92.02.14",
+    "kode_tanpa_titik": "920214",
+    "nama": "MANOKWARI UTARA",
+    "nama_normal": "Manokwari Utara",
+    "level": "kecamatan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9202"
+  },
+  {
+    "id": "920204",
+    "kode": "92.02.04",
+    "kode_tanpa_titik": "920204",
+    "nama": "PRAFI",
+    "nama_normal": "Prafi",
+    "level": "kecamatan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9202"
+  },
+  {
+    "id": "920221",
+    "kode": "92.02.21",
+    "kode_tanpa_titik": "920221",
+    "nama": "SIDEY",
+    "nama_normal": "Sidey",
+    "level": "kecamatan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9202"
+  },
+  {
+    "id": "920217",
+    "kode": "92.02.17",
+    "kode_tanpa_titik": "920217",
+    "nama": "TANAH RUBUH",
+    "nama_normal": "Tanah Rubuh",
+    "level": "kecamatan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9202"
+  },
+  {
+    "id": "920203",
+    "kode": "92.02.03",
+    "kode_tanpa_titik": "920203",
+    "nama": "WARMARE",
+    "nama_normal": "Warmare",
+    "level": "kecamatan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9202"
+  }
+]

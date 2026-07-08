@@ -1,0 +1,93 @@
+[
+  {
+    "id": "9502262007",
+    "kode": "95.02.26.2007",
+    "kode_tanpa_titik": "9502262007",
+    "nama": "BAKATA",
+    "nama_normal": "Bakata",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502",
+    "kecamatan_id": "950226",
+    "pos_code": "99441"
+  },
+  {
+    "id": "9502262002",
+    "kode": "95.02.26.2002",
+    "kode_tanpa_titik": "9502262002",
+    "nama": "BATANI",
+    "nama_normal": "Batani",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502",
+    "kecamatan_id": "950226",
+    "pos_code": "99441"
+  },
+  {
+    "id": "9502262001",
+    "kode": "95.02.26.2001",
+    "kode_tanpa_titik": "9502262001",
+    "nama": "KARYE / KARIYE",
+    "nama_normal": "Karye / Kariye",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502",
+    "kecamatan_id": "950226",
+    "pos_code": "99441"
+  },
+  {
+    "id": "9502262005",
+    "kode": "95.02.26.2005",
+    "kode_tanpa_titik": "9502262005",
+    "nama": "PALUR DUA",
+    "nama_normal": "Palur Dua",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502",
+    "kecamatan_id": "950226",
+    "pos_code": "99441"
+  },
+  {
+    "id": "9502262004",
+    "kode": "95.02.26.2004",
+    "kode_tanpa_titik": "9502262004",
+    "nama": "PALUR SATU",
+    "nama_normal": "Palur Satu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502",
+    "kecamatan_id": "950226",
+    "pos_code": "99441"
+  },
+  {
+    "id": "9502262003",
+    "kode": "95.02.26.2003",
+    "kode_tanpa_titik": "9502262003",
+    "nama": "SEGAME",
+    "nama_normal": "Segame",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502",
+    "kecamatan_id": "950226",
+    "pos_code": "99441"
+  },
+  {
+    "id": "9502262006",
+    "kode": "95.02.26.2006",
+    "kode_tanpa_titik": "9502262006",
+    "nama": "SOPLE",
+    "nama_normal": "Sople",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502",
+    "kecamatan_id": "950226",
+    "pos_code": "99441"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "190205",
+    "kode": "19.02.05",
+    "kode_tanpa_titik": "190205",
+    "nama": "BADAU",
+    "nama_normal": "Badau",
+    "level": "kecamatan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1902"
+  },
+  {
+    "id": "190202",
+    "kode": "19.02.02",
+    "kode_tanpa_titik": "190202",
+    "nama": "MEMBALONG",
+    "nama_normal": "Membalong",
+    "level": "kecamatan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1902"
+  },
+  {
+    "id": "190204",
+    "kode": "19.02.04",
+    "kode_tanpa_titik": "190204",
+    "nama": "SIJUK",
+    "nama_normal": "Sijuk",
+    "level": "kecamatan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1902"
+  },
+  {
+    "id": "190203",
+    "kode": "19.02.03",
+    "kode_tanpa_titik": "190203",
+    "nama": "SELAT NASIK",
+    "nama_normal": "Selat Nasik",
+    "level": "kecamatan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1902"
+  },
+  {
+    "id": "190201",
+    "kode": "19.02.01",
+    "kode_tanpa_titik": "190201",
+    "nama": "TANJUNG PANDAN",
+    "nama_normal": "Tanjung Pandan",
+    "level": "kecamatan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1902"
+  }
+]

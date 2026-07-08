@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1308042004",
+    "kode": "13.08.04.2004",
+    "kode_tanpa_titik": "1308042004",
+    "nama": "GANGGO HILIA",
+    "nama_normal": "Ganggo Hilia",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1308",
+    "kecamatan_id": "130804",
+    "pos_code": "26381"
+  },
+  {
+    "id": "1308042003",
+    "kode": "13.08.04.2003",
+    "kode_tanpa_titik": "1308042003",
+    "nama": "GANGGO MUDIAK",
+    "nama_normal": "Ganggo Mudiak",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1308",
+    "kecamatan_id": "130804",
+    "pos_code": "26381"
+  },
+  {
+    "id": "1308042002",
+    "kode": "13.08.04.2002",
+    "kode_tanpa_titik": "1308042002",
+    "nama": "KOTO KACIAK",
+    "nama_normal": "Koto Kaciak",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1308",
+    "kecamatan_id": "130804",
+    "pos_code": "26381"
+  },
+  {
+    "id": "1308042007",
+    "kode": "13.08.04.2007",
+    "kode_tanpa_titik": "1308042007",
+    "nama": "KOTO KACIAK BARAT",
+    "nama_normal": "Koto Kaciak Barat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1308",
+    "kecamatan_id": "130804",
+    "pos_code": "26381"
+  },
+  {
+    "id": "1308042001",
+    "kode": "13.08.04.2001",
+    "kode_tanpa_titik": "1308042001",
+    "nama": "LIMO KOTO",
+    "nama_normal": "Limo Koto",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1308",
+    "kecamatan_id": "130804",
+    "pos_code": "26381"
+  }
+]

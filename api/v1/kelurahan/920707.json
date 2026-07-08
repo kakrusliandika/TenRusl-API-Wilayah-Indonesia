@@ -1,0 +1,80 @@
+[
+  {
+    "id": "9207072005",
+    "kode": "92.07.07.2005",
+    "kode_tanpa_titik": "9207072005",
+    "nama": "INYORA",
+    "nama_normal": "Inyora",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9207",
+    "kecamatan_id": "920707",
+    "pos_code": "98342"
+  },
+  {
+    "id": "9207072004",
+    "kode": "92.07.07.2004",
+    "kode_tanpa_titik": "9207072004",
+    "nama": "OYA (OYAA)",
+    "nama_normal": "Oya (oyaa)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9207",
+    "kecamatan_id": "920707",
+    "pos_code": "98342"
+  },
+  {
+    "id": "9207072002",
+    "kode": "92.07.07.2002",
+    "kode_tanpa_titik": "9207072002",
+    "nama": "SARARTI",
+    "nama_normal": "Sararti",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9207",
+    "kecamatan_id": "920707",
+    "pos_code": "98342"
+  },
+  {
+    "id": "9207072006",
+    "kode": "92.07.07.2006",
+    "kode_tanpa_titik": "9207072006",
+    "nama": "UNDURARA",
+    "nama_normal": "Undurara",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9207",
+    "kecamatan_id": "920707",
+    "pos_code": "98342"
+  },
+  {
+    "id": "9207072001",
+    "kode": "92.07.07.2001",
+    "kode_tanpa_titik": "9207072001",
+    "nama": "WOSIMI (WOSIMO)",
+    "nama_normal": "Wosimi (wosimo)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9207",
+    "kecamatan_id": "920707",
+    "pos_code": "98342"
+  },
+  {
+    "id": "9207072003",
+    "kode": "92.07.07.2003",
+    "kode_tanpa_titik": "9207072003",
+    "nama": "YABORE",
+    "nama_normal": "Yabore",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9207",
+    "kecamatan_id": "920707",
+    "pos_code": "98342"
+  }
+]

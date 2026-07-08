@@ -1,0 +1,62 @@
+[
+  {
+    "id": "810906",
+    "kode": "81.09.06",
+    "kode_tanpa_titik": "810906",
+    "nama": "FENA FAFAN",
+    "nama_normal": "Fena Fafan",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8109"
+  },
+  {
+    "id": "810904",
+    "kode": "81.09.04",
+    "kode_tanpa_titik": "810904",
+    "nama": "KEPALA MADAN",
+    "nama_normal": "Kepala Madan",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8109"
+  },
+  {
+    "id": "810903",
+    "kode": "81.09.03",
+    "kode_tanpa_titik": "810903",
+    "nama": "AMBALAU",
+    "nama_normal": "Ambalau",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8109"
+  },
+  {
+    "id": "810905",
+    "kode": "81.09.05",
+    "kode_tanpa_titik": "810905",
+    "nama": "LEKSULA",
+    "nama_normal": "Leksula",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8109"
+  },
+  {
+    "id": "810901",
+    "kode": "81.09.01",
+    "kode_tanpa_titik": "810901",
+    "nama": "NAMROLE",
+    "nama_normal": "Namrole",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8109"
+  },
+  {
+    "id": "810902",
+    "kode": "81.09.02",
+    "kode_tanpa_titik": "810902",
+    "nama": "WAESAMA",
+    "nama_normal": "Waesama",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8109"
+  }
+]

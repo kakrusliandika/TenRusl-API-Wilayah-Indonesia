@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3201342001",
+    "kode": "32.01.34.2001",
+    "kode_tanpa_titik": "3201342001",
+    "nama": "BANTARJAYA",
+    "nama_normal": "Bantarjaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201",
+    "kecamatan_id": "320134",
+    "pos_code": "16311"
+  },
+  {
+    "id": "3201342002",
+    "kode": "32.01.34.2002",
+    "kode_tanpa_titik": "3201342002",
+    "nama": "BANTARSARI",
+    "nama_normal": "Bantarsari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201",
+    "kecamatan_id": "320134",
+    "pos_code": "16311"
+  },
+  {
+    "id": "3201342006",
+    "kode": "32.01.34.2006",
+    "kode_tanpa_titik": "3201342006",
+    "nama": "CANDALI",
+    "nama_normal": "Candali",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201",
+    "kecamatan_id": "320134",
+    "pos_code": "16311"
+  },
+  {
+    "id": "3201342007",
+    "kode": "32.01.34.2007",
+    "kode_tanpa_titik": "3201342007",
+    "nama": "CIMULANG",
+    "nama_normal": "Cimulang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201",
+    "kecamatan_id": "320134",
+    "pos_code": "16311"
+  },
+  {
+    "id": "3201342005",
+    "kode": "32.01.34.2005",
+    "kode_tanpa_titik": "3201342005",
+    "nama": "MEKARSARI",
+    "nama_normal": "Mekarsari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201",
+    "kecamatan_id": "320134",
+    "pos_code": "16311"
+  },
+  {
+    "id": "3201342003",
+    "kode": "32.01.34.2003",
+    "kode_tanpa_titik": "3201342003",
+    "nama": "PASIRGAOK",
+    "nama_normal": "Pasirgaok",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201",
+    "kecamatan_id": "320134",
+    "pos_code": "16311"
+  },
+  {
+    "id": "3201342004",
+    "kode": "32.01.34.2004",
+    "kode_tanpa_titik": "3201342004",
+    "nama": "RANCABUNGUR",
+    "nama_normal": "Rancabungur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201",
+    "kecamatan_id": "320134",
+    "pos_code": "16311"
+  }
+]

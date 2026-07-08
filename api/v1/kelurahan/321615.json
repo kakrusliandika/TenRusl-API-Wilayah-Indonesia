@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3216152004",
+    "kode": "32.16.15.2004",
+    "kode_tanpa_titik": "3216152004",
+    "nama": "SUKAASIH (SUKA ASIH)",
+    "nama_normal": "Sukaasih (suka Asih)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321615",
+    "pos_code": "17631"
+  },
+  {
+    "id": "3216152007",
+    "kode": "32.16.15.2007",
+    "kode_tanpa_titik": "3216152007",
+    "nama": "SUKADARMA",
+    "nama_normal": "Sukadarma",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321615",
+    "pos_code": "17631"
+  },
+  {
+    "id": "3216152003",
+    "kode": "32.16.15.2003",
+    "kode_tanpa_titik": "3216152003",
+    "nama": "SUKAHURIP",
+    "nama_normal": "Sukahurip",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321615",
+    "pos_code": "17631"
+  },
+  {
+    "id": "3216152002",
+    "kode": "32.16.15.2002",
+    "kode_tanpa_titik": "3216152002",
+    "nama": "SUKAMANAH",
+    "nama_normal": "Sukamanah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321615",
+    "pos_code": "17631"
+  },
+  {
+    "id": "3216152001",
+    "kode": "32.16.15.2001",
+    "kode_tanpa_titik": "3216152001",
+    "nama": "SUKAMULYA",
+    "nama_normal": "Sukamulya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321615",
+    "pos_code": "17631"
+  },
+  {
+    "id": "3216152005",
+    "kode": "32.16.15.2005",
+    "kode_tanpa_titik": "3216152005",
+    "nama": "SUKARUKUN",
+    "nama_normal": "Sukarukun",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321615",
+    "pos_code": "17631"
+  },
+  {
+    "id": "3216152006",
+    "kode": "32.16.15.2006",
+    "kode_tanpa_titik": "3216152006",
+    "nama": "BANJARSARI (BANJAR SARI)",
+    "nama_normal": "Banjarsari (banjar Sari)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321615",
+    "pos_code": "17631"
+  }
+]

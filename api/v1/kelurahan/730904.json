@@ -1,0 +1,93 @@
+[
+  {
+    "id": "7309041001",
+    "kode": "73.09.04.1001",
+    "kode_tanpa_titik": "7309041001",
+    "nama": "BAJI PAMAI",
+    "nama_normal": "Baji Pamai",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7309",
+    "kecamatan_id": "730904",
+    "pos_code": "90516"
+  },
+  {
+    "id": "7309041003",
+    "kode": "73.09.04.1003",
+    "kode_tanpa_titik": "7309041003",
+    "nama": "BAJU BODOA",
+    "nama_normal": "Baju Bodoa",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7309",
+    "kecamatan_id": "730904",
+    "pos_code": "90515"
+  },
+  {
+    "id": "7309042004",
+    "kode": "73.09.04.2004",
+    "kode_tanpa_titik": "7309042004",
+    "nama": "BORI KAMASE",
+    "nama_normal": "Bori Kamase",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7309",
+    "kecamatan_id": "730904",
+    "pos_code": "90512"
+  },
+  {
+    "id": "7309042007",
+    "kode": "73.09.04.2007",
+    "kode_tanpa_titik": "7309042007",
+    "nama": "BORI MASUNGGU (BORIMASUNGGU)",
+    "nama_normal": "Bori Masunggu (borimasunggu)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7309",
+    "kecamatan_id": "730904",
+    "pos_code": "90511"
+  },
+  {
+    "id": "7309042006",
+    "kode": "73.09.04.2006",
+    "kode_tanpa_titik": "7309042006",
+    "nama": "MAJANNANG",
+    "nama_normal": "Majannang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7309",
+    "kecamatan_id": "730904",
+    "pos_code": "90511"
+  },
+  {
+    "id": "7309042005",
+    "kode": "73.09.04.2005",
+    "kode_tanpa_titik": "7309042005",
+    "nama": "MATTIRO TASI",
+    "nama_normal": "Mattiro Tasi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7309",
+    "kecamatan_id": "730904",
+    "pos_code": "90511"
+  },
+  {
+    "id": "7309041002",
+    "kode": "73.09.04.1002",
+    "kode_tanpa_titik": "7309041002",
+    "nama": "PALLANTIKANG",
+    "nama_normal": "Pallantikang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7309",
+    "kecamatan_id": "730904",
+    "pos_code": "90516"
+  }
+]

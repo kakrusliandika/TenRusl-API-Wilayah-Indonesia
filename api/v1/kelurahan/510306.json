@@ -1,0 +1,80 @@
+[
+  {
+    "id": "5103062005",
+    "kode": "51.03.06.2005",
+    "kode_tanpa_titik": "5103062005",
+    "nama": "CANGGU",
+    "nama_normal": "Canggu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "51",
+    "kabupaten_id": "5103",
+    "kecamatan_id": "510306",
+    "pos_code": "80363"
+  },
+  {
+    "id": "5103062006",
+    "kode": "51.03.06.2006",
+    "kode_tanpa_titik": "5103062006",
+    "nama": "DALUNG",
+    "nama_normal": "Dalung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "51",
+    "kabupaten_id": "5103",
+    "kecamatan_id": "510306",
+    "pos_code": "80363"
+  },
+  {
+    "id": "5103061002",
+    "kode": "51.03.06.1002",
+    "kode_tanpa_titik": "5103061002",
+    "nama": "KEROBOKAN",
+    "nama_normal": "Kerobokan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "51",
+    "kabupaten_id": "5103",
+    "kecamatan_id": "510306",
+    "pos_code": "80363"
+  },
+  {
+    "id": "5103061003",
+    "kode": "51.03.06.1003",
+    "kode_tanpa_titik": "5103061003",
+    "nama": "KEROBOKAN KAJA",
+    "nama_normal": "Kerobokan Kaja",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "51",
+    "kabupaten_id": "5103",
+    "kecamatan_id": "510306",
+    "pos_code": "80363"
+  },
+  {
+    "id": "5103061001",
+    "kode": "51.03.06.1001",
+    "kode_tanpa_titik": "5103061001",
+    "nama": "KEROBOKAN KELOD",
+    "nama_normal": "Kerobokan Kelod",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "51",
+    "kabupaten_id": "5103",
+    "kecamatan_id": "510306",
+    "pos_code": "80363"
+  },
+  {
+    "id": "5103062004",
+    "kode": "51.03.06.2004",
+    "kode_tanpa_titik": "5103062004",
+    "nama": "TIBUBENENG",
+    "nama_normal": "Tibubeneng",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "51",
+    "kabupaten_id": "5103",
+    "kecamatan_id": "510306",
+    "pos_code": "80363"
+  }
+]

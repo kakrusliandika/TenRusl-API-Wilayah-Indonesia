@@ -1,0 +1,32 @@
+[
+  {
+    "id": "117202",
+    "kode": "11.72.02",
+    "kode_tanpa_titik": "117202",
+    "nama": "SUKAJAYA",
+    "nama_normal": "Sukajaya",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1172"
+  },
+  {
+    "id": "117201",
+    "kode": "11.72.01",
+    "kode_tanpa_titik": "117201",
+    "nama": "SUKAKARYA",
+    "nama_normal": "Sukakarya",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1172"
+  },
+  {
+    "id": "117203",
+    "kode": "11.72.03",
+    "kode_tanpa_titik": "117203",
+    "nama": "SUKAMAKMUE",
+    "nama_normal": "Sukamakmue",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1172"
+  }
+]

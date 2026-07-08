@@ -1,0 +1,54 @@
+[
+  {
+    "id": "3578221003",
+    "kode": "35.78.22.1003",
+    "kode_tanpa_titik": "3578221003",
+    "nama": "DUKUH MENANGGAL",
+    "nama_normal": "Dukuh Menanggal",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357822",
+    "pos_code": "60234"
+  },
+  {
+    "id": "3578221001",
+    "kode": "35.78.22.1001",
+    "kode_tanpa_titik": "3578221001",
+    "nama": "GAYUNGAN",
+    "nama_normal": "Gayungan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357822",
+    "pos_code": "60235"
+  },
+  {
+    "id": "3578221004",
+    "kode": "35.78.22.1004",
+    "kode_tanpa_titik": "3578221004",
+    "nama": "KETINTANG",
+    "nama_normal": "Ketintang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357822",
+    "pos_code": "60231"
+  },
+  {
+    "id": "3578221002",
+    "kode": "35.78.22.1002",
+    "kode_tanpa_titik": "3578221002",
+    "nama": "MENANGGAL",
+    "nama_normal": "Menanggal",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357822",
+    "pos_code": "60234"
+  }
+]

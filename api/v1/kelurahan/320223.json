@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3202232006",
+    "kode": "32.02.23.2006",
+    "kode_tanpa_titik": "3202232006",
+    "nama": "BALEKAMBANG",
+    "nama_normal": "Balekambang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3202",
+    "kecamatan_id": "320223",
+    "pos_code": "43185"
+  },
+  {
+    "id": "3202232002",
+    "kode": "32.02.23.2002",
+    "kode_tanpa_titik": "3202232002",
+    "nama": "BOJONG",
+    "nama_normal": "Bojong",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3202",
+    "kecamatan_id": "320223",
+    "pos_code": "43185"
+  },
+  {
+    "id": "3202232003",
+    "kode": "32.02.23.2003",
+    "kode_tanpa_titik": "3202232003",
+    "nama": "CIMAHPAR",
+    "nama_normal": "Cimahpar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3202",
+    "kecamatan_id": "320223",
+    "pos_code": "43185"
+  },
+  {
+    "id": "3202232001",
+    "kode": "32.02.23.2001",
+    "kode_tanpa_titik": "3202232001",
+    "nama": "KALIBUNDER",
+    "nama_normal": "Kalibunder",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3202",
+    "kecamatan_id": "320223",
+    "pos_code": "43185"
+  },
+  {
+    "id": "3202232007",
+    "kode": "32.02.23.2007",
+    "kode_tanpa_titik": "3202232007",
+    "nama": "MEKARWANGI",
+    "nama_normal": "Mekarwangi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3202",
+    "kecamatan_id": "320223",
+    "pos_code": "43185"
+  },
+  {
+    "id": "3202232004",
+    "kode": "32.02.23.2004",
+    "kode_tanpa_titik": "3202232004",
+    "nama": "SEKARSARI",
+    "nama_normal": "Sekarsari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3202",
+    "kecamatan_id": "320223",
+    "pos_code": "43185"
+  },
+  {
+    "id": "3202232005",
+    "kode": "32.02.23.2005",
+    "kode_tanpa_titik": "3202232005",
+    "nama": "SUKALUYU",
+    "nama_normal": "Sukaluyu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3202",
+    "kecamatan_id": "320223",
+    "pos_code": "43185"
+  }
+]

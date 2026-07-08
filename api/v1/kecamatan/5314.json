@@ -1,0 +1,112 @@
+[
+  {
+    "id": "531410",
+    "kode": "53.14.10",
+    "kode_tanpa_titik": "531410",
+    "nama": "LANDU LEKO",
+    "nama_normal": "Landu Leko",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5314"
+  },
+  {
+    "id": "531411",
+    "kode": "53.14.11",
+    "kode_tanpa_titik": "531411",
+    "nama": "LOAHOLU",
+    "nama_normal": "Loaholu",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5314"
+  },
+  {
+    "id": "531403",
+    "kode": "53.14.03",
+    "kode_tanpa_titik": "531403",
+    "nama": "LOBALAIN",
+    "nama_normal": "Lobalain",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5314"
+  },
+  {
+    "id": "531405",
+    "kode": "53.14.05",
+    "kode_tanpa_titik": "531405",
+    "nama": "PANTAI BARU",
+    "nama_normal": "Pantai Baru",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5314"
+  },
+  {
+    "id": "531409",
+    "kode": "53.14.09",
+    "kode_tanpa_titik": "531409",
+    "nama": "NDAO NUSE",
+    "nama_normal": "Ndao Nuse",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5314"
+  },
+  {
+    "id": "531407",
+    "kode": "53.14.07",
+    "kode_tanpa_titik": "531407",
+    "nama": "ROTE BARAT",
+    "nama_normal": "Rote Barat",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5314"
+  },
+  {
+    "id": "531401",
+    "kode": "53.14.01",
+    "kode_tanpa_titik": "531401",
+    "nama": "ROTE BARAT DAYA",
+    "nama_normal": "Rote Barat Daya",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5314"
+  },
+  {
+    "id": "531402",
+    "kode": "53.14.02",
+    "kode_tanpa_titik": "531402",
+    "nama": "ROTE BARAT LAUT",
+    "nama_normal": "Rote Barat Laut",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5314"
+  },
+  {
+    "id": "531408",
+    "kode": "53.14.08",
+    "kode_tanpa_titik": "531408",
+    "nama": "ROTE SELATAN",
+    "nama_normal": "Rote Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5314"
+  },
+  {
+    "id": "531404",
+    "kode": "53.14.04",
+    "kode_tanpa_titik": "531404",
+    "nama": "ROTE TENGAH",
+    "nama_normal": "Rote Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5314"
+  },
+  {
+    "id": "531406",
+    "kode": "53.14.06",
+    "kode_tanpa_titik": "531406",
+    "nama": "ROTE TIMUR",
+    "nama_normal": "Rote Timur",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5314"
+  }
+]

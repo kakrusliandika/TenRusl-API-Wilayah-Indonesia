@@ -1,0 +1,162 @@
+[
+  {
+    "id": "332008",
+    "kode": "33.20.08",
+    "kode_tanpa_titik": "332008",
+    "nama": "BANGSRI",
+    "nama_normal": "Bangsri",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3320"
+  },
+  {
+    "id": "332016",
+    "kode": "33.20.16",
+    "kode_tanpa_titik": "332016",
+    "nama": "DONOROJO",
+    "nama_normal": "Donorojo",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3320"
+  },
+  {
+    "id": "332005",
+    "kode": "33.20.05",
+    "kode_tanpa_titik": "332005",
+    "nama": "BATEALIT",
+    "nama_normal": "Batealit",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3320"
+  },
+  {
+    "id": "332006",
+    "kode": "33.20.06",
+    "kode_tanpa_titik": "332006",
+    "nama": "JEPARA",
+    "nama_normal": "Jepara",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3320"
+  },
+  {
+    "id": "332013",
+    "kode": "33.20.13",
+    "kode_tanpa_titik": "332013",
+    "nama": "KALINYAMATAN",
+    "nama_normal": "Kalinyamatan",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3320"
+  },
+  {
+    "id": "332009",
+    "kode": "33.20.09",
+    "kode_tanpa_titik": "332009",
+    "nama": "KELING",
+    "nama_normal": "Keling",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3320"
+  },
+  {
+    "id": "332014",
+    "kode": "33.20.14",
+    "kode_tanpa_titik": "332014",
+    "nama": "KEMBANG",
+    "nama_normal": "Kembang",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3320"
+  },
+  {
+    "id": "332001",
+    "kode": "33.20.01",
+    "kode_tanpa_titik": "332001",
+    "nama": "KEDUNG",
+    "nama_normal": "Kedung",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3320"
+  },
+  {
+    "id": "332010",
+    "kode": "33.20.10",
+    "kode_tanpa_titik": "332010",
+    "nama": "KARIMUNJAWA (KARIMUN JAWA)",
+    "nama_normal": "Karimunjawa (karimun Jawa)",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3320"
+  },
+  {
+    "id": "332007",
+    "kode": "33.20.07",
+    "kode_tanpa_titik": "332007",
+    "nama": "MLONGGO",
+    "nama_normal": "Mlonggo",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3320"
+  },
+  {
+    "id": "332004",
+    "kode": "33.20.04",
+    "kode_tanpa_titik": "332004",
+    "nama": "MAYONG",
+    "nama_normal": "Mayong",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3320"
+  },
+  {
+    "id": "332012",
+    "kode": "33.20.12",
+    "kode_tanpa_titik": "332012",
+    "nama": "NALUMSARI",
+    "nama_normal": "Nalumsari",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3320"
+  },
+  {
+    "id": "332002",
+    "kode": "33.20.02",
+    "kode_tanpa_titik": "332002",
+    "nama": "PECANGAAN",
+    "nama_normal": "Pecangaan",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3320"
+  },
+  {
+    "id": "332015",
+    "kode": "33.20.15",
+    "kode_tanpa_titik": "332015",
+    "nama": "PAKIS AJI",
+    "nama_normal": "Pakis Aji",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3320"
+  },
+  {
+    "id": "332011",
+    "kode": "33.20.11",
+    "kode_tanpa_titik": "332011",
+    "nama": "TAHUNAN",
+    "nama_normal": "Tahunan",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3320"
+  },
+  {
+    "id": "332003",
+    "kode": "33.20.03",
+    "kode_tanpa_titik": "332003",
+    "nama": "WELAHAN",
+    "nama_normal": "Welahan",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3320"
+  }
+]

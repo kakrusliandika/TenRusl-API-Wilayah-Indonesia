@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3510112005",
+    "kode": "35.10.11.2005",
+    "kode_tanpa_titik": "3510112005",
+    "nama": "BANYUANYAR",
+    "nama_normal": "Banyuanyar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3510",
+    "kecamatan_id": "351011",
+    "pos_code": "68467"
+  },
+  {
+    "id": "3510112004",
+    "kode": "35.10.11.2004",
+    "kode_tanpa_titik": "3510112004",
+    "nama": "KAJARHARJO",
+    "nama_normal": "Kajarharjo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3510",
+    "kecamatan_id": "351011",
+    "pos_code": "68467"
+  },
+  {
+    "id": "3510112001",
+    "kode": "35.10.11.2001",
+    "kode_tanpa_titik": "3510112001",
+    "nama": "KALIBARUKULON (KALIBARU KULON)",
+    "nama_normal": "Kalibarukulon (kalibaru Kulon)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3510",
+    "kecamatan_id": "351011",
+    "pos_code": "68467"
+  },
+  {
+    "id": "3510112002",
+    "kode": "35.10.11.2002",
+    "kode_tanpa_titik": "3510112002",
+    "nama": "KALIBARUMANIS (KALIBARU MANIS)",
+    "nama_normal": "Kalibarumanis (kalibaru Manis)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3510",
+    "kecamatan_id": "351011",
+    "pos_code": "68467"
+  },
+  {
+    "id": "3510112003",
+    "kode": "35.10.11.2003",
+    "kode_tanpa_titik": "3510112003",
+    "nama": "KALIBARUWETAN (KALIBARU WETAN)",
+    "nama_normal": "Kalibaruwetan (kalibaru Wetan)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3510",
+    "kecamatan_id": "351011",
+    "pos_code": "68467"
+  },
+  {
+    "id": "3510112006",
+    "kode": "35.10.11.2006",
+    "kode_tanpa_titik": "3510112006",
+    "nama": "KEBONREJO",
+    "nama_normal": "Kebonrejo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3510",
+    "kecamatan_id": "351011",
+    "pos_code": "68467"
+  }
+]

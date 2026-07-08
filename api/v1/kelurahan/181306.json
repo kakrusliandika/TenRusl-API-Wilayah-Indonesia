@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1813062003",
+    "kode": "18.13.06.2003",
+    "kode_tanpa_titik": "1813062003",
+    "nama": "BANDAR DALAM",
+    "nama_normal": "Bandar Dalam",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1813",
+    "kecamatan_id": "181306",
+    "pos_code": "34896"
+  },
+  {
+    "id": "1813062002",
+    "kode": "18.13.06.2002",
+    "kode_tanpa_titik": "1813062002",
+    "nama": "LABUHAN",
+    "nama_normal": "Labuhan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1813",
+    "kecamatan_id": "181306",
+    "pos_code": "34896"
+  },
+  {
+    "id": "1813062001",
+    "kode": "18.13.06.2001",
+    "kode_tanpa_titik": "1813062001",
+    "nama": "PASAR PULAUPISANG (PASAR PULAU PISANG)",
+    "nama_normal": "Pasar Pulaupisang (pasar Pulau Pisang)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1813",
+    "kecamatan_id": "181306",
+    "pos_code": "34896"
+  },
+  {
+    "id": "1813062004",
+    "kode": "18.13.06.2004",
+    "kode_tanpa_titik": "1813062004",
+    "nama": "PEKON LOK",
+    "nama_normal": "Pekon Lok",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1813",
+    "kecamatan_id": "181306",
+    "pos_code": "34896"
+  },
+  {
+    "id": "1813062006",
+    "kode": "18.13.06.2006",
+    "kode_tanpa_titik": "1813062006",
+    "nama": "SUKA MARGA (SUKAMARGA)",
+    "nama_normal": "Suka Marga (sukamarga)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1813",
+    "kecamatan_id": "181306",
+    "pos_code": "34896"
+  },
+  {
+    "id": "1813062005",
+    "kode": "18.13.06.2005",
+    "kode_tanpa_titik": "1813062005",
+    "nama": "SUKADANA",
+    "nama_normal": "Sukadana",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1813",
+    "kecamatan_id": "181306",
+    "pos_code": "34896"
+  }
+]

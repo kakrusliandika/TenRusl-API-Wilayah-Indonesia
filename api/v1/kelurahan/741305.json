@@ -1,0 +1,67 @@
+[
+  {
+    "id": "7413052005",
+    "kode": "74.13.05.2005",
+    "kode_tanpa_titik": "7413052005",
+    "nama": "BARAKKAH (BARAKKA)",
+    "nama_normal": "Barakkah (barakka)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7413",
+    "kecamatan_id": "741305",
+    "pos_code": "93644"
+  },
+  {
+    "id": "7413052003",
+    "kode": "74.13.05.2003",
+    "kode_tanpa_titik": "7413052003",
+    "nama": "KASIMPA JAYA",
+    "nama_normal": "Kasimpa Jaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7413",
+    "kecamatan_id": "741305",
+    "pos_code": "93644"
+  },
+  {
+    "id": "7413052002",
+    "kode": "74.13.05.2002",
+    "kode_tanpa_titik": "7413052002",
+    "nama": "KATANGANA",
+    "nama_normal": "Katangana",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7413",
+    "kecamatan_id": "741305",
+    "pos_code": "93644"
+  },
+  {
+    "id": "7413052001",
+    "kode": "74.13.05.2001",
+    "kode_tanpa_titik": "7413052001",
+    "nama": "PARURA JAYA",
+    "nama_normal": "Parura Jaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7413",
+    "kecamatan_id": "741305",
+    "pos_code": "93644"
+  },
+  {
+    "id": "7413052004",
+    "kode": "74.13.05.2004",
+    "kode_tanpa_titik": "7413052004",
+    "nama": "SANGIA TIWORO",
+    "nama_normal": "Sangia Tiworo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7413",
+    "kecamatan_id": "741305",
+    "pos_code": "93644"
+  }
+]

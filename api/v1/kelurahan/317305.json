@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3173051005",
+    "kode": "31.73.05.1005",
+    "kode_tanpa_titik": "3173051005",
+    "nama": "DURI KEPA",
+    "nama_normal": "Duri Kepa",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3173",
+    "kecamatan_id": "317305",
+    "pos_code": "11510"
+  },
+  {
+    "id": "3173051001",
+    "kode": "31.73.05.1001",
+    "kode_tanpa_titik": "3173051001",
+    "nama": "KEBON JERUK",
+    "nama_normal": "Kebon Jeruk",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3173",
+    "kecamatan_id": "317305",
+    "pos_code": "11530"
+  },
+  {
+    "id": "3173051007",
+    "kode": "31.73.05.1007",
+    "kode_tanpa_titik": "3173051007",
+    "nama": "KEDOYA SELATAN",
+    "nama_normal": "Kedoya Selatan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3173",
+    "kecamatan_id": "317305",
+    "pos_code": "11520"
+  },
+  {
+    "id": "3173051006",
+    "kode": "31.73.05.1006",
+    "kode_tanpa_titik": "3173051006",
+    "nama": "KEDOYA UTARA",
+    "nama_normal": "Kedoya Utara",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3173",
+    "kecamatan_id": "317305",
+    "pos_code": "11520"
+  },
+  {
+    "id": "3173051004",
+    "kode": "31.73.05.1004",
+    "kode_tanpa_titik": "3173051004",
+    "nama": "KELAPA DUA",
+    "nama_normal": "Kelapa Dua",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3173",
+    "kecamatan_id": "317305",
+    "pos_code": "11550"
+  },
+  {
+    "id": "3173051003",
+    "kode": "31.73.05.1003",
+    "kode_tanpa_titik": "3173051003",
+    "nama": "SUKABUMI SELATAN (UDIK)",
+    "nama_normal": "Sukabumi Selatan (udik)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3173",
+    "kecamatan_id": "317305",
+    "pos_code": "11560"
+  },
+  {
+    "id": "3173051002",
+    "kode": "31.73.05.1002",
+    "kode_tanpa_titik": "3173051002",
+    "nama": "SUKABUMI UTARA (ILIR)",
+    "nama_normal": "Sukabumi Utara (ilir)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3173",
+    "kecamatan_id": "317305",
+    "pos_code": "11540"
+  }
+]

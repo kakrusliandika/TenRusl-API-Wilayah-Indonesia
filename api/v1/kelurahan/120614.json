@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1206142003",
+    "kode": "12.06.14.2003",
+    "kode_tanpa_titik": "1206142003",
+    "nama": "BUKIT",
+    "nama_normal": "Bukit",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1206",
+    "kecamatan_id": "120614",
+    "pos_code": "22171"
+  },
+  {
+    "id": "1206142007",
+    "kode": "12.06.14.2007",
+    "kode_tanpa_titik": "1206142007",
+    "nama": "DOLAT RAYAT",
+    "nama_normal": "Dolat Rayat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1206",
+    "kecamatan_id": "120614",
+    "pos_code": "22171"
+  },
+  {
+    "id": "1206142001",
+    "kode": "12.06.14.2001",
+    "kode_tanpa_titik": "1206142001",
+    "nama": "KUBU COLIA (KUBUCOLIA)",
+    "nama_normal": "Kubu Colia (kubucolia)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1206",
+    "kecamatan_id": "120614",
+    "pos_code": "22171"
+  },
+  {
+    "id": "1206142004",
+    "kode": "12.06.14.2004",
+    "kode_tanpa_titik": "1206142004",
+    "nama": "MELAS",
+    "nama_normal": "Melas",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1206",
+    "kecamatan_id": "120614",
+    "pos_code": "22171"
+  },
+  {
+    "id": "1206142005",
+    "kode": "12.06.14.2005",
+    "kode_tanpa_titik": "1206142005",
+    "nama": "SAMPUN",
+    "nama_normal": "Sampun",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1206",
+    "kecamatan_id": "120614",
+    "pos_code": "22171"
+  },
+  {
+    "id": "1206142006",
+    "kode": "12.06.14.2006",
+    "kode_tanpa_titik": "1206142006",
+    "nama": "SUGIHEN",
+    "nama_normal": "Sugihen",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1206",
+    "kecamatan_id": "120614",
+    "pos_code": "22171"
+  },
+  {
+    "id": "1206142002",
+    "kode": "12.06.14.2002",
+    "kode_tanpa_titik": "1206142002",
+    "nama": "UJUNG SAMPUN",
+    "nama_normal": "Ujung Sampun",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1206",
+    "kecamatan_id": "120614",
+    "pos_code": "22171"
+  }
+]

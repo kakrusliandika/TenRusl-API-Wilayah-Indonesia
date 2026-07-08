@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1404182002",
+    "kode": "14.04.18.2002",
+    "kode_tanpa_titik": "1404182002",
+    "nama": "CONCONG DALAM",
+    "nama_normal": "Concong Dalam",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1404",
+    "kecamatan_id": "140418",
+    "pos_code": "29281"
+  },
+  {
+    "id": "1404181001",
+    "kode": "14.04.18.1001",
+    "kode_tanpa_titik": "1404181001",
+    "nama": "CONCONG LUAR",
+    "nama_normal": "Concong Luar",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1404",
+    "kecamatan_id": "140418",
+    "pos_code": "29281"
+  },
+  {
+    "id": "1404182003",
+    "kode": "14.04.18.2003",
+    "kode_tanpa_titik": "1404182003",
+    "nama": "CONCONG TENGAH",
+    "nama_normal": "Concong Tengah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1404",
+    "kecamatan_id": "140418",
+    "pos_code": "29281"
+  },
+  {
+    "id": "1404182004",
+    "kode": "14.04.18.2004",
+    "kode_tanpa_titik": "1404182004",
+    "nama": "KAMPUNG BARU",
+    "nama_normal": "Kampung Baru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1404",
+    "kecamatan_id": "140418",
+    "pos_code": "29281"
+  },
+  {
+    "id": "1404182005",
+    "kode": "14.04.18.2005",
+    "kode_tanpa_titik": "1404182005",
+    "nama": "PANGLIMA RAJA",
+    "nama_normal": "Panglima Raja",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1404",
+    "kecamatan_id": "140418",
+    "pos_code": "29281"
+  },
+  {
+    "id": "1404182006",
+    "kode": "14.04.18.2006",
+    "kode_tanpa_titik": "1404182006",
+    "nama": "SUNGAIBERAPIT (SUNGAI BERAPIT)",
+    "nama_normal": "Sungaiberapit (sungai Berapit)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1404",
+    "kecamatan_id": "140418",
+    "pos_code": "29281"
+  }
+]

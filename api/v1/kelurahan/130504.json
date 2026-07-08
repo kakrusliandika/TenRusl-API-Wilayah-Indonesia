@@ -1,0 +1,41 @@
+[
+  {
+    "id": "1305042003",
+    "kode": "13.05.04.2003",
+    "kode_tanpa_titik": "1305042003",
+    "nama": "LUBUK PANDAN",
+    "nama_normal": "Lubuk Pandan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1305",
+    "kecamatan_id": "130504",
+    "pos_code": "25584"
+  },
+  {
+    "id": "1305042002",
+    "kode": "13.05.04.2002",
+    "kode_tanpa_titik": "1305042002",
+    "nama": "SICINCIN",
+    "nama_normal": "Sicincin",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1305",
+    "kecamatan_id": "130504",
+    "pos_code": "25584"
+  },
+  {
+    "id": "1305042004",
+    "kode": "13.05.04.2004",
+    "kode_tanpa_titik": "1305042004",
+    "nama": "SUNGAI ASAM",
+    "nama_normal": "Sungai Asam",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1305",
+    "kecamatan_id": "130504",
+    "pos_code": "25584"
+  }
+]

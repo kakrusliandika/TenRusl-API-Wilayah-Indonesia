@@ -1,0 +1,152 @@
+[
+  {
+    "id": "940114",
+    "kode": "94.01.14",
+    "kode_tanpa_titik": "940114",
+    "nama": "DIPA",
+    "nama_normal": "Dipa",
+    "level": "kecamatan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9401"
+  },
+  {
+    "id": "940115",
+    "kode": "94.01.15",
+    "kode_tanpa_titik": "940115",
+    "nama": "MENOU",
+    "nama_normal": "Menou",
+    "level": "kecamatan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9401"
+  },
+  {
+    "id": "940113",
+    "kode": "94.01.13",
+    "kode_tanpa_titik": "940113",
+    "nama": "MOORA",
+    "nama_normal": "Moora",
+    "level": "kecamatan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9401"
+  },
+  {
+    "id": "940107",
+    "kode": "94.01.07",
+    "kode_tanpa_titik": "940107",
+    "nama": "MAKIMI",
+    "nama_normal": "Makimi",
+    "level": "kecamatan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9401"
+  },
+  {
+    "id": "940101",
+    "kode": "94.01.01",
+    "kode_tanpa_titik": "940101",
+    "nama": "NABIRE",
+    "nama_normal": "Nabire",
+    "level": "kecamatan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9401"
+  },
+  {
+    "id": "940102",
+    "kode": "94.01.02",
+    "kode_tanpa_titik": "940102",
+    "nama": "NAPAN",
+    "nama_normal": "Napan",
+    "level": "kecamatan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9401"
+  },
+  {
+    "id": "940112",
+    "kode": "94.01.12",
+    "kode_tanpa_titik": "940112",
+    "nama": "NABIRE BARAT",
+    "nama_normal": "Nabire Barat",
+    "level": "kecamatan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9401"
+  },
+  {
+    "id": "940106",
+    "kode": "94.01.06",
+    "kode_tanpa_titik": "940106",
+    "nama": "SIRIWO",
+    "nama_normal": "Siriwo",
+    "level": "kecamatan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9401"
+  },
+  {
+    "id": "940104",
+    "kode": "94.01.04",
+    "kode_tanpa_titik": "940104",
+    "nama": "UWAPA",
+    "nama_normal": "Uwapa",
+    "level": "kecamatan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9401"
+  },
+  {
+    "id": "940109",
+    "kode": "94.01.09",
+    "kode_tanpa_titik": "940109",
+    "nama": "TELUK KIMI",
+    "nama_normal": "Teluk Kimi",
+    "level": "kecamatan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9401"
+  },
+  {
+    "id": "940108",
+    "kode": "94.01.08",
+    "kode_tanpa_titik": "940108",
+    "nama": "TELUK UMAR",
+    "nama_normal": "Teluk Umar",
+    "level": "kecamatan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9401"
+  },
+  {
+    "id": "940105",
+    "kode": "94.01.05",
+    "kode_tanpa_titik": "940105",
+    "nama": "WANGGAR",
+    "nama_normal": "Wanggar",
+    "level": "kecamatan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9401"
+  },
+  {
+    "id": "940111",
+    "kode": "94.01.11",
+    "kode_tanpa_titik": "940111",
+    "nama": "WAPOGA",
+    "nama_normal": "Wapoga",
+    "level": "kecamatan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9401"
+  },
+  {
+    "id": "940110",
+    "kode": "94.01.10",
+    "kode_tanpa_titik": "940110",
+    "nama": "YARO",
+    "nama_normal": "Yaro",
+    "level": "kecamatan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9401"
+  },
+  {
+    "id": "940103",
+    "kode": "94.01.03",
+    "kode_tanpa_titik": "940103",
+    "nama": "YAUR",
+    "nama_normal": "Yaur",
+    "level": "kecamatan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9401"
+  }
+]

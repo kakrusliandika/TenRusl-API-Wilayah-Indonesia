@@ -1,0 +1,312 @@
+[
+  {
+    "id": "321206",
+    "kode": "32.12.06",
+    "kode_tanpa_titik": "321206",
+    "nama": "BANGODUA",
+    "nama_normal": "Bangodua",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212"
+  },
+  {
+    "id": "321222",
+    "kode": "32.12.22",
+    "kode_tanpa_titik": "321222",
+    "nama": "BONGAS",
+    "nama_normal": "Bongas",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212"
+  },
+  {
+    "id": "321223",
+    "kode": "32.12.23",
+    "kode_tanpa_titik": "321223",
+    "nama": "ANJATAN",
+    "nama_normal": "Anjatan",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212"
+  },
+  {
+    "id": "321219",
+    "kode": "32.12.19",
+    "kode_tanpa_titik": "321219",
+    "nama": "ARAHAN",
+    "nama_normal": "Arahan",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212"
+  },
+  {
+    "id": "321215",
+    "kode": "32.12.15",
+    "kode_tanpa_titik": "321215",
+    "nama": "INDRAMAYU",
+    "nama_normal": "Indramayu",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212"
+  },
+  {
+    "id": "321204",
+    "kode": "32.12.04",
+    "kode_tanpa_titik": "321204",
+    "nama": "CIKEDUNG",
+    "nama_normal": "Cikedung",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212"
+  },
+  {
+    "id": "321217",
+    "kode": "32.12.17",
+    "kode_tanpa_titik": "321217",
+    "nama": "CANTIGI",
+    "nama_normal": "Cantigi",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212"
+  },
+  {
+    "id": "321213",
+    "kode": "32.12.13",
+    "kode_tanpa_titik": "321213",
+    "nama": "JATIBARANG",
+    "nama_normal": "Jatibarang",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212"
+  },
+  {
+    "id": "321201",
+    "kode": "32.12.01",
+    "kode_tanpa_titik": "321201",
+    "nama": "HAURGEULIS",
+    "nama_normal": "Haurgeulis",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212"
+  },
+  {
+    "id": "321203",
+    "kode": "32.12.03",
+    "kode_tanpa_titik": "321203",
+    "nama": "GABUSWETAN",
+    "nama_normal": "Gabuswetan",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212"
+  },
+  {
+    "id": "321221",
+    "kode": "32.12.21",
+    "kode_tanpa_titik": "321221",
+    "nama": "KANDANGHAUR",
+    "nama_normal": "Kandanghaur",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212"
+  },
+  {
+    "id": "321211",
+    "kode": "32.12.11",
+    "kode_tanpa_titik": "321211",
+    "nama": "JUNTINYUAT",
+    "nama_normal": "Juntinyuat",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212"
+  },
+  {
+    "id": "321225",
+    "kode": "32.12.25",
+    "kode_tanpa_titik": "321225",
+    "nama": "GANTAR",
+    "nama_normal": "Gantar",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212"
+  },
+  {
+    "id": "321228",
+    "kode": "32.12.28",
+    "kode_tanpa_titik": "321228",
+    "nama": "KEDOKAN BUNDER",
+    "nama_normal": "Kedokan Bunder",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212"
+  },
+  {
+    "id": "321210",
+    "kode": "32.12.10",
+    "kode_tanpa_titik": "321210",
+    "nama": "KARANGAMPEL",
+    "nama_normal": "Karangampel",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212"
+  },
+  {
+    "id": "321208",
+    "kode": "32.12.08",
+    "kode_tanpa_titik": "321208",
+    "nama": "KERTASEMAYA",
+    "nama_normal": "Kertasemaya",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212"
+  },
+  {
+    "id": "321209",
+    "kode": "32.12.09",
+    "kode_tanpa_titik": "321209",
+    "nama": "KRANGKENG",
+    "nama_normal": "Krangkeng",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212"
+  },
+  {
+    "id": "321214",
+    "kode": "32.12.14",
+    "kode_tanpa_titik": "321214",
+    "nama": "BALONGAN",
+    "nama_normal": "Balongan",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212"
+  },
+  {
+    "id": "321202",
+    "kode": "32.12.02",
+    "kode_tanpa_titik": "321202",
+    "nama": "KROYA",
+    "nama_normal": "Kroya",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212"
+  },
+  {
+    "id": "321218",
+    "kode": "32.12.18",
+    "kode_tanpa_titik": "321218",
+    "nama": "LOHBENER",
+    "nama_normal": "Lohbener",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212"
+  },
+  {
+    "id": "321205",
+    "kode": "32.12.05",
+    "kode_tanpa_titik": "321205",
+    "nama": "LELEA",
+    "nama_normal": "Lelea",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212"
+  },
+  {
+    "id": "321220",
+    "kode": "32.12.20",
+    "kode_tanpa_titik": "321220",
+    "nama": "LOSARANG",
+    "nama_normal": "Losarang",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212"
+  },
+  {
+    "id": "321229",
+    "kode": "32.12.29",
+    "kode_tanpa_titik": "321229",
+    "nama": "PASEKAN",
+    "nama_normal": "Pasekan",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212"
+  },
+  {
+    "id": "321231",
+    "kode": "32.12.31",
+    "kode_tanpa_titik": "321231",
+    "nama": "PATROL",
+    "nama_normal": "Patrol",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212"
+  },
+  {
+    "id": "321227",
+    "kode": "32.12.27",
+    "kode_tanpa_titik": "321227",
+    "nama": "SUKAGUMIWANG",
+    "nama_normal": "Sukagumiwang",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212"
+  },
+  {
+    "id": "321224",
+    "kode": "32.12.24",
+    "kode_tanpa_titik": "321224",
+    "nama": "SUKRA",
+    "nama_normal": "Sukra",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212"
+  },
+  {
+    "id": "321212",
+    "kode": "32.12.12",
+    "kode_tanpa_titik": "321212",
+    "nama": "SLIYEG",
+    "nama_normal": "Sliyeg",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212"
+  },
+  {
+    "id": "321216",
+    "kode": "32.12.16",
+    "kode_tanpa_titik": "321216",
+    "nama": "SINDANG",
+    "nama_normal": "Sindang",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212"
+  },
+  {
+    "id": "321230",
+    "kode": "32.12.30",
+    "kode_tanpa_titik": "321230",
+    "nama": "TUKDANA",
+    "nama_normal": "Tukdana",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212"
+  },
+  {
+    "id": "321207",
+    "kode": "32.12.07",
+    "kode_tanpa_titik": "321207",
+    "nama": "WIDASARI",
+    "nama_normal": "Widasari",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212"
+  },
+  {
+    "id": "321226",
+    "kode": "32.12.26",
+    "kode_tanpa_titik": "321226",
+    "nama": "TERISI (TRISI)",
+    "nama_normal": "Terisi (trisi)",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3212"
+  }
+]

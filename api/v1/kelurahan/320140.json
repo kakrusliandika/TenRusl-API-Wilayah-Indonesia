@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3201402003",
+    "kode": "32.01.40.2003",
+    "kode_tanpa_titik": "3201402003",
+    "nama": "CIBITUNG TENGAH",
+    "nama_normal": "Cibitung Tengah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201",
+    "kecamatan_id": "320140",
+    "pos_code": "16371"
+  },
+  {
+    "id": "3201402005",
+    "kode": "32.01.40.2005",
+    "kode_tanpa_titik": "3201402005",
+    "nama": "CINANGNENG",
+    "nama_normal": "Cinangneng",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201",
+    "kecamatan_id": "320140",
+    "pos_code": "16371"
+  },
+  {
+    "id": "3201402006",
+    "kode": "32.01.40.2006",
+    "kode_tanpa_titik": "3201402006",
+    "nama": "GUNUNG MALANG (GUNUNGMALANG)",
+    "nama_normal": "Gunung Malang (gunungmalang)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201",
+    "kecamatan_id": "320140",
+    "pos_code": "16371"
+  },
+  {
+    "id": "3201402007",
+    "kode": "32.01.40.2007",
+    "kode_tanpa_titik": "3201402007",
+    "nama": "GUNUNG MULYA",
+    "nama_normal": "Gunung Mulya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201",
+    "kecamatan_id": "320140",
+    "pos_code": "16371"
+  },
+  {
+    "id": "3201402004",
+    "kode": "32.01.40.2004",
+    "kode_tanpa_titik": "3201402004",
+    "nama": "SITUDAUN",
+    "nama_normal": "Situdaun",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201",
+    "kecamatan_id": "320140",
+    "pos_code": "16371"
+  },
+  {
+    "id": "3201402001",
+    "kode": "32.01.40.2001",
+    "kode_tanpa_titik": "3201402001",
+    "nama": "TAPOS I",
+    "nama_normal": "Tapos I",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201",
+    "kecamatan_id": "320140",
+    "pos_code": "16371"
+  },
+  {
+    "id": "3201402002",
+    "kode": "32.01.40.2002",
+    "kode_tanpa_titik": "3201402002",
+    "nama": "TAPOS II",
+    "nama_normal": "Tapos Ii",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201",
+    "kecamatan_id": "320140",
+    "pos_code": "16371"
+  }
+]

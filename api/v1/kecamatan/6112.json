@@ -1,0 +1,92 @@
+[
+  {
+    "id": "611205",
+    "kode": "61.12.05",
+    "kode_tanpa_titik": "611205",
+    "nama": "BATU AMPAR",
+    "nama_normal": "Batu Ampar",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6112"
+  },
+  {
+    "id": "611202",
+    "kode": "61.12.02",
+    "kode_tanpa_titik": "611202",
+    "nama": "KUALA MANDOR B",
+    "nama_normal": "Kuala Mandor B",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6112"
+  },
+  {
+    "id": "611206",
+    "kode": "61.12.06",
+    "kode_tanpa_titik": "611206",
+    "nama": "KUBU",
+    "nama_normal": "Kubu",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6112"
+  },
+  {
+    "id": "611207",
+    "kode": "61.12.07",
+    "kode_tanpa_titik": "611207",
+    "nama": "RASAU JAYA",
+    "nama_normal": "Rasau Jaya",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6112"
+  },
+  {
+    "id": "611203",
+    "kode": "61.12.03",
+    "kode_tanpa_titik": "611203",
+    "nama": "SUNGAI AMBAWANG",
+    "nama_normal": "Sungai Ambawang",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6112"
+  },
+  {
+    "id": "611209",
+    "kode": "61.12.09",
+    "kode_tanpa_titik": "611209",
+    "nama": "SUNGAI KAKAP",
+    "nama_normal": "Sungai Kakap",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6112"
+  },
+  {
+    "id": "611201",
+    "kode": "61.12.01",
+    "kode_tanpa_titik": "611201",
+    "nama": "SUNGAI RAYA",
+    "nama_normal": "Sungai Raya",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6112"
+  },
+  {
+    "id": "611208",
+    "kode": "61.12.08",
+    "kode_tanpa_titik": "611208",
+    "nama": "TELUK PAKEDAI",
+    "nama_normal": "Teluk Pakedai",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6112"
+  },
+  {
+    "id": "611204",
+    "kode": "61.12.04",
+    "kode_tanpa_titik": "611204",
+    "nama": "TERENTANG",
+    "nama_normal": "Terentang",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6112"
+  }
+]

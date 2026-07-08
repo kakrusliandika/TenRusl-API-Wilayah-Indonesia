@@ -1,0 +1,54 @@
+[
+  {
+    "id": "3275111001",
+    "kode": "32.75.11.1001",
+    "kode_tanpa_titik": "3275111001",
+    "nama": "PEDURENAN (PADURENAN)",
+    "nama_normal": "Pedurenan (padurenan)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3275",
+    "kecamatan_id": "327511",
+    "pos_code": "17156"
+  },
+  {
+    "id": "3275111002",
+    "kode": "32.75.11.1002",
+    "kode_tanpa_titik": "3275111002",
+    "nama": "CIMUNING",
+    "nama_normal": "Cimuning",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3275",
+    "kecamatan_id": "327511",
+    "pos_code": "17155"
+  },
+  {
+    "id": "3275111003",
+    "kode": "32.75.11.1003",
+    "kode_tanpa_titik": "3275111003",
+    "nama": "MUSTIKAJAYA (MUSTIKA JAYA)",
+    "nama_normal": "Mustikajaya (mustika Jaya)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3275",
+    "kecamatan_id": "327511",
+    "pos_code": "17158"
+  },
+  {
+    "id": "3275111004",
+    "kode": "32.75.11.1004",
+    "kode_tanpa_titik": "3275111004",
+    "nama": "MUSTIKASARI (MUSTIKA SARI)",
+    "nama_normal": "Mustikasari (mustika Sari)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3275",
+    "kecamatan_id": "327511",
+    "pos_code": "17157"
+  }
+]

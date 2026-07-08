@@ -1,0 +1,80 @@
+[
+  {
+    "id": "9404172001",
+    "kode": "94.04.17.2001",
+    "kode_tanpa_titik": "9404172001",
+    "nama": "AMAR",
+    "nama_normal": "Amar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9404",
+    "kecamatan_id": "940417",
+    "pos_code": "99973"
+  },
+  {
+    "id": "9404172004",
+    "kode": "94.04.17.2004",
+    "kode_tanpa_titik": "9404172004",
+    "nama": "IPIRI",
+    "nama_normal": "Ipiri",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9404",
+    "kecamatan_id": "940417",
+    "pos_code": "99973"
+  },
+  {
+    "id": "9404172002",
+    "kode": "94.04.17.2002",
+    "kode_tanpa_titik": "9404172002",
+    "nama": "KAWAR",
+    "nama_normal": "Kawar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9404",
+    "kecamatan_id": "940417",
+    "pos_code": "99973"
+  },
+  {
+    "id": "9404172003",
+    "kode": "94.04.17.2003",
+    "kode_tanpa_titik": "9404172003",
+    "nama": "MANUARE",
+    "nama_normal": "Manuare",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9404",
+    "kecamatan_id": "940417",
+    "pos_code": "99973"
+  },
+  {
+    "id": "9404172005",
+    "kode": "94.04.17.2005",
+    "kode_tanpa_titik": "9404172005",
+    "nama": "PARIPI",
+    "nama_normal": "Paripi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9404",
+    "kecamatan_id": "940417",
+    "pos_code": "99973"
+  },
+  {
+    "id": "9404172006",
+    "kode": "94.04.17.2006",
+    "kode_tanpa_titik": "9404172006",
+    "nama": "YARAYA",
+    "nama_normal": "Yaraya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9404",
+    "kecamatan_id": "940417",
+    "pos_code": "99973"
+  }
+]

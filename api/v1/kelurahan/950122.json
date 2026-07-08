@@ -1,0 +1,67 @@
+[
+  {
+    "id": "9501222004",
+    "kode": "95.01.22.2004",
+    "kode_tanpa_titik": "9501222004",
+    "nama": "ALOLIK",
+    "nama_normal": "Alolik",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950122",
+    "pos_code": "99526"
+  },
+  {
+    "id": "9501222003",
+    "kode": "95.01.22.2003",
+    "kode_tanpa_titik": "9501222003",
+    "nama": "ALULA",
+    "nama_normal": "Alula",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950122",
+    "pos_code": "99526"
+  },
+  {
+    "id": "9501222001",
+    "kode": "95.01.22.2001",
+    "kode_tanpa_titik": "9501222001",
+    "nama": "KOMA",
+    "nama_normal": "Koma",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950122",
+    "pos_code": "99526"
+  },
+  {
+    "id": "9501222002",
+    "kode": "95.01.22.2002",
+    "kode_tanpa_titik": "9501222002",
+    "nama": "TULEM",
+    "nama_normal": "Tulem",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950122",
+    "pos_code": "99526"
+  },
+  {
+    "id": "9501222005",
+    "kode": "95.01.22.2005",
+    "kode_tanpa_titik": "9501222005",
+    "nama": "WILIGIMA",
+    "nama_normal": "Wiligima",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950122",
+    "pos_code": "99526"
+  }
+]

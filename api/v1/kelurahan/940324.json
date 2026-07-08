@@ -1,0 +1,93 @@
+[
+  {
+    "id": "9403242002",
+    "kode": "94.03.24.2002",
+    "kode_tanpa_titik": "9403242002",
+    "nama": "AKOUBAIDA",
+    "nama_normal": "Akoubaida",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9403",
+    "kecamatan_id": "940324",
+    "pos_code": "98732"
+  },
+  {
+    "id": "9403242006",
+    "kode": "94.03.24.2006",
+    "kode_tanpa_titik": "9403242006",
+    "nama": "BODATADI",
+    "nama_normal": "Bodatadi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9403",
+    "kecamatan_id": "940324",
+    "pos_code": "98731"
+  },
+  {
+    "id": "9403242003",
+    "kode": "94.03.24.2003",
+    "kode_tanpa_titik": "9403242003",
+    "nama": "DAUWAGU",
+    "nama_normal": "Dauwagu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9403",
+    "kecamatan_id": "940324",
+    "pos_code": "98731"
+  },
+  {
+    "id": "9403242004",
+    "kode": "94.03.24.2004",
+    "kode_tanpa_titik": "9403242004",
+    "nama": "GANEYETAKA",
+    "nama_normal": "Ganeyetaka",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9403",
+    "kecamatan_id": "940324",
+    "pos_code": "98731"
+  },
+  {
+    "id": "9403242007",
+    "kode": "94.03.24.2007",
+    "kode_tanpa_titik": "9403242007",
+    "nama": "IBOUWAGU",
+    "nama_normal": "Ibouwagu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9403",
+    "kecamatan_id": "940324",
+    "pos_code": "98731"
+  },
+  {
+    "id": "9403242001",
+    "kode": "94.03.24.2001",
+    "kode_tanpa_titik": "9403242001",
+    "nama": "YABOMAIDA",
+    "nama_normal": "Yabomaida",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9403",
+    "kecamatan_id": "940324",
+    "pos_code": "98732"
+  },
+  {
+    "id": "9403242005",
+    "kode": "94.03.24.2005",
+    "kode_tanpa_titik": "9403242005",
+    "nama": "YABOMAIDA II",
+    "nama_normal": "Yabomaida Ii",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9403",
+    "kecamatan_id": "940324",
+    "pos_code": "98732"
+  }
+]

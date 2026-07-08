@@ -1,0 +1,67 @@
+[
+  {
+    "id": "2102012009",
+    "kode": "21.02.01.2009",
+    "kode_tanpa_titik": "2102012009",
+    "nama": "JANG (PULAU JANG)",
+    "nama_normal": "Jang (pulau Jang)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102",
+    "kecamatan_id": "210201",
+    "pos_code": "29663"
+  },
+  {
+    "id": "2102011003",
+    "kode": "21.02.01.1003",
+    "kode_tanpa_titik": "2102011003",
+    "nama": "MORO",
+    "nama_normal": "Moro",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102",
+    "kecamatan_id": "210201",
+    "pos_code": "29663"
+  },
+  {
+    "id": "2102011010",
+    "kode": "21.02.01.1010",
+    "kode_tanpa_titik": "2102011010",
+    "nama": "MORO TIMUR",
+    "nama_normal": "Moro Timur",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102",
+    "kecamatan_id": "210201",
+    "pos_code": "29663"
+  },
+  {
+    "id": "2102012004",
+    "kode": "21.02.01.2004",
+    "kode_tanpa_titik": "2102012004",
+    "nama": "PAUH",
+    "nama_normal": "Pauh",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102",
+    "kecamatan_id": "210201",
+    "pos_code": "29663"
+  },
+  {
+    "id": "2102012014",
+    "kode": "21.02.01.2014",
+    "kode_tanpa_titik": "2102012014",
+    "nama": "PULAU MORO (PULAUMORO)",
+    "nama_normal": "Pulau Moro (pulaumoro)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102",
+    "kecamatan_id": "210201",
+    "pos_code": "29663"
+  }
+]

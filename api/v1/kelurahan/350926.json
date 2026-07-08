@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3509262002",
+    "kode": "35.09.26.2002",
+    "kode_tanpa_titik": "3509262002",
+    "nama": "MAYANG",
+    "nama_normal": "Mayang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350926",
+    "pos_code": "68182"
+  },
+  {
+    "id": "3509262001",
+    "kode": "35.09.26.2001",
+    "kode_tanpa_titik": "3509262001",
+    "nama": "MRAWAN",
+    "nama_normal": "Mrawan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350926",
+    "pos_code": "68182"
+  },
+  {
+    "id": "3509262003",
+    "kode": "35.09.26.2003",
+    "kode_tanpa_titik": "3509262003",
+    "nama": "SEPUTIH",
+    "nama_normal": "Seputih",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350926",
+    "pos_code": "68182"
+  },
+  {
+    "id": "3509262007",
+    "kode": "35.09.26.2007",
+    "kode_tanpa_titik": "3509262007",
+    "nama": "SIDOMUKTI",
+    "nama_normal": "Sidomukti",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350926",
+    "pos_code": "68182"
+  },
+  {
+    "id": "3509262006",
+    "kode": "35.09.26.2006",
+    "kode_tanpa_titik": "3509262006",
+    "nama": "SUMBERKEJAYAN (SUMBER KEJAYAN)",
+    "nama_normal": "Sumberkejayan (sumber Kejayan)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350926",
+    "pos_code": "68182"
+  },
+  {
+    "id": "3509262005",
+    "kode": "35.09.26.2005",
+    "kode_tanpa_titik": "3509262005",
+    "nama": "TEGALREJO",
+    "nama_normal": "Tegalrejo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350926",
+    "pos_code": "68118"
+  },
+  {
+    "id": "3509262004",
+    "kode": "35.09.26.2004",
+    "kode_tanpa_titik": "3509262004",
+    "nama": "TEGALWARU (TEGAL WARU)",
+    "nama_normal": "Tegalwaru (tegal Waru)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350926",
+    "pos_code": "68182"
+  }
+]

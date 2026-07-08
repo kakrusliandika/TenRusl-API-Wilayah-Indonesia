@@ -1,0 +1,67 @@
+[
+  {
+    "id": "6472071001",
+    "kode": "64.72.07.1001",
+    "kode_tanpa_titik": "6472071001",
+    "nama": "SEI/SUNGAI KAPIH",
+    "nama_normal": "Sei/sungai Kapih",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472",
+    "kecamatan_id": "647207",
+    "pos_code": "75114"
+  },
+  {
+    "id": "6472071004",
+    "kode": "64.72.07.1004",
+    "kode_tanpa_titik": "6472071004",
+    "nama": "SINDANG SARI",
+    "nama_normal": "Sindang Sari",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472",
+    "kecamatan_id": "647207",
+    "pos_code": "75114"
+  },
+  {
+    "id": "6472071003",
+    "kode": "64.72.07.1003",
+    "kode_tanpa_titik": "6472071003",
+    "nama": "MAKROMAN",
+    "nama_normal": "Makroman",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472",
+    "kecamatan_id": "647207",
+    "pos_code": "75115"
+  },
+  {
+    "id": "6472071005",
+    "kode": "64.72.07.1005",
+    "kode_tanpa_titik": "6472071005",
+    "nama": "PULAU ATAS",
+    "nama_normal": "Pulau Atas",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472",
+    "kecamatan_id": "647207",
+    "pos_code": "75114"
+  },
+  {
+    "id": "6472071002",
+    "kode": "64.72.07.1002",
+    "kode_tanpa_titik": "6472071002",
+    "nama": "SAMBUTAN",
+    "nama_normal": "Sambutan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472",
+    "kecamatan_id": "647207",
+    "pos_code": "75115"
+  }
+]

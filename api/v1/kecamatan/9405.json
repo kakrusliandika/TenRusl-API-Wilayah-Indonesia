@@ -1,0 +1,252 @@
+[
+  {
+    "id": "940523",
+    "kode": "94.05.23",
+    "kode_tanpa_titik": "940523",
+    "nama": "AMUNGKALPIA",
+    "nama_normal": "Amungkalpia",
+    "level": "kecamatan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405"
+  },
+  {
+    "id": "940503",
+    "kode": "94.05.03",
+    "kode_tanpa_titik": "940503",
+    "nama": "BEOGA",
+    "nama_normal": "Beoga",
+    "level": "kecamatan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405"
+  },
+  {
+    "id": "940510",
+    "kode": "94.05.10",
+    "kode_tanpa_titik": "940510",
+    "nama": "BEOGA BARAT",
+    "nama_normal": "Beoga Barat",
+    "level": "kecamatan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405"
+  },
+  {
+    "id": "940511",
+    "kode": "94.05.11",
+    "kode_tanpa_titik": "940511",
+    "nama": "BEOGA TIMUR",
+    "nama_normal": "Beoga Timur",
+    "level": "kecamatan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405"
+  },
+  {
+    "id": "940514",
+    "kode": "94.05.14",
+    "kode_tanpa_titik": "940514",
+    "nama": "BINA",
+    "nama_normal": "Bina",
+    "level": "kecamatan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405"
+  },
+  {
+    "id": "940504",
+    "kode": "94.05.04",
+    "kode_tanpa_titik": "940504",
+    "nama": "DOUFO",
+    "nama_normal": "Doufo",
+    "level": "kecamatan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405"
+  },
+  {
+    "id": "940509",
+    "kode": "94.05.09",
+    "kode_tanpa_titik": "940509",
+    "nama": "DERVOS",
+    "nama_normal": "Dervos",
+    "level": "kecamatan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405"
+  },
+  {
+    "id": "940508",
+    "kode": "94.05.08",
+    "kode_tanpa_titik": "940508",
+    "nama": "GOME",
+    "nama_normal": "Gome",
+    "level": "kecamatan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405"
+  },
+  {
+    "id": "940524",
+    "kode": "94.05.24",
+    "kode_tanpa_titik": "940524",
+    "nama": "GOME UTARA",
+    "nama_normal": "Gome Utara",
+    "level": "kecamatan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405"
+  },
+  {
+    "id": "940525",
+    "kode": "94.05.25",
+    "kode_tanpa_titik": "940525",
+    "nama": "ERELMAKAWIA",
+    "nama_normal": "Erelmakawia",
+    "level": "kecamatan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405"
+  },
+  {
+    "id": "940501",
+    "kode": "94.05.01",
+    "kode_tanpa_titik": "940501",
+    "nama": "ILAGA",
+    "nama_normal": "Ilaga",
+    "level": "kecamatan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405"
+  },
+  {
+    "id": "940518",
+    "kode": "94.05.18",
+    "kode_tanpa_titik": "940518",
+    "nama": "ILAGA UTARA",
+    "nama_normal": "Ilaga Utara",
+    "level": "kecamatan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405"
+  },
+  {
+    "id": "940513",
+    "kode": "94.05.13",
+    "kode_tanpa_titik": "940513",
+    "nama": "KEMBRU",
+    "nama_normal": "Kembru",
+    "level": "kecamatan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405"
+  },
+  {
+    "id": "940507",
+    "kode": "94.05.07",
+    "kode_tanpa_titik": "940507",
+    "nama": "AGANDUGUME",
+    "nama_normal": "Agandugume",
+    "level": "kecamatan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405"
+  },
+  {
+    "id": "940521",
+    "kode": "94.05.21",
+    "kode_tanpa_titik": "940521",
+    "nama": "LAMBEWI",
+    "nama_normal": "Lambewi",
+    "level": "kecamatan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405"
+  },
+  {
+    "id": "940516",
+    "kode": "94.05.16",
+    "kode_tanpa_titik": "940516",
+    "nama": "MAGE'ABUME",
+    "nama_normal": "Mage'abume",
+    "level": "kecamatan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405"
+  },
+  {
+    "id": "940519",
+    "kode": "94.05.19",
+    "kode_tanpa_titik": "940519",
+    "nama": "MABUGI",
+    "nama_normal": "Mabugi",
+    "level": "kecamatan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405"
+  },
+  {
+    "id": "940512",
+    "kode": "94.05.12",
+    "kode_tanpa_titik": "940512",
+    "nama": "OGAMANIM",
+    "nama_normal": "Ogamanim",
+    "level": "kecamatan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405"
+  },
+  {
+    "id": "940520",
+    "kode": "94.05.20",
+    "kode_tanpa_titik": "940520",
+    "nama": "OMUKIA",
+    "nama_normal": "Omukia",
+    "level": "kecamatan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405"
+  },
+  {
+    "id": "940522",
+    "kode": "94.05.22",
+    "kode_tanpa_titik": "940522",
+    "nama": "ONERI",
+    "nama_normal": "Oneri",
+    "level": "kecamatan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405"
+  },
+  {
+    "id": "940505",
+    "kode": "94.05.05",
+    "kode_tanpa_titik": "940505",
+    "nama": "POGOMA",
+    "nama_normal": "Pogoma",
+    "level": "kecamatan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405"
+  },
+  {
+    "id": "940506",
+    "kode": "94.05.06",
+    "kode_tanpa_titik": "940506",
+    "nama": "SINAK",
+    "nama_normal": "Sinak",
+    "level": "kecamatan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405"
+  },
+  {
+    "id": "940515",
+    "kode": "94.05.15",
+    "kode_tanpa_titik": "940515",
+    "nama": "SINAK BARAT",
+    "nama_normal": "Sinak Barat",
+    "level": "kecamatan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405"
+  },
+  {
+    "id": "940502",
+    "kode": "94.05.02",
+    "kode_tanpa_titik": "940502",
+    "nama": "WANGBE",
+    "nama_normal": "Wangbe",
+    "level": "kecamatan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405"
+  },
+  {
+    "id": "940517",
+    "kode": "94.05.17",
+    "kode_tanpa_titik": "940517",
+    "nama": "YUGUMUAK",
+    "nama_normal": "Yugumuak",
+    "level": "kecamatan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405"
+  }
+]

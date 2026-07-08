@@ -1,0 +1,80 @@
+[
+  {
+    "id": "9601102014",
+    "kode": "96.01.10.2014",
+    "kode_tanpa_titik": "9601102014",
+    "nama": "KLAIN",
+    "nama_normal": "Klain",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960110",
+    "pos_code": "98453"
+  },
+  {
+    "id": "9601102012",
+    "kode": "96.01.10.2012",
+    "kode_tanpa_titik": "9601102012",
+    "nama": "KLAMINTU",
+    "nama_normal": "Klamintu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960110",
+    "pos_code": "98453"
+  },
+  {
+    "id": "9601102004",
+    "kode": "96.01.10.2004",
+    "kode_tanpa_titik": "9601102004",
+    "nama": "MALADOFOK",
+    "nama_normal": "Maladofok",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960110",
+    "pos_code": "98453"
+  },
+  {
+    "id": "9601102011",
+    "kode": "96.01.10.2011",
+    "kode_tanpa_titik": "9601102011",
+    "nama": "SAMUSA",
+    "nama_normal": "Samusa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960110",
+    "pos_code": "98453"
+  },
+  {
+    "id": "9601102001",
+    "kode": "96.01.10.2001",
+    "kode_tanpa_titik": "9601102001",
+    "nama": "SAYOSA",
+    "nama_normal": "Sayosa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960110",
+    "pos_code": "98453"
+  },
+  {
+    "id": "9601102006",
+    "kode": "96.01.10.2006",
+    "kode_tanpa_titik": "9601102006",
+    "nama": "YORBES",
+    "nama_normal": "Yorbes",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960110",
+    "pos_code": "98453"
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1308132003",
+    "kode": "13.08.13.2003",
+    "kode_tanpa_titik": "1308132003",
+    "nama": "BINJAI",
+    "nama_normal": "Binjai",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1308",
+    "kecamatan_id": "130813",
+    "pos_code": "26358"
+  },
+  {
+    "id": "1308132002",
+    "kode": "13.08.13.2002",
+    "kode_tanpa_titik": "1308132002",
+    "nama": "LADANG PANJANG",
+    "nama_normal": "Ladang Panjang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1308",
+    "kecamatan_id": "130813",
+    "pos_code": "26358"
+  },
+  {
+    "id": "1308132005",
+    "kode": "13.08.13.2005",
+    "kode_tanpa_titik": "1308132005",
+    "nama": "LADANG PANJANG BARAT",
+    "nama_normal": "Ladang Panjang Barat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1308",
+    "kecamatan_id": "130813",
+    "pos_code": "26358"
+  },
+  {
+    "id": "1308132001",
+    "kode": "13.08.13.2001",
+    "kode_tanpa_titik": "1308132001",
+    "nama": "MALAMPAH",
+    "nama_normal": "Malampah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1308",
+    "kecamatan_id": "130813",
+    "pos_code": "26358"
+  },
+  {
+    "id": "1308132004",
+    "kode": "13.08.13.2004",
+    "kode_tanpa_titik": "1308132004",
+    "nama": "MALAMPAH BARAT",
+    "nama_normal": "Malampah Barat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1308",
+    "kecamatan_id": "130813",
+    "pos_code": "26358"
+  }
+]

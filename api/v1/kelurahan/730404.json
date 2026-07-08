@@ -1,0 +1,80 @@
+[
+  {
+    "id": "7304042009",
+    "kode": "73.04.04.2009",
+    "kode_tanpa_titik": "7304042009",
+    "nama": "KALUKU",
+    "nama_normal": "Kaluku",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7304",
+    "kecamatan_id": "730404",
+    "pos_code": "92360"
+  },
+  {
+    "id": "7304042003",
+    "kode": "73.04.04.2003",
+    "kode_tanpa_titik": "7304042003",
+    "nama": "MACCINIBAJI",
+    "nama_normal": "Maccinibaji",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7304",
+    "kecamatan_id": "730404",
+    "pos_code": "92360"
+  },
+  {
+    "id": "7304041001",
+    "kode": "73.04.04.1001",
+    "kode_tanpa_titik": "7304041001",
+    "nama": "TOGO-TOGO",
+    "nama_normal": "Togo-togo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7304",
+    "kecamatan_id": "730404",
+    "pos_code": "92360"
+  },
+  {
+    "id": "7304041002",
+    "kode": "73.04.04.1002",
+    "kode_tanpa_titik": "7304041002",
+    "nama": "BONTO RAYA (BONTORAYA)",
+    "nama_normal": "Bonto Raya (bontoraya)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7304",
+    "kecamatan_id": "730404",
+    "pos_code": "92360"
+  },
+  {
+    "id": "7304042014",
+    "kode": "73.04.04.2014",
+    "kode_tanpa_titik": "7304042014",
+    "nama": "BUNGENG",
+    "nama_normal": "Bungeng",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7304",
+    "kecamatan_id": "730404",
+    "pos_code": "92360"
+  },
+  {
+    "id": "7304042008",
+    "kode": "73.04.04.2008",
+    "kode_tanpa_titik": "7304042008",
+    "nama": "CAMBA-CAMBA",
+    "nama_normal": "Camba-camba",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7304",
+    "kecamatan_id": "730404",
+    "pos_code": "92360"
+  }
+]

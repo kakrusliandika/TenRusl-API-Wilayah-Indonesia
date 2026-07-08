@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3208252002",
+    "kode": "32.08.25.2002",
+    "kode_tanpa_titik": "3208252002",
+    "nama": "BUNGURBERES",
+    "nama_normal": "Bungurberes",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3208",
+    "kecamatan_id": "320825",
+    "pos_code": "45585"
+  },
+  {
+    "id": "3208252003",
+    "kode": "32.08.25.2003",
+    "kode_tanpa_titik": "3208252003",
+    "nama": "CILEBAK",
+    "nama_normal": "Cilebak",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3208",
+    "kecamatan_id": "320825",
+    "pos_code": "45585"
+  },
+  {
+    "id": "3208252007",
+    "kode": "32.08.25.2007",
+    "kode_tanpa_titik": "3208252007",
+    "nama": "CILIMUSARI",
+    "nama_normal": "Cilimusari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3208",
+    "kecamatan_id": "320825",
+    "pos_code": "45585"
+  },
+  {
+    "id": "3208252004",
+    "kode": "32.08.25.2004",
+    "kode_tanpa_titik": "3208252004",
+    "nama": "JALATRANG",
+    "nama_normal": "Jalatrang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3208",
+    "kecamatan_id": "320825",
+    "pos_code": "45585"
+  },
+  {
+    "id": "3208252001",
+    "kode": "32.08.25.2001",
+    "kode_tanpa_titik": "3208252001",
+    "nama": "LEGOKHERANG",
+    "nama_normal": "Legokherang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3208",
+    "kecamatan_id": "320825",
+    "pos_code": "45585"
+  },
+  {
+    "id": "3208252006",
+    "kode": "32.08.25.2006",
+    "kode_tanpa_titik": "3208252006",
+    "nama": "MADAPAJAYA (MANDAPAJAYA)",
+    "nama_normal": "Madapajaya (mandapajaya)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3208",
+    "kecamatan_id": "320825",
+    "pos_code": "45585"
+  },
+  {
+    "id": "3208252005",
+    "kode": "32.08.25.2005",
+    "kode_tanpa_titik": "3208252005",
+    "nama": "PATALA",
+    "nama_normal": "Patala",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3208",
+    "kecamatan_id": "320825",
+    "pos_code": "45585"
+  }
+]

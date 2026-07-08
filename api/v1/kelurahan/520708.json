@@ -1,0 +1,67 @@
+[
+  {
+    "id": "5207082002",
+    "kode": "52.07.08.2002",
+    "kode_tanpa_titik": "5207082002",
+    "nama": "BENETE",
+    "nama_normal": "Benete",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5207",
+    "kecamatan_id": "520708",
+    "pos_code": "84459"
+  },
+  {
+    "id": "5207082003",
+    "kode": "52.07.08.2003",
+    "kode_tanpa_titik": "5207082003",
+    "nama": "BUKIT DAMAI",
+    "nama_normal": "Bukit Damai",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5207",
+    "kecamatan_id": "520708",
+    "pos_code": "84459"
+  },
+  {
+    "id": "5207082001",
+    "kode": "52.07.08.2001",
+    "kode_tanpa_titik": "5207082001",
+    "nama": "MALUK",
+    "nama_normal": "Maluk",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5207",
+    "kecamatan_id": "520708",
+    "pos_code": "84459"
+  },
+  {
+    "id": "5207082004",
+    "kode": "52.07.08.2004",
+    "kode_tanpa_titik": "5207082004",
+    "nama": "MANTUN",
+    "nama_normal": "Mantun",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5207",
+    "kecamatan_id": "520708",
+    "pos_code": "84459"
+  },
+  {
+    "id": "5207082005",
+    "kode": "52.07.08.2005",
+    "kode_tanpa_titik": "5207082005",
+    "nama": "PASIR PUTIH",
+    "nama_normal": "Pasir Putih",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5207",
+    "kecamatan_id": "520708",
+    "pos_code": "84459"
+  }
+]

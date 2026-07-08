@@ -1,0 +1,80 @@
+[
+  {
+    "id": "9508292004",
+    "kode": "95.08.29.2004",
+    "kode_tanpa_titik": "9508292004",
+    "nama": "LUAREN",
+    "nama_normal": "Luaren",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9508",
+    "kecamatan_id": "950829",
+    "pos_code": "99917"
+  },
+  {
+    "id": "9508292001",
+    "kode": "95.08.29.2001",
+    "kode_tanpa_titik": "9508292001",
+    "nama": "MULI",
+    "nama_normal": "Muli",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9508",
+    "kecamatan_id": "950829",
+    "pos_code": "99917"
+  },
+  {
+    "id": "9508292002",
+    "kode": "95.08.29.2002",
+    "kode_tanpa_titik": "9508292002",
+    "nama": "TINIGELE",
+    "nama_normal": "Tinigele",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9508",
+    "kecamatan_id": "950829",
+    "pos_code": "99917"
+  },
+  {
+    "id": "9508292005",
+    "kode": "95.08.29.2005",
+    "kode_tanpa_titik": "9508292005",
+    "nama": "WANGUN",
+    "nama_normal": "Wangun",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9508",
+    "kecamatan_id": "950829",
+    "pos_code": "99917"
+  },
+  {
+    "id": "9508292003",
+    "kode": "95.08.29.2003",
+    "kode_tanpa_titik": "9508292003",
+    "nama": "WUONE",
+    "nama_normal": "Wuone",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9508",
+    "kecamatan_id": "950829",
+    "pos_code": "99917"
+  },
+  {
+    "id": "9508292006",
+    "kode": "95.08.29.2006",
+    "kode_tanpa_titik": "9508292006",
+    "nama": "WUTPAGA",
+    "nama_normal": "Wutpaga",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9508",
+    "kecamatan_id": "950829",
+    "pos_code": "99917"
+  }
+]

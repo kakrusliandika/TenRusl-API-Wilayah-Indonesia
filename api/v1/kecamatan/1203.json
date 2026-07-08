@@ -1,0 +1,152 @@
+[
+  {
+    "id": "120314",
+    "kode": "12.03.14",
+    "kode_tanpa_titik": "120314",
+    "nama": "ARSE",
+    "nama_normal": "Arse",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1203"
+  },
+  {
+    "id": "120301",
+    "kode": "12.03.01",
+    "kode_tanpa_titik": "120301",
+    "nama": "ANGKOLA BARAT",
+    "nama_normal": "Angkola Barat",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1203"
+  },
+  {
+    "id": "120332",
+    "kode": "12.03.32",
+    "kode_tanpa_titik": "120332",
+    "nama": "ANGKOLA MUARA TAIS",
+    "nama_normal": "Angkola Muara Tais",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1203"
+  },
+  {
+    "id": "120331",
+    "kode": "12.03.31",
+    "kode_tanpa_titik": "120331",
+    "nama": "ANGKOLA SANGKUNUR",
+    "nama_normal": "Angkola Sangkunur",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1203"
+  },
+  {
+    "id": "120306",
+    "kode": "12.03.06",
+    "kode_tanpa_titik": "120306",
+    "nama": "ANGKOLA SELATAN",
+    "nama_normal": "Angkola Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1203"
+  },
+  {
+    "id": "120303",
+    "kode": "12.03.03",
+    "kode_tanpa_titik": "120303",
+    "nama": "ANGKOLA TIMUR",
+    "nama_normal": "Angkola Timur",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1203"
+  },
+  {
+    "id": "120307",
+    "kode": "12.03.07",
+    "kode_tanpa_titik": "120307",
+    "nama": "BATANG ANGKOLA",
+    "nama_normal": "Batang Angkola",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1203"
+  },
+  {
+    "id": "120302",
+    "kode": "12.03.02",
+    "kode_tanpa_titik": "120302",
+    "nama": "BATANG TORU",
+    "nama_normal": "Batang Toru",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1203"
+  },
+  {
+    "id": "120322",
+    "kode": "12.03.22",
+    "kode_tanpa_titik": "120322",
+    "nama": "AEK BILAH",
+    "nama_normal": "Aek Bilah",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1203"
+  },
+  {
+    "id": "120320",
+    "kode": "12.03.20",
+    "kode_tanpa_titik": "120320",
+    "nama": "MARANCAR",
+    "nama_normal": "Marancar",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1203"
+  },
+  {
+    "id": "120329",
+    "kode": "12.03.29",
+    "kode_tanpa_titik": "120329",
+    "nama": "MUARA BATANG TORU",
+    "nama_normal": "Muara Batang Toru",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1203"
+  },
+  {
+    "id": "120305",
+    "kode": "12.03.05",
+    "kode_tanpa_titik": "120305",
+    "nama": "SAIPAR DOLOK HOLE",
+    "nama_normal": "Saipar Dolok Hole",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1203"
+  },
+  {
+    "id": "120321",
+    "kode": "12.03.21",
+    "kode_tanpa_titik": "120321",
+    "nama": "SAYUR MATINGGI",
+    "nama_normal": "Sayur Matinggi",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1203"
+  },
+  {
+    "id": "120304",
+    "kode": "12.03.04",
+    "kode_tanpa_titik": "120304",
+    "nama": "SIPIROK",
+    "nama_normal": "Sipirok",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1203"
+  },
+  {
+    "id": "120330",
+    "kode": "12.03.30",
+    "kode_tanpa_titik": "120330",
+    "nama": "TANO TOMBANGAN ANGKOLA",
+    "nama_normal": "Tano Tombangan Angkola",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1203"
+  }
+]

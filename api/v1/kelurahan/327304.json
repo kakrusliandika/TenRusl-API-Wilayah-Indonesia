@@ -1,0 +1,67 @@
+[
+  {
+    "id": "3273041004",
+    "kode": "32.73.04.1004",
+    "kode_tanpa_titik": "3273041004",
+    "nama": "BABAKAN ASIH",
+    "nama_normal": "Babakan Asih",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327304",
+    "pos_code": "40232"
+  },
+  {
+    "id": "3273041002",
+    "kode": "32.73.04.1002",
+    "kode_tanpa_titik": "3273041002",
+    "nama": "BABAKAN TAROGONG",
+    "nama_normal": "Babakan Tarogong",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327304",
+    "pos_code": "40232"
+  },
+  {
+    "id": "3273041003",
+    "kode": "32.73.04.1003",
+    "kode_tanpa_titik": "3273041003",
+    "nama": "JAMIKA",
+    "nama_normal": "Jamika",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327304",
+    "pos_code": "40231"
+  },
+  {
+    "id": "3273041001",
+    "kode": "32.73.04.1001",
+    "kode_tanpa_titik": "3273041001",
+    "nama": "KOPO",
+    "nama_normal": "Kopo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327304",
+    "pos_code": "40233"
+  },
+  {
+    "id": "3273041005",
+    "kode": "32.73.04.1005",
+    "kode_tanpa_titik": "3273041005",
+    "nama": "SUKA ASIH",
+    "nama_normal": "Suka Asih",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327304",
+    "pos_code": "40231"
+  }
+]

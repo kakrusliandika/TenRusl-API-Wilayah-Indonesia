@@ -1,0 +1,93 @@
+[
+  {
+    "id": "7103112005",
+    "kode": "71.03.11.2005",
+    "kode_tanpa_titik": "7103112005",
+    "nama": "DALAKO BEMBANEHE (DALAKO BEMBANAHE)",
+    "nama_normal": "Dalako Bembanehe (dalako Bembanahe)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7103",
+    "kecamatan_id": "710311",
+    "pos_code": "95851"
+  },
+  {
+    "id": "7103112002",
+    "kode": "71.03.11.2002",
+    "kode_tanpa_titik": "7103112002",
+    "nama": "KAHAKITANG",
+    "nama_normal": "Kahakitang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7103",
+    "kecamatan_id": "710311",
+    "pos_code": "95851"
+  },
+  {
+    "id": "7103112001",
+    "kode": "71.03.11.2001",
+    "kode_tanpa_titik": "7103112001",
+    "nama": "KALAMA",
+    "nama_normal": "Kalama",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7103",
+    "kecamatan_id": "710311",
+    "pos_code": "95851"
+  },
+  {
+    "id": "7103112003",
+    "kode": "71.03.11.2003",
+    "kode_tanpa_titik": "7103112003",
+    "nama": "MAHENGGETANG (MAHENGETANG)",
+    "nama_normal": "Mahenggetang (mahengetang)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7103",
+    "kecamatan_id": "710311",
+    "pos_code": "95851"
+  },
+  {
+    "id": "7103112004",
+    "kode": "71.03.11.2004",
+    "kode_tanpa_titik": "7103112004",
+    "nama": "PARA",
+    "nama_normal": "Para",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7103",
+    "kecamatan_id": "710311",
+    "pos_code": "95851"
+  },
+  {
+    "id": "7103112007",
+    "kode": "71.03.11.2007",
+    "kode_tanpa_titik": "7103112007",
+    "nama": "PARA I",
+    "nama_normal": "Para I",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7103",
+    "kecamatan_id": "710311",
+    "pos_code": "95851"
+  },
+  {
+    "id": "7103112006",
+    "kode": "71.03.11.2006",
+    "kode_tanpa_titik": "7103112006",
+    "nama": "TALEKO BATUSAIKI",
+    "nama_normal": "Taleko Batusaiki",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7103",
+    "kecamatan_id": "710311",
+    "pos_code": "95851"
+  }
+]

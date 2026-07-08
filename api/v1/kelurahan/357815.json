@@ -1,0 +1,67 @@
+[
+  {
+    "id": "3578151004",
+    "kode": "35.78.15.1004",
+    "kode_tanpa_titik": "3578151004",
+    "nama": "DUPAK",
+    "nama_normal": "Dupak",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357815",
+    "pos_code": "60179"
+  },
+  {
+    "id": "3578151002",
+    "kode": "35.78.15.1002",
+    "kode_tanpa_titik": "3578151002",
+    "nama": "KEMAYORAN",
+    "nama_normal": "Kemayoran",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357815",
+    "pos_code": "60176"
+  },
+  {
+    "id": "3578151001",
+    "kode": "35.78.15.1001",
+    "kode_tanpa_titik": "3578151001",
+    "nama": "KREMBANGAN SELATAN",
+    "nama_normal": "Krembangan Selatan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357815",
+    "pos_code": "60175"
+  },
+  {
+    "id": "3578151005",
+    "kode": "35.78.15.1005",
+    "kode_tanpa_titik": "3578151005",
+    "nama": "MOROKREMBANGAN (MORO KREMBANGAN)",
+    "nama_normal": "Morokrembangan (moro Krembangan)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357815",
+    "pos_code": "60178"
+  },
+  {
+    "id": "3578151003",
+    "kode": "35.78.15.1003",
+    "kode_tanpa_titik": "3578151003",
+    "nama": "PERAK BARAT",
+    "nama_normal": "Perak Barat",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357815",
+    "pos_code": "60177"
+  }
+]

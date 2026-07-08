@@ -1,0 +1,93 @@
+[
+  {
+    "id": "2105042007",
+    "kode": "21.05.04.2007",
+    "kode_tanpa_titik": "2105042007",
+    "nama": "AIR BINI",
+    "nama_normal": "Air Bini",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2105",
+    "kecamatan_id": "210504",
+    "pos_code": "29790"
+  },
+  {
+    "id": "2105042001",
+    "kode": "21.05.04.2001",
+    "kode_tanpa_titik": "2105042001",
+    "nama": "KIABU",
+    "nama_normal": "Kiabu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2105",
+    "kecamatan_id": "210504",
+    "pos_code": "29790"
+  },
+  {
+    "id": "2105042006",
+    "kode": "21.05.04.2006",
+    "kode_tanpa_titik": "2105042006",
+    "nama": "LINGAI",
+    "nama_normal": "Lingai",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2105",
+    "kecamatan_id": "210504",
+    "pos_code": "29790"
+  },
+  {
+    "id": "2105042003",
+    "kode": "21.05.04.2003",
+    "kode_tanpa_titik": "2105042003",
+    "nama": "MENGKAIT",
+    "nama_normal": "Mengkait",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2105",
+    "kecamatan_id": "210504",
+    "pos_code": "29790"
+  },
+  {
+    "id": "2105042002",
+    "kode": "21.05.04.2002",
+    "kode_tanpa_titik": "2105042002",
+    "nama": "TELAGA",
+    "nama_normal": "Telaga",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2105",
+    "kecamatan_id": "210504",
+    "pos_code": "29790"
+  },
+  {
+    "id": "2105042005",
+    "kode": "21.05.04.2005",
+    "kode_tanpa_titik": "2105042005",
+    "nama": "TELAGA KECIL",
+    "nama_normal": "Telaga Kecil",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2105",
+    "kecamatan_id": "210504",
+    "pos_code": "29790"
+  },
+  {
+    "id": "2105042004",
+    "kode": "21.05.04.2004",
+    "kode_tanpa_titik": "2105042004",
+    "nama": "TIANGAU",
+    "nama_normal": "Tiangau",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2105",
+    "kecamatan_id": "210504",
+    "pos_code": "29790"
+  }
+]

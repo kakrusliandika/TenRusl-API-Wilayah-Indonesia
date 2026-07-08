@@ -1,0 +1,80 @@
+[
+  {
+    "id": "6403102002",
+    "kode": "64.03.10.2002",
+    "kode_tanpa_titik": "6403102002",
+    "nama": "TABALAR MUARA",
+    "nama_normal": "Tabalar Muara",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6403",
+    "kecamatan_id": "640310",
+    "pos_code": "77374"
+  },
+  {
+    "id": "6403102004",
+    "kode": "64.03.10.2004",
+    "kode_tanpa_titik": "6403102004",
+    "nama": "TABALAR ULU",
+    "nama_normal": "Tabalar Ulu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6403",
+    "kecamatan_id": "640310",
+    "pos_code": "77374"
+  },
+  {
+    "id": "6403102003",
+    "kode": "64.03.10.2003",
+    "kode_tanpa_titik": "6403102003",
+    "nama": "TUBAAN",
+    "nama_normal": "Tubaan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6403",
+    "kecamatan_id": "640310",
+    "pos_code": "77374"
+  },
+  {
+    "id": "6403102006",
+    "kode": "64.03.10.2006",
+    "kode_tanpa_titik": "6403102006",
+    "nama": "BUYUNG-BUYUNG (RADAK)",
+    "nama_normal": "Buyung-buyung (radak)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6403",
+    "kecamatan_id": "640310",
+    "pos_code": "77374"
+  },
+  {
+    "id": "6403102007",
+    "kode": "64.03.10.2007",
+    "kode_tanpa_titik": "6403102007",
+    "nama": "HARAPAN MAJU",
+    "nama_normal": "Harapan Maju",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6403",
+    "kecamatan_id": "640310",
+    "pos_code": "77374"
+  },
+  {
+    "id": "6403102005",
+    "kode": "64.03.10.2005",
+    "kode_tanpa_titik": "6403102005",
+    "nama": "SEMURUT",
+    "nama_normal": "Semurut",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6403",
+    "kecamatan_id": "640310",
+    "pos_code": "77374"
+  }
+]

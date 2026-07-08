@@ -1,0 +1,80 @@
+[
+  {
+    "id": "7408132003",
+    "kode": "74.08.13.2003",
+    "kode_tanpa_titik": "7408132003",
+    "nama": "KATOI",
+    "nama_normal": "Katoi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7408",
+    "kecamatan_id": "740813",
+    "pos_code": "93913"
+  },
+  {
+    "id": "7408132006",
+    "kode": "74.08.13.2006",
+    "kode_tanpa_titik": "7408132006",
+    "nama": "LAMBUNO",
+    "nama_normal": "Lambuno",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7408",
+    "kecamatan_id": "740813",
+    "pos_code": "93916"
+  },
+  {
+    "id": "7408132001",
+    "kode": "74.08.13.2001",
+    "kode_tanpa_titik": "7408132001",
+    "nama": "LANIPA-NIPA",
+    "nama_normal": "Lanipa-nipa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7408",
+    "kecamatan_id": "740813",
+    "pos_code": "93916"
+  },
+  {
+    "id": "7408132005",
+    "kode": "74.08.13.2005",
+    "kode_tanpa_titik": "7408132005",
+    "nama": "MARUGE",
+    "nama_normal": "Maruge",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7408",
+    "kecamatan_id": "740813",
+    "pos_code": "93914"
+  },
+  {
+    "id": "7408132004",
+    "kode": "74.08.13.2004",
+    "kode_tanpa_titik": "7408132004",
+    "nama": "SIMBULA",
+    "nama_normal": "Simbula",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7408",
+    "kecamatan_id": "740813",
+    "pos_code": "93914"
+  },
+  {
+    "id": "7408132002",
+    "kode": "74.08.13.2002",
+    "kode_tanpa_titik": "7408132002",
+    "nama": "UJUNG TOBAKU (TOBAKO)",
+    "nama_normal": "Ujung Tobaku (tobako)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7408",
+    "kecamatan_id": "740813",
+    "pos_code": "93916"
+  }
+]

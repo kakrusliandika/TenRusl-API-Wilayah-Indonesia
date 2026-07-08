@@ -1,0 +1,93 @@
+[
+  {
+    "id": "7605062007",
+    "kode": "76.05.06.2007",
+    "kode_tanpa_titik": "7605062007",
+    "nama": "AWO",
+    "nama_normal": "Awo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7605",
+    "kecamatan_id": "760506",
+    "pos_code": "91450"
+  },
+  {
+    "id": "7605062006",
+    "kode": "76.05.06.2006",
+    "kode_tanpa_titik": "7605062006",
+    "nama": "MANYAMBA",
+    "nama_normal": "Manyamba",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7605",
+    "kecamatan_id": "760506",
+    "pos_code": "91450"
+  },
+  {
+    "id": "7605062001",
+    "kode": "76.05.06.2001",
+    "kode_tanpa_titik": "7605062001",
+    "nama": "SEPPONG",
+    "nama_normal": "Seppong",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7605",
+    "kecamatan_id": "760506",
+    "pos_code": "91450"
+  },
+  {
+    "id": "7605062004",
+    "kode": "76.05.06.2004",
+    "kode_tanpa_titik": "7605062004",
+    "nama": "TALLAMBALAO",
+    "nama_normal": "Tallambalao",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7605",
+    "kecamatan_id": "760506",
+    "pos_code": "91450"
+  },
+  {
+    "id": "7605062002",
+    "kode": "76.05.06.2002",
+    "kode_tanpa_titik": "7605062002",
+    "nama": "TAMMERODO",
+    "nama_normal": "Tammerodo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7605",
+    "kecamatan_id": "760506",
+    "pos_code": "91450"
+  },
+  {
+    "id": "7605062005",
+    "kode": "76.05.06.2005",
+    "kode_tanpa_titik": "7605062005",
+    "nama": "TAMMERODO UTARA",
+    "nama_normal": "Tammerodo Utara",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7605",
+    "kecamatan_id": "760506",
+    "pos_code": "91450"
+  },
+  {
+    "id": "7605062003",
+    "kode": "76.05.06.2003",
+    "kode_tanpa_titik": "7605062003",
+    "nama": "ULIDANG",
+    "nama_normal": "Ulidang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7605",
+    "kecamatan_id": "760506",
+    "pos_code": "91450"
+  }
+]

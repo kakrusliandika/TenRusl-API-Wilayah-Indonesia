@@ -1,0 +1,142 @@
+[
+  {
+    "id": "332112",
+    "kode": "33.21.12",
+    "kode_tanpa_titik": "332112",
+    "nama": "BONANG",
+    "nama_normal": "Bonang",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3321"
+  },
+  {
+    "id": "332111",
+    "kode": "33.21.11",
+    "kode_tanpa_titik": "332111",
+    "nama": "DEMAK",
+    "nama_normal": "Demak",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3321"
+  },
+  {
+    "id": "332107",
+    "kode": "33.21.07",
+    "kode_tanpa_titik": "332107",
+    "nama": "DEMPET",
+    "nama_normal": "Dempet",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3321"
+  },
+  {
+    "id": "332103",
+    "kode": "33.21.03",
+    "kode_tanpa_titik": "332103",
+    "nama": "GUNTUR",
+    "nama_normal": "Guntur",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3321"
+  },
+  {
+    "id": "332108",
+    "kode": "33.21.08",
+    "kode_tanpa_titik": "332108",
+    "nama": "GAJAH",
+    "nama_normal": "Gajah",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3321"
+  },
+  {
+    "id": "332114",
+    "kode": "33.21.14",
+    "kode_tanpa_titik": "332114",
+    "nama": "KEBONAGUNG",
+    "nama_normal": "Kebonagung",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3321"
+  },
+  {
+    "id": "332109",
+    "kode": "33.21.09",
+    "kode_tanpa_titik": "332109",
+    "nama": "KARANGANYAR",
+    "nama_normal": "Karanganyar",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3321"
+  },
+  {
+    "id": "332105",
+    "kode": "33.21.05",
+    "kode_tanpa_titik": "332105",
+    "nama": "KARANGTENGAH (KARANG TENGAH)",
+    "nama_normal": "Karangtengah (karang Tengah)",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3321"
+  },
+  {
+    "id": "332102",
+    "kode": "33.21.02",
+    "kode_tanpa_titik": "332102",
+    "nama": "KARANGAWEN",
+    "nama_normal": "Karangawen",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3321"
+  },
+  {
+    "id": "332101",
+    "kode": "33.21.01",
+    "kode_tanpa_titik": "332101",
+    "nama": "MRANGGEN",
+    "nama_normal": "Mranggen",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3321"
+  },
+  {
+    "id": "332110",
+    "kode": "33.21.10",
+    "kode_tanpa_titik": "332110",
+    "nama": "MIJEN",
+    "nama_normal": "Mijen",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3321"
+  },
+  {
+    "id": "332104",
+    "kode": "33.21.04",
+    "kode_tanpa_titik": "332104",
+    "nama": "SAYUNG",
+    "nama_normal": "Sayung",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3321"
+  },
+  {
+    "id": "332113",
+    "kode": "33.21.13",
+    "kode_tanpa_titik": "332113",
+    "nama": "WEDUNG",
+    "nama_normal": "Wedung",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3321"
+  },
+  {
+    "id": "332106",
+    "kode": "33.21.06",
+    "kode_tanpa_titik": "332106",
+    "nama": "WONOSALAM",
+    "nama_normal": "Wonosalam",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3321"
+  }
+]

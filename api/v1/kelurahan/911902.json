@@ -1,0 +1,67 @@
+[
+  {
+    "id": "9119022010",
+    "kode": "91.19.02.2010",
+    "kode_tanpa_titik": "9119022010",
+    "nama": "FANJUR",
+    "nama_normal": "Fanjur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9119",
+    "kecamatan_id": "911902",
+    "pos_code": "98582"
+  },
+  {
+    "id": "9119022009",
+    "kode": "91.19.02.2009",
+    "kode_tanpa_titik": "9119022009",
+    "nama": "KOBARI JAYA",
+    "nama_normal": "Kobari Jaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9119",
+    "kecamatan_id": "911902",
+    "pos_code": "98582"
+  },
+  {
+    "id": "9119022015",
+    "kode": "91.19.02.2015",
+    "kode_tanpa_titik": "9119022015",
+    "nama": "PUWERI",
+    "nama_normal": "Puweri",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9119",
+    "kecamatan_id": "911902",
+    "pos_code": "98582"
+  },
+  {
+    "id": "9119022008",
+    "kode": "91.19.02.2008",
+    "kode_tanpa_titik": "9119022008",
+    "nama": "WARBOR",
+    "nama_normal": "Warbor",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9119",
+    "kecamatan_id": "911902",
+    "pos_code": "98582"
+  },
+  {
+    "id": "9119022003",
+    "kode": "91.19.02.2003",
+    "kode_tanpa_titik": "9119022003",
+    "nama": "WARSA",
+    "nama_normal": "Warsa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9119",
+    "kecamatan_id": "911902",
+    "pos_code": "98582"
+  }
+]

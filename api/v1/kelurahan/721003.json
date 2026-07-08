@@ -1,0 +1,67 @@
+[
+  {
+    "id": "7210032005",
+    "kode": "72.10.03.2005",
+    "kode_tanpa_titik": "7210032005",
+    "nama": "BULILI",
+    "nama_normal": "Bulili",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7210",
+    "kecamatan_id": "721003",
+    "pos_code": "94365"
+  },
+  {
+    "id": "7210032003",
+    "kode": "72.10.03.2003",
+    "kode_tanpa_titik": "7210032003",
+    "nama": "KADIDIA",
+    "nama_normal": "Kadidia",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7210",
+    "kecamatan_id": "721003",
+    "pos_code": "94365"
+  },
+  {
+    "id": "7210032001",
+    "kode": "72.10.03.2001",
+    "kode_tanpa_titik": "7210032001",
+    "nama": "KAMARORA A",
+    "nama_normal": "Kamarora A",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7210",
+    "kecamatan_id": "721003",
+    "pos_code": "94365"
+  },
+  {
+    "id": "7210032002",
+    "kode": "72.10.03.2002",
+    "kode_tanpa_titik": "7210032002",
+    "nama": "KAMARORA B",
+    "nama_normal": "Kamarora B",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7210",
+    "kecamatan_id": "721003",
+    "pos_code": "94365"
+  },
+  {
+    "id": "7210032004",
+    "kode": "72.10.03.2004",
+    "kode_tanpa_titik": "7210032004",
+    "nama": "SOPU",
+    "nama_normal": "Sopu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7210",
+    "kecamatan_id": "721003",
+    "pos_code": "94365"
+  }
+]

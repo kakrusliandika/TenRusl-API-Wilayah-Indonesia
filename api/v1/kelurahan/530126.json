@@ -1,0 +1,67 @@
+[
+  {
+    "id": "5301262002",
+    "kode": "53.01.26.2002",
+    "kode_tanpa_titik": "5301262002",
+    "nama": "KIFU",
+    "nama_normal": "Kifu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5301",
+    "kecamatan_id": "530126",
+    "pos_code": "85375"
+  },
+  {
+    "id": "5301262005",
+    "kode": "53.01.26.2005",
+    "kode_tanpa_titik": "5301262005",
+    "nama": "NETEMNANU (NATEMNANU / NATUMMANU)",
+    "nama_normal": "Netemnanu (natemnanu / Natummanu)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5301",
+    "kecamatan_id": "530126",
+    "pos_code": "85375"
+  },
+  {
+    "id": "5301262003",
+    "kode": "53.01.26.2003",
+    "kode_tanpa_titik": "5301262003",
+    "nama": "NETEMNANU SELATAN",
+    "nama_normal": "Netemnanu Selatan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5301",
+    "kecamatan_id": "530126",
+    "pos_code": "85375"
+  },
+  {
+    "id": "5301262004",
+    "kode": "53.01.26.2004",
+    "kode_tanpa_titik": "5301262004",
+    "nama": "NETEMNANU UTARA",
+    "nama_normal": "Netemnanu Utara",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5301",
+    "kecamatan_id": "530126",
+    "pos_code": "85375"
+  },
+  {
+    "id": "5301262001",
+    "kode": "53.01.26.2001",
+    "kode_tanpa_titik": "5301262001",
+    "nama": "NUNUANAH",
+    "nama_normal": "Nunuanah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5301",
+    "kecamatan_id": "530126",
+    "pos_code": "85375"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "7571011008",
+    "kode": "75.71.01.1008",
+    "kode_tanpa_titik": "7571011008",
+    "nama": "BULADU",
+    "nama_normal": "Buladu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7571",
+    "kecamatan_id": "757101",
+    "pos_code": "96136"
+  },
+  {
+    "id": "7571011004",
+    "kode": "75.71.01.1004",
+    "kode_tanpa_titik": "7571011004",
+    "nama": "BULIIDE",
+    "nama_normal": "Buliide",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7571",
+    "kecamatan_id": "757101",
+    "pos_code": "96133"
+  },
+  {
+    "id": "7571011001",
+    "kode": "75.71.01.1001",
+    "kode_tanpa_titik": "7571011001",
+    "nama": "DEMBE I",
+    "nama_normal": "Dembe I",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7571",
+    "kecamatan_id": "757101",
+    "pos_code": "96131"
+  },
+  {
+    "id": "7571011002",
+    "kode": "75.71.01.1002",
+    "kode_tanpa_titik": "7571011002",
+    "nama": "LEKOBALO",
+    "nama_normal": "Lekobalo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7571",
+    "kecamatan_id": "757101",
+    "pos_code": "96131"
+  },
+  {
+    "id": "7571011006",
+    "kode": "75.71.01.1006",
+    "kode_tanpa_titik": "7571011006",
+    "nama": "MOLOSIFAT W (MOLOSIPAT W)",
+    "nama_normal": "Molosifat W (molosipat W)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7571",
+    "kecamatan_id": "757101",
+    "pos_code": "96134"
+  },
+  {
+    "id": "7571011003",
+    "kode": "75.71.01.1003",
+    "kode_tanpa_titik": "7571011003",
+    "nama": "PILOLODAA",
+    "nama_normal": "Pilolodaa",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7571",
+    "kecamatan_id": "757101",
+    "pos_code": "96132"
+  },
+  {
+    "id": "7571011005",
+    "kode": "75.71.01.1005",
+    "kode_tanpa_titik": "7571011005",
+    "nama": "TENILO",
+    "nama_normal": "Tenilo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7571",
+    "kecamatan_id": "757101",
+    "pos_code": "96133"
+  }
+]

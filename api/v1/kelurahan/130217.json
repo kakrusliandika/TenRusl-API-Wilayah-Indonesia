@@ -1,0 +1,41 @@
+[
+  {
+    "id": "1302172002",
+    "kode": "13.02.17.2002",
+    "kode_tanpa_titik": "1302172002",
+    "nama": "SARIAK ALAHAN TIGO (SARIK ALAHAN TIGO)",
+    "nama_normal": "Sariak Alahan Tigo (sarik Alahan Tigo)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1302",
+    "kecamatan_id": "130217",
+    "pos_code": "27372"
+  },
+  {
+    "id": "1302172003",
+    "kode": "13.02.17.2003",
+    "kode_tanpa_titik": "1302172003",
+    "nama": "SUNGAI ABU",
+    "nama_normal": "Sungai Abu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1302",
+    "kecamatan_id": "130217",
+    "pos_code": "27372"
+  },
+  {
+    "id": "1302172001",
+    "kode": "13.02.17.2001",
+    "kode_tanpa_titik": "1302172001",
+    "nama": "TALANG BABUNGO",
+    "nama_normal": "Talang Babungo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1302",
+    "kecamatan_id": "130217",
+    "pos_code": "27372"
+  }
+]

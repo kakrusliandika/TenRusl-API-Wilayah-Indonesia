@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3502062005",
+    "kode": "35.02.06.2005",
+    "kode_tanpa_titik": "3502062005",
+    "nama": "BEDOHO",
+    "nama_normal": "Bedoho",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3502",
+    "kecamatan_id": "350206",
+    "pos_code": "63482"
+  },
+  {
+    "id": "3502062006",
+    "kode": "35.02.06.2006",
+    "kode_tanpa_titik": "3502062006",
+    "nama": "JURUG",
+    "nama_normal": "Jurug",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3502",
+    "kecamatan_id": "350206",
+    "pos_code": "63482"
+  },
+  {
+    "id": "3502062002",
+    "kode": "35.02.06.2002",
+    "kode_tanpa_titik": "3502062002",
+    "nama": "KLEPU",
+    "nama_normal": "Klepu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3502",
+    "kecamatan_id": "350206",
+    "pos_code": "63482"
+  },
+  {
+    "id": "3502062001",
+    "kode": "35.02.06.2001",
+    "kode_tanpa_titik": "3502062001",
+    "nama": "NGADIROJO (NGADIREJO)",
+    "nama_normal": "Ngadirojo (ngadirejo)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3502",
+    "kecamatan_id": "350206",
+    "pos_code": "63482"
+  },
+  {
+    "id": "3502062004",
+    "kode": "35.02.06.2004",
+    "kode_tanpa_titik": "3502062004",
+    "nama": "SOOKO",
+    "nama_normal": "Sooko",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3502",
+    "kecamatan_id": "350206",
+    "pos_code": "63482"
+  },
+  {
+    "id": "3502062003",
+    "kode": "35.02.06.2003",
+    "kode_tanpa_titik": "3502062003",
+    "nama": "SURU (SERU)",
+    "nama_normal": "Suru (seru)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3502",
+    "kecamatan_id": "350206",
+    "pos_code": "63482"
+  }
+]

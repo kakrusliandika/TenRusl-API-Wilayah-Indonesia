@@ -1,0 +1,93 @@
+[
+  {
+    "id": "9609262001",
+    "kode": "96.09.26.2001",
+    "kode_tanpa_titik": "9609262001",
+    "nama": "ARUPI",
+    "nama_normal": "Arupi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609",
+    "kecamatan_id": "960926",
+    "pos_code": "98384"
+  },
+  {
+    "id": "9609262005",
+    "kode": "96.09.26.2005",
+    "kode_tanpa_titik": "9609262005",
+    "nama": "KALI AN",
+    "nama_normal": "Kali An",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609",
+    "kecamatan_id": "960926",
+    "pos_code": "98384"
+  },
+  {
+    "id": "9609262003",
+    "kode": "96.09.26.2003",
+    "kode_tanpa_titik": "9609262003",
+    "nama": "MANGGANEK",
+    "nama_normal": "Mangganek",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609",
+    "kecamatan_id": "960926",
+    "pos_code": "98384"
+  },
+  {
+    "id": "9609262008",
+    "kode": "96.09.26.2008",
+    "kode_tanpa_titik": "9609262008",
+    "nama": "SERAYO",
+    "nama_normal": "Serayo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609",
+    "kecamatan_id": "960926",
+    "pos_code": "98381"
+  },
+  {
+    "id": "9609262004",
+    "kode": "96.09.26.2004",
+    "kode_tanpa_titik": "9609262004",
+    "nama": "WAJAREK",
+    "nama_normal": "Wajarek",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609",
+    "kecamatan_id": "960926",
+    "pos_code": "98384"
+  },
+  {
+    "id": "9609262007",
+    "kode": "96.09.26.2007",
+    "kode_tanpa_titik": "9609262007",
+    "nama": "WEKARI",
+    "nama_normal": "Wekari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609",
+    "kecamatan_id": "960926",
+    "pos_code": "98381"
+  },
+  {
+    "id": "9609262006",
+    "kode": "96.09.26.2006",
+    "kode_tanpa_titik": "9609262006",
+    "nama": "ARARO",
+    "nama_normal": "Araro",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609",
+    "kecamatan_id": "960926",
+    "pos_code": "98384"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3273141003",
+    "kode": "32.73.14.1003",
+    "kode_tanpa_titik": "3273141003",
+    "nama": "CICADAS",
+    "nama_normal": "Cicadas",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327314",
+    "pos_code": "40121"
+  },
+  {
+    "id": "3273141002",
+    "kode": "32.73.14.1002",
+    "kode_tanpa_titik": "3273141002",
+    "nama": "CIKUTRA",
+    "nama_normal": "Cikutra",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327314",
+    "pos_code": "40124"
+  },
+  {
+    "id": "3273141001",
+    "kode": "32.73.14.1001",
+    "kode_tanpa_titik": "3273141001",
+    "nama": "PADASUKA",
+    "nama_normal": "Padasuka",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327314",
+    "pos_code": "40125"
+  },
+  {
+    "id": "3273141006",
+    "kode": "32.73.14.1006",
+    "kode_tanpa_titik": "3273141006",
+    "nama": "PASIRLAYUNG",
+    "nama_normal": "Pasirlayung",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327314",
+    "pos_code": "40192"
+  },
+  {
+    "id": "3273141004",
+    "kode": "32.73.14.1004",
+    "kode_tanpa_titik": "3273141004",
+    "nama": "SUKAMAJU",
+    "nama_normal": "Sukamaju",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327314",
+    "pos_code": "40121"
+  },
+  {
+    "id": "3273141005",
+    "kode": "32.73.14.1005",
+    "kode_tanpa_titik": "3273141005",
+    "nama": "SUKAPADA",
+    "nama_normal": "Sukapada",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327314",
+    "pos_code": "40125"
+  }
+]

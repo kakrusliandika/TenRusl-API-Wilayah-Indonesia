@@ -1,0 +1,67 @@
+[
+  {
+    "id": "9601542005",
+    "kode": "96.01.54.2005",
+    "kode_tanpa_titik": "9601542005",
+    "nama": "BOTAIN",
+    "nama_normal": "Botain",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960154",
+    "pos_code": "98213"
+  },
+  {
+    "id": "9601542001",
+    "kode": "96.01.54.2001",
+    "kode_tanpa_titik": "9601542001",
+    "nama": "KLAFLUK",
+    "nama_normal": "Klafluk",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960154",
+    "pos_code": "98433"
+  },
+  {
+    "id": "9601542004",
+    "kode": "96.01.54.2004",
+    "kode_tanpa_titik": "9601542004",
+    "nama": "KLAYASTANI",
+    "nama_normal": "Klayastani",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960154",
+    "pos_code": "98433"
+  },
+  {
+    "id": "9601542002",
+    "kode": "96.01.54.2002",
+    "kode_tanpa_titik": "9601542002",
+    "nama": "MAMSIT",
+    "nama_normal": "Mamsit",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960154",
+    "pos_code": "98433"
+  },
+  {
+    "id": "9601542003",
+    "kode": "96.01.54.2003",
+    "kode_tanpa_titik": "9601542003",
+    "nama": "SABAKE",
+    "nama_normal": "Sabake",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960154",
+    "pos_code": "98433"
+  }
+]

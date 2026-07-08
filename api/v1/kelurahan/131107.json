@@ -1,0 +1,54 @@
+[
+  {
+    "id": "1311072001",
+    "kode": "13.11.07.2001",
+    "kode_tanpa_titik": "1311072001",
+    "nama": "SUNGAI KUNYIT",
+    "nama_normal": "Sungai Kunyit",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1311",
+    "kecamatan_id": "131107",
+    "pos_code": "27777"
+  },
+  {
+    "id": "1311072003",
+    "kode": "13.11.07.2003",
+    "kode_tanpa_titik": "1311072003",
+    "nama": "SUNGAI KUNYIT BARAT",
+    "nama_normal": "Sungai Kunyit Barat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1311",
+    "kecamatan_id": "131107",
+    "pos_code": "27777"
+  },
+  {
+    "id": "1311072002",
+    "kode": "13.11.07.2002",
+    "kode_tanpa_titik": "1311072002",
+    "nama": "TALAO SUNGAI KUNYIT",
+    "nama_normal": "Talao Sungai Kunyit",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1311",
+    "kecamatan_id": "131107",
+    "pos_code": "27777"
+  },
+  {
+    "id": "1311072004",
+    "kode": "13.11.07.2004",
+    "kode_tanpa_titik": "1311072004",
+    "nama": "TALUNAN MAJU",
+    "nama_normal": "Talunan Maju",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1311",
+    "kecamatan_id": "131107",
+    "pos_code": "27777"
+  }
+]

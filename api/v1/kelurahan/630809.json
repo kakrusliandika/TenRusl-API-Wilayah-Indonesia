@@ -1,0 +1,93 @@
+[
+  {
+    "id": "6308092003",
+    "kode": "63.08.09.2003",
+    "kode_tanpa_titik": "6308092003",
+    "nama": "AMBAHAI",
+    "nama_normal": "Ambahai",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6308",
+    "kecamatan_id": "630809",
+    "pos_code": "71451"
+  },
+  {
+    "id": "6308092005",
+    "kode": "63.08.09.2005",
+    "kode_tanpa_titik": "6308092005",
+    "nama": "BARARAWA",
+    "nama_normal": "Bararawa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6308",
+    "kecamatan_id": "630809",
+    "pos_code": "71451"
+  },
+  {
+    "id": "6308092006",
+    "kode": "63.08.09.2006",
+    "kode_tanpa_titik": "6308092006",
+    "nama": "PAL BATU",
+    "nama_normal": "Pal Batu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6308",
+    "kecamatan_id": "630809",
+    "pos_code": "71451"
+  },
+  {
+    "id": "6308092001",
+    "kode": "63.08.09.2001",
+    "kode_tanpa_titik": "6308092001",
+    "nama": "PAMINGGIR",
+    "nama_normal": "Paminggir",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6308",
+    "kecamatan_id": "630809",
+    "pos_code": "71451"
+  },
+  {
+    "id": "6308092002",
+    "kode": "63.08.09.2002",
+    "kode_tanpa_titik": "6308092002",
+    "nama": "PAMINGGIR SEBERANG",
+    "nama_normal": "Paminggir Seberang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6308",
+    "kecamatan_id": "630809",
+    "pos_code": "71451"
+  },
+  {
+    "id": "6308092004",
+    "kode": "63.08.09.2004",
+    "kode_tanpa_titik": "6308092004",
+    "nama": "SAPALA",
+    "nama_normal": "Sapala",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6308",
+    "kecamatan_id": "630809",
+    "pos_code": "71451"
+  },
+  {
+    "id": "6308092007",
+    "kode": "63.08.09.2007",
+    "kode_tanpa_titik": "6308092007",
+    "nama": "TAMPAKANG",
+    "nama_normal": "Tampakang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6308",
+    "kecamatan_id": "630809",
+    "pos_code": "71451"
+  }
+]

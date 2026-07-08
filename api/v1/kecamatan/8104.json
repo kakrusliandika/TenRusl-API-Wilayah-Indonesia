@@ -1,0 +1,102 @@
+[
+  {
+    "id": "810410",
+    "kode": "81.04.10",
+    "kode_tanpa_titik": "810410",
+    "nama": "BATABUAL",
+    "nama_normal": "Batabual",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8104"
+  },
+  {
+    "id": "810413",
+    "kode": "81.04.13",
+    "kode_tanpa_titik": "810413",
+    "nama": "FENA LEISELA",
+    "nama_normal": "Fena Leisela",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8104"
+  },
+  {
+    "id": "810402",
+    "kode": "81.04.02",
+    "kode_tanpa_titik": "810402",
+    "nama": "AIR BUAYA (AIRBUAYA)",
+    "nama_normal": "Air Buaya (airbuaya)",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8104"
+  },
+  {
+    "id": "810415",
+    "kode": "81.04.15",
+    "kode_tanpa_titik": "810415",
+    "nama": "LILIALY",
+    "nama_normal": "Lilialy",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8104"
+  },
+  {
+    "id": "810411",
+    "kode": "81.04.11",
+    "kode_tanpa_titik": "810411",
+    "nama": "LOLONG GUBA",
+    "nama_normal": "Lolong Guba",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8104"
+  },
+  {
+    "id": "810401",
+    "kode": "81.04.01",
+    "kode_tanpa_titik": "810401",
+    "nama": "NAMLEA",
+    "nama_normal": "Namlea",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8104"
+  },
+  {
+    "id": "810414",
+    "kode": "81.04.14",
+    "kode_tanpa_titik": "810414",
+    "nama": "TELUK KAIELY",
+    "nama_normal": "Teluk Kaiely",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8104"
+  },
+  {
+    "id": "810403",
+    "kode": "81.04.03",
+    "kode_tanpa_titik": "810403",
+    "nama": "WAEAPO",
+    "nama_normal": "Waeapo",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8104"
+  },
+  {
+    "id": "810412",
+    "kode": "81.04.12",
+    "kode_tanpa_titik": "810412",
+    "nama": "WAELATA",
+    "nama_normal": "Waelata",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8104"
+  },
+  {
+    "id": "810406",
+    "kode": "81.04.06",
+    "kode_tanpa_titik": "810406",
+    "nama": "WAPLAU",
+    "nama_normal": "Waplau",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8104"
+  }
+]

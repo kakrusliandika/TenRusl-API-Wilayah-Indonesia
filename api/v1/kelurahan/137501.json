@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1375011004",
+    "kode": "13.75.01.1004",
+    "kode_tanpa_titik": "1375011004",
+    "nama": "AUR TAJUNGKANG/TGH. SAWAH",
+    "nama_normal": "Aur Tajungkang/tgh. Sawah",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1375",
+    "kecamatan_id": "137501",
+    "pos_code": "26111"
+  },
+  {
+    "id": "1375011005",
+    "kode": "13.75.01.1005",
+    "kode_tanpa_titik": "1375011005",
+    "nama": "BENTENG PASAR ATAS",
+    "nama_normal": "Benteng Pasar Atas",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1375",
+    "kecamatan_id": "137501",
+    "pos_code": "26113"
+  },
+  {
+    "id": "1375011007",
+    "kode": "13.75.01.1007",
+    "kode_tanpa_titik": "1375011007",
+    "nama": "BUKIK APIK PUHUN (BUKIT APIT PUHUN)",
+    "nama_normal": "Bukik Apik Puhun (bukit Apit Puhun)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1375",
+    "kecamatan_id": "137501",
+    "pos_code": "26114"
+  },
+  {
+    "id": "1375011002",
+    "kode": "13.75.01.1002",
+    "kode_tanpa_titik": "1375011002",
+    "nama": "BUKIT CANGANG KAYU RAMANG",
+    "nama_normal": "Bukit Cangang Kayu Ramang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1375",
+    "kecamatan_id": "137501",
+    "pos_code": "26116"
+  },
+  {
+    "id": "1375011006",
+    "kode": "13.75.01.1006",
+    "kode_tanpa_titik": "1375011006",
+    "nama": "KAYU KUBU",
+    "nama_normal": "Kayu Kubu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1375",
+    "kecamatan_id": "137501",
+    "pos_code": "26115"
+  },
+  {
+    "id": "1375011003",
+    "kode": "13.75.01.1003",
+    "kode_tanpa_titik": "1375011003",
+    "nama": "PAKAN KURAI",
+    "nama_normal": "Pakan Kurai",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1375",
+    "kecamatan_id": "137501",
+    "pos_code": "26112"
+  },
+  {
+    "id": "1375011001",
+    "kode": "13.75.01.1001",
+    "kode_tanpa_titik": "1375011001",
+    "nama": "TAROK DIPO",
+    "nama_normal": "Tarok Dipo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1375",
+    "kecamatan_id": "137501",
+    "pos_code": "26117"
+  }
+]

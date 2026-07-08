@@ -1,0 +1,41 @@
+[
+  {
+    "id": "3101011003",
+    "kode": "31.01.01.1003",
+    "kode_tanpa_titik": "3101011003",
+    "nama": "PULAU HARAPAN",
+    "nama_normal": "Pulau Harapan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3101",
+    "kecamatan_id": "310101",
+    "pos_code": "14540"
+  },
+  {
+    "id": "3101011002",
+    "kode": "31.01.01.1002",
+    "kode_tanpa_titik": "3101011002",
+    "nama": "PULAU KELAPA",
+    "nama_normal": "Pulau Kelapa",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3101",
+    "kecamatan_id": "310101",
+    "pos_code": "14540"
+  },
+  {
+    "id": "3101011001",
+    "kode": "31.01.01.1001",
+    "kode_tanpa_titik": "3101011001",
+    "nama": "PULAU PANGGANG",
+    "nama_normal": "Pulau Panggang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3101",
+    "kecamatan_id": "310101",
+    "pos_code": "14530"
+  }
+]

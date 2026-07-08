@@ -1,0 +1,132 @@
+[
+  {
+    "id": "150604",
+    "kode": "15.06.04",
+    "kode_tanpa_titik": "150604",
+    "nama": "BETARA",
+    "nama_normal": "Betara",
+    "level": "kecamatan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1506"
+  },
+  {
+    "id": "150611",
+    "kode": "15.06.11",
+    "kode_tanpa_titik": "150611",
+    "nama": "BRAM ITAM",
+    "nama_normal": "Bram Itam",
+    "level": "kecamatan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1506"
+  },
+  {
+    "id": "150607",
+    "kode": "15.06.07",
+    "kode_tanpa_titik": "150607",
+    "nama": "BATANG ASAM",
+    "nama_normal": "Batang Asam",
+    "level": "kecamatan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1506"
+  },
+  {
+    "id": "150612",
+    "kode": "15.06.12",
+    "kode_tanpa_titik": "150612",
+    "nama": "KUALA BETARA",
+    "nama_normal": "Kuala Betara",
+    "level": "kecamatan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1506"
+  },
+  {
+    "id": "150605",
+    "kode": "15.06.05",
+    "kode_tanpa_titik": "150605",
+    "nama": "MERLUNG",
+    "nama_normal": "Merlung",
+    "level": "kecamatan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1506"
+  },
+  {
+    "id": "150609",
+    "kode": "15.06.09",
+    "kode_tanpa_titik": "150609",
+    "nama": "MUARA PAPALIK",
+    "nama_normal": "Muara Papalik",
+    "level": "kecamatan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1506"
+  },
+  {
+    "id": "150608",
+    "kode": "15.06.08",
+    "kode_tanpa_titik": "150608",
+    "nama": "RENAH MENDALUH",
+    "nama_normal": "Renah Mendaluh",
+    "level": "kecamatan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1506"
+  },
+  {
+    "id": "150603",
+    "kode": "15.06.03",
+    "kode_tanpa_titik": "150603",
+    "nama": "PENGABUAN",
+    "nama_normal": "Pengabuan",
+    "level": "kecamatan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1506"
+  },
+  {
+    "id": "150610",
+    "kode": "15.06.10",
+    "kode_tanpa_titik": "150610",
+    "nama": "SEBERANG KOTA",
+    "nama_normal": "Seberang Kota",
+    "level": "kecamatan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1506"
+  },
+  {
+    "id": "150613",
+    "kode": "15.06.13",
+    "kode_tanpa_titik": "150613",
+    "nama": "SENYERANG",
+    "nama_normal": "Senyerang",
+    "level": "kecamatan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1506"
+  },
+  {
+    "id": "150606",
+    "kode": "15.06.06",
+    "kode_tanpa_titik": "150606",
+    "nama": "TEBING TINGGI",
+    "nama_normal": "Tebing Tinggi",
+    "level": "kecamatan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1506"
+  },
+  {
+    "id": "150602",
+    "kode": "15.06.02",
+    "kode_tanpa_titik": "150602",
+    "nama": "TUNGKAL ILIR",
+    "nama_normal": "Tungkal Ilir",
+    "level": "kecamatan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1506"
+  },
+  {
+    "id": "150601",
+    "kode": "15.06.01",
+    "kode_tanpa_titik": "150601",
+    "nama": "TUNGKAL ULU",
+    "nama_normal": "Tungkal Ulu",
+    "level": "kecamatan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1506"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1704112007",
+    "kode": "17.04.11.2007",
+    "kode_tanpa_titik": "1704112007",
+    "nama": "BUKIT MAKMUR",
+    "nama_normal": "Bukit Makmur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1704",
+    "kecamatan_id": "170411",
+    "pos_code": "38966"
+  },
+  {
+    "id": "1704112006",
+    "kode": "17.04.11.2006",
+    "kode_tanpa_titik": "1704112006",
+    "nama": "CINTA MAKMUR",
+    "nama_normal": "Cinta Makmur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1704",
+    "kecamatan_id": "170411",
+    "pos_code": "38966"
+  },
+  {
+    "id": "1704112001",
+    "kode": "17.04.11.2001",
+    "kode_tanpa_titik": "1704112001",
+    "nama": "MUARA SAHUNG",
+    "nama_normal": "Muara Sahung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1704",
+    "kecamatan_id": "170411",
+    "pos_code": "38966"
+  },
+  {
+    "id": "1704112004",
+    "kode": "17.04.11.2004",
+    "kode_tanpa_titik": "1704112004",
+    "nama": "SUMBER MAKMUR",
+    "nama_normal": "Sumber Makmur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1704",
+    "kecamatan_id": "170411",
+    "pos_code": "38966"
+  },
+  {
+    "id": "1704112002",
+    "kode": "17.04.11.2002",
+    "kode_tanpa_titik": "1704112002",
+    "nama": "TRI TUNGGAL BAKTI (TRI TUNGGAL BHAKTI)",
+    "nama_normal": "Tri Tunggal Bakti (tri Tunggal Bhakti)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1704",
+    "kecamatan_id": "170411",
+    "pos_code": "38966"
+  },
+  {
+    "id": "1704112005",
+    "kode": "17.04.11.2005",
+    "kode_tanpa_titik": "1704112005",
+    "nama": "ULAK BANDUNG",
+    "nama_normal": "Ulak Bandung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1704",
+    "kecamatan_id": "170411",
+    "pos_code": "38966"
+  },
+  {
+    "id": "1704112003",
+    "kode": "17.04.11.2003",
+    "kode_tanpa_titik": "1704112003",
+    "nama": "ULAK LEBAR",
+    "nama_normal": "Ulak Lebar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1704",
+    "kecamatan_id": "170411",
+    "pos_code": "38966"
+  }
+]

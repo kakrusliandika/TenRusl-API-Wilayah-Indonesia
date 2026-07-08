@@ -1,0 +1,80 @@
+[
+  {
+    "id": "9501282004",
+    "kode": "95.01.28.2004",
+    "kode_tanpa_titik": "9501282004",
+    "nama": "KWIGILUK",
+    "nama_normal": "Kwigiluk",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950128",
+    "pos_code": "99545"
+  },
+  {
+    "id": "9501282005",
+    "kode": "95.01.28.2005",
+    "kode_tanpa_titik": "9501282005",
+    "nama": "MEBUNUKME",
+    "nama_normal": "Mebunukme",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950128",
+    "pos_code": "99545"
+  },
+  {
+    "id": "9501282003",
+    "kode": "95.01.28.2003",
+    "kode_tanpa_titik": "9501282003",
+    "nama": "MOLAGALOME",
+    "nama_normal": "Molagalome",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950128",
+    "pos_code": "99545"
+  },
+  {
+    "id": "9501282006",
+    "kode": "95.01.28.2006",
+    "kode_tanpa_titik": "9501282006",
+    "nama": "OKWA",
+    "nama_normal": "Okwa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950128",
+    "pos_code": "99545"
+  },
+  {
+    "id": "9501282001",
+    "kode": "95.01.28.2001",
+    "kode_tanpa_titik": "9501282001",
+    "nama": "TANAHMERAH",
+    "nama_normal": "Tanahmerah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950128",
+    "pos_code": "99545"
+  },
+  {
+    "id": "9501282002",
+    "kode": "95.01.28.2002",
+    "kode_tanpa_titik": "9501282002",
+    "nama": "TOWAGAME",
+    "nama_normal": "Towagame",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950128",
+    "pos_code": "99545"
+  }
+]

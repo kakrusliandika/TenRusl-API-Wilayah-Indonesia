@@ -1,0 +1,67 @@
+[
+  {
+    "id": "3273261004",
+    "kode": "32.73.26.1004",
+    "kode_tanpa_titik": "3273261004",
+    "nama": "CIGENDING",
+    "nama_normal": "Cigending",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327326",
+    "pos_code": "40611"
+  },
+  {
+    "id": "3273261007",
+    "kode": "32.73.26.1007",
+    "kode_tanpa_titik": "3273261007",
+    "nama": "PASANGGRAHAN",
+    "nama_normal": "Pasanggrahan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327326",
+    "pos_code": "40617"
+  },
+  {
+    "id": "3273261003",
+    "kode": "32.73.26.1003",
+    "kode_tanpa_titik": "3273261003",
+    "nama": "PASIR ENDAH",
+    "nama_normal": "Pasir Endah",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327326",
+    "pos_code": "40619"
+  },
+  {
+    "id": "3273261006",
+    "kode": "32.73.26.1006",
+    "kode_tanpa_titik": "3273261006",
+    "nama": "PASIRJATI",
+    "nama_normal": "Pasirjati",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327326",
+    "pos_code": "40616"
+  },
+  {
+    "id": "3273261005",
+    "kode": "32.73.26.1005",
+    "kode_tanpa_titik": "3273261005",
+    "nama": "PASIRWANGI",
+    "nama_normal": "Pasirwangi",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327326",
+    "pos_code": "40618"
+  }
+]

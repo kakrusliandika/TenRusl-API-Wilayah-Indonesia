@@ -1,0 +1,93 @@
+[
+  {
+    "id": "7205061007",
+    "kode": "72.05.06.1007",
+    "kode_tanpa_titik": "7205061007",
+    "nama": "BUGIS",
+    "nama_normal": "Bugis",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7205",
+    "kecamatan_id": "720506",
+    "pos_code": "94563"
+  },
+  {
+    "id": "7205061001",
+    "kode": "72.05.06.1001",
+    "kode_tanpa_titik": "7205061001",
+    "nama": "BUOL",
+    "nama_normal": "Buol",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7205",
+    "kecamatan_id": "720506",
+    "pos_code": "94563"
+  },
+  {
+    "id": "7205061002",
+    "kode": "72.05.06.1002",
+    "kode_tanpa_titik": "7205061002",
+    "nama": "KALI",
+    "nama_normal": "Kali",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7205",
+    "kecamatan_id": "720506",
+    "pos_code": "94563"
+  },
+  {
+    "id": "7205061006",
+    "kode": "72.05.06.1006",
+    "kode_tanpa_titik": "7205061006",
+    "nama": "KULANGO",
+    "nama_normal": "Kulango",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7205",
+    "kecamatan_id": "720506",
+    "pos_code": "94563"
+  },
+  {
+    "id": "7205061005",
+    "kode": "72.05.06.1005",
+    "kode_tanpa_titik": "7205061005",
+    "nama": "KUMALIGON",
+    "nama_normal": "Kumaligon",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7205",
+    "kecamatan_id": "720506",
+    "pos_code": "94563"
+  },
+  {
+    "id": "7205061004",
+    "kode": "72.05.06.1004",
+    "kode_tanpa_titik": "7205061004",
+    "nama": "LEOK I",
+    "nama_normal": "Leok I",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7205",
+    "kecamatan_id": "720506",
+    "pos_code": "94563"
+  },
+  {
+    "id": "7205061003",
+    "kode": "72.05.06.1003",
+    "kode_tanpa_titik": "7205061003",
+    "nama": "LEOK II",
+    "nama_normal": "Leok Ii",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7205",
+    "kecamatan_id": "720506",
+    "pos_code": "94563"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "731206",
+    "kode": "73.12.06",
+    "kode_tanpa_titik": "731206",
+    "nama": "DONRI DONRI",
+    "nama_normal": "Donri Donri",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7312"
+  },
+  {
+    "id": "731208",
+    "kode": "73.12.08",
+    "kode_tanpa_titik": "731208",
+    "nama": "CITTA",
+    "nama_normal": "Citta",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7312"
+  },
+  {
+    "id": "731207",
+    "kode": "73.12.07",
+    "kode_tanpa_titik": "731207",
+    "nama": "GANRA",
+    "nama_normal": "Ganra",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7312"
+  },
+  {
+    "id": "731204",
+    "kode": "73.12.04",
+    "kode_tanpa_titik": "731204",
+    "nama": "LALABATA",
+    "nama_normal": "Lalabata",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7312"
+  },
+  {
+    "id": "731202",
+    "kode": "73.12.02",
+    "kode_tanpa_titik": "731202",
+    "nama": "LILIRAJA (LILI RIAJA)",
+    "nama_normal": "Liliraja (lili Riaja)",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7312"
+  },
+  {
+    "id": "731203",
+    "kode": "73.12.03",
+    "kode_tanpa_titik": "731203",
+    "nama": "LILIRILAU (LILI RILAU)",
+    "nama_normal": "Lilirilau (lili Rilau)",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7312"
+  },
+  {
+    "id": "731205",
+    "kode": "73.12.05",
+    "kode_tanpa_titik": "731205",
+    "nama": "MARIORIAWA (MARIO RIAWA)",
+    "nama_normal": "Marioriawa (mario Riawa)",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7312"
+  },
+  {
+    "id": "731201",
+    "kode": "73.12.01",
+    "kode_tanpa_titik": "731201",
+    "nama": "MARIORIWAWO (MARIO RIWAWO)",
+    "nama_normal": "Marioriwawo (mario Riwawo)",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7312"
+  }
+]

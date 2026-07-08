@@ -1,0 +1,67 @@
+[
+  {
+    "id": "3174031002",
+    "kode": "31.74.03.1002",
+    "kode_tanpa_titik": "3174031002",
+    "nama": "BANGKA",
+    "nama_normal": "Bangka",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3174",
+    "kecamatan_id": "317403",
+    "pos_code": "12730"
+  },
+  {
+    "id": "3174031005",
+    "kode": "31.74.03.1005",
+    "kode_tanpa_titik": "3174031005",
+    "nama": "KUNINGAN BARAT",
+    "nama_normal": "Kuningan Barat",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3174",
+    "kecamatan_id": "317403",
+    "pos_code": "12710"
+  },
+  {
+    "id": "3174031001",
+    "kode": "31.74.03.1001",
+    "kode_tanpa_titik": "3174031001",
+    "nama": "MAMPANG PRAPATAN",
+    "nama_normal": "Mampang Prapatan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3174",
+    "kecamatan_id": "317403",
+    "pos_code": "12790"
+  },
+  {
+    "id": "3174031003",
+    "kode": "31.74.03.1003",
+    "kode_tanpa_titik": "3174031003",
+    "nama": "PELA MAMPANG",
+    "nama_normal": "Pela Mampang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3174",
+    "kecamatan_id": "317403",
+    "pos_code": "12720"
+  },
+  {
+    "id": "3174031004",
+    "kode": "31.74.03.1004",
+    "kode_tanpa_titik": "3174031004",
+    "nama": "TEGAL PARANG",
+    "nama_normal": "Tegal Parang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3174",
+    "kecamatan_id": "317403",
+    "pos_code": "12790"
+  }
+]

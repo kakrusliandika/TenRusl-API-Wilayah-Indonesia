@@ -1,0 +1,54 @@
+[
+  {
+    "id": "1302042004",
+    "kode": "13.02.04.2004",
+    "kode_tanpa_titik": "1302042004",
+    "nama": "AIE DINGIN (AIA DINGIN)",
+    "nama_normal": "Aie Dingin (aia Dingin)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1302",
+    "kecamatan_id": "130204",
+    "pos_code": "27371"
+  },
+  {
+    "id": "1302042001",
+    "kode": "13.02.04.2001",
+    "kode_tanpa_titik": "1302042001",
+    "nama": "ALAHAN PANJANG",
+    "nama_normal": "Alahan Panjang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1302",
+    "kecamatan_id": "130204",
+    "pos_code": "27371"
+  },
+  {
+    "id": "1302042003",
+    "kode": "13.02.04.2003",
+    "kode_tanpa_titik": "1302042003",
+    "nama": "SALIMPAT",
+    "nama_normal": "Salimpat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1302",
+    "kecamatan_id": "130204",
+    "pos_code": "27371"
+  },
+  {
+    "id": "1302042002",
+    "kode": "13.02.04.2002",
+    "kode_tanpa_titik": "1302042002",
+    "nama": "SUNGAI NANAM",
+    "nama_normal": "Sungai Nanam",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1302",
+    "kecamatan_id": "130204",
+    "pos_code": "27371"
+  }
+]

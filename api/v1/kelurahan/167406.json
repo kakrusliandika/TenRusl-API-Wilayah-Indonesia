@@ -1,0 +1,54 @@
+[
+  {
+    "id": "1674061001",
+    "kode": "16.74.06.1001",
+    "kode_tanpa_titik": "1674061001",
+    "nama": "MAJASARI",
+    "nama_normal": "Majasari",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1674",
+    "kecamatan_id": "167406",
+    "pos_code": "31124"
+  },
+  {
+    "id": "1674061003",
+    "kode": "16.74.06.1003",
+    "kode_tanpa_titik": "1674061003",
+    "nama": "SUKARAJA",
+    "nama_normal": "Sukaraja",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1674",
+    "kecamatan_id": "167406",
+    "pos_code": "31112"
+  },
+  {
+    "id": "1674062004",
+    "kode": "16.74.06.2004",
+    "kode_tanpa_titik": "1674062004",
+    "nama": "TANJUNG MENANG",
+    "nama_normal": "Tanjung Menang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1674",
+    "kecamatan_id": "167406",
+    "pos_code": "31134"
+  },
+  {
+    "id": "1674061002",
+    "kode": "16.74.06.1002",
+    "kode_tanpa_titik": "1674061002",
+    "nama": "TANJUNG RAMAN",
+    "nama_normal": "Tanjung Raman",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1674",
+    "kecamatan_id": "167406",
+    "pos_code": "31116"
+  }
+]

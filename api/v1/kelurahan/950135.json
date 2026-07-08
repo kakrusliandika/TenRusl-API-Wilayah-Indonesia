@@ -1,0 +1,93 @@
+[
+  {
+    "id": "9501352006",
+    "kode": "95.01.35.2006",
+    "kode_tanpa_titik": "9501352006",
+    "nama": "APENAS",
+    "nama_normal": "Apenas",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950135",
+    "pos_code": "99512"
+  },
+  {
+    "id": "9501352003",
+    "kode": "95.01.35.2003",
+    "kode_tanpa_titik": "9501352003",
+    "nama": "ASOJELIPELE",
+    "nama_normal": "Asojelipele",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950135",
+    "pos_code": "99512"
+  },
+  {
+    "id": "9501352004",
+    "kode": "95.01.35.2004",
+    "kode_tanpa_titik": "9501352004",
+    "nama": "LANTIPO",
+    "nama_normal": "Lantipo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950135",
+    "pos_code": "99512"
+  },
+  {
+    "id": "9501352005",
+    "kode": "95.01.35.2005",
+    "kode_tanpa_titik": "9501352005",
+    "nama": "PAWEKAMA",
+    "nama_normal": "Pawekama",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950135",
+    "pos_code": "99512"
+  },
+  {
+    "id": "9501352007",
+    "kode": "95.01.35.2007",
+    "kode_tanpa_titik": "9501352007",
+    "nama": "TULIMA",
+    "nama_normal": "Tulima",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950135",
+    "pos_code": "99512"
+  },
+  {
+    "id": "9501352001",
+    "kode": "95.01.35.2001",
+    "kode_tanpa_titik": "9501352001",
+    "nama": "WELESI",
+    "nama_normal": "Welesi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950135",
+    "pos_code": "99512"
+  },
+  {
+    "id": "9501352002",
+    "kode": "95.01.35.2002",
+    "kode_tanpa_titik": "9501352002",
+    "nama": "YAGARA",
+    "nama_normal": "Yagara",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950135",
+    "pos_code": "99512"
+  }
+]

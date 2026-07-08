@@ -1,0 +1,67 @@
+[
+  {
+    "id": "3402082003",
+    "kode": "34.02.08.2003",
+    "kode_tanpa_titik": "3402082003",
+    "nama": "BANTUL",
+    "nama_normal": "Bantul",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3402",
+    "kecamatan_id": "340208",
+    "pos_code": "55711"
+  },
+  {
+    "id": "3402082001",
+    "kode": "34.02.08.2001",
+    "kode_tanpa_titik": "3402082001",
+    "nama": "PALBAPANG",
+    "nama_normal": "Palbapang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3402",
+    "kecamatan_id": "340208",
+    "pos_code": "55713"
+  },
+  {
+    "id": "3402082002",
+    "kode": "34.02.08.2002",
+    "kode_tanpa_titik": "3402082002",
+    "nama": "RINGINHARJO (RINGIN HARJO)",
+    "nama_normal": "Ringinharjo (ringin Harjo)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3402",
+    "kecamatan_id": "340208",
+    "pos_code": "55712"
+  },
+  {
+    "id": "3402082005",
+    "kode": "34.02.08.2005",
+    "kode_tanpa_titik": "3402082005",
+    "nama": "SABDODADI",
+    "nama_normal": "Sabdodadi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3402",
+    "kecamatan_id": "340208",
+    "pos_code": "55715"
+  },
+  {
+    "id": "3402082004",
+    "kode": "34.02.08.2004",
+    "kode_tanpa_titik": "3402082004",
+    "nama": "TRIRENGGO",
+    "nama_normal": "Trirenggo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3402",
+    "kecamatan_id": "340208",
+    "pos_code": "55714"
+  }
+]

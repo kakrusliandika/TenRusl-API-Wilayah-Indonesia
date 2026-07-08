@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3401112002",
+    "kode": "34.01.11.2002",
+    "kode_tanpa_titik": "3401112002",
+    "nama": "BANJARSARI",
+    "nama_normal": "Banjarsari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3401",
+    "kecamatan_id": "340111",
+    "pos_code": "55673"
+  },
+  {
+    "id": "3401112005",
+    "kode": "34.01.11.2005",
+    "kode_tanpa_titik": "3401112005",
+    "nama": "GERBOSARI",
+    "nama_normal": "Gerbosari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3401",
+    "kecamatan_id": "340111",
+    "pos_code": "55673"
+  },
+  {
+    "id": "3401112001",
+    "kode": "34.01.11.2001",
+    "kode_tanpa_titik": "3401112001",
+    "nama": "KEBONHARJO (KEBON HARJO)",
+    "nama_normal": "Kebonharjo (kebon Harjo)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3401",
+    "kecamatan_id": "340111",
+    "pos_code": "55673"
+  },
+  {
+    "id": "3401112006",
+    "kode": "34.01.11.2006",
+    "kode_tanpa_titik": "3401112006",
+    "nama": "NGARGOSARI",
+    "nama_normal": "Ngargosari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3401",
+    "kecamatan_id": "340111",
+    "pos_code": "55673"
+  },
+  {
+    "id": "3401112007",
+    "kode": "34.01.11.2007",
+    "kode_tanpa_titik": "3401112007",
+    "nama": "PAGERHARJO",
+    "nama_normal": "Pagerharjo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3401",
+    "kecamatan_id": "340111",
+    "pos_code": "55673"
+  },
+  {
+    "id": "3401112003",
+    "kode": "34.01.11.2003",
+    "kode_tanpa_titik": "3401112003",
+    "nama": "PURWOHARJO",
+    "nama_normal": "Purwoharjo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3401",
+    "kecamatan_id": "340111",
+    "pos_code": "55673"
+  },
+  {
+    "id": "3401112004",
+    "kode": "34.01.11.2004",
+    "kode_tanpa_titik": "3401112004",
+    "nama": "SIDOHARJO",
+    "nama_normal": "Sidoharjo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3401",
+    "kecamatan_id": "340111",
+    "pos_code": "55673"
+  }
+]

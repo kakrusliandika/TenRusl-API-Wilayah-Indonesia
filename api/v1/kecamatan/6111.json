@@ -1,0 +1,62 @@
+[
+  {
+    "id": "611106",
+    "kode": "61.11.06",
+    "kode_tanpa_titik": "611106",
+    "nama": "KEPULAUAN KARIMATA",
+    "nama_normal": "Kepulauan Karimata",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6111"
+  },
+  {
+    "id": "611104",
+    "kode": "61.11.04",
+    "kode_tanpa_titik": "611104",
+    "nama": "PULAU MAYA (PULAU MAYA KARIMATA)",
+    "nama_normal": "Pulau Maya (pulau Maya Karimata)",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6111"
+  },
+  {
+    "id": "611101",
+    "kode": "61.11.01",
+    "kode_tanpa_titik": "611101",
+    "nama": "SUKADANA",
+    "nama_normal": "Sukadana",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6111"
+  },
+  {
+    "id": "611105",
+    "kode": "61.11.05",
+    "kode_tanpa_titik": "611105",
+    "nama": "SEPONTI",
+    "nama_normal": "Seponti",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6111"
+  },
+  {
+    "id": "611102",
+    "kode": "61.11.02",
+    "kode_tanpa_titik": "611102",
+    "nama": "SIMPANG HILIR",
+    "nama_normal": "Simpang Hilir",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6111"
+  },
+  {
+    "id": "611103",
+    "kode": "61.11.03",
+    "kode_tanpa_titik": "611103",
+    "nama": "TELUK BATANG",
+    "nama_normal": "Teluk Batang",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6111"
+  }
+]

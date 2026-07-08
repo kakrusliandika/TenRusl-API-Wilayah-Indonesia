@@ -1,0 +1,41 @@
+[
+  {
+    "id": "6111062002",
+    "kode": "61.11.06.2002",
+    "kode_tanpa_titik": "6111062002",
+    "nama": "BETOK JAYA",
+    "nama_normal": "Betok Jaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6111",
+    "kecamatan_id": "611106",
+    "pos_code": "78855"
+  },
+  {
+    "id": "6111062003",
+    "kode": "61.11.06.2003",
+    "kode_tanpa_titik": "6111062003",
+    "nama": "PADANG",
+    "nama_normal": "Padang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6111",
+    "kecamatan_id": "611106",
+    "pos_code": "78855"
+  },
+  {
+    "id": "6111062001",
+    "kode": "61.11.06.2001",
+    "kode_tanpa_titik": "6111062001",
+    "nama": "PELAPIS",
+    "nama_normal": "Pelapis",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6111",
+    "kecamatan_id": "611106",
+    "pos_code": "78855"
+  }
+]

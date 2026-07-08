@@ -1,0 +1,93 @@
+[
+  {
+    "id": "7406162004",
+    "kode": "74.06.16.2004",
+    "kode_tanpa_titik": "7406162004",
+    "nama": "ENANO",
+    "nama_normal": "Enano",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7406",
+    "kecamatan_id": "740616",
+    "pos_code": "93783"
+  },
+  {
+    "id": "7406162001",
+    "kode": "74.06.16.2001",
+    "kode_tanpa_titik": "7406162001",
+    "nama": "LAMONGGI",
+    "nama_normal": "Lamonggi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7406",
+    "kecamatan_id": "740616",
+    "pos_code": "93783"
+  },
+  {
+    "id": "7406162003",
+    "kode": "74.06.16.2003",
+    "kode_tanpa_titik": "7406162003",
+    "nama": "LENGORA",
+    "nama_normal": "Lengora",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7406",
+    "kecamatan_id": "740616",
+    "pos_code": "93783"
+  },
+  {
+    "id": "7406162007",
+    "kode": "74.06.16.2007",
+    "kode_tanpa_titik": "7406162007",
+    "nama": "LENGORA PANTAI",
+    "nama_normal": "Lengora Pantai",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7406",
+    "kecamatan_id": "740616",
+    "pos_code": "93783"
+  },
+  {
+    "id": "7406162006",
+    "kode": "74.06.16.2006",
+    "kode_tanpa_titik": "7406162006",
+    "nama": "LENGORA SELATAN",
+    "nama_normal": "Lengora Selatan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7406",
+    "kecamatan_id": "740616",
+    "pos_code": "93783"
+  },
+  {
+    "id": "7406162002",
+    "kode": "74.06.16.2002",
+    "kode_tanpa_titik": "7406162002",
+    "nama": "TANGKENO",
+    "nama_normal": "Tangkeno",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7406",
+    "kecamatan_id": "740616",
+    "pos_code": "93783"
+  },
+  {
+    "id": "7406162005",
+    "kode": "74.06.16.2005",
+    "kode_tanpa_titik": "7406162005",
+    "nama": "ULUNGKURA",
+    "nama_normal": "Ulungkura",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7406",
+    "kecamatan_id": "740616",
+    "pos_code": "93783"
+  }
+]

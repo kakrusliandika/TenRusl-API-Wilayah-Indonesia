@@ -1,0 +1,192 @@
+[
+  {
+    "id": "720203",
+    "kode": "72.02.03",
+    "kode_tanpa_titik": "720203",
+    "nama": "LAGE",
+    "nama_normal": "Lage",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7202"
+  },
+  {
+    "id": "720223",
+    "kode": "72.02.23",
+    "kode_tanpa_titik": "720223",
+    "nama": "LORE BARAT",
+    "nama_normal": "Lore Barat",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7202"
+  },
+  {
+    "id": "720225",
+    "kode": "72.02.25",
+    "kode_tanpa_titik": "720225",
+    "nama": "LORE PIORE",
+    "nama_normal": "Lore Piore",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7202"
+  },
+  {
+    "id": "720209",
+    "kode": "72.02.09",
+    "kode_tanpa_titik": "720209",
+    "nama": "LORE SELATAN",
+    "nama_normal": "Lore Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7202"
+  },
+  {
+    "id": "720208",
+    "kode": "72.02.08",
+    "kode_tanpa_titik": "720208",
+    "nama": "LORE TENGAH",
+    "nama_normal": "Lore Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7202"
+  },
+  {
+    "id": "720224",
+    "kode": "72.02.24",
+    "kode_tanpa_titik": "720224",
+    "nama": "LORE TIMUR",
+    "nama_normal": "Lore Timur",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7202"
+  },
+  {
+    "id": "720207",
+    "kode": "72.02.07",
+    "kode_tanpa_titik": "720207",
+    "nama": "LORE UTARA",
+    "nama_normal": "Lore Utara",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7202"
+  },
+  {
+    "id": "720220",
+    "kode": "72.02.20",
+    "kode_tanpa_titik": "720220",
+    "nama": "PAMONA BARAT",
+    "nama_normal": "Pamona Barat",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7202"
+  },
+  {
+    "id": "720204",
+    "kode": "72.02.04",
+    "kode_tanpa_titik": "720204",
+    "nama": "PAMONA PUSELEMBA",
+    "nama_normal": "Pamona Puselemba",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7202"
+  },
+  {
+    "id": "720206",
+    "kode": "72.02.06",
+    "kode_tanpa_titik": "720206",
+    "nama": "PAMONA SELATAN",
+    "nama_normal": "Pamona Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7202"
+  },
+  {
+    "id": "720226",
+    "kode": "72.02.26",
+    "kode_tanpa_titik": "720226",
+    "nama": "PAMONA TENGGARA",
+    "nama_normal": "Pamona Tenggara",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7202"
+  },
+  {
+    "id": "720201",
+    "kode": "72.02.01",
+    "kode_tanpa_titik": "720201",
+    "nama": "POSO KOTA",
+    "nama_normal": "Poso Kota",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7202"
+  },
+  {
+    "id": "720221",
+    "kode": "72.02.21",
+    "kode_tanpa_titik": "720221",
+    "nama": "POSO KOTA SELATAN",
+    "nama_normal": "Poso Kota Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7202"
+  },
+  {
+    "id": "720222",
+    "kode": "72.02.22",
+    "kode_tanpa_titik": "720222",
+    "nama": "POSO KOTA UTARA",
+    "nama_normal": "Poso Kota Utara",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7202"
+  },
+  {
+    "id": "720202",
+    "kode": "72.02.02",
+    "kode_tanpa_titik": "720202",
+    "nama": "POSO PESISIR",
+    "nama_normal": "Poso Pesisir",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7202"
+  },
+  {
+    "id": "720219",
+    "kode": "72.02.19",
+    "kode_tanpa_titik": "720219",
+    "nama": "POSO PESISIR SELATAN",
+    "nama_normal": "Poso Pesisir Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7202"
+  },
+  {
+    "id": "720218",
+    "kode": "72.02.18",
+    "kode_tanpa_titik": "720218",
+    "nama": "POSO PESISIR UTARA",
+    "nama_normal": "Poso Pesisir Utara",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7202"
+  },
+  {
+    "id": "720205",
+    "kode": "72.02.05",
+    "kode_tanpa_titik": "720205",
+    "nama": "PAMONA TIMUR",
+    "nama_normal": "Pamona Timur",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7202"
+  },
+  {
+    "id": "720227",
+    "kode": "72.02.27",
+    "kode_tanpa_titik": "720227",
+    "nama": "PAMONA UTARA",
+    "nama_normal": "Pamona Utara",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7202"
+  }
+]

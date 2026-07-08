@@ -1,0 +1,80 @@
+[
+  {
+    "id": "7326202001",
+    "kode": "73.26.20.2001",
+    "kode_tanpa_titik": "7326202001",
+    "nama": "BENTENG KA'DO (BENTENG KADO)",
+    "nama_normal": "Benteng Ka'do (benteng Kado)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732620",
+    "pos_code": "91848"
+  },
+  {
+    "id": "7326202006",
+    "kode": "73.26.20.2006",
+    "kode_tanpa_titik": "7326202006",
+    "nama": "BENTENG MAMULU",
+    "nama_normal": "Benteng Mamulu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732620",
+    "pos_code": "91848"
+  },
+  {
+    "id": "7326202004",
+    "kode": "73.26.20.2004",
+    "kode_tanpa_titik": "7326202004",
+    "nama": "KANTUN POYA",
+    "nama_normal": "Kantun Poya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732620",
+    "pos_code": "91848"
+  },
+  {
+    "id": "7326202005",
+    "kode": "73.26.20.2005",
+    "kode_tanpa_titik": "7326202005",
+    "nama": "KAPAL PITU (KAPALA PITU)",
+    "nama_normal": "Kapal Pitu (kapala Pitu)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732620",
+    "pos_code": "91848"
+  },
+  {
+    "id": "7326202003",
+    "kode": "73.26.20.2003",
+    "kode_tanpa_titik": "7326202003",
+    "nama": "POLO PADANG",
+    "nama_normal": "Polo Padang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732620",
+    "pos_code": "91848"
+  },
+  {
+    "id": "7326202002",
+    "kode": "73.26.20.2002",
+    "kode_tanpa_titik": "7326202002",
+    "nama": "SIKUKU'",
+    "nama_normal": "Sikuku'",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732620",
+    "pos_code": "91848"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3511162001",
+    "kode": "35.11.16.2001",
+    "kode_tanpa_titik": "3511162001",
+    "nama": "BANDILAN",
+    "nama_normal": "Bandilan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3511",
+    "kecamatan_id": "351116",
+    "pos_code": "68285"
+  },
+  {
+    "id": "3511162007",
+    "kode": "35.11.16.2007",
+    "kode_tanpa_titik": "3511162007",
+    "nama": "CANGKRING",
+    "nama_normal": "Cangkring",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3511",
+    "kecamatan_id": "351116",
+    "pos_code": "68285"
+  },
+  {
+    "id": "3511162006",
+    "kode": "35.11.16.2006",
+    "kode_tanpa_titik": "3511162006",
+    "nama": "PRAJEKAN KIDUL",
+    "nama_normal": "Prajekan Kidul",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3511",
+    "kecamatan_id": "351116",
+    "pos_code": "68285"
+  },
+  {
+    "id": "3511162005",
+    "kode": "35.11.16.2005",
+    "kode_tanpa_titik": "3511162005",
+    "nama": "PRAJEKAN LOR",
+    "nama_normal": "Prajekan Lor",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3511",
+    "kecamatan_id": "351116",
+    "pos_code": "68285"
+  },
+  {
+    "id": "3511162002",
+    "kode": "35.11.16.2002",
+    "kode_tanpa_titik": "3511162002",
+    "nama": "SEMPOL",
+    "nama_normal": "Sempol",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3511",
+    "kecamatan_id": "351116",
+    "pos_code": "68285"
+  },
+  {
+    "id": "3511162003",
+    "kode": "35.11.16.2003",
+    "kode_tanpa_titik": "3511162003",
+    "nama": "TARUM",
+    "nama_normal": "Tarum",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3511",
+    "kecamatan_id": "351116",
+    "pos_code": "68285"
+  },
+  {
+    "id": "3511162008",
+    "kode": "35.11.16.2008",
+    "kode_tanpa_titik": "3511162008",
+    "nama": "WALIDONO",
+    "nama_normal": "Walidono",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3511",
+    "kecamatan_id": "351116",
+    "pos_code": "68285"
+  }
+]

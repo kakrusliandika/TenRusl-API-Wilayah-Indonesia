@@ -1,0 +1,152 @@
+[
+  {
+    "id": "930306",
+    "kode": "93.03.06",
+    "kode_tanpa_titik": "930306",
+    "nama": "ASSUE",
+    "nama_normal": "Assue",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9303"
+  },
+  {
+    "id": "930303",
+    "kode": "93.03.03",
+    "kode_tanpa_titik": "930303",
+    "nama": "CITAK-MITAK (CITAKMITAK)",
+    "nama_normal": "Citak-mitak (citakmitak)",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9303"
+  },
+  {
+    "id": "930304",
+    "kode": "93.03.04",
+    "kode_tanpa_titik": "930304",
+    "nama": "EDERA",
+    "nama_normal": "Edera",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9303"
+  },
+  {
+    "id": "930305",
+    "kode": "93.03.05",
+    "kode_tanpa_titik": "930305",
+    "nama": "HAJU",
+    "nama_normal": "Haju",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9303"
+  },
+  {
+    "id": "930307",
+    "kode": "93.03.07",
+    "kode_tanpa_titik": "930307",
+    "nama": "KAIBAR",
+    "nama_normal": "Kaibar",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9303"
+  },
+  {
+    "id": "930313",
+    "kode": "93.03.13",
+    "kode_tanpa_titik": "930313",
+    "nama": "BAMGI",
+    "nama_normal": "Bamgi",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9303"
+  },
+  {
+    "id": "930302",
+    "kode": "93.03.02",
+    "kode_tanpa_titik": "930302",
+    "nama": "MAMBIOMAN BAPAI",
+    "nama_normal": "Mambioman Bapai",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9303"
+  },
+  {
+    "id": "930309",
+    "kode": "93.03.09",
+    "kode_tanpa_titik": "930309",
+    "nama": "MINYAMUR",
+    "nama_normal": "Minyamur",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9303"
+  },
+  {
+    "id": "930308",
+    "kode": "93.03.08",
+    "kode_tanpa_titik": "930308",
+    "nama": "PASSUE",
+    "nama_normal": "Passue",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9303"
+  },
+  {
+    "id": "930314",
+    "kode": "93.03.14",
+    "kode_tanpa_titik": "930314",
+    "nama": "PASSUE BAWAH",
+    "nama_normal": "Passue Bawah",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9303"
+  },
+  {
+    "id": "930301",
+    "kode": "93.03.01",
+    "kode_tanpa_titik": "930301",
+    "nama": "OBAA",
+    "nama_normal": "Obaa",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9303"
+  },
+  {
+    "id": "930311",
+    "kode": "93.03.11",
+    "kode_tanpa_titik": "930311",
+    "nama": "SYAHCAME",
+    "nama_normal": "Syahcame",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9303"
+  },
+  {
+    "id": "930310",
+    "kode": "93.03.10",
+    "kode_tanpa_titik": "930310",
+    "nama": "VENAHA",
+    "nama_normal": "Venaha",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9303"
+  },
+  {
+    "id": "930315",
+    "kode": "93.03.15",
+    "kode_tanpa_titik": "930315",
+    "nama": "TI ZAIN",
+    "nama_normal": "Ti Zain",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9303"
+  },
+  {
+    "id": "930312",
+    "kode": "93.03.12",
+    "kode_tanpa_titik": "930312",
+    "nama": "YAKOMI",
+    "nama_normal": "Yakomi",
+    "level": "kecamatan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9303"
+  }
+]

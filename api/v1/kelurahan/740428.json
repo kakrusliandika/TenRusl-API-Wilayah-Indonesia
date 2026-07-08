@@ -1,0 +1,93 @@
+[
+  {
+    "id": "7404282005",
+    "kode": "74.04.28.2005",
+    "kode_tanpa_titik": "7404282005",
+    "nama": "SUKA MAJU (SUKAMAJU)",
+    "nama_normal": "Suka Maju (sukamaju)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7404",
+    "kecamatan_id": "740428",
+    "pos_code": "93754"
+  },
+  {
+    "id": "7404282002",
+    "kode": "74.04.28.2002",
+    "kode_tanpa_titik": "7404282002",
+    "nama": "WOLOWA",
+    "nama_normal": "Wolowa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7404",
+    "kecamatan_id": "740428",
+    "pos_code": "93754"
+  },
+  {
+    "id": "7404282004",
+    "kode": "74.04.28.2004",
+    "kode_tanpa_titik": "7404282004",
+    "nama": "WOLOWA BARU",
+    "nama_normal": "Wolowa Baru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7404",
+    "kecamatan_id": "740428",
+    "pos_code": "93754"
+  },
+  {
+    "id": "7404282006",
+    "kode": "74.04.28.2006",
+    "kode_tanpa_titik": "7404282006",
+    "nama": "BUNGI",
+    "nama_normal": "Bungi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7404",
+    "kecamatan_id": "740428",
+    "pos_code": "93754"
+  },
+  {
+    "id": "7404282007",
+    "kode": "74.04.28.2007",
+    "kode_tanpa_titik": "7404282007",
+    "nama": "GALANTI",
+    "nama_normal": "Galanti",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7404",
+    "kecamatan_id": "740428",
+    "pos_code": "93754"
+  },
+  {
+    "id": "7404282001",
+    "kode": "74.04.28.2001",
+    "kode_tanpa_titik": "7404282001",
+    "nama": "KAUMBU",
+    "nama_normal": "Kaumbu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7404",
+    "kecamatan_id": "740428",
+    "pos_code": "93754"
+  },
+  {
+    "id": "7404282003",
+    "kode": "74.04.28.2003",
+    "kode_tanpa_titik": "7404282003",
+    "nama": "MATAWIA",
+    "nama_normal": "Matawia",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7404",
+    "kecamatan_id": "740428",
+    "pos_code": "93754"
+  }
+]

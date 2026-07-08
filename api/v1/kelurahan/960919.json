@@ -1,0 +1,54 @@
+[
+  {
+    "id": "9609192003",
+    "kode": "96.09.19.2003",
+    "kode_tanpa_titik": "9609192003",
+    "nama": "ARAF MAFAT",
+    "nama_normal": "Araf Mafat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609",
+    "kecamatan_id": "960919",
+    "pos_code": "98377"
+  },
+  {
+    "id": "9609192004",
+    "kode": "96.09.19.2004",
+    "kode_tanpa_titik": "9609192004",
+    "nama": "ESYUOM",
+    "nama_normal": "Esyuom",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609",
+    "kecamatan_id": "960919",
+    "pos_code": "98377"
+  },
+  {
+    "id": "9609192002",
+    "kode": "96.09.19.2002",
+    "kode_tanpa_titik": "9609192002",
+    "nama": "SAYAM",
+    "nama_normal": "Sayam",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609",
+    "kecamatan_id": "960919",
+    "pos_code": "98377"
+  },
+  {
+    "id": "9609192001",
+    "kode": "96.09.19.2001",
+    "kode_tanpa_titik": "9609192001",
+    "nama": "TABAMSERE",
+    "nama_normal": "Tabamsere",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609",
+    "kecamatan_id": "960919",
+    "pos_code": "98377"
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "1901",
+    "kode": "19.01",
+    "kode_tanpa_titik": "1901",
+    "nama": "BANGKA",
+    "nama_normal": "Bangka",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "19"
+  },
+  {
+    "id": "1905",
+    "kode": "19.05",
+    "kode_tanpa_titik": "1905",
+    "nama": "BANGKA BARAT",
+    "nama_normal": "Bangka Barat",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "19"
+  },
+  {
+    "id": "1903",
+    "kode": "19.03",
+    "kode_tanpa_titik": "1903",
+    "nama": "BANGKA SELATAN",
+    "nama_normal": "Bangka Selatan",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "19"
+  },
+  {
+    "id": "1904",
+    "kode": "19.04",
+    "kode_tanpa_titik": "1904",
+    "nama": "BANGKA TENGAH",
+    "nama_normal": "Bangka Tengah",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "19"
+  },
+  {
+    "id": "1902",
+    "kode": "19.02",
+    "kode_tanpa_titik": "1902",
+    "nama": "BELITUNG",
+    "nama_normal": "Belitung",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "19"
+  },
+  {
+    "id": "1906",
+    "kode": "19.06",
+    "kode_tanpa_titik": "1906",
+    "nama": "BELITUNG TIMUR",
+    "nama_normal": "Belitung Timur",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "19"
+  },
+  {
+    "id": "1971",
+    "kode": "19.71",
+    "kode_tanpa_titik": "1971",
+    "nama": "PANGKAL PINANG",
+    "nama_normal": "Pangkal Pinang",
+    "jenis": "kota",
+    "level": "kabupaten",
+    "provinsi_id": "19"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "332802",
+    "kode": "33.28.02",
+    "kode_tanpa_titik": "332802",
+    "nama": "BUMIJAWA",
+    "nama_normal": "Bumijawa",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3328"
+  },
+  {
+    "id": "332804",
+    "kode": "33.28.04",
+    "kode_tanpa_titik": "332804",
+    "nama": "BALAPULANG",
+    "nama_normal": "Balapulang",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3328"
+  },
+  {
+    "id": "332803",
+    "kode": "33.28.03",
+    "kode_tanpa_titik": "332803",
+    "nama": "BOJONG",
+    "nama_normal": "Bojong",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3328"
+  },
+  {
+    "id": "332807",
+    "kode": "33.28.07",
+    "kode_tanpa_titik": "332807",
+    "nama": "JATINEGARA",
+    "nama_normal": "Jatinegara",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3328"
+  },
+  {
+    "id": "332813",
+    "kode": "33.28.13",
+    "kode_tanpa_titik": "332813",
+    "nama": "DUKUHTURI",
+    "nama_normal": "Dukuhturi",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3328"
+  },
+  {
+    "id": "332818",
+    "kode": "33.28.18",
+    "kode_tanpa_titik": "332818",
+    "nama": "DUKUHWARU",
+    "nama_normal": "Dukuhwaru",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3328"
+  },
+  {
+    "id": "332808",
+    "kode": "33.28.08",
+    "kode_tanpa_titik": "332808",
+    "nama": "KEDUNGBANTENG (KEDUNG BANTENG)",
+    "nama_normal": "Kedungbanteng (kedung Banteng)",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3328"
+  },
+  {
+    "id": "332815",
+    "kode": "33.28.15",
+    "kode_tanpa_titik": "332815",
+    "nama": "KRAMAT",
+    "nama_normal": "Kramat",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3328"
+  },
+  {
+    "id": "332811",
+    "kode": "33.28.11",
+    "kode_tanpa_titik": "332811",
+    "nama": "ADIWERNA",
+    "nama_normal": "Adiwerna",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3328"
+  },
+  {
+    "id": "332806",
+    "kode": "33.28.06",
+    "kode_tanpa_titik": "332806",
+    "nama": "LEBAKSIU",
+    "nama_normal": "Lebaksiu",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3328"
+  },
+  {
+    "id": "332801",
+    "kode": "33.28.01",
+    "kode_tanpa_titik": "332801",
+    "nama": "MARGASARI",
+    "nama_normal": "Margasari",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3328"
+  },
+  {
+    "id": "332809",
+    "kode": "33.28.09",
+    "kode_tanpa_titik": "332809",
+    "nama": "PANGKAH",
+    "nama_normal": "Pangkah",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3328"
+  },
+  {
+    "id": "332805",
+    "kode": "33.28.05",
+    "kode_tanpa_titik": "332805",
+    "nama": "PAGERBARANG",
+    "nama_normal": "Pagerbarang",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3328"
+  },
+  {
+    "id": "332816",
+    "kode": "33.28.16",
+    "kode_tanpa_titik": "332816",
+    "nama": "SURADADI (SURODADI)",
+    "nama_normal": "Suradadi (surodadi)",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3328"
+  },
+  {
+    "id": "332810",
+    "kode": "33.28.10",
+    "kode_tanpa_titik": "332810",
+    "nama": "SLAWI",
+    "nama_normal": "Slawi",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3328"
+  },
+  {
+    "id": "332814",
+    "kode": "33.28.14",
+    "kode_tanpa_titik": "332814",
+    "nama": "TARUB",
+    "nama_normal": "Tarub",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3328"
+  },
+  {
+    "id": "332812",
+    "kode": "33.28.12",
+    "kode_tanpa_titik": "332812",
+    "nama": "TALANG",
+    "nama_normal": "Talang",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3328"
+  },
+  {
+    "id": "332817",
+    "kode": "33.28.17",
+    "kode_tanpa_titik": "332817",
+    "nama": "WARUREJA (WARUREJO)",
+    "nama_normal": "Warureja (warurejo)",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3328"
+  }
+]

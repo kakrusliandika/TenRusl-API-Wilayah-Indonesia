@@ -1,0 +1,54 @@
+[
+  {
+    "id": "3578211002",
+    "kode": "35.78.21.1002",
+    "kode_tanpa_titik": "3578211002",
+    "nama": "DUKUH KUPANG",
+    "nama_normal": "Dukuh Kupang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357821",
+    "pos_code": "60225"
+  },
+  {
+    "id": "3578211001",
+    "kode": "35.78.21.1001",
+    "kode_tanpa_titik": "3578211001",
+    "nama": "DUKUH PAKIS",
+    "nama_normal": "Dukuh Pakis",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357821",
+    "pos_code": "60225"
+  },
+  {
+    "id": "3578211003",
+    "kode": "35.78.21.1003",
+    "kode_tanpa_titik": "3578211003",
+    "nama": "GUNUNG SARI (GUNUNGSARI)",
+    "nama_normal": "Gunung Sari (gunungsari)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357821",
+    "pos_code": "60224"
+  },
+  {
+    "id": "3578211004",
+    "kode": "35.78.21.1004",
+    "kode_tanpa_titik": "3578211004",
+    "nama": "PRADAH KALI KENDAL",
+    "nama_normal": "Pradah Kali Kendal",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357821",
+    "pos_code": "60226"
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "9605212003",
+    "kode": "96.05.21.2003",
+    "kode_tanpa_titik": "9605212003",
+    "nama": "KALIAM",
+    "nama_normal": "Kaliam",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605",
+    "kecamatan_id": "960521",
+    "pos_code": "98493"
+  },
+  {
+    "id": "9605212004",
+    "kode": "96.05.21.2004",
+    "kode_tanpa_titik": "9605212004",
+    "nama": "KALWAL",
+    "nama_normal": "Kalwal",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605",
+    "kecamatan_id": "960521",
+    "pos_code": "98493"
+  },
+  {
+    "id": "9605212002",
+    "kode": "96.05.21.2002",
+    "kode_tanpa_titik": "9605212002",
+    "nama": "SOLOL",
+    "nama_normal": "Solol",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605",
+    "kecamatan_id": "960521",
+    "pos_code": "98493"
+  },
+  {
+    "id": "9605212001",
+    "kode": "96.05.21.2001",
+    "kode_tanpa_titik": "9605212001",
+    "nama": "WAIBON",
+    "nama_normal": "Waibon",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605",
+    "kecamatan_id": "960521",
+    "pos_code": "98493"
+  }
+]

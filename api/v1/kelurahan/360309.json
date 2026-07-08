@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3603092002",
+    "kode": "36.03.09.2002",
+    "kode_tanpa_titik": "3603092002",
+    "nama": "KARANG ANYAR",
+    "nama_normal": "Karang Anyar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3603",
+    "kecamatan_id": "360309",
+    "pos_code": "15530"
+  },
+  {
+    "id": "3603092004",
+    "kode": "36.03.09.2004",
+    "kode_tanpa_titik": "3603092004",
+    "nama": "KEMIRI",
+    "nama_normal": "Kemiri",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3603",
+    "kecamatan_id": "360309",
+    "pos_code": "15530"
+  },
+  {
+    "id": "3603092006",
+    "kode": "36.03.09.2006",
+    "kode_tanpa_titik": "3603092006",
+    "nama": "KLEBET (KJLEBET / KELEBET)",
+    "nama_normal": "Klebet (kjlebet / Kelebet)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3603",
+    "kecamatan_id": "360309",
+    "pos_code": "15530"
+  },
+  {
+    "id": "3603092007",
+    "kode": "36.03.09.2007",
+    "kode_tanpa_titik": "3603092007",
+    "nama": "LEGOK SUKA MAJU (LEGOK SULA MAJU)",
+    "nama_normal": "Legok Suka Maju (legok Sula Maju)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3603",
+    "kecamatan_id": "360309",
+    "pos_code": "15530"
+  },
+  {
+    "id": "3603092003",
+    "kode": "36.03.09.2003",
+    "kode_tanpa_titik": "3603092003",
+    "nama": "LONTAR",
+    "nama_normal": "Lontar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3603",
+    "kecamatan_id": "360309",
+    "pos_code": "15530"
+  },
+  {
+    "id": "3603092001",
+    "kode": "36.03.09.2001",
+    "kode_tanpa_titik": "3603092001",
+    "nama": "PATRAMANGGALA (PATRA MANGGALA)",
+    "nama_normal": "Patramanggala (patra Manggala)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3603",
+    "kecamatan_id": "360309",
+    "pos_code": "15530"
+  },
+  {
+    "id": "3603092005",
+    "kode": "36.03.09.2005",
+    "kode_tanpa_titik": "3603092005",
+    "nama": "RANCA LABUH",
+    "nama_normal": "Ranca Labuh",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3603",
+    "kecamatan_id": "360309",
+    "pos_code": "15530"
+  }
+]

@@ -1,0 +1,59 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "version": 2,
+  "name": "tenrusl-api",
+  "description": "TenRusl API Wilayah Indonesia - Vercel Deployment",
+
+  "builds": [
+    {
+      "src": "adapters/vercel/index.ts",
+      "use": "@vercel/node"
+    }
+  ],
+
+  "routes": [
+    {
+      "src": "/api/(.*)",
+      "dest": "adapters/vercel/index.ts"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/public/$1"
+    }
+  ],
+
+  "env": {
+    "PORT": "3000",
+    "TENRUSL_VERSION": "1.0.1",
+    "TENRUSL_DATA_VERSION": "v1.0.1",
+    "TENRUSL_DATA_DIR": "./public/data/v1.0.1",
+    "TENRUSL_CACHE_ENABLED": "true",
+    "TENRUSL_CACHE_TTL": "3600"
+  },
+
+  "headers": [
+    {
+      "source": "/api/(.*)",
+      "headers": [
+        { "key": "Access-Control-Allow-Origin", "value": "*" },
+        { "key": "Access-Control-Allow-Methods", "value": "GET, HEAD, OPTIONS" },
+        { "key": "Access-Control-Allow-Headers", "value": "Content-Type, Authorization" }
+      ]
+    },
+    {
+      "source": "/data/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=3600, s-maxage=3600" }
+      ]
+    }
+  ],
+
+  "regions": ["sin1", "hnd1", "icn1"],
+
+  "functions": {
+    "adapters/vercel/index.ts": {
+      "maxDuration": 10,
+      "memory": 128
+    }
+  }
+}

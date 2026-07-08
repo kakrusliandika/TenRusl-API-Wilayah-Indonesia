@@ -1,0 +1,72 @@
+[
+  {
+    "id": "531603",
+    "kode": "53.16.03",
+    "kode_tanpa_titik": "531603",
+    "nama": "BOAWAE",
+    "nama_normal": "Boawae",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5316"
+  },
+  {
+    "id": "531601",
+    "kode": "53.16.01",
+    "kode_tanpa_titik": "531601",
+    "nama": "AESESA",
+    "nama_normal": "Aesesa",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5316"
+  },
+  {
+    "id": "531607",
+    "kode": "53.16.07",
+    "kode_tanpa_titik": "531607",
+    "nama": "AESESA SELATAN",
+    "nama_normal": "Aesesa Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5316"
+  },
+  {
+    "id": "531606",
+    "kode": "53.16.06",
+    "kode_tanpa_titik": "531606",
+    "nama": "KEO TENGAH",
+    "nama_normal": "Keo Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5316"
+  },
+  {
+    "id": "531604",
+    "kode": "53.16.04",
+    "kode_tanpa_titik": "531604",
+    "nama": "MAUPONGGO",
+    "nama_normal": "Mauponggo",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5316"
+  },
+  {
+    "id": "531602",
+    "kode": "53.16.02",
+    "kode_tanpa_titik": "531602",
+    "nama": "NANGARORO",
+    "nama_normal": "Nangaroro",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5316"
+  },
+  {
+    "id": "531605",
+    "kode": "53.16.05",
+    "kode_tanpa_titik": "531605",
+    "nama": "WOLOWAE",
+    "nama_normal": "Wolowae",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5316"
+  }
+]

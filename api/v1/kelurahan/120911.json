@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1209112016",
+    "kode": "12.09.11.2016",
+    "kode_tanpa_titik": "1209112016",
+    "nama": "BANGUN BARU",
+    "nama_normal": "Bangun Baru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209",
+    "kecamatan_id": "120911",
+    "pos_code": "21381"
+  },
+  {
+    "id": "1209112015",
+    "kode": "12.09.11.2015",
+    "kode_tanpa_titik": "1209112015",
+    "nama": "PERBANGUNAN",
+    "nama_normal": "Perbangunan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209",
+    "kecamatan_id": "120911",
+    "pos_code": "21381"
+  },
+  {
+    "id": "1209112014",
+    "kode": "12.09.11.2014",
+    "kode_tanpa_titik": "1209112014",
+    "nama": "PERTAHANAN",
+    "nama_normal": "Pertahanan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209",
+    "kecamatan_id": "120911",
+    "pos_code": "21381"
+  },
+  {
+    "id": "1209112010",
+    "kode": "12.09.11.2010",
+    "kode_tanpa_titik": "1209112010",
+    "nama": "SEI KEPAYANG KANAN",
+    "nama_normal": "Sei Kepayang Kanan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209",
+    "kecamatan_id": "120911",
+    "pos_code": "21381"
+  },
+  {
+    "id": "1209112008",
+    "kode": "12.09.11.2008",
+    "kode_tanpa_titik": "1209112008",
+    "nama": "SEI KEPAYANG TENGAH",
+    "nama_normal": "Sei Kepayang Tengah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209",
+    "kecamatan_id": "120911",
+    "pos_code": "21381"
+  },
+  {
+    "id": "1209112011",
+    "kode": "12.09.11.2011",
+    "kode_tanpa_titik": "1209112011",
+    "nama": "SEI PAHAM",
+    "nama_normal": "Sei Paham",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1209",
+    "kecamatan_id": "120911",
+    "pos_code": "21381"
+  }
+]

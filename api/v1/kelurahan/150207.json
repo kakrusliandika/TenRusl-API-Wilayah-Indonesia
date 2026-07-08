@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1502072010",
+    "kode": "15.02.07.2010",
+    "kode_tanpa_titik": "1502072010",
+    "nama": "KAPUK",
+    "nama_normal": "Kapuk",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1502",
+    "kecamatan_id": "150207",
+    "pos_code": "37356"
+  },
+  {
+    "id": "1502072013",
+    "kode": "15.02.07.2013",
+    "kode_tanpa_titik": "1502072013",
+    "nama": "MEDAN BARU",
+    "nama_normal": "Medan Baru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1502",
+    "kecamatan_id": "150207",
+    "pos_code": "37356"
+  },
+  {
+    "id": "1502072009",
+    "kode": "15.02.07.2009",
+    "kode_tanpa_titik": "1502072009",
+    "nama": "MUARA JERNIH",
+    "nama_normal": "Muara Jernih",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1502",
+    "kecamatan_id": "150207",
+    "pos_code": "37356"
+  },
+  {
+    "id": "1502072014",
+    "kode": "15.02.07.2014",
+    "kode_tanpa_titik": "1502072014",
+    "nama": "MUARO SEKETUK (MUARA SEKETUK)",
+    "nama_normal": "Muaro Seketuk (muara Seketuk)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1502",
+    "kecamatan_id": "150207",
+    "pos_code": "37356"
+  },
+  {
+    "id": "1502072011",
+    "kode": "15.02.07.2011",
+    "kode_tanpa_titik": "1502072011",
+    "nama": "PULAU ARO",
+    "nama_normal": "Pulau Aro",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1502",
+    "kecamatan_id": "150207",
+    "pos_code": "37356"
+  },
+  {
+    "id": "1502072012",
+    "kode": "15.02.07.2012",
+    "kode_tanpa_titik": "1502072012",
+    "nama": "RANTAU NGARAU / NGARO",
+    "nama_normal": "Rantau Ngarau / Ngaro",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1502",
+    "kecamatan_id": "150207",
+    "pos_code": "37356"
+  }
+]

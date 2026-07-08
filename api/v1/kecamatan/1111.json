@@ -1,0 +1,172 @@
+[
+  {
+    "id": "111110",
+    "kode": "11.11.10",
+    "kode_tanpa_titik": "111110",
+    "nama": "JANGKA",
+    "nama_normal": "Jangka",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1111"
+  },
+  {
+    "id": "111104",
+    "kode": "11.11.04",
+    "kode_tanpa_titik": "111104",
+    "nama": "JEUMPA",
+    "nama_normal": "Jeumpa",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1111"
+  },
+  {
+    "id": "111102",
+    "kode": "11.11.02",
+    "kode_tanpa_titik": "111102",
+    "nama": "JEUNIEB",
+    "nama_normal": "Jeunieb",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1111"
+  },
+  {
+    "id": "111107",
+    "kode": "11.11.07",
+    "kode_tanpa_titik": "111107",
+    "nama": "GANDAPURA (GANDA PURA)",
+    "nama_normal": "Gandapura (ganda Pura)",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1111"
+  },
+  {
+    "id": "111109",
+    "kode": "11.11.09",
+    "kode_tanpa_titik": "111109",
+    "nama": "JULI",
+    "nama_normal": "Juli",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1111"
+  },
+  {
+    "id": "111113",
+    "kode": "11.11.13",
+    "kode_tanpa_titik": "111113",
+    "nama": "KOTA JUANG",
+    "nama_normal": "Kota Juang",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1111"
+  },
+  {
+    "id": "111114",
+    "kode": "11.11.14",
+    "kode_tanpa_titik": "111114",
+    "nama": "KUALA",
+    "nama_normal": "Kuala",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1111"
+  },
+  {
+    "id": "111117",
+    "kode": "11.11.17",
+    "kode_tanpa_titik": "111117",
+    "nama": "KUTA BLANG",
+    "nama_normal": "Kuta Blang",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1111"
+  },
+  {
+    "id": "111106",
+    "kode": "11.11.06",
+    "kode_tanpa_titik": "111106",
+    "nama": "MAKMUR",
+    "nama_normal": "Makmur",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1111"
+  },
+  {
+    "id": "111108",
+    "kode": "11.11.08",
+    "kode_tanpa_titik": "111108",
+    "nama": "PANDRAH",
+    "nama_normal": "Pandrah",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1111"
+  },
+  {
+    "id": "111103",
+    "kode": "11.11.03",
+    "kode_tanpa_titik": "111103",
+    "nama": "PEUDADA",
+    "nama_normal": "Peudada",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1111"
+  },
+  {
+    "id": "111112",
+    "kode": "11.11.12",
+    "kode_tanpa_titik": "111112",
+    "nama": "PEULIMBANG (PLIMBANG)",
+    "nama_normal": "Peulimbang (plimbang)",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1111"
+  },
+  {
+    "id": "111105",
+    "kode": "11.11.05",
+    "kode_tanpa_titik": "111105",
+    "nama": "PEUSANGAN",
+    "nama_normal": "Peusangan",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1111"
+  },
+  {
+    "id": "111116",
+    "kode": "11.11.16",
+    "kode_tanpa_titik": "111116",
+    "nama": "PEUSANGAN SELATAN",
+    "nama_normal": "Peusangan Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1111"
+  },
+  {
+    "id": "111115",
+    "kode": "11.11.15",
+    "kode_tanpa_titik": "111115",
+    "nama": "PEUSANGAN SIBLAH KRUENG",
+    "nama_normal": "Peusangan Siblah Krueng",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1111"
+  },
+  {
+    "id": "111101",
+    "kode": "11.11.01",
+    "kode_tanpa_titik": "111101",
+    "nama": "SAMALANGA",
+    "nama_normal": "Samalanga",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1111"
+  },
+  {
+    "id": "111111",
+    "kode": "11.11.11",
+    "kode_tanpa_titik": "111111",
+    "nama": "SIMPANG MAMPLAM",
+    "nama_normal": "Simpang Mamplam",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1111"
+  }
+]

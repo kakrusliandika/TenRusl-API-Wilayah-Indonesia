@@ -1,0 +1,80 @@
+[
+  {
+    "id": "8204132004",
+    "kode": "82.04.13.2004",
+    "kode_tanpa_titik": "8204132004",
+    "nama": "AKE JAILOLO",
+    "nama_normal": "Ake Jailolo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8204",
+    "kecamatan_id": "820413",
+    "pos_code": "97781"
+  },
+  {
+    "id": "8204132003",
+    "kode": "82.04.13.2003",
+    "kode_tanpa_titik": "8204132003",
+    "nama": "GAYAP",
+    "nama_normal": "Gayap",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8204",
+    "kecamatan_id": "820413",
+    "pos_code": "97781"
+  },
+  {
+    "id": "8204132002",
+    "kode": "82.04.13.2002",
+    "kode_tanpa_titik": "8204132002",
+    "nama": "LAROMABATI (LOROMABATI)",
+    "nama_normal": "Laromabati (loromabati)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8204",
+    "kecamatan_id": "820413",
+    "pos_code": "97781"
+  },
+  {
+    "id": "8204132001",
+    "kode": "82.04.13.2001",
+    "kode_tanpa_titik": "8204132001",
+    "nama": "MODAYAMA",
+    "nama_normal": "Modayama",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8204",
+    "kecamatan_id": "820413",
+    "pos_code": "97781"
+  },
+  {
+    "id": "8204132006",
+    "kode": "82.04.13.2006",
+    "kode_tanpa_titik": "8204132006",
+    "nama": "NGOKOMALAKO",
+    "nama_normal": "Ngokomalako",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8204",
+    "kecamatan_id": "820413",
+    "pos_code": "97781"
+  },
+  {
+    "id": "8204132005",
+    "kode": "82.04.13.2005",
+    "kode_tanpa_titik": "8204132005",
+    "nama": "WAYASIPANG",
+    "nama_normal": "Wayasipang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8204",
+    "kecamatan_id": "820413",
+    "pos_code": "97781"
+  }
+]

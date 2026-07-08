@@ -1,0 +1,80 @@
+[
+  {
+    "id": "9609142005",
+    "kode": "96.09.14.2005",
+    "kode_tanpa_titik": "9609142005",
+    "nama": "BABAK",
+    "nama_normal": "Babak",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609",
+    "kecamatan_id": "960914",
+    "pos_code": "98378"
+  },
+  {
+    "id": "9609142001",
+    "kode": "96.09.14.2001",
+    "kode_tanpa_titik": "9609142001",
+    "nama": "BAMUSBAMA",
+    "nama_normal": "Bamusbama",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609",
+    "kecamatan_id": "960914",
+    "pos_code": "98378"
+  },
+  {
+    "id": "9609142002",
+    "kode": "96.09.14.2002",
+    "kode_tanpa_titik": "9609142002",
+    "nama": "BAMUSWAIMAN",
+    "nama_normal": "Bamuswaiman",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609",
+    "kecamatan_id": "960914",
+    "pos_code": "98378"
+  },
+  {
+    "id": "9609142006",
+    "kode": "96.09.14.2006",
+    "kode_tanpa_titik": "9609142006",
+    "nama": "BANO",
+    "nama_normal": "Bano",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609",
+    "kecamatan_id": "960914",
+    "pos_code": "98378"
+  },
+  {
+    "id": "9609142003",
+    "kode": "96.09.14.2003",
+    "kode_tanpa_titik": "9609142003",
+    "nama": "SYARWOM",
+    "nama_normal": "Syarwom",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609",
+    "kecamatan_id": "960914",
+    "pos_code": "98378"
+  },
+  {
+    "id": "9609142007",
+    "kode": "96.09.14.2007",
+    "kode_tanpa_titik": "9609142007",
+    "nama": "WORMON",
+    "nama_normal": "Wormon",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609",
+    "kecamatan_id": "960914",
+    "pos_code": "98379"
+  }
+]

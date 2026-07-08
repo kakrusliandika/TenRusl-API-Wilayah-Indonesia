@@ -1,0 +1,80 @@
+[
+  {
+    "id": "6472021002",
+    "kode": "64.72.02.1002",
+    "kode_tanpa_titik": "6472021002",
+    "nama": "BAQA",
+    "nama_normal": "Baqa",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472",
+    "kecamatan_id": "647202",
+    "pos_code": "75131"
+  },
+  {
+    "id": "6472021011",
+    "kode": "64.72.02.1011",
+    "kode_tanpa_titik": "6472021011",
+    "nama": "GUNUNG PANJANG",
+    "nama_normal": "Gunung Panjang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472",
+    "kecamatan_id": "647202",
+    "pos_code": "75131"
+  },
+  {
+    "id": "6472021009",
+    "kode": "64.72.02.1009",
+    "kode_tanpa_titik": "6472021009",
+    "nama": "MANGKUPALAS",
+    "nama_normal": "Mangkupalas",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472",
+    "kecamatan_id": "647202",
+    "pos_code": "75133"
+  },
+  {
+    "id": "6472021003",
+    "kode": "64.72.02.1003",
+    "kode_tanpa_titik": "6472021003",
+    "nama": "MESJID",
+    "nama_normal": "Mesjid",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472",
+    "kecamatan_id": "647202",
+    "pos_code": "75133"
+  },
+  {
+    "id": "6472021001",
+    "kode": "64.72.02.1001",
+    "kode_tanpa_titik": "6472021001",
+    "nama": "SUNGAI KELEDANG",
+    "nama_normal": "Sungai Keledang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472",
+    "kecamatan_id": "647202",
+    "pos_code": "75131"
+  },
+  {
+    "id": "6472021010",
+    "kode": "64.72.02.1010",
+    "kode_tanpa_titik": "6472021010",
+    "nama": "TENUN SAMARINDA",
+    "nama_normal": "Tenun Samarinda",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472",
+    "kecamatan_id": "647202",
+    "pos_code": "75133"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3572011006",
+    "kode": "35.72.01.1006",
+    "kode_tanpa_titik": "3572011006",
+    "nama": "BENDO",
+    "nama_normal": "Bendo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3572",
+    "kecamatan_id": "357201",
+    "pos_code": "66116"
+  },
+  {
+    "id": "3572011004",
+    "kode": "35.72.01.1004",
+    "kode_tanpa_titik": "3572011004",
+    "nama": "KAUMAN",
+    "nama_normal": "Kauman",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3572",
+    "kecamatan_id": "357201",
+    "pos_code": "66117"
+  },
+  {
+    "id": "3572011001",
+    "kode": "35.72.01.1001",
+    "kode_tanpa_titik": "3572011001",
+    "nama": "KEPANJENKIDUL (KEPANJEN KIDUL)",
+    "nama_normal": "Kepanjenkidul (kepanjen Kidul)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3572",
+    "kecamatan_id": "357201",
+    "pos_code": "66117"
+  },
+  {
+    "id": "3572011007",
+    "kode": "35.72.01.1007",
+    "kode_tanpa_titik": "3572011007",
+    "nama": "KEPANJENLOR (KEPANJEN LOR)",
+    "nama_normal": "Kepanjenlor (kepanjen Lor)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3572",
+    "kecamatan_id": "357201",
+    "pos_code": "66117"
+  },
+  {
+    "id": "3572011002",
+    "kode": "35.72.01.1002",
+    "kode_tanpa_titik": "3572011002",
+    "nama": "NGADIREJO",
+    "nama_normal": "Ngadirejo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3572",
+    "kecamatan_id": "357201",
+    "pos_code": "66114"
+  },
+  {
+    "id": "3572011003",
+    "kode": "35.72.01.1003",
+    "kode_tanpa_titik": "3572011003",
+    "nama": "SENTUL",
+    "nama_normal": "Sentul",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3572",
+    "kecamatan_id": "357201",
+    "pos_code": "66113"
+  },
+  {
+    "id": "3572011005",
+    "kode": "35.72.01.1005",
+    "kode_tanpa_titik": "3572011005",
+    "nama": "TANGGUNG",
+    "nama_normal": "Tanggung",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3572",
+    "kecamatan_id": "357201",
+    "pos_code": "66115"
+  }
+]

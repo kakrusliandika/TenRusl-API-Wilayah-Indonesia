@@ -1,0 +1,80 @@
+[
+  {
+    "id": "6501082002",
+    "kode": "65.01.08.2002",
+    "kode_tanpa_titik": "6501082002",
+    "nama": "LONG BANG",
+    "nama_normal": "Long Bang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6501",
+    "kecamatan_id": "650108",
+    "pos_code": "77262"
+  },
+  {
+    "id": "6501082006",
+    "kode": "65.01.08.2006",
+    "kode_tanpa_titik": "6501082006",
+    "nama": "LONG BANG HULU",
+    "nama_normal": "Long Bang Hulu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6501",
+    "kecamatan_id": "650108",
+    "pos_code": "77262"
+  },
+  {
+    "id": "6501082005",
+    "kode": "65.01.08.2005",
+    "kode_tanpa_titik": "6501082005",
+    "nama": "LONG LEMBU",
+    "nama_normal": "Long Lembu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6501",
+    "kecamatan_id": "650108",
+    "pos_code": "77262"
+  },
+  {
+    "id": "6501082003",
+    "kode": "65.01.08.2003",
+    "kode_tanpa_titik": "6501082003",
+    "nama": "LONG TELENJAU",
+    "nama_normal": "Long Telenjau",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6501",
+    "kecamatan_id": "650108",
+    "pos_code": "77262"
+  },
+  {
+    "id": "6501082001",
+    "kode": "65.01.08.2001",
+    "kode_tanpa_titik": "6501082001",
+    "nama": "LONG TUNGU",
+    "nama_normal": "Long Tungu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6501",
+    "kecamatan_id": "650108",
+    "pos_code": "77262"
+  },
+  {
+    "id": "6501082004",
+    "kode": "65.01.08.2004",
+    "kode_tanpa_titik": "6501082004",
+    "nama": "NAHA AYA",
+    "nama_normal": "Naha Aya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6501",
+    "kecamatan_id": "650108",
+    "pos_code": "77262"
+  }
+]

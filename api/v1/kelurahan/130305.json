@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1303052001",
+    "kode": "13.03.05.2001",
+    "kode_tanpa_titik": "1303052001",
+    "nama": "PALANGKI",
+    "nama_normal": "Palangki",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1303",
+    "kecamatan_id": "130305",
+    "pos_code": "27561"
+  },
+  {
+    "id": "1303052002",
+    "kode": "13.03.05.2002",
+    "kode_tanpa_titik": "1303052002",
+    "nama": "KOTO BARU",
+    "nama_normal": "Koto Baru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1303",
+    "kecamatan_id": "130305",
+    "pos_code": "27561"
+  },
+  {
+    "id": "1303052005",
+    "kode": "13.03.05.2005",
+    "kode_tanpa_titik": "1303052005",
+    "nama": "KOTO TUO",
+    "nama_normal": "Koto Tuo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1303",
+    "kecamatan_id": "130305",
+    "pos_code": "27561"
+  },
+  {
+    "id": "1303052003",
+    "kode": "13.03.05.2003",
+    "kode_tanpa_titik": "1303052003",
+    "nama": "MUARO BODI",
+    "nama_normal": "Muaro Bodi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1303",
+    "kecamatan_id": "130305",
+    "pos_code": "27561"
+  },
+  {
+    "id": "1303052004",
+    "kode": "13.03.05.2004",
+    "kode_tanpa_titik": "1303052004",
+    "nama": "MUNDAM SAKTI",
+    "nama_normal": "Mundam Sakti",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1303",
+    "kecamatan_id": "130305",
+    "pos_code": "27561"
+  }
+]

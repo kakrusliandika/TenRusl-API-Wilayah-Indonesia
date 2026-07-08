@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3509252001",
+    "kode": "35.09.25.2001",
+    "kode_tanpa_titik": "3509252001",
+    "nama": "SUCOPANGEPOK (SUCO PANGEPOK)",
+    "nama_normal": "Sucopangepok (suco Pangepok)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350925",
+    "pos_code": "68192"
+  },
+  {
+    "id": "3509252006",
+    "kode": "35.09.25.2006",
+    "kode_tanpa_titik": "3509252006",
+    "nama": "SUGERKIDUL (SUGER KIDUL)",
+    "nama_normal": "Sugerkidul (suger Kidul)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350925",
+    "pos_code": "68192"
+  },
+  {
+    "id": "3509252003",
+    "kode": "35.09.25.2003",
+    "kode_tanpa_titik": "3509252003",
+    "nama": "SUKOJEMBER (SUKO JEMBER)",
+    "nama_normal": "Sukojember (suko Jember)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350925",
+    "pos_code": "68192"
+  },
+  {
+    "id": "3509252005",
+    "kode": "35.09.25.2005",
+    "kode_tanpa_titik": "3509252005",
+    "nama": "SUKOWIRYO",
+    "nama_normal": "Sukowiryo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350925",
+    "pos_code": "68192"
+  },
+  {
+    "id": "3509252004",
+    "kode": "35.09.25.2004",
+    "kode_tanpa_titik": "3509252004",
+    "nama": "JELBUK",
+    "nama_normal": "Jelbuk",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350925",
+    "pos_code": "68192"
+  },
+  {
+    "id": "3509252002",
+    "kode": "35.09.25.2002",
+    "kode_tanpa_titik": "3509252002",
+    "nama": "PANDUMAN",
+    "nama_normal": "Panduman",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350925",
+    "pos_code": "68192"
+  }
+]

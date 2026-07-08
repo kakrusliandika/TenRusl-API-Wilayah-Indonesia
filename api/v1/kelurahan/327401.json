@@ -1,0 +1,54 @@
+[
+  {
+    "id": "3274011004",
+    "kode": "32.74.01.1004",
+    "kode_tanpa_titik": "3274011004",
+    "nama": "KEBONBARU",
+    "nama_normal": "Kebonbaru",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3274",
+    "kecamatan_id": "327401",
+    "pos_code": "45121"
+  },
+  {
+    "id": "3274011001",
+    "kode": "32.74.01.1001",
+    "kode_tanpa_titik": "3274011001",
+    "nama": "KEJAKSAN",
+    "nama_normal": "Kejaksan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3274",
+    "kecamatan_id": "327401",
+    "pos_code": "45123"
+  },
+  {
+    "id": "3274011003",
+    "kode": "32.74.01.1003",
+    "kode_tanpa_titik": "3274011003",
+    "nama": "KESENDEN",
+    "nama_normal": "Kesenden",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3274",
+    "kecamatan_id": "327401",
+    "pos_code": "45121"
+  },
+  {
+    "id": "3274011002",
+    "kode": "32.74.01.1002",
+    "kode_tanpa_titik": "3274011002",
+    "nama": "SUKAPURA",
+    "nama_normal": "Sukapura",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3274",
+    "kecamatan_id": "327401",
+    "pos_code": "45122"
+  }
+]

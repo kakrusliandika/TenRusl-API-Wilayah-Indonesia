@@ -1,0 +1,80 @@
+[
+  {
+    "id": "9208072005",
+    "kode": "92.08.07.2005",
+    "kode_tanpa_titik": "9208072005",
+    "nama": "HAIRAPARA",
+    "nama_normal": "Hairapara",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9208",
+    "kecamatan_id": "920807",
+    "pos_code": "98122"
+  },
+  {
+    "id": "9208072006",
+    "kode": "92.08.07.2006",
+    "kode_tanpa_titik": "9208072006",
+    "nama": "OMBA PAMUKU",
+    "nama_normal": "Omba Pamuku",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9208",
+    "kecamatan_id": "920807",
+    "pos_code": "98122"
+  },
+  {
+    "id": "9208072001",
+    "kode": "92.08.07.2001",
+    "kode_tanpa_titik": "9208072001",
+    "nama": "URE (MURY/URAY)",
+    "nama_normal": "Ure (mury/uray)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9208",
+    "kecamatan_id": "920807",
+    "pos_code": "98122"
+  },
+  {
+    "id": "9208072003",
+    "kode": "92.08.07.2003",
+    "kode_tanpa_titik": "9208072003",
+    "nama": "URUBIKA",
+    "nama_normal": "Urubika",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9208",
+    "kecamatan_id": "920807",
+    "pos_code": "98122"
+  },
+  {
+    "id": "9208072004",
+    "kode": "92.08.07.2004",
+    "kode_tanpa_titik": "9208072004",
+    "nama": "WAGOHA (WAGIOHA)",
+    "nama_normal": "Wagoha (wagioha)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9208",
+    "kecamatan_id": "920807",
+    "pos_code": "98122"
+  },
+  {
+    "id": "9208072002",
+    "kode": "92.08.07.2002",
+    "kode_tanpa_titik": "9208072002",
+    "nama": "WOSOKUNO",
+    "nama_normal": "Wosokuno",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9208",
+    "kecamatan_id": "920807",
+    "pos_code": "98122"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "9502172001",
+    "kode": "95.02.17.2001",
+    "kode_tanpa_titik": "9502172001",
+    "nama": "ARINTAP",
+    "nama_normal": "Arintap",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502",
+    "kecamatan_id": "950217",
+    "pos_code": "99433"
+  },
+  {
+    "id": "9502172007",
+    "kode": "95.02.17.2007",
+    "kode_tanpa_titik": "9502172007",
+    "nama": "ATER",
+    "nama_normal": "Ater",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502",
+    "kecamatan_id": "950217",
+    "pos_code": "99433"
+  },
+  {
+    "id": "9502172003",
+    "kode": "95.02.17.2003",
+    "kode_tanpa_titik": "9502172003",
+    "nama": "KAWOR",
+    "nama_normal": "Kawor",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502",
+    "kecamatan_id": "950217",
+    "pos_code": "99433"
+  },
+  {
+    "id": "9502172006",
+    "kode": "95.02.17.2006",
+    "kode_tanpa_titik": "9502172006",
+    "nama": "NANUM",
+    "nama_normal": "Nanum",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502",
+    "kecamatan_id": "950217",
+    "pos_code": "99433"
+  },
+  {
+    "id": "9502172004",
+    "kode": "95.02.17.2004",
+    "kode_tanpa_titik": "9502172004",
+    "nama": "SAKUP",
+    "nama_normal": "Sakup",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502",
+    "kecamatan_id": "950217",
+    "pos_code": "99433"
+  },
+  {
+    "id": "9502172002",
+    "kode": "95.02.17.2002",
+    "kode_tanpa_titik": "9502172002",
+    "nama": "TARNGOP",
+    "nama_normal": "Tarngop",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502",
+    "kecamatan_id": "950217",
+    "pos_code": "99433"
+  },
+  {
+    "id": "9502172005",
+    "kode": "95.02.17.2005",
+    "kode_tanpa_titik": "9502172005",
+    "nama": "UMDING",
+    "nama_normal": "Umding",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502",
+    "kecamatan_id": "950217",
+    "pos_code": "99433"
+  }
+]

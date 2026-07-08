@@ -1,0 +1,67 @@
+[
+  {
+    "id": "9403212001",
+    "kode": "94.03.21.2001",
+    "kode_tanpa_titik": "9403212001",
+    "nama": "DOGOMO",
+    "nama_normal": "Dogomo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9403",
+    "kecamatan_id": "940321",
+    "pos_code": "98742"
+  },
+  {
+    "id": "9403212004",
+    "kode": "94.03.21.2004",
+    "kode_tanpa_titik": "9403212004",
+    "nama": "ONDEGAPA",
+    "nama_normal": "Ondegapa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9403",
+    "kecamatan_id": "940321",
+    "pos_code": "98742"
+  },
+  {
+    "id": "9403212005",
+    "kode": "94.03.21.2005",
+    "kode_tanpa_titik": "9403212005",
+    "nama": "SOGOMO",
+    "nama_normal": "Sogomo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9403",
+    "kecamatan_id": "940321",
+    "pos_code": "98742"
+  },
+  {
+    "id": "9403212002",
+    "kode": "94.03.21.2002",
+    "kode_tanpa_titik": "9403212002",
+    "nama": "BOMONG BUGOPA",
+    "nama_normal": "Bomong Bugopa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9403",
+    "kecamatan_id": "940321",
+    "pos_code": "98742"
+  },
+  {
+    "id": "9403212003",
+    "kode": "94.03.21.2003",
+    "kode_tanpa_titik": "9403212003",
+    "nama": "DANGIPA",
+    "nama_normal": "Dangipa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9403",
+    "kecamatan_id": "940321",
+    "pos_code": "98742"
+  }
+]

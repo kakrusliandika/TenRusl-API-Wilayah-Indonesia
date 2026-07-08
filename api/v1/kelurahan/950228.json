@@ -1,0 +1,54 @@
+[
+  {
+    "id": "9502282001",
+    "kode": "95.02.28.2001",
+    "kode_tanpa_titik": "9502282001",
+    "nama": "BIAS",
+    "nama_normal": "Bias",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502",
+    "kecamatan_id": "950228",
+    "pos_code": "99444"
+  },
+  {
+    "id": "9502282002",
+    "kode": "95.02.28.2002",
+    "kode_tanpa_titik": "9502282002",
+    "nama": "BUMI",
+    "nama_normal": "Bumi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502",
+    "kecamatan_id": "950228",
+    "pos_code": "99444"
+  },
+  {
+    "id": "9502282004",
+    "kode": "95.02.28.2004",
+    "kode_tanpa_titik": "9502282004",
+    "nama": "DELEMO",
+    "nama_normal": "Delemo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502",
+    "kecamatan_id": "950228",
+    "pos_code": "99444"
+  },
+  {
+    "id": "9502282003",
+    "kode": "95.02.28.2003",
+    "kode_tanpa_titik": "9502282003",
+    "nama": "TERO",
+    "nama_normal": "Tero",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502",
+    "kecamatan_id": "950228",
+    "pos_code": "99444"
+  }
+]

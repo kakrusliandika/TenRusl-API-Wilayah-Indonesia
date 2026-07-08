@@ -1,0 +1,80 @@
+[
+  {
+    "id": "6102172004",
+    "kode": "61.02.17.2004",
+    "kode_tanpa_titik": "6102172004",
+    "nama": "AMAWANG/AMAWAKING",
+    "nama_normal": "Amawang/amawaking",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6102",
+    "kecamatan_id": "610217",
+    "pos_code": "78361"
+  },
+  {
+    "id": "6102172005",
+    "kode": "61.02.17.2005",
+    "kode_tanpa_titik": "6102172005",
+    "nama": "ANSIAP",
+    "nama_normal": "Ansiap",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6102",
+    "kecamatan_id": "610217",
+    "pos_code": "78361"
+  },
+  {
+    "id": "6102172003",
+    "kode": "61.02.17.2003",
+    "kode_tanpa_titik": "6102172003",
+    "nama": "BUM-BUN (BUMBUN / BUNBUN)",
+    "nama_normal": "Bum-bun (bumbun / Bunbun)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6102",
+    "kecamatan_id": "610217",
+    "pos_code": "78361"
+  },
+  {
+    "id": "6102172002",
+    "kode": "61.02.17.2002",
+    "kode_tanpa_titik": "6102172002",
+    "nama": "PENTEK",
+    "nama_normal": "Pentek",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6102",
+    "kecamatan_id": "610217",
+    "pos_code": "78361"
+  },
+  {
+    "id": "6102172001",
+    "kode": "61.02.17.2001",
+    "kode_tanpa_titik": "6102172001",
+    "nama": "SEKABUK",
+    "nama_normal": "Sekabuk",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6102",
+    "kecamatan_id": "610217",
+    "pos_code": "78361"
+  },
+  {
+    "id": "6102172006",
+    "kode": "61.02.17.2006",
+    "kode_tanpa_titik": "6102172006",
+    "nama": "SUAK BERANGAN/BARANGAN",
+    "nama_normal": "Suak Berangan/barangan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6102",
+    "kecamatan_id": "610217",
+    "pos_code": "78361"
+  }
+]

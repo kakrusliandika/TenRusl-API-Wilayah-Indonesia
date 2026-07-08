@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3216222006",
+    "kode": "32.16.22.2006",
+    "kode_tanpa_titik": "3216222006",
+    "nama": "CIBARUSAH JAYA (CIBARUSAHJAYA)",
+    "nama_normal": "Cibarusah Jaya (cibarusahjaya)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321622",
+    "pos_code": "17340"
+  },
+  {
+    "id": "3216222005",
+    "kode": "32.16.22.2005",
+    "kode_tanpa_titik": "3216222005",
+    "nama": "CIBARUSAH KOTA (CIBARUSAHKOTA)",
+    "nama_normal": "Cibarusah Kota (cibarusahkota)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321622",
+    "pos_code": "17340"
+  },
+  {
+    "id": "3216222002",
+    "kode": "32.16.22.2002",
+    "kode_tanpa_titik": "3216222002",
+    "nama": "RIDOGALIH",
+    "nama_normal": "Ridogalih",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321622",
+    "pos_code": "17340"
+  },
+  {
+    "id": "3216222003",
+    "kode": "32.16.22.2003",
+    "kode_tanpa_titik": "3216222003",
+    "nama": "RIDOMANAH",
+    "nama_normal": "Ridomanah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321622",
+    "pos_code": "17340"
+  },
+  {
+    "id": "3216222007",
+    "kode": "32.16.22.2007",
+    "kode_tanpa_titik": "3216222007",
+    "nama": "SINDANGMULYA",
+    "nama_normal": "Sindangmulya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321622",
+    "pos_code": "17340"
+  },
+  {
+    "id": "3216222001",
+    "kode": "32.16.22.2001",
+    "kode_tanpa_titik": "3216222001",
+    "nama": "SIRNAJAYA (SIRNAJATI)",
+    "nama_normal": "Sirnajaya (sirnajati)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321622",
+    "pos_code": "17340"
+  },
+  {
+    "id": "3216222004",
+    "kode": "32.16.22.2004",
+    "kode_tanpa_titik": "3216222004",
+    "nama": "WIBAWAMULYA",
+    "nama_normal": "Wibawamulya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216",
+    "kecamatan_id": "321622",
+    "pos_code": "17340"
+  }
+]

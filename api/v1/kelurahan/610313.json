@@ -1,0 +1,93 @@
+[
+  {
+    "id": "6103132005",
+    "kode": "61.03.13.2005",
+    "kode_tanpa_titik": "6103132005",
+    "nama": "BAGAN ASAM",
+    "nama_normal": "Bagan Asam",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6103",
+    "kecamatan_id": "610313",
+    "pos_code": "78572"
+  },
+  {
+    "id": "6103132007",
+    "kode": "61.03.13.2007",
+    "kode_tanpa_titik": "6103132007",
+    "nama": "BALAI BELUNGAI",
+    "nama_normal": "Balai Belungai",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6103",
+    "kecamatan_id": "610313",
+    "pos_code": "78572"
+  },
+  {
+    "id": "6103132002",
+    "kode": "61.03.13.2002",
+    "kode_tanpa_titik": "6103132002",
+    "nama": "BELUNGAI DALAM",
+    "nama_normal": "Belungai Dalam",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6103",
+    "kecamatan_id": "610313",
+    "pos_code": "78572"
+  },
+  {
+    "id": "6103132004",
+    "kode": "61.03.13.2004",
+    "kode_tanpa_titik": "6103132004",
+    "nama": "KAMPUNG BARU",
+    "nama_normal": "Kampung Baru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6103",
+    "kecamatan_id": "610313",
+    "pos_code": "78572"
+  },
+  {
+    "id": "6103132006",
+    "kode": "61.03.13.2006",
+    "kode_tanpa_titik": "6103132006",
+    "nama": "LUMUT",
+    "nama_normal": "Lumut",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6103",
+    "kecamatan_id": "610313",
+    "pos_code": "78572"
+  },
+  {
+    "id": "6103132003",
+    "kode": "61.03.13.2003",
+    "kode_tanpa_titik": "6103132003",
+    "nama": "SANSAT",
+    "nama_normal": "Sansat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6103",
+    "kecamatan_id": "610313",
+    "pos_code": "78572"
+  },
+  {
+    "id": "6103132001",
+    "kode": "61.03.13.2001",
+    "kode_tanpa_titik": "6103132001",
+    "nama": "TERAJU (TERAJU BARAT)",
+    "nama_normal": "Teraju (teraju Barat)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6103",
+    "kecamatan_id": "610313",
+    "pos_code": "78572"
+  }
+]

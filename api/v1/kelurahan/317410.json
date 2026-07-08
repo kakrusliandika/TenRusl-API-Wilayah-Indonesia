@@ -1,0 +1,67 @@
+[
+  {
+    "id": "3174101002",
+    "kode": "31.74.10.1002",
+    "kode_tanpa_titik": "3174101002",
+    "nama": "BINTARO",
+    "nama_normal": "Bintaro",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3174",
+    "kecamatan_id": "317410",
+    "pos_code": "12330"
+  },
+  {
+    "id": "3174101001",
+    "kode": "31.74.10.1001",
+    "kode_tanpa_titik": "3174101001",
+    "nama": "PESANGGRAHAN",
+    "nama_normal": "Pesanggrahan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3174",
+    "kecamatan_id": "317410",
+    "pos_code": "12320"
+  },
+  {
+    "id": "3174101004",
+    "kode": "31.74.10.1004",
+    "kode_tanpa_titik": "3174101004",
+    "nama": "PETUKANGAN SELATAN",
+    "nama_normal": "Petukangan Selatan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3174",
+    "kecamatan_id": "317410",
+    "pos_code": "12270"
+  },
+  {
+    "id": "3174101003",
+    "kode": "31.74.10.1003",
+    "kode_tanpa_titik": "3174101003",
+    "nama": "PETUKANGAN UTARA",
+    "nama_normal": "Petukangan Utara",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3174",
+    "kecamatan_id": "317410",
+    "pos_code": "12260"
+  },
+  {
+    "id": "3174101005",
+    "kode": "31.74.10.1005",
+    "kode_tanpa_titik": "3174101005",
+    "nama": "ULUJAMI",
+    "nama_normal": "Ulujami",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3174",
+    "kecamatan_id": "317410",
+    "pos_code": "12250"
+  }
+]

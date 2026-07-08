@@ -1,0 +1,80 @@
+[
+  {
+    "id": "7403062009",
+    "kode": "74.03.06.2009",
+    "kode_tanpa_titik": "7403062009",
+    "nama": "LAMBIKU",
+    "nama_normal": "Lambiku",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7403",
+    "kecamatan_id": "740306",
+    "pos_code": "93622"
+  },
+  {
+    "id": "7403062007",
+    "kode": "74.03.06.2007",
+    "kode_tanpa_titik": "7403062007",
+    "nama": "LANGKUMAPO",
+    "nama_normal": "Langkumapo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7403",
+    "kecamatan_id": "740306",
+    "pos_code": "93622"
+  },
+  {
+    "id": "7403061004",
+    "kode": "74.03.06.1004",
+    "kode_tanpa_titik": "7403061004",
+    "nama": "NAPABALANO",
+    "nama_normal": "Napabalano",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7403",
+    "kecamatan_id": "740306",
+    "pos_code": "93622"
+  },
+  {
+    "id": "7403062003",
+    "kode": "74.03.06.2003",
+    "kode_tanpa_titik": "7403062003",
+    "nama": "NAPALAKURA",
+    "nama_normal": "Napalakura",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7403",
+    "kecamatan_id": "740306",
+    "pos_code": "93622"
+  },
+  {
+    "id": "7403062006",
+    "kode": "74.03.06.2006",
+    "kode_tanpa_titik": "7403062006",
+    "nama": "PENTIRO",
+    "nama_normal": "Pentiro",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7403",
+    "kecamatan_id": "740306",
+    "pos_code": "93622"
+  },
+  {
+    "id": "7403061005",
+    "kode": "74.03.06.1005",
+    "kode_tanpa_titik": "7403061005",
+    "nama": "TAMPO",
+    "nama_normal": "Tampo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7403",
+    "kecamatan_id": "740306",
+    "pos_code": "93622"
+  }
+]

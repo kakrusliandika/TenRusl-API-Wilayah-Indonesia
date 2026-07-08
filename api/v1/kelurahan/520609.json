@@ -1,0 +1,80 @@
+[
+  {
+    "id": "5206092003",
+    "kode": "52.06.09.2003",
+    "kode_tanpa_titik": "5206092003",
+    "nama": "KORE",
+    "nama_normal": "Kore",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5206",
+    "kecamatan_id": "520609",
+    "pos_code": "84191"
+  },
+  {
+    "id": "5206092005",
+    "kode": "52.06.09.2005",
+    "kode_tanpa_titik": "5206092005",
+    "nama": "OI SARO",
+    "nama_normal": "Oi Saro",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5206",
+    "kecamatan_id": "520609",
+    "pos_code": "84191"
+  },
+  {
+    "id": "5206092001",
+    "kode": "52.06.09.2001",
+    "kode_tanpa_titik": "5206092001",
+    "nama": "PIONG",
+    "nama_normal": "Piong",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5206",
+    "kecamatan_id": "520609",
+    "pos_code": "84191"
+  },
+  {
+    "id": "5206092006",
+    "kode": "52.06.09.2006",
+    "kode_tanpa_titik": "5206092006",
+    "nama": "SANDUE",
+    "nama_normal": "Sandue",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5206",
+    "kecamatan_id": "520609",
+    "pos_code": "84191"
+  },
+  {
+    "id": "5206092004",
+    "kode": "52.06.09.2004",
+    "kode_tanpa_titik": "5206092004",
+    "nama": "TALOKO",
+    "nama_normal": "Taloko",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5206",
+    "kecamatan_id": "520609",
+    "pos_code": "84191"
+  },
+  {
+    "id": "5206092002",
+    "kode": "52.06.09.2002",
+    "kode_tanpa_titik": "5206092002",
+    "nama": "BORO",
+    "nama_normal": "Boro",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5206",
+    "kecamatan_id": "520609",
+    "pos_code": "84191"
+  }
+]

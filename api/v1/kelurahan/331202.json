@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3312021004",
+    "kode": "33.12.02.1004",
+    "kode_tanpa_titik": "3312021004",
+    "nama": "BAYEMHARJO",
+    "nama_normal": "Bayemharjo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3312",
+    "kecamatan_id": "331202",
+    "pos_code": "57678"
+  },
+  {
+    "id": "3312021006",
+    "kode": "33.12.02.1006",
+    "kode_tanpa_titik": "3312021006",
+    "nama": "GIRITONTRO",
+    "nama_normal": "Giritontro",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3312",
+    "kecamatan_id": "331202",
+    "pos_code": "57678"
+  },
+  {
+    "id": "3312022005",
+    "kode": "33.12.02.2005",
+    "kode_tanpa_titik": "3312022005",
+    "nama": "JATIREJO",
+    "nama_normal": "Jatirejo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3312",
+    "kecamatan_id": "331202",
+    "pos_code": "57678"
+  },
+  {
+    "id": "3312022001",
+    "kode": "33.12.02.2001",
+    "kode_tanpa_titik": "3312022001",
+    "nama": "NGARGOHARJO",
+    "nama_normal": "Ngargoharjo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3312",
+    "kecamatan_id": "331202",
+    "pos_code": "57678"
+  },
+  {
+    "id": "3312022007",
+    "kode": "33.12.02.2007",
+    "kode_tanpa_titik": "3312022007",
+    "nama": "PUCANGANOM",
+    "nama_normal": "Pucanganom",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3312",
+    "kecamatan_id": "331202",
+    "pos_code": "57678"
+  },
+  {
+    "id": "3312022003",
+    "kode": "33.12.02.2003",
+    "kode_tanpa_titik": "3312022003",
+    "nama": "TLOGOHARJO",
+    "nama_normal": "Tlogoharjo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3312",
+    "kecamatan_id": "331202",
+    "pos_code": "57678"
+  },
+  {
+    "id": "3312022002",
+    "kode": "33.12.02.2002",
+    "kode_tanpa_titik": "3312022002",
+    "nama": "TLOGOSARI",
+    "nama_normal": "Tlogosari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3312",
+    "kecamatan_id": "331202",
+    "pos_code": "57678"
+  }
+]

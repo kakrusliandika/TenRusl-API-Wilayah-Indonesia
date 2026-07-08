@@ -1,0 +1,80 @@
+[
+  {
+    "id": "7318352006",
+    "kode": "73.18.35.2006",
+    "kode_tanpa_titik": "7318352006",
+    "nama": "BALEPE' (BALEPE)",
+    "nama_normal": "Balepe' (balepe)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7318",
+    "kecamatan_id": "731835",
+    "pos_code": "91861"
+  },
+  {
+    "id": "7318352004",
+    "kode": "73.18.35.2004",
+    "kode_tanpa_titik": "7318352004",
+    "nama": "KOLE BAREBATU",
+    "nama_normal": "Kole Barebatu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7318",
+    "kecamatan_id": "731835",
+    "pos_code": "91861"
+  },
+  {
+    "id": "7318352003",
+    "kode": "73.18.35.2003",
+    "kode_tanpa_titik": "7318352003",
+    "nama": "KOLE SAWANGAN",
+    "nama_normal": "Kole Sawangan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7318",
+    "kecamatan_id": "731835",
+    "pos_code": "91861"
+  },
+  {
+    "id": "7318352005",
+    "kode": "73.18.35.2005",
+    "kode_tanpa_titik": "7318352005",
+    "nama": "LEMO MENDURUK",
+    "nama_normal": "Lemo Menduruk",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7318",
+    "kecamatan_id": "731835",
+    "pos_code": "91861"
+  },
+  {
+    "id": "7318352002",
+    "kode": "73.18.35.2002",
+    "kode_tanpa_titik": "7318352002",
+    "nama": "LEPPAN (LEPAN)",
+    "nama_normal": "Leppan (lepan)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7318",
+    "kecamatan_id": "731835",
+    "pos_code": "91861"
+  },
+  {
+    "id": "7318351001",
+    "kode": "73.18.35.1001",
+    "kode_tanpa_titik": "7318351001",
+    "nama": "MALIMBONG",
+    "nama_normal": "Malimbong",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7318",
+    "kecamatan_id": "731835",
+    "pos_code": "91861"
+  }
+]

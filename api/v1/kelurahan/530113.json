@@ -1,0 +1,80 @@
+[
+  {
+    "id": "5301132001",
+    "kode": "53.01.13.2001",
+    "kode_tanpa_titik": "5301132001",
+    "nama": "AFOAN",
+    "nama_normal": "Afoan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5301",
+    "kecamatan_id": "530113",
+    "pos_code": "85365"
+  },
+  {
+    "id": "5301132005",
+    "kode": "53.01.13.2005",
+    "kode_tanpa_titik": "5301132005",
+    "nama": "BAKUIN",
+    "nama_normal": "Bakuin",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5301",
+    "kecamatan_id": "530113",
+    "pos_code": "85365"
+  },
+  {
+    "id": "5301132003",
+    "kode": "53.01.13.2003",
+    "kode_tanpa_titik": "5301132003",
+    "nama": "FATUNAUS",
+    "nama_normal": "Fatunaus",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5301",
+    "kecamatan_id": "530113",
+    "pos_code": "85365"
+  },
+  {
+    "id": "5301132004",
+    "kode": "53.01.13.2004",
+    "kode_tanpa_titik": "5301132004",
+    "nama": "KOLABE",
+    "nama_normal": "Kolabe",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5301",
+    "kecamatan_id": "530113",
+    "pos_code": "85365"
+  },
+  {
+    "id": "5301132010",
+    "kode": "53.01.13.2010",
+    "kode_tanpa_titik": "5301132010",
+    "nama": "LILMUS",
+    "nama_normal": "Lilmus",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5301",
+    "kecamatan_id": "530113",
+    "pos_code": "85365"
+  },
+  {
+    "id": "5301131002",
+    "kode": "53.01.13.1002",
+    "kode_tanpa_titik": "5301131002",
+    "nama": "NAIKLIU",
+    "nama_normal": "Naikliu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5301",
+    "kecamatan_id": "530113",
+    "pos_code": "85365"
+  }
+]

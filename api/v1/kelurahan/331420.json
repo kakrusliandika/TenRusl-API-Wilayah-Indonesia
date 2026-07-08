@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3314202007",
+    "kode": "33.14.20.2007",
+    "kode_tanpa_titik": "3314202007",
+    "nama": "BANYURIP (BANYUURIP)",
+    "nama_normal": "Banyurip (banyuurip)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3314",
+    "kecamatan_id": "331420",
+    "pos_code": "57256"
+  },
+  {
+    "id": "3314202004",
+    "kode": "33.14.20.2004",
+    "kode_tanpa_titik": "3314202004",
+    "nama": "DAWUNG",
+    "nama_normal": "Dawung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3314",
+    "kecamatan_id": "331420",
+    "pos_code": "57256"
+  },
+  {
+    "id": "3314202001",
+    "kode": "33.14.20.2001",
+    "kode_tanpa_titik": "3314202001",
+    "nama": "JAPOH",
+    "nama_normal": "Japoh",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3314",
+    "kecamatan_id": "331420",
+    "pos_code": "57256"
+  },
+  {
+    "id": "3314202006",
+    "kode": "33.14.20.2006",
+    "kode_tanpa_titik": "3314202006",
+    "nama": "JENAR",
+    "nama_normal": "Jenar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3314",
+    "kecamatan_id": "331420",
+    "pos_code": "57256"
+  },
+  {
+    "id": "3314202005",
+    "kode": "33.14.20.2005",
+    "kode_tanpa_titik": "3314202005",
+    "nama": "KANDANGSAPI (KANDANG SAPI)",
+    "nama_normal": "Kandangsapi (kandang Sapi)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3314",
+    "kecamatan_id": "331420",
+    "pos_code": "57256"
+  },
+  {
+    "id": "3314202003",
+    "kode": "33.14.20.2003",
+    "kode_tanpa_titik": "3314202003",
+    "nama": "MLALE",
+    "nama_normal": "Mlale",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3314",
+    "kecamatan_id": "331420",
+    "pos_code": "57256"
+  },
+  {
+    "id": "3314202002",
+    "kode": "33.14.20.2002",
+    "kode_tanpa_titik": "3314202002",
+    "nama": "NGEPRINGAN",
+    "nama_normal": "Ngepringan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3314",
+    "kecamatan_id": "331420",
+    "pos_code": "57256"
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "id": "530307",
+    "kode": "53.03.07",
+    "kode_tanpa_titik": "530307",
+    "nama": "BIBOKI ANLEU",
+    "nama_normal": "Biboki Anleu",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5303"
+  },
+  {
+    "id": "530324",
+    "kode": "53.03.24",
+    "kode_tanpa_titik": "530324",
+    "nama": "BIBOKI FEOTLEU",
+    "nama_normal": "Biboki Feotleu",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5303"
+  },
+  {
+    "id": "530323",
+    "kode": "53.03.23",
+    "kode_tanpa_titik": "530323",
+    "nama": "BIBOKI MOENLEU",
+    "nama_normal": "Biboki Moenleu",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5303"
+  },
+  {
+    "id": "530303",
+    "kode": "53.03.03",
+    "kode_tanpa_titik": "530303",
+    "nama": "BIBOKI SELATAN",
+    "nama_normal": "Biboki Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5303"
+  },
+  {
+    "id": "530322",
+    "kode": "53.03.22",
+    "kode_tanpa_titik": "530322",
+    "nama": "BIBOKI TAN PAH",
+    "nama_normal": "Biboki Tan Pah",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5303"
+  },
+  {
+    "id": "530306",
+    "kode": "53.03.06",
+    "kode_tanpa_titik": "530306",
+    "nama": "BIBOKI UTARA",
+    "nama_normal": "Biboki Utara",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5303"
+  },
+  {
+    "id": "530316",
+    "kode": "53.03.16",
+    "kode_tanpa_titik": "530316",
+    "nama": "BIKOMI NILULAT",
+    "nama_normal": "Bikomi Nilulat",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5303"
+  },
+  {
+    "id": "530314",
+    "kode": "53.03.14",
+    "kode_tanpa_titik": "530314",
+    "nama": "BIKOMI SELATAN",
+    "nama_normal": "Bikomi Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5303"
+  },
+  {
+    "id": "530315",
+    "kode": "53.03.15",
+    "kode_tanpa_titik": "530315",
+    "nama": "BIKOMI TENGAH",
+    "nama_normal": "Bikomi Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5303"
+  },
+  {
+    "id": "530317",
+    "kode": "53.03.17",
+    "kode_tanpa_titik": "530317",
+    "nama": "BIKOMI UTARA",
+    "nama_normal": "Bikomi Utara",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5303"
+  },
+  {
+    "id": "530308",
+    "kode": "53.03.08",
+    "kode_tanpa_titik": "530308",
+    "nama": "INSANA",
+    "nama_normal": "Insana",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5303"
+  },
+  {
+    "id": "530320",
+    "kode": "53.03.20",
+    "kode_tanpa_titik": "530320",
+    "nama": "INSANA BARAT",
+    "nama_normal": "Insana Barat",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5303"
+  },
+  {
+    "id": "530319",
+    "kode": "53.03.19",
+    "kode_tanpa_titik": "530319",
+    "nama": "INSANA FAFINESU",
+    "nama_normal": "Insana Fafinesu",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5303"
+  },
+  {
+    "id": "530321",
+    "kode": "53.03.21",
+    "kode_tanpa_titik": "530321",
+    "nama": "INSANA TENGAH",
+    "nama_normal": "Insana Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5303"
+  },
+  {
+    "id": "530309",
+    "kode": "53.03.09",
+    "kode_tanpa_titik": "530309",
+    "nama": "INSANA UTARA",
+    "nama_normal": "Insana Utara",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5303"
+  },
+  {
+    "id": "530305",
+    "kode": "53.03.05",
+    "kode_tanpa_titik": "530305",
+    "nama": "KOTA KEFAMENANU",
+    "nama_normal": "Kota Kefamenanu",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5303"
+  },
+  {
+    "id": "530302",
+    "kode": "53.03.02",
+    "kode_tanpa_titik": "530302",
+    "nama": "MIOMAFFO BARAT (MIOMAFO BARAT)",
+    "nama_normal": "Miomaffo Barat (miomafo Barat)",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5303"
+  },
+  {
+    "id": "530311",
+    "kode": "53.03.11",
+    "kode_tanpa_titik": "530311",
+    "nama": "MIOMAFFO TENGAH (MIOMAFO TENGAH)",
+    "nama_normal": "Miomaffo Tengah (miomafo Tengah)",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5303"
+  },
+  {
+    "id": "530301",
+    "kode": "53.03.01",
+    "kode_tanpa_titik": "530301",
+    "nama": "MIOMAFFO TIMUR (MIOMAFO TIMUR)",
+    "nama_normal": "Miomaffo Timur (miomafo Timur)",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5303"
+  },
+  {
+    "id": "530304",
+    "kode": "53.03.04",
+    "kode_tanpa_titik": "530304",
+    "nama": "NOEMUTI",
+    "nama_normal": "Noemuti",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5303"
+  },
+  {
+    "id": "530310",
+    "kode": "53.03.10",
+    "kode_tanpa_titik": "530310",
+    "nama": "NOEMUTI TIMUR",
+    "nama_normal": "Noemuti Timur",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5303"
+  },
+  {
+    "id": "530312",
+    "kode": "53.03.12",
+    "kode_tanpa_titik": "530312",
+    "nama": "MUSI",
+    "nama_normal": "Musi",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5303"
+  },
+  {
+    "id": "530313",
+    "kode": "53.03.13",
+    "kode_tanpa_titik": "530313",
+    "nama": "MUTIS",
+    "nama_normal": "Mutis",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5303"
+  },
+  {
+    "id": "530318",
+    "kode": "53.03.18",
+    "kode_tanpa_titik": "530318",
+    "nama": "NAIBENU",
+    "nama_normal": "Naibenu",
+    "level": "kecamatan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5303"
+  }
+]

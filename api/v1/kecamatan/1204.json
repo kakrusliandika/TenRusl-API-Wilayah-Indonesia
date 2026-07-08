@@ -1,0 +1,102 @@
+[
+  {
+    "id": "120421",
+    "kode": "12.04.21",
+    "kode_tanpa_titik": "120421",
+    "nama": "BOTOMUZOI",
+    "nama_normal": "Botomuzoi",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1204"
+  },
+  {
+    "id": "120411",
+    "kode": "12.04.11",
+    "kode_tanpa_titik": "120411",
+    "nama": "BAWOLATO",
+    "nama_normal": "Bawolato",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1204"
+  },
+  {
+    "id": "120406",
+    "kode": "12.04.06",
+    "kode_tanpa_titik": "120406",
+    "nama": "GIDO",
+    "nama_normal": "Gido",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1204"
+  },
+  {
+    "id": "120405",
+    "kode": "12.04.05",
+    "kode_tanpa_titik": "120405",
+    "nama": "HILIDUHO",
+    "nama_normal": "Hiliduho",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1204"
+  },
+  {
+    "id": "120420",
+    "kode": "12.04.20",
+    "kode_tanpa_titik": "120420",
+    "nama": "HILISERANGKAI (HILI SERANGKAI / HILISARANGGU)",
+    "nama_normal": "Hiliserangkai (hili Serangkai / Hilisaranggu)",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1204"
+  },
+  {
+    "id": "120410",
+    "kode": "12.04.10",
+    "kode_tanpa_titik": "120410",
+    "nama": "IDANOGAWO (IDANO GAWO)",
+    "nama_normal": "Idanogawo (idano Gawo)",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1204"
+  },
+  {
+    "id": "120428",
+    "kode": "12.04.28",
+    "kode_tanpa_titik": "120428",
+    "nama": "MA'U",
+    "nama_normal": "Ma'u",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1204"
+  },
+  {
+    "id": "120429",
+    "kode": "12.04.29",
+    "kode_tanpa_titik": "120429",
+    "nama": "SOMOLO-MOLO (SAMOLO)",
+    "nama_normal": "Somolo-molo (samolo)",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1204"
+  },
+  {
+    "id": "120435",
+    "kode": "12.04.35",
+    "kode_tanpa_titik": "120435",
+    "nama": "SOGAE'ADU (SOGAE ADU / SOGAEADU)",
+    "nama_normal": "Sogae'adu (sogae Adu / Sogaeadu)",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1204"
+  },
+  {
+    "id": "120427",
+    "kode": "12.04.27",
+    "kode_tanpa_titik": "120427",
+    "nama": "ULUGAWO",
+    "nama_normal": "Ulugawo",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1204"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "9103102002",
+    "kode": "91.03.10.2002",
+    "kode_tanpa_titik": "9103102002",
+    "nama": "AMBORA",
+    "nama_normal": "Ambora",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9103",
+    "kecamatan_id": "910310",
+    "pos_code": "99354"
+  },
+  {
+    "id": "9103102001",
+    "kode": "91.03.10.2001",
+    "kode_tanpa_titik": "9103102001",
+    "nama": "DEMTA (DEMTA KOTA)",
+    "nama_normal": "Demta (demta Kota)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9103",
+    "kecamatan_id": "910310",
+    "pos_code": "99354"
+  },
+  {
+    "id": "9103102006",
+    "kode": "91.03.10.2006",
+    "kode_tanpa_titik": "9103102006",
+    "nama": "KAMDERA",
+    "nama_normal": "Kamdera",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9103",
+    "kecamatan_id": "910310",
+    "pos_code": "99354"
+  },
+  {
+    "id": "9103102007",
+    "kode": "91.03.10.2007",
+    "kode_tanpa_titik": "9103102007",
+    "nama": "MUAIF",
+    "nama_normal": "Muaif",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9103",
+    "kecamatan_id": "910310",
+    "pos_code": "99354"
+  },
+  {
+    "id": "9103102004",
+    "kode": "91.03.10.2004",
+    "kode_tanpa_titik": "9103102004",
+    "nama": "MURIS KECIL",
+    "nama_normal": "Muris Kecil",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9103",
+    "kecamatan_id": "910310",
+    "pos_code": "99354"
+  },
+  {
+    "id": "9103102005",
+    "kode": "91.03.10.2005",
+    "kode_tanpa_titik": "9103102005",
+    "nama": "YAKORE",
+    "nama_normal": "Yakore",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9103",
+    "kecamatan_id": "910310",
+    "pos_code": "99354"
+  },
+  {
+    "id": "9103102003",
+    "kode": "91.03.10.2003",
+    "kode_tanpa_titik": "9103102003",
+    "nama": "YAUGAPSA (YOUGAPSA)",
+    "nama_normal": "Yaugapsa (yougapsa)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9103",
+    "kecamatan_id": "910310",
+    "pos_code": "99354"
+  }
+]

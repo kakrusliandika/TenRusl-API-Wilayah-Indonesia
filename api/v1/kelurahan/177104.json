@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1771041002",
+    "kode": "17.71.04.1002",
+    "kode_tanpa_titik": "1771041002",
+    "nama": "BENTIRING",
+    "nama_normal": "Bentiring",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771",
+    "kecamatan_id": "177104",
+    "pos_code": "38126"
+  },
+  {
+    "id": "1771041006",
+    "kode": "17.71.04.1006",
+    "kode_tanpa_titik": "1771041006",
+    "nama": "BENTIRING PERMAI",
+    "nama_normal": "Bentiring Permai",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771",
+    "kecamatan_id": "177104",
+    "pos_code": "38121"
+  },
+  {
+    "id": "1771041005",
+    "kode": "17.71.04.1005",
+    "kode_tanpa_titik": "1771041005",
+    "nama": "BERINGIN RAYA",
+    "nama_normal": "Beringin Raya",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771",
+    "kecamatan_id": "177104",
+    "pos_code": "38121"
+  },
+  {
+    "id": "1771041001",
+    "kode": "17.71.04.1001",
+    "kode_tanpa_titik": "1771041001",
+    "nama": "KANDANG LIMUN",
+    "nama_normal": "Kandang Limun",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771",
+    "kecamatan_id": "177104",
+    "pos_code": "38122"
+  },
+  {
+    "id": "1771041003",
+    "kode": "17.71.04.1003",
+    "kode_tanpa_titik": "1771041003",
+    "nama": "PEMATANG GUBERNUR",
+    "nama_normal": "Pematang Gubernur",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771",
+    "kecamatan_id": "177104",
+    "pos_code": "38125"
+  },
+  {
+    "id": "1771041004",
+    "kode": "17.71.04.1004",
+    "kode_tanpa_titik": "1771041004",
+    "nama": "RAWA MAKMUR",
+    "nama_normal": "Rawa Makmur",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771",
+    "kecamatan_id": "177104",
+    "pos_code": "38121"
+  },
+  {
+    "id": "1771041007",
+    "kode": "17.71.04.1007",
+    "kode_tanpa_titik": "1771041007",
+    "nama": "RAWA MAKMUR PERMAI",
+    "nama_normal": "Rawa Makmur Permai",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1771",
+    "kecamatan_id": "177104",
+    "pos_code": "38121"
+  }
+]

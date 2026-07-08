@@ -1,0 +1,80 @@
+[
+  {
+    "id": "2103092003",
+    "kode": "21.03.09.2003",
+    "kode_tanpa_titik": "2103092003",
+    "nama": "MELIAH",
+    "nama_normal": "Meliah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2103",
+    "kecamatan_id": "210309",
+    "pos_code": "29779"
+  },
+  {
+    "id": "2103092008",
+    "kode": "21.03.09.2008",
+    "kode_tanpa_titik": "2103092008",
+    "nama": "MELIAH SELATAN",
+    "nama_normal": "Meliah Selatan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2103",
+    "kecamatan_id": "210309",
+    "pos_code": "29779"
+  },
+  {
+    "id": "2103092001",
+    "kode": "21.03.09.2001",
+    "kode_tanpa_titik": "2103092001",
+    "nama": "SUBI",
+    "nama_normal": "Subi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2103",
+    "kecamatan_id": "210309",
+    "pos_code": "29779"
+  },
+  {
+    "id": "2103092002",
+    "kode": "21.03.09.2002",
+    "kode_tanpa_titik": "2103092002",
+    "nama": "SUBI BESAR",
+    "nama_normal": "Subi Besar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2103",
+    "kecamatan_id": "210309",
+    "pos_code": "29779"
+  },
+  {
+    "id": "2103092007",
+    "kode": "21.03.09.2007",
+    "kode_tanpa_titik": "2103092007",
+    "nama": "SUBI BESAR TIMUR",
+    "nama_normal": "Subi Besar Timur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2103",
+    "kecamatan_id": "210309",
+    "pos_code": "29779"
+  },
+  {
+    "id": "2103092005",
+    "kode": "21.03.09.2005",
+    "kode_tanpa_titik": "2103092005",
+    "nama": "TERAYAK",
+    "nama_normal": "Terayak",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2103",
+    "kecamatan_id": "210309",
+    "pos_code": "29779"
+  }
+]

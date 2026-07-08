@@ -1,0 +1,82 @@
+[
+  {
+    "id": "760501",
+    "kode": "76.05.01",
+    "kode_tanpa_titik": "760501",
+    "nama": "BANGGAE",
+    "nama_normal": "Banggae",
+    "level": "kecamatan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7605"
+  },
+  {
+    "id": "760508",
+    "kode": "76.05.08",
+    "kode_tanpa_titik": "760508",
+    "nama": "BANGGAE TIMUR",
+    "nama_normal": "Banggae Timur",
+    "level": "kecamatan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7605"
+  },
+  {
+    "id": "760504",
+    "kode": "76.05.04",
+    "kode_tanpa_titik": "760504",
+    "nama": "MALUNDA",
+    "nama_normal": "Malunda",
+    "level": "kecamatan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7605"
+  },
+  {
+    "id": "760502",
+    "kode": "76.05.02",
+    "kode_tanpa_titik": "760502",
+    "nama": "PAMBOANG",
+    "nama_normal": "Pamboang",
+    "level": "kecamatan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7605"
+  },
+  {
+    "id": "760503",
+    "kode": "76.05.03",
+    "kode_tanpa_titik": "760503",
+    "nama": "SENDANA",
+    "nama_normal": "Sendana",
+    "level": "kecamatan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7605"
+  },
+  {
+    "id": "760506",
+    "kode": "76.05.06",
+    "kode_tanpa_titik": "760506",
+    "nama": "TAMMERODO SENDANA (TAMMEREDO SENDANA)",
+    "nama_normal": "Tammerodo Sendana (tammeredo Sendana)",
+    "level": "kecamatan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7605"
+  },
+  {
+    "id": "760507",
+    "kode": "76.05.07",
+    "kode_tanpa_titik": "760507",
+    "nama": "TUBO SENDANA",
+    "nama_normal": "Tubo Sendana",
+    "level": "kecamatan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7605"
+  },
+  {
+    "id": "760505",
+    "kode": "76.05.05",
+    "kode_tanpa_titik": "760505",
+    "nama": "ULUMANDA (ULUMUNDA)",
+    "nama_normal": "Ulumanda (ulumunda)",
+    "level": "kecamatan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7605"
+  }
+]

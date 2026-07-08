@@ -1,0 +1,67 @@
+[
+  {
+    "id": "6472081001",
+    "kode": "64.72.08.1001",
+    "kode_tanpa_titik": "6472081001",
+    "nama": "TEMINDUNG PERMAI",
+    "nama_normal": "Temindung Permai",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472",
+    "kecamatan_id": "647208",
+    "pos_code": "75119"
+  },
+  {
+    "id": "6472081005",
+    "kode": "64.72.08.1005",
+    "kode_tanpa_titik": "6472081005",
+    "nama": "BANDARA",
+    "nama_normal": "Bandara",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472",
+    "kecamatan_id": "647208",
+    "pos_code": "75119"
+  },
+  {
+    "id": "6472081003",
+    "kode": "64.72.08.1003",
+    "kode_tanpa_titik": "6472081003",
+    "nama": "GUNUNG LINGAI",
+    "nama_normal": "Gunung Lingai",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472",
+    "kecamatan_id": "647208",
+    "pos_code": "75119"
+  },
+  {
+    "id": "6472081004",
+    "kode": "64.72.08.1004",
+    "kode_tanpa_titik": "6472081004",
+    "nama": "MUGIREJO",
+    "nama_normal": "Mugirejo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472",
+    "kecamatan_id": "647208",
+    "pos_code": "75119"
+  },
+  {
+    "id": "6472081002",
+    "kode": "64.72.08.1002",
+    "kode_tanpa_titik": "6472081002",
+    "nama": "SEI/SUNGAI PINANG DALAM",
+    "nama_normal": "Sei/sungai Pinang Dalam",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472",
+    "kecamatan_id": "647208",
+    "pos_code": "75117"
+  }
+]

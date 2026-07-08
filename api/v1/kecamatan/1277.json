@@ -1,0 +1,62 @@
+[
+  {
+    "id": "127706",
+    "kode": "12.77.06",
+    "kode_tanpa_titik": "127706",
+    "nama": "PADANGSIDIMPUAN ANGKOLA JULU",
+    "nama_normal": "Padangsidimpuan Angkola Julu",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1277"
+  },
+  {
+    "id": "127703",
+    "kode": "12.77.03",
+    "kode_tanpa_titik": "127703",
+    "nama": "PADANGSIDIMPUAN BATUNADUA",
+    "nama_normal": "Padangsidimpuan Batunadua",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1277"
+  },
+  {
+    "id": "127704",
+    "kode": "12.77.04",
+    "kode_tanpa_titik": "127704",
+    "nama": "PADANGSIDIMPUAN HUTAIMBARU",
+    "nama_normal": "Padangsidimpuan Hutaimbaru",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1277"
+  },
+  {
+    "id": "127702",
+    "kode": "12.77.02",
+    "kode_tanpa_titik": "127702",
+    "nama": "PADANGSIDIMPUAN SELATAN",
+    "nama_normal": "Padangsidimpuan Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1277"
+  },
+  {
+    "id": "127705",
+    "kode": "12.77.05",
+    "kode_tanpa_titik": "127705",
+    "nama": "PADANGSIDIMPUAN TENGGARA",
+    "nama_normal": "Padangsidimpuan Tenggara",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1277"
+  },
+  {
+    "id": "127701",
+    "kode": "12.77.01",
+    "kode_tanpa_titik": "127701",
+    "nama": "PADANGSIDIMPUAN UTARA",
+    "nama_normal": "Padangsidimpuan Utara",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1277"
+  }
+]

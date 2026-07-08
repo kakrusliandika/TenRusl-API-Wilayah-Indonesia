@@ -1,0 +1,93 @@
+[
+  {
+    "id": "5301122004",
+    "kode": "53.01.12.2004",
+    "kode_tanpa_titik": "5301122004",
+    "nama": "FATUMETAN",
+    "nama_normal": "Fatumetan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5301",
+    "kecamatan_id": "530112",
+    "pos_code": "85373"
+  },
+  {
+    "id": "5301122001",
+    "kode": "53.01.12.2001",
+    "kode_tanpa_titik": "5301122001",
+    "nama": "FATUSUKI",
+    "nama_normal": "Fatusuki",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5301",
+    "kecamatan_id": "530112",
+    "pos_code": "85373"
+  },
+  {
+    "id": "5301122008",
+    "kode": "53.01.12.2008",
+    "kode_tanpa_titik": "5301122008",
+    "nama": "LELOBOKO",
+    "nama_normal": "Leloboko",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5301",
+    "kecamatan_id": "530112",
+    "pos_code": "85373"
+  },
+  {
+    "id": "5301121003",
+    "kode": "53.01.12.1003",
+    "kode_tanpa_titik": "5301121003",
+    "nama": "LELOGAMA",
+    "nama_normal": "Lelogama",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5301",
+    "kecamatan_id": "530112",
+    "pos_code": "85373"
+  },
+  {
+    "id": "5301122002",
+    "kode": "53.01.12.2002",
+    "kode_tanpa_titik": "5301122002",
+    "nama": "OELBANU",
+    "nama_normal": "Oelbanu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5301",
+    "kecamatan_id": "530112",
+    "pos_code": "85373"
+  },
+  {
+    "id": "5301122005",
+    "kode": "53.01.12.2005",
+    "kode_tanpa_titik": "5301122005",
+    "nama": "OH'AEM (OHAEM)",
+    "nama_normal": "Oh'aem (ohaem)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5301",
+    "kecamatan_id": "530112",
+    "pos_code": "85373"
+  },
+  {
+    "id": "5301122011",
+    "kode": "53.01.12.2011",
+    "kode_tanpa_titik": "5301122011",
+    "nama": "OH'AEM II (OHAEM DUA)",
+    "nama_normal": "Oh'aem Ii (ohaem Dua)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5301",
+    "kecamatan_id": "530112",
+    "pos_code": "85373"
+  }
+]

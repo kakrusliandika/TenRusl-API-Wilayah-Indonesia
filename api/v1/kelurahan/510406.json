@@ -1,0 +1,93 @@
+[
+  {
+    "id": "5104062004",
+    "kode": "51.04.06.2004",
+    "kode_tanpa_titik": "5104062004",
+    "nama": "KEDISAN",
+    "nama_normal": "Kedisan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "51",
+    "kabupaten_id": "5104",
+    "kecamatan_id": "510406",
+    "pos_code": "80561"
+  },
+  {
+    "id": "5104062001",
+    "kode": "51.04.06.2001",
+    "kode_tanpa_titik": "5104062001",
+    "nama": "KELIKI",
+    "nama_normal": "Keliki",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "51",
+    "kabupaten_id": "5104",
+    "kecamatan_id": "510406",
+    "pos_code": "80561"
+  },
+  {
+    "id": "5104062003",
+    "kode": "51.04.06.2003",
+    "kode_tanpa_titik": "5104062003",
+    "nama": "KENDERAN",
+    "nama_normal": "Kenderan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "51",
+    "kabupaten_id": "5104",
+    "kecamatan_id": "510406",
+    "pos_code": "80561"
+  },
+  {
+    "id": "5104062005",
+    "kode": "51.04.06.2005",
+    "kode_tanpa_titik": "5104062005",
+    "nama": "PUPUAN",
+    "nama_normal": "Pupuan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "51",
+    "kabupaten_id": "5104",
+    "kecamatan_id": "510406",
+    "pos_code": "80561"
+  },
+  {
+    "id": "5104062006",
+    "kode": "51.04.06.2006",
+    "kode_tanpa_titik": "5104062006",
+    "nama": "SEBATU",
+    "nama_normal": "Sebatu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "51",
+    "kabupaten_id": "5104",
+    "kecamatan_id": "510406",
+    "pos_code": "80561"
+  },
+  {
+    "id": "5104062007",
+    "kode": "51.04.06.2007",
+    "kode_tanpa_titik": "5104062007",
+    "nama": "TARO",
+    "nama_normal": "Taro",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "51",
+    "kabupaten_id": "5104",
+    "kecamatan_id": "510406",
+    "pos_code": "80561"
+  },
+  {
+    "id": "5104062002",
+    "kode": "51.04.06.2002",
+    "kode_tanpa_titik": "5104062002",
+    "nama": "TEGALLALANG",
+    "nama_normal": "Tegallalang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "51",
+    "kabupaten_id": "5104",
+    "kecamatan_id": "510406",
+    "pos_code": "80561"
+  }
+]

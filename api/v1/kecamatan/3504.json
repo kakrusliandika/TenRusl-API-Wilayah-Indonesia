@@ -1,0 +1,192 @@
+[
+  {
+    "id": "350415",
+    "kode": "35.04.15",
+    "kode_tanpa_titik": "350415",
+    "nama": "BESUKI",
+    "nama_normal": "Besuki",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3504"
+  },
+  {
+    "id": "350402",
+    "kode": "35.04.02",
+    "kode_tanpa_titik": "350402",
+    "nama": "BOYOLANGU",
+    "nama_normal": "Boyolangu",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3504"
+  },
+  {
+    "id": "350417",
+    "kode": "35.04.17",
+    "kode_tanpa_titik": "350417",
+    "nama": "BANDUNG",
+    "nama_normal": "Bandung",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3504"
+  },
+  {
+    "id": "350416",
+    "kode": "35.04.16",
+    "kode_tanpa_titik": "350416",
+    "nama": "CAMPURDARAT (CAMPUR DARAT)",
+    "nama_normal": "Campurdarat (campur Darat)",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3504"
+  },
+  {
+    "id": "350409",
+    "kode": "35.04.09",
+    "kode_tanpa_titik": "350409",
+    "nama": "GONDANG",
+    "nama_normal": "Gondang",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3504"
+  },
+  {
+    "id": "350414",
+    "kode": "35.04.14",
+    "kode_tanpa_titik": "350414",
+    "nama": "KALIDAWIR",
+    "nama_normal": "Kalidawir",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3504"
+  },
+  {
+    "id": "350403",
+    "kode": "35.04.03",
+    "kode_tanpa_titik": "350403",
+    "nama": "KEDUNGWARU",
+    "nama_normal": "Kedungwaru",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3504"
+  },
+  {
+    "id": "350408",
+    "kode": "35.04.08",
+    "kode_tanpa_titik": "350408",
+    "nama": "KARANGREJO (KARANG REJO)",
+    "nama_normal": "Karangrejo (karang Rejo)",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3504"
+  },
+  {
+    "id": "350405",
+    "kode": "35.04.05",
+    "kode_tanpa_titik": "350405",
+    "nama": "KAUMAN",
+    "nama_normal": "Kauman",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3504"
+  },
+  {
+    "id": "350411",
+    "kode": "35.04.11",
+    "kode_tanpa_titik": "350411",
+    "nama": "NGUNUT",
+    "nama_normal": "Ngunut",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3504"
+  },
+  {
+    "id": "350404",
+    "kode": "35.04.04",
+    "kode_tanpa_titik": "350404",
+    "nama": "NGANTRU",
+    "nama_normal": "Ngantru",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3504"
+  },
+  {
+    "id": "350413",
+    "kode": "35.04.13",
+    "kode_tanpa_titik": "350413",
+    "nama": "REJOTANGAN",
+    "nama_normal": "Rejotangan",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3504"
+  },
+  {
+    "id": "350406",
+    "kode": "35.04.06",
+    "kode_tanpa_titik": "350406",
+    "nama": "PAGERWOJO",
+    "nama_normal": "Pagerwojo",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3504"
+  },
+  {
+    "id": "350412",
+    "kode": "35.04.12",
+    "kode_tanpa_titik": "350412",
+    "nama": "PUCANGLABAN",
+    "nama_normal": "Pucanglaban",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3504"
+  },
+  {
+    "id": "350418",
+    "kode": "35.04.18",
+    "kode_tanpa_titik": "350418",
+    "nama": "PAKEL",
+    "nama_normal": "Pakel",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3504"
+  },
+  {
+    "id": "350407",
+    "kode": "35.04.07",
+    "kode_tanpa_titik": "350407",
+    "nama": "SENDANG",
+    "nama_normal": "Sendang",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3504"
+  },
+  {
+    "id": "350410",
+    "kode": "35.04.10",
+    "kode_tanpa_titik": "350410",
+    "nama": "SUMBERGEMPOL",
+    "nama_normal": "Sumbergempol",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3504"
+  },
+  {
+    "id": "350419",
+    "kode": "35.04.19",
+    "kode_tanpa_titik": "350419",
+    "nama": "TANGGUNGGUNUNG (TANGGUNG GUNUNG)",
+    "nama_normal": "Tanggunggunung (tanggung Gunung)",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3504"
+  },
+  {
+    "id": "350401",
+    "kode": "35.04.01",
+    "kode_tanpa_titik": "350401",
+    "nama": "TULUNGAGUNG",
+    "nama_normal": "Tulungagung",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3504"
+  }
+]

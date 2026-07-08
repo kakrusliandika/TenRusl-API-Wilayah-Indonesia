@@ -1,0 +1,402 @@
+[
+  {
+    "id": "320105",
+    "kode": "32.01.05",
+    "kode_tanpa_titik": "320105",
+    "nama": "BABAKAN MADANG",
+    "nama_normal": "Babakan Madang",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201"
+  },
+  {
+    "id": "320138",
+    "kode": "32.01.38",
+    "kode_tanpa_titik": "320138",
+    "nama": "CIGOMBONG",
+    "nama_normal": "Cigombong",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201"
+  },
+  {
+    "id": "320122",
+    "kode": "32.01.22",
+    "kode_tanpa_titik": "320122",
+    "nama": "CIGUDEG",
+    "nama_normal": "Cigudeg",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201"
+  },
+  {
+    "id": "320115",
+    "kode": "32.01.15",
+    "kode_tanpa_titik": "320115",
+    "nama": "CIAMPEA",
+    "nama_normal": "Ciampea",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201"
+  },
+  {
+    "id": "320124",
+    "kode": "32.01.24",
+    "kode_tanpa_titik": "320124",
+    "nama": "CIAWI",
+    "nama_normal": "Ciawi",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201"
+  },
+  {
+    "id": "320128",
+    "kode": "32.01.28",
+    "kode_tanpa_titik": "320128",
+    "nama": "CIJERUK",
+    "nama_normal": "Cijeruk",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201"
+  },
+  {
+    "id": "320113",
+    "kode": "32.01.13",
+    "kode_tanpa_titik": "320113",
+    "nama": "BOJONG GEDE (BOJONGGEDE)",
+    "nama_normal": "Bojong Gede (bojonggede)",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201"
+  },
+  {
+    "id": "320101",
+    "kode": "32.01.01",
+    "kode_tanpa_titik": "320101",
+    "nama": "CIBINONG",
+    "nama_normal": "Cibinong",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201"
+  },
+  {
+    "id": "320129",
+    "kode": "32.01.29",
+    "kode_tanpa_titik": "320129",
+    "nama": "CIOMAS",
+    "nama_normal": "Ciomas",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201"
+  },
+  {
+    "id": "320127",
+    "kode": "32.01.27",
+    "kode_tanpa_titik": "320127",
+    "nama": "CARINGIN",
+    "nama_normal": "Caringin",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201"
+  },
+  {
+    "id": "320116",
+    "kode": "32.01.16",
+    "kode_tanpa_titik": "320116",
+    "nama": "CIBUNGBULANG",
+    "nama_normal": "Cibungbulang",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201"
+  },
+  {
+    "id": "320108",
+    "kode": "32.01.08",
+    "kode_tanpa_titik": "320108",
+    "nama": "CARIU",
+    "nama_normal": "Cariu",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201"
+  },
+  {
+    "id": "320107",
+    "kode": "32.01.07",
+    "kode_tanpa_titik": "320107",
+    "nama": "CILEUNGSI",
+    "nama_normal": "Cileungsi",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201"
+  },
+  {
+    "id": "320130",
+    "kode": "32.01.30",
+    "kode_tanpa_titik": "320130",
+    "nama": "DRAMAGA",
+    "nama_normal": "Dramaga",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201"
+  },
+  {
+    "id": "320119",
+    "kode": "32.01.19",
+    "kode_tanpa_titik": "320119",
+    "nama": "JASINGA",
+    "nama_normal": "Jasinga",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201"
+  },
+  {
+    "id": "320133",
+    "kode": "32.01.33",
+    "kode_tanpa_titik": "320133",
+    "nama": "CISEENG",
+    "nama_normal": "Ciseeng",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201"
+  },
+  {
+    "id": "320103",
+    "kode": "32.01.03",
+    "kode_tanpa_titik": "320103",
+    "nama": "CITEUREUP",
+    "nama_normal": "Citeureup",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201"
+  },
+  {
+    "id": "320102",
+    "kode": "32.01.02",
+    "kode_tanpa_titik": "320102",
+    "nama": "GUNUNG PUTRI",
+    "nama_normal": "Gunung Putri",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201"
+  },
+  {
+    "id": "320111",
+    "kode": "32.01.11",
+    "kode_tanpa_titik": "320111",
+    "nama": "GUNUNG SINDUR",
+    "nama_normal": "Gunung Sindur",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201"
+  },
+  {
+    "id": "320125",
+    "kode": "32.01.25",
+    "kode_tanpa_titik": "320125",
+    "nama": "CISARUA",
+    "nama_normal": "Cisarua",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201"
+  },
+  {
+    "id": "320112",
+    "kode": "32.01.12",
+    "kode_tanpa_titik": "320112",
+    "nama": "KEMANG",
+    "nama_normal": "Kemang",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201"
+  },
+  {
+    "id": "320106",
+    "kode": "32.01.06",
+    "kode_tanpa_titik": "320106",
+    "nama": "JONGGOL",
+    "nama_normal": "Jonggol",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201"
+  },
+  {
+    "id": "320132",
+    "kode": "32.01.32",
+    "kode_tanpa_titik": "320132",
+    "nama": "KLAPANUNGGAL",
+    "nama_normal": "Klapanunggal",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201"
+  },
+  {
+    "id": "320126",
+    "kode": "32.01.26",
+    "kode_tanpa_titik": "320126",
+    "nama": "MEGAMENDUNG",
+    "nama_normal": "Megamendung",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201"
+  },
+  {
+    "id": "320114",
+    "kode": "32.01.14",
+    "kode_tanpa_titik": "320114",
+    "nama": "LEUWILIANG",
+    "nama_normal": "Leuwiliang",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201"
+  },
+  {
+    "id": "320139",
+    "kode": "32.01.39",
+    "kode_tanpa_titik": "320139",
+    "nama": "LEUWISADENG",
+    "nama_normal": "Leuwisadeng",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201"
+  },
+  {
+    "id": "320117",
+    "kode": "32.01.17",
+    "kode_tanpa_titik": "320117",
+    "nama": "PAMIJAHAN",
+    "nama_normal": "Pamijahan",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201"
+  },
+  {
+    "id": "320121",
+    "kode": "32.01.21",
+    "kode_tanpa_titik": "320121",
+    "nama": "NANGGUNG",
+    "nama_normal": "Nanggung",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201"
+  },
+  {
+    "id": "320110",
+    "kode": "32.01.10",
+    "kode_tanpa_titik": "320110",
+    "nama": "PARUNG",
+    "nama_normal": "Parung",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201"
+  },
+  {
+    "id": "320120",
+    "kode": "32.01.20",
+    "kode_tanpa_titik": "320120",
+    "nama": "PARUNG PANJANG",
+    "nama_normal": "Parung Panjang",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201"
+  },
+  {
+    "id": "320118",
+    "kode": "32.01.18",
+    "kode_tanpa_titik": "320118",
+    "nama": "RUMPIN",
+    "nama_normal": "Rumpin",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201"
+  },
+  {
+    "id": "320135",
+    "kode": "32.01.35",
+    "kode_tanpa_titik": "320135",
+    "nama": "SUKAJAYA",
+    "nama_normal": "Sukajaya",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201"
+  },
+  {
+    "id": "320109",
+    "kode": "32.01.09",
+    "kode_tanpa_titik": "320109",
+    "nama": "SUKAMAKMUR",
+    "nama_normal": "Sukamakmur",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201"
+  },
+  {
+    "id": "320104",
+    "kode": "32.01.04",
+    "kode_tanpa_titik": "320104",
+    "nama": "SUKARAJA",
+    "nama_normal": "Sukaraja",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201"
+  },
+  {
+    "id": "320136",
+    "kode": "32.01.36",
+    "kode_tanpa_titik": "320136",
+    "nama": "TANJUNGSARI",
+    "nama_normal": "Tanjungsari",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201"
+  },
+  {
+    "id": "320131",
+    "kode": "32.01.31",
+    "kode_tanpa_titik": "320131",
+    "nama": "TAMANSARI",
+    "nama_normal": "Tamansari",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201"
+  },
+  {
+    "id": "320134",
+    "kode": "32.01.34",
+    "kode_tanpa_titik": "320134",
+    "nama": "RANCA BUNGUR",
+    "nama_normal": "Ranca Bungur",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201"
+  },
+  {
+    "id": "320137",
+    "kode": "32.01.37",
+    "kode_tanpa_titik": "320137",
+    "nama": "TAJURHALANG",
+    "nama_normal": "Tajurhalang",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201"
+  },
+  {
+    "id": "320123",
+    "kode": "32.01.23",
+    "kode_tanpa_titik": "320123",
+    "nama": "TENJO",
+    "nama_normal": "Tenjo",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201"
+  },
+  {
+    "id": "320140",
+    "kode": "32.01.40",
+    "kode_tanpa_titik": "320140",
+    "nama": "TENJOLAYA",
+    "nama_normal": "Tenjolaya",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3201"
+  }
+]

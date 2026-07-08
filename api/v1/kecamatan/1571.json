@@ -1,0 +1,112 @@
+[
+  {
+    "id": "157109",
+    "kode": "15.71.09",
+    "kode_tanpa_titik": "157109",
+    "nama": "ALAM BARAJO",
+    "nama_normal": "Alam Barajo",
+    "level": "kecamatan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1571"
+  },
+  {
+    "id": "157102",
+    "kode": "15.71.02",
+    "kode_tanpa_titik": "157102",
+    "nama": "JAMBI SELATAN",
+    "nama_normal": "Jambi Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1571"
+  },
+  {
+    "id": "157110",
+    "kode": "15.71.10",
+    "kode_tanpa_titik": "157110",
+    "nama": "DANAU SIPIN",
+    "nama_normal": "Danau Sipin",
+    "level": "kecamatan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1571"
+  },
+  {
+    "id": "157103",
+    "kode": "15.71.03",
+    "kode_tanpa_titik": "157103",
+    "nama": "JAMBI TIMUR",
+    "nama_normal": "Jambi Timur",
+    "level": "kecamatan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1571"
+  },
+  {
+    "id": "157106",
+    "kode": "15.71.06",
+    "kode_tanpa_titik": "157106",
+    "nama": "DANAU TELUK",
+    "nama_normal": "Danau Teluk",
+    "level": "kecamatan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1571"
+  },
+  {
+    "id": "157108",
+    "kode": "15.71.08",
+    "kode_tanpa_titik": "157108",
+    "nama": "JELUTUNG",
+    "nama_normal": "Jelutung",
+    "level": "kecamatan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1571"
+  },
+  {
+    "id": "157107",
+    "kode": "15.71.07",
+    "kode_tanpa_titik": "157107",
+    "nama": "KOTA BARU",
+    "nama_normal": "Kota Baru",
+    "level": "kecamatan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1571"
+  },
+  {
+    "id": "157111",
+    "kode": "15.71.11",
+    "kode_tanpa_titik": "157111",
+    "nama": "PAAL MERAH",
+    "nama_normal": "Paal Merah",
+    "level": "kecamatan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1571"
+  },
+  {
+    "id": "157105",
+    "kode": "15.71.05",
+    "kode_tanpa_titik": "157105",
+    "nama": "PELAYANGAN",
+    "nama_normal": "Pelayangan",
+    "level": "kecamatan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1571"
+  },
+  {
+    "id": "157104",
+    "kode": "15.71.04",
+    "kode_tanpa_titik": "157104",
+    "nama": "PASAR JAMBI",
+    "nama_normal": "Pasar Jambi",
+    "level": "kecamatan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1571"
+  },
+  {
+    "id": "157101",
+    "kode": "15.71.01",
+    "kode_tanpa_titik": "157101",
+    "nama": "TELANAIPURA",
+    "nama_normal": "Telanaipura",
+    "level": "kecamatan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1571"
+  }
+]

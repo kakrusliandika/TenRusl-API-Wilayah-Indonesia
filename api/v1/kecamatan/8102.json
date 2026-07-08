@@ -1,0 +1,112 @@
+[
+  {
+    "id": "810216",
+    "kode": "81.02.16",
+    "kode_tanpa_titik": "810216",
+    "nama": "HOAT SORBAY",
+    "nama_normal": "Hoat Sorbay",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8102"
+  },
+  {
+    "id": "810203",
+    "kode": "81.02.03",
+    "kode_tanpa_titik": "810203",
+    "nama": "KEI BESAR",
+    "nama_normal": "Kei Besar",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8102"
+  },
+  {
+    "id": "810204",
+    "kode": "81.02.04",
+    "kode_tanpa_titik": "810204",
+    "nama": "KEI BESAR SELATAN",
+    "nama_normal": "Kei Besar Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8102"
+  },
+  {
+    "id": "810218",
+    "kode": "81.02.18",
+    "kode_tanpa_titik": "810218",
+    "nama": "KEI BESAR SELATAN BARAT",
+    "nama_normal": "Kei Besar Selatan Barat",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8102"
+  },
+  {
+    "id": "810217",
+    "kode": "81.02.17",
+    "kode_tanpa_titik": "810217",
+    "nama": "KEI BESAR UTARA BARAT",
+    "nama_normal": "Kei Besar Utara Barat",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8102"
+  },
+  {
+    "id": "810205",
+    "kode": "81.02.05",
+    "kode_tanpa_titik": "810205",
+    "nama": "KEI BESAR UTARA TIMUR",
+    "nama_normal": "Kei Besar Utara Timur",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8102"
+  },
+  {
+    "id": "810201",
+    "kode": "81.02.01",
+    "kode_tanpa_titik": "810201",
+    "nama": "KEI KECIL",
+    "nama_normal": "Kei Kecil",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8102"
+  },
+  {
+    "id": "810214",
+    "kode": "81.02.14",
+    "kode_tanpa_titik": "810214",
+    "nama": "KEI KECIL BARAT",
+    "nama_normal": "Kei Kecil Barat",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8102"
+  },
+  {
+    "id": "810213",
+    "kode": "81.02.13",
+    "kode_tanpa_titik": "810213",
+    "nama": "KEI KECIL TIMUR",
+    "nama_normal": "Kei Kecil Timur",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8102"
+  },
+  {
+    "id": "810219",
+    "kode": "81.02.19",
+    "kode_tanpa_titik": "810219",
+    "nama": "KEI KECIL TIMUR SELATAN",
+    "nama_normal": "Kei Kecil Timur Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8102"
+  },
+  {
+    "id": "810215",
+    "kode": "81.02.15",
+    "kode_tanpa_titik": "810215",
+    "nama": "MANYEUW",
+    "nama_normal": "Manyeuw",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8102"
+  }
+]

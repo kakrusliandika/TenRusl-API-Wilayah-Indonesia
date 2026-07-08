@@ -1,0 +1,41 @@
+[
+  {
+    "id": "3471071001",
+    "kode": "34.71.07.1001",
+    "kode_tanpa_titik": "3471071001",
+    "nama": "PAKUNCEN",
+    "nama_normal": "Pakuncen",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3471",
+    "kecamatan_id": "347107",
+    "pos_code": "55253"
+  },
+  {
+    "id": "3471071003",
+    "kode": "34.71.07.1003",
+    "kode_tanpa_titik": "3471071003",
+    "nama": "PATANGPULUHAN",
+    "nama_normal": "Patangpuluhan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3471",
+    "kecamatan_id": "347107",
+    "pos_code": "55251"
+  },
+  {
+    "id": "3471071002",
+    "kode": "34.71.07.1002",
+    "kode_tanpa_titik": "3471071002",
+    "nama": "WIROBRAJAN",
+    "nama_normal": "Wirobrajan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3471",
+    "kecamatan_id": "347107",
+    "pos_code": "55252"
+  }
+]

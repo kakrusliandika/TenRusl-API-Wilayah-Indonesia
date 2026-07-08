@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1307032001",
+    "kode": "13.07.03.2001",
+    "kode_tanpa_titik": "1307032001",
+    "nama": "KOTO BARU SIMALANGGANG",
+    "nama_normal": "Koto Baru Simalanggang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1307",
+    "kecamatan_id": "130703",
+    "pos_code": "26251"
+  },
+  {
+    "id": "1307032007",
+    "kode": "13.07.03.2007",
+    "kode_tanpa_titik": "1307032007",
+    "nama": "KOTO TANGAH SIMALANGGANG",
+    "nama_normal": "Koto Tangah Simalanggang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1307",
+    "kecamatan_id": "130703",
+    "pos_code": "26251"
+  },
+  {
+    "id": "1307032005",
+    "kode": "13.07.03.2005",
+    "kode_tanpa_titik": "1307032005",
+    "nama": "PIOBANG",
+    "nama_normal": "Piobang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1307",
+    "kecamatan_id": "130703",
+    "pos_code": "26251"
+  },
+  {
+    "id": "1307032003",
+    "kode": "13.07.03.2003",
+    "kode_tanpa_titik": "1307032003",
+    "nama": "SIMALANGGANG",
+    "nama_normal": "Simalanggang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1307",
+    "kecamatan_id": "130703",
+    "pos_code": "26251"
+  },
+  {
+    "id": "1307032004",
+    "kode": "13.07.03.2004",
+    "kode_tanpa_titik": "1307032004",
+    "nama": "SUNGAI BERINGIN",
+    "nama_normal": "Sungai Beringin",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1307",
+    "kecamatan_id": "130703",
+    "pos_code": "26251"
+  },
+  {
+    "id": "1307032006",
+    "kode": "13.07.03.2006",
+    "kode_tanpa_titik": "1307032006",
+    "nama": "TAEH BARUAH",
+    "nama_normal": "Taeh Baruah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1307",
+    "kecamatan_id": "130703",
+    "pos_code": "26251"
+  },
+  {
+    "id": "1307032002",
+    "kode": "13.07.03.2002",
+    "kode_tanpa_titik": "1307032002",
+    "nama": "TAEH BUKIK",
+    "nama_normal": "Taeh Bukik",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1307",
+    "kecamatan_id": "130703",
+    "pos_code": "26251"
+  }
+]

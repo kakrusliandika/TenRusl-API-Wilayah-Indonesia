@@ -1,0 +1,272 @@
+[
+  {
+    "id": "352407",
+    "kode": "35.24.07",
+    "kode_tanpa_titik": "352407",
+    "nama": "BRONDONG",
+    "nama_normal": "Brondong",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3524"
+  },
+  {
+    "id": "352405",
+    "kode": "35.24.05",
+    "kode_tanpa_titik": "352405",
+    "nama": "BABAT",
+    "nama_normal": "Babat",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3524"
+  },
+  {
+    "id": "352425",
+    "kode": "35.24.25",
+    "kode_tanpa_titik": "352425",
+    "nama": "DEKET",
+    "nama_normal": "Deket",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3524"
+  },
+  {
+    "id": "352402",
+    "kode": "35.24.02",
+    "kode_tanpa_titik": "352402",
+    "nama": "BLULUK",
+    "nama_normal": "Bluluk",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3524"
+  },
+  {
+    "id": "352426",
+    "kode": "35.24.26",
+    "kode_tanpa_titik": "352426",
+    "nama": "GLAGAH",
+    "nama_normal": "Glagah",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3524"
+  },
+  {
+    "id": "352406",
+    "kode": "35.24.06",
+    "kode_tanpa_titik": "352406",
+    "nama": "KEDUNGPRING",
+    "nama_normal": "Kedungpring",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3524"
+  },
+  {
+    "id": "352420",
+    "kode": "35.24.20",
+    "kode_tanpa_titik": "352420",
+    "nama": "KALITENGAH",
+    "nama_normal": "Kalitengah",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3524"
+  },
+  {
+    "id": "352419",
+    "kode": "35.24.19",
+    "kode_tanpa_titik": "352419",
+    "nama": "KEMBANGBAHU",
+    "nama_normal": "Kembangbahu",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3524"
+  },
+  {
+    "id": "352424",
+    "kode": "35.24.24",
+    "kode_tanpa_titik": "352424",
+    "nama": "KARANGBINANGUN",
+    "nama_normal": "Karangbinangun",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3524"
+  },
+  {
+    "id": "352418",
+    "kode": "35.24.18",
+    "kode_tanpa_titik": "352418",
+    "nama": "KARANGGENENG (KARANG GENENG)",
+    "nama_normal": "Karanggeneng (karang Geneng)",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3524"
+  },
+  {
+    "id": "352422",
+    "kode": "35.24.22",
+    "kode_tanpa_titik": "352422",
+    "nama": "LAMONGAN",
+    "nama_normal": "Lamongan",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3524"
+  },
+  {
+    "id": "352410",
+    "kode": "35.24.10",
+    "kode_tanpa_titik": "352410",
+    "nama": "MADURAN",
+    "nama_normal": "Maduran",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3524"
+  },
+  {
+    "id": "352416",
+    "kode": "35.24.16",
+    "kode_tanpa_titik": "352416",
+    "nama": "MANTUP",
+    "nama_normal": "Mantup",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3524"
+  },
+  {
+    "id": "352403",
+    "kode": "35.24.03",
+    "kode_tanpa_titik": "352403",
+    "nama": "MODO",
+    "nama_normal": "Modo",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3524"
+  },
+  {
+    "id": "352408",
+    "kode": "35.24.08",
+    "kode_tanpa_titik": "352408",
+    "nama": "LAREN",
+    "nama_normal": "Laren",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3524"
+  },
+  {
+    "id": "352404",
+    "kode": "35.24.04",
+    "kode_tanpa_titik": "352404",
+    "nama": "NGIMBANG",
+    "nama_normal": "Ngimbang",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3524"
+  },
+  {
+    "id": "352414",
+    "kode": "35.24.14",
+    "kode_tanpa_titik": "352414",
+    "nama": "PACIRAN",
+    "nama_normal": "Paciran",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3524"
+  },
+  {
+    "id": "352427",
+    "kode": "35.24.27",
+    "kode_tanpa_titik": "352427",
+    "nama": "SARIREJO",
+    "nama_normal": "Sarirejo",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3524"
+  },
+  {
+    "id": "352413",
+    "kode": "35.24.13",
+    "kode_tanpa_titik": "352413",
+    "nama": "PUCUK",
+    "nama_normal": "Pucuk",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3524"
+  },
+  {
+    "id": "352409",
+    "kode": "35.24.09",
+    "kode_tanpa_titik": "352409",
+    "nama": "SEKARAN",
+    "nama_normal": "Sekaran",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3524"
+  },
+  {
+    "id": "352411",
+    "kode": "35.24.11",
+    "kode_tanpa_titik": "352411",
+    "nama": "SAMBENG",
+    "nama_normal": "Sambeng",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3524"
+  },
+  {
+    "id": "352412",
+    "kode": "35.24.12",
+    "kode_tanpa_titik": "352412",
+    "nama": "SUGIO",
+    "nama_normal": "Sugio",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3524"
+  },
+  {
+    "id": "352415",
+    "kode": "35.24.15",
+    "kode_tanpa_titik": "352415",
+    "nama": "SOLOKURO",
+    "nama_normal": "Solokuro",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3524"
+  },
+  {
+    "id": "352401",
+    "kode": "35.24.01",
+    "kode_tanpa_titik": "352401",
+    "nama": "SUKORAME",
+    "nama_normal": "Sukorame",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3524"
+  },
+  {
+    "id": "352423",
+    "kode": "35.24.23",
+    "kode_tanpa_titik": "352423",
+    "nama": "TIKUNG",
+    "nama_normal": "Tikung",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3524"
+  },
+  {
+    "id": "352417",
+    "kode": "35.24.17",
+    "kode_tanpa_titik": "352417",
+    "nama": "SUKODADI",
+    "nama_normal": "Sukodadi",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3524"
+  },
+  {
+    "id": "352421",
+    "kode": "35.24.21",
+    "kode_tanpa_titik": "352421",
+    "nama": "TURI",
+    "nama_normal": "Turi",
+    "level": "kecamatan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3524"
+  }
+]

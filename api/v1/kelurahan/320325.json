@@ -1,0 +1,67 @@
+[
+  {
+    "id": "3203252004",
+    "kode": "32.03.25.2004",
+    "kode_tanpa_titik": "3203252004",
+    "nama": "CAMPAKAMULYA",
+    "nama_normal": "Campakamulya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3203",
+    "kecamatan_id": "320325",
+    "pos_code": "43269"
+  },
+  {
+    "id": "3203252002",
+    "kode": "32.03.25.2002",
+    "kode_tanpa_titik": "3203252002",
+    "nama": "CAMPAKAWARNA",
+    "nama_normal": "Campakawarna",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3203",
+    "kecamatan_id": "320325",
+    "pos_code": "43269"
+  },
+  {
+    "id": "3203252001",
+    "kode": "32.03.25.2001",
+    "kode_tanpa_titik": "3203252001",
+    "nama": "CIBANGGALA",
+    "nama_normal": "Cibanggala",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3203",
+    "kecamatan_id": "320325",
+    "pos_code": "43269"
+  },
+  {
+    "id": "3203252005",
+    "kode": "32.03.25.2005",
+    "kode_tanpa_titik": "3203252005",
+    "nama": "SUKABUNGAH",
+    "nama_normal": "Sukabungah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3203",
+    "kecamatan_id": "320325",
+    "pos_code": "43269"
+  },
+  {
+    "id": "3203252003",
+    "kode": "32.03.25.2003",
+    "kode_tanpa_titik": "3203252003",
+    "nama": "SUKASIRNA",
+    "nama_normal": "Sukasirna",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3203",
+    "kecamatan_id": "320325",
+    "pos_code": "43269"
+  }
+]

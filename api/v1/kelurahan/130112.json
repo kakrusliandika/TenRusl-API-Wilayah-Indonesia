@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1301122002",
+    "kode": "13.01.12.2002",
+    "kode_tanpa_titik": "1301122002",
+    "nama": "KOTO RANAH",
+    "nama_normal": "Koto Ranah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1301",
+    "kecamatan_id": "130112",
+    "pos_code": "25653"
+  },
+  {
+    "id": "1301122006",
+    "kode": "13.01.12.2006",
+    "kode_tanpa_titik": "1301122006",
+    "nama": "LIMAU GADANG PANCUNG TABA",
+    "nama_normal": "Limau Gadang Pancung Taba",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1301",
+    "kecamatan_id": "130112",
+    "pos_code": "25653"
+  },
+  {
+    "id": "1301122003",
+    "kode": "13.01.12.2003",
+    "kode_tanpa_titik": "1301122003",
+    "nama": "MUARO AIE",
+    "nama_normal": "Muaro Aie",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1301",
+    "kecamatan_id": "130112",
+    "pos_code": "25653"
+  },
+  {
+    "id": "1301122004",
+    "kode": "13.01.12.2004",
+    "kode_tanpa_titik": "1301122004",
+    "nama": "PANCUANG TABA (PANCUNG TABA)",
+    "nama_normal": "Pancuang Taba (pancung Taba)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1301",
+    "kecamatan_id": "130112",
+    "pos_code": "25653"
+  },
+  {
+    "id": "1301122001",
+    "kode": "13.01.12.2001",
+    "kode_tanpa_titik": "1301122001",
+    "nama": "PULUIK PULUIK",
+    "nama_normal": "Puluik Puluik",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1301",
+    "kecamatan_id": "130112",
+    "pos_code": "25653"
+  },
+  {
+    "id": "1301122005",
+    "kode": "13.01.12.2005",
+    "kode_tanpa_titik": "1301122005",
+    "nama": "PULUIK-PULUIK SELATAN",
+    "nama_normal": "Puluik-puluik Selatan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1301",
+    "kecamatan_id": "130112",
+    "pos_code": "25653"
+  }
+]

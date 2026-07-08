@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1508122005",
+    "kode": "15.08.12.2005",
+    "kode_tanpa_titik": "1508122005",
+    "nama": "PULAU PEKAN",
+    "nama_normal": "Pulau Pekan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1508",
+    "kecamatan_id": "150812",
+    "pos_code": "37212"
+  },
+  {
+    "id": "1508122004",
+    "kode": "15.08.12.2004",
+    "kode_tanpa_titik": "1508122004",
+    "nama": "SUNGAI ARANG",
+    "nama_normal": "Sungai Arang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1508",
+    "kecamatan_id": "150812",
+    "pos_code": "37212"
+  },
+  {
+    "id": "1508121002",
+    "kode": "15.08.12.1002",
+    "kode_tanpa_titik": "1508121002",
+    "nama": "SUNGAI KERJAN",
+    "nama_normal": "Sungai Kerjan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1508",
+    "kecamatan_id": "150812",
+    "pos_code": "37212"
+  },
+  {
+    "id": "1508121001",
+    "kode": "15.08.12.1001",
+    "kode_tanpa_titik": "1508121001",
+    "nama": "SUNGAI PINANG",
+    "nama_normal": "Sungai Pinang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1508",
+    "kecamatan_id": "150812",
+    "pos_code": "37212"
+  },
+  {
+    "id": "1508122003",
+    "kode": "15.08.12.2003",
+    "kode_tanpa_titik": "1508122003",
+    "nama": "TALANG PANTAI",
+    "nama_normal": "Talang Pantai",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1508",
+    "kecamatan_id": "150812",
+    "pos_code": "37212"
+  }
+]

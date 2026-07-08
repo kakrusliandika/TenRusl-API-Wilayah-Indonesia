@@ -1,0 +1,93 @@
+[
+  {
+    "id": "9405142002",
+    "kode": "94.05.14.2002",
+    "kode_tanpa_titik": "9405142002",
+    "nama": "BINA",
+    "nama_normal": "Bina",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940514",
+    "pos_code": "98971"
+  },
+  {
+    "id": "9405142001",
+    "kode": "94.05.14.2001",
+    "kode_tanpa_titik": "9405142001",
+    "nama": "GOLU",
+    "nama_normal": "Golu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940514",
+    "pos_code": "98971"
+  },
+  {
+    "id": "9405142005",
+    "kode": "94.05.14.2005",
+    "kode_tanpa_titik": "9405142005",
+    "nama": "KABOGOLUK",
+    "nama_normal": "Kabogoluk",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940514",
+    "pos_code": "98971"
+  },
+  {
+    "id": "9405142003",
+    "kode": "94.05.14.2003",
+    "kode_tanpa_titik": "9405142003",
+    "nama": "LUMAKLUK",
+    "nama_normal": "Lumakluk",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940514",
+    "pos_code": "98971"
+  },
+  {
+    "id": "9405142007",
+    "kode": "94.05.14.2007",
+    "kode_tanpa_titik": "9405142007",
+    "nama": "MAMAPUT",
+    "nama_normal": "Mamaput",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940514",
+    "pos_code": "98971"
+  },
+  {
+    "id": "9405142006",
+    "kode": "94.05.14.2006",
+    "kode_tanpa_titik": "9405142006",
+    "nama": "OGOMEGAT",
+    "nama_normal": "Ogomegat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940514",
+    "pos_code": "98971"
+  },
+  {
+    "id": "9405142004",
+    "kode": "94.05.14.2004",
+    "kode_tanpa_titik": "9405142004",
+    "nama": "WOGOT",
+    "nama_normal": "Wogot",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940514",
+    "pos_code": "98971"
+  }
+]

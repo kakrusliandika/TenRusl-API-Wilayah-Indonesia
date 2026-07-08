@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3211232004",
+    "kode": "32.11.23.2004",
+    "kode_tanpa_titik": "3211232004",
+    "nama": "BANTARMARA",
+    "nama_normal": "Bantarmara",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3211",
+    "kecamatan_id": "321123",
+    "pos_code": "45355"
+  },
+  {
+    "id": "3211232003",
+    "kode": "32.11.23.2003",
+    "kode_tanpa_titik": "3211232003",
+    "nama": "CIMARA",
+    "nama_normal": "Cimara",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3211",
+    "kecamatan_id": "321123",
+    "pos_code": "45355"
+  },
+  {
+    "id": "3211232005",
+    "kode": "32.11.23.2005",
+    "kode_tanpa_titik": "3211232005",
+    "nama": "CIPANDANWANGI",
+    "nama_normal": "Cipandanwangi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3211",
+    "kecamatan_id": "321123",
+    "pos_code": "45355"
+  },
+  {
+    "id": "3211232006",
+    "kode": "32.11.23.2006",
+    "kode_tanpa_titik": "3211232006",
+    "nama": "CISALAK",
+    "nama_normal": "Cisalak",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3211",
+    "kecamatan_id": "321123",
+    "pos_code": "45355"
+  },
+  {
+    "id": "3211232001",
+    "kode": "32.11.23.2001",
+    "kode_tanpa_titik": "3211232001",
+    "nama": "CISARUA",
+    "nama_normal": "Cisarua",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3211",
+    "kecamatan_id": "321123",
+    "pos_code": "45355"
+  },
+  {
+    "id": "3211232002",
+    "kode": "32.11.23.2002",
+    "kode_tanpa_titik": "3211232002",
+    "nama": "CIUYAH",
+    "nama_normal": "Ciuyah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3211",
+    "kecamatan_id": "321123",
+    "pos_code": "45355"
+  },
+  {
+    "id": "3211232007",
+    "kode": "32.11.23.2007",
+    "kode_tanpa_titik": "3211232007",
+    "nama": "KEBONKALAPA",
+    "nama_normal": "Kebonkalapa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3211",
+    "kecamatan_id": "321123",
+    "pos_code": "45355"
+  }
+]

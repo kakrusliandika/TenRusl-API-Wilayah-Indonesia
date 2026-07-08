@@ -1,0 +1,142 @@
+[
+  {
+    "id": "610521",
+    "kode": "61.05.21",
+    "kode_tanpa_titik": "610521",
+    "nama": "BINJAI HULU",
+    "nama_normal": "Binjai Hulu",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6105"
+  },
+  {
+    "id": "610507",
+    "kode": "61.05.07",
+    "kode_tanpa_titik": "610507",
+    "nama": "DEDAI",
+    "nama_normal": "Dedai",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6105"
+  },
+  {
+    "id": "610519",
+    "kode": "61.05.19",
+    "kode_tanpa_titik": "610519",
+    "nama": "KELAM PERMAI",
+    "nama_normal": "Kelam Permai",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6105"
+  },
+  {
+    "id": "610515",
+    "kode": "61.05.15",
+    "kode_tanpa_titik": "610515",
+    "nama": "AMBALAU",
+    "nama_normal": "Ambalau",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6105"
+  },
+  {
+    "id": "610504",
+    "kode": "61.05.04",
+    "kode_tanpa_titik": "610504",
+    "nama": "KETUNGAU HILIR",
+    "nama_normal": "Ketungau Hilir",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6105"
+  },
+  {
+    "id": "610506",
+    "kode": "61.05.06",
+    "kode_tanpa_titik": "610506",
+    "nama": "KETUNGAU HULU",
+    "nama_normal": "Ketungau Hulu",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6105"
+  },
+  {
+    "id": "610505",
+    "kode": "61.05.05",
+    "kode_tanpa_titik": "610505",
+    "nama": "KETUNGAU TENGAH",
+    "nama_normal": "Ketungau Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6105"
+  },
+  {
+    "id": "610508",
+    "kode": "61.05.08",
+    "kode_tanpa_titik": "610508",
+    "nama": "KAYAN HILIR",
+    "nama_normal": "Kayan Hilir",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6105"
+  },
+  {
+    "id": "610509",
+    "kode": "61.05.09",
+    "kode_tanpa_titik": "610509",
+    "nama": "KAYAN HULU",
+    "nama_normal": "Kayan Hulu",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6105"
+  },
+  {
+    "id": "610503",
+    "kode": "61.05.03",
+    "kode_tanpa_titik": "610503",
+    "nama": "SEPAUK",
+    "nama_normal": "Sepauk",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6105"
+  },
+  {
+    "id": "610501",
+    "kode": "61.05.01",
+    "kode_tanpa_titik": "610501",
+    "nama": "SINTANG",
+    "nama_normal": "Sintang",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6105"
+  },
+  {
+    "id": "610514",
+    "kode": "61.05.14",
+    "kode_tanpa_titik": "610514",
+    "nama": "SERAWAI",
+    "nama_normal": "Serawai",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6105"
+  },
+  {
+    "id": "610520",
+    "kode": "61.05.20",
+    "kode_tanpa_titik": "610520",
+    "nama": "SUNGAI TEBELIAN",
+    "nama_normal": "Sungai Tebelian",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6105"
+  },
+  {
+    "id": "610502",
+    "kode": "61.05.02",
+    "kode_tanpa_titik": "610502",
+    "nama": "TEMPUNAK",
+    "nama_normal": "Tempunak",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6105"
+  }
+]

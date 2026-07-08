@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3175061007",
+    "kode": "31.75.06.1007",
+    "kode_tanpa_titik": "3175061007",
+    "nama": "CAKUNG BARAT",
+    "nama_normal": "Cakung Barat",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3175",
+    "kecamatan_id": "317506",
+    "pos_code": "13910"
+  },
+  {
+    "id": "3175061004",
+    "kode": "31.75.06.1004",
+    "kode_tanpa_titik": "3175061004",
+    "nama": "CAKUNG TIMUR",
+    "nama_normal": "Cakung Timur",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3175",
+    "kecamatan_id": "317506",
+    "pos_code": "13910"
+  },
+  {
+    "id": "3175061001",
+    "kode": "31.75.06.1001",
+    "kode_tanpa_titik": "3175061001",
+    "nama": "JATINEGARA",
+    "nama_normal": "Jatinegara",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3175",
+    "kecamatan_id": "317506",
+    "pos_code": "13930"
+  },
+  {
+    "id": "3175061003",
+    "kode": "31.75.06.1003",
+    "kode_tanpa_titik": "3175061003",
+    "nama": "PENGGILINGAN",
+    "nama_normal": "Penggilingan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3175",
+    "kecamatan_id": "317506",
+    "pos_code": "13940"
+  },
+  {
+    "id": "3175061005",
+    "kode": "31.75.06.1005",
+    "kode_tanpa_titik": "3175061005",
+    "nama": "PULO GEBANG",
+    "nama_normal": "Pulo Gebang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3175",
+    "kecamatan_id": "317506",
+    "pos_code": "13950"
+  },
+  {
+    "id": "3175061002",
+    "kode": "31.75.06.1002",
+    "kode_tanpa_titik": "3175061002",
+    "nama": "RAWA TERATE",
+    "nama_normal": "Rawa Terate",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3175",
+    "kecamatan_id": "317506",
+    "pos_code": "13920"
+  },
+  {
+    "id": "3175061006",
+    "kode": "31.75.06.1006",
+    "kode_tanpa_titik": "3175061006",
+    "nama": "UJUNG MENTENG",
+    "nama_normal": "Ujung Menteng",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3175",
+    "kecamatan_id": "317506",
+    "pos_code": "13960"
+  }
+]

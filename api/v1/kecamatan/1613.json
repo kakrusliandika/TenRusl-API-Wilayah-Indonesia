@@ -1,0 +1,72 @@
+[
+  {
+    "id": "161305",
+    "kode": "16.13.05",
+    "kode_tanpa_titik": "161305",
+    "nama": "KARANG DAPO",
+    "nama_normal": "Karang Dapo",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1613"
+  },
+  {
+    "id": "161306",
+    "kode": "16.13.06",
+    "kode_tanpa_titik": "161306",
+    "nama": "KARANG JAYA",
+    "nama_normal": "Karang Jaya",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1613"
+  },
+  {
+    "id": "161303",
+    "kode": "16.13.03",
+    "kode_tanpa_titik": "161303",
+    "nama": "NIBUNG",
+    "nama_normal": "Nibung",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1613"
+  },
+  {
+    "id": "161304",
+    "kode": "16.13.04",
+    "kode_tanpa_titik": "161304",
+    "nama": "RAWAS ILIR",
+    "nama_normal": "Rawas Ilir",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1613"
+  },
+  {
+    "id": "161302",
+    "kode": "16.13.02",
+    "kode_tanpa_titik": "161302",
+    "nama": "RAWAS ULU",
+    "nama_normal": "Rawas Ulu",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1613"
+  },
+  {
+    "id": "161301",
+    "kode": "16.13.01",
+    "kode_tanpa_titik": "161301",
+    "nama": "RUPIT",
+    "nama_normal": "Rupit",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1613"
+  },
+  {
+    "id": "161307",
+    "kode": "16.13.07",
+    "kode_tanpa_titik": "161307",
+    "nama": "ULU RAWAS",
+    "nama_normal": "Ulu Rawas",
+    "level": "kecamatan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1613"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "170707",
+    "kode": "17.07.07",
+    "kode_tanpa_titik": "170707",
+    "nama": "BINGIN KUNING",
+    "nama_normal": "Bingin Kuning",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1707"
+  },
+  {
+    "id": "170710",
+    "kode": "17.07.10",
+    "kode_tanpa_titik": "170710",
+    "nama": "AMEN",
+    "nama_normal": "Amen",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1707"
+  },
+  {
+    "id": "170702",
+    "kode": "17.07.02",
+    "kode_tanpa_titik": "170702",
+    "nama": "LEBONG ATAS",
+    "nama_normal": "Lebong Atas",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1707"
+  },
+  {
+    "id": "170708",
+    "kode": "17.07.08",
+    "kode_tanpa_titik": "170708",
+    "nama": "LEBONG SAKTI",
+    "nama_normal": "Lebong Sakti",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1707"
+  },
+  {
+    "id": "170704",
+    "kode": "17.07.04",
+    "kode_tanpa_titik": "170704",
+    "nama": "LEBONG SELATAN",
+    "nama_normal": "Lebong Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1707"
+  },
+  {
+    "id": "170703",
+    "kode": "17.07.03",
+    "kode_tanpa_titik": "170703",
+    "nama": "LEBONG TENGAH",
+    "nama_normal": "Lebong Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1707"
+  },
+  {
+    "id": "170701",
+    "kode": "17.07.01",
+    "kode_tanpa_titik": "170701",
+    "nama": "LEBONG UTARA",
+    "nama_normal": "Lebong Utara",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1707"
+  },
+  {
+    "id": "170705",
+    "kode": "17.07.05",
+    "kode_tanpa_titik": "170705",
+    "nama": "RIMBO PENGADANG",
+    "nama_normal": "Rimbo Pengadang",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1707"
+  },
+  {
+    "id": "170712",
+    "kode": "17.07.12",
+    "kode_tanpa_titik": "170712",
+    "nama": "PINANG BELAPIS",
+    "nama_normal": "Pinang Belapis",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1707"
+  },
+  {
+    "id": "170709",
+    "kode": "17.07.09",
+    "kode_tanpa_titik": "170709",
+    "nama": "TUBEI (PELABAI)",
+    "nama_normal": "Tubei (pelabai)",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1707"
+  },
+  {
+    "id": "170711",
+    "kode": "17.07.11",
+    "kode_tanpa_titik": "170711",
+    "nama": "URAM JAYA",
+    "nama_normal": "Uram Jaya",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1707"
+  },
+  {
+    "id": "170706",
+    "kode": "17.07.06",
+    "kode_tanpa_titik": "170706",
+    "nama": "TOPOS",
+    "nama_normal": "Topos",
+    "level": "kecamatan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1707"
+  }
+]

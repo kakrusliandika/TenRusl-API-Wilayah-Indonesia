@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1407122005",
+    "kode": "14.07.12.2005",
+    "kode_tanpa_titik": "1407122005",
+    "nama": "SUNGAISIALANG HULU (SEI / SUNGAI SIALANG HULU)",
+    "nama_normal": "Sungaisialang Hulu (sei / Sungai Sialang Hulu)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1407",
+    "kecamatan_id": "140712",
+    "pos_code": "28912"
+  },
+  {
+    "id": "1407122001",
+    "kode": "14.07.12.2001",
+    "kode_tanpa_titik": "1407122001",
+    "nama": "BANTAYAN/BANTAIAN",
+    "nama_normal": "Bantayan/bantaian",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1407",
+    "kecamatan_id": "140712",
+    "pos_code": "28912"
+  },
+  {
+    "id": "1407122003",
+    "kode": "14.07.12.2003",
+    "kode_tanpa_titik": "1407122003",
+    "nama": "BANTAYAN/BANTAIAN BARU",
+    "nama_normal": "Bantayan/bantaian Baru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1407",
+    "kecamatan_id": "140712",
+    "pos_code": "28912"
+  },
+  {
+    "id": "1407121004",
+    "kode": "14.07.12.1004",
+    "kode_tanpa_titik": "1407121004",
+    "nama": "BANTAYAN/BANTAIAN HILIR",
+    "nama_normal": "Bantayan/bantaian Hilir",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1407",
+    "kecamatan_id": "140712",
+    "pos_code": "28912"
+  },
+  {
+    "id": "1407122002",
+    "kode": "14.07.12.2002",
+    "kode_tanpa_titik": "1407122002",
+    "nama": "SUNGAISIALANG (SEI / SUNGAI SIALANG)",
+    "nama_normal": "Sungaisialang (sei / Sungai Sialang)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1407",
+    "kecamatan_id": "140712",
+    "pos_code": "28912"
+  }
+]

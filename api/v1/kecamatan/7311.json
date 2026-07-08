@@ -1,0 +1,72 @@
+[
+  {
+    "id": "731103",
+    "kode": "73.11.03",
+    "kode_tanpa_titik": "731103",
+    "nama": "BARRU",
+    "nama_normal": "Barru",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7311"
+  },
+  {
+    "id": "731107",
+    "kode": "73.11.07",
+    "kode_tanpa_titik": "731107",
+    "nama": "BALUSU",
+    "nama_normal": "Balusu",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7311"
+  },
+  {
+    "id": "731105",
+    "kode": "73.11.05",
+    "kode_tanpa_titik": "731105",
+    "nama": "MALLUSETASI",
+    "nama_normal": "Mallusetasi",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7311"
+  },
+  {
+    "id": "731106",
+    "kode": "73.11.06",
+    "kode_tanpa_titik": "731106",
+    "nama": "PUJANANTING",
+    "nama_normal": "Pujananting",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7311"
+  },
+  {
+    "id": "731104",
+    "kode": "73.11.04",
+    "kode_tanpa_titik": "731104",
+    "nama": "SOPPENG RIAJA",
+    "nama_normal": "Soppeng Riaja",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7311"
+  },
+  {
+    "id": "731101",
+    "kode": "73.11.01",
+    "kode_tanpa_titik": "731101",
+    "nama": "TANETE RIAJA",
+    "nama_normal": "Tanete Riaja",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7311"
+  },
+  {
+    "id": "731102",
+    "kode": "73.11.02",
+    "kode_tanpa_titik": "731102",
+    "nama": "TANETE RILAU",
+    "nama_normal": "Tanete Rilau",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7311"
+  }
+]

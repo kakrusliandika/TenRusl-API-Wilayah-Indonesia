@@ -1,0 +1,92 @@
+[
+  {
+    "id": "610216",
+    "kode": "61.02.16",
+    "kode_tanpa_titik": "610216",
+    "nama": "ANJONGAN",
+    "nama_normal": "Anjongan",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6102"
+  },
+  {
+    "id": "610208",
+    "kode": "61.02.08",
+    "kode_tanpa_titik": "610208",
+    "nama": "JONGKAT (SIANTAN)",
+    "nama_normal": "Jongkat (siantan)",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6102"
+  },
+  {
+    "id": "610218",
+    "kode": "61.02.18",
+    "kode_tanpa_titik": "610218",
+    "nama": "MEMPAWAH TIMUR",
+    "nama_normal": "Mempawah Timur",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6102"
+  },
+  {
+    "id": "610201",
+    "kode": "61.02.01",
+    "kode_tanpa_titik": "610201",
+    "nama": "MEMPAWAH HILIR",
+    "nama_normal": "Mempawah Hilir",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6102"
+  },
+  {
+    "id": "610215",
+    "kode": "61.02.15",
+    "kode_tanpa_titik": "610215",
+    "nama": "SEGEDONG",
+    "nama_normal": "Segedong",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6102"
+  },
+  {
+    "id": "610217",
+    "kode": "61.02.17",
+    "kode_tanpa_titik": "610217",
+    "nama": "SADANIANG",
+    "nama_normal": "Sadaniang",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6102"
+  },
+  {
+    "id": "610212",
+    "kode": "61.02.12",
+    "kode_tanpa_titik": "610212",
+    "nama": "SUNGAI KUNYIT",
+    "nama_normal": "Sungai Kunyit",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6102"
+  },
+  {
+    "id": "610207",
+    "kode": "61.02.07",
+    "kode_tanpa_titik": "610207",
+    "nama": "SUNGAI PINYUH (SEI PINYUH)",
+    "nama_normal": "Sungai Pinyuh (sei Pinyuh)",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6102"
+  },
+  {
+    "id": "610206",
+    "kode": "61.02.06",
+    "kode_tanpa_titik": "610206",
+    "nama": "TOHO",
+    "nama_normal": "Toho",
+    "level": "kecamatan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6102"
+  }
+]

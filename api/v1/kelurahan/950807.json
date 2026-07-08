@@ -1,0 +1,80 @@
+[
+  {
+    "id": "9508072006",
+    "kode": "95.08.07.2006",
+    "kode_tanpa_titik": "9508072006",
+    "nama": "ARUGIA",
+    "nama_normal": "Arugia",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9508",
+    "kecamatan_id": "950807",
+    "pos_code": "99910"
+  },
+  {
+    "id": "9508072008",
+    "kode": "95.08.07.2008",
+    "kode_tanpa_titik": "9508072008",
+    "nama": "DIGILIMU",
+    "nama_normal": "Digilimu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9508",
+    "kecamatan_id": "950807",
+    "pos_code": "99910"
+  },
+  {
+    "id": "9508072017",
+    "kode": "95.08.07.2017",
+    "kode_tanpa_titik": "9508072017",
+    "nama": "KOGOMARU",
+    "nama_normal": "Kogomaru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9508",
+    "kecamatan_id": "950807",
+    "pos_code": "99910"
+  },
+  {
+    "id": "9508072001",
+    "kode": "95.08.07.2001",
+    "kode_tanpa_titik": "9508072001",
+    "nama": "MBUA (MBUWA)",
+    "nama_normal": "Mbua (mbuwa)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9508",
+    "kecamatan_id": "950807",
+    "pos_code": "99910"
+  },
+  {
+    "id": "9508072007",
+    "kode": "95.08.07.2007",
+    "kode_tanpa_titik": "9508072007",
+    "nama": "OPMU",
+    "nama_normal": "Opmu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9508",
+    "kecamatan_id": "950807",
+    "pos_code": "99910"
+  },
+  {
+    "id": "9508072005",
+    "kode": "95.08.07.2005",
+    "kode_tanpa_titik": "9508072005",
+    "nama": "OTALAMA",
+    "nama_normal": "Otalama",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9508",
+    "kecamatan_id": "950807",
+    "pos_code": "99910"
+  }
+]

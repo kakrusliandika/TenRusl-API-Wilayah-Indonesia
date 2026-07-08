@@ -1,0 +1,28 @@
+[
+  {
+    "id": "3471051002",
+    "kode": "34.71.05.1002",
+    "kode_tanpa_titik": "3471051002",
+    "nama": "PRINGGOKUSUMAN",
+    "nama_normal": "Pringgokusuman",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3471",
+    "kecamatan_id": "347105",
+    "pos_code": "55272"
+  },
+  {
+    "id": "3471051001",
+    "kode": "34.71.05.1001",
+    "kode_tanpa_titik": "3471051001",
+    "nama": "SOSROMENDURAN",
+    "nama_normal": "Sosromenduran",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3471",
+    "kecamatan_id": "347105",
+    "pos_code": "55271"
+  }
+]

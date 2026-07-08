@@ -1,0 +1,172 @@
+[
+  {
+    "id": "820307",
+    "kode": "82.03.07",
+    "kode_tanpa_titik": "820307",
+    "nama": "KAO",
+    "nama_normal": "Kao",
+    "level": "kecamatan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8203"
+  },
+  {
+    "id": "820321",
+    "kode": "82.03.21",
+    "kode_tanpa_titik": "820321",
+    "nama": "KAO BARAT",
+    "nama_normal": "Kao Barat",
+    "level": "kecamatan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8203"
+  },
+  {
+    "id": "820322",
+    "kode": "82.03.22",
+    "kode_tanpa_titik": "820322",
+    "nama": "KAO TELUK",
+    "nama_normal": "Kao Teluk",
+    "level": "kecamatan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8203"
+  },
+  {
+    "id": "820320",
+    "kode": "82.03.20",
+    "kode_tanpa_titik": "820320",
+    "nama": "KAO UTARA",
+    "nama_normal": "Kao Utara",
+    "level": "kecamatan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8203"
+  },
+  {
+    "id": "820304",
+    "kode": "82.03.04",
+    "kode_tanpa_titik": "820304",
+    "nama": "GALELA",
+    "nama_normal": "Galela",
+    "level": "kecamatan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8203"
+  },
+  {
+    "id": "820314",
+    "kode": "82.03.14",
+    "kode_tanpa_titik": "820314",
+    "nama": "GALELA BARAT",
+    "nama_normal": "Galela Barat",
+    "level": "kecamatan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8203"
+  },
+  {
+    "id": "820316",
+    "kode": "82.03.16",
+    "kode_tanpa_titik": "820316",
+    "nama": "GALELA SELATAN",
+    "nama_normal": "Galela Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8203"
+  },
+  {
+    "id": "820315",
+    "kode": "82.03.15",
+    "kode_tanpa_titik": "820315",
+    "nama": "GALELA UTARA",
+    "nama_normal": "Galela Utara",
+    "level": "kecamatan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8203"
+  },
+  {
+    "id": "820319",
+    "kode": "82.03.19",
+    "kode_tanpa_titik": "820319",
+    "nama": "LOLODA KEPULAUAN",
+    "nama_normal": "Loloda Kepulauan",
+    "level": "kecamatan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8203"
+  },
+  {
+    "id": "820309",
+    "kode": "82.03.09",
+    "kode_tanpa_titik": "820309",
+    "nama": "LOLODA UTARA",
+    "nama_normal": "Loloda Utara",
+    "level": "kecamatan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8203"
+  },
+  {
+    "id": "820308",
+    "kode": "82.03.08",
+    "kode_tanpa_titik": "820308",
+    "nama": "MALIFUT",
+    "nama_normal": "Malifut",
+    "level": "kecamatan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8203"
+  },
+  {
+    "id": "820305",
+    "kode": "82.03.05",
+    "kode_tanpa_titik": "820305",
+    "nama": "TOBELO",
+    "nama_normal": "Tobelo",
+    "level": "kecamatan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8203"
+  },
+  {
+    "id": "820313",
+    "kode": "82.03.13",
+    "kode_tanpa_titik": "820313",
+    "nama": "TOBELO BARAT",
+    "nama_normal": "Tobelo Barat",
+    "level": "kecamatan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8203"
+  },
+  {
+    "id": "820306",
+    "kode": "82.03.06",
+    "kode_tanpa_titik": "820306",
+    "nama": "TOBELO SELATAN",
+    "nama_normal": "Tobelo Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8203"
+  },
+  {
+    "id": "820311",
+    "kode": "82.03.11",
+    "kode_tanpa_titik": "820311",
+    "nama": "TOBELO TENGAH",
+    "nama_normal": "Tobelo Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8203"
+  },
+  {
+    "id": "820312",
+    "kode": "82.03.12",
+    "kode_tanpa_titik": "820312",
+    "nama": "TOBELO TIMUR",
+    "nama_normal": "Tobelo Timur",
+    "level": "kecamatan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8203"
+  },
+  {
+    "id": "820310",
+    "kode": "82.03.10",
+    "kode_tanpa_titik": "820310",
+    "nama": "TOBELO UTARA",
+    "nama_normal": "Tobelo Utara",
+    "level": "kecamatan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8203"
+  }
+]

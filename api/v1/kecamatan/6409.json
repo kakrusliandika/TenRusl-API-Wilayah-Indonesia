@@ -1,0 +1,42 @@
+[
+  {
+    "id": "640903",
+    "kode": "64.09.03",
+    "kode_tanpa_titik": "640903",
+    "nama": "BABULU",
+    "nama_normal": "Babulu",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6409"
+  },
+  {
+    "id": "640901",
+    "kode": "64.09.01",
+    "kode_tanpa_titik": "640901",
+    "nama": "PENAJAM",
+    "nama_normal": "Penajam",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6409"
+  },
+  {
+    "id": "640904",
+    "kode": "64.09.04",
+    "kode_tanpa_titik": "640904",
+    "nama": "SEPAKU",
+    "nama_normal": "Sepaku",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6409"
+  },
+  {
+    "id": "640902",
+    "kode": "64.09.02",
+    "kode_tanpa_titik": "640902",
+    "nama": "WARU",
+    "nama_normal": "Waru",
+    "level": "kecamatan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6409"
+  }
+]

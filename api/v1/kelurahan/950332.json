@@ -1,0 +1,67 @@
+[
+  {
+    "id": "9503322002",
+    "kode": "95.03.32.2002",
+    "kode_tanpa_titik": "9503322002",
+    "nama": "KALPOK",
+    "nama_normal": "Kalpok",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950332",
+    "pos_code": "99721"
+  },
+  {
+    "id": "9503322001",
+    "kode": "95.03.32.2001",
+    "kode_tanpa_titik": "9503322001",
+    "nama": "KONA (KONDA)",
+    "nama_normal": "Kona (konda)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950332",
+    "pos_code": "99721"
+  },
+  {
+    "id": "9503322005",
+    "kode": "95.03.32.2005",
+    "kode_tanpa_titik": "9503322005",
+    "nama": "KUGUN",
+    "nama_normal": "Kugun",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950332",
+    "pos_code": "99721"
+  },
+  {
+    "id": "9503322003",
+    "kode": "95.03.32.2003",
+    "kode_tanpa_titik": "9503322003",
+    "nama": "SEKLAK",
+    "nama_normal": "Seklak",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950332",
+    "pos_code": "99721"
+  },
+  {
+    "id": "9503322004",
+    "kode": "95.03.32.2004",
+    "kode_tanpa_titik": "9503322004",
+    "nama": "WETMUK",
+    "nama_normal": "Wetmuk",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950332",
+    "pos_code": "99721"
+  }
+]

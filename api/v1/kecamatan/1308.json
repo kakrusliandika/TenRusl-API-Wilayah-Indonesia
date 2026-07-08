@@ -1,0 +1,122 @@
+[
+  {
+    "id": "130804",
+    "kode": "13.08.04",
+    "kode_tanpa_titik": "130804",
+    "nama": "BONJOL",
+    "nama_normal": "Bonjol",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1308"
+  },
+  {
+    "id": "130812",
+    "kode": "13.08.12",
+    "kode_tanpa_titik": "130812",
+    "nama": "DUO KOTO",
+    "nama_normal": "Duo Koto",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1308"
+  },
+  {
+    "id": "130808",
+    "kode": "13.08.08",
+    "kode_tanpa_titik": "130808",
+    "nama": "MAPAT TUNGGUL",
+    "nama_normal": "Mapat Tunggul",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1308"
+  },
+  {
+    "id": "130815",
+    "kode": "13.08.15",
+    "kode_tanpa_titik": "130815",
+    "nama": "MAPAT TUNGGUL SELATAN",
+    "nama_normal": "Mapat Tunggul Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1308"
+  },
+  {
+    "id": "130805",
+    "kode": "13.08.05",
+    "kode_tanpa_titik": "130805",
+    "nama": "LUBUK SIKAPING",
+    "nama_normal": "Lubuk Sikaping",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1308"
+  },
+  {
+    "id": "130807",
+    "kode": "13.08.07",
+    "kode_tanpa_titik": "130807",
+    "nama": "PANTI",
+    "nama_normal": "Panti",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1308"
+  },
+  {
+    "id": "130814",
+    "kode": "13.08.14",
+    "kode_tanpa_titik": "130814",
+    "nama": "RAO",
+    "nama_normal": "Rao",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1308"
+  },
+  {
+    "id": "130819",
+    "kode": "13.08.19",
+    "kode_tanpa_titik": "130819",
+    "nama": "RAO SELATAN",
+    "nama_normal": "Rao Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1308"
+  },
+  {
+    "id": "130818",
+    "kode": "13.08.18",
+    "kode_tanpa_titik": "130818",
+    "nama": "RAO UTARA",
+    "nama_normal": "Rao Utara",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1308"
+  },
+  {
+    "id": "130817",
+    "kode": "13.08.17",
+    "kode_tanpa_titik": "130817",
+    "nama": "PADANG GELUGUR",
+    "nama_normal": "Padang Gelugur",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1308"
+  },
+  {
+    "id": "130816",
+    "kode": "13.08.16",
+    "kode_tanpa_titik": "130816",
+    "nama": "SIMPANG ALAHAN MATI",
+    "nama_normal": "Simpang Alahan Mati",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1308"
+  },
+  {
+    "id": "130813",
+    "kode": "13.08.13",
+    "kode_tanpa_titik": "130813",
+    "nama": "TIGO NAGARI",
+    "nama_normal": "Tigo Nagari",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1308"
+  }
+]

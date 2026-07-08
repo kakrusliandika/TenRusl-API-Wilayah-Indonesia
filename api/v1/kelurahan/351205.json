@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3512052003",
+    "kode": "35.12.05.2003",
+    "kode_tanpa_titik": "3512052003",
+    "nama": "BALUNG",
+    "nama_normal": "Balung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512",
+    "kecamatan_id": "351205",
+    "pos_code": "68352"
+  },
+  {
+    "id": "3512052001",
+    "kode": "35.12.05.2001",
+    "kode_tanpa_titik": "3512052001",
+    "nama": "BUGEMAN",
+    "nama_normal": "Bugeman",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512",
+    "kecamatan_id": "351205",
+    "pos_code": "68352"
+  },
+  {
+    "id": "3512052002",
+    "kode": "35.12.05.2002",
+    "kode_tanpa_titik": "3512052002",
+    "nama": "KENDIT",
+    "nama_normal": "Kendit",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512",
+    "kecamatan_id": "351205",
+    "pos_code": "68352"
+  },
+  {
+    "id": "3512052007",
+    "kode": "35.12.05.2007",
+    "kode_tanpa_titik": "3512052007",
+    "nama": "KLATAKAN",
+    "nama_normal": "Klatakan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512",
+    "kecamatan_id": "351205",
+    "pos_code": "68352"
+  },
+  {
+    "id": "3512052006",
+    "kode": "35.12.05.2006",
+    "kode_tanpa_titik": "3512052006",
+    "nama": "KUKUSAN",
+    "nama_normal": "Kukusan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512",
+    "kecamatan_id": "351205",
+    "pos_code": "68352"
+  },
+  {
+    "id": "3512052005",
+    "kode": "35.12.05.2005",
+    "kode_tanpa_titik": "3512052005",
+    "nama": "RAJEKWESI",
+    "nama_normal": "Rajekwesi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512",
+    "kecamatan_id": "351205",
+    "pos_code": "68352"
+  },
+  {
+    "id": "3512052004",
+    "kode": "35.12.05.2004",
+    "kode_tanpa_titik": "3512052004",
+    "nama": "TAMBAK UKIR",
+    "nama_normal": "Tambak Ukir",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512",
+    "kecamatan_id": "351205",
+    "pos_code": "68352"
+  }
+]

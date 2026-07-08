@@ -1,0 +1,67 @@
+[
+  {
+    "id": "7403372005",
+    "kode": "74.03.37.2005",
+    "kode_tanpa_titik": "7403372005",
+    "nama": "BHONTU-BHONTU",
+    "nama_normal": "Bhontu-bhontu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7403",
+    "kecamatan_id": "740337",
+    "pos_code": "93623"
+  },
+  {
+    "id": "7403372002",
+    "kode": "74.03.37.2002",
+    "kode_tanpa_titik": "7403372002",
+    "nama": "LAKARAMA",
+    "nama_normal": "Lakarama",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7403",
+    "kecamatan_id": "740337",
+    "pos_code": "93623"
+  },
+  {
+    "id": "7403372003",
+    "kode": "74.03.37.2003",
+    "kode_tanpa_titik": "7403372003",
+    "nama": "MOASI",
+    "nama_normal": "Moasi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7403",
+    "kecamatan_id": "740337",
+    "pos_code": "93623"
+  },
+  {
+    "id": "7403372004",
+    "kode": "74.03.37.2004",
+    "kode_tanpa_titik": "7403372004",
+    "nama": "RENDA",
+    "nama_normal": "Renda",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7403",
+    "kecamatan_id": "740337",
+    "pos_code": "93623"
+  },
+  {
+    "id": "7403372001",
+    "kode": "74.03.37.2001",
+    "kode_tanpa_titik": "7403372001",
+    "nama": "WANGKOLABU",
+    "nama_normal": "Wangkolabu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7403",
+    "kecamatan_id": "740337",
+    "pos_code": "93623"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "741003",
+    "kode": "74.10.03",
+    "kode_tanpa_titik": "741003",
+    "nama": "BONEGUNU",
+    "nama_normal": "Bonegunu",
+    "level": "kecamatan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7410"
+  },
+  {
+    "id": "741002",
+    "kode": "74.10.02",
+    "kode_tanpa_titik": "741002",
+    "nama": "KAMBOWA",
+    "nama_normal": "Kambowa",
+    "level": "kecamatan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7410"
+  },
+  {
+    "id": "741001",
+    "kode": "74.10.01",
+    "kode_tanpa_titik": "741001",
+    "nama": "KULISUSU (KALINGSUSU/KALISUSU)",
+    "nama_normal": "Kulisusu (kalingsusu/kalisusu)",
+    "level": "kecamatan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7410"
+  },
+  {
+    "id": "741004",
+    "kode": "74.10.04",
+    "kode_tanpa_titik": "741004",
+    "nama": "KULISUSU BARAT",
+    "nama_normal": "Kulisusu Barat",
+    "level": "kecamatan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7410"
+  },
+  {
+    "id": "741005",
+    "kode": "74.10.05",
+    "kode_tanpa_titik": "741005",
+    "nama": "KULISUSU UTARA",
+    "nama_normal": "Kulisusu Utara",
+    "level": "kecamatan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7410"
+  },
+  {
+    "id": "741006",
+    "kode": "74.10.06",
+    "kode_tanpa_titik": "741006",
+    "nama": "WAKORUMBA UTARA",
+    "nama_normal": "Wakorumba Utara",
+    "level": "kecamatan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7410"
+  }
+]

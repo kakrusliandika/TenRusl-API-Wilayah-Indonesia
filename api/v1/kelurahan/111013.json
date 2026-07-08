@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1110132003",
+    "kode": "11.10.13.2003",
+    "kode_tanpa_titik": "1110132003",
+    "nama": "LAE PINANG",
+    "nama_normal": "Lae Pinang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1110",
+    "kecamatan_id": "111013",
+    "pos_code": "24788"
+  },
+  {
+    "id": "1110132002",
+    "kode": "11.10.13.2002",
+    "kode_tanpa_titik": "1110132002",
+    "nama": "LAE SIPOLA",
+    "nama_normal": "Lae Sipola",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1110",
+    "kecamatan_id": "111013",
+    "pos_code": "24788"
+  },
+  {
+    "id": "1110132004",
+    "kode": "11.10.13.2004",
+    "kode_tanpa_titik": "1110132004",
+    "nama": "MUKTI JAYA (MUKTI HARAPAN)",
+    "nama_normal": "Mukti Jaya (mukti Harapan)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1110",
+    "kecamatan_id": "111013",
+    "pos_code": "24788"
+  },
+  {
+    "id": "1110132007",
+    "kode": "11.10.13.2007",
+    "kode_tanpa_titik": "1110132007",
+    "nama": "PEA JAMBU",
+    "nama_normal": "Pea Jambu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1110",
+    "kecamatan_id": "111013",
+    "pos_code": "24788"
+  },
+  {
+    "id": "1110132001",
+    "kode": "11.10.13.2001",
+    "kode_tanpa_titik": "1110132001",
+    "nama": "SINGKOHOR",
+    "nama_normal": "Singkohor",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1110",
+    "kecamatan_id": "111013",
+    "pos_code": "24788"
+  },
+  {
+    "id": "1110132006",
+    "kode": "11.10.13.2006",
+    "kode_tanpa_titik": "1110132006",
+    "nama": "SRI KAYU",
+    "nama_normal": "Sri Kayu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1110",
+    "kecamatan_id": "111013",
+    "pos_code": "24788"
+  }
+]

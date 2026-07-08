@@ -1,0 +1,80 @@
+[
+  {
+    "id": "9120082006",
+    "kode": "91.20.08.2006",
+    "kode_tanpa_titik": "9120082006",
+    "nama": "ANASI",
+    "nama_normal": "Anasi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9120",
+    "kecamatan_id": "912008",
+    "pos_code": "98682"
+  },
+  {
+    "id": "9120082003",
+    "kode": "91.20.08.2003",
+    "kode_tanpa_titik": "9120082003",
+    "nama": "BONOI",
+    "nama_normal": "Bonoi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9120",
+    "kecamatan_id": "912008",
+    "pos_code": "98682"
+  },
+  {
+    "id": "9120082001",
+    "kode": "91.20.08.2001",
+    "kode_tanpa_titik": "9120082001",
+    "nama": "POIWAI",
+    "nama_normal": "Poiwai",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9120",
+    "kecamatan_id": "912008",
+    "pos_code": "98682"
+  },
+  {
+    "id": "9120082005",
+    "kode": "91.20.08.2005",
+    "kode_tanpa_titik": "9120082005",
+    "nama": "RAPAMBREI",
+    "nama_normal": "Rapambrei",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9120",
+    "kecamatan_id": "912008",
+    "pos_code": "98682"
+  },
+  {
+    "id": "9120082004",
+    "kode": "91.20.08.2004",
+    "kode_tanpa_titik": "9120082004",
+    "nama": "SORABI",
+    "nama_normal": "Sorabi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9120",
+    "kecamatan_id": "912008",
+    "pos_code": "98682"
+  },
+  {
+    "id": "9120082002",
+    "kode": "91.20.08.2002",
+    "kode_tanpa_titik": "9120082002",
+    "nama": "TAMAKURI",
+    "nama_normal": "Tamakuri",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9120",
+    "kecamatan_id": "912008",
+    "pos_code": "98682"
+  }
+]

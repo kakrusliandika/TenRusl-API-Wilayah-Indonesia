@@ -1,0 +1,54 @@
+[
+  {
+    "id": "2104082004",
+    "kode": "21.04.08.2004",
+    "kode_tanpa_titik": "2104082004",
+    "nama": "PANTAI HARAPAN",
+    "nama_normal": "Pantai Harapan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2104",
+    "kecamatan_id": "210408",
+    "pos_code": "29877"
+  },
+  {
+    "id": "2104082002",
+    "kode": "21.04.08.2002",
+    "kode_tanpa_titik": "2104082002",
+    "nama": "PENUBA",
+    "nama_normal": "Penuba",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2104",
+    "kecamatan_id": "210408",
+    "pos_code": "29877"
+  },
+  {
+    "id": "2104082003",
+    "kode": "21.04.08.2003",
+    "kode_tanpa_titik": "2104082003",
+    "nama": "PENUBA TIMUR",
+    "nama_normal": "Penuba Timur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2104",
+    "kecamatan_id": "210408",
+    "pos_code": "29877"
+  },
+  {
+    "id": "2104082001",
+    "kode": "21.04.08.2001",
+    "kode_tanpa_titik": "2104082001",
+    "nama": "SELAYAR",
+    "nama_normal": "Selayar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2104",
+    "kecamatan_id": "210408",
+    "pos_code": "29877"
+  }
+]

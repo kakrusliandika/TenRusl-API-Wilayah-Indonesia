@@ -1,0 +1,67 @@
+[
+  {
+    "id": "8208032005",
+    "kode": "82.08.03.2005",
+    "kode_tanpa_titik": "8208032005",
+    "nama": "BALOHANG (BALAHONG)",
+    "nama_normal": "Balohang (balahong)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8208",
+    "kecamatan_id": "820803",
+    "pos_code": "97794"
+  },
+  {
+    "id": "8208032004",
+    "kode": "82.08.03.2004",
+    "kode_tanpa_titik": "8208032004",
+    "nama": "LANGGANU",
+    "nama_normal": "Langganu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8208",
+    "kecamatan_id": "820803",
+    "pos_code": "97794"
+  },
+  {
+    "id": "8208032001",
+    "kode": "82.08.03.2001",
+    "kode_tanpa_titik": "8208032001",
+    "nama": "LEDE",
+    "nama_normal": "Lede",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8208",
+    "kecamatan_id": "820803",
+    "pos_code": "97794"
+  },
+  {
+    "id": "8208032002",
+    "kode": "82.08.03.2002",
+    "kode_tanpa_titik": "8208032002",
+    "nama": "TODOLI",
+    "nama_normal": "Todoli",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8208",
+    "kecamatan_id": "820803",
+    "pos_code": "97794"
+  },
+  {
+    "id": "8208032003",
+    "kode": "82.08.03.2003",
+    "kode_tanpa_titik": "8208032003",
+    "nama": "TOLONG",
+    "nama_normal": "Tolong",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8208",
+    "kecamatan_id": "820803",
+    "pos_code": "97794"
+  }
+]

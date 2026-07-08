@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3508012002",
+    "kode": "35.08.01.2002",
+    "kode_tanpa_titik": "3508012002",
+    "nama": "BULUREJO",
+    "nama_normal": "Bulurejo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3508",
+    "kecamatan_id": "350801",
+    "pos_code": "67375"
+  },
+  {
+    "id": "3508012007",
+    "kode": "35.08.01.2007",
+    "kode_tanpa_titik": "3508012007",
+    "nama": "KALIULING",
+    "nama_normal": "Kaliuling",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3508",
+    "kecamatan_id": "350801",
+    "pos_code": "67375"
+  },
+  {
+    "id": "3508012006",
+    "kode": "35.08.01.2006",
+    "kode_tanpa_titik": "3508012006",
+    "nama": "PUNDUNGSARI",
+    "nama_normal": "Pundungsari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3508",
+    "kecamatan_id": "350801",
+    "pos_code": "67375"
+  },
+  {
+    "id": "3508012003",
+    "kode": "35.08.01.2003",
+    "kode_tanpa_titik": "3508012003",
+    "nama": "PUROREJO",
+    "nama_normal": "Purorejo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3508",
+    "kecamatan_id": "350801",
+    "pos_code": "67375"
+  },
+  {
+    "id": "3508012001",
+    "kode": "35.08.01.2001",
+    "kode_tanpa_titik": "3508012001",
+    "nama": "TEGALREJO",
+    "nama_normal": "Tegalrejo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3508",
+    "kecamatan_id": "350801",
+    "pos_code": "67375"
+  },
+  {
+    "id": "3508012004",
+    "kode": "35.08.01.2004",
+    "kode_tanpa_titik": "3508012004",
+    "nama": "TEMPUREJO (TEMPURREJO)",
+    "nama_normal": "Tempurejo (tempurrejo)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3508",
+    "kecamatan_id": "350801",
+    "pos_code": "67375"
+  },
+  {
+    "id": "3508012005",
+    "kode": "35.08.01.2005",
+    "kode_tanpa_titik": "3508012005",
+    "nama": "TEMPURSARI",
+    "nama_normal": "Tempursari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3508",
+    "kecamatan_id": "350801",
+    "pos_code": "67375"
+  }
+]

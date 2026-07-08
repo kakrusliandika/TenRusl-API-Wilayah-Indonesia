@@ -1,0 +1,67 @@
+[
+  {
+    "id": "5314092002",
+    "kode": "53.14.09.2002",
+    "kode_tanpa_titik": "5314092002",
+    "nama": "ANARAE",
+    "nama_normal": "Anarae",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5314",
+    "kecamatan_id": "531409",
+    "pos_code": "85983"
+  },
+  {
+    "id": "5314092001",
+    "kode": "53.14.09.2001",
+    "kode_tanpa_titik": "5314092001",
+    "nama": "MBALI LENDEIKI",
+    "nama_normal": "Mbali Lendeiki",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5314",
+    "kecamatan_id": "531409",
+    "pos_code": "85983"
+  },
+  {
+    "id": "5314092003",
+    "kode": "53.14.09.2003",
+    "kode_tanpa_titik": "5314092003",
+    "nama": "MBIU LOMBO",
+    "nama_normal": "Mbiu Lombo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5314",
+    "kecamatan_id": "531409",
+    "pos_code": "85983"
+  },
+  {
+    "id": "5314092005",
+    "kode": "53.14.09.2005",
+    "kode_tanpa_titik": "5314092005",
+    "nama": "NDAONUSE",
+    "nama_normal": "Ndaonuse",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5314",
+    "kecamatan_id": "531409",
+    "pos_code": "85983"
+  },
+  {
+    "id": "5314092004",
+    "kode": "53.14.09.2004",
+    "kode_tanpa_titik": "5314092004",
+    "nama": "NUSE",
+    "nama_normal": "Nuse",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5314",
+    "kecamatan_id": "531409",
+    "pos_code": "85983"
+  }
+]

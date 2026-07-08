@@ -1,0 +1,67 @@
+[
+  {
+    "id": "3522052001",
+    "kode": "35.22.05.2001",
+    "kode_tanpa_titik": "3522052001",
+    "nama": "BUBULAN",
+    "nama_normal": "Bubulan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3522",
+    "kecamatan_id": "352205",
+    "pos_code": "62172"
+  },
+  {
+    "id": "3522052002",
+    "kode": "35.22.05.2002",
+    "kode_tanpa_titik": "3522052002",
+    "nama": "CANCUNG",
+    "nama_normal": "Cancung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3522",
+    "kecamatan_id": "352205",
+    "pos_code": "62172"
+  },
+  {
+    "id": "3522052003",
+    "kode": "35.22.05.2003",
+    "kode_tanpa_titik": "3522052003",
+    "nama": "CLEBUNG",
+    "nama_normal": "Clebung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3522",
+    "kecamatan_id": "352205",
+    "pos_code": "62172"
+  },
+  {
+    "id": "3522052005",
+    "kode": "35.22.05.2005",
+    "kode_tanpa_titik": "3522052005",
+    "nama": "NGOROGUNUNG",
+    "nama_normal": "Ngorogunung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3522",
+    "kecamatan_id": "352205",
+    "pos_code": "62172"
+  },
+  {
+    "id": "3522052004",
+    "kode": "35.22.05.2004",
+    "kode_tanpa_titik": "3522052004",
+    "nama": "SUMBERBENDO (SUMBER BENDO)",
+    "nama_normal": "Sumberbendo (sumber Bendo)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3522",
+    "kecamatan_id": "352205",
+    "pos_code": "62172"
+  }
+]

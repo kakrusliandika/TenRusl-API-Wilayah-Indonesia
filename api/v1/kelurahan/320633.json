@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3206332001",
+    "kode": "32.06.33.2001",
+    "kode_tanpa_titik": "3206332001",
+    "nama": "BANYURASA",
+    "nama_normal": "Banyurasa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3206",
+    "kecamatan_id": "320633",
+    "pos_code": "46155"
+  },
+  {
+    "id": "3206332006",
+    "kode": "32.06.33.2006",
+    "kode_tanpa_titik": "3206332006",
+    "nama": "BANYURESMI",
+    "nama_normal": "Banyuresmi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3206",
+    "kecamatan_id": "320633",
+    "pos_code": "46155"
+  },
+  {
+    "id": "3206332002",
+    "kode": "32.06.33.2002",
+    "kode_tanpa_titik": "3206332002",
+    "nama": "CALINCING (CALINGCING)",
+    "nama_normal": "Calincing (calingcing)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3206",
+    "kecamatan_id": "320633",
+    "pos_code": "46155"
+  },
+  {
+    "id": "3206332004",
+    "kode": "32.06.33.2004",
+    "kode_tanpa_titik": "3206332004",
+    "nama": "KIARAJANGKUNG",
+    "nama_normal": "Kiarajangkung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3206",
+    "kecamatan_id": "320633",
+    "pos_code": "46155"
+  },
+  {
+    "id": "3206332005",
+    "kode": "32.06.33.2005",
+    "kode_tanpa_titik": "3206332005",
+    "nama": "KUDADEPA",
+    "nama_normal": "Kudadepa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3206",
+    "kecamatan_id": "320633",
+    "pos_code": "46155"
+  },
+  {
+    "id": "3206332003",
+    "kode": "32.06.33.2003",
+    "kode_tanpa_titik": "3206332003",
+    "nama": "SUKAHENING",
+    "nama_normal": "Sukahening",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3206",
+    "kecamatan_id": "320633",
+    "pos_code": "46155"
+  },
+  {
+    "id": "3206332007",
+    "kode": "32.06.33.2007",
+    "kode_tanpa_titik": "3206332007",
+    "nama": "SUNDAKERTA",
+    "nama_normal": "Sundakerta",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3206",
+    "kecamatan_id": "320633",
+    "pos_code": "46155"
+  }
+]

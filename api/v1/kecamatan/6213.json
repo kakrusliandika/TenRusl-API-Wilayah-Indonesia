@@ -1,0 +1,102 @@
+[
+  {
+    "id": "621302",
+    "kode": "62.13.02",
+    "kode_tanpa_titik": "621302",
+    "nama": "BANUA LIMA",
+    "nama_normal": "Banua Lima",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6213"
+  },
+  {
+    "id": "621304",
+    "kode": "62.13.04",
+    "kode_tanpa_titik": "621304",
+    "nama": "AWANG",
+    "nama_normal": "Awang",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6213"
+  },
+  {
+    "id": "621305",
+    "kode": "62.13.05",
+    "kode_tanpa_titik": "621305",
+    "nama": "DUSUN TENGAH",
+    "nama_normal": "Dusun Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6213"
+  },
+  {
+    "id": "621301",
+    "kode": "62.13.01",
+    "kode_tanpa_titik": "621301",
+    "nama": "DUSUN TIMUR",
+    "nama_normal": "Dusun Timur",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6213"
+  },
+  {
+    "id": "621310",
+    "kode": "62.13.10",
+    "kode_tanpa_titik": "621310",
+    "nama": "KARUSEN JANANG",
+    "nama_normal": "Karusen Janang",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6213"
+  },
+  {
+    "id": "621303",
+    "kode": "62.13.03",
+    "kode_tanpa_titik": "621303",
+    "nama": "PATANGKEP TUTUI",
+    "nama_normal": "Patangkep Tutui",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6213"
+  },
+  {
+    "id": "621306",
+    "kode": "62.13.06",
+    "kode_tanpa_titik": "621306",
+    "nama": "PEMATANG KARAU",
+    "nama_normal": "Pematang Karau",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6213"
+  },
+  {
+    "id": "621308",
+    "kode": "62.13.08",
+    "kode_tanpa_titik": "621308",
+    "nama": "RAREN BATUAH",
+    "nama_normal": "Raren Batuah",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6213"
+  },
+  {
+    "id": "621307",
+    "kode": "62.13.07",
+    "kode_tanpa_titik": "621307",
+    "nama": "PAJU EPAT",
+    "nama_normal": "Paju Epat",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6213"
+  },
+  {
+    "id": "621309",
+    "kode": "62.13.09",
+    "kode_tanpa_titik": "621309",
+    "nama": "PAKU",
+    "nama_normal": "Paku",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6213"
+  }
+]

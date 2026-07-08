@@ -1,0 +1,152 @@
+[
+  {
+    "id": "121113",
+    "kode": "12.11.13",
+    "kode_tanpa_titik": "121113",
+    "nama": "BERAMPU (BRAMPU)",
+    "nama_normal": "Berampu (brampu)",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1211"
+  },
+  {
+    "id": "121112",
+    "kode": "12.11.12",
+    "kode_tanpa_titik": "121112",
+    "nama": "GUNUNG SITEMBER",
+    "nama_normal": "Gunung Sitember",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1211"
+  },
+  {
+    "id": "121111",
+    "kode": "12.11.11",
+    "kode_tanpa_titik": "121111",
+    "nama": "LAE PARIRA",
+    "nama_normal": "Lae Parira",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1211"
+  },
+  {
+    "id": "121110",
+    "kode": "12.11.10",
+    "kode_tanpa_titik": "121110",
+    "nama": "PARBULUAN",
+    "nama_normal": "Parbuluan",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1211"
+  },
+  {
+    "id": "121109",
+    "kode": "12.11.09",
+    "kode_tanpa_titik": "121109",
+    "nama": "PEGAGAN HILIR",
+    "nama_normal": "Pegagan Hilir",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1211"
+  },
+  {
+    "id": "121114",
+    "kode": "12.11.14",
+    "kode_tanpa_titik": "121114",
+    "nama": "SILAHISABUNGAN (SILAHI SABUNGAN)",
+    "nama_normal": "Silahisabungan (silahi Sabungan)",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1211"
+  },
+  {
+    "id": "121105",
+    "kode": "12.11.05",
+    "kode_tanpa_titik": "121105",
+    "nama": "SILIMA PUNGGA PUNGGA",
+    "nama_normal": "Silima Pungga Pungga",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1211"
+  },
+  {
+    "id": "121101",
+    "kode": "12.11.01",
+    "kode_tanpa_titik": "121101",
+    "nama": "SIDIKALANG",
+    "nama_normal": "Sidikalang",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1211"
+  },
+  {
+    "id": "121115",
+    "kode": "12.11.15",
+    "kode_tanpa_titik": "121115",
+    "nama": "SITINJO",
+    "nama_normal": "Sitinjo",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1211"
+  },
+  {
+    "id": "121104",
+    "kode": "12.11.04",
+    "kode_tanpa_titik": "121104",
+    "nama": "SIEMPAT NEMPU",
+    "nama_normal": "Siempat Nempu",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1211"
+  },
+  {
+    "id": "121108",
+    "kode": "12.11.08",
+    "kode_tanpa_titik": "121108",
+    "nama": "SIEMPAT NEMPU HILIR",
+    "nama_normal": "Siempat Nempu Hilir",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1211"
+  },
+  {
+    "id": "121107",
+    "kode": "12.11.07",
+    "kode_tanpa_titik": "121107",
+    "nama": "SIEMPAT NEMPU HULU",
+    "nama_normal": "Siempat Nempu Hulu",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1211"
+  },
+  {
+    "id": "121103",
+    "kode": "12.11.03",
+    "kode_tanpa_titik": "121103",
+    "nama": "TIGALINGGA (TIGA LINGGA)",
+    "nama_normal": "Tigalingga (tiga Lingga)",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1211"
+  },
+  {
+    "id": "121106",
+    "kode": "12.11.06",
+    "kode_tanpa_titik": "121106",
+    "nama": "TANAH PINEM",
+    "nama_normal": "Tanah Pinem",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1211"
+  },
+  {
+    "id": "121102",
+    "kode": "12.11.02",
+    "kode_tanpa_titik": "121102",
+    "nama": "SUMBUL",
+    "nama_normal": "Sumbul",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1211"
+  }
+]

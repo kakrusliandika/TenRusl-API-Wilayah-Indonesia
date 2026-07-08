@@ -1,0 +1,82 @@
+[
+  {
+    "id": "367201",
+    "kode": "36.72.01",
+    "kode_tanpa_titik": "367201",
+    "nama": "CIBEBER",
+    "nama_normal": "Cibeber",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3672"
+  },
+  {
+    "id": "367206",
+    "kode": "36.72.06",
+    "kode_tanpa_titik": "367206",
+    "nama": "GEROGOL",
+    "nama_normal": "Gerogol",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3672"
+  },
+  {
+    "id": "367202",
+    "kode": "36.72.02",
+    "kode_tanpa_titik": "367202",
+    "nama": "CILEGON",
+    "nama_normal": "Cilegon",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3672"
+  },
+  {
+    "id": "367208",
+    "kode": "36.72.08",
+    "kode_tanpa_titik": "367208",
+    "nama": "CITANGKIL",
+    "nama_normal": "Citangkil",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3672"
+  },
+  {
+    "id": "367204",
+    "kode": "36.72.04",
+    "kode_tanpa_titik": "367204",
+    "nama": "CIWANDAN",
+    "nama_normal": "Ciwandan",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3672"
+  },
+  {
+    "id": "367205",
+    "kode": "36.72.05",
+    "kode_tanpa_titik": "367205",
+    "nama": "JOMBANG",
+    "nama_normal": "Jombang",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3672"
+  },
+  {
+    "id": "367207",
+    "kode": "36.72.07",
+    "kode_tanpa_titik": "367207",
+    "nama": "PURWAKARTA",
+    "nama_normal": "Purwakarta",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3672"
+  },
+  {
+    "id": "367203",
+    "kode": "36.72.03",
+    "kode_tanpa_titik": "367203",
+    "nama": "PULOMERAK",
+    "nama_normal": "Pulomerak",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3672"
+  }
+]

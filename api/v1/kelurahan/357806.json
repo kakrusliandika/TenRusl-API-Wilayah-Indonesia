@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3578061003",
+    "kode": "35.78.06.1003",
+    "kode_tanpa_titik": "3578061003",
+    "nama": "BANYU URIP",
+    "nama_normal": "Banyu Urip",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357806",
+    "pos_code": "60254"
+  },
+  {
+    "id": "3578061005",
+    "kode": "35.78.06.1005",
+    "kode_tanpa_titik": "3578061005",
+    "nama": "KUPANG KRAJAN",
+    "nama_normal": "Kupang Krajan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357806",
+    "pos_code": "60253"
+  },
+  {
+    "id": "3578061006",
+    "kode": "35.78.06.1006",
+    "kode_tanpa_titik": "3578061006",
+    "nama": "PAKIS",
+    "nama_normal": "Pakis",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357806",
+    "pos_code": "60256"
+  },
+  {
+    "id": "3578061001",
+    "kode": "35.78.06.1001",
+    "kode_tanpa_titik": "3578061001",
+    "nama": "PETEMON",
+    "nama_normal": "Petemon",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357806",
+    "pos_code": "60252"
+  },
+  {
+    "id": "3578061004",
+    "kode": "35.78.06.1004",
+    "kode_tanpa_titik": "3578061004",
+    "nama": "PUTAT JAYA",
+    "nama_normal": "Putat Jaya",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357806",
+    "pos_code": "60255"
+  },
+  {
+    "id": "3578061002",
+    "kode": "35.78.06.1002",
+    "kode_tanpa_titik": "3578061002",
+    "nama": "SAWAHAN",
+    "nama_normal": "Sawahan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357806",
+    "pos_code": "60251"
+  }
+]

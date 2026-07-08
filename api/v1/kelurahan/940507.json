@@ -1,0 +1,93 @@
+[
+  {
+    "id": "9405072001",
+    "kode": "94.05.07.2001",
+    "kode_tanpa_titik": "9405072001",
+    "nama": "AGANDUGUME",
+    "nama_normal": "Agandugume",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940507",
+    "pos_code": "98970"
+  },
+  {
+    "id": "9405072008",
+    "kode": "94.05.07.2008",
+    "kode_tanpa_titik": "9405072008",
+    "nama": "AYUME",
+    "nama_normal": "Ayume",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940507",
+    "pos_code": "98970"
+  },
+  {
+    "id": "9405072007",
+    "kode": "94.05.07.2007",
+    "kode_tanpa_titik": "9405072007",
+    "nama": "DOLINGGU",
+    "nama_normal": "Dolinggu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940507",
+    "pos_code": "98970"
+  },
+  {
+    "id": "9405072005",
+    "kode": "94.05.07.2005",
+    "kode_tanpa_titik": "9405072005",
+    "nama": "DUGUNALE",
+    "nama_normal": "Dugunale",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940507",
+    "pos_code": "98970"
+  },
+  {
+    "id": "9405072004",
+    "kode": "94.05.07.2004",
+    "kode_tanpa_titik": "9405072004",
+    "nama": "GUT'YENGGENAK",
+    "nama_normal": "Gut'yenggenak",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940507",
+    "pos_code": "98970"
+  },
+  {
+    "id": "9405072006",
+    "kode": "94.05.07.2006",
+    "kode_tanpa_titik": "9405072006",
+    "nama": "OGOBAK'PELENAK",
+    "nama_normal": "Ogobak'pelenak",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940507",
+    "pos_code": "98970"
+  },
+  {
+    "id": "9405072009",
+    "kode": "94.05.07.2009",
+    "kode_tanpa_titik": "9405072009",
+    "nama": "TEROWI",
+    "nama_normal": "Terowi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940507",
+    "pos_code": "98970"
+  }
+]

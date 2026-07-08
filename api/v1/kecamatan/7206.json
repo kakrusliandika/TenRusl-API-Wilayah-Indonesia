@@ -1,0 +1,92 @@
+[
+  {
+    "id": "720609",
+    "kode": "72.06.09",
+    "kode_tanpa_titik": "720609",
+    "nama": "BUMI RAYA",
+    "nama_normal": "Bumi Raya",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7206"
+  },
+  {
+    "id": "720608",
+    "kode": "72.06.08",
+    "kode_tanpa_titik": "720608",
+    "nama": "BUNGKU BARAT",
+    "nama_normal": "Bungku Barat",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7206"
+  },
+  {
+    "id": "720615",
+    "kode": "72.06.15",
+    "kode_tanpa_titik": "720615",
+    "nama": "BUNGKU PESISIR",
+    "nama_normal": "Bungku Pesisir",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7206"
+  },
+  {
+    "id": "720606",
+    "kode": "72.06.06",
+    "kode_tanpa_titik": "720606",
+    "nama": "BUNGKU SELATAN",
+    "nama_normal": "Bungku Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7206"
+  },
+  {
+    "id": "720605",
+    "kode": "72.06.05",
+    "kode_tanpa_titik": "720605",
+    "nama": "BUNGKU TENGAH",
+    "nama_normal": "Bungku Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7206"
+  },
+  {
+    "id": "720618",
+    "kode": "72.06.18",
+    "kode_tanpa_titik": "720618",
+    "nama": "BUNGKU TIMUR",
+    "nama_normal": "Bungku Timur",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7206"
+  },
+  {
+    "id": "720610",
+    "kode": "72.06.10",
+    "kode_tanpa_titik": "720610",
+    "nama": "BAHODOPI",
+    "nama_normal": "Bahodopi",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7206"
+  },
+  {
+    "id": "720607",
+    "kode": "72.06.07",
+    "kode_tanpa_titik": "720607",
+    "nama": "MENUI KEPULAUAN",
+    "nama_normal": "Menui Kepulauan",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7206"
+  },
+  {
+    "id": "720612",
+    "kode": "72.06.12",
+    "kode_tanpa_titik": "720612",
+    "nama": "WITA PONDA",
+    "nama_normal": "Wita Ponda",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7206"
+  }
+]

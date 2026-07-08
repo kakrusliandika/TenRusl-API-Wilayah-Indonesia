@@ -1,0 +1,93 @@
+[
+  {
+    "id": "7408082001",
+    "kode": "74.08.08.2001",
+    "kode_tanpa_titik": "7408082001",
+    "nama": "LAMBAI",
+    "nama_normal": "Lambai",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7408",
+    "kecamatan_id": "740808",
+    "pos_code": "93956"
+  },
+  {
+    "id": "7408082003",
+    "kode": "74.08.08.2003",
+    "kode_tanpa_titik": "7408082003",
+    "nama": "LAPASI-PASI",
+    "nama_normal": "Lapasi-pasi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7408",
+    "kecamatan_id": "740808",
+    "pos_code": "93956"
+  },
+  {
+    "id": "7408082002",
+    "kode": "74.08.08.2002",
+    "kode_tanpa_titik": "7408082002",
+    "nama": "LATAWARO",
+    "nama_normal": "Latawaro",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7408",
+    "kecamatan_id": "740808",
+    "pos_code": "93956"
+  },
+  {
+    "id": "7408082004",
+    "kode": "74.08.08.2004",
+    "kode_tanpa_titik": "7408082004",
+    "nama": "RAODA",
+    "nama_normal": "Raoda",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7408",
+    "kecamatan_id": "740808",
+    "pos_code": "93956"
+  },
+  {
+    "id": "7408082007",
+    "kode": "74.08.08.2007",
+    "kode_tanpa_titik": "7408082007",
+    "nama": "TEBONGEANO (TEBAGIANO)",
+    "nama_normal": "Tebongeano (tebagiano)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7408",
+    "kecamatan_id": "740808",
+    "pos_code": "93956"
+  },
+  {
+    "id": "7408082005",
+    "kode": "74.08.08.2005",
+    "kode_tanpa_titik": "7408082005",
+    "nama": "WOISE",
+    "nama_normal": "Woise",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7408",
+    "kecamatan_id": "740808",
+    "pos_code": "93956"
+  },
+  {
+    "id": "7408082006",
+    "kode": "74.08.08.2006",
+    "kode_tanpa_titik": "7408082006",
+    "nama": "WOITOMBO",
+    "nama_normal": "Woitombo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7408",
+    "kecamatan_id": "740808",
+    "pos_code": "93956"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3302271002",
+    "kode": "33.02.27.1002",
+    "kode_tanpa_titik": "3302271002",
+    "nama": "BANCARKEMBAR",
+    "nama_normal": "Bancarkembar",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3302",
+    "kecamatan_id": "330227",
+    "pos_code": "53121"
+  },
+  {
+    "id": "3302271007",
+    "kode": "33.02.27.1007",
+    "kode_tanpa_titik": "3302271007",
+    "nama": "BOBOSAN",
+    "nama_normal": "Bobosan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3302",
+    "kecamatan_id": "330227",
+    "pos_code": "53127"
+  },
+  {
+    "id": "3302271005",
+    "kode": "33.02.27.1005",
+    "kode_tanpa_titik": "3302271005",
+    "nama": "GRENDENG",
+    "nama_normal": "Grendeng",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3302",
+    "kecamatan_id": "330227",
+    "pos_code": "53122"
+  },
+  {
+    "id": "3302271006",
+    "kode": "33.02.27.1006",
+    "kode_tanpa_titik": "3302271006",
+    "nama": "KARANGWANGKAL",
+    "nama_normal": "Karangwangkal",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3302",
+    "kecamatan_id": "330227",
+    "pos_code": "53123"
+  },
+  {
+    "id": "3302271004",
+    "kode": "33.02.27.1004",
+    "kode_tanpa_titik": "3302271004",
+    "nama": "PABUARAN",
+    "nama_normal": "Pabuaran",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3302",
+    "kecamatan_id": "330227",
+    "pos_code": "53124"
+  },
+  {
+    "id": "3302271001",
+    "kode": "33.02.27.1001",
+    "kode_tanpa_titik": "3302271001",
+    "nama": "PURWANEGARA",
+    "nama_normal": "Purwanegara",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3302",
+    "kecamatan_id": "330227",
+    "pos_code": "53127"
+  },
+  {
+    "id": "3302271003",
+    "kode": "33.02.27.1003",
+    "kode_tanpa_titik": "3302271003",
+    "nama": "SUMAMPIR",
+    "nama_normal": "Sumampir",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3302",
+    "kecamatan_id": "330227",
+    "pos_code": "53125"
+  }
+]

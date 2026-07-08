@@ -1,0 +1,54 @@
+[
+  {
+    "id": "3402162001",
+    "kode": "34.02.16.2001",
+    "kode_tanpa_titik": "3402162001",
+    "nama": "BANGUNJIWO",
+    "nama_normal": "Bangunjiwo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3402",
+    "kecamatan_id": "340216",
+    "pos_code": "55184"
+  },
+  {
+    "id": "3402162004",
+    "kode": "34.02.16.2004",
+    "kode_tanpa_titik": "3402162004",
+    "nama": "NGESTIHARJO",
+    "nama_normal": "Ngestiharjo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3402",
+    "kecamatan_id": "340216",
+    "pos_code": "55182"
+  },
+  {
+    "id": "3402162003",
+    "kode": "34.02.16.2003",
+    "kode_tanpa_titik": "3402162003",
+    "nama": "TAMANTIRTO",
+    "nama_normal": "Tamantirto",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3402",
+    "kecamatan_id": "340216",
+    "pos_code": "55183"
+  },
+  {
+    "id": "3402162002",
+    "kode": "34.02.16.2002",
+    "kode_tanpa_titik": "3402162002",
+    "nama": "TIRTONIRMOLO",
+    "nama_normal": "Tirtonirmolo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3402",
+    "kecamatan_id": "340216",
+    "pos_code": "55181"
+  }
+]

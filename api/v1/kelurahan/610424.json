@@ -1,0 +1,93 @@
+[
+  {
+    "id": "6104242006",
+    "kode": "61.04.24.2006",
+    "kode_tanpa_titik": "6104242006",
+    "nama": "KERTA BARU",
+    "nama_normal": "Kerta Baru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6104",
+    "kecamatan_id": "610424",
+    "pos_code": "78874"
+  },
+  {
+    "id": "6104242002",
+    "kode": "61.04.24.2002",
+    "kode_tanpa_titik": "6104242002",
+    "nama": "LALANG PANJANG",
+    "nama_normal": "Lalang Panjang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6104",
+    "kecamatan_id": "610424",
+    "pos_code": "78874"
+  },
+  {
+    "id": "6104242004",
+    "kode": "61.04.24.2004",
+    "kode_tanpa_titik": "6104242004",
+    "nama": "MUARA GERUNGGANG",
+    "nama_normal": "Muara Gerunggang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6104",
+    "kecamatan_id": "610424",
+    "pos_code": "78874"
+  },
+  {
+    "id": "6104242007",
+    "kode": "61.04.24.2007",
+    "kode_tanpa_titik": "6104242007",
+    "nama": "MUARA SEMAYOK",
+    "nama_normal": "Muara Semayok",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6104",
+    "kecamatan_id": "610424",
+    "pos_code": "78874"
+  },
+  {
+    "id": "6104242001",
+    "kode": "61.04.24.2001",
+    "kode_tanpa_titik": "6104242001",
+    "nama": "PEBIHINGAN",
+    "nama_normal": "Pebihingan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6104",
+    "kecamatan_id": "610424",
+    "pos_code": "78874"
+  },
+  {
+    "id": "6104242003",
+    "kode": "61.04.24.2003",
+    "kode_tanpa_titik": "6104242003",
+    "nama": "SEMAYOK BARU",
+    "nama_normal": "Semayok Baru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6104",
+    "kecamatan_id": "610424",
+    "pos_code": "78874"
+  },
+  {
+    "id": "6104242005",
+    "kode": "61.04.24.2005",
+    "kode_tanpa_titik": "6104242005",
+    "nama": "USAHA BARU",
+    "nama_normal": "Usaha Baru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6104",
+    "kecamatan_id": "610424",
+    "pos_code": "78874"
+  }
+]

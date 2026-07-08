@@ -1,0 +1,80 @@
+[
+  {
+    "id": "6407132006",
+    "kode": "64.07.13.2006",
+    "kode_tanpa_titik": "6407132006",
+    "nama": "BAKUNG",
+    "nama_normal": "Bakung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6407",
+    "kecamatan_id": "640713",
+    "pos_code": "75763"
+  },
+  {
+    "id": "6407132001",
+    "kode": "64.07.13.2001",
+    "kode_tanpa_titik": "6407132001",
+    "nama": "LOA DERAS",
+    "nama_normal": "Loa Deras",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6407",
+    "kecamatan_id": "640713",
+    "pos_code": "75763"
+  },
+  {
+    "id": "6407132002",
+    "kode": "64.07.13.2002",
+    "kode_tanpa_titik": "6407132002",
+    "nama": "MINTA",
+    "nama_normal": "Minta",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6407",
+    "kecamatan_id": "640713",
+    "pos_code": "75763"
+  },
+  {
+    "id": "6407132004",
+    "kode": "64.07.13.2004",
+    "kode_tanpa_titik": "6407132004",
+    "nama": "PENYINGGAHAN ILIR",
+    "nama_normal": "Penyinggahan Ilir",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6407",
+    "kecamatan_id": "640713",
+    "pos_code": "75763"
+  },
+  {
+    "id": "6407132005",
+    "kode": "64.07.13.2005",
+    "kode_tanpa_titik": "6407132005",
+    "nama": "PENYINGGAHAN ULU",
+    "nama_normal": "Penyinggahan Ulu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6407",
+    "kecamatan_id": "640713",
+    "pos_code": "75763"
+  },
+  {
+    "id": "6407132003",
+    "kode": "64.07.13.2003",
+    "kode_tanpa_titik": "6407132003",
+    "nama": "TANJUNG HAUR",
+    "nama_normal": "Tanjung Haur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6407",
+    "kecamatan_id": "640713",
+    "pos_code": "75763"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "2101102001",
+    "kode": "21.01.10.2001",
+    "kode_tanpa_titik": "2101102001",
+    "nama": "BERAKIT",
+    "nama_normal": "Berakit",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2101",
+    "kecamatan_id": "210110",
+    "pos_code": "29154"
+  },
+  {
+    "id": "2101102002",
+    "kode": "21.01.10.2002",
+    "kode_tanpa_titik": "2101102002",
+    "nama": "EKANG ANCULAI",
+    "nama_normal": "Ekang Anculai",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2101",
+    "kecamatan_id": "210110",
+    "pos_code": "29154"
+  },
+  {
+    "id": "2101101007",
+    "kode": "21.01.10.1007",
+    "kode_tanpa_titik": "2101101007",
+    "nama": "KOTA BARU",
+    "nama_normal": "Kota Baru",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2101",
+    "kecamatan_id": "210110",
+    "pos_code": "29154"
+  },
+  {
+    "id": "2101102003",
+    "kode": "21.01.10.2003",
+    "kode_tanpa_titik": "2101102003",
+    "nama": "PENGUDANG",
+    "nama_normal": "Pengudang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2101",
+    "kecamatan_id": "210110",
+    "pos_code": "29154"
+  },
+  {
+    "id": "2101102004",
+    "kode": "21.01.10.2004",
+    "kode_tanpa_titik": "2101102004",
+    "nama": "SEBUNG/SEBONG LAGOI",
+    "nama_normal": "Sebung/sebong Lagoi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2101",
+    "kecamatan_id": "210110",
+    "pos_code": "29154"
+  },
+  {
+    "id": "2101102005",
+    "kode": "21.01.10.2005",
+    "kode_tanpa_titik": "2101102005",
+    "nama": "SEBUNG/SEBONG PEREH",
+    "nama_normal": "Sebung/sebong Pereh",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2101",
+    "kecamatan_id": "210110",
+    "pos_code": "29154"
+  },
+  {
+    "id": "2101102006",
+    "kode": "21.01.10.2006",
+    "kode_tanpa_titik": "2101102006",
+    "nama": "SRI BINTAN",
+    "nama_normal": "Sri Bintan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2101",
+    "kecamatan_id": "210110",
+    "pos_code": "29154"
+  }
+]

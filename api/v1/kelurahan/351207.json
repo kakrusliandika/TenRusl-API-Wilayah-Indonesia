@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3512071003",
+    "kode": "35.12.07.1003",
+    "kode_tanpa_titik": "3512071003",
+    "nama": "DAWUHAN",
+    "nama_normal": "Dawuhan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512",
+    "kecamatan_id": "351207",
+    "pos_code": "68311"
+  },
+  {
+    "id": "3512072001",
+    "kode": "35.12.07.2001",
+    "kode_tanpa_titik": "3512072001",
+    "nama": "KALIBAGOR",
+    "nama_normal": "Kalibagor",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512",
+    "kecamatan_id": "351207",
+    "pos_code": "68314"
+  },
+  {
+    "id": "3512072004",
+    "kode": "35.12.07.2004",
+    "kode_tanpa_titik": "3512072004",
+    "nama": "KOTAKAN",
+    "nama_normal": "Kotakan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512",
+    "kecamatan_id": "351207",
+    "pos_code": "68313"
+  },
+  {
+    "id": "3512072006",
+    "kode": "35.12.07.2006",
+    "kode_tanpa_titik": "3512072006",
+    "nama": "OLEAN",
+    "nama_normal": "Olean",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512",
+    "kecamatan_id": "351207",
+    "pos_code": "68316"
+  },
+  {
+    "id": "3512071002",
+    "kode": "35.12.07.1002",
+    "kode_tanpa_titik": "3512071002",
+    "nama": "PATOKAN",
+    "nama_normal": "Patokan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512",
+    "kecamatan_id": "351207",
+    "pos_code": "68312"
+  },
+  {
+    "id": "3512072005",
+    "kode": "35.12.07.2005",
+    "kode_tanpa_titik": "3512072005",
+    "nama": "TALKANDANG",
+    "nama_normal": "Talkandang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512",
+    "kecamatan_id": "351207",
+    "pos_code": "68315"
+  }
+]

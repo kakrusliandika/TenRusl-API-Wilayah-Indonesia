@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3674051001",
+    "kode": "36.74.05.1001",
+    "kode_tanpa_titik": "3674051001",
+    "nama": "CEMPAKA PUTIH",
+    "nama_normal": "Cempaka Putih",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3674",
+    "kecamatan_id": "367405",
+    "pos_code": "15412"
+  },
+  {
+    "id": "3674051004",
+    "kode": "36.74.05.1004",
+    "kode_tanpa_titik": "3674051004",
+    "nama": "CIREUNDEU",
+    "nama_normal": "Cireundeu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3674",
+    "kecamatan_id": "367405",
+    "pos_code": "15419"
+  },
+  {
+    "id": "3674051003",
+    "kode": "36.74.05.1003",
+    "kode_tanpa_titik": "3674051003",
+    "nama": "PISANGAN",
+    "nama_normal": "Pisangan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3674",
+    "kecamatan_id": "367405",
+    "pos_code": "15419"
+  },
+  {
+    "id": "3674051002",
+    "kode": "36.74.05.1002",
+    "kode_tanpa_titik": "3674051002",
+    "nama": "PONDOK RANJI",
+    "nama_normal": "Pondok Ranji",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3674",
+    "kecamatan_id": "367405",
+    "pos_code": "15412"
+  },
+  {
+    "id": "3674051005",
+    "kode": "36.74.05.1005",
+    "kode_tanpa_titik": "3674051005",
+    "nama": "REMPOA",
+    "nama_normal": "Rempoa",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3674",
+    "kecamatan_id": "367405",
+    "pos_code": "15412"
+  },
+  {
+    "id": "3674051006",
+    "kode": "36.74.05.1006",
+    "kode_tanpa_titik": "3674051006",
+    "nama": "RENGAS",
+    "nama_normal": "Rengas",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3674",
+    "kecamatan_id": "367405",
+    "pos_code": "15412"
+  }
+]

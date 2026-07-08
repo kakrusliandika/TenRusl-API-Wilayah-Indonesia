@@ -1,0 +1,93 @@
+[
+  {
+    "id": "5316072003",
+    "kode": "53.16.07.2003",
+    "kode_tanpa_titik": "5316072003",
+    "nama": "LANGEDHAWE",
+    "nama_normal": "Langedhawe",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5316",
+    "kecamatan_id": "531607",
+    "pos_code": "86470"
+  },
+  {
+    "id": "5316072001",
+    "kode": "53.16.07.2001",
+    "kode_tanpa_titik": "5316072001",
+    "nama": "RENDUBUTOWE (RENDU BUTOWE)",
+    "nama_normal": "Rendubutowe (rendu Butowe)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5316",
+    "kecamatan_id": "531607",
+    "pos_code": "86470"
+  },
+  {
+    "id": "5316072007",
+    "kode": "53.16.07.2007",
+    "kode_tanpa_titik": "5316072007",
+    "nama": "RENDUT TUTUBHADA",
+    "nama_normal": "Rendut Tutubhada",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5316",
+    "kecamatan_id": "531607",
+    "pos_code": "86470"
+  },
+  {
+    "id": "5316072004",
+    "kode": "53.16.07.2004",
+    "kode_tanpa_titik": "5316072004",
+    "nama": "RENDUTENO (RENDUTENOE)",
+    "nama_normal": "Renduteno (rendutenoe)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5316",
+    "kecamatan_id": "531607",
+    "pos_code": "86470"
+  },
+  {
+    "id": "5316072005",
+    "kode": "53.16.07.2005",
+    "kode_tanpa_titik": "5316072005",
+    "nama": "RENDUWAWO",
+    "nama_normal": "Renduwawo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5316",
+    "kecamatan_id": "531607",
+    "pos_code": "86470"
+  },
+  {
+    "id": "5316072002",
+    "kode": "53.16.07.2002",
+    "kode_tanpa_titik": "5316072002",
+    "nama": "TENGATIBA",
+    "nama_normal": "Tengatiba",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5316",
+    "kecamatan_id": "531607",
+    "pos_code": "86470"
+  },
+  {
+    "id": "5316072006",
+    "kode": "53.16.07.2006",
+    "kode_tanpa_titik": "5316072006",
+    "nama": "WAJOMARA",
+    "nama_normal": "Wajomara",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5316",
+    "kecamatan_id": "531607",
+    "pos_code": "86470"
+  }
+]

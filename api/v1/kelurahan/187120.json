@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1871201002",
+    "kode": "18.71.20.1002",
+    "kode_tanpa_titik": "1871201002",
+    "nama": "BUMI WARAS",
+    "nama_normal": "Bumi Waras",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187120",
+    "pos_code": "35225"
+  },
+  {
+    "id": "1871201003",
+    "kode": "18.71.20.1003",
+    "kode_tanpa_titik": "1871201003",
+    "nama": "GARUNTANG",
+    "nama_normal": "Garuntang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187120",
+    "pos_code": "35227"
+  },
+  {
+    "id": "1871201005",
+    "kode": "18.71.20.1005",
+    "kode_tanpa_titik": "1871201005",
+    "nama": "KANGKUNG",
+    "nama_normal": "Kangkung",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187120",
+    "pos_code": "35224"
+  },
+  {
+    "id": "1871201001",
+    "kode": "18.71.20.1001",
+    "kode_tanpa_titik": "1871201001",
+    "nama": "SUKARAJA",
+    "nama_normal": "Sukaraja",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187120",
+    "pos_code": "35226"
+  },
+  {
+    "id": "1871201004",
+    "kode": "18.71.20.1004",
+    "kode_tanpa_titik": "1871201004",
+    "nama": "BUMI RAYA",
+    "nama_normal": "Bumi Raya",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187120",
+    "pos_code": "35228"
+  }
+]

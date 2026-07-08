@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1401162003",
+    "kode": "14.01.16.2003",
+    "kode_tanpa_titik": "1401162003",
+    "nama": "HANGTUAH",
+    "nama_normal": "Hangtuah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1401",
+    "kecamatan_id": "140116",
+    "pos_code": "28462"
+  },
+  {
+    "id": "1401162001",
+    "kode": "14.01.16.2001",
+    "kode_tanpa_titik": "1401162001",
+    "nama": "KAMPUNG PINANG",
+    "nama_normal": "Kampung Pinang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1401",
+    "kecamatan_id": "140116",
+    "pos_code": "28462"
+  },
+  {
+    "id": "1401162005",
+    "kode": "14.01.16.2005",
+    "kode_tanpa_titik": "1401162005",
+    "nama": "LUBUK SAKAT",
+    "nama_normal": "Lubuk Sakat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1401",
+    "kecamatan_id": "140116",
+    "pos_code": "28462"
+  },
+  {
+    "id": "1401162002",
+    "kode": "14.01.16.2002",
+    "kode_tanpa_titik": "1401162002",
+    "nama": "PANTAI RAJA",
+    "nama_normal": "Pantai Raja",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1401",
+    "kecamatan_id": "140116",
+    "pos_code": "28462"
+  },
+  {
+    "id": "1401162004",
+    "kode": "14.01.16.2004",
+    "kode_tanpa_titik": "1401162004",
+    "nama": "SIALANG KUBANG",
+    "nama_normal": "Sialang Kubang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1401",
+    "kecamatan_id": "140116",
+    "pos_code": "28462"
+  }
+]

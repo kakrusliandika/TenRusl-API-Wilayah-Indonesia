@@ -1,0 +1,54 @@
+[
+  {
+    "id": "8208052002",
+    "kode": "82.08.05.2002",
+    "kode_tanpa_titik": "8208052002",
+    "nama": "PARIGI",
+    "nama_normal": "Parigi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8208",
+    "kecamatan_id": "820805",
+    "pos_code": "97794"
+  },
+  {
+    "id": "8208052001",
+    "kode": "82.08.05.2001",
+    "kode_tanpa_titik": "8208052001",
+    "nama": "PENU",
+    "nama_normal": "Penu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8208",
+    "kecamatan_id": "820805",
+    "pos_code": "97794"
+  },
+  {
+    "id": "8208052003",
+    "kode": "82.08.05.2003",
+    "kode_tanpa_titik": "8208052003",
+    "nama": "SAMUYA",
+    "nama_normal": "Samuya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8208",
+    "kecamatan_id": "820805",
+    "pos_code": "97794"
+  },
+  {
+    "id": "8208052004",
+    "kode": "82.08.05.2004",
+    "kode_tanpa_titik": "8208052004",
+    "nama": "TUBANG",
+    "nama_normal": "Tubang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8208",
+    "kecamatan_id": "820805",
+    "pos_code": "97794"
+  }
+]

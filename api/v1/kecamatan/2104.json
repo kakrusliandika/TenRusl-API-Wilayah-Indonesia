@@ -1,0 +1,132 @@
+[
+  {
+    "id": "210413",
+    "kode": "21.04.13",
+    "kode_tanpa_titik": "210413",
+    "nama": "BAKUNG SERUMPUN",
+    "nama_normal": "Bakung Serumpun",
+    "level": "kecamatan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2104"
+  },
+  {
+    "id": "210410",
+    "kode": "21.04.10",
+    "kode_tanpa_titik": "210410",
+    "nama": "KEPULAUAN POSEK",
+    "nama_normal": "Kepulauan Posek",
+    "level": "kecamatan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2104"
+  },
+  {
+    "id": "210411",
+    "kode": "21.04.11",
+    "kode_tanpa_titik": "210411",
+    "nama": "KATANG BIDARE",
+    "nama_normal": "Katang Bidare",
+    "level": "kecamatan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2104"
+  },
+  {
+    "id": "210402",
+    "kode": "21.04.02",
+    "kode_tanpa_titik": "210402",
+    "nama": "LINGGA",
+    "nama_normal": "Lingga",
+    "level": "kecamatan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2104"
+  },
+  {
+    "id": "210407",
+    "kode": "21.04.07",
+    "kode_tanpa_titik": "210407",
+    "nama": "LINGGA TIMUR",
+    "nama_normal": "Lingga Timur",
+    "level": "kecamatan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2104"
+  },
+  {
+    "id": "210405",
+    "kode": "21.04.05",
+    "kode_tanpa_titik": "210405",
+    "nama": "LINGGA UTARA",
+    "nama_normal": "Lingga Utara",
+    "level": "kecamatan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2104"
+  },
+  {
+    "id": "210408",
+    "kode": "21.04.08",
+    "kode_tanpa_titik": "210408",
+    "nama": "SELAYAR",
+    "nama_normal": "Selayar",
+    "level": "kecamatan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2104"
+  },
+  {
+    "id": "210403",
+    "kode": "21.04.03",
+    "kode_tanpa_titik": "210403",
+    "nama": "SENAYANG",
+    "nama_normal": "Senayang",
+    "level": "kecamatan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2104"
+  },
+  {
+    "id": "210401",
+    "kode": "21.04.01",
+    "kode_tanpa_titik": "210401",
+    "nama": "SINGKEP",
+    "nama_normal": "Singkep",
+    "level": "kecamatan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2104"
+  },
+  {
+    "id": "210404",
+    "kode": "21.04.04",
+    "kode_tanpa_titik": "210404",
+    "nama": "SINGKEP BARAT",
+    "nama_normal": "Singkep Barat",
+    "level": "kecamatan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2104"
+  },
+  {
+    "id": "210406",
+    "kode": "21.04.06",
+    "kode_tanpa_titik": "210406",
+    "nama": "SINGKEP PESISIR",
+    "nama_normal": "Singkep Pesisir",
+    "level": "kecamatan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2104"
+  },
+  {
+    "id": "210409",
+    "kode": "21.04.09",
+    "kode_tanpa_titik": "210409",
+    "nama": "SINGKEP SELATAN",
+    "nama_normal": "Singkep Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2104"
+  },
+  {
+    "id": "210412",
+    "kode": "21.04.12",
+    "kode_tanpa_titik": "210412",
+    "nama": "TEMIANG PESISIR",
+    "nama_normal": "Temiang Pesisir",
+    "level": "kecamatan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2104"
+  }
+]

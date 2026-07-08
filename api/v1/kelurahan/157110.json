@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1571101003",
+    "kode": "15.71.10.1003",
+    "kode_tanpa_titik": "1571101003",
+    "nama": "LEGOK",
+    "nama_normal": "Legok",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1571",
+    "kecamatan_id": "157110",
+    "pos_code": "36121"
+  },
+  {
+    "id": "1571101002",
+    "kode": "15.71.10.1002",
+    "kode_tanpa_titik": "1571101002",
+    "nama": "MURNI",
+    "nama_normal": "Murni",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1571",
+    "kecamatan_id": "157110",
+    "pos_code": "36121"
+  },
+  {
+    "id": "1571101004",
+    "kode": "15.71.10.1004",
+    "kode_tanpa_titik": "1571101004",
+    "nama": "SELAMAT",
+    "nama_normal": "Selamat",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1571",
+    "kecamatan_id": "157110",
+    "pos_code": "36129"
+  },
+  {
+    "id": "1571101005",
+    "kode": "15.71.10.1005",
+    "kode_tanpa_titik": "1571101005",
+    "nama": "SOLOK SIPIN",
+    "nama_normal": "Solok Sipin",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1571",
+    "kecamatan_id": "157110",
+    "pos_code": "36121"
+  },
+  {
+    "id": "1571101001",
+    "kode": "15.71.10.1001",
+    "kode_tanpa_titik": "1571101001",
+    "nama": "SUNGAI PUTRI",
+    "nama_normal": "Sungai Putri",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1571",
+    "kecamatan_id": "157110",
+    "pos_code": "36122"
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "6101192004",
+    "kode": "61.01.19.2004",
+    "kode_tanpa_titik": "6101192004",
+    "nama": "BUDUK SEMPADANG",
+    "nama_normal": "Buduk Sempadang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6101",
+    "kecamatan_id": "610119",
+    "pos_code": "79451"
+  },
+  {
+    "id": "6101192001",
+    "kode": "61.01.19.2001",
+    "kode_tanpa_titik": "6101192001",
+    "nama": "GELIK",
+    "nama_normal": "Gelik",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6101",
+    "kecamatan_id": "610119",
+    "pos_code": "79451"
+  },
+  {
+    "id": "6101192003",
+    "kode": "61.01.19.2003",
+    "kode_tanpa_titik": "6101192003",
+    "nama": "SELAKAU TUA",
+    "nama_normal": "Selakau Tua",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6101",
+    "kecamatan_id": "610119",
+    "pos_code": "79451"
+  },
+  {
+    "id": "6101192002",
+    "kode": "61.01.19.2002",
+    "kode_tanpa_titik": "6101192002",
+    "nama": "SERANGGAM",
+    "nama_normal": "Seranggam",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6101",
+    "kecamatan_id": "610119",
+    "pos_code": "79451"
+  }
+]

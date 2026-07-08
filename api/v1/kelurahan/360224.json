@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3602242004",
+    "kode": "36.02.24.2004",
+    "kode_tanpa_titik": "3602242004",
+    "nama": "AWEH",
+    "nama_normal": "Aweh",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3602",
+    "kecamatan_id": "360224",
+    "pos_code": "42312"
+  },
+  {
+    "id": "3602242007",
+    "kode": "36.02.24.2007",
+    "kode_tanpa_titik": "3602242007",
+    "nama": "CIKATAPIS",
+    "nama_normal": "Cikatapis",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3602",
+    "kecamatan_id": "360224",
+    "pos_code": "42311"
+  },
+  {
+    "id": "3602242003",
+    "kode": "36.02.24.2003",
+    "kode_tanpa_titik": "3602242003",
+    "nama": "CILANGKAP",
+    "nama_normal": "Cilangkap",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3602",
+    "kecamatan_id": "360224",
+    "pos_code": "42312"
+  },
+  {
+    "id": "3602242001",
+    "kode": "36.02.24.2001",
+    "kode_tanpa_titik": "3602242001",
+    "nama": "KALANGANYAR",
+    "nama_normal": "Kalanganyar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3602",
+    "kecamatan_id": "360224",
+    "pos_code": "42312"
+  },
+  {
+    "id": "3602242002",
+    "kode": "36.02.24.2002",
+    "kode_tanpa_titik": "3602242002",
+    "nama": "PASIRKUPA",
+    "nama_normal": "Pasirkupa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3602",
+    "kecamatan_id": "360224",
+    "pos_code": "42312"
+  },
+  {
+    "id": "3602242005",
+    "kode": "36.02.24.2005",
+    "kode_tanpa_titik": "3602242005",
+    "nama": "SANGIANGTANJUNG (SANGIANG TANJUNG)",
+    "nama_normal": "Sangiangtanjung (sangiang Tanjung)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3602",
+    "kecamatan_id": "360224",
+    "pos_code": "42312"
+  },
+  {
+    "id": "3602242006",
+    "kode": "36.02.24.2006",
+    "kode_tanpa_titik": "3602242006",
+    "nama": "SUKAMEKARSARI",
+    "nama_normal": "Sukamekarsari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3602",
+    "kecamatan_id": "360224",
+    "pos_code": "42312"
+  }
+]

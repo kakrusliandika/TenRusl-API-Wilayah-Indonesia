@@ -1,0 +1,54 @@
+[
+  {
+    "id": "9206032021",
+    "kode": "92.06.03.2021",
+    "kode_tanpa_titik": "9206032021",
+    "nama": "AMUTU",
+    "nama_normal": "Amutu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9206",
+    "kecamatan_id": "920603",
+    "pos_code": "98132"
+  },
+  {
+    "id": "9206032020",
+    "kode": "92.06.03.2020",
+    "kode_tanpa_titik": "9206032020",
+    "nama": "IRARUTU III",
+    "nama_normal": "Irarutu Iii",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9206",
+    "kecamatan_id": "920603",
+    "pos_code": "98132"
+  },
+  {
+    "id": "9206032023",
+    "kode": "92.06.03.2023",
+    "kode_tanpa_titik": "9206032023",
+    "nama": "KASIRA",
+    "nama_normal": "Kasira",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9206",
+    "kecamatan_id": "920603",
+    "pos_code": "98132"
+  },
+  {
+    "id": "9206032022",
+    "kode": "92.06.03.2022",
+    "kode_tanpa_titik": "9206032022",
+    "nama": "NUSEI",
+    "nama_normal": "Nusei",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9206",
+    "kecamatan_id": "920603",
+    "pos_code": "98132"
+  }
+]

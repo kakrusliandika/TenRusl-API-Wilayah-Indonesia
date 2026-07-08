@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3602252001",
+    "kode": "36.02.25.2001",
+    "kode_tanpa_titik": "3602252001",
+    "nama": "BANJARIRIGASI (BANJAR IRIGASI)",
+    "nama_normal": "Banjaririgasi (banjar Irigasi)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3602",
+    "kecamatan_id": "360225",
+    "pos_code": "42351"
+  },
+  {
+    "id": "3602252004",
+    "kode": "36.02.25.2004",
+    "kode_tanpa_titik": "3602252004",
+    "nama": "BANJARSARI",
+    "nama_normal": "Banjarsari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3602",
+    "kecamatan_id": "360225",
+    "pos_code": "42351"
+  },
+  {
+    "id": "3602252002",
+    "kode": "36.02.25.2002",
+    "kode_tanpa_titik": "3602252002",
+    "nama": "CILADAEUN",
+    "nama_normal": "Ciladaeun",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3602",
+    "kecamatan_id": "360225",
+    "pos_code": "42351"
+  },
+  {
+    "id": "3602252003",
+    "kode": "36.02.25.2003",
+    "kode_tanpa_titik": "3602252003",
+    "nama": "LEBAKGEDONG",
+    "nama_normal": "Lebakgedong",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3602",
+    "kecamatan_id": "360225",
+    "pos_code": "42351"
+  },
+  {
+    "id": "3602252006",
+    "kode": "36.02.25.2006",
+    "kode_tanpa_titik": "3602252006",
+    "nama": "LEBAKSANGKA",
+    "nama_normal": "Lebaksangka",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3602",
+    "kecamatan_id": "360225",
+    "pos_code": "42351"
+  },
+  {
+    "id": "3602252005",
+    "kode": "36.02.25.2005",
+    "kode_tanpa_titik": "3602252005",
+    "nama": "LEBAKSITU",
+    "nama_normal": "Lebaksitu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3602",
+    "kecamatan_id": "360225",
+    "pos_code": "42351"
+  }
+]

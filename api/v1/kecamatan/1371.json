@@ -1,0 +1,112 @@
+[
+  {
+    "id": "137105",
+    "kode": "13.71.05",
+    "kode_tanpa_titik": "137105",
+    "nama": "BUNGUS TELUK KABUNG",
+    "nama_normal": "Bungus Teluk Kabung",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1371"
+  },
+  {
+    "id": "137111",
+    "kode": "13.71.11",
+    "kode_tanpa_titik": "137111",
+    "nama": "KOTO TANGAH",
+    "nama_normal": "Koto Tangah",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1371"
+  },
+  {
+    "id": "137109",
+    "kode": "13.71.09",
+    "kode_tanpa_titik": "137109",
+    "nama": "KURANJI",
+    "nama_normal": "Kuranji",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1371"
+  },
+  {
+    "id": "137106",
+    "kode": "13.71.06",
+    "kode_tanpa_titik": "137106",
+    "nama": "LUBUK BEGALUNG",
+    "nama_normal": "Lubuk Begalung",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1371"
+  },
+  {
+    "id": "137107",
+    "kode": "13.71.07",
+    "kode_tanpa_titik": "137107",
+    "nama": "LUBUK KILANGAN",
+    "nama_normal": "Lubuk Kilangan",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1371"
+  },
+  {
+    "id": "137101",
+    "kode": "13.71.01",
+    "kode_tanpa_titik": "137101",
+    "nama": "PADANG SELATAN",
+    "nama_normal": "Padang Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1371"
+  },
+  {
+    "id": "137102",
+    "kode": "13.71.02",
+    "kode_tanpa_titik": "137102",
+    "nama": "PADANG TIMUR",
+    "nama_normal": "Padang Timur",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1371"
+  },
+  {
+    "id": "137104",
+    "kode": "13.71.04",
+    "kode_tanpa_titik": "137104",
+    "nama": "PADANG UTARA",
+    "nama_normal": "Padang Utara",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1371"
+  },
+  {
+    "id": "137110",
+    "kode": "13.71.10",
+    "kode_tanpa_titik": "137110",
+    "nama": "NANGGALO",
+    "nama_normal": "Nanggalo",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1371"
+  },
+  {
+    "id": "137108",
+    "kode": "13.71.08",
+    "kode_tanpa_titik": "137108",
+    "nama": "PAUH",
+    "nama_normal": "Pauh",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1371"
+  },
+  {
+    "id": "137103",
+    "kode": "13.71.03",
+    "kode_tanpa_titik": "137103",
+    "nama": "PADANG BARAT",
+    "nama_normal": "Padang Barat",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1371"
+  }
+]

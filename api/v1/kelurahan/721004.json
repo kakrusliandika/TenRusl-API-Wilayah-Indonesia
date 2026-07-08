@@ -1,0 +1,67 @@
+[
+  {
+    "id": "7210042004",
+    "kode": "72.10.04.2004",
+    "kode_tanpa_titik": "7210042004",
+    "nama": "ANCA",
+    "nama_normal": "Anca",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7210",
+    "kecamatan_id": "721004",
+    "pos_code": "94369"
+  },
+  {
+    "id": "7210042002",
+    "kode": "72.10.04.2002",
+    "kode_tanpa_titik": "7210042002",
+    "nama": "LANGKO",
+    "nama_normal": "Langko",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7210",
+    "kecamatan_id": "721004",
+    "pos_code": "94369"
+  },
+  {
+    "id": "7210042005",
+    "kode": "72.10.04.2005",
+    "kode_tanpa_titik": "7210042005",
+    "nama": "OLU",
+    "nama_normal": "Olu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7210",
+    "kecamatan_id": "721004",
+    "pos_code": "94369"
+  },
+  {
+    "id": "7210042001",
+    "kode": "72.10.04.2001",
+    "kode_tanpa_titik": "7210042001",
+    "nama": "PUROO",
+    "nama_normal": "Puroo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7210",
+    "kecamatan_id": "721004",
+    "pos_code": "94369"
+  },
+  {
+    "id": "7210042003",
+    "kode": "72.10.04.2003",
+    "kode_tanpa_titik": "7210042003",
+    "nama": "TOMADO",
+    "nama_normal": "Tomado",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7210",
+    "kecamatan_id": "721004",
+    "pos_code": "94369"
+  }
+]

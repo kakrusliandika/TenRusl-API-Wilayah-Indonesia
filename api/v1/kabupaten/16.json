@@ -1,0 +1,172 @@
+[
+  {
+    "id": "1607",
+    "kode": "16.07",
+    "kode_tanpa_titik": "1607",
+    "nama": "BANYUASIN",
+    "nama_normal": "Banyuasin",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "16"
+  },
+  {
+    "id": "1604",
+    "kode": "16.04",
+    "kode_tanpa_titik": "1604",
+    "nama": "LAHAT",
+    "nama_normal": "Lahat",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "16"
+  },
+  {
+    "id": "1611",
+    "kode": "16.11",
+    "kode_tanpa_titik": "1611",
+    "nama": "EMPAT LAWANG",
+    "nama_normal": "Empat Lawang",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "16"
+  },
+  {
+    "id": "1673",
+    "kode": "16.73",
+    "kode_tanpa_titik": "1673",
+    "nama": "LUBUK LINGGAU",
+    "nama_normal": "Lubuk Linggau",
+    "jenis": "kota",
+    "level": "kabupaten",
+    "provinsi_id": "16"
+  },
+  {
+    "id": "1603",
+    "kode": "16.03",
+    "kode_tanpa_titik": "1603",
+    "nama": "MUARA ENIM",
+    "nama_normal": "Muara Enim",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "16"
+  },
+  {
+    "id": "1606",
+    "kode": "16.06",
+    "kode_tanpa_titik": "1606",
+    "nama": "MUSI BANYUASIN",
+    "nama_normal": "Musi Banyuasin",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "16"
+  },
+  {
+    "id": "1605",
+    "kode": "16.05",
+    "kode_tanpa_titik": "1605",
+    "nama": "MUSI RAWAS",
+    "nama_normal": "Musi Rawas",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "16"
+  },
+  {
+    "id": "1613",
+    "kode": "16.13",
+    "kode_tanpa_titik": "1613",
+    "nama": "MUSI RAWAS UTARA",
+    "nama_normal": "Musi Rawas Utara",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "16"
+  },
+  {
+    "id": "1610",
+    "kode": "16.10",
+    "kode_tanpa_titik": "1610",
+    "nama": "OGAN ILIR",
+    "nama_normal": "Ogan Ilir",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "16"
+  },
+  {
+    "id": "1602",
+    "kode": "16.02",
+    "kode_tanpa_titik": "1602",
+    "nama": "OGAN KOMERING ILIR",
+    "nama_normal": "Ogan Komering Ilir",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "16"
+  },
+  {
+    "id": "1601",
+    "kode": "16.01",
+    "kode_tanpa_titik": "1601",
+    "nama": "OGAN KOMERING ULU",
+    "nama_normal": "Ogan Komering Ulu",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "16"
+  },
+  {
+    "id": "1609",
+    "kode": "16.09",
+    "kode_tanpa_titik": "1609",
+    "nama": "OGAN KOMERING ULU SELATAN",
+    "nama_normal": "Ogan Komering Ulu Selatan",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "16"
+  },
+  {
+    "id": "1608",
+    "kode": "16.08",
+    "kode_tanpa_titik": "1608",
+    "nama": "OGAN KOMERING ULU TIMUR",
+    "nama_normal": "Ogan Komering Ulu Timur",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "16"
+  },
+  {
+    "id": "1672",
+    "kode": "16.72",
+    "kode_tanpa_titik": "1672",
+    "nama": "PAGAR ALAM",
+    "nama_normal": "Pagar Alam",
+    "jenis": "kota",
+    "level": "kabupaten",
+    "provinsi_id": "16"
+  },
+  {
+    "id": "1671",
+    "kode": "16.71",
+    "kode_tanpa_titik": "1671",
+    "nama": "PALEMBANG",
+    "nama_normal": "Palembang",
+    "jenis": "kota",
+    "level": "kabupaten",
+    "provinsi_id": "16"
+  },
+  {
+    "id": "1612",
+    "kode": "16.12",
+    "kode_tanpa_titik": "1612",
+    "nama": "PENUKAL ABAB LEMATANG ILIR",
+    "nama_normal": "Penukal Abab Lematang Ilir",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "16"
+  },
+  {
+    "id": "1674",
+    "kode": "16.74",
+    "kode_tanpa_titik": "1674",
+    "nama": "PRABUMULIH",
+    "nama_normal": "Prabumulih",
+    "jenis": "kota",
+    "level": "kabupaten",
+    "provinsi_id": "16"
+  }
+]

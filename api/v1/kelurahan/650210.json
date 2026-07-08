@@ -1,0 +1,67 @@
+[
+  {
+    "id": "6502102003",
+    "kode": "65.02.10.2003",
+    "kode_tanpa_titik": "6502102003",
+    "nama": "LIDUNG PAYAU",
+    "nama_normal": "Lidung Payau",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6502",
+    "kecamatan_id": "650210",
+    "pos_code": "77573"
+  },
+  {
+    "id": "6502102001",
+    "kode": "65.02.10.2001",
+    "kode_tanpa_titik": "6502102001",
+    "nama": "LONG AMPUNG",
+    "nama_normal": "Long Ampung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6502",
+    "kecamatan_id": "650210",
+    "pos_code": "77573"
+  },
+  {
+    "id": "6502102002",
+    "kode": "65.02.10.2002",
+    "kode_tanpa_titik": "6502102002",
+    "nama": "LONG URO",
+    "nama_normal": "Long Uro",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6502",
+    "kecamatan_id": "650210",
+    "pos_code": "77573"
+  },
+  {
+    "id": "6502102005",
+    "kode": "65.02.10.2005",
+    "kode_tanpa_titik": "6502102005",
+    "nama": "METULANG",
+    "nama_normal": "Metulang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6502",
+    "kecamatan_id": "650210",
+    "pos_code": "77573"
+  },
+  {
+    "id": "6502102004",
+    "kode": "65.02.10.2004",
+    "kode_tanpa_titik": "6502102004",
+    "nama": "SUNGAI BARANG",
+    "nama_normal": "Sungai Barang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6502",
+    "kecamatan_id": "650210",
+    "pos_code": "77573"
+  }
+]

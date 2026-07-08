@@ -1,0 +1,92 @@
+[
+  {
+    "id": "111408",
+    "kode": "11.14.08",
+    "kode_tanpa_titik": "111408",
+    "nama": "DARUL HIKMAH",
+    "nama_normal": "Darul Hikmah",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1114"
+  },
+  {
+    "id": "111407",
+    "kode": "11.14.07",
+    "kode_tanpa_titik": "111407",
+    "nama": "INDRA JAYA",
+    "nama_normal": "Indra Jaya",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1114"
+  },
+  {
+    "id": "111405",
+    "kode": "11.14.05",
+    "kode_tanpa_titik": "111405",
+    "nama": "JAYA",
+    "nama_normal": "Jaya",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1114"
+  },
+  {
+    "id": "111402",
+    "kode": "11.14.02",
+    "kode_tanpa_titik": "111402",
+    "nama": "KRUENG SABEE",
+    "nama_normal": "Krueng Sabee",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1114"
+  },
+  {
+    "id": "111406",
+    "kode": "11.14.06",
+    "kode_tanpa_titik": "111406",
+    "nama": "PANGA (KEUDE PANGA)",
+    "nama_normal": "Panga (keude Panga)",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1114"
+  },
+  {
+    "id": "111409",
+    "kode": "11.14.09",
+    "kode_tanpa_titik": "111409",
+    "nama": "PASIE RAYA",
+    "nama_normal": "Pasie Raya",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1114"
+  },
+  {
+    "id": "111404",
+    "kode": "11.14.04",
+    "kode_tanpa_titik": "111404",
+    "nama": "SAMPOI NIET (SAMPOINIET)",
+    "nama_normal": "Sampoi Niet (sampoiniet)",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1114"
+  },
+  {
+    "id": "111403",
+    "kode": "11.14.03",
+    "kode_tanpa_titik": "111403",
+    "nama": "SETIA BHAKTI (SETIA BAKTI)",
+    "nama_normal": "Setia Bhakti (setia Bakti)",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1114"
+  },
+  {
+    "id": "111401",
+    "kode": "11.14.01",
+    "kode_tanpa_titik": "111401",
+    "nama": "TEUNOM",
+    "nama_normal": "Teunom",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1114"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1807222002",
+    "kode": "18.07.22.2002",
+    "kode_tanpa_titik": "1807222002",
+    "nama": "BRAJA GEMILANG",
+    "nama_normal": "Braja Gemilang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1807",
+    "kecamatan_id": "180722",
+    "pos_code": "34196"
+  },
+  {
+    "id": "1807222001",
+    "kode": "18.07.22.2001",
+    "kode_tanpa_titik": "1807222001",
+    "nama": "BRAJA HARJOSARI",
+    "nama_normal": "Braja Harjosari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1807",
+    "kecamatan_id": "180722",
+    "pos_code": "34196"
+  },
+  {
+    "id": "1807222003",
+    "kode": "18.07.22.2003",
+    "kode_tanpa_titik": "1807222003",
+    "nama": "BRAJA INDAH",
+    "nama_normal": "Braja Indah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1807",
+    "kecamatan_id": "180722",
+    "pos_code": "34196"
+  },
+  {
+    "id": "1807222005",
+    "kode": "18.07.22.2005",
+    "kode_tanpa_titik": "1807222005",
+    "nama": "BRAJA KENCANA",
+    "nama_normal": "Braja Kencana",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1807",
+    "kecamatan_id": "180722",
+    "pos_code": "34196"
+  },
+  {
+    "id": "1807222006",
+    "kode": "18.07.22.2006",
+    "kode_tanpa_titik": "1807222006",
+    "nama": "BRAJA LUHUR",
+    "nama_normal": "Braja Luhur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1807",
+    "kecamatan_id": "180722",
+    "pos_code": "34196"
+  },
+  {
+    "id": "1807222007",
+    "kode": "18.07.22.2007",
+    "kode_tanpa_titik": "1807222007",
+    "nama": "BRAJA MULYA",
+    "nama_normal": "Braja Mulya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1807",
+    "kecamatan_id": "180722",
+    "pos_code": "34196"
+  },
+  {
+    "id": "1807222004",
+    "kode": "18.07.22.2004",
+    "kode_tanpa_titik": "1807222004",
+    "nama": "BRAJA YEKTI",
+    "nama_normal": "Braja Yekti",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1807",
+    "kecamatan_id": "180722",
+    "pos_code": "34196"
+  }
+]

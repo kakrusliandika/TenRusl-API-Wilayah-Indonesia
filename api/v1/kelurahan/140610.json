@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1406102004",
+    "kode": "14.06.10.2004",
+    "kode_tanpa_titik": "1406102004",
+    "nama": "BANGUN PURBA",
+    "nama_normal": "Bangun Purba",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1406",
+    "kecamatan_id": "140610",
+    "pos_code": "28557"
+  },
+  {
+    "id": "1406102006",
+    "kode": "14.06.10.2006",
+    "kode_tanpa_titik": "1406102006",
+    "nama": "BANGUN PURBA BARAT",
+    "nama_normal": "Bangun Purba Barat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1406",
+    "kecamatan_id": "140610",
+    "pos_code": "28557"
+  },
+  {
+    "id": "1406102005",
+    "kode": "14.06.10.2005",
+    "kode_tanpa_titik": "1406102005",
+    "nama": "BANGUN PURBA TIMUR JAYA",
+    "nama_normal": "Bangun Purba Timur Jaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1406",
+    "kecamatan_id": "140610",
+    "pos_code": "28557"
+  },
+  {
+    "id": "1406102001",
+    "kode": "14.06.10.2001",
+    "kode_tanpa_titik": "1406102001",
+    "nama": "PASIR AGUNG",
+    "nama_normal": "Pasir Agung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1406",
+    "kecamatan_id": "140610",
+    "pos_code": "28557"
+  },
+  {
+    "id": "1406102002",
+    "kode": "14.06.10.2002",
+    "kode_tanpa_titik": "1406102002",
+    "nama": "PASIR INTAN",
+    "nama_normal": "Pasir Intan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1406",
+    "kecamatan_id": "140610",
+    "pos_code": "28557"
+  },
+  {
+    "id": "1406102003",
+    "kode": "14.06.10.2003",
+    "kode_tanpa_titik": "1406102003",
+    "nama": "RAMBAH JAYA",
+    "nama_normal": "Rambah Jaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1406",
+    "kecamatan_id": "140610",
+    "pos_code": "28557"
+  },
+  {
+    "id": "1406102007",
+    "kode": "14.06.10.2007",
+    "kode_tanpa_titik": "1406102007",
+    "nama": "TANGUN",
+    "nama_normal": "Tangun",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1406",
+    "kecamatan_id": "140610",
+    "pos_code": "28557"
+  }
+]

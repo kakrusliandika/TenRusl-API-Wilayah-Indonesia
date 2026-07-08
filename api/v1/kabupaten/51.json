@@ -1,0 +1,92 @@
+[
+  {
+    "id": "5103",
+    "kode": "51.03",
+    "kode_tanpa_titik": "5103",
+    "nama": "BADUNG",
+    "nama_normal": "Badung",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "51"
+  },
+  {
+    "id": "5106",
+    "kode": "51.06",
+    "kode_tanpa_titik": "5106",
+    "nama": "BANGLI",
+    "nama_normal": "Bangli",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "51"
+  },
+  {
+    "id": "5101",
+    "kode": "51.01",
+    "kode_tanpa_titik": "5101",
+    "nama": "JEMBRANA",
+    "nama_normal": "Jembrana",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "51"
+  },
+  {
+    "id": "5107",
+    "kode": "51.07",
+    "kode_tanpa_titik": "5107",
+    "nama": "KARANGASEM",
+    "nama_normal": "Karangasem",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "51"
+  },
+  {
+    "id": "5108",
+    "kode": "51.08",
+    "kode_tanpa_titik": "5108",
+    "nama": "BULELENG",
+    "nama_normal": "Buleleng",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "51"
+  },
+  {
+    "id": "5102",
+    "kode": "51.02",
+    "kode_tanpa_titik": "5102",
+    "nama": "TABANAN",
+    "nama_normal": "Tabanan",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "51"
+  },
+  {
+    "id": "5171",
+    "kode": "51.71",
+    "kode_tanpa_titik": "5171",
+    "nama": "DENPASAR",
+    "nama_normal": "Denpasar",
+    "jenis": "kota",
+    "level": "kabupaten",
+    "provinsi_id": "51"
+  },
+  {
+    "id": "5105",
+    "kode": "51.05",
+    "kode_tanpa_titik": "5105",
+    "nama": "KLUNGKUNG",
+    "nama_normal": "Klungkung",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "51"
+  },
+  {
+    "id": "5104",
+    "kode": "51.04",
+    "kode_tanpa_titik": "5104",
+    "nama": "GIANYAR",
+    "nama_normal": "Gianyar",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "51"
+  }
+]

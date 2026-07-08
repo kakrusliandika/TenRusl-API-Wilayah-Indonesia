@@ -1,0 +1,54 @@
+[
+  {
+    "id": "1304142001",
+    "kode": "13.04.14.2001",
+    "kode_tanpa_titik": "1304142001",
+    "nama": "BATU TABA",
+    "nama_normal": "Batu Taba",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1304",
+    "kecamatan_id": "130414",
+    "pos_code": "27266"
+  },
+  {
+    "id": "1304142004",
+    "kode": "13.04.14.2004",
+    "kode_tanpa_titik": "1304142004",
+    "nama": "GUGUAK MALALO",
+    "nama_normal": "Guguak Malalo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1304",
+    "kecamatan_id": "130414",
+    "pos_code": "27266"
+  },
+  {
+    "id": "1304142003",
+    "kode": "13.04.14.2003",
+    "kode_tanpa_titik": "1304142003",
+    "nama": "PADANG LAWEH MALALO",
+    "nama_normal": "Padang Laweh Malalo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1304",
+    "kecamatan_id": "130414",
+    "pos_code": "27266"
+  },
+  {
+    "id": "1304142002",
+    "kode": "13.04.14.2002",
+    "kode_tanpa_titik": "1304142002",
+    "nama": "SUMPUR",
+    "nama_normal": "Sumpur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1304",
+    "kecamatan_id": "130414",
+    "pos_code": "27266"
+  }
+]

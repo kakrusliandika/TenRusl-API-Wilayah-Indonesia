@@ -1,0 +1,54 @@
+[
+  {
+    "id": "7312072001",
+    "kode": "73.12.07.2001",
+    "kode_tanpa_titik": "7312072001",
+    "nama": "BELO",
+    "nama_normal": "Belo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7312",
+    "kecamatan_id": "731207",
+    "pos_code": "90860"
+  },
+  {
+    "id": "7312072004",
+    "kode": "73.12.07.2004",
+    "kode_tanpa_titik": "7312072004",
+    "nama": "ENREKANG (ENREKENG)",
+    "nama_normal": "Enrekang (enrekeng)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7312",
+    "kecamatan_id": "731207",
+    "pos_code": "90860"
+  },
+  {
+    "id": "7312072002",
+    "kode": "73.12.07.2002",
+    "kode_tanpa_titik": "7312072002",
+    "nama": "GANRA",
+    "nama_normal": "Ganra",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7312",
+    "kecamatan_id": "731207",
+    "pos_code": "90860"
+  },
+  {
+    "id": "7312072003",
+    "kode": "73.12.07.2003",
+    "kode_tanpa_titik": "7312072003",
+    "nama": "LOMPULLE",
+    "nama_normal": "Lompulle",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7312",
+    "kecamatan_id": "731207",
+    "pos_code": "90860"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3512042001",
+    "kode": "35.12.04.2001",
+    "kode_tanpa_titik": "3512042001",
+    "nama": "ALAS BAYUR",
+    "nama_normal": "Alas Bayur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512",
+    "kecamatan_id": "351204",
+    "pos_code": "68353"
+  },
+  {
+    "id": "3512042003",
+    "kode": "35.12.04.2003",
+    "kode_tanpa_titik": "3512042003",
+    "nama": "CAMPOAN",
+    "nama_normal": "Campoan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512",
+    "kecamatan_id": "351204",
+    "pos_code": "68353"
+  },
+  {
+    "id": "3512042007",
+    "kode": "35.12.04.2007",
+    "kode_tanpa_titik": "3512042007",
+    "nama": "MLANDINGAN KULON",
+    "nama_normal": "Mlandingan Kulon",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512",
+    "kecamatan_id": "351204",
+    "pos_code": "68353"
+  },
+  {
+    "id": "3512042006",
+    "kode": "35.12.04.2006",
+    "kode_tanpa_titik": "3512042006",
+    "nama": "SELOMUKTI",
+    "nama_normal": "Selomukti",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512",
+    "kecamatan_id": "351204",
+    "pos_code": "68353"
+  },
+  {
+    "id": "3512042005",
+    "kode": "35.12.04.2005",
+    "kode_tanpa_titik": "3512042005",
+    "nama": "SUMBER PINANG",
+    "nama_normal": "Sumber Pinang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512",
+    "kecamatan_id": "351204",
+    "pos_code": "68353"
+  },
+  {
+    "id": "3512042002",
+    "kode": "35.12.04.2002",
+    "kode_tanpa_titik": "3512042002",
+    "nama": "SUMBERANYAR (SUMBER ANYAR)",
+    "nama_normal": "Sumberanyar (sumber Anyar)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512",
+    "kecamatan_id": "351204",
+    "pos_code": "68353"
+  },
+  {
+    "id": "3512042004",
+    "kode": "35.12.04.2004",
+    "kode_tanpa_titik": "3512042004",
+    "nama": "TREBUNGAN",
+    "nama_normal": "Trebungan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512",
+    "kecamatan_id": "351204",
+    "pos_code": "68353"
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "3376021001",
+    "kode": "33.76.02.1001",
+    "kode_tanpa_titik": "3376021001",
+    "nama": "KEJAMBON",
+    "nama_normal": "Kejambon",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3376",
+    "kecamatan_id": "337602",
+    "pos_code": "52124"
+  },
+  {
+    "id": "3376021004",
+    "kode": "33.76.02.1004",
+    "kode_tanpa_titik": "3376021004",
+    "nama": "MANGKUKUSUMAN",
+    "nama_normal": "Mangkukusuman",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3376",
+    "kecamatan_id": "337602",
+    "pos_code": "52123"
+  },
+  {
+    "id": "3376021005",
+    "kode": "33.76.02.1005",
+    "kode_tanpa_titik": "3376021005",
+    "nama": "MINTARAGEN",
+    "nama_normal": "Mintaragen",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3376",
+    "kecamatan_id": "337602",
+    "pos_code": "52121"
+  },
+  {
+    "id": "3376021003",
+    "kode": "33.76.02.1003",
+    "kode_tanpa_titik": "3376021003",
+    "nama": "PANGGUNG",
+    "nama_normal": "Panggung",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3376",
+    "kecamatan_id": "337602",
+    "pos_code": "52122"
+  },
+  {
+    "id": "3376021002",
+    "kode": "33.76.02.1002",
+    "kode_tanpa_titik": "3376021002",
+    "nama": "SLEROK",
+    "nama_normal": "Slerok",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3376",
+    "kecamatan_id": "337602",
+    "pos_code": "52125"
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "3275041003",
+    "kode": "32.75.04.1003",
+    "kode_tanpa_titik": "3275041003",
+    "nama": "JAKAMULYA (JAKA MULYA)",
+    "nama_normal": "Jakamulya (jaka Mulya)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3275",
+    "kecamatan_id": "327504",
+    "pos_code": "17146"
+  },
+  {
+    "id": "3275041004",
+    "kode": "32.75.04.1004",
+    "kode_tanpa_titik": "3275041004",
+    "nama": "JAKASETIA (JAKA SETIA)",
+    "nama_normal": "Jakasetia (jaka Setia)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3275",
+    "kecamatan_id": "327504",
+    "pos_code": "17147"
+  },
+  {
+    "id": "3275041005",
+    "kode": "32.75.04.1005",
+    "kode_tanpa_titik": "3275041005",
+    "nama": "KAYURINGINJAYA (KAYURINGIN JAYA)",
+    "nama_normal": "Kayuringinjaya (kayuringin Jaya)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3275",
+    "kecamatan_id": "327504",
+    "pos_code": "17144"
+  },
+  {
+    "id": "3275041002",
+    "kode": "32.75.04.1002",
+    "kode_tanpa_titik": "3275041002",
+    "nama": "MARGAJAYA",
+    "nama_normal": "Margajaya",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3275",
+    "kecamatan_id": "327504",
+    "pos_code": "17141"
+  },
+  {
+    "id": "3275041001",
+    "kode": "32.75.04.1001",
+    "kode_tanpa_titik": "3275041001",
+    "nama": "PEKAYONJAYA (PEKAYON JAYA)",
+    "nama_normal": "Pekayonjaya (pekayon Jaya)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3275",
+    "kecamatan_id": "327504",
+    "pos_code": "17148"
+  }
+]

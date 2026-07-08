@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1472041003",
+    "kode": "14.72.04.1003",
+    "kode_tanpa_titik": "1472041003",
+    "nama": "BANGSAL ACEH",
+    "nama_normal": "Bangsal Aceh",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1472",
+    "kecamatan_id": "147204",
+    "pos_code": "28826"
+  },
+  {
+    "id": "1472041004",
+    "kode": "14.72.04.1004",
+    "kode_tanpa_titik": "1472041004",
+    "nama": "BASILAM BARU",
+    "nama_normal": "Basilam Baru",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1472",
+    "kecamatan_id": "147204",
+    "pos_code": "28826"
+  },
+  {
+    "id": "1472041005",
+    "kode": "14.72.04.1005",
+    "kode_tanpa_titik": "1472041005",
+    "nama": "BATU TERITIP",
+    "nama_normal": "Batu Teritip",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1472",
+    "kecamatan_id": "147204",
+    "pos_code": "28826"
+  },
+  {
+    "id": "1472041001",
+    "kode": "14.72.04.1001",
+    "kode_tanpa_titik": "1472041001",
+    "nama": "LUBUK GAUNG",
+    "nama_normal": "Lubuk Gaung",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1472",
+    "kecamatan_id": "147204",
+    "pos_code": "28826"
+  },
+  {
+    "id": "1472041006",
+    "kode": "14.72.04.1006",
+    "kode_tanpa_titik": "1472041006",
+    "nama": "SUNGAI GENIOT",
+    "nama_normal": "Sungai Geniot",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1472",
+    "kecamatan_id": "147204",
+    "pos_code": "28826"
+  },
+  {
+    "id": "1472041002",
+    "kode": "14.72.04.1002",
+    "kode_tanpa_titik": "1472041002",
+    "nama": "TANJUNG PENYEBAL (TANJUNG PENYEMBAL)",
+    "nama_normal": "Tanjung Penyebal (tanjung Penyembal)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1472",
+    "kecamatan_id": "147204",
+    "pos_code": "28826"
+  }
+]

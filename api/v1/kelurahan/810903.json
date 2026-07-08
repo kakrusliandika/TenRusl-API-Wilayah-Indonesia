@@ -1,0 +1,93 @@
+[
+  {
+    "id": "8109032007",
+    "kode": "81.09.03.2007",
+    "kode_tanpa_titik": "8109032007",
+    "nama": "ELARA",
+    "nama_normal": "Elara",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8109",
+    "kecamatan_id": "810903",
+    "pos_code": "97546"
+  },
+  {
+    "id": "8109032004",
+    "kode": "81.09.03.2004",
+    "kode_tanpa_titik": "8109032004",
+    "nama": "KAMPUNG BARU",
+    "nama_normal": "Kampung Baru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8109",
+    "kecamatan_id": "810903",
+    "pos_code": "97546"
+  },
+  {
+    "id": "8109032001",
+    "kode": "81.09.03.2001",
+    "kode_tanpa_titik": "8109032001",
+    "nama": "LUMOY",
+    "nama_normal": "Lumoy",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8109",
+    "kecamatan_id": "810903",
+    "pos_code": "97546"
+  },
+  {
+    "id": "8109032002",
+    "kode": "81.09.03.2002",
+    "kode_tanpa_titik": "8109032002",
+    "nama": "MASAWOY",
+    "nama_normal": "Masawoy",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8109",
+    "kecamatan_id": "810903",
+    "pos_code": "97546"
+  },
+  {
+    "id": "8109032006",
+    "kode": "81.09.03.2006",
+    "kode_tanpa_titik": "8109032006",
+    "nama": "SELASI",
+    "nama_normal": "Selasi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8109",
+    "kecamatan_id": "810903",
+    "pos_code": "97546"
+  },
+  {
+    "id": "8109032005",
+    "kode": "81.09.03.2005",
+    "kode_tanpa_titik": "8109032005",
+    "nama": "SIWAR",
+    "nama_normal": "Siwar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8109",
+    "kecamatan_id": "810903",
+    "pos_code": "97546"
+  },
+  {
+    "id": "8109032003",
+    "kode": "81.09.03.2003",
+    "kode_tanpa_titik": "8109032003",
+    "nama": "ULIMA",
+    "nama_normal": "Ulima",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8109",
+    "kecamatan_id": "810903",
+    "pos_code": "97546"
+  }
+]

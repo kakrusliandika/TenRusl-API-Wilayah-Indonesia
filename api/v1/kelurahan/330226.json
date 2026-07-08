@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3302261006",
+    "kode": "33.02.26.1006",
+    "kode_tanpa_titik": "3302261006",
+    "nama": "ARCAWINANGUN",
+    "nama_normal": "Arcawinangun",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3302",
+    "kecamatan_id": "330226",
+    "pos_code": "53113"
+  },
+  {
+    "id": "3302261002",
+    "kode": "33.02.26.1002",
+    "kode_tanpa_titik": "3302261002",
+    "nama": "KRANJI",
+    "nama_normal": "Kranji",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3302",
+    "kecamatan_id": "330226",
+    "pos_code": "53116"
+  },
+  {
+    "id": "3302261005",
+    "kode": "33.02.26.1005",
+    "kode_tanpa_titik": "3302261005",
+    "nama": "MERSI",
+    "nama_normal": "Mersi",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3302",
+    "kecamatan_id": "330226",
+    "pos_code": "53112"
+  },
+  {
+    "id": "3302261003",
+    "kode": "33.02.26.1003",
+    "kode_tanpa_titik": "3302261003",
+    "nama": "PURWOKERTO LOR",
+    "nama_normal": "Purwokerto Lor",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3302",
+    "kecamatan_id": "330226",
+    "pos_code": "53114"
+  },
+  {
+    "id": "3302261004",
+    "kode": "33.02.26.1004",
+    "kode_tanpa_titik": "3302261004",
+    "nama": "PURWOKERTO WETAN",
+    "nama_normal": "Purwokerto Wetan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3302",
+    "kecamatan_id": "330226",
+    "pos_code": "53111"
+  },
+  {
+    "id": "3302261001",
+    "kode": "33.02.26.1001",
+    "kode_tanpa_titik": "3302261001",
+    "nama": "SOKANEGARA",
+    "nama_normal": "Sokanegara",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3302",
+    "kecamatan_id": "330226",
+    "pos_code": "53115"
+  }
+]

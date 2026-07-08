@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1871111002",
+    "kode": "18.71.11.1002",
+    "kode_tanpa_titik": "1871111002",
+    "nama": "WAY KANDIS",
+    "nama_normal": "Way Kandis",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187111",
+    "pos_code": "35143"
+  },
+  {
+    "id": "1871111003",
+    "kode": "18.71.11.1003",
+    "kode_tanpa_titik": "1871111003",
+    "nama": "LABUHAN DALAM",
+    "nama_normal": "Labuhan Dalam",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187111",
+    "pos_code": "35142"
+  },
+  {
+    "id": "1871111005",
+    "kode": "18.71.11.1005",
+    "kode_tanpa_titik": "1871111005",
+    "nama": "PEMATANG WANGI",
+    "nama_normal": "Pematang Wangi",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187111",
+    "pos_code": "35141"
+  },
+  {
+    "id": "1871111004",
+    "kode": "18.71.11.1004",
+    "kode_tanpa_titik": "1871111004",
+    "nama": "PERUMNAS WAY KANDIS",
+    "nama_normal": "Perumnas Way Kandis",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187111",
+    "pos_code": "35141"
+  },
+  {
+    "id": "1871111001",
+    "kode": "18.71.11.1001",
+    "kode_tanpa_titik": "1871111001",
+    "nama": "TANJUNG SENANG",
+    "nama_normal": "Tanjung Senang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187111",
+    "pos_code": "35141"
+  }
+]

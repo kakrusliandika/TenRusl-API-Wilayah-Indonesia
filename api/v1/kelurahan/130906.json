@@ -1,0 +1,41 @@
+[
+  {
+    "id": "1309062001",
+    "kode": "13.09.06.2001",
+    "kode_tanpa_titik": "1309062001",
+    "nama": "KATURAI/KATUREI",
+    "nama_normal": "Katurai/katurei",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1309",
+    "kecamatan_id": "130906",
+    "pos_code": "25393"
+  },
+  {
+    "id": "1309062003",
+    "kode": "13.09.06.2003",
+    "kode_tanpa_titik": "1309062003",
+    "nama": "PASAKIAT TAILELEU (PASAKIAT TALELEU)",
+    "nama_normal": "Pasakiat Taileleu (pasakiat Taleleu)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1309",
+    "kecamatan_id": "130906",
+    "pos_code": "25393"
+  },
+  {
+    "id": "1309062002",
+    "kode": "13.09.06.2002",
+    "kode_tanpa_titik": "1309062002",
+    "nama": "SAGULUBBEG (SAGULUBEK / SAGALUBEG / SAGALUBBEK)",
+    "nama_normal": "Sagulubbeg (sagulubek / Sagalubeg / Sagalubbek)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1309",
+    "kecamatan_id": "130906",
+    "pos_code": "25393"
+  }
+]

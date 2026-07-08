@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3172041001",
+    "kode": "31.72.04.1001",
+    "kode_tanpa_titik": "3172041001",
+    "nama": "CILINCING",
+    "nama_normal": "Cilincing",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3172",
+    "kecamatan_id": "317204",
+    "pos_code": "14120"
+  },
+  {
+    "id": "3172041004",
+    "kode": "31.72.04.1004",
+    "kode_tanpa_titik": "3172041004",
+    "nama": "KALIBARU (KALI BARU)",
+    "nama_normal": "Kalibaru (kali Baru)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3172",
+    "kecamatan_id": "317204",
+    "pos_code": "14110"
+  },
+  {
+    "id": "3172041003",
+    "kode": "31.72.04.1003",
+    "kode_tanpa_titik": "3172041003",
+    "nama": "MARUNDA",
+    "nama_normal": "Marunda",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3172",
+    "kecamatan_id": "317204",
+    "pos_code": "14150"
+  },
+  {
+    "id": "3172041006",
+    "kode": "31.72.04.1006",
+    "kode_tanpa_titik": "3172041006",
+    "nama": "ROROTAN",
+    "nama_normal": "Rorotan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3172",
+    "kecamatan_id": "317204",
+    "pos_code": "14140"
+  },
+  {
+    "id": "3172041007",
+    "kode": "31.72.04.1007",
+    "kode_tanpa_titik": "3172041007",
+    "nama": "SEMPER BARAT",
+    "nama_normal": "Semper Barat",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3172",
+    "kecamatan_id": "317204",
+    "pos_code": "14130"
+  },
+  {
+    "id": "3172041005",
+    "kode": "31.72.04.1005",
+    "kode_tanpa_titik": "3172041005",
+    "nama": "SEMPER TIMUR",
+    "nama_normal": "Semper Timur",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3172",
+    "kecamatan_id": "317204",
+    "pos_code": "14130"
+  },
+  {
+    "id": "3172041002",
+    "kode": "31.72.04.1002",
+    "kode_tanpa_titik": "3172041002",
+    "nama": "SUKAPURA",
+    "nama_normal": "Sukapura",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3172",
+    "kecamatan_id": "317204",
+    "pos_code": "14140"
+  }
+]

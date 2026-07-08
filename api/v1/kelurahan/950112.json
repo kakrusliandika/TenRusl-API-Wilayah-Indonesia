@@ -1,0 +1,80 @@
+[
+  {
+    "id": "9501122002",
+    "kode": "95.01.12.2002",
+    "kode_tanpa_titik": "9501122002",
+    "nama": "NANGGO",
+    "nama_normal": "Nanggo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950112",
+    "pos_code": "99508"
+  },
+  {
+    "id": "9501122001",
+    "kode": "95.01.12.2001",
+    "kode_tanpa_titik": "9501122001",
+    "nama": "TRIKORA",
+    "nama_normal": "Trikora",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950112",
+    "pos_code": "99508"
+  },
+  {
+    "id": "9501122006",
+    "kode": "95.01.12.2006",
+    "kode_tanpa_titik": "9501122006",
+    "nama": "ANGGULPA",
+    "nama_normal": "Anggulpa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950112",
+    "pos_code": "99508"
+  },
+  {
+    "id": "9501122003",
+    "kode": "95.01.12.2003",
+    "kode_tanpa_titik": "9501122003",
+    "nama": "DINGGILIMO",
+    "nama_normal": "Dinggilimo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950112",
+    "pos_code": "99508"
+  },
+  {
+    "id": "9501122004",
+    "kode": "95.01.12.2004",
+    "kode_tanpa_titik": "9501122004",
+    "nama": "KORA JAYA",
+    "nama_normal": "Kora Jaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950112",
+    "pos_code": "99508"
+  },
+  {
+    "id": "9501122005",
+    "kode": "95.01.12.2005",
+    "kode_tanpa_titik": "9501122005",
+    "nama": "KORAMBIRIK",
+    "nama_normal": "Korambirik",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950112",
+    "pos_code": "99508"
+  }
+]

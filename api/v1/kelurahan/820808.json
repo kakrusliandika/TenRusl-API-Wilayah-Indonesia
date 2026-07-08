@@ -1,0 +1,93 @@
+[
+  {
+    "id": "8208082004",
+    "kode": "82.08.08.2004",
+    "kode_tanpa_titik": "8208082004",
+    "nama": "FAYAUNANA",
+    "nama_normal": "Fayaunana",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8208",
+    "kecamatan_id": "820808",
+    "pos_code": "97794"
+  },
+  {
+    "id": "8208082005",
+    "kode": "82.08.08.2005",
+    "kode_tanpa_titik": "8208082005",
+    "nama": "HABUNUHA",
+    "nama_normal": "Habunuha",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8208",
+    "kecamatan_id": "820808",
+    "pos_code": "97794"
+  },
+  {
+    "id": "8208082002",
+    "kode": "82.08.08.2002",
+    "kode_tanpa_titik": "8208082002",
+    "nama": "KABUNU",
+    "nama_normal": "Kabunu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8208",
+    "kecamatan_id": "820808",
+    "pos_code": "97794"
+  },
+  {
+    "id": "8208082006",
+    "kode": "82.08.08.2006",
+    "kode_tanpa_titik": "8208082006",
+    "nama": "KATAGA",
+    "nama_normal": "Kataga",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8208",
+    "kecamatan_id": "820808",
+    "pos_code": "97794"
+  },
+  {
+    "id": "8208082003",
+    "kode": "82.08.08.2003",
+    "kode_tanpa_titik": "8208082003",
+    "nama": "PELENG",
+    "nama_normal": "Peleng",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8208",
+    "kecamatan_id": "820808",
+    "pos_code": "97794"
+  },
+  {
+    "id": "8208082001",
+    "kode": "82.08.08.2001",
+    "kode_tanpa_titik": "8208082001",
+    "nama": "TABONA",
+    "nama_normal": "Tabona",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8208",
+    "kecamatan_id": "820808",
+    "pos_code": "97794"
+  },
+  {
+    "id": "8208082007",
+    "kode": "82.08.08.2007",
+    "kode_tanpa_titik": "8208082007",
+    "nama": "WOLIO",
+    "nama_normal": "Wolio",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8208",
+    "kecamatan_id": "820808",
+    "pos_code": "97794"
+  }
+]

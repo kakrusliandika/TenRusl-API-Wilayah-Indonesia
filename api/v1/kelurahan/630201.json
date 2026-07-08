@@ -1,0 +1,67 @@
+[
+  {
+    "id": "6302012001",
+    "kode": "63.02.01.2001",
+    "kode_tanpa_titik": "6302012001",
+    "nama": "LABUAN BARAT",
+    "nama_normal": "Labuan Barat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6302",
+    "kecamatan_id": "630201",
+    "pos_code": "72181"
+  },
+  {
+    "id": "6302012003",
+    "kode": "63.02.01.2003",
+    "kode_tanpa_titik": "6302012003",
+    "nama": "MARADAPAN",
+    "nama_normal": "Maradapan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6302",
+    "kecamatan_id": "630201",
+    "pos_code": "72181"
+  },
+  {
+    "id": "6302012005",
+    "kode": "63.02.01.2005",
+    "kode_tanpa_titik": "6302012005",
+    "nama": "TANJUNG NYIUR (TANJUNGNYIUR)",
+    "nama_normal": "Tanjung Nyiur (tanjungnyiur)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6302",
+    "kecamatan_id": "630201",
+    "pos_code": "72181"
+  },
+  {
+    "id": "6302012002",
+    "kode": "63.02.01.2002",
+    "kode_tanpa_titik": "6302012002",
+    "nama": "TELUK SUNGAI",
+    "nama_normal": "Teluk Sungai",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6302",
+    "kecamatan_id": "630201",
+    "pos_code": "72181"
+  },
+  {
+    "id": "6302012004",
+    "kode": "63.02.01.2004",
+    "kode_tanpa_titik": "6302012004",
+    "nama": "TENGAH",
+    "nama_normal": "Tengah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "63",
+    "kabupaten_id": "6302",
+    "kecamatan_id": "630201",
+    "pos_code": "72181"
+  }
+]

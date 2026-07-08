@@ -1,0 +1,67 @@
+[
+  {
+    "id": "9609042012",
+    "kode": "96.09.04.2012",
+    "kode_tanpa_titik": "9609042012",
+    "nama": "BARAR",
+    "nama_normal": "Barar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609",
+    "kecamatan_id": "960904",
+    "pos_code": "98369"
+  },
+  {
+    "id": "9609042013",
+    "kode": "96.09.04.2013",
+    "kode_tanpa_titik": "9609042013",
+    "nama": "ESMAMBO",
+    "nama_normal": "Esmambo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609",
+    "kecamatan_id": "960904",
+    "pos_code": "98369"
+  },
+  {
+    "id": "9609042002",
+    "kode": "96.09.04.2002",
+    "kode_tanpa_titik": "9609042002",
+    "nama": "HOPMARE",
+    "nama_normal": "Hopmare",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609",
+    "kecamatan_id": "960904",
+    "pos_code": "98369"
+  },
+  {
+    "id": "9609042001",
+    "kode": "96.09.04.2001",
+    "kode_tanpa_titik": "9609042001",
+    "nama": "KWOOR",
+    "nama_normal": "Kwoor",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609",
+    "kecamatan_id": "960904",
+    "pos_code": "98369"
+  },
+  {
+    "id": "9609042011",
+    "kode": "96.09.04.2011",
+    "kode_tanpa_titik": "9609042011",
+    "nama": "ORWEN",
+    "nama_normal": "Orwen",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9609",
+    "kecamatan_id": "960904",
+    "pos_code": "98369"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "137201",
+    "kode": "13.72.01",
+    "kode_tanpa_titik": "137201",
+    "nama": "LUBUK SIKARAH",
+    "nama_normal": "Lubuk Sikarah",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1372"
+  },
+  {
+    "id": "137202",
+    "kode": "13.72.02",
+    "kode_tanpa_titik": "137202",
+    "nama": "TANJUNG HARAPAN",
+    "nama_normal": "Tanjung Harapan",
+    "level": "kecamatan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1372"
+  }
+]

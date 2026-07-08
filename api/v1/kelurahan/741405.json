@@ -1,0 +1,93 @@
+[
+  {
+    "id": "7414052001",
+    "kode": "74.14.05.2001",
+    "kode_tanpa_titik": "7414052001",
+    "nama": "KOKOE",
+    "nama_normal": "Kokoe",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7414",
+    "kecamatan_id": "741405",
+    "pos_code": "93766"
+  },
+  {
+    "id": "7414052006",
+    "kode": "74.14.05.2006",
+    "kode_tanpa_titik": "7414052006",
+    "nama": "LIWULOMPONA",
+    "nama_normal": "Liwulompona",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7414",
+    "kecamatan_id": "741405",
+    "pos_code": "93766"
+  },
+  {
+    "id": "7414052007",
+    "kode": "74.14.05.2007",
+    "kode_tanpa_titik": "7414052007",
+    "nama": "PANGILIA",
+    "nama_normal": "Pangilia",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7414",
+    "kecamatan_id": "741405",
+    "pos_code": "93766"
+  },
+  {
+    "id": "7414052002",
+    "kode": "74.14.05.2002",
+    "kode_tanpa_titik": "7414052002",
+    "nama": "TALAGA BESAR",
+    "nama_normal": "Talaga Besar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7414",
+    "kecamatan_id": "741405",
+    "pos_code": "93766"
+  },
+  {
+    "id": "7414052003",
+    "kode": "74.14.05.2003",
+    "kode_tanpa_titik": "7414052003",
+    "nama": "TALAGA II (TALAGA DUA)",
+    "nama_normal": "Talaga Ii (talaga Dua)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7414",
+    "kecamatan_id": "741405",
+    "pos_code": "93766"
+  },
+  {
+    "id": "7414051004",
+    "kode": "74.14.05.1004",
+    "kode_tanpa_titik": "7414051004",
+    "nama": "TALAGA SATU",
+    "nama_normal": "Talaga Satu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7414",
+    "kecamatan_id": "741405",
+    "pos_code": "93766"
+  },
+  {
+    "id": "7414052005",
+    "kode": "74.14.05.2005",
+    "kode_tanpa_titik": "7414052005",
+    "nama": "WULU",
+    "nama_normal": "Wulu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7414",
+    "kecamatan_id": "741405",
+    "pos_code": "93766"
+  }
+]

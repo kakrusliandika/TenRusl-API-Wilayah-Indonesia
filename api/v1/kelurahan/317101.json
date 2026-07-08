@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3171011002",
+    "kode": "31.71.01.1002",
+    "kode_tanpa_titik": "3171011002",
+    "nama": "CIDENG",
+    "nama_normal": "Cideng",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3171",
+    "kecamatan_id": "317101",
+    "pos_code": "10150"
+  },
+  {
+    "id": "3171011006",
+    "kode": "31.71.01.1006",
+    "kode_tanpa_titik": "3171011006",
+    "nama": "DURI PULO",
+    "nama_normal": "Duri Pulo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3171",
+    "kecamatan_id": "317101",
+    "pos_code": "10140"
+  },
+  {
+    "id": "3171011001",
+    "kode": "31.71.01.1001",
+    "kode_tanpa_titik": "3171011001",
+    "nama": "GAMBIR",
+    "nama_normal": "Gambir",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3171",
+    "kecamatan_id": "317101",
+    "pos_code": "10110"
+  },
+  {
+    "id": "3171011005",
+    "kode": "31.71.01.1005",
+    "kode_tanpa_titik": "3171011005",
+    "nama": "KEBON KELAPA",
+    "nama_normal": "Kebon Kelapa",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3171",
+    "kecamatan_id": "317101",
+    "pos_code": "10120"
+  },
+  {
+    "id": "3171011004",
+    "kode": "31.71.01.1004",
+    "kode_tanpa_titik": "3171011004",
+    "nama": "PETOJO SELATAN",
+    "nama_normal": "Petojo Selatan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3171",
+    "kecamatan_id": "317101",
+    "pos_code": "10160"
+  },
+  {
+    "id": "3171011003",
+    "kode": "31.71.01.1003",
+    "kode_tanpa_titik": "3171011003",
+    "nama": "PETOJO UTARA",
+    "nama_normal": "Petojo Utara",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3171",
+    "kecamatan_id": "317101",
+    "pos_code": "10130"
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "id": "7602162001",
+    "kode": "76.02.16.2001",
+    "kode_tanpa_titik": "7602162001",
+    "nama": "BALA BALAKANG",
+    "nama_normal": "Bala Balakang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7602",
+    "kecamatan_id": "760216",
+    "pos_code": "91512"
+  },
+  {
+    "id": "7602162002",
+    "kode": "76.02.16.2002",
+    "kode_tanpa_titik": "7602162002",
+    "nama": "BALA BALAKANG TIMUR",
+    "nama_normal": "Bala Balakang Timur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7602",
+    "kecamatan_id": "760216",
+    "pos_code": "91512"
+  }
+]

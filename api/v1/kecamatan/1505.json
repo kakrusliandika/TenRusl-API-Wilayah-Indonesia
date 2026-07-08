@@ -1,0 +1,112 @@
+[
+  {
+    "id": "150510",
+    "kode": "15.05.10",
+    "kode_tanpa_titik": "150510",
+    "nama": "BAHAR SELATAN",
+    "nama_normal": "Bahar Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1505"
+  },
+  {
+    "id": "150509",
+    "kode": "15.05.09",
+    "kode_tanpa_titik": "150509",
+    "nama": "BAHAR UTARA",
+    "nama_normal": "Bahar Utara",
+    "level": "kecamatan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1505"
+  },
+  {
+    "id": "150501",
+    "kode": "15.05.01",
+    "kode_tanpa_titik": "150501",
+    "nama": "JAMBI LUAR KOTA",
+    "nama_normal": "Jambi Luar Kota",
+    "level": "kecamatan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1505"
+  },
+  {
+    "id": "150503",
+    "kode": "15.05.03",
+    "kode_tanpa_titik": "150503",
+    "nama": "KUMPEH",
+    "nama_normal": "Kumpeh",
+    "level": "kecamatan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1505"
+  },
+  {
+    "id": "150506",
+    "kode": "15.05.06",
+    "kode_tanpa_titik": "150506",
+    "nama": "KUMPEH ULU",
+    "nama_normal": "Kumpeh Ulu",
+    "level": "kecamatan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1505"
+  },
+  {
+    "id": "150504",
+    "kode": "15.05.04",
+    "kode_tanpa_titik": "150504",
+    "nama": "MARO SEBO",
+    "nama_normal": "Maro Sebo",
+    "level": "kecamatan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1505"
+  },
+  {
+    "id": "150505",
+    "kode": "15.05.05",
+    "kode_tanpa_titik": "150505",
+    "nama": "MESTONG",
+    "nama_normal": "Mestong",
+    "level": "kecamatan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1505"
+  },
+  {
+    "id": "150502",
+    "kode": "15.05.02",
+    "kode_tanpa_titik": "150502",
+    "nama": "SEKERNAN",
+    "nama_normal": "Sekernan",
+    "level": "kecamatan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1505"
+  },
+  {
+    "id": "150507",
+    "kode": "15.05.07",
+    "kode_tanpa_titik": "150507",
+    "nama": "SUNGAI BAHAR",
+    "nama_normal": "Sungai Bahar",
+    "level": "kecamatan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1505"
+  },
+  {
+    "id": "150508",
+    "kode": "15.05.08",
+    "kode_tanpa_titik": "150508",
+    "nama": "SUNGAI GELAM",
+    "nama_normal": "Sungai Gelam",
+    "level": "kecamatan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1505"
+  },
+  {
+    "id": "150511",
+    "kode": "15.05.11",
+    "kode_tanpa_titik": "150511",
+    "nama": "TAMAN RAJO",
+    "nama_normal": "Taman Rajo",
+    "level": "kecamatan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1505"
+  }
+]

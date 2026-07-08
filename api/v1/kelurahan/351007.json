@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3510072009",
+    "kode": "35.10.07.2009",
+    "kode_tanpa_titik": "3510072009",
+    "nama": "WRINGINREJO",
+    "nama_normal": "Wringinrejo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3510",
+    "kecamatan_id": "351007",
+    "pos_code": "68486"
+  },
+  {
+    "id": "3510072008",
+    "kode": "35.10.07.2008",
+    "kode_tanpa_titik": "3510072008",
+    "nama": "YOSOMULYO",
+    "nama_normal": "Yosomulyo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3510",
+    "kecamatan_id": "351007",
+    "pos_code": "68486"
+  },
+  {
+    "id": "3510072007",
+    "kode": "35.10.07.2007",
+    "kode_tanpa_titik": "3510072007",
+    "nama": "GAMBIRAN",
+    "nama_normal": "Gambiran",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3510",
+    "kecamatan_id": "351007",
+    "pos_code": "68486"
+  },
+  {
+    "id": "3510072002",
+    "kode": "35.10.07.2002",
+    "kode_tanpa_titik": "3510072002",
+    "nama": "JAJAG",
+    "nama_normal": "Jajag",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3510",
+    "kecamatan_id": "351007",
+    "pos_code": "68486"
+  },
+  {
+    "id": "3510072001",
+    "kode": "35.10.07.2001",
+    "kode_tanpa_titik": "3510072001",
+    "nama": "PURWODADI",
+    "nama_normal": "Purwodadi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3510",
+    "kecamatan_id": "351007",
+    "pos_code": "68486"
+  },
+  {
+    "id": "3510072010",
+    "kode": "35.10.07.2010",
+    "kode_tanpa_titik": "3510072010",
+    "nama": "WRINGINAGUNG (WRINGIN AGUNG)",
+    "nama_normal": "Wringinagung (wringin Agung)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3510",
+    "kecamatan_id": "351007",
+    "pos_code": "68486"
+  }
+]

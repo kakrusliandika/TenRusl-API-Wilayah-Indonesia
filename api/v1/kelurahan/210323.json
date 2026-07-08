@@ -1,0 +1,28 @@
+[
+  {
+    "id": "2103232002",
+    "kode": "21.03.23.2002",
+    "kode_tanpa_titik": "2103232002",
+    "nama": "PULAU KERDAU",
+    "nama_normal": "Pulau Kerdau",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2103",
+    "kecamatan_id": "210323",
+    "pos_code": "29779"
+  },
+  {
+    "id": "2103232001",
+    "kode": "21.03.23.2001",
+    "kode_tanpa_titik": "2103232001",
+    "nama": "PULAU PANJANG",
+    "nama_normal": "Pulau Panjang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2103",
+    "kecamatan_id": "210323",
+    "pos_code": "29779"
+  }
+]

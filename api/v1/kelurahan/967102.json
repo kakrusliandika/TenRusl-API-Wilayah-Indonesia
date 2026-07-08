@@ -1,0 +1,54 @@
+[
+  {
+    "id": "9671021013",
+    "kode": "96.71.02.1013",
+    "kode_tanpa_titik": "9671021013",
+    "nama": "KLADUFU",
+    "nama_normal": "Kladufu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9671",
+    "kecamatan_id": "967102",
+    "pos_code": "98418"
+  },
+  {
+    "id": "9671021010",
+    "kode": "96.71.02.1010",
+    "kode_tanpa_titik": "9671021010",
+    "nama": "KLAMANA",
+    "nama_normal": "Klamana",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9671",
+    "kecamatan_id": "967102",
+    "pos_code": "98418"
+  },
+  {
+    "id": "9671021008",
+    "kode": "96.71.02.1008",
+    "kode_tanpa_titik": "9671021008",
+    "nama": "KLAWALU",
+    "nama_normal": "Klawalu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9671",
+    "kecamatan_id": "967102",
+    "pos_code": "98418"
+  },
+  {
+    "id": "9671021011",
+    "kode": "96.71.02.1011",
+    "kode_tanpa_titik": "9671021011",
+    "nama": "KLAWUYUK",
+    "nama_normal": "Klawuyuk",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9671",
+    "kecamatan_id": "967102",
+    "pos_code": "98418"
+  }
+]

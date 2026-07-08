@@ -1,0 +1,54 @@
+[
+  {
+    "id": "9206202004",
+    "kode": "92.06.20.2004",
+    "kode_tanpa_titik": "9206202004",
+    "nama": "BIBIRAM",
+    "nama_normal": "Bibiram",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9206",
+    "kecamatan_id": "920620",
+    "pos_code": "98152"
+  },
+  {
+    "id": "9206202001",
+    "kode": "92.06.20.2001",
+    "kode_tanpa_titik": "9206202001",
+    "nama": "KALITAMA I (KALITAMI I)",
+    "nama_normal": "Kalitama I (kalitami I)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9206",
+    "kecamatan_id": "920620",
+    "pos_code": "98152"
+  },
+  {
+    "id": "9206202002",
+    "kode": "92.06.20.2002",
+    "kode_tanpa_titik": "9206202002",
+    "nama": "KALITAMA II (KALITAMI II)",
+    "nama_normal": "Kalitama Ii (kalitami Ii)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9206",
+    "kecamatan_id": "920620",
+    "pos_code": "98152"
+  },
+  {
+    "id": "9206202003",
+    "kode": "92.06.20.2003",
+    "kode_tanpa_titik": "9206202003",
+    "nama": "KENARA",
+    "nama_normal": "Kenara",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9206",
+    "kecamatan_id": "920620",
+    "pos_code": "98152"
+  }
+]

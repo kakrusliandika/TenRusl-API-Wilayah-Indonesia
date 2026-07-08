@@ -1,0 +1,93 @@
+[
+  {
+    "id": "9405122003",
+    "kode": "94.05.12.2003",
+    "kode_tanpa_titik": "9405122003",
+    "nama": "DAUNG",
+    "nama_normal": "Daung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940512",
+    "pos_code": "98954"
+  },
+  {
+    "id": "9405122001",
+    "kode": "94.05.12.2001",
+    "kode_tanpa_titik": "9405122001",
+    "nama": "ERONG BERONG",
+    "nama_normal": "Erong Berong",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940512",
+    "pos_code": "98954"
+  },
+  {
+    "id": "9405122002",
+    "kode": "94.05.12.2002",
+    "kode_tanpa_titik": "9405122002",
+    "nama": "HIKINAT",
+    "nama_normal": "Hikinat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940512",
+    "pos_code": "98954"
+  },
+  {
+    "id": "9405122004",
+    "kode": "94.05.12.2004",
+    "kode_tanpa_titik": "9405122004",
+    "nama": "KOMBET",
+    "nama_normal": "Kombet",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940512",
+    "pos_code": "98954"
+  },
+  {
+    "id": "9405122006",
+    "kode": "94.05.12.2006",
+    "kode_tanpa_titik": "9405122006",
+    "nama": "KULAMAGOM",
+    "nama_normal": "Kulamagom",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940512",
+    "pos_code": "98954"
+  },
+  {
+    "id": "9405122007",
+    "kode": "94.05.12.2007",
+    "kode_tanpa_titik": "9405122007",
+    "nama": "OGAMANIN (OGAMANIM)",
+    "nama_normal": "Ogamanin (ogamanim)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940512",
+    "pos_code": "98954"
+  },
+  {
+    "id": "9405122005",
+    "kode": "94.05.12.2005",
+    "kode_tanpa_titik": "9405122005",
+    "nama": "ONOP",
+    "nama_normal": "Onop",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9405",
+    "kecamatan_id": "940512",
+    "pos_code": "98954"
+  }
+]

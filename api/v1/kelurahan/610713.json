@@ -1,0 +1,67 @@
+[
+  {
+    "id": "6107132004",
+    "kode": "61.07.13.2004",
+    "kode_tanpa_titik": "6107132004",
+    "nama": "BELIMBING",
+    "nama_normal": "Belimbing",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6107",
+    "kecamatan_id": "610713",
+    "pos_code": "79282"
+  },
+  {
+    "id": "6107132005",
+    "kode": "61.07.13.2005",
+    "kode_tanpa_titik": "6107132005",
+    "nama": "LAMOLDA",
+    "nama_normal": "Lamolda",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6107",
+    "kecamatan_id": "610713",
+    "pos_code": "79282"
+  },
+  {
+    "id": "6107132001",
+    "kode": "61.07.13.2001",
+    "kode_tanpa_titik": "6107132001",
+    "nama": "MAGMAGAN KARYA",
+    "nama_normal": "Magmagan Karya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6107",
+    "kecamatan_id": "610713",
+    "pos_code": "79282"
+  },
+  {
+    "id": "6107132003",
+    "kode": "61.07.13.2003",
+    "kode_tanpa_titik": "6107132003",
+    "nama": "SEREN SELIMBAU",
+    "nama_normal": "Seren Selimbau",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6107",
+    "kecamatan_id": "610713",
+    "pos_code": "79282"
+  },
+  {
+    "id": "6107132002",
+    "kode": "61.07.13.2002",
+    "kode_tanpa_titik": "6107132002",
+    "nama": "TIGA BERKAT",
+    "nama_normal": "Tiga Berkat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6107",
+    "kecamatan_id": "610713",
+    "pos_code": "79282"
+  }
+]

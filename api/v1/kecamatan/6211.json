@@ -1,0 +1,82 @@
+[
+  {
+    "id": "621104",
+    "kode": "62.11.04",
+    "kode_tanpa_titik": "621104",
+    "nama": "BANAMA TINGANG",
+    "nama_normal": "Banama Tingang",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6211"
+  },
+  {
+    "id": "621107",
+    "kode": "62.11.07",
+    "kode_tanpa_titik": "621107",
+    "nama": "JABIREN RAYA",
+    "nama_normal": "Jabiren Raya",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6211"
+  },
+  {
+    "id": "621105",
+    "kode": "62.11.05",
+    "kode_tanpa_titik": "621105",
+    "nama": "KAHAYAN HILIR",
+    "nama_normal": "Kahayan Hilir",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6211"
+  },
+  {
+    "id": "621102",
+    "kode": "62.11.02",
+    "kode_tanpa_titik": "621102",
+    "nama": "KAHAYAN KUALA",
+    "nama_normal": "Kahayan Kuala",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6211"
+  },
+  {
+    "id": "621103",
+    "kode": "62.11.03",
+    "kode_tanpa_titik": "621103",
+    "nama": "KAHAYAN TENGAH",
+    "nama_normal": "Kahayan Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6211"
+  },
+  {
+    "id": "621101",
+    "kode": "62.11.01",
+    "kode_tanpa_titik": "621101",
+    "nama": "PANDIH BATU",
+    "nama_normal": "Pandih Batu",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6211"
+  },
+  {
+    "id": "621106",
+    "kode": "62.11.06",
+    "kode_tanpa_titik": "621106",
+    "nama": "MALIKU",
+    "nama_normal": "Maliku",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6211"
+  },
+  {
+    "id": "621108",
+    "kode": "62.11.08",
+    "kode_tanpa_titik": "621108",
+    "nama": "SEBANGAU KUALA",
+    "nama_normal": "Sebangau Kuala",
+    "level": "kecamatan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6211"
+  }
+]

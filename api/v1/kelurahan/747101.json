@@ -1,0 +1,80 @@
+[
+  {
+    "id": "7471011007",
+    "kode": "74.71.01.1007",
+    "kode_tanpa_titik": "7471011007",
+    "nama": "LABIBIA",
+    "nama_normal": "Labibia",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7471",
+    "kecamatan_id": "747101",
+    "pos_code": "93113"
+  },
+  {
+    "id": "7471011005",
+    "kode": "74.71.01.1005",
+    "kode_tanpa_titik": "7471011005",
+    "nama": "MANDONGA",
+    "nama_normal": "Mandonga",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7471",
+    "kecamatan_id": "747101",
+    "pos_code": "93111"
+  },
+  {
+    "id": "7471011008",
+    "kode": "74.71.01.1008",
+    "kode_tanpa_titik": "7471011008",
+    "nama": "WAWOMBALATA",
+    "nama_normal": "Wawombalata",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7471",
+    "kecamatan_id": "747101",
+    "pos_code": "93113"
+  },
+  {
+    "id": "7471011009",
+    "kode": "74.71.01.1009",
+    "kode_tanpa_titik": "7471011009",
+    "nama": "ALOLAMA",
+    "nama_normal": "Alolama",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7471",
+    "kecamatan_id": "747101",
+    "pos_code": "93112"
+  },
+  {
+    "id": "7471011010",
+    "kode": "74.71.01.1010",
+    "kode_tanpa_titik": "7471011010",
+    "nama": "ANGGILOWU",
+    "nama_normal": "Anggilowu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7471",
+    "kecamatan_id": "747101",
+    "pos_code": "93111"
+  },
+  {
+    "id": "7471011006",
+    "kode": "74.71.01.1006",
+    "kode_tanpa_titik": "7471011006",
+    "nama": "KORUMBA",
+    "nama_normal": "Korumba",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7471",
+    "kecamatan_id": "747101",
+    "pos_code": "93111"
+  }
+]

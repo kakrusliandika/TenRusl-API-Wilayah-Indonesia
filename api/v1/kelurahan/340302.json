@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3403022004",
+    "kode": "34.03.02.2004",
+    "kode_tanpa_titik": "3403022004",
+    "nama": "PENGKOL",
+    "nama_normal": "Pengkol",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3403",
+    "kecamatan_id": "340302",
+    "pos_code": "55852"
+  },
+  {
+    "id": "3403022002",
+    "kode": "34.03.02.2002",
+    "kode_tanpa_titik": "3403022002",
+    "nama": "PILANGREJO (PILANG REJO)",
+    "nama_normal": "Pilangrejo (pilang Rejo)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3403",
+    "kecamatan_id": "340302",
+    "pos_code": "55852"
+  },
+  {
+    "id": "3403022007",
+    "kode": "34.03.02.2007",
+    "kode_tanpa_titik": "3403022007",
+    "nama": "KATONGAN",
+    "nama_normal": "Katongan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3403",
+    "kecamatan_id": "340302",
+    "pos_code": "55852"
+  },
+  {
+    "id": "3403022005",
+    "kode": "34.03.02.2005",
+    "kode_tanpa_titik": "3403022005",
+    "nama": "KEDUNGKERIS (KEDUNG KERIS)",
+    "nama_normal": "Kedungkeris (kedung Keris)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3403",
+    "kecamatan_id": "340302",
+    "pos_code": "55852"
+  },
+  {
+    "id": "3403022003",
+    "kode": "34.03.02.2003",
+    "kode_tanpa_titik": "3403022003",
+    "nama": "KEDUNGPOH",
+    "nama_normal": "Kedungpoh",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3403",
+    "kecamatan_id": "340302",
+    "pos_code": "55852"
+  },
+  {
+    "id": "3403022001",
+    "kode": "34.03.02.2001",
+    "kode_tanpa_titik": "3403022001",
+    "nama": "NATAH",
+    "nama_normal": "Natah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3403",
+    "kecamatan_id": "340302",
+    "pos_code": "55852"
+  },
+  {
+    "id": "3403022006",
+    "kode": "34.03.02.2006",
+    "kode_tanpa_titik": "3403022006",
+    "nama": "NGLIPAR",
+    "nama_normal": "Nglipar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3403",
+    "kecamatan_id": "340302",
+    "pos_code": "55852"
+  }
+]

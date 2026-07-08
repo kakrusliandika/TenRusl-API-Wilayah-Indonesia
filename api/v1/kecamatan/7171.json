@@ -1,0 +1,112 @@
+[
+  {
+    "id": "717101",
+    "kode": "71.71.01",
+    "kode_tanpa_titik": "717101",
+    "nama": "BUNAKEN",
+    "nama_normal": "Bunaken",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7171"
+  },
+  {
+    "id": "717110",
+    "kode": "71.71.10",
+    "kode_tanpa_titik": "717110",
+    "nama": "BUNAKEN KEPULAUAN",
+    "nama_normal": "Bunaken Kepulauan",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7171"
+  },
+  {
+    "id": "717108",
+    "kode": "71.71.08",
+    "kode_tanpa_titik": "717108",
+    "nama": "MAPANGET",
+    "nama_normal": "Mapanget",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7171"
+  },
+  {
+    "id": "717109",
+    "kode": "71.71.09",
+    "kode_tanpa_titik": "717109",
+    "nama": "MALALAYANG",
+    "nama_normal": "Malalayang",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7171"
+  },
+  {
+    "id": "717111",
+    "kode": "71.71.11",
+    "kode_tanpa_titik": "717111",
+    "nama": "PAAL DUA",
+    "nama_normal": "Paal Dua",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7171"
+  },
+  {
+    "id": "717106",
+    "kode": "71.71.06",
+    "kode_tanpa_titik": "717106",
+    "nama": "SARIO",
+    "nama_normal": "Sario",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7171"
+  },
+  {
+    "id": "717103",
+    "kode": "71.71.03",
+    "kode_tanpa_titik": "717103",
+    "nama": "SINGKIL",
+    "nama_normal": "Singkil",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7171"
+  },
+  {
+    "id": "717105",
+    "kode": "71.71.05",
+    "kode_tanpa_titik": "717105",
+    "nama": "TIKALA",
+    "nama_normal": "Tikala",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7171"
+  },
+  {
+    "id": "717102",
+    "kode": "71.71.02",
+    "kode_tanpa_titik": "717102",
+    "nama": "TUMINTING (TUMINITING)",
+    "nama_normal": "Tuminting (tuminiting)",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7171"
+  },
+  {
+    "id": "717107",
+    "kode": "71.71.07",
+    "kode_tanpa_titik": "717107",
+    "nama": "WANEA",
+    "nama_normal": "Wanea",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7171"
+  },
+  {
+    "id": "717104",
+    "kode": "71.71.04",
+    "kode_tanpa_titik": "717104",
+    "nama": "WENANG",
+    "nama_normal": "Wenang",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7171"
+  }
+]

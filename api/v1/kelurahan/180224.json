@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1802242006",
+    "kode": "18.02.24.2006",
+    "kode_tanpa_titik": "1802242006",
+    "nama": "BUMI NABUNG BARU",
+    "nama_normal": "Bumi Nabung Baru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1802",
+    "kecamatan_id": "180224",
+    "pos_code": "34168"
+  },
+  {
+    "id": "1802242002",
+    "kode": "18.02.24.2002",
+    "kode_tanpa_titik": "1802242002",
+    "nama": "BUMI NABUNG ILIR",
+    "nama_normal": "Bumi Nabung Ilir",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1802",
+    "kecamatan_id": "180224",
+    "pos_code": "34168"
+  },
+  {
+    "id": "1802242004",
+    "kode": "18.02.24.2004",
+    "kode_tanpa_titik": "1802242004",
+    "nama": "BUMI NABUNG SELATAN",
+    "nama_normal": "Bumi Nabung Selatan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1802",
+    "kecamatan_id": "180224",
+    "pos_code": "34168"
+  },
+  {
+    "id": "1802242005",
+    "kode": "18.02.24.2005",
+    "kode_tanpa_titik": "1802242005",
+    "nama": "BUMI NABUNG TIMUR",
+    "nama_normal": "Bumi Nabung Timur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1802",
+    "kecamatan_id": "180224",
+    "pos_code": "34168"
+  },
+  {
+    "id": "1802242003",
+    "kode": "18.02.24.2003",
+    "kode_tanpa_titik": "1802242003",
+    "nama": "BUMI NABUNG UTARA",
+    "nama_normal": "Bumi Nabung Utara",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1802",
+    "kecamatan_id": "180224",
+    "pos_code": "34168"
+  },
+  {
+    "id": "1802242007",
+    "kode": "18.02.24.2007",
+    "kode_tanpa_titik": "1802242007",
+    "nama": "SRI KENANGA",
+    "nama_normal": "Sri Kenanga",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1802",
+    "kecamatan_id": "180224",
+    "pos_code": "34168"
+  },
+  {
+    "id": "1802242001",
+    "kode": "18.02.24.2001",
+    "kode_tanpa_titik": "1802242001",
+    "nama": "SRI KENCONO",
+    "nama_normal": "Sri Kencono",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1802",
+    "kecamatan_id": "180224",
+    "pos_code": "34168"
+  }
+]

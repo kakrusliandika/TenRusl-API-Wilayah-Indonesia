@@ -1,0 +1,67 @@
+[
+  {
+    "id": "5302242002",
+    "kode": "53.02.24.2002",
+    "kode_tanpa_titik": "5302242002",
+    "nama": "FATUMNASI",
+    "nama_normal": "Fatumnasi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302",
+    "kecamatan_id": "530224",
+    "pos_code": "85585"
+  },
+  {
+    "id": "5302242004",
+    "kode": "53.02.24.2004",
+    "kode_tanpa_titik": "5302242004",
+    "nama": "MELLA",
+    "nama_normal": "Mella",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302",
+    "kecamatan_id": "530224",
+    "pos_code": "85585"
+  },
+  {
+    "id": "5302242005",
+    "kode": "53.02.24.2005",
+    "kode_tanpa_titik": "5302242005",
+    "nama": "MNELAPETU",
+    "nama_normal": "Mnelapetu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302",
+    "kecamatan_id": "530224",
+    "pos_code": "85585"
+  },
+  {
+    "id": "5302242001",
+    "kode": "53.02.24.2001",
+    "kode_tanpa_titik": "5302242001",
+    "nama": "NOEBANA",
+    "nama_normal": "Noebana",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302",
+    "kecamatan_id": "530224",
+    "pos_code": "85585"
+  },
+  {
+    "id": "5302242003",
+    "kode": "53.02.24.2003",
+    "kode_tanpa_titik": "5302242003",
+    "nama": "SUNI",
+    "nama_normal": "Suni",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5302",
+    "kecamatan_id": "530224",
+    "pos_code": "85585"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "7202221001",
+    "kode": "72.02.22.1001",
+    "kode_tanpa_titik": "7202221001",
+    "nama": "BONESOMPE",
+    "nama_normal": "Bonesompe",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7202",
+    "kecamatan_id": "720222",
+    "pos_code": "94616"
+  },
+  {
+    "id": "7202221002",
+    "kode": "72.02.22.1002",
+    "kode_tanpa_titik": "7202221002",
+    "nama": "KASINTUWU",
+    "nama_normal": "Kasintuwu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7202",
+    "kecamatan_id": "720222",
+    "pos_code": "94611"
+  },
+  {
+    "id": "7202221004",
+    "kode": "72.02.22.1004",
+    "kode_tanpa_titik": "7202221004",
+    "nama": "LAWANGA",
+    "nama_normal": "Lawanga",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7202",
+    "kecamatan_id": "720222",
+    "pos_code": "94615"
+  },
+  {
+    "id": "7202221007",
+    "kode": "72.02.22.1007",
+    "kode_tanpa_titik": "7202221007",
+    "nama": "LAWANGA TAWONGAN",
+    "nama_normal": "Lawanga Tawongan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7202",
+    "kecamatan_id": "720222",
+    "pos_code": "94615"
+  },
+  {
+    "id": "7202221003",
+    "kode": "72.02.22.1003",
+    "kode_tanpa_titik": "7202221003",
+    "nama": "LOMBOGIA (LOMBUGIA)",
+    "nama_normal": "Lombogia (lombugia)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7202",
+    "kecamatan_id": "720222",
+    "pos_code": "94612"
+  },
+  {
+    "id": "7202221006",
+    "kode": "72.02.22.1006",
+    "kode_tanpa_titik": "7202221006",
+    "nama": "MADALE",
+    "nama_normal": "Madale",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7202",
+    "kecamatan_id": "720222",
+    "pos_code": "94614"
+  },
+  {
+    "id": "7202221005",
+    "kode": "72.02.22.1005",
+    "kode_tanpa_titik": "7202221005",
+    "nama": "TEGALREJO (TEGAL REJO)",
+    "nama_normal": "Tegalrejo (tegal Rejo)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7202",
+    "kecamatan_id": "720222",
+    "pos_code": "94615"
+  }
+]

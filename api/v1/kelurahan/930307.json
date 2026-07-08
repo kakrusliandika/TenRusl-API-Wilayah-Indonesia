@@ -1,0 +1,93 @@
+[
+  {
+    "id": "9303072001",
+    "kode": "93.03.07.2001",
+    "kode_tanpa_titik": "9303072001",
+    "nama": "AMASU (AMAZU)",
+    "nama_normal": "Amasu (amazu)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9303",
+    "kecamatan_id": "930307",
+    "pos_code": "99876"
+  },
+  {
+    "id": "9303072007",
+    "kode": "93.03.07.2007",
+    "kode_tanpa_titik": "9303072007",
+    "nama": "BINERBIS",
+    "nama_normal": "Binerbis",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9303",
+    "kecamatan_id": "930307",
+    "pos_code": "99876"
+  },
+  {
+    "id": "9303072005",
+    "kode": "93.03.07.2005",
+    "kode_tanpa_titik": "9303072005",
+    "nama": "FOMU",
+    "nama_normal": "Fomu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9303",
+    "kecamatan_id": "930307",
+    "pos_code": "99876"
+  },
+  {
+    "id": "9303072002",
+    "kode": "93.03.07.2002",
+    "kode_tanpa_titik": "9303072002",
+    "nama": "IMEMBI",
+    "nama_normal": "Imembi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9303",
+    "kecamatan_id": "930307",
+    "pos_code": "99876"
+  },
+  {
+    "id": "9303072012",
+    "kode": "93.03.07.2012",
+    "kode_tanpa_titik": "9303072012",
+    "nama": "TAYAU",
+    "nama_normal": "Tayau",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9303",
+    "kecamatan_id": "930307",
+    "pos_code": "99876"
+  },
+  {
+    "id": "9303072006",
+    "kode": "93.03.07.2006",
+    "kode_tanpa_titik": "9303072006",
+    "nama": "TIAU",
+    "nama_normal": "Tiau",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9303",
+    "kecamatan_id": "930307",
+    "pos_code": "99876"
+  },
+  {
+    "id": "9303072003",
+    "kode": "93.03.07.2003",
+    "kode_tanpa_titik": "9303072003",
+    "nama": "YEMU",
+    "nama_normal": "Yemu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9303",
+    "kecamatan_id": "930307",
+    "pos_code": "99876"
+  }
+]

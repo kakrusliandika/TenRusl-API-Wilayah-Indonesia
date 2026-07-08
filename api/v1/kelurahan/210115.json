@@ -1,0 +1,67 @@
+[
+  {
+    "id": "2101152001",
+    "kode": "21.01.15.2001",
+    "kode_tanpa_titik": "2101152001",
+    "nama": "BUSUNG",
+    "nama_normal": "Busung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2101",
+    "kecamatan_id": "210115",
+    "pos_code": "29153"
+  },
+  {
+    "id": "2101152004",
+    "kode": "21.01.15.2004",
+    "kode_tanpa_titik": "2101152004",
+    "nama": "KUALA SEMPANG",
+    "nama_normal": "Kuala Sempang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2101",
+    "kecamatan_id": "210115",
+    "pos_code": "29153"
+  },
+  {
+    "id": "2101151005",
+    "kode": "21.01.15.1005",
+    "kode_tanpa_titik": "2101151005",
+    "nama": "TANJUNG PERMAI",
+    "nama_normal": "Tanjung Permai",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2101",
+    "kecamatan_id": "210115",
+    "pos_code": "29153"
+  },
+  {
+    "id": "2101151003",
+    "kode": "21.01.15.1003",
+    "kode_tanpa_titik": "2101151003",
+    "nama": "TELUK LOBAM",
+    "nama_normal": "Teluk Lobam",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2101",
+    "kecamatan_id": "210115",
+    "pos_code": "29153"
+  },
+  {
+    "id": "2101152002",
+    "kode": "21.01.15.2002",
+    "kode_tanpa_titik": "2101152002",
+    "nama": "TELUK SASAH",
+    "nama_normal": "Teluk Sasah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2101",
+    "kecamatan_id": "210115",
+    "pos_code": "29153"
+  }
+]

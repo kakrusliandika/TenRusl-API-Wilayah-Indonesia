@@ -1,0 +1,93 @@
+[
+  {
+    "id": "9610192004",
+    "kode": "96.10.19.2004",
+    "kode_tanpa_titik": "9610192004",
+    "nama": "FRABO",
+    "nama_normal": "Frabo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9610",
+    "kecamatan_id": "961019",
+    "pos_code": "98249"
+  },
+  {
+    "id": "9610192005",
+    "kode": "96.10.19.2005",
+    "kode_tanpa_titik": "9610192005",
+    "nama": "KARFA",
+    "nama_normal": "Karfa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9610",
+    "kecamatan_id": "961019",
+    "pos_code": "98249"
+  },
+  {
+    "id": "9610192006",
+    "kode": "96.10.19.2006",
+    "kode_tanpa_titik": "9610192006",
+    "nama": "KONA",
+    "nama_normal": "Kona",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9610",
+    "kecamatan_id": "961019",
+    "pos_code": "98249"
+  },
+  {
+    "id": "9610192007",
+    "kode": "96.10.19.2007",
+    "kode_tanpa_titik": "9610192007",
+    "nama": "KOSAH",
+    "nama_normal": "Kosah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9610",
+    "kecamatan_id": "961019",
+    "pos_code": "98249"
+  },
+  {
+    "id": "9610192001",
+    "kode": "96.10.19.2001",
+    "kode_tanpa_titik": "9610192001",
+    "nama": "MAPURA",
+    "nama_normal": "Mapura",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9610",
+    "kecamatan_id": "961019",
+    "pos_code": "98249"
+  },
+  {
+    "id": "9610192002",
+    "kode": "96.10.19.2002",
+    "kode_tanpa_titik": "9610192002",
+    "nama": "SUWIAM",
+    "nama_normal": "Suwiam",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9610",
+    "kecamatan_id": "961019",
+    "pos_code": "98249"
+  },
+  {
+    "id": "9610192003",
+    "kode": "96.10.19.2003",
+    "kode_tanpa_titik": "9610192003",
+    "nama": "TOMASE",
+    "nama_normal": "Tomase",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9610",
+    "kecamatan_id": "961019",
+    "pos_code": "98249"
+  }
+]

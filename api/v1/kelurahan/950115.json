@@ -1,0 +1,93 @@
+[
+  {
+    "id": "9501152002",
+    "kode": "95.01.15.2002",
+    "kode_tanpa_titik": "9501152002",
+    "nama": "KETIMAVIT",
+    "nama_normal": "Ketimavit",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950115",
+    "pos_code": "99514"
+  },
+  {
+    "id": "9501152004",
+    "kode": "95.01.15.2004",
+    "kode_tanpa_titik": "9501152004",
+    "nama": "LOGONOBA",
+    "nama_normal": "Logonoba",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950115",
+    "pos_code": "99514"
+  },
+  {
+    "id": "9501152006",
+    "kode": "95.01.15.2006",
+    "kode_tanpa_titik": "9501152006",
+    "nama": "PIPITMO",
+    "nama_normal": "Pipitmo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950115",
+    "pos_code": "99514"
+  },
+  {
+    "id": "9501152007",
+    "kode": "95.01.15.2007",
+    "kode_tanpa_titik": "9501152007",
+    "nama": "SINAREKOWA",
+    "nama_normal": "Sinarekowa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950115",
+    "pos_code": "99514"
+  },
+  {
+    "id": "9501152005",
+    "kode": "95.01.15.2005",
+    "kode_tanpa_titik": "9501152005",
+    "nama": "WESAKIN",
+    "nama_normal": "Wesakin",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950115",
+    "pos_code": "99514"
+  },
+  {
+    "id": "9501152003",
+    "kode": "95.01.15.2003",
+    "kode_tanpa_titik": "9501152003",
+    "nama": "WESAKMA",
+    "nama_normal": "Wesakma",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950115",
+    "pos_code": "99514"
+  },
+  {
+    "id": "9501152001",
+    "kode": "95.01.15.2001",
+    "kode_tanpa_titik": "9501152001",
+    "nama": "WOUMA",
+    "nama_normal": "Wouma",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950115",
+    "pos_code": "99514"
+  }
+]

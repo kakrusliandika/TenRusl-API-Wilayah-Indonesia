@@ -1,0 +1,67 @@
+[
+  {
+    "id": "7104122004",
+    "kode": "71.04.12.2004",
+    "kode_tanpa_titik": "7104122004",
+    "nama": "ALUDE",
+    "nama_normal": "Alude",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7104",
+    "kecamatan_id": "710412",
+    "pos_code": "95874"
+  },
+  {
+    "id": "7104122001",
+    "kode": "71.04.12.2001",
+    "kode_tanpa_titik": "7104122001",
+    "nama": "KALONGAN",
+    "nama_normal": "Kalongan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7104",
+    "kecamatan_id": "710412",
+    "pos_code": "95874"
+  },
+  {
+    "id": "7104122003",
+    "kode": "71.04.12.2003",
+    "kode_tanpa_titik": "7104122003",
+    "nama": "KALONGAN SELATAN",
+    "nama_normal": "Kalongan Selatan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7104",
+    "kecamatan_id": "710412",
+    "pos_code": "95874"
+  },
+  {
+    "id": "7104122002",
+    "kode": "71.04.12.2002",
+    "kode_tanpa_titik": "7104122002",
+    "nama": "KALONGAN UTARA",
+    "nama_normal": "Kalongan Utara",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7104",
+    "kecamatan_id": "710412",
+    "pos_code": "95874"
+  },
+  {
+    "id": "7104122005",
+    "kode": "71.04.12.2005",
+    "kode_tanpa_titik": "7104122005",
+    "nama": "MUSI I",
+    "nama_normal": "Musi I",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7104",
+    "kecamatan_id": "710412",
+    "pos_code": "95874"
+  }
+]

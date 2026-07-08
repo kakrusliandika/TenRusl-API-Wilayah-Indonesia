@@ -1,0 +1,67 @@
+[
+  {
+    "id": "7202252002",
+    "kode": "72.02.25.2002",
+    "kode_tanpa_titik": "7202252002",
+    "nama": "BETUE",
+    "nama_normal": "Betue",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7202",
+    "kecamatan_id": "720225",
+    "pos_code": "94653"
+  },
+  {
+    "id": "7202252005",
+    "kode": "72.02.25.2005",
+    "kode_tanpa_titik": "7202252005",
+    "nama": "SILIWANGA",
+    "nama_normal": "Siliwanga",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7202",
+    "kecamatan_id": "720225",
+    "pos_code": "94653"
+  },
+  {
+    "id": "7202252003",
+    "kode": "72.02.25.2003",
+    "kode_tanpa_titik": "7202252003",
+    "nama": "TALABOSA",
+    "nama_normal": "Talabosa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7202",
+    "kecamatan_id": "720225",
+    "pos_code": "94653"
+  },
+  {
+    "id": "7202252004",
+    "kode": "72.02.25.2004",
+    "kode_tanpa_titik": "7202252004",
+    "nama": "WANGA",
+    "nama_normal": "Wanga",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7202",
+    "kecamatan_id": "720225",
+    "pos_code": "94653"
+  },
+  {
+    "id": "7202252001",
+    "kode": "72.02.25.2001",
+    "kode_tanpa_titik": "7202252001",
+    "nama": "WATUTAU",
+    "nama_normal": "Watutau",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7202",
+    "kecamatan_id": "720225",
+    "pos_code": "94653"
+  }
+]

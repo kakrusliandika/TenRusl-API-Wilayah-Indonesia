@@ -1,0 +1,80 @@
+[
+  {
+    "id": "7316062004",
+    "kode": "73.16.06.2004",
+    "kode_tanpa_titik": "7316062004",
+    "nama": "BARUKA",
+    "nama_normal": "Baruka",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7316",
+    "kecamatan_id": "731606",
+    "pos_code": "91761"
+  },
+  {
+    "id": "7316062009",
+    "kode": "73.16.06.2009",
+    "kode_tanpa_titik": "7316062009",
+    "nama": "BULO",
+    "nama_normal": "Bulo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7316",
+    "kecamatan_id": "731606",
+    "pos_code": "91761"
+  },
+  {
+    "id": "7316062002",
+    "kode": "73.16.06.2002",
+    "kode_tanpa_titik": "7316062002",
+    "nama": "BUNGIN",
+    "nama_normal": "Bungin",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7316",
+    "kecamatan_id": "731606",
+    "pos_code": "91761"
+  },
+  {
+    "id": "7316062008",
+    "kode": "73.16.06.2008",
+    "kode_tanpa_titik": "7316062008",
+    "nama": "SAWITO",
+    "nama_normal": "Sawito",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7316",
+    "kecamatan_id": "731606",
+    "pos_code": "91761"
+  },
+  {
+    "id": "7316062003",
+    "kode": "73.16.06.2003",
+    "kode_tanpa_titik": "7316062003",
+    "nama": "TALANG RILAU (TALLANG RILAU)",
+    "nama_normal": "Talang Rilau (tallang Rilau)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7316",
+    "kecamatan_id": "731606",
+    "pos_code": "91761"
+  },
+  {
+    "id": "7316062010",
+    "kode": "73.16.06.2010",
+    "kode_tanpa_titik": "7316062010",
+    "nama": "BANUA",
+    "nama_normal": "Banua",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7316",
+    "kecamatan_id": "731606",
+    "pos_code": "91761"
+  }
+]

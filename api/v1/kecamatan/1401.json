@@ -1,0 +1,212 @@
+[
+  {
+    "id": "140115",
+    "kode": "14.01.15",
+    "kode_tanpa_titik": "140115",
+    "nama": "BANGKINANG",
+    "nama_normal": "Bangkinang",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1401"
+  },
+  {
+    "id": "140101",
+    "kode": "14.01.01",
+    "kode_tanpa_titik": "140101",
+    "nama": "BANGKINANG KOTA",
+    "nama_normal": "Bangkinang Kota",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1401"
+  },
+  {
+    "id": "140120",
+    "kode": "14.01.20",
+    "kode_tanpa_titik": "140120",
+    "nama": "GUNUNG SAHILAN",
+    "nama_normal": "Gunung Sahilan",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1401"
+  },
+  {
+    "id": "140117",
+    "kode": "14.01.17",
+    "kode_tanpa_titik": "140117",
+    "nama": "KAMPA (KAMPAR TIMUR)",
+    "nama_normal": "Kampa (kampar Timur)",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1401"
+  },
+  {
+    "id": "140102",
+    "kode": "14.01.02",
+    "kode_tanpa_titik": "140102",
+    "nama": "KAMPAR",
+    "nama_normal": "Kampar",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1401"
+  },
+  {
+    "id": "140107",
+    "kode": "14.01.07",
+    "kode_tanpa_titik": "140107",
+    "nama": "KAMPAR KIRI",
+    "nama_normal": "Kampar Kiri",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1401"
+  },
+  {
+    "id": "140108",
+    "kode": "14.01.08",
+    "kode_tanpa_titik": "140108",
+    "nama": "KAMPAR KIRI HILIR",
+    "nama_normal": "Kampar Kiri Hilir",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1401"
+  },
+  {
+    "id": "140109",
+    "kode": "14.01.09",
+    "kode_tanpa_titik": "140109",
+    "nama": "KAMPAR KIRI HULU",
+    "nama_normal": "Kampar Kiri Hulu",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1401"
+  },
+  {
+    "id": "140119",
+    "kode": "14.01.19",
+    "kode_tanpa_titik": "140119",
+    "nama": "KAMPAR KIRI TENGAH",
+    "nama_normal": "Kampar Kiri Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1401"
+  },
+  {
+    "id": "140118",
+    "kode": "14.01.18",
+    "kode_tanpa_titik": "140118",
+    "nama": "KAMPAR UTARA",
+    "nama_normal": "Kampar Utara",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1401"
+  },
+  {
+    "id": "140121",
+    "kode": "14.01.21",
+    "kode_tanpa_titik": "140121",
+    "nama": "KOTO KAMPAR HULU",
+    "nama_normal": "Koto Kampar Hulu",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1401"
+  },
+  {
+    "id": "140105",
+    "kode": "14.01.05",
+    "kode_tanpa_titik": "140105",
+    "nama": "KUOK",
+    "nama_normal": "Kuok",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1401"
+  },
+  {
+    "id": "140116",
+    "kode": "14.01.16",
+    "kode_tanpa_titik": "140116",
+    "nama": "PERHENTIAN RAJA",
+    "nama_normal": "Perhentian Raja",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1401"
+  },
+  {
+    "id": "140113",
+    "kode": "14.01.13",
+    "kode_tanpa_titik": "140113",
+    "nama": "SALO",
+    "nama_normal": "Salo",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1401"
+  },
+  {
+    "id": "140114",
+    "kode": "14.01.14",
+    "kode_tanpa_titik": "140114",
+    "nama": "RUMBIO JAYA",
+    "nama_normal": "Rumbio Jaya",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1401"
+  },
+  {
+    "id": "140106",
+    "kode": "14.01.06",
+    "kode_tanpa_titik": "140106",
+    "nama": "SIAK HULU",
+    "nama_normal": "Siak Hulu",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1401"
+  },
+  {
+    "id": "140110",
+    "kode": "14.01.10",
+    "kode_tanpa_titik": "140110",
+    "nama": "TAPUNG",
+    "nama_normal": "Tapung",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1401"
+  },
+  {
+    "id": "140111",
+    "kode": "14.01.11",
+    "kode_tanpa_titik": "140111",
+    "nama": "TAPUNG HILIR",
+    "nama_normal": "Tapung Hilir",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1401"
+  },
+  {
+    "id": "140112",
+    "kode": "14.01.12",
+    "kode_tanpa_titik": "140112",
+    "nama": "TAPUNG HULU",
+    "nama_normal": "Tapung Hulu",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1401"
+  },
+  {
+    "id": "140103",
+    "kode": "14.01.03",
+    "kode_tanpa_titik": "140103",
+    "nama": "TAMBANG",
+    "nama_normal": "Tambang",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1401"
+  },
+  {
+    "id": "140104",
+    "kode": "14.01.04",
+    "kode_tanpa_titik": "140104",
+    "nama": "XIII KOTO KAMPAR",
+    "nama_normal": "Xiii Koto Kampar",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1401"
+  }
+]

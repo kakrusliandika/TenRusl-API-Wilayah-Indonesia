@@ -1,0 +1,67 @@
+[
+  {
+    "id": "7406021011",
+    "kode": "74.06.02.1011",
+    "kode_tanpa_titik": "7406021011",
+    "nama": "BAMBAEA",
+    "nama_normal": "Bambaea",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7406",
+    "kecamatan_id": "740602",
+    "pos_code": "93776"
+  },
+  {
+    "id": "7406022004",
+    "kode": "74.06.02.2004",
+    "kode_tanpa_titik": "7406022004",
+    "nama": "BIRU",
+    "nama_normal": "Biru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7406",
+    "kecamatan_id": "740602",
+    "pos_code": "93776"
+  },
+  {
+    "id": "7406022010",
+    "kode": "74.06.02.2010",
+    "kode_tanpa_titik": "7406022010",
+    "nama": "MAMBO",
+    "nama_normal": "Mambo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7406",
+    "kecamatan_id": "740602",
+    "pos_code": "93776"
+  },
+  {
+    "id": "7406021015",
+    "kode": "74.06.02.1015",
+    "kode_tanpa_titik": "7406021015",
+    "nama": "PUU LEMO",
+    "nama_normal": "Puu Lemo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7406",
+    "kecamatan_id": "740602",
+    "pos_code": "93776"
+  },
+  {
+    "id": "7406022003",
+    "kode": "74.06.02.2003",
+    "kode_tanpa_titik": "7406022003",
+    "nama": "TEPPOE",
+    "nama_normal": "Teppoe",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7406",
+    "kecamatan_id": "740602",
+    "pos_code": "93776"
+  }
+]

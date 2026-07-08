@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3207122006",
+    "kode": "32.07.12.2006",
+    "kode_tanpa_titik": "3207122006",
+    "nama": "BAYASARI",
+    "nama_normal": "Bayasari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3207",
+    "kecamatan_id": "320712",
+    "pos_code": "46273"
+  },
+  {
+    "id": "3207122003",
+    "kode": "32.07.12.2003",
+    "kode_tanpa_titik": "3207122003",
+    "nama": "CINTANAGARA",
+    "nama_normal": "Cintanagara",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3207",
+    "kecamatan_id": "320712",
+    "pos_code": "46273"
+  },
+  {
+    "id": "3207122004",
+    "kode": "32.07.12.2004",
+    "kode_tanpa_titik": "3207122004",
+    "nama": "DAYEUHLUHUR",
+    "nama_normal": "Dayeuhluhur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3207",
+    "kecamatan_id": "320712",
+    "pos_code": "46273"
+  },
+  {
+    "id": "3207122001",
+    "kode": "32.07.12.2001",
+    "kode_tanpa_titik": "3207122001",
+    "nama": "JATINAGARA",
+    "nama_normal": "Jatinagara",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3207",
+    "kecamatan_id": "320712",
+    "pos_code": "46273"
+  },
+  {
+    "id": "3207122005",
+    "kode": "32.07.12.2005",
+    "kode_tanpa_titik": "3207122005",
+    "nama": "MULYASARI",
+    "nama_normal": "Mulyasari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3207",
+    "kecamatan_id": "320712",
+    "pos_code": "46273"
+  },
+  {
+    "id": "3207122002",
+    "kode": "32.07.12.2002",
+    "kode_tanpa_titik": "3207122002",
+    "nama": "SUKANAGARA",
+    "nama_normal": "Sukanagara",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3207",
+    "kecamatan_id": "320712",
+    "pos_code": "46273"
+  }
+]

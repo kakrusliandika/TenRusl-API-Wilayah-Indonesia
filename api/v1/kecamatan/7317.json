@@ -1,0 +1,222 @@
+[
+  {
+    "id": "731707",
+    "kode": "73.17.07",
+    "kode_tanpa_titik": "731707",
+    "nama": "BELOPA",
+    "nama_normal": "Belopa",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7317"
+  },
+  {
+    "id": "731714",
+    "kode": "73.17.14",
+    "kode_tanpa_titik": "731714",
+    "nama": "BELOPA UTARA",
+    "nama_normal": "Belopa Utara",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7317"
+  },
+  {
+    "id": "731708",
+    "kode": "73.17.08",
+    "kode_tanpa_titik": "731708",
+    "nama": "BUA",
+    "nama_normal": "Bua",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7317"
+  },
+  {
+    "id": "731705",
+    "kode": "73.17.05",
+    "kode_tanpa_titik": "731705",
+    "nama": "BUA PONRANG (BUPON)",
+    "nama_normal": "Bua Ponrang (bupon)",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7317"
+  },
+  {
+    "id": "731701",
+    "kode": "73.17.01",
+    "kode_tanpa_titik": "731701",
+    "nama": "BASSE SANGTEMPE (BASSESANG TEMPE / BASTEM)",
+    "nama_normal": "Basse Sangtempe (bassesang Tempe / Bastem)",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7317"
+  },
+  {
+    "id": "731722",
+    "kode": "73.17.22",
+    "kode_tanpa_titik": "731722",
+    "nama": "BASSE SANGTEMPE UTARA",
+    "nama_normal": "Basse Sangtempe Utara",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7317"
+  },
+  {
+    "id": "731704",
+    "kode": "73.17.04",
+    "kode_tanpa_titik": "731704",
+    "nama": "BAJO",
+    "nama_normal": "Bajo",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7317"
+  },
+  {
+    "id": "731720",
+    "kode": "73.17.20",
+    "kode_tanpa_titik": "731720",
+    "nama": "BAJO BARAT",
+    "nama_normal": "Bajo Barat",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7317"
+  },
+  {
+    "id": "731713",
+    "kode": "73.17.13",
+    "kode_tanpa_titik": "731713",
+    "nama": "KAMANRE",
+    "nama_normal": "Kamanre",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7317"
+  },
+  {
+    "id": "731709",
+    "kode": "73.17.09",
+    "kode_tanpa_titik": "731709",
+    "nama": "LAMASI",
+    "nama_normal": "Lamasi",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7317"
+  },
+  {
+    "id": "731718",
+    "kode": "73.17.18",
+    "kode_tanpa_titik": "731718",
+    "nama": "LAMASI TIMUR",
+    "nama_normal": "Lamasi Timur",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7317"
+  },
+  {
+    "id": "731702",
+    "kode": "73.17.02",
+    "kode_tanpa_titik": "731702",
+    "nama": "LAROMPONG",
+    "nama_normal": "Larompong",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7317"
+  },
+  {
+    "id": "731710",
+    "kode": "73.17.10",
+    "kode_tanpa_titik": "731710",
+    "nama": "LAROMPONG SELATAN",
+    "nama_normal": "Larompong Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7317"
+  },
+  {
+    "id": "731712",
+    "kode": "73.17.12",
+    "kode_tanpa_titik": "731712",
+    "nama": "LATIMOJONG",
+    "nama_normal": "Latimojong",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7317"
+  },
+  {
+    "id": "731711",
+    "kode": "73.17.11",
+    "kode_tanpa_titik": "731711",
+    "nama": "PONRANG",
+    "nama_normal": "Ponrang",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7317"
+  },
+  {
+    "id": "731721",
+    "kode": "73.17.21",
+    "kode_tanpa_titik": "731721",
+    "nama": "PONRANG SELATAN",
+    "nama_normal": "Ponrang Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7317"
+  },
+  {
+    "id": "731703",
+    "kode": "73.17.03",
+    "kode_tanpa_titik": "731703",
+    "nama": "SULI",
+    "nama_normal": "Suli",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7317"
+  },
+  {
+    "id": "731719",
+    "kode": "73.17.19",
+    "kode_tanpa_titik": "731719",
+    "nama": "SULI BARAT",
+    "nama_normal": "Suli Barat",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7317"
+  },
+  {
+    "id": "731706",
+    "kode": "73.17.06",
+    "kode_tanpa_titik": "731706",
+    "nama": "WALENRANG",
+    "nama_normal": "Walenrang",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7317"
+  },
+  {
+    "id": "731715",
+    "kode": "73.17.15",
+    "kode_tanpa_titik": "731715",
+    "nama": "WALENRANG BARAT",
+    "nama_normal": "Walenrang Barat",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7317"
+  },
+  {
+    "id": "731717",
+    "kode": "73.17.17",
+    "kode_tanpa_titik": "731717",
+    "nama": "WALENRANG TIMUR",
+    "nama_normal": "Walenrang Timur",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7317"
+  },
+  {
+    "id": "731716",
+    "kode": "73.17.16",
+    "kode_tanpa_titik": "731716",
+    "nama": "WALENRANG UTARA",
+    "nama_normal": "Walenrang Utara",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7317"
+  }
+]

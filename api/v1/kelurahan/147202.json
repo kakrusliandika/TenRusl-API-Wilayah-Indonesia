@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1472021009",
+    "kode": "14.72.02.1009",
+    "kode_tanpa_titik": "1472021009",
+    "nama": "BUKIT BATREM",
+    "nama_normal": "Bukit Batrem",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1472",
+    "kecamatan_id": "147202",
+    "pos_code": "28811"
+  },
+  {
+    "id": "1472021006",
+    "kode": "14.72.02.1006",
+    "kode_tanpa_titik": "1472021006",
+    "nama": "BULUH KASAP",
+    "nama_normal": "Buluh Kasap",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1472",
+    "kecamatan_id": "147202",
+    "pos_code": "28814"
+  },
+  {
+    "id": "1472021004",
+    "kode": "14.72.02.1004",
+    "kode_tanpa_titik": "1472021004",
+    "nama": "JAYA MUKTI",
+    "nama_normal": "Jaya Mukti",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1472",
+    "kecamatan_id": "147202",
+    "pos_code": "28815"
+  },
+  {
+    "id": "1472021003",
+    "kode": "14.72.02.1003",
+    "kode_tanpa_titik": "1472021003",
+    "nama": "TANJUNG PALAS",
+    "nama_normal": "Tanjung Palas",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1472",
+    "kecamatan_id": "147202",
+    "pos_code": "28816"
+  },
+  {
+    "id": "1472021002",
+    "kode": "14.72.02.1002",
+    "kode_tanpa_titik": "1472021002",
+    "nama": "TELUK BINJAI",
+    "nama_normal": "Teluk Binjai",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1472",
+    "kecamatan_id": "147202",
+    "pos_code": "28813"
+  }
+]

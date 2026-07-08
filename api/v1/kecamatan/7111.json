@@ -1,0 +1,72 @@
+[
+  {
+    "id": "711101",
+    "kode": "71.11.01",
+    "kode_tanpa_titik": "711101",
+    "nama": "BOLAANG UKI",
+    "nama_normal": "Bolaang Uki",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7111"
+  },
+  {
+    "id": "711106",
+    "kode": "71.11.06",
+    "kode_tanpa_titik": "711106",
+    "nama": "HELUMO",
+    "nama_normal": "Helumo",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7111"
+  },
+  {
+    "id": "711102",
+    "kode": "71.11.02",
+    "kode_tanpa_titik": "711102",
+    "nama": "POSIGADAN",
+    "nama_normal": "Posigadan",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7111"
+  },
+  {
+    "id": "711103",
+    "kode": "71.11.03",
+    "kode_tanpa_titik": "711103",
+    "nama": "PINOLOSIAN",
+    "nama_normal": "Pinolosian",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7111"
+  },
+  {
+    "id": "711104",
+    "kode": "71.11.04",
+    "kode_tanpa_titik": "711104",
+    "nama": "PINOLOSIAN TENGAH",
+    "nama_normal": "Pinolosian Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7111"
+  },
+  {
+    "id": "711105",
+    "kode": "71.11.05",
+    "kode_tanpa_titik": "711105",
+    "nama": "PINOLOSIAN TIMUR",
+    "nama_normal": "Pinolosian Timur",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7111"
+  },
+  {
+    "id": "711107",
+    "kode": "71.11.07",
+    "kode_tanpa_titik": "711107",
+    "nama": "TOMINI",
+    "nama_normal": "Tomini",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7111"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "9601051001",
+    "kode": "96.01.05.1001",
+    "kode_tanpa_titik": "9601051001",
+    "nama": "KATINIM",
+    "nama_normal": "Katinim",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960105",
+    "pos_code": "98423"
+  },
+  {
+    "id": "9601051007",
+    "kode": "96.01.05.1007",
+    "kode_tanpa_titik": "9601051007",
+    "nama": "MAJARAN",
+    "nama_normal": "Majaran",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960105",
+    "pos_code": "98423"
+  },
+  {
+    "id": "9601051006",
+    "kode": "96.01.05.1006",
+    "kode_tanpa_titik": "9601051006",
+    "nama": "MAJENER",
+    "nama_normal": "Majener",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960105",
+    "pos_code": "98423"
+  },
+  {
+    "id": "9601052012",
+    "kode": "96.01.05.2012",
+    "kode_tanpa_titik": "9601052012",
+    "nama": "MALAUS",
+    "nama_normal": "Malaus",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960105",
+    "pos_code": "98423"
+  },
+  {
+    "id": "9601051009",
+    "kode": "96.01.05.1009",
+    "kode_tanpa_titik": "9601051009",
+    "nama": "MATAWOLOT",
+    "nama_normal": "Matawolot",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960105",
+    "pos_code": "98423"
+  },
+  {
+    "id": "9601052018",
+    "kode": "96.01.05.2018",
+    "kode_tanpa_titik": "9601052018",
+    "nama": "RAWA SUGI",
+    "nama_normal": "Rawa Sugi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960105",
+    "pos_code": "98423"
+  },
+  {
+    "id": "9601052011",
+    "kode": "96.01.05.2011",
+    "kode_tanpa_titik": "9601052011",
+    "nama": "WALAL",
+    "nama_normal": "Walal",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960105",
+    "pos_code": "98423"
+  }
+]

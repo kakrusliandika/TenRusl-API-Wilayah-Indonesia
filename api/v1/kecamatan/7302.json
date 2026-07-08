@@ -1,0 +1,102 @@
+[
+  {
+    "id": "730203",
+    "kode": "73.02.03",
+    "kode_tanpa_titik": "730203",
+    "nama": "BONTO BAHARI",
+    "nama_normal": "Bonto Bahari",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7302"
+  },
+  {
+    "id": "730204",
+    "kode": "73.02.04",
+    "kode_tanpa_titik": "730204",
+    "nama": "BONTO TIRO (BONTOTIRO)",
+    "nama_normal": "Bonto Tiro (bontotiro)",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7302"
+  },
+  {
+    "id": "730207",
+    "kode": "73.02.07",
+    "kode_tanpa_titik": "730207",
+    "nama": "BULUKUMPA (BULUKUMBA)",
+    "nama_normal": "Bulukumpa (bulukumba)",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7302"
+  },
+  {
+    "id": "730205",
+    "kode": "73.02.05",
+    "kode_tanpa_titik": "730205",
+    "nama": "HERLANG (HERO LANGE LANGE)",
+    "nama_normal": "Herlang (hero Lange Lange)",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7302"
+  },
+  {
+    "id": "730201",
+    "kode": "73.02.01",
+    "kode_tanpa_titik": "730201",
+    "nama": "GANTARANG (GANTORANG, GANGKING)",
+    "nama_normal": "Gantarang (gantorang, Gangking)",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7302"
+  },
+  {
+    "id": "730206",
+    "kode": "73.02.06",
+    "kode_tanpa_titik": "730206",
+    "nama": "KAJANG",
+    "nama_normal": "Kajang",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7302"
+  },
+  {
+    "id": "730208",
+    "kode": "73.02.08",
+    "kode_tanpa_titik": "730208",
+    "nama": "KINDANG",
+    "nama_normal": "Kindang",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7302"
+  },
+  {
+    "id": "730210",
+    "kode": "73.02.10",
+    "kode_tanpa_titik": "730210",
+    "nama": "RILAUALE (RILAU ALE)",
+    "nama_normal": "Rilauale (rilau Ale)",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7302"
+  },
+  {
+    "id": "730202",
+    "kode": "73.02.02",
+    "kode_tanpa_titik": "730202",
+    "nama": "UJUNG BULU",
+    "nama_normal": "Ujung Bulu",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7302"
+  },
+  {
+    "id": "730209",
+    "kode": "73.02.09",
+    "kode_tanpa_titik": "730209",
+    "nama": "UJUNGLOE (UJUNG LOE)",
+    "nama_normal": "Ujungloe (ujung Loe)",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7302"
+  }
+]

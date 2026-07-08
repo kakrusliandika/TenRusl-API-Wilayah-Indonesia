@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3578181001",
+    "kode": "35.78.18.1001",
+    "kode_tanpa_titik": "3578181001",
+    "nama": "BANGKINGAN",
+    "nama_normal": "Bangkingan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357818",
+    "pos_code": "60214"
+  },
+  {
+    "id": "3578181002",
+    "kode": "35.78.18.1002",
+    "kode_tanpa_titik": "3578181002",
+    "nama": "JERUK",
+    "nama_normal": "Jeruk",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357818",
+    "pos_code": "60212"
+  },
+  {
+    "id": "3578181003",
+    "kode": "35.78.18.1003",
+    "kode_tanpa_titik": "3578181003",
+    "nama": "LAKARSANTRI (LAKAR SANTRI)",
+    "nama_normal": "Lakarsantri (lakar Santri)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357818",
+    "pos_code": "60211"
+  },
+  {
+    "id": "3578181004",
+    "kode": "35.78.18.1004",
+    "kode_tanpa_titik": "3578181004",
+    "nama": "LIDAH KULON",
+    "nama_normal": "Lidah Kulon",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357818",
+    "pos_code": "60213"
+  },
+  {
+    "id": "3578181005",
+    "kode": "35.78.18.1005",
+    "kode_tanpa_titik": "3578181005",
+    "nama": "LIDAH WETAN",
+    "nama_normal": "Lidah Wetan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357818",
+    "pos_code": "60213"
+  },
+  {
+    "id": "3578181006",
+    "kode": "35.78.18.1006",
+    "kode_tanpa_titik": "3578181006",
+    "nama": "SUMUR WELUT",
+    "nama_normal": "Sumur Welut",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357818",
+    "pos_code": "60215"
+  }
+]

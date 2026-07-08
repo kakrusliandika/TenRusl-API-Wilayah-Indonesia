@@ -1,0 +1,102 @@
+[
+  {
+    "id": "5206",
+    "kode": "52.06",
+    "kode_tanpa_titik": "5206",
+    "nama": "BIMA",
+    "nama_normal": "Bima",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "52"
+  },
+  {
+    "id": "5272",
+    "kode": "52.72",
+    "kode_tanpa_titik": "5272",
+    "nama": "BIMA",
+    "nama_normal": "Bima",
+    "jenis": "kota",
+    "level": "kabupaten",
+    "provinsi_id": "52"
+  },
+  {
+    "id": "5204",
+    "kode": "52.04",
+    "kode_tanpa_titik": "5204",
+    "nama": "SUMBAWA",
+    "nama_normal": "Sumbawa",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "52"
+  },
+  {
+    "id": "5207",
+    "kode": "52.07",
+    "kode_tanpa_titik": "5207",
+    "nama": "SUMBAWA BARAT",
+    "nama_normal": "Sumbawa Barat",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "52"
+  },
+  {
+    "id": "5205",
+    "kode": "52.05",
+    "kode_tanpa_titik": "5205",
+    "nama": "DOMPU",
+    "nama_normal": "Dompu",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "52"
+  },
+  {
+    "id": "5201",
+    "kode": "52.01",
+    "kode_tanpa_titik": "5201",
+    "nama": "LOMBOK BARAT",
+    "nama_normal": "Lombok Barat",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "52"
+  },
+  {
+    "id": "5202",
+    "kode": "52.02",
+    "kode_tanpa_titik": "5202",
+    "nama": "LOMBOK TENGAH",
+    "nama_normal": "Lombok Tengah",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "52"
+  },
+  {
+    "id": "5203",
+    "kode": "52.03",
+    "kode_tanpa_titik": "5203",
+    "nama": "LOMBOK TIMUR",
+    "nama_normal": "Lombok Timur",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "52"
+  },
+  {
+    "id": "5208",
+    "kode": "52.08",
+    "kode_tanpa_titik": "5208",
+    "nama": "LOMBOK UTARA",
+    "nama_normal": "Lombok Utara",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "52"
+  },
+  {
+    "id": "5271",
+    "kode": "52.71",
+    "kode_tanpa_titik": "5271",
+    "nama": "MATARAM",
+    "nama_normal": "Mataram",
+    "jenis": "kota",
+    "level": "kabupaten",
+    "provinsi_id": "52"
+  }
+]

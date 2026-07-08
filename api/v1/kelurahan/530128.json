@@ -1,0 +1,54 @@
+[
+  {
+    "id": "5301282002",
+    "kode": "53.01.28.2002",
+    "kode_tanpa_titik": "5301282002",
+    "nama": "NONBAUN",
+    "nama_normal": "Nonbaun",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5301",
+    "kecamatan_id": "530128",
+    "pos_code": "85220"
+  },
+  {
+    "id": "5301282003",
+    "kode": "53.01.28.2003",
+    "kode_tanpa_titik": "5301282003",
+    "nama": "NUNSAEN",
+    "nama_normal": "Nunsaen",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5301",
+    "kecamatan_id": "530128",
+    "pos_code": "85220"
+  },
+  {
+    "id": "5301282001",
+    "kode": "53.01.28.2001",
+    "kode_tanpa_titik": "5301282001",
+    "nama": "OELBITENO",
+    "nama_normal": "Oelbiteno",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5301",
+    "kecamatan_id": "530128",
+    "pos_code": "85220"
+  },
+  {
+    "id": "5301282004",
+    "kode": "53.01.28.2004",
+    "kode_tanpa_titik": "5301282004",
+    "nama": "PASSI",
+    "nama_normal": "Passi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5301",
+    "kecamatan_id": "530128",
+    "pos_code": "85220"
+  }
+]

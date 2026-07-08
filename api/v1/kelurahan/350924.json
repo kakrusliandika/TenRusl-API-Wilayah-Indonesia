@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3509242002",
+    "kode": "35.09.24.2002",
+    "kode_tanpa_titik": "3509242002",
+    "nama": "BEDADUNG",
+    "nama_normal": "Bedadung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350924",
+    "pos_code": "68181"
+  },
+  {
+    "id": "3509242006",
+    "kode": "35.09.24.2006",
+    "kode_tanpa_titik": "3509242006",
+    "nama": "JATIAN",
+    "nama_normal": "Jatian",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350924",
+    "pos_code": "68181"
+  },
+  {
+    "id": "3509242005",
+    "kode": "35.09.24.2005",
+    "kode_tanpa_titik": "3509242005",
+    "nama": "KERTOSARI",
+    "nama_normal": "Kertosari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350924",
+    "pos_code": "68181"
+  },
+  {
+    "id": "3509242007",
+    "kode": "35.09.24.2007",
+    "kode_tanpa_titik": "3509242007",
+    "nama": "PAKUSARI",
+    "nama_normal": "Pakusari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350924",
+    "pos_code": "68181"
+  },
+  {
+    "id": "3509242001",
+    "kode": "35.09.24.2001",
+    "kode_tanpa_titik": "3509242001",
+    "nama": "PATEMON",
+    "nama_normal": "Patemon",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350924",
+    "pos_code": "68181"
+  },
+  {
+    "id": "3509242004",
+    "kode": "35.09.24.2004",
+    "kode_tanpa_titik": "3509242004",
+    "nama": "SUBO",
+    "nama_normal": "Subo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350924",
+    "pos_code": "68181"
+  },
+  {
+    "id": "3509242003",
+    "kode": "35.09.24.2003",
+    "kode_tanpa_titik": "3509242003",
+    "nama": "SUMBERPINANG (SUMBER PINANG)",
+    "nama_normal": "Sumberpinang (sumber Pinang)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3509",
+    "kecamatan_id": "350924",
+    "pos_code": "68181"
+  }
+]

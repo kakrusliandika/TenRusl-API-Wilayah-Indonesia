@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1408142004",
+    "kode": "14.08.14.2004",
+    "kode_tanpa_titik": "1408142004",
+    "nama": "BENAYAH",
+    "nama_normal": "Benayah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1408",
+    "kecamatan_id": "140814",
+    "pos_code": "28765"
+  },
+  {
+    "id": "1408142003",
+    "kode": "14.08.14.2003",
+    "kode_tanpa_titik": "1408142003",
+    "nama": "DOSAN",
+    "nama_normal": "Dosan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1408",
+    "kecamatan_id": "140814",
+    "pos_code": "28765"
+  },
+  {
+    "id": "1408142006",
+    "kode": "14.08.14.2006",
+    "kode_tanpa_titik": "1408142006",
+    "nama": "DUSUN PUSAKA",
+    "nama_normal": "Dusun Pusaka",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1408",
+    "kecamatan_id": "140814",
+    "pos_code": "28765"
+  },
+  {
+    "id": "1408142005",
+    "kode": "14.08.14.2005",
+    "kode_tanpa_titik": "1408142005",
+    "nama": "PEBADARAN",
+    "nama_normal": "Pebadaran",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1408",
+    "kecamatan_id": "140814",
+    "pos_code": "28765"
+  },
+  {
+    "id": "1408142007",
+    "kode": "14.08.14.2007",
+    "kode_tanpa_titik": "1408142007",
+    "nama": "PERINCIT",
+    "nama_normal": "Perincit",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1408",
+    "kecamatan_id": "140814",
+    "pos_code": "28765"
+  },
+  {
+    "id": "1408142001",
+    "kode": "14.08.14.2001",
+    "kode_tanpa_titik": "1408142001",
+    "nama": "SUNGAI BERBARI",
+    "nama_normal": "Sungai Berbari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1408",
+    "kecamatan_id": "140814",
+    "pos_code": "28765"
+  },
+  {
+    "id": "1408142002",
+    "kode": "14.08.14.2002",
+    "kode_tanpa_titik": "1408142002",
+    "nama": "SUNGAI LIMAU",
+    "nama_normal": "Sungai Limau",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1408",
+    "kecamatan_id": "140814",
+    "pos_code": "28765"
+  }
+]

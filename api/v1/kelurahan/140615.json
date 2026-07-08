@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1406152003",
+    "kode": "14.06.15.2003",
+    "kode_tanpa_titik": "1406152003",
+    "nama": "KEPAYANG (KEPAYAN)",
+    "nama_normal": "Kepayang (kepayan)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1406",
+    "kecamatan_id": "140615",
+    "pos_code": "28564"
+  },
+  {
+    "id": "1406152001",
+    "kode": "14.06.15.2001",
+    "kode_tanpa_titik": "1406152001",
+    "nama": "KEPENUHAN HULU",
+    "nama_normal": "Kepenuhan Hulu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1406",
+    "kecamatan_id": "140615",
+    "pos_code": "28564"
+  },
+  {
+    "id": "1406152005",
+    "kode": "14.06.15.2005",
+    "kode_tanpa_titik": "1406152005",
+    "nama": "KEPENUHAN JAYA",
+    "nama_normal": "Kepenuhan Jaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1406",
+    "kecamatan_id": "140615",
+    "pos_code": "28564"
+  },
+  {
+    "id": "1406152004",
+    "kode": "14.06.15.2004",
+    "kode_tanpa_titik": "1406152004",
+    "nama": "MUARA JAYA",
+    "nama_normal": "Muara Jaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1406",
+    "kecamatan_id": "140615",
+    "pos_code": "28564"
+  },
+  {
+    "id": "1406152002",
+    "kode": "14.06.15.2002",
+    "kode_tanpa_titik": "1406152002",
+    "nama": "PEKAN TEBIH",
+    "nama_normal": "Pekan Tebih",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1406",
+    "kecamatan_id": "140615",
+    "pos_code": "28564"
+  }
+]

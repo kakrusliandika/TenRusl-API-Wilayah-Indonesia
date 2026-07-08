@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1305162006",
+    "kode": "13.05.16.2006",
+    "kode_tanpa_titik": "1305162006",
+    "nama": "KAMPUANG TANJUANG KOTO MAMBANG SUNGAI",
+    "nama_normal": "Kampuang Tanjuang Koto Mambang Sungai",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1305",
+    "kecamatan_id": "130516",
+    "pos_code": "25574"
+  },
+  {
+    "id": "1305162001",
+    "kode": "13.05.16.2001",
+    "kode_tanpa_titik": "1305162001",
+    "nama": "SUNGAI DURIAN",
+    "nama_normal": "Sungai Durian",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1305",
+    "kecamatan_id": "130516",
+    "pos_code": "25574"
+  },
+  {
+    "id": "1305162002",
+    "kode": "13.05.16.2002",
+    "kode_tanpa_titik": "1305162002",
+    "nama": "TANDIKEK",
+    "nama_normal": "Tandikek",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1305",
+    "kecamatan_id": "130516",
+    "pos_code": "25574"
+  },
+  {
+    "id": "1305162005",
+    "kode": "13.05.16.2005",
+    "kode_tanpa_titik": "1305162005",
+    "nama": "TANDIKEK BARAT",
+    "nama_normal": "Tandikek Barat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1305",
+    "kecamatan_id": "130516",
+    "pos_code": "25574"
+  },
+  {
+    "id": "1305162004",
+    "kode": "13.05.16.2004",
+    "kode_tanpa_titik": "1305162004",
+    "nama": "TANDIKEK SELATAN",
+    "nama_normal": "Tandikek Selatan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1305",
+    "kecamatan_id": "130516",
+    "pos_code": "25574"
+  },
+  {
+    "id": "1305162003",
+    "kode": "13.05.16.2003",
+    "kode_tanpa_titik": "1305162003",
+    "nama": "TANDIKEK UTARA",
+    "nama_normal": "Tandikek Utara",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1305",
+    "kecamatan_id": "130516",
+    "pos_code": "25574"
+  }
+]

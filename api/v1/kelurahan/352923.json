@@ -1,0 +1,54 @@
+[
+  {
+    "id": "3529232004",
+    "kode": "35.29.23.2004",
+    "kode_tanpa_titik": "3529232004",
+    "nama": "KRAMIAN (KARAMIAN)",
+    "nama_normal": "Kramian (karamian)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3529",
+    "kecamatan_id": "352923",
+    "pos_code": "69492"
+  },
+  {
+    "id": "3529232003",
+    "kode": "35.29.23.2003",
+    "kode_tanpa_titik": "3529232003",
+    "nama": "MASAKAMBING",
+    "nama_normal": "Masakambing",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3529",
+    "kecamatan_id": "352923",
+    "pos_code": "69492"
+  },
+  {
+    "id": "3529232002",
+    "kode": "35.29.23.2002",
+    "kode_tanpa_titik": "3529232002",
+    "nama": "MASALIMA (MASSALIMA)",
+    "nama_normal": "Masalima (massalima)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3529",
+    "kecamatan_id": "352923",
+    "pos_code": "69492"
+  },
+  {
+    "id": "3529232001",
+    "kode": "35.29.23.2001",
+    "kode_tanpa_titik": "3529232001",
+    "nama": "SUKAJERUK",
+    "nama_normal": "Sukajeruk",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3529",
+    "kecamatan_id": "352923",
+    "pos_code": "69492"
+  }
+]

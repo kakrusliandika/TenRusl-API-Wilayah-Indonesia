@@ -1,0 +1,232 @@
+[
+  {
+    "id": "321602",
+    "kode": "32.16.02",
+    "kode_tanpa_titik": "321602",
+    "nama": "BABELAN",
+    "nama_normal": "Babelan",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216"
+  },
+  {
+    "id": "321616",
+    "kode": "32.16.16",
+    "kode_tanpa_titik": "321616",
+    "nama": "CABANGBUNGIN",
+    "nama_normal": "Cabangbungin",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216"
+  },
+  {
+    "id": "321622",
+    "kode": "32.16.22",
+    "kode_tanpa_titik": "321622",
+    "nama": "CIBARUSAH",
+    "nama_normal": "Cibarusah",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216"
+  },
+  {
+    "id": "321623",
+    "kode": "32.16.23",
+    "kode_tanpa_titik": "321623",
+    "nama": "BOJONGMANGU",
+    "nama_normal": "Bojongmangu",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216"
+  },
+  {
+    "id": "321608",
+    "kode": "32.16.08",
+    "kode_tanpa_titik": "321608",
+    "nama": "CIKARANG BARAT",
+    "nama_normal": "Cikarang Barat",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216"
+  },
+  {
+    "id": "321620",
+    "kode": "32.16.20",
+    "kode_tanpa_titik": "321620",
+    "nama": "CIKARANG PUSAT",
+    "nama_normal": "Cikarang Pusat",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216"
+  },
+  {
+    "id": "321619",
+    "kode": "32.16.19",
+    "kode_tanpa_titik": "321619",
+    "nama": "CIKARANG SELATAN",
+    "nama_normal": "Cikarang Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216"
+  },
+  {
+    "id": "321611",
+    "kode": "32.16.11",
+    "kode_tanpa_titik": "321611",
+    "nama": "CIKARANG TIMUR",
+    "nama_normal": "Cikarang Timur",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216"
+  },
+  {
+    "id": "321609",
+    "kode": "32.16.09",
+    "kode_tanpa_titik": "321609",
+    "nama": "CIKARANG UTARA",
+    "nama_normal": "Cikarang Utara",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216"
+  },
+  {
+    "id": "321607",
+    "kode": "32.16.07",
+    "kode_tanpa_titik": "321607",
+    "nama": "CIBITUNG",
+    "nama_normal": "Cibitung",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216"
+  },
+  {
+    "id": "321610",
+    "kode": "32.16.10",
+    "kode_tanpa_titik": "321610",
+    "nama": "KARANG BAHAGIA (KARANGBAHAGIA)",
+    "nama_normal": "Karang Bahagia (karangbahagia)",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216"
+  },
+  {
+    "id": "321612",
+    "kode": "32.16.12",
+    "kode_tanpa_titik": "321612",
+    "nama": "KEDUNG WARINGIN",
+    "nama_normal": "Kedung Waringin",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216"
+  },
+  {
+    "id": "321613",
+    "kode": "32.16.13",
+    "kode_tanpa_titik": "321613",
+    "nama": "PEBAYURAN",
+    "nama_normal": "Pebayuran",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216"
+  },
+  {
+    "id": "321617",
+    "kode": "32.16.17",
+    "kode_tanpa_titik": "321617",
+    "nama": "MUARAGEMBONG (MUARA GEMBONG)",
+    "nama_normal": "Muaragembong (muara Gembong)",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216"
+  },
+  {
+    "id": "321614",
+    "kode": "32.16.14",
+    "kode_tanpa_titik": "321614",
+    "nama": "SUKAKARYA",
+    "nama_normal": "Sukakarya",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216"
+  },
+  {
+    "id": "321618",
+    "kode": "32.16.18",
+    "kode_tanpa_titik": "321618",
+    "nama": "SETU",
+    "nama_normal": "Setu",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216"
+  },
+  {
+    "id": "321604",
+    "kode": "32.16.04",
+    "kode_tanpa_titik": "321604",
+    "nama": "TAMBELANG",
+    "nama_normal": "Tambelang",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216"
+  },
+  {
+    "id": "321621",
+    "kode": "32.16.21",
+    "kode_tanpa_titik": "321621",
+    "nama": "SERANG BARU",
+    "nama_normal": "Serang Baru",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216"
+  },
+  {
+    "id": "321601",
+    "kode": "32.16.01",
+    "kode_tanpa_titik": "321601",
+    "nama": "TARUMAJAYA",
+    "nama_normal": "Tarumajaya",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216"
+  },
+  {
+    "id": "321615",
+    "kode": "32.16.15",
+    "kode_tanpa_titik": "321615",
+    "nama": "SUKATANI",
+    "nama_normal": "Sukatani",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216"
+  },
+  {
+    "id": "321606",
+    "kode": "32.16.06",
+    "kode_tanpa_titik": "321606",
+    "nama": "TAMBUN SELATAN",
+    "nama_normal": "Tambun Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216"
+  },
+  {
+    "id": "321605",
+    "kode": "32.16.05",
+    "kode_tanpa_titik": "321605",
+    "nama": "TAMBUN UTARA",
+    "nama_normal": "Tambun Utara",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216"
+  },
+  {
+    "id": "321603",
+    "kode": "32.16.03",
+    "kode_tanpa_titik": "321603",
+    "nama": "SUKAWANGI",
+    "nama_normal": "Sukawangi",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3216"
+  }
+]

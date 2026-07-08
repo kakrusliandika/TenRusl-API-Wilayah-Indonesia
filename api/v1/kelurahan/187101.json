@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1871011003",
+    "kode": "18.71.01.1003",
+    "kode_tanpa_titik": "1871011003",
+    "nama": "KEDATON",
+    "nama_normal": "Kedaton",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187101",
+    "pos_code": "35141"
+  },
+  {
+    "id": "1871011010",
+    "kode": "18.71.01.1010",
+    "kode_tanpa_titik": "1871011010",
+    "nama": "PENENGAHAN",
+    "nama_normal": "Penengahan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187101",
+    "pos_code": "35112"
+  },
+  {
+    "id": "1871011012",
+    "kode": "18.71.01.1012",
+    "kode_tanpa_titik": "1871011012",
+    "nama": "PENENGAHAN RAYA",
+    "nama_normal": "Penengahan Raya",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187101",
+    "pos_code": "35112"
+  },
+  {
+    "id": "1871011006",
+    "kode": "18.71.01.1006",
+    "kode_tanpa_titik": "1871011006",
+    "nama": "SIDODADI",
+    "nama_normal": "Sidodadi",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187101",
+    "pos_code": "35147"
+  },
+  {
+    "id": "1871011005",
+    "kode": "18.71.01.1005",
+    "kode_tanpa_titik": "1871011005",
+    "nama": "SUKAMENANTI",
+    "nama_normal": "Sukamenanti",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187101",
+    "pos_code": "35146"
+  },
+  {
+    "id": "1871011009",
+    "kode": "18.71.01.1009",
+    "kode_tanpa_titik": "1871011009",
+    "nama": "SUKAMENANTI BARU",
+    "nama_normal": "Sukamenanti Baru",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187101",
+    "pos_code": "35146"
+  },
+  {
+    "id": "1871011004",
+    "kode": "18.71.01.1004",
+    "kode_tanpa_titik": "1871011004",
+    "nama": "SURABAYA",
+    "nama_normal": "Surabaya",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1871",
+    "kecamatan_id": "187101",
+    "pos_code": "35148"
+  }
+]

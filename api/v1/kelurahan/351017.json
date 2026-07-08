@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3510171002",
+    "kode": "35.10.17.1002",
+    "kode_tanpa_titik": "3510171002",
+    "nama": "BOYOLANGU",
+    "nama_normal": "Boyolangu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3510",
+    "kecamatan_id": "351017",
+    "pos_code": "68424"
+  },
+  {
+    "id": "3510171005",
+    "kode": "35.10.17.1005",
+    "kode_tanpa_titik": "3510171005",
+    "nama": "GIRI",
+    "nama_normal": "Giri",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3510",
+    "kecamatan_id": "351017",
+    "pos_code": "68423"
+  },
+  {
+    "id": "3510172006",
+    "kode": "35.10.17.2006",
+    "kode_tanpa_titik": "3510172006",
+    "nama": "GROGOL",
+    "nama_normal": "Grogol",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3510",
+    "kecamatan_id": "351017",
+    "pos_code": "68425"
+  },
+  {
+    "id": "3510172001",
+    "kode": "35.10.17.2001",
+    "kode_tanpa_titik": "3510172001",
+    "nama": "JAMBESARI",
+    "nama_normal": "Jambesari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3510",
+    "kecamatan_id": "351017",
+    "pos_code": "68425"
+  },
+  {
+    "id": "3510171003",
+    "kode": "35.10.17.1003",
+    "kode_tanpa_titik": "3510171003",
+    "nama": "MOJOPANGGUNG",
+    "nama_normal": "Mojopanggung",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3510",
+    "kecamatan_id": "351017",
+    "pos_code": "68425"
+  },
+  {
+    "id": "3510171004",
+    "kode": "35.10.17.1004",
+    "kode_tanpa_titik": "3510171004",
+    "nama": "PENATABAN",
+    "nama_normal": "Penataban",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3510",
+    "kecamatan_id": "351017",
+    "pos_code": "68422"
+  }
+]

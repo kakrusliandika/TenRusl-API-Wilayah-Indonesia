@@ -1,0 +1,80 @@
+[
+  {
+    "id": "7601011006",
+    "kode": "76.01.01.1006",
+    "kode_tanpa_titik": "7601011006",
+    "nama": "BAMBALAMOTU",
+    "nama_normal": "Bambalamotu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601",
+    "kecamatan_id": "760101",
+    "pos_code": "91575"
+  },
+  {
+    "id": "7601012008",
+    "kode": "76.01.01.2008",
+    "kode_tanpa_titik": "7601012008",
+    "nama": "KALOLA",
+    "nama_normal": "Kalola",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601",
+    "kecamatan_id": "760101",
+    "pos_code": "91575"
+  },
+  {
+    "id": "7601012007",
+    "kode": "76.01.01.2007",
+    "kode_tanpa_titik": "7601012007",
+    "nama": "PANGIANG",
+    "nama_normal": "Pangiang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601",
+    "kecamatan_id": "760101",
+    "pos_code": "91575"
+  },
+  {
+    "id": "7601012003",
+    "kode": "76.01.01.2003",
+    "kode_tanpa_titik": "7601012003",
+    "nama": "POLEWALI",
+    "nama_normal": "Polewali",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601",
+    "kecamatan_id": "760101",
+    "pos_code": "91575"
+  },
+  {
+    "id": "7601012004",
+    "kode": "76.01.01.2004",
+    "kode_tanpa_titik": "7601012004",
+    "nama": "RANDOMAYANG",
+    "nama_normal": "Randomayang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601",
+    "kecamatan_id": "760101",
+    "pos_code": "91575"
+  },
+  {
+    "id": "7601012009",
+    "kode": "76.01.01.2009",
+    "kode_tanpa_titik": "7601012009",
+    "nama": "WULAI",
+    "nama_normal": "Wulai",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601",
+    "kecamatan_id": "760101",
+    "pos_code": "91575"
+  }
+]

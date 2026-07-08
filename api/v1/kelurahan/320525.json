@@ -1,0 +1,54 @@
+[
+  {
+    "id": "3205252001",
+    "kode": "32.05.25.2001",
+    "kode_tanpa_titik": "3205252001",
+    "nama": "CIHURIP",
+    "nama_normal": "Cihurip",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3205",
+    "kecamatan_id": "320525",
+    "pos_code": "44173"
+  },
+  {
+    "id": "3205252002",
+    "kode": "32.05.25.2002",
+    "kode_tanpa_titik": "3205252002",
+    "nama": "CISANGKAL",
+    "nama_normal": "Cisangkal",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3205",
+    "kecamatan_id": "320525",
+    "pos_code": "44173"
+  },
+  {
+    "id": "3205252004",
+    "kode": "32.05.25.2004",
+    "kode_tanpa_titik": "3205252004",
+    "nama": "JAYAMUKTI",
+    "nama_normal": "Jayamukti",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3205",
+    "kecamatan_id": "320525",
+    "pos_code": "44173"
+  },
+  {
+    "id": "3205252003",
+    "kode": "32.05.25.2003",
+    "kode_tanpa_titik": "3205252003",
+    "nama": "MEKARWANGI",
+    "nama_normal": "Mekarwangi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3205",
+    "kecamatan_id": "320525",
+    "pos_code": "44173"
+  }
+]

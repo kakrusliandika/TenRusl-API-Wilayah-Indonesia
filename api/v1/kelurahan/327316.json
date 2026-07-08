@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3273161003",
+    "kode": "32.73.16.1003",
+    "kode_tanpa_titik": "3273161003",
+    "nama": "BABAKAN SURABAYA",
+    "nama_normal": "Babakan Surabaya",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327316",
+    "pos_code": "40281"
+  },
+  {
+    "id": "3273161005",
+    "kode": "32.73.16.1005",
+    "kode_tanpa_titik": "3273161005",
+    "nama": "BABAKANSARI (BABAKAN SARI)",
+    "nama_normal": "Babakansari (babakan Sari)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327316",
+    "pos_code": "40283"
+  },
+  {
+    "id": "3273161004",
+    "kode": "32.73.16.1004",
+    "kode_tanpa_titik": "3273161004",
+    "nama": "CICAHEUM",
+    "nama_normal": "Cicaheum",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327316",
+    "pos_code": "40282"
+  },
+  {
+    "id": "3273161006",
+    "kode": "32.73.16.1006",
+    "kode_tanpa_titik": "3273161006",
+    "nama": "KEBON KANGKUNG",
+    "nama_normal": "Kebon Kangkung",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327316",
+    "pos_code": "40284"
+  },
+  {
+    "id": "3273161002",
+    "kode": "32.73.16.1002",
+    "kode_tanpa_titik": "3273161002",
+    "nama": "KEBUN JAYANTI",
+    "nama_normal": "Kebun Jayanti",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327316",
+    "pos_code": "40281"
+  },
+  {
+    "id": "3273161001",
+    "kode": "32.73.16.1001",
+    "kode_tanpa_titik": "3273161001",
+    "nama": "SUKAPURA",
+    "nama_normal": "Sukapura",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327316",
+    "pos_code": "40285"
+  }
+]

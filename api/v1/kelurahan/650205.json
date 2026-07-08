@@ -1,0 +1,67 @@
+[
+  {
+    "id": "6502052002",
+    "kode": "65.02.05.2002",
+    "kode_tanpa_titik": "6502052002",
+    "nama": "NAWANG BARU",
+    "nama_normal": "Nawang Baru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6502",
+    "kecamatan_id": "650205",
+    "pos_code": "77572"
+  },
+  {
+    "id": "6502052004",
+    "kode": "65.02.05.2004",
+    "kode_tanpa_titik": "6502052004",
+    "nama": "LONG BETAOH",
+    "nama_normal": "Long Betaoh",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6502",
+    "kecamatan_id": "650205",
+    "pos_code": "77572"
+  },
+  {
+    "id": "6502052001",
+    "kode": "65.02.05.2001",
+    "kode_tanpa_titik": "6502052001",
+    "nama": "LONG NAWANG",
+    "nama_normal": "Long Nawang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6502",
+    "kecamatan_id": "650205",
+    "pos_code": "77572"
+  },
+  {
+    "id": "6502052005",
+    "kode": "65.02.05.2005",
+    "kode_tanpa_titik": "6502052005",
+    "nama": "LONG PAYAU",
+    "nama_normal": "Long Payau",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6502",
+    "kecamatan_id": "650205",
+    "pos_code": "77572"
+  },
+  {
+    "id": "6502052003",
+    "kode": "65.02.05.2003",
+    "kode_tanpa_titik": "6502052003",
+    "nama": "LONG TEMUNYAT/TEMUYAT",
+    "nama_normal": "Long Temunyat/temuyat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6502",
+    "kecamatan_id": "650205",
+    "pos_code": "77572"
+  }
+]

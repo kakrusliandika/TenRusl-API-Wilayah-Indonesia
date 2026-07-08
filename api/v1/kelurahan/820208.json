@@ -1,0 +1,67 @@
+[
+  {
+    "id": "8202082001",
+    "kode": "82.02.08.2001",
+    "kode_tanpa_titik": "8202082001",
+    "nama": "BANEMO",
+    "nama_normal": "Banemo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8202",
+    "kecamatan_id": "820208",
+    "pos_code": "97856"
+  },
+  {
+    "id": "8202082003",
+    "kode": "82.02.08.2003",
+    "kode_tanpa_titik": "8202082003",
+    "nama": "BOBANE INDAH",
+    "nama_normal": "Bobane Indah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8202",
+    "kecamatan_id": "820208",
+    "pos_code": "97856"
+  },
+  {
+    "id": "8202082002",
+    "kode": "82.02.08.2002",
+    "kode_tanpa_titik": "8202082002",
+    "nama": "BOBANE JAYA",
+    "nama_normal": "Bobane Jaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8202",
+    "kecamatan_id": "820208",
+    "pos_code": "97856"
+  },
+  {
+    "id": "8202082004",
+    "kode": "82.02.08.2004",
+    "kode_tanpa_titik": "8202082004",
+    "nama": "MAREALA (MOREALA)",
+    "nama_normal": "Mareala (moreala)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8202",
+    "kecamatan_id": "820208",
+    "pos_code": "97856"
+  },
+  {
+    "id": "8202082005",
+    "kode": "82.02.08.2005",
+    "kode_tanpa_titik": "8202082005",
+    "nama": "SIBENPOPE (SIBENPOPO)",
+    "nama_normal": "Sibenpope (sibenpopo)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8202",
+    "kecamatan_id": "820208",
+    "pos_code": "97856"
+  }
+]

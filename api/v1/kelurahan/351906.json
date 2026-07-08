@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3519062002",
+    "kode": "35.19.06.2002",
+    "kode_tanpa_titik": "3519062002",
+    "nama": "DURENAN",
+    "nama_normal": "Durenan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3519",
+    "kecamatan_id": "351906",
+    "pos_code": "63156"
+  },
+  {
+    "id": "3519062005",
+    "kode": "35.19.06.2005",
+    "kode_tanpa_titik": "3519062005",
+    "nama": "GEMARANG",
+    "nama_normal": "Gemarang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3519",
+    "kecamatan_id": "351906",
+    "pos_code": "63156"
+  },
+  {
+    "id": "3519062007",
+    "kode": "35.19.06.2007",
+    "kode_tanpa_titik": "3519062007",
+    "nama": "NAMPU",
+    "nama_normal": "Nampu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3519",
+    "kecamatan_id": "351906",
+    "pos_code": "63156"
+  },
+  {
+    "id": "3519062006",
+    "kode": "35.19.06.2006",
+    "kode_tanpa_titik": "3519062006",
+    "nama": "SEBAYI",
+    "nama_normal": "Sebayi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3519",
+    "kecamatan_id": "351906",
+    "pos_code": "63156"
+  },
+  {
+    "id": "3519062004",
+    "kode": "35.19.06.2004",
+    "kode_tanpa_titik": "3519062004",
+    "nama": "TAWANGREJO",
+    "nama_normal": "Tawangrejo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3519",
+    "kecamatan_id": "351906",
+    "pos_code": "63156"
+  },
+  {
+    "id": "3519062003",
+    "kode": "35.19.06.2003",
+    "kode_tanpa_titik": "3519062003",
+    "nama": "WINONG",
+    "nama_normal": "Winong",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3519",
+    "kecamatan_id": "351906",
+    "pos_code": "63156"
+  },
+  {
+    "id": "3519062001",
+    "kode": "35.19.06.2001",
+    "kode_tanpa_titik": "3519062001",
+    "nama": "BATOK",
+    "nama_normal": "Batok",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3519",
+    "kecamatan_id": "351906",
+    "pos_code": "63156"
+  }
+]

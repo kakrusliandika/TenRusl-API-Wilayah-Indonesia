@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1674011011",
+    "kode": "16.74.01.1011",
+    "kode_tanpa_titik": "1674011011",
+    "nama": "GUNUNG KEMALA",
+    "nama_normal": "Gunung Kemala",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1674",
+    "kecamatan_id": "167401",
+    "pos_code": "31122"
+  },
+  {
+    "id": "1674011009",
+    "kode": "16.74.01.1009",
+    "kode_tanpa_titik": "1674011009",
+    "nama": "MUNTANG TAPUS",
+    "nama_normal": "Muntang Tapus",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1674",
+    "kecamatan_id": "167401",
+    "pos_code": "31121"
+  },
+  {
+    "id": "1674011007",
+    "kode": "16.74.01.1007",
+    "kode_tanpa_titik": "1674011007",
+    "nama": "PATIH GALUNG",
+    "nama_normal": "Patih Galung",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1674",
+    "kecamatan_id": "167401",
+    "pos_code": "31127"
+  },
+  {
+    "id": "1674011012",
+    "kode": "16.74.01.1012",
+    "kode_tanpa_titik": "1674011012",
+    "nama": "PAYUPUTAT (PAYU PUTAT)",
+    "nama_normal": "Payuputat (payu Putat)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1674",
+    "kecamatan_id": "167401",
+    "pos_code": "31141"
+  },
+  {
+    "id": "1674011001",
+    "kode": "16.74.01.1001",
+    "kode_tanpa_titik": "1674011001",
+    "nama": "PRABUMULIH",
+    "nama_normal": "Prabumulih",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1674",
+    "kecamatan_id": "167401",
+    "pos_code": "31123"
+  },
+  {
+    "id": "1674012013",
+    "kode": "16.74.01.2013",
+    "kode_tanpa_titik": "1674012013",
+    "nama": "TANJUNG TELANG",
+    "nama_normal": "Tanjung Telang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1674",
+    "kecamatan_id": "167401",
+    "pos_code": "31146"
+  },
+  {
+    "id": "1674011014",
+    "kode": "16.74.01.1014",
+    "kode_tanpa_titik": "1674011014",
+    "nama": "TEBING TANAH PUTEH",
+    "nama_normal": "Tebing Tanah Puteh",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1674",
+    "kecamatan_id": "167401",
+    "pos_code": "31127"
+  }
+]

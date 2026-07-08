@@ -1,0 +1,272 @@
+[
+  {
+    "id": "110826",
+    "kode": "11.08.26",
+    "kode_tanpa_titik": "110826",
+    "nama": "BANDA BARO",
+    "nama_normal": "Banda Baro",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1108"
+  },
+  {
+    "id": "110801",
+    "kode": "11.08.01",
+    "kode_tanpa_titik": "110801",
+    "nama": "BAKTIYA",
+    "nama_normal": "Baktiya",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1108"
+  },
+  {
+    "id": "110819",
+    "kode": "11.08.19",
+    "kode_tanpa_titik": "110819",
+    "nama": "BAKTIYA BARAT",
+    "nama_normal": "Baktiya Barat",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1108"
+  },
+  {
+    "id": "110825",
+    "kode": "11.08.25",
+    "kode_tanpa_titik": "110825",
+    "nama": "GEUREDONG PASE",
+    "nama_normal": "Geuredong Pase",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1108"
+  },
+  {
+    "id": "110802",
+    "kode": "11.08.02",
+    "kode_tanpa_titik": "110802",
+    "nama": "DEWANTARA",
+    "nama_normal": "Dewantara",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1108"
+  },
+  {
+    "id": "110817",
+    "kode": "11.08.17",
+    "kode_tanpa_titik": "110817",
+    "nama": "COT GIREK",
+    "nama_normal": "Cot Girek",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1108"
+  },
+  {
+    "id": "110805",
+    "kode": "11.08.05",
+    "kode_tanpa_titik": "110805",
+    "nama": "MATANGKULI",
+    "nama_normal": "Matangkuli",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1108"
+  },
+  {
+    "id": "110818",
+    "kode": "11.08.18",
+    "kode_tanpa_titik": "110818",
+    "nama": "LANGKAHAN",
+    "nama_normal": "Langkahan",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1108"
+  },
+  {
+    "id": "110823",
+    "kode": "11.08.23",
+    "kode_tanpa_titik": "110823",
+    "nama": "LAPANG",
+    "nama_normal": "Lapang",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1108"
+  },
+  {
+    "id": "110807",
+    "kode": "11.08.07",
+    "kode_tanpa_titik": "110807",
+    "nama": "MEURAH MULIA",
+    "nama_normal": "Meurah Mulia",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1108"
+  },
+  {
+    "id": "110803",
+    "kode": "11.08.03",
+    "kode_tanpa_titik": "110803",
+    "nama": "KUTA MAKMUR",
+    "nama_normal": "Kuta Makmur",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1108"
+  },
+  {
+    "id": "110806",
+    "kode": "11.08.06",
+    "kode_tanpa_titik": "110806",
+    "nama": "MUARA BATU",
+    "nama_normal": "Muara Batu",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1108"
+  },
+  {
+    "id": "110821",
+    "kode": "11.08.21",
+    "kode_tanpa_titik": "110821",
+    "nama": "NIBONG",
+    "nama_normal": "Nibong",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1108"
+  },
+  {
+    "id": "110804",
+    "kode": "11.08.04",
+    "kode_tanpa_titik": "110804",
+    "nama": "LHOKSUKON",
+    "nama_normal": "Lhoksukon",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1108"
+  },
+  {
+    "id": "110816",
+    "kode": "11.08.16",
+    "kode_tanpa_titik": "110816",
+    "nama": "NISAM",
+    "nama_normal": "Nisam",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1108"
+  },
+  {
+    "id": "110827",
+    "kode": "11.08.27",
+    "kode_tanpa_titik": "110827",
+    "nama": "NISAM ANTARA",
+    "nama_normal": "Nisam Antara",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1108"
+  },
+  {
+    "id": "110820",
+    "kode": "11.08.20",
+    "kode_tanpa_titik": "110820",
+    "nama": "PAYA BAKONG",
+    "nama_normal": "Paya Bakong",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1108"
+  },
+  {
+    "id": "110824",
+    "kode": "11.08.24",
+    "kode_tanpa_titik": "110824",
+    "nama": "PIRAK TIMUR",
+    "nama_normal": "Pirak Timur",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1108"
+  },
+  {
+    "id": "110815",
+    "kode": "11.08.15",
+    "kode_tanpa_titik": "110815",
+    "nama": "SAWANG",
+    "nama_normal": "Sawang",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1108"
+  },
+  {
+    "id": "110808",
+    "kode": "11.08.08",
+    "kode_tanpa_titik": "110808",
+    "nama": "SAMUDERA",
+    "nama_normal": "Samudera",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1108"
+  },
+  {
+    "id": "110809",
+    "kode": "11.08.09",
+    "kode_tanpa_titik": "110809",
+    "nama": "SEUNUDDON (SEUNUDON)",
+    "nama_normal": "Seunuddon (seunudon)",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1108"
+  },
+  {
+    "id": "110814",
+    "kode": "11.08.14",
+    "kode_tanpa_titik": "110814",
+    "nama": "T. JAMBO AYE (TANAH JAMBO AYE)",
+    "nama_normal": "T. Jambo Aye (tanah Jambo Aye)",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1108"
+  },
+  {
+    "id": "110822",
+    "kode": "11.08.22",
+    "kode_tanpa_titik": "110822",
+    "nama": "SIMPANG KRAMAT (KERAMAT)",
+    "nama_normal": "Simpang Kramat (keramat)",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1108"
+  },
+  {
+    "id": "110812",
+    "kode": "11.08.12",
+    "kode_tanpa_titik": "110812",
+    "nama": "TANAH LUAS",
+    "nama_normal": "Tanah Luas",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1108"
+  },
+  {
+    "id": "110810",
+    "kode": "11.08.10",
+    "kode_tanpa_titik": "110810",
+    "nama": "SYAMTALIRA ARON",
+    "nama_normal": "Syamtalira Aron",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1108"
+  },
+  {
+    "id": "110811",
+    "kode": "11.08.11",
+    "kode_tanpa_titik": "110811",
+    "nama": "SYAMTALIRA BAYU",
+    "nama_normal": "Syamtalira Bayu",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1108"
+  },
+  {
+    "id": "110813",
+    "kode": "11.08.13",
+    "kode_tanpa_titik": "110813",
+    "nama": "TANAH PASIR",
+    "nama_normal": "Tanah Pasir",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1108"
+  }
+]

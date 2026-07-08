@@ -1,0 +1,80 @@
+[
+  {
+    "id": "9601482006",
+    "kode": "96.01.48.2006",
+    "kode_tanpa_titik": "9601482006",
+    "nama": "KLAGELE",
+    "nama_normal": "Klagele",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960148",
+    "pos_code": "98458"
+  },
+  {
+    "id": "9601482004",
+    "kode": "96.01.48.2004",
+    "kode_tanpa_titik": "9601482004",
+    "nama": "KLAMEDE",
+    "nama_normal": "Klamede",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960148",
+    "pos_code": "98458"
+  },
+  {
+    "id": "9601482001",
+    "kode": "96.01.48.2001",
+    "kode_tanpa_titik": "9601482001",
+    "nama": "SAENGKEDUK",
+    "nama_normal": "Saengkeduk",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960148",
+    "pos_code": "98458"
+  },
+  {
+    "id": "9601482005",
+    "kode": "96.01.48.2005",
+    "kode_tanpa_titik": "9601482005",
+    "nama": "SAMBATIE",
+    "nama_normal": "Sambatie",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960148",
+    "pos_code": "98458"
+  },
+  {
+    "id": "9601482002",
+    "kode": "96.01.48.2002",
+    "kode_tanpa_titik": "9601482002",
+    "nama": "SELEKOBO",
+    "nama_normal": "Selekobo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960148",
+    "pos_code": "98458"
+  },
+  {
+    "id": "9601482003",
+    "kode": "96.01.48.2003",
+    "kode_tanpa_titik": "9601482003",
+    "nama": "SUYE",
+    "nama_normal": "Suye",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9601",
+    "kecamatan_id": "960148",
+    "pos_code": "98458"
+  }
+]

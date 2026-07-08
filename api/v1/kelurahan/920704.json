@@ -1,0 +1,54 @@
+[
+  {
+    "id": "9207042010",
+    "kode": "92.07.04.2010",
+    "kode_tanpa_titik": "9207042010",
+    "nama": "ISSUI",
+    "nama_normal": "Issui",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9207",
+    "kecamatan_id": "920704",
+    "pos_code": "98347"
+  },
+  {
+    "id": "9207042009",
+    "kode": "92.07.04.2009",
+    "kode_tanpa_titik": "9207042009",
+    "nama": "KABOUW",
+    "nama_normal": "Kabouw",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9207",
+    "kecamatan_id": "920704",
+    "pos_code": "98347"
+  },
+  {
+    "id": "9207042015",
+    "kode": "92.07.04.2015",
+    "kode_tanpa_titik": "9207042015",
+    "nama": "KAIBI",
+    "nama_normal": "Kaibi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9207",
+    "kecamatan_id": "920704",
+    "pos_code": "98347"
+  },
+  {
+    "id": "9207042002",
+    "kode": "92.07.04.2002",
+    "kode_tanpa_titik": "9207042002",
+    "nama": "WONDIBOY",
+    "nama_normal": "Wondiboy",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9207",
+    "kecamatan_id": "920704",
+    "pos_code": "98347"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "7472021003",
+    "kode": "74.72.02.1003",
+    "kode_tanpa_titik": "7472021003",
+    "nama": "BATARAGURU",
+    "nama_normal": "Bataraguru",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7472",
+    "kecamatan_id": "747202",
+    "pos_code": "93714"
+  },
+  {
+    "id": "7472021005",
+    "kode": "74.72.02.1005",
+    "kode_tanpa_titik": "7472021005",
+    "nama": "BATULO",
+    "nama_normal": "Batulo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7472",
+    "kecamatan_id": "747202",
+    "pos_code": "93717"
+  },
+  {
+    "id": "7472021011",
+    "kode": "74.72.02.1011",
+    "kode_tanpa_titik": "7472021011",
+    "nama": "BUKIT WOLIO INDAH",
+    "nama_normal": "Bukit Wolio Indah",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7472",
+    "kecamatan_id": "747202",
+    "pos_code": "93711"
+  },
+  {
+    "id": "7472021007",
+    "kode": "74.72.02.1007",
+    "kode_tanpa_titik": "7472021007",
+    "nama": "KADOLO KATAPI",
+    "nama_normal": "Kadolo Katapi",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7472",
+    "kecamatan_id": "747202",
+    "pos_code": "93715"
+  },
+  {
+    "id": "7472021002",
+    "kode": "74.72.02.1002",
+    "kode_tanpa_titik": "7472021002",
+    "nama": "TOMBA",
+    "nama_normal": "Tomba",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7472",
+    "kecamatan_id": "747202",
+    "pos_code": "93712"
+  },
+  {
+    "id": "7472021001",
+    "kode": "74.72.02.1001",
+    "kode_tanpa_titik": "7472021001",
+    "nama": "WALE",
+    "nama_normal": "Wale",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7472",
+    "kecamatan_id": "747202",
+    "pos_code": "93711"
+  },
+  {
+    "id": "7472021004",
+    "kode": "74.72.02.1004",
+    "kode_tanpa_titik": "7472021004",
+    "nama": "WANGKANAPI",
+    "nama_normal": "Wangkanapi",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7472",
+    "kecamatan_id": "747202",
+    "pos_code": "93713"
+  }
+]

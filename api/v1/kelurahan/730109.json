@@ -1,0 +1,80 @@
+[
+  {
+    "id": "7301092002",
+    "kode": "73.01.09.2002",
+    "kode_tanpa_titik": "7301092002",
+    "nama": "GARAUPA",
+    "nama_normal": "Garaupa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7301",
+    "kecamatan_id": "730109",
+    "pos_code": "92863"
+  },
+  {
+    "id": "7301092006",
+    "kode": "73.01.09.2006",
+    "kode_tanpa_titik": "7301092006",
+    "nama": "GARAUPA RAYA",
+    "nama_normal": "Garaupa Raya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7301",
+    "kecamatan_id": "730109",
+    "pos_code": "92863"
+  },
+  {
+    "id": "7301092001",
+    "kode": "73.01.09.2001",
+    "kode_tanpa_titik": "7301092001",
+    "nama": "KALAOTOA",
+    "nama_normal": "Kalaotoa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7301",
+    "kecamatan_id": "730109",
+    "pos_code": "92863"
+  },
+  {
+    "id": "7301092005",
+    "kode": "73.01.09.2005",
+    "kode_tanpa_titik": "7301092005",
+    "nama": "KARUMPA",
+    "nama_normal": "Karumpa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7301",
+    "kecamatan_id": "730109",
+    "pos_code": "92863"
+  },
+  {
+    "id": "7301092003",
+    "kode": "73.01.09.2003",
+    "kode_tanpa_titik": "7301092003",
+    "nama": "LEMBANG MATENE",
+    "nama_normal": "Lembang Matene",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7301",
+    "kecamatan_id": "730109",
+    "pos_code": "92863"
+  },
+  {
+    "id": "7301092004",
+    "kode": "73.01.09.2004",
+    "kode_tanpa_titik": "7301092004",
+    "nama": "PULO MADU",
+    "nama_normal": "Pulo Madu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7301",
+    "kecamatan_id": "730109",
+    "pos_code": "92863"
+  }
+]

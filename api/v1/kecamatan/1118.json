@@ -1,0 +1,82 @@
+[
+  {
+    "id": "111806",
+    "kode": "11.18.06",
+    "kode_tanpa_titik": "111806",
+    "nama": "BANDAR BARU",
+    "nama_normal": "Bandar Baru",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1118"
+  },
+  {
+    "id": "111804",
+    "kode": "11.18.04",
+    "kode_tanpa_titik": "111804",
+    "nama": "BANDAR DUA",
+    "nama_normal": "Bandar Dua",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1118"
+  },
+  {
+    "id": "111803",
+    "kode": "11.18.03",
+    "kode_tanpa_titik": "111803",
+    "nama": "JANGKA BUYA (JANGKA BUAYA)",
+    "nama_normal": "Jangka Buya (jangka Buaya)",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1118"
+  },
+  {
+    "id": "111805",
+    "kode": "11.18.05",
+    "kode_tanpa_titik": "111805",
+    "nama": "MEURAH DUA",
+    "nama_normal": "Meurah Dua",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1118"
+  },
+  {
+    "id": "111801",
+    "kode": "11.18.01",
+    "kode_tanpa_titik": "111801",
+    "nama": "MEUREUDU",
+    "nama_normal": "Meureudu",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1118"
+  },
+  {
+    "id": "111807",
+    "kode": "11.18.07",
+    "kode_tanpa_titik": "111807",
+    "nama": "PANTERAJA",
+    "nama_normal": "Panteraja",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1118"
+  },
+  {
+    "id": "111802",
+    "kode": "11.18.02",
+    "kode_tanpa_titik": "111802",
+    "nama": "ULIM",
+    "nama_normal": "Ulim",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1118"
+  },
+  {
+    "id": "111808",
+    "kode": "11.18.08",
+    "kode_tanpa_titik": "111808",
+    "nama": "TRIENGGADENG",
+    "nama_normal": "Trienggadeng",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1118"
+  }
+]

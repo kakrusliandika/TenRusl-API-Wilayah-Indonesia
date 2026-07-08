@@ -1,0 +1,93 @@
+[
+  {
+    "id": "9507132007",
+    "kode": "95.07.13.2007",
+    "kode_tanpa_titik": "9507132007",
+    "nama": "ABUA",
+    "nama_normal": "Abua",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9507",
+    "kecamatan_id": "950713",
+    "pos_code": "99598"
+  },
+  {
+    "id": "9507132003",
+    "kode": "95.07.13.2003",
+    "kode_tanpa_titik": "9507132003",
+    "nama": "GOLIKME",
+    "nama_normal": "Golikme",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9507",
+    "kecamatan_id": "950713",
+    "pos_code": "99598"
+  },
+  {
+    "id": "9507132006",
+    "kode": "95.07.13.2006",
+    "kode_tanpa_titik": "9507132006",
+    "nama": "GUMAGAME",
+    "nama_normal": "Gumagame",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9507",
+    "kecamatan_id": "950713",
+    "pos_code": "99598"
+  },
+  {
+    "id": "9507132002",
+    "kode": "95.07.13.2002",
+    "kode_tanpa_titik": "9507132002",
+    "nama": "NINABUA",
+    "nama_normal": "Ninabua",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9507",
+    "kecamatan_id": "950713",
+    "pos_code": "99598"
+  },
+  {
+    "id": "9507132004",
+    "kode": "95.07.13.2004",
+    "kode_tanpa_titik": "9507132004",
+    "nama": "NINENGWA",
+    "nama_normal": "Ninengwa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9507",
+    "kecamatan_id": "950713",
+    "pos_code": "99598"
+  },
+  {
+    "id": "9507132001",
+    "kode": "95.07.13.2001",
+    "kode_tanpa_titik": "9507132001",
+    "nama": "TEPOGI",
+    "nama_normal": "Tepogi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9507",
+    "kecamatan_id": "950713",
+    "pos_code": "99598"
+  },
+  {
+    "id": "9507132005",
+    "kode": "95.07.13.2005",
+    "kode_tanpa_titik": "9507132005",
+    "nama": "WERI",
+    "nama_normal": "Weri",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9507",
+    "kecamatan_id": "950713",
+    "pos_code": "99598"
+  }
+]

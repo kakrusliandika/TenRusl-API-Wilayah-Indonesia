@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3576021008",
+    "kode": "35.76.02.1008",
+    "kode_tanpa_titik": "3576021008",
+    "nama": "BALONGSARI",
+    "nama_normal": "Balongsari",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3576",
+    "kecamatan_id": "357602",
+    "pos_code": "61314"
+  },
+  {
+    "id": "3576021004",
+    "kode": "35.76.02.1004",
+    "kode_tanpa_titik": "3576021004",
+    "nama": "GEDONGAN",
+    "nama_normal": "Gedongan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3576",
+    "kecamatan_id": "357602",
+    "pos_code": "61319"
+  },
+  {
+    "id": "3576021001",
+    "kode": "35.76.02.1001",
+    "kode_tanpa_titik": "3576021001",
+    "nama": "GUNUNGGEDANGAN (GUNUNG GEDANGAN)",
+    "nama_normal": "Gununggedangan (gunung Gedangan)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3576",
+    "kecamatan_id": "357602",
+    "pos_code": "61315"
+  },
+  {
+    "id": "3576021009",
+    "kode": "35.76.02.1009",
+    "kode_tanpa_titik": "3576021009",
+    "nama": "KEDUNDUNG",
+    "nama_normal": "Kedundung",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3576",
+    "kecamatan_id": "357602",
+    "pos_code": "61316"
+  },
+  {
+    "id": "3576021003",
+    "kode": "35.76.02.1003",
+    "kode_tanpa_titik": "3576021003",
+    "nama": "MAGERSARI",
+    "nama_normal": "Magersari",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3576",
+    "kecamatan_id": "357602",
+    "pos_code": "61318"
+  },
+  {
+    "id": "3576021010",
+    "kode": "35.76.02.1010",
+    "kode_tanpa_titik": "3576021010",
+    "nama": "WATES",
+    "nama_normal": "Wates",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3576",
+    "kecamatan_id": "357602",
+    "pos_code": "61317"
+  }
+]

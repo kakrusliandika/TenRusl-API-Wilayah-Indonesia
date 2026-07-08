@@ -1,0 +1,102 @@
+[
+  {
+    "id": "1705",
+    "kode": "17.05",
+    "kode_tanpa_titik": "1705",
+    "nama": "SELUMA",
+    "nama_normal": "Seluma",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "17"
+  },
+  {
+    "id": "1771",
+    "kode": "17.71",
+    "kode_tanpa_titik": "1771",
+    "nama": "BENGKULU",
+    "nama_normal": "Bengkulu",
+    "jenis": "kota",
+    "level": "kabupaten",
+    "provinsi_id": "17"
+  },
+  {
+    "id": "1701",
+    "kode": "17.01",
+    "kode_tanpa_titik": "1701",
+    "nama": "BENGKULU SELATAN",
+    "nama_normal": "Bengkulu Selatan",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "17"
+  },
+  {
+    "id": "1709",
+    "kode": "17.09",
+    "kode_tanpa_titik": "1709",
+    "nama": "BENGKULU TENGAH",
+    "nama_normal": "Bengkulu Tengah",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "17"
+  },
+  {
+    "id": "1703",
+    "kode": "17.03",
+    "kode_tanpa_titik": "1703",
+    "nama": "BENGKULU UTARA",
+    "nama_normal": "Bengkulu Utara",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "17"
+  },
+  {
+    "id": "1704",
+    "kode": "17.04",
+    "kode_tanpa_titik": "1704",
+    "nama": "KAUR",
+    "nama_normal": "Kaur",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "17"
+  },
+  {
+    "id": "1708",
+    "kode": "17.08",
+    "kode_tanpa_titik": "1708",
+    "nama": "KEPAHIANG",
+    "nama_normal": "Kepahiang",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "17"
+  },
+  {
+    "id": "1707",
+    "kode": "17.07",
+    "kode_tanpa_titik": "1707",
+    "nama": "LEBONG",
+    "nama_normal": "Lebong",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "17"
+  },
+  {
+    "id": "1706",
+    "kode": "17.06",
+    "kode_tanpa_titik": "1706",
+    "nama": "MUKO MUKO",
+    "nama_normal": "Muko Muko",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "17"
+  },
+  {
+    "id": "1702",
+    "kode": "17.02",
+    "kode_tanpa_titik": "1702",
+    "nama": "REJANG LEBONG",
+    "nama_normal": "Rejang Lebong",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "17"
+  }
+]

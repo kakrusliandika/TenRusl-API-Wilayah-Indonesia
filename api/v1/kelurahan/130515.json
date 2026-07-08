@@ -1,0 +1,54 @@
+[
+  {
+    "id": "1305152003",
+    "kode": "13.05.15.2003",
+    "kode_tanpa_titik": "1305152003",
+    "nama": "ANDURING (ANDURIANG)",
+    "nama_normal": "Anduring (anduriang)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1305",
+    "kecamatan_id": "130515",
+    "pos_code": "25585"
+  },
+  {
+    "id": "1305152002",
+    "kode": "13.05.15.2002",
+    "kode_tanpa_titik": "1305152002",
+    "nama": "GUGUAK",
+    "nama_normal": "Guguak",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1305",
+    "kecamatan_id": "130515",
+    "pos_code": "25585"
+  },
+  {
+    "id": "1305152004",
+    "kode": "13.05.15.2004",
+    "kode_tanpa_titik": "1305152004",
+    "nama": "KAPALO HILALANG",
+    "nama_normal": "Kapalo Hilalang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1305",
+    "kecamatan_id": "130515",
+    "pos_code": "25585"
+  },
+  {
+    "id": "1305152001",
+    "kode": "13.05.15.2001",
+    "kode_tanpa_titik": "1305152001",
+    "nama": "KAYU TANAM",
+    "nama_normal": "Kayu Tanam",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1305",
+    "kecamatan_id": "130515",
+    "pos_code": "25585"
+  }
+]

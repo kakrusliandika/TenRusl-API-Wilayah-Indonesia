@@ -1,0 +1,93 @@
+[
+  {
+    "id": "6202072002",
+    "kode": "62.02.07.2002",
+    "kode_tanpa_titik": "6202072002",
+    "nama": "BAGENDANG HILIR",
+    "nama_normal": "Bagendang Hilir",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6202",
+    "kecamatan_id": "620207",
+    "pos_code": "74361"
+  },
+  {
+    "id": "6202072005",
+    "kode": "62.02.07.2005",
+    "kode_tanpa_titik": "6202072005",
+    "nama": "BAGENDANG HULU",
+    "nama_normal": "Bagendang Hulu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6202",
+    "kecamatan_id": "620207",
+    "pos_code": "74361"
+  },
+  {
+    "id": "6202072007",
+    "kode": "62.02.07.2007",
+    "kode_tanpa_titik": "6202072007",
+    "nama": "BAGENDANG PERMAI",
+    "nama_normal": "Bagendang Permai",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6202",
+    "kecamatan_id": "620207",
+    "pos_code": "74361"
+  },
+  {
+    "id": "6202072003",
+    "kode": "62.02.07.2003",
+    "kode_tanpa_titik": "6202072003",
+    "nama": "BAGENDANG TENGAH",
+    "nama_normal": "Bagendang Tengah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6202",
+    "kecamatan_id": "620207",
+    "pos_code": "74361"
+  },
+  {
+    "id": "6202072004",
+    "kode": "62.02.07.2004",
+    "kode_tanpa_titik": "6202072004",
+    "nama": "NATAI BARU",
+    "nama_normal": "Natai Baru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6202",
+    "kecamatan_id": "620207",
+    "pos_code": "74361"
+  },
+  {
+    "id": "6202072001",
+    "kode": "62.02.07.2001",
+    "kode_tanpa_titik": "6202072001",
+    "nama": "PONDOK DAMAR",
+    "nama_normal": "Pondok Damar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6202",
+    "kecamatan_id": "620207",
+    "pos_code": "74361"
+  },
+  {
+    "id": "6202072006",
+    "kode": "62.02.07.2006",
+    "kode_tanpa_titik": "6202072006",
+    "nama": "SUMBER MAKMUR",
+    "nama_normal": "Sumber Makmur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6202",
+    "kecamatan_id": "620207",
+    "pos_code": "74361"
+  }
+]

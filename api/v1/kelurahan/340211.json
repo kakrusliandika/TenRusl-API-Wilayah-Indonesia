@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3402112003",
+    "kode": "34.02.11.2003",
+    "kode_tanpa_titik": "3402112003",
+    "nama": "DLINGO",
+    "nama_normal": "Dlingo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3402",
+    "kecamatan_id": "340211",
+    "pos_code": "55783"
+  },
+  {
+    "id": "3402112006",
+    "kode": "34.02.11.2006",
+    "kode_tanpa_titik": "3402112006",
+    "nama": "JATIMULYO",
+    "nama_normal": "Jatimulyo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3402",
+    "kecamatan_id": "340211",
+    "pos_code": "55783"
+  },
+  {
+    "id": "3402112001",
+    "kode": "34.02.11.2001",
+    "kode_tanpa_titik": "3402112001",
+    "nama": "MANGUNAN",
+    "nama_normal": "Mangunan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3402",
+    "kecamatan_id": "340211",
+    "pos_code": "55783"
+  },
+  {
+    "id": "3402112002",
+    "kode": "34.02.11.2002",
+    "kode_tanpa_titik": "3402112002",
+    "nama": "MUNTUK",
+    "nama_normal": "Muntuk",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3402",
+    "kecamatan_id": "340211",
+    "pos_code": "55783"
+  },
+  {
+    "id": "3402112004",
+    "kode": "34.02.11.2004",
+    "kode_tanpa_titik": "3402112004",
+    "nama": "TEMUWUH",
+    "nama_normal": "Temuwuh",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3402",
+    "kecamatan_id": "340211",
+    "pos_code": "55783"
+  },
+  {
+    "id": "3402112005",
+    "kode": "34.02.11.2005",
+    "kode_tanpa_titik": "3402112005",
+    "nama": "TERONG",
+    "nama_normal": "Terong",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3402",
+    "kecamatan_id": "340211",
+    "pos_code": "55783"
+  }
+]

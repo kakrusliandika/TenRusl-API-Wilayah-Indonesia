@@ -1,0 +1,67 @@
+[
+  {
+    "id": "5303242002",
+    "kode": "53.03.24.2002",
+    "kode_tanpa_titik": "5303242002",
+    "nama": "BIRUNATUN",
+    "nama_normal": "Birunatun",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5303",
+    "kecamatan_id": "530324",
+    "pos_code": "85682"
+  },
+  {
+    "id": "5303242005",
+    "kode": "53.03.24.2005",
+    "kode_tanpa_titik": "5303242005",
+    "nama": "KULUAN",
+    "nama_normal": "Kuluan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5303",
+    "kecamatan_id": "530324",
+    "pos_code": "85682"
+  },
+  {
+    "id": "5303242003",
+    "kode": "53.03.24.2003",
+    "kode_tanpa_titik": "5303242003",
+    "nama": "MAKUN",
+    "nama_normal": "Makun",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5303",
+    "kecamatan_id": "530324",
+    "pos_code": "85682"
+  },
+  {
+    "id": "5303242004",
+    "kode": "53.03.24.2004",
+    "kode_tanpa_titik": "5303242004",
+    "nama": "MANUMEAN",
+    "nama_normal": "Manumean",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5303",
+    "kecamatan_id": "530324",
+    "pos_code": "85682"
+  },
+  {
+    "id": "5303242001",
+    "kode": "53.03.24.2001",
+    "kode_tanpa_titik": "5303242001",
+    "nama": "NAKU",
+    "nama_normal": "Naku",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5303",
+    "kecamatan_id": "530324",
+    "pos_code": "85682"
+  }
+]

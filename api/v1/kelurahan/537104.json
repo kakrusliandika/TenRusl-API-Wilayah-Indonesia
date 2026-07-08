@@ -1,0 +1,93 @@
+[
+  {
+    "id": "5371041011",
+    "kode": "53.71.04.1011",
+    "kode_tanpa_titik": "5371041011",
+    "nama": "FATULULI",
+    "nama_normal": "Fatululi",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5371",
+    "kecamatan_id": "537104",
+    "pos_code": "85111"
+  },
+  {
+    "id": "5371041013",
+    "kode": "53.71.04.1013",
+    "kode_tanpa_titik": "5371041013",
+    "nama": "KAYU PUTIH",
+    "nama_normal": "Kayu Putih",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5371",
+    "kecamatan_id": "537104",
+    "pos_code": "85111"
+  },
+  {
+    "id": "5371041010",
+    "kode": "53.71.04.1010",
+    "kode_tanpa_titik": "5371041010",
+    "nama": "LILIBA",
+    "nama_normal": "Liliba",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5371",
+    "kecamatan_id": "537104",
+    "pos_code": "85111"
+  },
+  {
+    "id": "5371041001",
+    "kode": "53.71.04.1001",
+    "kode_tanpa_titik": "5371041001",
+    "nama": "OEBOBO",
+    "nama_normal": "Oebobo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5371",
+    "kecamatan_id": "537104",
+    "pos_code": "85111"
+  },
+  {
+    "id": "5371041009",
+    "kode": "53.71.04.1009",
+    "kode_tanpa_titik": "5371041009",
+    "nama": "OEBUFU",
+    "nama_normal": "Oebufu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5371",
+    "kecamatan_id": "537104",
+    "pos_code": "85111"
+  },
+  {
+    "id": "5371041008",
+    "kode": "53.71.04.1008",
+    "kode_tanpa_titik": "5371041008",
+    "nama": "OETETE",
+    "nama_normal": "Oetete",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5371",
+    "kecamatan_id": "537104",
+    "pos_code": "85112"
+  },
+  {
+    "id": "5371041014",
+    "kode": "53.71.04.1014",
+    "kode_tanpa_titik": "5371041014",
+    "nama": "TUAK DAUN MERAH",
+    "nama_normal": "Tuak Daun Merah",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5371",
+    "kecamatan_id": "537104",
+    "pos_code": "85111"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "9403162005",
+    "kode": "94.03.16.2005",
+    "kode_tanpa_titik": "9403162005",
+    "nama": "BIYADIDE",
+    "nama_normal": "Biyadide",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9403",
+    "kecamatan_id": "940316",
+    "pos_code": "98727"
+  },
+  {
+    "id": "9403162006",
+    "kode": "94.03.16.2006",
+    "kode_tanpa_titik": "9403162006",
+    "nama": "PEKEGE",
+    "nama_normal": "Pekege",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9403",
+    "kecamatan_id": "940316",
+    "pos_code": "98727"
+  },
+  {
+    "id": "9403162004",
+    "kode": "94.03.16.2004",
+    "kode_tanpa_titik": "9403162004",
+    "nama": "TOTIYO",
+    "nama_normal": "Totiyo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9403",
+    "kecamatan_id": "940316",
+    "pos_code": "98727"
+  },
+  {
+    "id": "9403162003",
+    "kode": "94.03.16.2003",
+    "kode_tanpa_titik": "9403162003",
+    "nama": "UKAGO",
+    "nama_normal": "Ukago",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9403",
+    "kecamatan_id": "940316",
+    "pos_code": "98727"
+  },
+  {
+    "id": "9403162001",
+    "kode": "94.03.16.2001",
+    "kode_tanpa_titik": "9403162001",
+    "nama": "UKAUWO",
+    "nama_normal": "Ukauwo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9403",
+    "kecamatan_id": "940316",
+    "pos_code": "98727"
+  },
+  {
+    "id": "9403162002",
+    "kode": "94.03.16.2002",
+    "kode_tanpa_titik": "9403162002",
+    "nama": "WAIPA",
+    "nama_normal": "Waipa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9403",
+    "kecamatan_id": "940316",
+    "pos_code": "98727"
+  }
+]

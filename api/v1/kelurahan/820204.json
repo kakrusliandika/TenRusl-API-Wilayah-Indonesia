@@ -1,0 +1,67 @@
+[
+  {
+    "id": "8202042003",
+    "kode": "82.02.04.2003",
+    "kode_tanpa_titik": "8202042003",
+    "nama": "FRITU",
+    "nama_normal": "Fritu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8202",
+    "kecamatan_id": "820204",
+    "pos_code": "97854"
+  },
+  {
+    "id": "8202042001",
+    "kode": "82.02.04.2001",
+    "kode_tanpa_titik": "8202042001",
+    "nama": "GEMAF",
+    "nama_normal": "Gemaf",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8202",
+    "kecamatan_id": "820204",
+    "pos_code": "97854"
+  },
+  {
+    "id": "8202042008",
+    "kode": "82.02.04.2008",
+    "kode_tanpa_titik": "8202042008",
+    "nama": "KIYA",
+    "nama_normal": "Kiya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8202",
+    "kecamatan_id": "820204",
+    "pos_code": "97854"
+  },
+  {
+    "id": "8202042002",
+    "kode": "82.02.04.2002",
+    "kode_tanpa_titik": "8202042002",
+    "nama": "SAGEA",
+    "nama_normal": "Sagea",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8202",
+    "kecamatan_id": "820204",
+    "pos_code": "97854"
+  },
+  {
+    "id": "8202042004",
+    "kode": "82.02.04.2004",
+    "kode_tanpa_titik": "8202042004",
+    "nama": "WALEH",
+    "nama_normal": "Waleh",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8202",
+    "kecamatan_id": "820204",
+    "pos_code": "97854"
+  }
+]

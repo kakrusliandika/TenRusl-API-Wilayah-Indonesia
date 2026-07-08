@@ -1,0 +1,332 @@
+[
+  {
+    "id": "1209",
+    "kode": "12.09",
+    "kode_tanpa_titik": "1209",
+    "nama": "ASAHAN",
+    "nama_normal": "Asahan",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "12"
+  },
+  {
+    "id": "1217",
+    "kode": "12.17",
+    "kode_tanpa_titik": "1217",
+    "nama": "SAMOSIR",
+    "nama_normal": "Samosir",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "12"
+  },
+  {
+    "id": "1278",
+    "kode": "12.78",
+    "kode_tanpa_titik": "1278",
+    "nama": "GUNUNGSITOLI",
+    "nama_normal": "Gunungsitoli",
+    "jenis": "kota",
+    "level": "kabupaten",
+    "provinsi_id": "12"
+  },
+  {
+    "id": "1216",
+    "kode": "12.16",
+    "kode_tanpa_titik": "1216",
+    "nama": "HUMBANG HASUNDUTAN",
+    "nama_normal": "Humbang Hasundutan",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "12"
+  },
+  {
+    "id": "1219",
+    "kode": "12.19",
+    "kode_tanpa_titik": "1219",
+    "nama": "BATU BARA",
+    "nama_normal": "Batu Bara",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "12"
+  },
+  {
+    "id": "1218",
+    "kode": "12.18",
+    "kode_tanpa_titik": "1218",
+    "nama": "SERDANG BEDAGAI",
+    "nama_normal": "Serdang Bedagai",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "12"
+  },
+  {
+    "id": "1273",
+    "kode": "12.73",
+    "kode_tanpa_titik": "1273",
+    "nama": "SIBOLGA",
+    "nama_normal": "Sibolga",
+    "jenis": "kota",
+    "level": "kabupaten",
+    "provinsi_id": "12"
+  },
+  {
+    "id": "1275",
+    "kode": "12.75",
+    "kode_tanpa_titik": "1275",
+    "nama": "BINJAI",
+    "nama_normal": "Binjai",
+    "jenis": "kota",
+    "level": "kabupaten",
+    "provinsi_id": "12"
+  },
+  {
+    "id": "1208",
+    "kode": "12.08",
+    "kode_tanpa_titik": "1208",
+    "nama": "SIMALUNGUN",
+    "nama_normal": "Simalungun",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "12"
+  },
+  {
+    "id": "1206",
+    "kode": "12.06",
+    "kode_tanpa_titik": "1206",
+    "nama": "KARO",
+    "nama_normal": "Karo",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "12"
+  },
+  {
+    "id": "1211",
+    "kode": "12.11",
+    "kode_tanpa_titik": "1211",
+    "nama": "DAIRI",
+    "nama_normal": "Dairi",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "12"
+  },
+  {
+    "id": "1207",
+    "kode": "12.07",
+    "kode_tanpa_titik": "1207",
+    "nama": "DELI SERDANG",
+    "nama_normal": "Deli Serdang",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "12"
+  },
+  {
+    "id": "1274",
+    "kode": "12.74",
+    "kode_tanpa_titik": "1274",
+    "nama": "TANJUNG BALAI",
+    "nama_normal": "Tanjung Balai",
+    "jenis": "kota",
+    "level": "kabupaten",
+    "provinsi_id": "12"
+  },
+  {
+    "id": "1203",
+    "kode": "12.03",
+    "kode_tanpa_titik": "1203",
+    "nama": "TAPANULI SELATAN",
+    "nama_normal": "Tapanuli Selatan",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "12"
+  },
+  {
+    "id": "1201",
+    "kode": "12.01",
+    "kode_tanpa_titik": "1201",
+    "nama": "TAPANULI TENGAH",
+    "nama_normal": "Tapanuli Tengah",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "12"
+  },
+  {
+    "id": "1202",
+    "kode": "12.02",
+    "kode_tanpa_titik": "1202",
+    "nama": "TAPANULI UTARA",
+    "nama_normal": "Tapanuli Utara",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "12"
+  },
+  {
+    "id": "1210",
+    "kode": "12.10",
+    "kode_tanpa_titik": "1210",
+    "nama": "LABUHANBATU",
+    "nama_normal": "Labuhanbatu",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "12"
+  },
+  {
+    "id": "1276",
+    "kode": "12.76",
+    "kode_tanpa_titik": "1276",
+    "nama": "TEBING TINGGI",
+    "nama_normal": "Tebing Tinggi",
+    "jenis": "kota",
+    "level": "kabupaten",
+    "provinsi_id": "12"
+  },
+  {
+    "id": "1222",
+    "kode": "12.22",
+    "kode_tanpa_titik": "1222",
+    "nama": "LABUHANBATU SELATAN",
+    "nama_normal": "Labuhanbatu Selatan",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "12"
+  },
+  {
+    "id": "1223",
+    "kode": "12.23",
+    "kode_tanpa_titik": "1223",
+    "nama": "LABUHANBATU UTARA",
+    "nama_normal": "Labuhanbatu Utara",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "12"
+  },
+  {
+    "id": "1212",
+    "kode": "12.12",
+    "kode_tanpa_titik": "1212",
+    "nama": "TOBA",
+    "nama_normal": "Toba",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "12"
+  },
+  {
+    "id": "1205",
+    "kode": "12.05",
+    "kode_tanpa_titik": "1205",
+    "nama": "LANGKAT",
+    "nama_normal": "Langkat",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "12"
+  },
+  {
+    "id": "1213",
+    "kode": "12.13",
+    "kode_tanpa_titik": "1213",
+    "nama": "MANDAILING NATAL",
+    "nama_normal": "Mandailing Natal",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "12"
+  },
+  {
+    "id": "1271",
+    "kode": "12.71",
+    "kode_tanpa_titik": "1271",
+    "nama": "MEDAN",
+    "nama_normal": "Medan",
+    "jenis": "kota",
+    "level": "kabupaten",
+    "provinsi_id": "12"
+  },
+  {
+    "id": "1204",
+    "kode": "12.04",
+    "kode_tanpa_titik": "1204",
+    "nama": "NIAS",
+    "nama_normal": "Nias",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "12"
+  },
+  {
+    "id": "1225",
+    "kode": "12.25",
+    "kode_tanpa_titik": "1225",
+    "nama": "NIAS BARAT",
+    "nama_normal": "Nias Barat",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "12"
+  },
+  {
+    "id": "1214",
+    "kode": "12.14",
+    "kode_tanpa_titik": "1214",
+    "nama": "NIAS SELATAN",
+    "nama_normal": "Nias Selatan",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "12"
+  },
+  {
+    "id": "1224",
+    "kode": "12.24",
+    "kode_tanpa_titik": "1224",
+    "nama": "NIAS UTARA",
+    "nama_normal": "Nias Utara",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "12"
+  },
+  {
+    "id": "1221",
+    "kode": "12.21",
+    "kode_tanpa_titik": "1221",
+    "nama": "PADANG LAWAS",
+    "nama_normal": "Padang Lawas",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "12"
+  },
+  {
+    "id": "1220",
+    "kode": "12.20",
+    "kode_tanpa_titik": "1220",
+    "nama": "PADANG LAWAS UTARA",
+    "nama_normal": "Padang Lawas Utara",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "12"
+  },
+  {
+    "id": "1277",
+    "kode": "12.77",
+    "kode_tanpa_titik": "1277",
+    "nama": "PADANGSIDIMPUAN",
+    "nama_normal": "Padangsidimpuan",
+    "jenis": "kota",
+    "level": "kabupaten",
+    "provinsi_id": "12"
+  },
+  {
+    "id": "1215",
+    "kode": "12.15",
+    "kode_tanpa_titik": "1215",
+    "nama": "PAKPAK BHARAT",
+    "nama_normal": "Pakpak Bharat",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "12"
+  },
+  {
+    "id": "1272",
+    "kode": "12.72",
+    "kode_tanpa_titik": "1272",
+    "nama": "PEMATANGSIANTAR",
+    "nama_normal": "Pematangsiantar",
+    "jenis": "kota",
+    "level": "kabupaten",
+    "provinsi_id": "12"
+  }
+]

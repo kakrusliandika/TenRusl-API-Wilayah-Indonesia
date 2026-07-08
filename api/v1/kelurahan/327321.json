@@ -1,0 +1,54 @@
+[
+  {
+    "id": "3273211003",
+    "kode": "32.73.21.1003",
+    "kode_tanpa_titik": "3273211003",
+    "nama": "MENGGER",
+    "nama_normal": "Mengger",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327321",
+    "pos_code": "40267"
+  },
+  {
+    "id": "3273211002",
+    "kode": "32.73.21.1002",
+    "kode_tanpa_titik": "3273211002",
+    "nama": "WATES",
+    "nama_normal": "Wates",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327321",
+    "pos_code": "40256"
+  },
+  {
+    "id": "3273211001",
+    "kode": "32.73.21.1001",
+    "kode_tanpa_titik": "3273211001",
+    "nama": "BATUNUNGGAL",
+    "nama_normal": "Batununggal",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327321",
+    "pos_code": "40266"
+  },
+  {
+    "id": "3273211004",
+    "kode": "32.73.21.1004",
+    "kode_tanpa_titik": "3273211004",
+    "nama": "KUJANGSARI",
+    "nama_normal": "Kujangsari",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327321",
+    "pos_code": "40287"
+  }
+]

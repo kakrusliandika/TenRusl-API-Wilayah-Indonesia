@@ -1,0 +1,54 @@
+[
+  {
+    "id": "3273011002",
+    "kode": "32.73.01.1002",
+    "kode_tanpa_titik": "3273011002",
+    "nama": "GEGERKALONG (GEGER KALONG)",
+    "nama_normal": "Gegerkalong (geger Kalong)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327301",
+    "pos_code": "40153"
+  },
+  {
+    "id": "3273011003",
+    "kode": "32.73.01.1003",
+    "kode_tanpa_titik": "3273011003",
+    "nama": "ISOLA",
+    "nama_normal": "Isola",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327301",
+    "pos_code": "40154"
+  },
+  {
+    "id": "3273011004",
+    "kode": "32.73.01.1004",
+    "kode_tanpa_titik": "3273011004",
+    "nama": "SARIJADI",
+    "nama_normal": "Sarijadi",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327301",
+    "pos_code": "40151"
+  },
+  {
+    "id": "3273011001",
+    "kode": "32.73.01.1001",
+    "kode_tanpa_titik": "3273011001",
+    "nama": "SUKARASA",
+    "nama_normal": "Sukarasa",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3273",
+    "kecamatan_id": "327301",
+    "pos_code": "40152"
+  }
+]

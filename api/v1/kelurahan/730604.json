@@ -1,0 +1,93 @@
+[
+  {
+    "id": "7306041011",
+    "kode": "73.06.04.1011",
+    "kode_tanpa_titik": "7306041011",
+    "nama": "BONTO LERUNG",
+    "nama_normal": "Bonto Lerung",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7306",
+    "kecamatan_id": "730604",
+    "pos_code": "92178"
+  },
+  {
+    "id": "7306041002",
+    "kode": "73.06.04.1002",
+    "kode_tanpa_titik": "7306041002",
+    "nama": "BULUTTANA (BULUTANA)",
+    "nama_normal": "Buluttana (bulutana)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7306",
+    "kecamatan_id": "730604",
+    "pos_code": "92178"
+  },
+  {
+    "id": "7306041003",
+    "kode": "73.06.04.1003",
+    "kode_tanpa_titik": "7306041003",
+    "nama": "GANTARANG",
+    "nama_normal": "Gantarang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7306",
+    "kecamatan_id": "730604",
+    "pos_code": "92178"
+  },
+  {
+    "id": "7306041012",
+    "kode": "73.06.04.1012",
+    "kode_tanpa_titik": "7306041012",
+    "nama": "GARASSI",
+    "nama_normal": "Garassi",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7306",
+    "kecamatan_id": "730604",
+    "pos_code": "92178"
+  },
+  {
+    "id": "7306041001",
+    "kode": "73.06.04.1001",
+    "kode_tanpa_titik": "7306041001",
+    "nama": "MALINO",
+    "nama_normal": "Malino",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7306",
+    "kecamatan_id": "730604",
+    "pos_code": "92178"
+  },
+  {
+    "id": "7306042004",
+    "kode": "73.06.04.2004",
+    "kode_tanpa_titik": "7306042004",
+    "nama": "PARIGI",
+    "nama_normal": "Parigi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7306",
+    "kecamatan_id": "730604",
+    "pos_code": "92178"
+  },
+  {
+    "id": "7306041010",
+    "kode": "73.06.04.1010",
+    "kode_tanpa_titik": "7306041010",
+    "nama": "PATTAPANG",
+    "nama_normal": "Pattapang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7306",
+    "kecamatan_id": "730604",
+    "pos_code": "92178"
+  }
+]

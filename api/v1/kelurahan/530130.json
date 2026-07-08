@@ -1,0 +1,54 @@
+[
+  {
+    "id": "5301302002",
+    "kode": "53.01.30.2002",
+    "kode_tanpa_titik": "5301302002",
+    "nama": "BINAFUN",
+    "nama_normal": "Binafun",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5301",
+    "kecamatan_id": "530130",
+    "pos_code": "85374"
+  },
+  {
+    "id": "5301302003",
+    "kode": "53.01.30.2003",
+    "kode_tanpa_titik": "5301302003",
+    "nama": "BITOBE",
+    "nama_normal": "Bitobe",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5301",
+    "kecamatan_id": "530130",
+    "pos_code": "85374"
+  },
+  {
+    "id": "5301302004",
+    "kode": "53.01.30.2004",
+    "kode_tanpa_titik": "5301302004",
+    "nama": "BONMUTI",
+    "nama_normal": "Bonmuti",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5301",
+    "kecamatan_id": "530130",
+    "pos_code": "85374"
+  },
+  {
+    "id": "5301302001",
+    "kode": "53.01.30.2001",
+    "kode_tanpa_titik": "5301302001",
+    "nama": "FATUMONAS",
+    "nama_normal": "Fatumonas",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5301",
+    "kecamatan_id": "530130",
+    "pos_code": "85374"
+  }
+]

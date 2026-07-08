@@ -1,0 +1,62 @@
+[
+  {
+    "id": "820703",
+    "kode": "82.07.03",
+    "kode_tanpa_titik": "820703",
+    "nama": "MOROTAI JAYA",
+    "nama_normal": "Morotai Jaya",
+    "level": "kecamatan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8207"
+  },
+  {
+    "id": "820701",
+    "kode": "82.07.01",
+    "kode_tanpa_titik": "820701",
+    "nama": "MOROTAI SELATAN",
+    "nama_normal": "Morotai Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8207"
+  },
+  {
+    "id": "820702",
+    "kode": "82.07.02",
+    "kode_tanpa_titik": "820702",
+    "nama": "MOROTAI SELATAN BARAT",
+    "nama_normal": "Morotai Selatan Barat",
+    "level": "kecamatan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8207"
+  },
+  {
+    "id": "820705",
+    "kode": "82.07.05",
+    "kode_tanpa_titik": "820705",
+    "nama": "MOROTAI TIMUR",
+    "nama_normal": "Morotai Timur",
+    "level": "kecamatan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8207"
+  },
+  {
+    "id": "820704",
+    "kode": "82.07.04",
+    "kode_tanpa_titik": "820704",
+    "nama": "MOROTAI UTARA",
+    "nama_normal": "Morotai Utara",
+    "level": "kecamatan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8207"
+  },
+  {
+    "id": "820706",
+    "kode": "82.07.06",
+    "kode_tanpa_titik": "820706",
+    "nama": "PULAU RAO",
+    "nama_normal": "Pulau Rao",
+    "level": "kecamatan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8207"
+  }
+]

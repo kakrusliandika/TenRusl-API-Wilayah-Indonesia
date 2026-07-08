@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3512162005",
+    "kode": "35.12.16.2005",
+    "kode_tanpa_titik": "3512162005",
+    "nama": "BANYUGLUGUR",
+    "nama_normal": "Banyuglugur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512",
+    "kecamatan_id": "351216",
+    "pos_code": "68359"
+  },
+  {
+    "id": "3512162007",
+    "kode": "35.12.16.2007",
+    "kode_tanpa_titik": "3512162007",
+    "nama": "KALIANGET",
+    "nama_normal": "Kalianget",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512",
+    "kecamatan_id": "351216",
+    "pos_code": "68359"
+  },
+  {
+    "id": "3512162002",
+    "kode": "35.12.16.2002",
+    "kode_tanpa_titik": "3512162002",
+    "nama": "KALISARI",
+    "nama_normal": "Kalisari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512",
+    "kecamatan_id": "351216",
+    "pos_code": "68359"
+  },
+  {
+    "id": "3512162001",
+    "kode": "35.12.16.2001",
+    "kode_tanpa_titik": "3512162001",
+    "nama": "LUBAWANG",
+    "nama_normal": "Lubawang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512",
+    "kecamatan_id": "351216",
+    "pos_code": "68359"
+  },
+  {
+    "id": "3512162004",
+    "kode": "35.12.16.2004",
+    "kode_tanpa_titik": "3512162004",
+    "nama": "SELABANTENG (SELOBANTENG)",
+    "nama_normal": "Selabanteng (selobanteng)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512",
+    "kecamatan_id": "351216",
+    "pos_code": "68359"
+  },
+  {
+    "id": "3512162006",
+    "kode": "35.12.16.2006",
+    "kode_tanpa_titik": "3512162006",
+    "nama": "TELEMPONG",
+    "nama_normal": "Telempong",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512",
+    "kecamatan_id": "351216",
+    "pos_code": "68359"
+  },
+  {
+    "id": "3512162003",
+    "kode": "35.12.16.2003",
+    "kode_tanpa_titik": "3512162003",
+    "nama": "TEPOS",
+    "nama_normal": "Tepos",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3512",
+    "kecamatan_id": "351216",
+    "pos_code": "68359"
+  }
+]

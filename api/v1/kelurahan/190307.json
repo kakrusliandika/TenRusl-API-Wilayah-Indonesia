@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1903072001",
+    "kode": "19.03.07.2001",
+    "kode_tanpa_titik": "1903072001",
+    "nama": "BATU BETUMPANG",
+    "nama_normal": "Batu Betumpang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1903",
+    "kecamatan_id": "190307",
+    "pos_code": "33779"
+  },
+  {
+    "id": "1903072005",
+    "kode": "19.03.07.2005",
+    "kode_tanpa_titik": "1903072005",
+    "nama": "FAJAR INDAH (TRANS 1)",
+    "nama_normal": "Fajar Indah (trans 1)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1903",
+    "kecamatan_id": "190307",
+    "pos_code": "33779"
+  },
+  {
+    "id": "1903072003",
+    "kode": "19.03.07.2003",
+    "kode_tanpa_titik": "1903072003",
+    "nama": "PANCA TUNGGAL (TRANS 3)",
+    "nama_normal": "Panca Tunggal (trans 3)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1903",
+    "kecamatan_id": "190307",
+    "pos_code": "33779"
+  },
+  {
+    "id": "1903072002",
+    "kode": "19.03.07.2002",
+    "kode_tanpa_titik": "1903072002",
+    "nama": "SUKAJAYA",
+    "nama_normal": "Sukajaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1903",
+    "kecamatan_id": "190307",
+    "pos_code": "33779"
+  },
+  {
+    "id": "1903072004",
+    "kode": "19.03.07.2004",
+    "kode_tanpa_titik": "1903072004",
+    "nama": "SUMBER JAYA PERMAI (TRANS 4)",
+    "nama_normal": "Sumber Jaya Permai (trans 4)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "19",
+    "kabupaten_id": "1903",
+    "kecamatan_id": "190307",
+    "pos_code": "33779"
+  }
+]

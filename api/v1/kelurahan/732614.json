@@ -1,0 +1,54 @@
+[
+  {
+    "id": "7326142004",
+    "kode": "73.26.14.2004",
+    "kode_tanpa_titik": "7326142004",
+    "nama": "BARUPPU BAROPO (BARUPPU PARODO)",
+    "nama_normal": "Baruppu Baropo (baruppu Parodo)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732614",
+    "pos_code": "91846"
+  },
+  {
+    "id": "7326142003",
+    "kode": "73.26.14.2003",
+    "kode_tanpa_titik": "7326142003",
+    "nama": "BARUPPU BENTENG BATU",
+    "nama_normal": "Baruppu Benteng Batu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732614",
+    "pos_code": "91846"
+  },
+  {
+    "id": "7326141002",
+    "kode": "73.26.14.1002",
+    "kode_tanpa_titik": "7326141002",
+    "nama": "BARUPPU SELATAN",
+    "nama_normal": "Baruppu Selatan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732614",
+    "pos_code": "91846"
+  },
+  {
+    "id": "7326142001",
+    "kode": "73.26.14.2001",
+    "kode_tanpa_titik": "7326142001",
+    "nama": "BARUUPU UTARA (BARUPPU UTARA)",
+    "nama_normal": "Baruupu Utara (baruppu Utara)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7326",
+    "kecamatan_id": "732614",
+    "pos_code": "91846"
+  }
+]

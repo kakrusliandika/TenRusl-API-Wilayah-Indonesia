@@ -1,0 +1,67 @@
+[
+  {
+    "id": "6472101004",
+    "kode": "64.72.10.1004",
+    "kode_tanpa_titik": "6472101004",
+    "nama": "HARAPAN BARU",
+    "nama_normal": "Harapan Baru",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472",
+    "kecamatan_id": "647210",
+    "pos_code": "75131"
+  },
+  {
+    "id": "6472101005",
+    "kode": "64.72.10.1005",
+    "kode_tanpa_titik": "6472101005",
+    "nama": "RAPAK DALAM",
+    "nama_normal": "Rapak Dalam",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472",
+    "kecamatan_id": "647210",
+    "pos_code": "75131"
+  },
+  {
+    "id": "6472101003",
+    "kode": "64.72.10.1003",
+    "kode_tanpa_titik": "6472101003",
+    "nama": "SENGKOTEK",
+    "nama_normal": "Sengkotek",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472",
+    "kecamatan_id": "647210",
+    "pos_code": "75131"
+  },
+  {
+    "id": "6472101001",
+    "kode": "64.72.10.1001",
+    "kode_tanpa_titik": "6472101001",
+    "nama": "SIMPANG TIGA (LOA JANAN ILIR)",
+    "nama_normal": "Simpang Tiga (loa Janan Ilir)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472",
+    "kecamatan_id": "647210",
+    "pos_code": "75131"
+  },
+  {
+    "id": "6472101002",
+    "kode": "64.72.10.1002",
+    "kode_tanpa_titik": "6472101002",
+    "nama": "TANI AMAN",
+    "nama_normal": "Tani Aman",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472",
+    "kecamatan_id": "647210",
+    "pos_code": "75131"
+  }
+]

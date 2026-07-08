@@ -1,0 +1,41 @@
+[
+  {
+    "id": "3402142001",
+    "kode": "34.02.14.2001",
+    "kode_tanpa_titik": "3402142001",
+    "nama": "SITIMULYO",
+    "nama_normal": "Sitimulyo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3402",
+    "kecamatan_id": "340214",
+    "pos_code": "55792"
+  },
+  {
+    "id": "3402142003",
+    "kode": "34.02.14.2003",
+    "kode_tanpa_titik": "3402142003",
+    "nama": "SRIMARTANI",
+    "nama_normal": "Srimartani",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3402",
+    "kecamatan_id": "340214",
+    "pos_code": "55792"
+  },
+  {
+    "id": "3402142002",
+    "kode": "34.02.14.2002",
+    "kode_tanpa_titik": "3402142002",
+    "nama": "SRIMULYO",
+    "nama_normal": "Srimulyo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3402",
+    "kecamatan_id": "340214",
+    "pos_code": "55792"
+  }
+]

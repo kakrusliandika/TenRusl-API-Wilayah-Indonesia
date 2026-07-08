@@ -1,0 +1,67 @@
+[
+  {
+    "id": "9605132010",
+    "kode": "96.05.13.2010",
+    "kode_tanpa_titik": "9605132010",
+    "nama": "DABATAN",
+    "nama_normal": "Dabatan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605",
+    "kecamatan_id": "960513",
+    "pos_code": "98485"
+  },
+  {
+    "id": "9605132002",
+    "kode": "96.05.13.2002",
+    "kode_tanpa_titik": "9605132002",
+    "nama": "FAFANLAP",
+    "nama_normal": "Fafanlap",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605",
+    "kecamatan_id": "960513",
+    "pos_code": "98485"
+  },
+  {
+    "id": "9605132007",
+    "kode": "96.05.13.2007",
+    "kode_tanpa_titik": "9605132007",
+    "nama": "HARAPAN JAYA",
+    "nama_normal": "Harapan Jaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605",
+    "kecamatan_id": "960513",
+    "pos_code": "98485"
+  },
+  {
+    "id": "9605132009",
+    "kode": "96.05.13.2009",
+    "kode_tanpa_titik": "9605132009",
+    "nama": "USAHA JAYA",
+    "nama_normal": "Usaha Jaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605",
+    "kecamatan_id": "960513",
+    "pos_code": "98485"
+  },
+  {
+    "id": "9605132006",
+    "kode": "96.05.13.2006",
+    "kode_tanpa_titik": "9605132006",
+    "nama": "YELLU",
+    "nama_normal": "Yellu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605",
+    "kecamatan_id": "960513",
+    "pos_code": "98485"
+  }
+]

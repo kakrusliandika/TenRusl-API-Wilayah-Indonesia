@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1224112005",
+    "kode": "12.24.11.2005",
+    "kode_tanpa_titik": "1224112005",
+    "nama": "TUGALA LAURU",
+    "nama_normal": "Tugala Lauru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1224",
+    "kecamatan_id": "122411",
+    "pos_code": "22858"
+  },
+  {
+    "id": "1224112003",
+    "kode": "12.24.11.2003",
+    "kode_tanpa_titik": "1224112003",
+    "nama": "TETEHOSI SOROWI",
+    "nama_normal": "Tetehosi Sorowi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1224",
+    "kecamatan_id": "122411",
+    "pos_code": "22858"
+  },
+  {
+    "id": "1224112001",
+    "kode": "12.24.11.2001",
+    "kode_tanpa_titik": "1224112001",
+    "nama": "LAOWOWAGA",
+    "nama_normal": "Laowowaga",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1224",
+    "kecamatan_id": "122411",
+    "pos_code": "22858"
+  },
+  {
+    "id": "1224112002",
+    "kode": "12.24.11.2002",
+    "kode_tanpa_titik": "1224112002",
+    "nama": "LUKHU LASE",
+    "nama_normal": "Lukhu Lase",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1224",
+    "kecamatan_id": "122411",
+    "pos_code": "22858"
+  },
+  {
+    "id": "1224112007",
+    "kode": "12.24.11.2007",
+    "kode_tanpa_titik": "1224112007",
+    "nama": "MEAFU",
+    "nama_normal": "Meafu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1224",
+    "kecamatan_id": "122411",
+    "pos_code": "22858"
+  },
+  {
+    "id": "1224112006",
+    "kode": "12.24.11.2006",
+    "kode_tanpa_titik": "1224112006",
+    "nama": "MUZOI",
+    "nama_normal": "Muzoi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1224",
+    "kecamatan_id": "122411",
+    "pos_code": "22858"
+  },
+  {
+    "id": "1224112004",
+    "kode": "12.24.11.2004",
+    "kode_tanpa_titik": "1224112004",
+    "nama": "TEFA'O (TEFAO)",
+    "nama_normal": "Tefa'o (tefao)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1224",
+    "kecamatan_id": "122411",
+    "pos_code": "22858"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1172032002",
+    "kode": "11.72.03.2002",
+    "kode_tanpa_titik": "1172032002",
+    "nama": "BATEE SHOK (BATEE SHOEK)",
+    "nama_normal": "Batee Shok (batee Shoek)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1172",
+    "kecamatan_id": "117203",
+    "pos_code": "23517"
+  },
+  {
+    "id": "1172032006",
+    "kode": "11.72.03.2006",
+    "kode_tanpa_titik": "1172032006",
+    "nama": "BEURAWANG",
+    "nama_normal": "Beurawang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1172",
+    "kecamatan_id": "117203",
+    "pos_code": "23527"
+  },
+  {
+    "id": "1172032001",
+    "kode": "11.72.03.2001",
+    "kode_tanpa_titik": "1172032001",
+    "nama": "IBOIH",
+    "nama_normal": "Iboih",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1172",
+    "kecamatan_id": "117203",
+    "pos_code": "23518"
+  },
+  {
+    "id": "1172032005",
+    "kode": "11.72.03.2005",
+    "kode_tanpa_titik": "1172032005",
+    "nama": "KEUNEKAI (KEUNEUKAI)",
+    "nama_normal": "Keunekai (keuneukai)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1172",
+    "kecamatan_id": "117203",
+    "pos_code": "23528"
+  },
+  {
+    "id": "1172032004",
+    "kode": "11.72.03.2004",
+    "kode_tanpa_titik": "1172032004",
+    "nama": "PAYA",
+    "nama_normal": "Paya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1172",
+    "kecamatan_id": "117203",
+    "pos_code": "23529"
+  },
+  {
+    "id": "1172032003",
+    "kode": "11.72.03.2003",
+    "kode_tanpa_titik": "1172032003",
+    "nama": "PAYA SEUNARA",
+    "nama_normal": "Paya Seunara",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1172",
+    "kecamatan_id": "117203",
+    "pos_code": "23516"
+  }
+]

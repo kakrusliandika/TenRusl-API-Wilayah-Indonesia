@@ -1,0 +1,54 @@
+[
+  {
+    "id": "7601092003",
+    "kode": "76.01.09.2003",
+    "kode_tanpa_titik": "7601092003",
+    "nama": "BATU OGE",
+    "nama_normal": "Batu Oge",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601",
+    "kecamatan_id": "760109",
+    "pos_code": "91570"
+  },
+  {
+    "id": "7601092001",
+    "kode": "76.01.09.2001",
+    "kode_tanpa_titik": "7601092001",
+    "nama": "MALEI (MALEI II)",
+    "nama_normal": "Malei (malei Ii)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601",
+    "kecamatan_id": "760109",
+    "pos_code": "91570"
+  },
+  {
+    "id": "7601092004",
+    "kode": "76.01.09.2004",
+    "kode_tanpa_titik": "7601092004",
+    "nama": "MARTASARI",
+    "nama_normal": "Martasari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601",
+    "kecamatan_id": "760109",
+    "pos_code": "91570"
+  },
+  {
+    "id": "7601092002",
+    "kode": "76.01.09.2002",
+    "kode_tanpa_titik": "7601092002",
+    "nama": "PEDANDA (PEDANDA II)",
+    "nama_normal": "Pedanda (pedanda Ii)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601",
+    "kecamatan_id": "760109",
+    "pos_code": "91570"
+  }
+]

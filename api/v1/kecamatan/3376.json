@@ -1,0 +1,42 @@
+[
+  {
+    "id": "337604",
+    "kode": "33.76.04",
+    "kode_tanpa_titik": "337604",
+    "nama": "MARGADANA",
+    "nama_normal": "Margadana",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3376"
+  },
+  {
+    "id": "337601",
+    "kode": "33.76.01",
+    "kode_tanpa_titik": "337601",
+    "nama": "TEGAL BARAT",
+    "nama_normal": "Tegal Barat",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3376"
+  },
+  {
+    "id": "337603",
+    "kode": "33.76.03",
+    "kode_tanpa_titik": "337603",
+    "nama": "TEGAL SELATAN",
+    "nama_normal": "Tegal Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3376"
+  },
+  {
+    "id": "337602",
+    "kode": "33.76.02",
+    "kode_tanpa_titik": "337602",
+    "nama": "TEGAL TIMUR",
+    "nama_normal": "Tegal Timur",
+    "level": "kecamatan",
+    "provinsi_id": "33",
+    "kabupaten_id": "3376"
+  }
+]

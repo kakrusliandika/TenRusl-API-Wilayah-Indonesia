@@ -1,0 +1,93 @@
+[
+  {
+    "id": "8205182002",
+    "kode": "82.05.18.2002",
+    "kode_tanpa_titik": "8205182002",
+    "nama": "BAJO",
+    "nama_normal": "Bajo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8205",
+    "kecamatan_id": "820518",
+    "pos_code": "97796"
+  },
+  {
+    "id": "8205182007",
+    "kode": "82.05.18.2007",
+    "kode_tanpa_titik": "8205182007",
+    "nama": "FOKALIK",
+    "nama_normal": "Fokalik",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8205",
+    "kecamatan_id": "820518",
+    "pos_code": "97796"
+  },
+  {
+    "id": "8205182004",
+    "kode": "82.05.18.2004",
+    "kode_tanpa_titik": "8205182004",
+    "nama": "FUKWEU",
+    "nama_normal": "Fukweu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8205",
+    "kecamatan_id": "820518",
+    "pos_code": "97796"
+  },
+  {
+    "id": "8205182006",
+    "kode": "82.05.18.2006",
+    "kode_tanpa_titik": "8205182006",
+    "nama": "MALBUFA",
+    "nama_normal": "Malbufa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8205",
+    "kecamatan_id": "820518",
+    "pos_code": "97796"
+  },
+  {
+    "id": "8205182001",
+    "kode": "82.05.18.2001",
+    "kode_tanpa_titik": "8205182001",
+    "nama": "MAN-GEGA",
+    "nama_normal": "Man-gega",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8205",
+    "kecamatan_id": "820518",
+    "pos_code": "97796"
+  },
+  {
+    "id": "8205182003",
+    "kode": "82.05.18.2003",
+    "kode_tanpa_titik": "8205182003",
+    "nama": "POHEA",
+    "nama_normal": "Pohea",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8205",
+    "kecamatan_id": "820518",
+    "pos_code": "97796"
+  },
+  {
+    "id": "8205182005",
+    "kode": "82.05.18.2005",
+    "kode_tanpa_titik": "8205182005",
+    "nama": "WAININ",
+    "nama_normal": "Wainin",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8205",
+    "kecamatan_id": "820518",
+    "pos_code": "97796"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "7309082006",
+    "kode": "73.09.08.2006",
+    "kode_tanpa_titik": "7309082006",
+    "nama": "ABULOSIBATANG",
+    "nama_normal": "Abulosibatang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7309",
+    "kecamatan_id": "730908",
+    "pos_code": "90551"
+  },
+  {
+    "id": "7309082005",
+    "kode": "73.09.08.2005",
+    "kode_tanpa_titik": "7309082005",
+    "nama": "BONTO MATE'NE",
+    "nama_normal": "Bonto Mate'ne",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7309",
+    "kecamatan_id": "730908",
+    "pos_code": "90551"
+  },
+  {
+    "id": "7309082004",
+    "kode": "73.09.08.2004",
+    "kode_tanpa_titik": "7309082004",
+    "nama": "MA'RUMPA",
+    "nama_normal": "Ma'rumpa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7309",
+    "kecamatan_id": "730908",
+    "pos_code": "90551"
+  },
+  {
+    "id": "7309082002",
+    "kode": "73.09.08.2002",
+    "kode_tanpa_titik": "7309082002",
+    "nama": "NISOMBALIA",
+    "nama_normal": "Nisombalia",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7309",
+    "kecamatan_id": "730908",
+    "pos_code": "90551"
+  },
+  {
+    "id": "7309082007",
+    "kode": "73.09.08.2007",
+    "kode_tanpa_titik": "7309082007",
+    "nama": "PA'BENTENGANG",
+    "nama_normal": "Pa'bentengang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7309",
+    "kecamatan_id": "730908",
+    "pos_code": "90551"
+  },
+  {
+    "id": "7309082003",
+    "kode": "73.09.08.2003",
+    "kode_tanpa_titik": "7309082003",
+    "nama": "TELLUM POCCOE (TELLUMPOCCOE)",
+    "nama_normal": "Tellum Poccoe (tellumpoccoe)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7309",
+    "kecamatan_id": "730908",
+    "pos_code": "90551"
+  },
+  {
+    "id": "7309082001",
+    "kode": "73.09.08.2001",
+    "kode_tanpa_titik": "7309082001",
+    "nama": "TEMMAPADUAE (TEMAPPADDUAE)",
+    "nama_normal": "Temmapaduae (temappadduae)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7309",
+    "kecamatan_id": "730908",
+    "pos_code": "90551"
+  }
+]

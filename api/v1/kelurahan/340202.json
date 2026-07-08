@@ -1,0 +1,54 @@
+[
+  {
+    "id": "3402022002",
+    "kode": "34.02.02.2002",
+    "kode_tanpa_titik": "3402022002",
+    "nama": "GADINGHARJO",
+    "nama_normal": "Gadingharjo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3402",
+    "kecamatan_id": "340202",
+    "pos_code": "55763"
+  },
+  {
+    "id": "3402022001",
+    "kode": "34.02.02.2001",
+    "kode_tanpa_titik": "3402022001",
+    "nama": "GADINGSARI",
+    "nama_normal": "Gadingsari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3402",
+    "kecamatan_id": "340202",
+    "pos_code": "55763"
+  },
+  {
+    "id": "3402022004",
+    "kode": "34.02.02.2004",
+    "kode_tanpa_titik": "3402022004",
+    "nama": "MURTIGADING",
+    "nama_normal": "Murtigading",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3402",
+    "kecamatan_id": "340202",
+    "pos_code": "55763"
+  },
+  {
+    "id": "3402022003",
+    "kode": "34.02.02.2003",
+    "kode_tanpa_titik": "3402022003",
+    "nama": "SRIGADING",
+    "nama_normal": "Srigading",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3402",
+    "kecamatan_id": "340202",
+    "pos_code": "55763"
+  }
+]

@@ -1,0 +1,132 @@
+[
+  {
+    "id": "6311",
+    "kode": "63.11",
+    "kode_tanpa_titik": "6311",
+    "nama": "BALANGAN",
+    "nama_normal": "Balangan",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "63"
+  },
+  {
+    "id": "6306",
+    "kode": "63.06",
+    "kode_tanpa_titik": "6306",
+    "nama": "HULU SUNGAI SELATAN",
+    "nama_normal": "Hulu Sungai Selatan",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "63"
+  },
+  {
+    "id": "6307",
+    "kode": "63.07",
+    "kode_tanpa_titik": "6307",
+    "nama": "HULU SUNGAI TENGAH",
+    "nama_normal": "Hulu Sungai Tengah",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "63"
+  },
+  {
+    "id": "6308",
+    "kode": "63.08",
+    "kode_tanpa_titik": "6308",
+    "nama": "HULU SUNGAI UTARA",
+    "nama_normal": "Hulu Sungai Utara",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "63"
+  },
+  {
+    "id": "6303",
+    "kode": "63.03",
+    "kode_tanpa_titik": "6303",
+    "nama": "BANJAR",
+    "nama_normal": "Banjar",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "63"
+  },
+  {
+    "id": "6372",
+    "kode": "63.72",
+    "kode_tanpa_titik": "6372",
+    "nama": "BANJARBARU",
+    "nama_normal": "Banjarbaru",
+    "jenis": "kota",
+    "level": "kabupaten",
+    "provinsi_id": "63"
+  },
+  {
+    "id": "6371",
+    "kode": "63.71",
+    "kode_tanpa_titik": "6371",
+    "nama": "BANJARMASIN",
+    "nama_normal": "Banjarmasin",
+    "jenis": "kota",
+    "level": "kabupaten",
+    "provinsi_id": "63"
+  },
+  {
+    "id": "6304",
+    "kode": "63.04",
+    "kode_tanpa_titik": "6304",
+    "nama": "BARITO KUALA",
+    "nama_normal": "Barito Kuala",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "63"
+  },
+  {
+    "id": "6309",
+    "kode": "63.09",
+    "kode_tanpa_titik": "6309",
+    "nama": "TABALONG",
+    "nama_normal": "Tabalong",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "63"
+  },
+  {
+    "id": "6310",
+    "kode": "63.10",
+    "kode_tanpa_titik": "6310",
+    "nama": "TANAH BUMBU",
+    "nama_normal": "Tanah Bumbu",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "63"
+  },
+  {
+    "id": "6301",
+    "kode": "63.01",
+    "kode_tanpa_titik": "6301",
+    "nama": "TANAH LAUT",
+    "nama_normal": "Tanah Laut",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "63"
+  },
+  {
+    "id": "6302",
+    "kode": "63.02",
+    "kode_tanpa_titik": "6302",
+    "nama": "KOTABARU",
+    "nama_normal": "Kotabaru",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "63"
+  },
+  {
+    "id": "6305",
+    "kode": "63.05",
+    "kode_tanpa_titik": "6305",
+    "nama": "TAPIN",
+    "nama_normal": "Tapin",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "63"
+  }
+]

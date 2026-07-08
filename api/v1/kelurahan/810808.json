@@ -1,0 +1,93 @@
+[
+  {
+    "id": "8108082002",
+    "kode": "81.08.08.2002",
+    "kode_tanpa_titik": "8108082002",
+    "nama": "BATUMIAU",
+    "nama_normal": "Batumiau",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8108",
+    "kecamatan_id": "810808",
+    "pos_code": "97444"
+  },
+  {
+    "id": "8108082001",
+    "kode": "81.08.08.2001",
+    "kode_tanpa_titik": "8108082001",
+    "nama": "LAITUTUN",
+    "nama_normal": "Laitutun",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8108",
+    "kecamatan_id": "810808",
+    "pos_code": "97444"
+  },
+  {
+    "id": "8108082007",
+    "kode": "81.08.08.2007",
+    "kode_tanpa_titik": "8108082007",
+    "nama": "LUHUELY (LUHULELY / LUHULELI)",
+    "nama_normal": "Luhuely (luhulely / Luhuleli)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8108",
+    "kecamatan_id": "810808",
+    "pos_code": "97444"
+  },
+  {
+    "id": "8108082005",
+    "kode": "81.08.08.2005",
+    "kode_tanpa_titik": "8108082005",
+    "nama": "NUWEWANG",
+    "nama_normal": "Nuwewang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8108",
+    "kecamatan_id": "810808",
+    "pos_code": "97444"
+  },
+  {
+    "id": "8108082004",
+    "kode": "81.08.08.2004",
+    "kode_tanpa_titik": "8108082004",
+    "nama": "TOMRA",
+    "nama_normal": "Tomra",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8108",
+    "kecamatan_id": "810808",
+    "pos_code": "97444"
+  },
+  {
+    "id": "8108082003",
+    "kode": "81.08.08.2003",
+    "kode_tanpa_titik": "8108082003",
+    "nama": "TUTUKEY",
+    "nama_normal": "Tutukey",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8108",
+    "kecamatan_id": "810808",
+    "pos_code": "97444"
+  },
+  {
+    "id": "8108082006",
+    "kode": "81.08.08.2006",
+    "kode_tanpa_titik": "8108082006",
+    "nama": "TUTUWARU",
+    "nama_normal": "Tutuwaru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8108",
+    "kecamatan_id": "810808",
+    "pos_code": "97444"
+  }
+]

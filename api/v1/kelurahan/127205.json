@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1272051005",
+    "kode": "12.72.05.1005",
+    "kode_tanpa_titik": "1272051005",
+    "nama": "BARINGIN PANCUR NAULI (BP NAULI)",
+    "nama_normal": "Baringin Pancur Nauli (bp Nauli)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1272",
+    "kecamatan_id": "127205",
+    "pos_code": "21129"
+  },
+  {
+    "id": "1272051010",
+    "kode": "12.72.05.1010",
+    "kode_tanpa_titik": "1272051010",
+    "nama": "MEKAR NAULI",
+    "nama_normal": "Mekar Nauli",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1272",
+    "kecamatan_id": "127205",
+    "pos_code": "21129"
+  },
+  {
+    "id": "1272051006",
+    "kode": "12.72.05.1006",
+    "kode_tanpa_titik": "1272051006",
+    "nama": "PARDAMEAN",
+    "nama_normal": "Pardamean",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1272",
+    "kecamatan_id": "127205",
+    "pos_code": "21128"
+  },
+  {
+    "id": "1272051008",
+    "kode": "12.72.05.1008",
+    "kode_tanpa_titik": "1272051008",
+    "nama": "PARHORASAN NAULI",
+    "nama_normal": "Parhorasan Nauli",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1272",
+    "kecamatan_id": "127205",
+    "pos_code": "21129"
+  },
+  {
+    "id": "1272051007",
+    "kode": "12.72.05.1007",
+    "kode_tanpa_titik": "1272051007",
+    "nama": "SUKAMAJU",
+    "nama_normal": "Sukamaju",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1272",
+    "kecamatan_id": "127205",
+    "pos_code": "21127"
+  },
+  {
+    "id": "1272051009",
+    "kode": "12.72.05.1009",
+    "kode_tanpa_titik": "1272051009",
+    "nama": "SUKAMAKMUR",
+    "nama_normal": "Sukamakmur",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1272",
+    "kecamatan_id": "127205",
+    "pos_code": "21128"
+  },
+  {
+    "id": "1272051002",
+    "kode": "12.72.05.1002",
+    "kode_tanpa_titik": "1272051002",
+    "nama": "SUKARAJA",
+    "nama_normal": "Sukaraja",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1272",
+    "kecamatan_id": "127205",
+    "pos_code": "21128"
+  }
+]

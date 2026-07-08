@@ -1,0 +1,80 @@
+[
+  {
+    "id": "6271011003",
+    "kode": "62.71.01.1003",
+    "kode_tanpa_titik": "6271011003",
+    "nama": "LANGKAI",
+    "nama_normal": "Langkai",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6271",
+    "kecamatan_id": "627101",
+    "pos_code": "73111"
+  },
+  {
+    "id": "6271011001",
+    "kode": "62.71.01.1001",
+    "kode_tanpa_titik": "6271011001",
+    "nama": "PAHANDUT",
+    "nama_normal": "Pahandut",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6271",
+    "kecamatan_id": "627101",
+    "pos_code": "73111"
+  },
+  {
+    "id": "6271011005",
+    "kode": "62.71.01.1005",
+    "kode_tanpa_titik": "6271011005",
+    "nama": "PAHANDUT SEBERANG",
+    "nama_normal": "Pahandut Seberang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6271",
+    "kecamatan_id": "627101",
+    "pos_code": "73111"
+  },
+  {
+    "id": "6271011002",
+    "kode": "62.71.01.1002",
+    "kode_tanpa_titik": "6271011002",
+    "nama": "PANARUNG",
+    "nama_normal": "Panarung",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6271",
+    "kecamatan_id": "627101",
+    "pos_code": "73111"
+  },
+  {
+    "id": "6271011006",
+    "kode": "62.71.01.1006",
+    "kode_tanpa_titik": "6271011006",
+    "nama": "TANJUNG PINANG",
+    "nama_normal": "Tanjung Pinang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6271",
+    "kecamatan_id": "627101",
+    "pos_code": "73111"
+  },
+  {
+    "id": "6271011004",
+    "kode": "62.71.01.1004",
+    "kode_tanpa_titik": "6271011004",
+    "nama": "TUMBANG RUNGAN",
+    "nama_normal": "Tumbang Rungan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "62",
+    "kabupaten_id": "6271",
+    "kecamatan_id": "627101",
+    "pos_code": "73111"
+  }
+]

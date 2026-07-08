@@ -1,0 +1,202 @@
+[
+  {
+    "id": "140412",
+    "kode": "14.04.12",
+    "kode_tanpa_titik": "140412",
+    "nama": "GAUNG",
+    "nama_normal": "Gaung",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1404"
+  },
+  {
+    "id": "140406",
+    "kode": "14.04.06",
+    "kode_tanpa_titik": "140406",
+    "nama": "GAUNG ANAK SERKA",
+    "nama_normal": "Gaung Anak Serka",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1404"
+  },
+  {
+    "id": "140411",
+    "kode": "14.04.11",
+    "kode_tanpa_titik": "140411",
+    "nama": "BATANG TUAKA",
+    "nama_normal": "Batang Tuaka",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1404"
+  },
+  {
+    "id": "140418",
+    "kode": "14.04.18",
+    "kode_tanpa_titik": "140418",
+    "nama": "CONCONG",
+    "nama_normal": "Concong",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1404"
+  },
+  {
+    "id": "140402",
+    "kode": "14.04.02",
+    "kode_tanpa_titik": "140402",
+    "nama": "ENOK",
+    "nama_normal": "Enok",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1404"
+  },
+  {
+    "id": "140409",
+    "kode": "14.04.09",
+    "kode_tanpa_titik": "140409",
+    "nama": "KERITANG",
+    "nama_normal": "Keritang",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1404"
+  },
+  {
+    "id": "140419",
+    "kode": "14.04.19",
+    "kode_tanpa_titik": "140419",
+    "nama": "KEMPAS",
+    "nama_normal": "Kempas",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1404"
+  },
+  {
+    "id": "140414",
+    "kode": "14.04.14",
+    "kode_tanpa_titik": "140414",
+    "nama": "KEMUNING",
+    "nama_normal": "Kemuning",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1404"
+  },
+  {
+    "id": "140408",
+    "kode": "14.04.08",
+    "kode_tanpa_titik": "140408",
+    "nama": "KATEMAN",
+    "nama_normal": "Kateman",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1404"
+  },
+  {
+    "id": "140403",
+    "kode": "14.04.03",
+    "kode_tanpa_titik": "140403",
+    "nama": "KUALA INDRAGIRI",
+    "nama_normal": "Kuala Indragiri",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1404"
+  },
+  {
+    "id": "140407",
+    "kode": "14.04.07",
+    "kode_tanpa_titik": "140407",
+    "nama": "MANDAH",
+    "nama_normal": "Mandah",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1404"
+  },
+  {
+    "id": "140415",
+    "kode": "14.04.15",
+    "kode_tanpa_titik": "140415",
+    "nama": "PELANGIRAN",
+    "nama_normal": "Pelangiran",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1404"
+  },
+  {
+    "id": "140417",
+    "kode": "14.04.17",
+    "kode_tanpa_titik": "140417",
+    "nama": "PULAU BURUNG",
+    "nama_normal": "Pulau Burung",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1404"
+  },
+  {
+    "id": "140401",
+    "kode": "14.04.01",
+    "kode_tanpa_titik": "140401",
+    "nama": "RETEH",
+    "nama_normal": "Reteh",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1404"
+  },
+  {
+    "id": "140420",
+    "kode": "14.04.20",
+    "kode_tanpa_titik": "140420",
+    "nama": "SUNGAI BATANG",
+    "nama_normal": "Sungai Batang",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1404"
+  },
+  {
+    "id": "140410",
+    "kode": "14.04.10",
+    "kode_tanpa_titik": "140410",
+    "nama": "TANAH MERAH",
+    "nama_normal": "Tanah Merah",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1404"
+  },
+  {
+    "id": "140404",
+    "kode": "14.04.04",
+    "kode_tanpa_titik": "140404",
+    "nama": "TEMBILAHAN",
+    "nama_normal": "Tembilahan",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1404"
+  },
+  {
+    "id": "140413",
+    "kode": "14.04.13",
+    "kode_tanpa_titik": "140413",
+    "nama": "TEMBILAHAN HULU",
+    "nama_normal": "Tembilahan Hulu",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1404"
+  },
+  {
+    "id": "140416",
+    "kode": "14.04.16",
+    "kode_tanpa_titik": "140416",
+    "nama": "TELUK BELENGKONG",
+    "nama_normal": "Teluk Belengkong",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1404"
+  },
+  {
+    "id": "140405",
+    "kode": "14.04.05",
+    "kode_tanpa_titik": "140405",
+    "nama": "TEMPULING",
+    "nama_normal": "Tempuling",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1404"
+  }
+]

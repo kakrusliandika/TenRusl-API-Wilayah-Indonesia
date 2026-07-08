@@ -1,0 +1,102 @@
+[
+  {
+    "id": "810306",
+    "kode": "81.03.06",
+    "kode_tanpa_titik": "810306",
+    "nama": "FORDATA (YARU)",
+    "nama_normal": "Fordata (yaru)",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8103"
+  },
+  {
+    "id": "810308",
+    "kode": "81.03.08",
+    "kode_tanpa_titik": "810308",
+    "nama": "KORMOMOLIN",
+    "nama_normal": "Kormomolin",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8103"
+  },
+  {
+    "id": "810318",
+    "kode": "81.03.18",
+    "kode_tanpa_titik": "810318",
+    "nama": "MOLU MARU",
+    "nama_normal": "Molu Maru",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8103"
+  },
+  {
+    "id": "810309",
+    "kode": "81.03.09",
+    "kode_tanpa_titik": "810309",
+    "nama": "NIRUNMAS",
+    "nama_normal": "Nirunmas",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8103"
+  },
+  {
+    "id": "810302",
+    "kode": "81.03.02",
+    "kode_tanpa_titik": "810302",
+    "nama": "SELARU",
+    "nama_normal": "Selaru",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8103"
+  },
+  {
+    "id": "810301",
+    "kode": "81.03.01",
+    "kode_tanpa_titik": "810301",
+    "nama": "TANIMBAR SELATAN",
+    "nama_normal": "Tanimbar Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8103"
+  },
+  {
+    "id": "810305",
+    "kode": "81.03.05",
+    "kode_tanpa_titik": "810305",
+    "nama": "TANIMBAR UTARA",
+    "nama_normal": "Tanimbar Utara",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8103"
+  },
+  {
+    "id": "810307",
+    "kode": "81.03.07",
+    "kode_tanpa_titik": "810307",
+    "nama": "WUAR LABOBAR",
+    "nama_normal": "Wuar Labobar",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8103"
+  },
+  {
+    "id": "810304",
+    "kode": "81.03.04",
+    "kode_tanpa_titik": "810304",
+    "nama": "WERMAKTIAN (WER MAKTIAN)",
+    "nama_normal": "Wermaktian (wer Maktian)",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8103"
+  },
+  {
+    "id": "810303",
+    "kode": "81.03.03",
+    "kode_tanpa_titik": "810303",
+    "nama": "WERTAMRIAN (WER TAMRIAN)",
+    "nama_normal": "Wertamrian (wer Tamrian)",
+    "level": "kecamatan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8103"
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "8202022013",
+    "kode": "82.02.02.2013",
+    "kode_tanpa_titik": "8202022013",
+    "nama": "BAKA JAYA",
+    "nama_normal": "Baka Jaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8202",
+    "kecamatan_id": "820202",
+    "pos_code": "97855"
+  },
+  {
+    "id": "8202022005",
+    "kode": "82.02.02.2005",
+    "kode_tanpa_titik": "8202022005",
+    "nama": "KIPAI",
+    "nama_normal": "Kipai",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8202",
+    "kecamatan_id": "820202",
+    "pos_code": "97855"
+  },
+  {
+    "id": "8202022004",
+    "kode": "82.02.02.2004",
+    "kode_tanpa_titik": "8202022004",
+    "nama": "WAILEGI",
+    "nama_normal": "Wailegi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8202",
+    "kecamatan_id": "820202",
+    "pos_code": "97855"
+  },
+  {
+    "id": "8202022006",
+    "kode": "82.02.02.2006",
+    "kode_tanpa_titik": "8202022006",
+    "nama": "YEISOWO",
+    "nama_normal": "Yeisowo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8202",
+    "kecamatan_id": "820202",
+    "pos_code": "97855"
+  },
+  {
+    "id": "8202022012",
+    "kode": "82.02.02.2012",
+    "kode_tanpa_titik": "8202022012",
+    "nama": "YONDELIU",
+    "nama_normal": "Yondeliu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8202",
+    "kecamatan_id": "820202",
+    "pos_code": "97855"
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "9206072001",
+    "kode": "92.06.07.2001",
+    "kode_tanpa_titik": "9206072001",
+    "nama": "WAMESA I - IDOOR",
+    "nama_normal": "Wamesa I - Idoor",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9206",
+    "kecamatan_id": "920607",
+    "pos_code": "98146"
+  },
+  {
+    "id": "9206072002",
+    "kode": "92.06.07.2002",
+    "kode_tanpa_titik": "9206072002",
+    "nama": "WAMESA II - YAKATI",
+    "nama_normal": "Wamesa Ii - Yakati",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9206",
+    "kecamatan_id": "920607",
+    "pos_code": "98146"
+  },
+  {
+    "id": "9206072003",
+    "kode": "92.06.07.2003",
+    "kode_tanpa_titik": "9206072003",
+    "nama": "YANSEI (YANSEY/ENSEI/YENSEI)",
+    "nama_normal": "Yansei (yansey/ensei/yensei)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9206",
+    "kecamatan_id": "920607",
+    "pos_code": "98146"
+  },
+  {
+    "id": "9206072004",
+    "kode": "92.06.07.2004",
+    "kode_tanpa_titik": "9206072004",
+    "nama": "MAMURANU",
+    "nama_normal": "Mamuranu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "92",
+    "kabupaten_id": "9206",
+    "kecamatan_id": "920607",
+    "pos_code": "98146"
+  }
+]

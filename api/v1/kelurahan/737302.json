@@ -1,0 +1,80 @@
+[
+  {
+    "id": "7373021002",
+    "kode": "73.73.02.1002",
+    "kode_tanpa_titik": "7373021002",
+    "nama": "BATUPASI",
+    "nama_normal": "Batupasi",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7373",
+    "kecamatan_id": "737302",
+    "pos_code": "91911"
+  },
+  {
+    "id": "7373021008",
+    "kode": "73.73.02.1008",
+    "kode_tanpa_titik": "7373021008",
+    "nama": "LUMINDA",
+    "nama_normal": "Luminda",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7373",
+    "kecamatan_id": "737302",
+    "pos_code": "91912"
+  },
+  {
+    "id": "7373021009",
+    "kode": "73.73.02.1009",
+    "kode_tanpa_titik": "7373021009",
+    "nama": "PATTENE (PATTE'NE)",
+    "nama_normal": "Pattene (patte'ne)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7373",
+    "kecamatan_id": "737302",
+    "pos_code": "91912"
+  },
+  {
+    "id": "7373021007",
+    "kode": "73.73.02.1007",
+    "kode_tanpa_titik": "7373021007",
+    "nama": "PENGGOLI",
+    "nama_normal": "Penggoli",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7373",
+    "kecamatan_id": "737302",
+    "pos_code": "91914"
+  },
+  {
+    "id": "7373021003",
+    "kode": "73.73.02.1003",
+    "kode_tanpa_titik": "7373021003",
+    "nama": "SABBANG PARU (SABBAMPARU / SAABBANG BARU)",
+    "nama_normal": "Sabbang Paru (sabbamparu / Saabbang Baru)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7373",
+    "kecamatan_id": "737302",
+    "pos_code": "91913"
+  },
+  {
+    "id": "7373021005",
+    "kode": "73.73.02.1005",
+    "kode_tanpa_titik": "7373021005",
+    "nama": "SALOBULO",
+    "nama_normal": "Salobulo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7373",
+    "kecamatan_id": "737302",
+    "pos_code": "91911"
+  }
+]

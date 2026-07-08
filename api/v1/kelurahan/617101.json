@@ -1,0 +1,67 @@
+[
+  {
+    "id": "6171011006",
+    "kode": "61.71.01.1006",
+    "kode_tanpa_titik": "6171011006",
+    "nama": "AKCAYA",
+    "nama_normal": "Akcaya",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6171",
+    "kecamatan_id": "617101",
+    "pos_code": "78121"
+  },
+  {
+    "id": "6171011003",
+    "kode": "61.71.01.1003",
+    "kode_tanpa_titik": "6171011003",
+    "nama": "BENUAMELAYU DARAT (BENUA MELAYU DARAT)",
+    "nama_normal": "Benuamelayu Darat (benua Melayu Darat)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6171",
+    "kecamatan_id": "617101",
+    "pos_code": "78122"
+  },
+  {
+    "id": "6171011002",
+    "kode": "61.71.01.1002",
+    "kode_tanpa_titik": "6171011002",
+    "nama": "BENUAMELAYU LAUT (BENUA MELAYU LAUT)",
+    "nama_normal": "Benuamelayu Laut (benua Melayu Laut)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6171",
+    "kecamatan_id": "617101",
+    "pos_code": "78123"
+  },
+  {
+    "id": "6171011005",
+    "kode": "61.71.01.1005",
+    "kode_tanpa_titik": "6171011005",
+    "nama": "KOTABARU (KOTA BARU)",
+    "nama_normal": "Kotabaru (kota Baru)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6171",
+    "kecamatan_id": "617101",
+    "pos_code": "78121"
+  },
+  {
+    "id": "6171011004",
+    "kode": "61.71.01.1004",
+    "kode_tanpa_titik": "6171011004",
+    "nama": "PARITTOKAYA (PARIT TOKAYA)",
+    "nama_normal": "Parittokaya (parit Tokaya)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6171",
+    "kecamatan_id": "617101",
+    "pos_code": "78121"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "5272031005",
+    "kode": "52.72.03.1005",
+    "kode_tanpa_titik": "5272031005",
+    "nama": "JAIBARU TIMUR",
+    "nama_normal": "Jaibaru Timur",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5272",
+    "kecamatan_id": "527203",
+    "pos_code": "84119"
+  },
+  {
+    "id": "5272031003",
+    "kode": "52.72.03.1003",
+    "kode_tanpa_titik": "5272031003",
+    "nama": "JATIBARU",
+    "nama_normal": "Jatibaru",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5272",
+    "kecamatan_id": "527203",
+    "pos_code": "84119"
+  },
+  {
+    "id": "5272031002",
+    "kode": "52.72.03.1002",
+    "kode_tanpa_titik": "5272031002",
+    "nama": "JATIWANGI",
+    "nama_normal": "Jatiwangi",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5272",
+    "kecamatan_id": "527203",
+    "pos_code": "84119"
+  },
+  {
+    "id": "5272031004",
+    "kode": "52.72.03.1004",
+    "kode_tanpa_titik": "5272031004",
+    "nama": "KOLO",
+    "nama_normal": "Kolo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5272",
+    "kecamatan_id": "527203",
+    "pos_code": "84119"
+  },
+  {
+    "id": "5272031001",
+    "kode": "52.72.03.1001",
+    "kode_tanpa_titik": "5272031001",
+    "nama": "MELAYU",
+    "nama_normal": "Melayu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5272",
+    "kecamatan_id": "527203",
+    "pos_code": "84119"
+  },
+  {
+    "id": "5272031006",
+    "kode": "52.72.03.1006",
+    "kode_tanpa_titik": "5272031006",
+    "nama": "OLE",
+    "nama_normal": "Ole",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "52",
+    "kabupaten_id": "5272",
+    "kecamatan_id": "527203",
+    "pos_code": "84119"
+  }
+]

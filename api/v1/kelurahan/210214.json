@@ -1,0 +1,93 @@
+[
+  {
+    "id": "2102142006",
+    "kode": "21.02.14.2006",
+    "kode_tanpa_titik": "2102142006",
+    "nama": "BULUH PATAH",
+    "nama_normal": "Buluh Patah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102",
+    "kecamatan_id": "210214",
+    "pos_code": "29663"
+  },
+  {
+    "id": "2102142003",
+    "kode": "21.02.14.2003",
+    "kode_tanpa_titik": "2102142003",
+    "nama": "KEBAN",
+    "nama_normal": "Keban",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102",
+    "kecamatan_id": "210214",
+    "pos_code": "29663"
+  },
+  {
+    "id": "2102142002",
+    "kode": "21.02.14.2002",
+    "kode_tanpa_titik": "2102142002",
+    "nama": "NIUR PERMAI",
+    "nama_normal": "Niur Permai",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102",
+    "kecamatan_id": "210214",
+    "pos_code": "29663"
+  },
+  {
+    "id": "2102142004",
+    "kode": "21.02.14.2004",
+    "kode_tanpa_titik": "2102142004",
+    "nama": "RAWA JAYA (RAWAJAYA)",
+    "nama_normal": "Rawa Jaya (rawajaya)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102",
+    "kecamatan_id": "210214",
+    "pos_code": "29663"
+  },
+  {
+    "id": "2102142007",
+    "kode": "21.02.14.2007",
+    "kode_tanpa_titik": "2102142007",
+    "nama": "SELAT MIE",
+    "nama_normal": "Selat Mie",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102",
+    "kecamatan_id": "210214",
+    "pos_code": "29663"
+  },
+  {
+    "id": "2102142001",
+    "kode": "21.02.14.2001",
+    "kode_tanpa_titik": "2102142001",
+    "nama": "SUGIE",
+    "nama_normal": "Sugie",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102",
+    "kecamatan_id": "210214",
+    "pos_code": "29663"
+  },
+  {
+    "id": "2102142005",
+    "kode": "21.02.14.2005",
+    "kode_tanpa_titik": "2102142005",
+    "nama": "TANJUNG PELANDUK",
+    "nama_normal": "Tanjung Pelanduk",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102",
+    "kecamatan_id": "210214",
+    "pos_code": "29663"
+  }
+]

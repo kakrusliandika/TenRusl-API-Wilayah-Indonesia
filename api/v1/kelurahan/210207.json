@@ -1,0 +1,67 @@
+[
+  {
+    "id": "2102072010",
+    "kode": "21.02.07.2010",
+    "kode_tanpa_titik": "2102072010",
+    "nama": "PERAYUN",
+    "nama_normal": "Perayun",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102",
+    "kecamatan_id": "210207",
+    "pos_code": "29662"
+  },
+  {
+    "id": "2102072003",
+    "kode": "21.02.07.2003",
+    "kode_tanpa_titik": "2102072003",
+    "nama": "SUNGAI UNGAR UTARA",
+    "nama_normal": "Sungai Ungar Utara",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102",
+    "kecamatan_id": "210207",
+    "pos_code": "29662"
+  },
+  {
+    "id": "2102072013",
+    "kode": "21.02.07.2013",
+    "kode_tanpa_titik": "2102072013",
+    "nama": "TANJUNG BERLIAN BARAT",
+    "nama_normal": "Tanjung Berlian Barat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102",
+    "kecamatan_id": "210207",
+    "pos_code": "29662"
+  },
+  {
+    "id": "2102071012",
+    "kode": "21.02.07.1012",
+    "kode_tanpa_titik": "2102071012",
+    "nama": "TANJUNG BERLIAN KOTA",
+    "nama_normal": "Tanjung Berlian Kota",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102",
+    "kecamatan_id": "210207",
+    "pos_code": "29662"
+  },
+  {
+    "id": "2102072004",
+    "kode": "21.02.07.2004",
+    "kode_tanpa_titik": "2102072004",
+    "nama": "TELUK RADANG",
+    "nama_normal": "Teluk Radang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2102",
+    "kecamatan_id": "210207",
+    "pos_code": "29662"
+  }
+]

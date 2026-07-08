@@ -1,0 +1,93 @@
+[
+  {
+    "id": "6472061007",
+    "kode": "64.72.06.1007",
+    "kode_tanpa_titik": "6472061007",
+    "nama": "KARANG ANYAR",
+    "nama_normal": "Karang Anyar",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472",
+    "kecamatan_id": "647206",
+    "pos_code": "75125"
+  },
+  {
+    "id": "6472061006",
+    "kode": "64.72.06.1006",
+    "kode_tanpa_titik": "6472061006",
+    "nama": "KARANG ASAM ILIR",
+    "nama_normal": "Karang Asam Ilir",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472",
+    "kecamatan_id": "647206",
+    "pos_code": "75126"
+  },
+  {
+    "id": "6472061003",
+    "kode": "64.72.06.1003",
+    "kode_tanpa_titik": "6472061003",
+    "nama": "KARANG ASAM ULU",
+    "nama_normal": "Karang Asam Ulu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472",
+    "kecamatan_id": "647206",
+    "pos_code": "75126"
+  },
+  {
+    "id": "6472061001",
+    "kode": "64.72.06.1001",
+    "kode_tanpa_titik": "6472061001",
+    "nama": "LOA BAKUNG",
+    "nama_normal": "Loa Bakung",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472",
+    "kecamatan_id": "647206",
+    "pos_code": "75126"
+  },
+  {
+    "id": "6472061002",
+    "kode": "64.72.06.1002",
+    "kode_tanpa_titik": "6472061002",
+    "nama": "LOA BUAH",
+    "nama_normal": "Loa Buah",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472",
+    "kecamatan_id": "647206",
+    "pos_code": "75126"
+  },
+  {
+    "id": "6472061004",
+    "kode": "64.72.06.1004",
+    "kode_tanpa_titik": "6472061004",
+    "nama": "LOK BAHU",
+    "nama_normal": "Lok Bahu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472",
+    "kecamatan_id": "647206",
+    "pos_code": "75125"
+  },
+  {
+    "id": "6472061005",
+    "kode": "64.72.06.1005",
+    "kode_tanpa_titik": "6472061005",
+    "nama": "TELUK LERONG ULU",
+    "nama_normal": "Teluk Lerong Ulu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6472",
+    "kecamatan_id": "647206",
+    "pos_code": "75127"
+  }
+]

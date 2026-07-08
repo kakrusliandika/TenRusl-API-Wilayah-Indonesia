@@ -1,0 +1,102 @@
+[
+  {
+    "id": "8201",
+    "kode": "82.01",
+    "kode_tanpa_titik": "8201",
+    "nama": "HALMAHERA BARAT",
+    "nama_normal": "Halmahera Barat",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "82"
+  },
+  {
+    "id": "8204",
+    "kode": "82.04",
+    "kode_tanpa_titik": "8204",
+    "nama": "HALMAHERA SELATAN",
+    "nama_normal": "Halmahera Selatan",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "82"
+  },
+  {
+    "id": "8202",
+    "kode": "82.02",
+    "kode_tanpa_titik": "8202",
+    "nama": "HALMAHERA TENGAH",
+    "nama_normal": "Halmahera Tengah",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "82"
+  },
+  {
+    "id": "8206",
+    "kode": "82.06",
+    "kode_tanpa_titik": "8206",
+    "nama": "HALMAHERA TIMUR",
+    "nama_normal": "Halmahera Timur",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "82"
+  },
+  {
+    "id": "8203",
+    "kode": "82.03",
+    "kode_tanpa_titik": "8203",
+    "nama": "HALMAHERA UTARA",
+    "nama_normal": "Halmahera Utara",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "82"
+  },
+  {
+    "id": "8205",
+    "kode": "82.05",
+    "kode_tanpa_titik": "8205",
+    "nama": "KEPULAUAN SULA",
+    "nama_normal": "Kepulauan Sula",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "82"
+  },
+  {
+    "id": "8271",
+    "kode": "82.71",
+    "kode_tanpa_titik": "8271",
+    "nama": "TERNATE",
+    "nama_normal": "Ternate",
+    "jenis": "kota",
+    "level": "kabupaten",
+    "provinsi_id": "82"
+  },
+  {
+    "id": "8272",
+    "kode": "82.72",
+    "kode_tanpa_titik": "8272",
+    "nama": "TIDORE KEPULAUAN",
+    "nama_normal": "Tidore Kepulauan",
+    "jenis": "kota",
+    "level": "kabupaten",
+    "provinsi_id": "82"
+  },
+  {
+    "id": "8207",
+    "kode": "82.07",
+    "kode_tanpa_titik": "8207",
+    "nama": "PULAU MOROTAI",
+    "nama_normal": "Pulau Morotai",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "82"
+  },
+  {
+    "id": "8208",
+    "kode": "82.08",
+    "kode_tanpa_titik": "8208",
+    "nama": "PULAU TALIABU",
+    "nama_normal": "Pulau Taliabu",
+    "jenis": "kabupaten",
+    "level": "kabupaten",
+    "provinsi_id": "82"
+  }
+]

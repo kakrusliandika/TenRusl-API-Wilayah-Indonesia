@@ -1,0 +1,41 @@
+[
+  {
+    "id": "9401052001",
+    "kode": "94.01.05.2001",
+    "kode_tanpa_titik": "9401052001",
+    "nama": "BUMI MULIA (BUMI MULYA / BUMIMULIA)",
+    "nama_normal": "Bumi Mulia (bumi Mulya / Bumimulia)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9401",
+    "kecamatan_id": "940105",
+    "pos_code": "98854"
+  },
+  {
+    "id": "9401052010",
+    "kode": "94.01.05.2010",
+    "kode_tanpa_titik": "9401052010",
+    "nama": "KARADIRI",
+    "nama_normal": "Karadiri",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9401",
+    "kecamatan_id": "940105",
+    "pos_code": "98854"
+  },
+  {
+    "id": "9401052013",
+    "kode": "94.01.05.2013",
+    "kode_tanpa_titik": "9401052013",
+    "nama": "WANGGAR MAKMUR",
+    "nama_normal": "Wanggar Makmur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9401",
+    "kecamatan_id": "940105",
+    "pos_code": "98854"
+  }
+]

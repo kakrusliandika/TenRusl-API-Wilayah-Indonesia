@@ -1,0 +1,67 @@
+[
+  {
+    "id": "6103212003",
+    "kode": "61.03.21.2003",
+    "kode_tanpa_titik": "6103212003",
+    "nama": "ENTIKONG",
+    "nama_normal": "Entikong",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6103",
+    "kecamatan_id": "610321",
+    "pos_code": "78557"
+  },
+  {
+    "id": "6103212001",
+    "kode": "61.03.21.2001",
+    "kode_tanpa_titik": "6103212001",
+    "nama": "NEKAN",
+    "nama_normal": "Nekan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6103",
+    "kecamatan_id": "610321",
+    "pos_code": "78557"
+  },
+  {
+    "id": "6103212004",
+    "kode": "61.03.21.2004",
+    "kode_tanpa_titik": "6103212004",
+    "nama": "PALA PASANG (PALA ASANG / PALAPASANG)",
+    "nama_normal": "Pala Pasang (pala Asang / Palapasang)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6103",
+    "kecamatan_id": "610321",
+    "pos_code": "78557"
+  },
+  {
+    "id": "6103212002",
+    "kode": "61.03.21.2002",
+    "kode_tanpa_titik": "6103212002",
+    "nama": "SEMANGIT (SEMANGET)",
+    "nama_normal": "Semangit (semanget)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6103",
+    "kecamatan_id": "610321",
+    "pos_code": "78557"
+  },
+  {
+    "id": "6103212005",
+    "kode": "61.03.21.2005",
+    "kode_tanpa_titik": "6103212005",
+    "nama": "SURUH TEMBAWANG",
+    "nama_normal": "Suruh Tembawang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6103",
+    "kecamatan_id": "610321",
+    "pos_code": "78557"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "760107",
+    "kode": "76.01.07",
+    "kode_tanpa_titik": "760107",
+    "nama": "BULU TABA",
+    "nama_normal": "Bulu Taba",
+    "level": "kecamatan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601"
+  },
+  {
+    "id": "760103",
+    "kode": "76.01.03",
+    "kode_tanpa_titik": "760103",
+    "nama": "BARAS",
+    "nama_normal": "Baras",
+    "level": "kecamatan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601"
+  },
+  {
+    "id": "760106",
+    "kode": "76.01.06",
+    "kode_tanpa_titik": "760106",
+    "nama": "DURIPOKU",
+    "nama_normal": "Duripoku",
+    "level": "kecamatan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601"
+  },
+  {
+    "id": "760105",
+    "kode": "76.01.05",
+    "kode_tanpa_titik": "760105",
+    "nama": "DAPURANG",
+    "nama_normal": "Dapurang",
+    "level": "kecamatan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601"
+  },
+  {
+    "id": "760110",
+    "kode": "76.01.10",
+    "kode_tanpa_titik": "760110",
+    "nama": "BAMBAIRA",
+    "nama_normal": "Bambaira",
+    "level": "kecamatan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601"
+  },
+  {
+    "id": "760101",
+    "kode": "76.01.01",
+    "kode_tanpa_titik": "760101",
+    "nama": "BAMBALAMOTU",
+    "nama_normal": "Bambalamotu",
+    "level": "kecamatan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601"
+  },
+  {
+    "id": "760112",
+    "kode": "76.01.12",
+    "kode_tanpa_titik": "760112",
+    "nama": "LARIANG",
+    "nama_normal": "Lariang",
+    "level": "kecamatan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601"
+  },
+  {
+    "id": "760109",
+    "kode": "76.01.09",
+    "kode_tanpa_titik": "760109",
+    "nama": "PEDONGGA",
+    "nama_normal": "Pedongga",
+    "level": "kecamatan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601"
+  },
+  {
+    "id": "760102",
+    "kode": "76.01.02",
+    "kode_tanpa_titik": "760102",
+    "nama": "PASANGKAYU",
+    "nama_normal": "Pasangkayu",
+    "level": "kecamatan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601"
+  },
+  {
+    "id": "760111",
+    "kode": "76.01.11",
+    "kode_tanpa_titik": "760111",
+    "nama": "SARJO",
+    "nama_normal": "Sarjo",
+    "level": "kecamatan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601"
+  },
+  {
+    "id": "760104",
+    "kode": "76.01.04",
+    "kode_tanpa_titik": "760104",
+    "nama": "SARUDU",
+    "nama_normal": "Sarudu",
+    "level": "kecamatan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601"
+  },
+  {
+    "id": "760108",
+    "kode": "76.01.08",
+    "kode_tanpa_titik": "760108",
+    "nama": "TIKKE RAYA",
+    "nama_normal": "Tikke Raya",
+    "level": "kecamatan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7601"
+  }
+]

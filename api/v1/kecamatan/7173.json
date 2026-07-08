@@ -1,0 +1,52 @@
+[
+  {
+    "id": "717304",
+    "kode": "71.73.04",
+    "kode_tanpa_titik": "717304",
+    "nama": "TOMOHON BARAT",
+    "nama_normal": "Tomohon Barat",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7173"
+  },
+  {
+    "id": "717301",
+    "kode": "71.73.01",
+    "kode_tanpa_titik": "717301",
+    "nama": "TOMOHON SELATAN",
+    "nama_normal": "Tomohon Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7173"
+  },
+  {
+    "id": "717302",
+    "kode": "71.73.02",
+    "kode_tanpa_titik": "717302",
+    "nama": "TOMOHON TENGAH",
+    "nama_normal": "Tomohon Tengah",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7173"
+  },
+  {
+    "id": "717305",
+    "kode": "71.73.05",
+    "kode_tanpa_titik": "717305",
+    "nama": "TOMOHON TIMUR",
+    "nama_normal": "Tomohon Timur",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7173"
+  },
+  {
+    "id": "717303",
+    "kode": "71.73.03",
+    "kode_tanpa_titik": "717303",
+    "nama": "TOMOHON UTARA",
+    "nama_normal": "Tomohon Utara",
+    "level": "kecamatan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7173"
+  }
+]

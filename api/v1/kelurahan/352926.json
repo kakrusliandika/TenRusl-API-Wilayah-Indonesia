@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3529262002",
+    "kode": "35.29.26.2002",
+    "kode_tanpa_titik": "3529262002",
+    "nama": "BABBALAN (BABALAN)",
+    "nama_normal": "Babbalan (babalan)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3529",
+    "kecamatan_id": "352926",
+    "pos_code": "69451"
+  },
+  {
+    "id": "3529262005",
+    "kode": "35.29.26.2005",
+    "kode_tanpa_titik": "3529262005",
+    "nama": "BATUAN",
+    "nama_normal": "Batuan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3529",
+    "kecamatan_id": "352926",
+    "pos_code": "69451"
+  },
+  {
+    "id": "3529262003",
+    "kode": "35.29.26.2003",
+    "kode_tanpa_titik": "3529262003",
+    "nama": "GEDUNGAN",
+    "nama_normal": "Gedungan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3529",
+    "kecamatan_id": "352926",
+    "pos_code": "69451"
+  },
+  {
+    "id": "3529262007",
+    "kode": "35.29.26.2007",
+    "kode_tanpa_titik": "3529262007",
+    "nama": "GELUGUR",
+    "nama_normal": "Gelugur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3529",
+    "kecamatan_id": "352926",
+    "pos_code": "69451"
+  },
+  {
+    "id": "3529262004",
+    "kode": "35.29.26.2004",
+    "kode_tanpa_titik": "3529262004",
+    "nama": "GUNGGUNG",
+    "nama_normal": "Gunggung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3529",
+    "kecamatan_id": "352926",
+    "pos_code": "69451"
+  },
+  {
+    "id": "3529262001",
+    "kode": "35.29.26.2001",
+    "kode_tanpa_titik": "3529262001",
+    "nama": "PATEAN",
+    "nama_normal": "Patean",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3529",
+    "kecamatan_id": "352926",
+    "pos_code": "69451"
+  },
+  {
+    "id": "3529262006",
+    "kode": "35.29.26.2006",
+    "kode_tanpa_titik": "3529262006",
+    "nama": "TORBANG",
+    "nama_normal": "Torbang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3529",
+    "kecamatan_id": "352926",
+    "pos_code": "69451"
+  }
+]

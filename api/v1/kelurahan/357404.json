@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3574041005",
+    "kode": "35.74.04.1005",
+    "kode_tanpa_titik": "3574041005",
+    "nama": "CURAHGRINTING",
+    "nama_normal": "Curahgrinting",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3574",
+    "kecamatan_id": "357404",
+    "pos_code": "67212"
+  },
+  {
+    "id": "3574041003",
+    "kode": "35.74.04.1003",
+    "kode_tanpa_titik": "3574041003",
+    "nama": "KANIGARAN",
+    "nama_normal": "Kanigaran",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3574",
+    "kecamatan_id": "357404",
+    "pos_code": "67213"
+  },
+  {
+    "id": "3574041006",
+    "kode": "35.74.04.1006",
+    "kode_tanpa_titik": "3574041006",
+    "nama": "KEBONSARI KULON",
+    "nama_normal": "Kebonsari Kulon",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3574",
+    "kecamatan_id": "357404",
+    "pos_code": "67214"
+  },
+  {
+    "id": "3574041004",
+    "kode": "35.74.04.1004",
+    "kode_tanpa_titik": "3574041004",
+    "nama": "KEBONSARI WETAN",
+    "nama_normal": "Kebonsari Wetan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3574",
+    "kecamatan_id": "357404",
+    "pos_code": "67214"
+  },
+  {
+    "id": "3574041002",
+    "kode": "35.74.04.1002",
+    "kode_tanpa_titik": "3574041002",
+    "nama": "SUKOHARJO",
+    "nama_normal": "Sukoharjo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3574",
+    "kecamatan_id": "357404",
+    "pos_code": "67215"
+  },
+  {
+    "id": "3574041001",
+    "kode": "35.74.04.1001",
+    "kode_tanpa_titik": "3574041001",
+    "nama": "TISNONEGARAN",
+    "nama_normal": "Tisnonegaran",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3574",
+    "kecamatan_id": "357404",
+    "pos_code": "67211"
+  }
+]

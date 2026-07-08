@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1603212001",
+    "kode": "16.03.21.2001",
+    "kode_tanpa_titik": "1603212001",
+    "nama": "EMBACANG KELEKAR",
+    "nama_normal": "Embacang Kelekar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1603",
+    "kecamatan_id": "160321",
+    "pos_code": "31176"
+  },
+  {
+    "id": "1603212002",
+    "kode": "16.03.21.2002",
+    "kode_tanpa_titik": "1603212002",
+    "nama": "MENANTI",
+    "nama_normal": "Menanti",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1603",
+    "kecamatan_id": "160321",
+    "pos_code": "31176"
+  },
+  {
+    "id": "1603212003",
+    "kode": "16.03.21.2003",
+    "kode_tanpa_titik": "1603212003",
+    "nama": "MENANTI SELATAN",
+    "nama_normal": "Menanti Selatan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1603",
+    "kecamatan_id": "160321",
+    "pos_code": "31176"
+  },
+  {
+    "id": "1603212005",
+    "kode": "16.03.21.2005",
+    "kode_tanpa_titik": "1603212005",
+    "nama": "PELEMPANG",
+    "nama_normal": "Pelempang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1603",
+    "kecamatan_id": "160321",
+    "pos_code": "31176"
+  },
+  {
+    "id": "1603212004",
+    "kode": "16.03.21.2004",
+    "kode_tanpa_titik": "1603212004",
+    "nama": "SUBAN BARU",
+    "nama_normal": "Suban Baru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1603",
+    "kecamatan_id": "160321",
+    "pos_code": "31176"
+  },
+  {
+    "id": "1603212007",
+    "kode": "16.03.21.2007",
+    "kode_tanpa_titik": "1603212007",
+    "nama": "TANJUNG MEDANG",
+    "nama_normal": "Tanjung Medang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1603",
+    "kecamatan_id": "160321",
+    "pos_code": "31176"
+  },
+  {
+    "id": "1603212006",
+    "kode": "16.03.21.2006",
+    "kode_tanpa_titik": "1603212006",
+    "nama": "TELUK JAYA",
+    "nama_normal": "Teluk Jaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1603",
+    "kecamatan_id": "160321",
+    "pos_code": "31176"
+  }
+]

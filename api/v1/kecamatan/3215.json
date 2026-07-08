@@ -1,0 +1,302 @@
+[
+  {
+    "id": "321508",
+    "kode": "32.15.08",
+    "kode_tanpa_titik": "321508",
+    "nama": "BATUJAYA",
+    "nama_normal": "Batujaya",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3215"
+  },
+  {
+    "id": "321524",
+    "kode": "32.15.24",
+    "kode_tanpa_titik": "321524",
+    "nama": "BANYUSARI",
+    "nama_normal": "Banyusari",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3215"
+  },
+  {
+    "id": "321504",
+    "kode": "32.15.04",
+    "kode_tanpa_titik": "321504",
+    "nama": "CIAMPEL",
+    "nama_normal": "Ciampel",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3215"
+  },
+  {
+    "id": "321513",
+    "kode": "32.15.13",
+    "kode_tanpa_titik": "321513",
+    "nama": "CIKAMPEK",
+    "nama_normal": "Cikampek",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3215"
+  },
+  {
+    "id": "321523",
+    "kode": "32.15.23",
+    "kode_tanpa_titik": "321523",
+    "nama": "CILAMAYA KULON",
+    "nama_normal": "Cilamaya Kulon",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3215"
+  },
+  {
+    "id": "321515",
+    "kode": "32.15.15",
+    "kode_tanpa_titik": "321515",
+    "nama": "CILAMAYA WETAN",
+    "nama_normal": "Cilamaya Wetan",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3215"
+  },
+  {
+    "id": "321511",
+    "kode": "32.15.11",
+    "kode_tanpa_titik": "321511",
+    "nama": "CIBUAYA",
+    "nama_normal": "Cibuaya",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3215"
+  },
+  {
+    "id": "321530",
+    "kode": "32.15.30",
+    "kode_tanpa_titik": "321530",
+    "nama": "CILEBAR",
+    "nama_normal": "Cilebar",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3215"
+  },
+  {
+    "id": "321514",
+    "kode": "32.15.14",
+    "kode_tanpa_titik": "321514",
+    "nama": "JATISARI",
+    "nama_normal": "Jatisari",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3215"
+  },
+  {
+    "id": "321522",
+    "kode": "32.15.22",
+    "kode_tanpa_titik": "321522",
+    "nama": "JAYAKERTA",
+    "nama_normal": "Jayakerta",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3215"
+  },
+  {
+    "id": "321525",
+    "kode": "32.15.25",
+    "kode_tanpa_titik": "321525",
+    "nama": "KOTA BARU (KOTABARU)",
+    "nama_normal": "Kota Baru (kotabaru)",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3215"
+  },
+  {
+    "id": "321501",
+    "kode": "32.15.01",
+    "kode_tanpa_titik": "321501",
+    "nama": "KARAWANG BARAT",
+    "nama_normal": "Karawang Barat",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3215"
+  },
+  {
+    "id": "321526",
+    "kode": "32.15.26",
+    "kode_tanpa_titik": "321526",
+    "nama": "KARAWANG TIMUR",
+    "nama_normal": "Karawang Timur",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3215"
+  },
+  {
+    "id": "321507",
+    "kode": "32.15.07",
+    "kode_tanpa_titik": "321507",
+    "nama": "KUTAWALUYA",
+    "nama_normal": "Kutawaluya",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3215"
+  },
+  {
+    "id": "321505",
+    "kode": "32.15.05",
+    "kode_tanpa_titik": "321505",
+    "nama": "KLARI",
+    "nama_normal": "Klari",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3215"
+  },
+  {
+    "id": "321519",
+    "kode": "32.15.19",
+    "kode_tanpa_titik": "321519",
+    "nama": "LEMAHABANG",
+    "nama_normal": "Lemahabang",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3215"
+  },
+  {
+    "id": "321521",
+    "kode": "32.15.21",
+    "kode_tanpa_titik": "321521",
+    "nama": "MAJALAYA",
+    "nama_normal": "Majalaya",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3215"
+  },
+  {
+    "id": "321502",
+    "kode": "32.15.02",
+    "kode_tanpa_titik": "321502",
+    "nama": "PANGKALAN",
+    "nama_normal": "Pangkalan",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3215"
+  },
+  {
+    "id": "321510",
+    "kode": "32.15.10",
+    "kode_tanpa_titik": "321510",
+    "nama": "PEDES",
+    "nama_normal": "Pedes",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3215"
+  },
+  {
+    "id": "321506",
+    "kode": "32.15.06",
+    "kode_tanpa_titik": "321506",
+    "nama": "RENGASDENGKLOK",
+    "nama_normal": "Rengasdengklok",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3215"
+  },
+  {
+    "id": "321518",
+    "kode": "32.15.18",
+    "kode_tanpa_titik": "321518",
+    "nama": "RAWAMERTA",
+    "nama_normal": "Rawamerta",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3215"
+  },
+  {
+    "id": "321529",
+    "kode": "32.15.29",
+    "kode_tanpa_titik": "321529",
+    "nama": "PURWASARI",
+    "nama_normal": "Purwasari",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3215"
+  },
+  {
+    "id": "321512",
+    "kode": "32.15.12",
+    "kode_tanpa_titik": "321512",
+    "nama": "PAKISJAYA",
+    "nama_normal": "Pakisjaya",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3215"
+  },
+  {
+    "id": "321520",
+    "kode": "32.15.20",
+    "kode_tanpa_titik": "321520",
+    "nama": "TEMPURAN",
+    "nama_normal": "Tempuran",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3215"
+  },
+  {
+    "id": "321509",
+    "kode": "32.15.09",
+    "kode_tanpa_titik": "321509",
+    "nama": "TIRTAJAYA",
+    "nama_normal": "Tirtajaya",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3215"
+  },
+  {
+    "id": "321516",
+    "kode": "32.15.16",
+    "kode_tanpa_titik": "321516",
+    "nama": "TIRTAMULYA",
+    "nama_normal": "Tirtamulya",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3215"
+  },
+  {
+    "id": "321528",
+    "kode": "32.15.28",
+    "kode_tanpa_titik": "321528",
+    "nama": "TEGALWARU",
+    "nama_normal": "Tegalwaru",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3215"
+  },
+  {
+    "id": "321517",
+    "kode": "32.15.17",
+    "kode_tanpa_titik": "321517",
+    "nama": "TELAGASARI (TALAGASARI)",
+    "nama_normal": "Telagasari (talagasari)",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3215"
+  },
+  {
+    "id": "321527",
+    "kode": "32.15.27",
+    "kode_tanpa_titik": "321527",
+    "nama": "TELUKJAMBE BARAT",
+    "nama_normal": "Telukjambe Barat",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3215"
+  },
+  {
+    "id": "321503",
+    "kode": "32.15.03",
+    "kode_tanpa_titik": "321503",
+    "nama": "TELUKJAMBE TIMUR",
+    "nama_normal": "Telukjambe Timur",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3215"
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "7307092002",
+    "kode": "73.07.09.2002",
+    "kode_tanpa_titik": "7307092002",
+    "nama": "PULAU BUHUNG PITUE",
+    "nama_normal": "Pulau Buhung Pitue",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7307",
+    "kecamatan_id": "730709",
+    "pos_code": "92616"
+  },
+  {
+    "id": "7307092001",
+    "kode": "73.07.09.2001",
+    "kode_tanpa_titik": "7307092001",
+    "nama": "PULAU HARAPAN",
+    "nama_normal": "Pulau Harapan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7307",
+    "kecamatan_id": "730709",
+    "pos_code": "92616"
+  },
+  {
+    "id": "7307092003",
+    "kode": "73.07.09.2003",
+    "kode_tanpa_titik": "7307092003",
+    "nama": "PULAU PADAELO",
+    "nama_normal": "Pulau Padaelo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7307",
+    "kecamatan_id": "730709",
+    "pos_code": "92616"
+  },
+  {
+    "id": "7307092004",
+    "kode": "73.07.09.2004",
+    "kode_tanpa_titik": "7307092004",
+    "nama": "PULAU PERSATUAN",
+    "nama_normal": "Pulau Persatuan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7307",
+    "kecamatan_id": "730709",
+    "pos_code": "92616"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1707052013",
+    "kode": "17.07.05.2013",
+    "kode_tanpa_titik": "1707052013",
+    "nama": "BAJOK",
+    "nama_normal": "Bajok",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1707",
+    "kecamatan_id": "170705",
+    "pos_code": "39261"
+  },
+  {
+    "id": "1707052010",
+    "kode": "17.07.05.2010",
+    "kode_tanpa_titik": "1707052010",
+    "nama": "BIOA SENGOK",
+    "nama_normal": "Bioa Sengok",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1707",
+    "kecamatan_id": "170705",
+    "pos_code": "39261"
+  },
+  {
+    "id": "1707051002",
+    "kode": "17.07.05.1002",
+    "kode_tanpa_titik": "1707051002",
+    "nama": "RIMBO PENGADANG",
+    "nama_normal": "Rimbo Pengadang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1707",
+    "kecamatan_id": "170705",
+    "pos_code": "39261"
+  },
+  {
+    "id": "1707052009",
+    "kode": "17.07.05.2009",
+    "kode_tanpa_titik": "1707052009",
+    "nama": "TALANG RATAU",
+    "nama_normal": "Talang Ratau",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1707",
+    "kecamatan_id": "170705",
+    "pos_code": "39261"
+  },
+  {
+    "id": "1707052012",
+    "kode": "17.07.05.2012",
+    "kode_tanpa_titik": "1707052012",
+    "nama": "TELUK DIEN",
+    "nama_normal": "Teluk Dien",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1707",
+    "kecamatan_id": "170705",
+    "pos_code": "39261"
+  },
+  {
+    "id": "1707052011",
+    "kode": "17.07.05.2011",
+    "kode_tanpa_titik": "1707052011",
+    "nama": "TIK KUTO",
+    "nama_normal": "Tik Kuto",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "17",
+    "kabupaten_id": "1707",
+    "kecamatan_id": "170705",
+    "pos_code": "39261"
+  }
+]

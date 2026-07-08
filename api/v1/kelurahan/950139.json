@@ -1,0 +1,54 @@
+[
+  {
+    "id": "9501392004",
+    "kode": "95.01.39.2004",
+    "kode_tanpa_titik": "9501392004",
+    "nama": "DOGONAME",
+    "nama_normal": "Dogoname",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950139",
+    "pos_code": "99536"
+  },
+  {
+    "id": "9501392002",
+    "kode": "95.01.39.2002",
+    "kode_tanpa_titik": "9501392002",
+    "nama": "DUMAPAGA",
+    "nama_normal": "Dumapaga",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950139",
+    "pos_code": "99536"
+  },
+  {
+    "id": "9501392001",
+    "kode": "95.01.39.2001",
+    "kode_tanpa_titik": "9501392001",
+    "nama": "WAME",
+    "nama_normal": "Wame",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950139",
+    "pos_code": "99536"
+  },
+  {
+    "id": "9501392003",
+    "kode": "95.01.39.2003",
+    "kode_tanpa_titik": "9501392003",
+    "nama": "YANENGGAME",
+    "nama_normal": "Yanenggame",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9501",
+    "kecamatan_id": "950139",
+    "pos_code": "99536"
+  }
+]

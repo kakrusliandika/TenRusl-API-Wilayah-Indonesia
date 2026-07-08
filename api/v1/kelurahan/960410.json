@@ -1,0 +1,93 @@
+[
+  {
+    "id": "9604102004",
+    "kode": "96.04.10.2004",
+    "kode_tanpa_titik": "9604102004",
+    "nama": "BUMI AJO",
+    "nama_normal": "Bumi Ajo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9604",
+    "kecamatan_id": "960410",
+    "pos_code": "98212"
+  },
+  {
+    "id": "9604102003",
+    "kode": "96.04.10.2003",
+    "kode_tanpa_titik": "9604102003",
+    "nama": "HARARO",
+    "nama_normal": "Hararo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9604",
+    "kecamatan_id": "960410",
+    "pos_code": "98212"
+  },
+  {
+    "id": "9604102005",
+    "kode": "96.04.10.2005",
+    "kode_tanpa_titik": "9604102005",
+    "nama": "HASIK JAYA",
+    "nama_normal": "Hasik Jaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9604",
+    "kecamatan_id": "960410",
+    "pos_code": "98212"
+  },
+  {
+    "id": "9604102002",
+    "kode": "96.04.10.2002",
+    "kode_tanpa_titik": "9604102002",
+    "nama": "JOHSIRO (JOSHIRO)",
+    "nama_normal": "Johsiro (joshiro)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9604",
+    "kecamatan_id": "960410",
+    "pos_code": "98212"
+  },
+  {
+    "id": "9604102006",
+    "kode": "96.04.10.2006",
+    "kode_tanpa_titik": "9604102006",
+    "nama": "KAMISABE",
+    "nama_normal": "Kamisabe",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9604",
+    "kecamatan_id": "960410",
+    "pos_code": "98212"
+  },
+  {
+    "id": "9604102001",
+    "kode": "96.04.10.2001",
+    "kode_tanpa_titik": "9604102001",
+    "nama": "MOSWAREN",
+    "nama_normal": "Moswaren",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9604",
+    "kecamatan_id": "960410",
+    "pos_code": "98212"
+  },
+  {
+    "id": "9604102007",
+    "kode": "96.04.10.2007",
+    "kode_tanpa_titik": "9604102007",
+    "nama": "TOKASS",
+    "nama_normal": "Tokass",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9604",
+    "kecamatan_id": "960410",
+    "pos_code": "98212"
+  }
+]

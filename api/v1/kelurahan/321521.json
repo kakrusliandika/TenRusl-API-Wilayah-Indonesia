@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3215212008",
+    "kode": "32.15.21.2008",
+    "kode_tanpa_titik": "3215212008",
+    "nama": "BANGLE (BENGLE)",
+    "nama_normal": "Bangle (bengle)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3215",
+    "kecamatan_id": "321521",
+    "pos_code": "41370"
+  },
+  {
+    "id": "3215212002",
+    "kode": "32.15.21.2002",
+    "kode_tanpa_titik": "3215212002",
+    "nama": "CIRANGGON",
+    "nama_normal": "Ciranggon",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3215",
+    "kecamatan_id": "321521",
+    "pos_code": "41370"
+  },
+  {
+    "id": "3215212007",
+    "kode": "32.15.21.2007",
+    "kode_tanpa_titik": "3215212007",
+    "nama": "LEMAHMULYA",
+    "nama_normal": "Lemahmulya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3215",
+    "kecamatan_id": "321521",
+    "pos_code": "41370"
+  },
+  {
+    "id": "3215212001",
+    "kode": "32.15.21.2001",
+    "kode_tanpa_titik": "3215212001",
+    "nama": "MAJALAYA",
+    "nama_normal": "Majalaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3215",
+    "kecamatan_id": "321521",
+    "pos_code": "41370"
+  },
+  {
+    "id": "3215212003",
+    "kode": "32.15.21.2003",
+    "kode_tanpa_titik": "3215212003",
+    "nama": "PASIRJENGKOL",
+    "nama_normal": "Pasirjengkol",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3215",
+    "kecamatan_id": "321521",
+    "pos_code": "41370"
+  },
+  {
+    "id": "3215212006",
+    "kode": "32.15.21.2006",
+    "kode_tanpa_titik": "3215212006",
+    "nama": "PASIRMULYA",
+    "nama_normal": "Pasirmulya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3215",
+    "kecamatan_id": "321521",
+    "pos_code": "41370"
+  },
+  {
+    "id": "3215212005",
+    "kode": "32.15.21.2005",
+    "kode_tanpa_titik": "3215212005",
+    "nama": "SARIJAYA",
+    "nama_normal": "Sarijaya",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3215",
+    "kecamatan_id": "321521",
+    "pos_code": "41370"
+  }
+]

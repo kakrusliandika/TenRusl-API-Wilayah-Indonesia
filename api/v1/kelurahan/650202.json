@@ -1,0 +1,80 @@
+[
+  {
+    "id": "6502022001",
+    "kode": "65.02.02.2001",
+    "kode_tanpa_titik": "6502022001",
+    "nama": "BATU LIDUNG",
+    "nama_normal": "Batu Lidung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6502",
+    "kecamatan_id": "650202",
+    "pos_code": "77550"
+  },
+  {
+    "id": "6502022005",
+    "kode": "65.02.02.2005",
+    "kode_tanpa_titik": "6502022005",
+    "nama": "MALINAU HILIR",
+    "nama_normal": "Malinau Hilir",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6502",
+    "kecamatan_id": "650202",
+    "pos_code": "77550"
+  },
+  {
+    "id": "6502022004",
+    "kode": "65.02.02.2004",
+    "kode_tanpa_titik": "6502022004",
+    "nama": "MALINAU HULU",
+    "nama_normal": "Malinau Hulu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6502",
+    "kecamatan_id": "650202",
+    "pos_code": "77550"
+  },
+  {
+    "id": "6502022002",
+    "kode": "65.02.02.2002",
+    "kode_tanpa_titik": "6502022002",
+    "nama": "MALINAU KOTA",
+    "nama_normal": "Malinau Kota",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6502",
+    "kecamatan_id": "650202",
+    "pos_code": "77550"
+  },
+  {
+    "id": "6502022003",
+    "kode": "65.02.02.2003",
+    "kode_tanpa_titik": "6502022003",
+    "nama": "PELITA KANAAN",
+    "nama_normal": "Pelita Kanaan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6502",
+    "kecamatan_id": "650202",
+    "pos_code": "77550"
+  },
+  {
+    "id": "6502022006",
+    "kode": "65.02.02.2006",
+    "kode_tanpa_titik": "6502022006",
+    "nama": "TANJUNG KERANJANG",
+    "nama_normal": "Tanjung Keranjang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6502",
+    "kecamatan_id": "650202",
+    "pos_code": "77550"
+  }
+]

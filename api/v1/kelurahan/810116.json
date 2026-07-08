@@ -1,0 +1,93 @@
+[
+  {
+    "id": "8101162003",
+    "kode": "81.01.16.2003",
+    "kode_tanpa_titik": "8101162003",
+    "nama": "ABUBU",
+    "nama_normal": "Abubu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8101",
+    "kecamatan_id": "810116",
+    "pos_code": "97518"
+  },
+  {
+    "id": "8101162004",
+    "kode": "81.01.16.2004",
+    "kode_tanpa_titik": "8101162004",
+    "nama": "AKOON",
+    "nama_normal": "Akoon",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8101",
+    "kecamatan_id": "810116",
+    "pos_code": "97518"
+  },
+  {
+    "id": "8101162001",
+    "kode": "81.01.16.2001",
+    "kode_tanpa_titik": "8101162001",
+    "nama": "AMETH",
+    "nama_normal": "Ameth",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8101",
+    "kecamatan_id": "810116",
+    "pos_code": "97518"
+  },
+  {
+    "id": "8101162007",
+    "kode": "81.01.16.2007",
+    "kode_tanpa_titik": "8101162007",
+    "nama": "LEINITU",
+    "nama_normal": "Leinitu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8101",
+    "kecamatan_id": "810116",
+    "pos_code": "97518"
+  },
+  {
+    "id": "8101162005",
+    "kode": "81.01.16.2005",
+    "kode_tanpa_titik": "8101162005",
+    "nama": "NALAHIA",
+    "nama_normal": "Nalahia",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8101",
+    "kecamatan_id": "810116",
+    "pos_code": "97518"
+  },
+  {
+    "id": "8101162006",
+    "kode": "81.01.16.2006",
+    "kode_tanpa_titik": "8101162006",
+    "nama": "SILA",
+    "nama_normal": "Sila",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8101",
+    "kecamatan_id": "810116",
+    "pos_code": "97518"
+  },
+  {
+    "id": "8101162002",
+    "kode": "81.01.16.2002",
+    "kode_tanpa_titik": "8101162002",
+    "nama": "TITAWAAI",
+    "nama_normal": "Titawaai",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "81",
+    "kabupaten_id": "8101",
+    "kecamatan_id": "810116",
+    "pos_code": "97518"
+  }
+]

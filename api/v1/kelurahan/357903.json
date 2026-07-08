@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3579032002",
+    "kode": "35.79.03.2002",
+    "kode_tanpa_titik": "3579032002",
+    "nama": "BEJI",
+    "nama_normal": "Beji",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3579",
+    "kecamatan_id": "357903",
+    "pos_code": "65326"
+  },
+  {
+    "id": "3579031001",
+    "kode": "35.79.03.1001",
+    "kode_tanpa_titik": "3579031001",
+    "nama": "DADAPREJO",
+    "nama_normal": "Dadaprejo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3579",
+    "kecamatan_id": "357903",
+    "pos_code": "65323"
+  },
+  {
+    "id": "3579032003",
+    "kode": "35.79.03.2003",
+    "kode_tanpa_titik": "3579032003",
+    "nama": "JUNREJO",
+    "nama_normal": "Junrejo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3579",
+    "kecamatan_id": "357903",
+    "pos_code": "65321"
+  },
+  {
+    "id": "3579032005",
+    "kode": "35.79.03.2005",
+    "kode_tanpa_titik": "3579032005",
+    "nama": "MOJOREJO",
+    "nama_normal": "Mojorejo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3579",
+    "kecamatan_id": "357903",
+    "pos_code": "65322"
+  },
+  {
+    "id": "3579032006",
+    "kode": "35.79.03.2006",
+    "kode_tanpa_titik": "3579032006",
+    "nama": "PENDEM",
+    "nama_normal": "Pendem",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3579",
+    "kecamatan_id": "357903",
+    "pos_code": "65324"
+  },
+  {
+    "id": "3579032004",
+    "kode": "35.79.03.2004",
+    "kode_tanpa_titik": "3579032004",
+    "nama": "TLEKUNG",
+    "nama_normal": "Tlekung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3579",
+    "kecamatan_id": "357903",
+    "pos_code": "65327"
+  },
+  {
+    "id": "3579032007",
+    "kode": "35.79.03.2007",
+    "kode_tanpa_titik": "3579032007",
+    "nama": "TORONGREJO",
+    "nama_normal": "Torongrejo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3579",
+    "kecamatan_id": "357903",
+    "pos_code": "65325"
+  }
+]

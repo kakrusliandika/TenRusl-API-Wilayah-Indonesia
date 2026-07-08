@@ -1,0 +1,67 @@
+[
+  {
+    "id": "2101072005",
+    "kode": "21.01.07.2005",
+    "kode_tanpa_titik": "2101072005",
+    "nama": "LANCANG KUNING",
+    "nama_normal": "Lancang Kuning",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2101",
+    "kecamatan_id": "210107",
+    "pos_code": "29152"
+  },
+  {
+    "id": "2101071001",
+    "kode": "21.01.07.1001",
+    "kode_tanpa_titik": "2101071001",
+    "nama": "TANJUNG UBAN KOTA",
+    "nama_normal": "Tanjung Uban Kota",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2101",
+    "kecamatan_id": "210107",
+    "pos_code": "29152"
+  },
+  {
+    "id": "2101071003",
+    "kode": "21.01.07.1003",
+    "kode_tanpa_titik": "2101071003",
+    "nama": "TANJUNG UBAN SELATAN",
+    "nama_normal": "Tanjung Uban Selatan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2101",
+    "kecamatan_id": "210107",
+    "pos_code": "29152"
+  },
+  {
+    "id": "2101071011",
+    "kode": "21.01.07.1011",
+    "kode_tanpa_titik": "2101071011",
+    "nama": "TANJUNG UBAN TIMUR",
+    "nama_normal": "Tanjung Uban Timur",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2101",
+    "kecamatan_id": "210107",
+    "pos_code": "29152"
+  },
+  {
+    "id": "2101071002",
+    "kode": "21.01.07.1002",
+    "kode_tanpa_titik": "2101071002",
+    "nama": "TANJUNG UBAN UTARA",
+    "nama_normal": "Tanjung Uban Utara",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2101",
+    "kecamatan_id": "210107",
+    "pos_code": "29152"
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "6402151001",
+    "kode": "64.02.15.1001",
+    "kode_tanpa_titik": "6402151001",
+    "nama": "JAWA",
+    "nama_normal": "Jawa",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6402",
+    "kecamatan_id": "640215",
+    "pos_code": "75251"
+  },
+  {
+    "id": "6402151002",
+    "kode": "64.02.15.1002",
+    "kode_tanpa_titik": "6402151002",
+    "nama": "PENDINGIN",
+    "nama_normal": "Pendingin",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6402",
+    "kecamatan_id": "640215",
+    "pos_code": "75256"
+  },
+  {
+    "id": "6402151003",
+    "kode": "64.02.15.1003",
+    "kode_tanpa_titik": "6402151003",
+    "nama": "SANGA-SANGA DALAM",
+    "nama_normal": "Sanga-sanga Dalam",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6402",
+    "kecamatan_id": "640215",
+    "pos_code": "75254"
+  },
+  {
+    "id": "6402151005",
+    "kode": "64.02.15.1005",
+    "kode_tanpa_titik": "6402151005",
+    "nama": "SANGA-SANGA MUARA",
+    "nama_normal": "Sanga-sanga Muara",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6402",
+    "kecamatan_id": "640215",
+    "pos_code": "75251"
+  },
+  {
+    "id": "6402151004",
+    "kode": "64.02.15.1004",
+    "kode_tanpa_titik": "6402151004",
+    "nama": "SARI JAYA (SARIJAYA)",
+    "nama_normal": "Sari Jaya (sarijaya)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6402",
+    "kecamatan_id": "640215",
+    "pos_code": "75251"
+  }
+]

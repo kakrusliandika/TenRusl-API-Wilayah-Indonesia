@@ -1,0 +1,52 @@
+[
+  {
+    "id": "950604",
+    "kode": "95.06.04",
+    "kode_tanpa_titik": "950604",
+    "nama": "BENAWA",
+    "nama_normal": "Benawa",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9506"
+  },
+  {
+    "id": "950602",
+    "kode": "95.06.02",
+    "kode_tanpa_titik": "950602",
+    "nama": "APALAPSILI",
+    "nama_normal": "Apalapsili",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9506"
+  },
+  {
+    "id": "950601",
+    "kode": "95.06.01",
+    "kode_tanpa_titik": "950601",
+    "nama": "ELELIM",
+    "nama_normal": "Elelim",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9506"
+  },
+  {
+    "id": "950603",
+    "kode": "95.06.03",
+    "kode_tanpa_titik": "950603",
+    "nama": "ABENAHO",
+    "nama_normal": "Abenaho",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9506"
+  },
+  {
+    "id": "950605",
+    "kode": "95.06.05",
+    "kode_tanpa_titik": "950605",
+    "nama": "WELAREK",
+    "nama_normal": "Welarek",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9506"
+  }
+]

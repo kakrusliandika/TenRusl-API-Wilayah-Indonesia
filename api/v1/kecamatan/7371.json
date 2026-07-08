@@ -1,0 +1,152 @@
+[
+  {
+    "id": "737106",
+    "kode": "73.71.06",
+    "kode_tanpa_titik": "737106",
+    "nama": "BONTOALA",
+    "nama_normal": "Bontoala",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7371"
+  },
+  {
+    "id": "737111",
+    "kode": "73.71.11",
+    "kode_tanpa_titik": "737111",
+    "nama": "BIRINGKANAYA (BIRING KANAYA)",
+    "nama_normal": "Biringkanaya (biring Kanaya)",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7371"
+  },
+  {
+    "id": "737115",
+    "kode": "73.71.15",
+    "kode_tanpa_titik": "737115",
+    "nama": "KEPULAUAN SANGKARRANG",
+    "nama_normal": "Kepulauan Sangkarrang",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7371"
+  },
+  {
+    "id": "737101",
+    "kode": "73.71.01",
+    "kode_tanpa_titik": "737101",
+    "nama": "MARISO",
+    "nama_normal": "Mariso",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7371"
+  },
+  {
+    "id": "737103",
+    "kode": "73.71.03",
+    "kode_tanpa_titik": "737103",
+    "nama": "MAKASSAR",
+    "nama_normal": "Makassar",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7371"
+  },
+  {
+    "id": "737102",
+    "kode": "73.71.02",
+    "kode_tanpa_titik": "737102",
+    "nama": "MAMAJANG",
+    "nama_normal": "Mamajang",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7371"
+  },
+  {
+    "id": "737112",
+    "kode": "73.71.12",
+    "kode_tanpa_titik": "737112",
+    "nama": "MANGGALA",
+    "nama_normal": "Manggala",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7371"
+  },
+  {
+    "id": "737109",
+    "kode": "73.71.09",
+    "kode_tanpa_titik": "737109",
+    "nama": "PANAKKUKANG",
+    "nama_normal": "Panakkukang",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7371"
+  },
+  {
+    "id": "737113",
+    "kode": "73.71.13",
+    "kode_tanpa_titik": "737113",
+    "nama": "RAPPOCINI",
+    "nama_normal": "Rappocini",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7371"
+  },
+  {
+    "id": "737114",
+    "kode": "73.71.14",
+    "kode_tanpa_titik": "737114",
+    "nama": "TAMALANREA",
+    "nama_normal": "Tamalanrea",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7371"
+  },
+  {
+    "id": "737110",
+    "kode": "73.71.10",
+    "kode_tanpa_titik": "737110",
+    "nama": "TAMALATE",
+    "nama_normal": "Tamalate",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7371"
+  },
+  {
+    "id": "737107",
+    "kode": "73.71.07",
+    "kode_tanpa_titik": "737107",
+    "nama": "TALLO",
+    "nama_normal": "Tallo",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7371"
+  },
+  {
+    "id": "737104",
+    "kode": "73.71.04",
+    "kode_tanpa_titik": "737104",
+    "nama": "UJUNG PANDANG",
+    "nama_normal": "Ujung Pandang",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7371"
+  },
+  {
+    "id": "737105",
+    "kode": "73.71.05",
+    "kode_tanpa_titik": "737105",
+    "nama": "WAJO",
+    "nama_normal": "Wajo",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7371"
+  },
+  {
+    "id": "737108",
+    "kode": "73.71.08",
+    "kode_tanpa_titik": "737108",
+    "nama": "UJUNG TANAH",
+    "nama_normal": "Ujung Tanah",
+    "level": "kecamatan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7371"
+  }
+]

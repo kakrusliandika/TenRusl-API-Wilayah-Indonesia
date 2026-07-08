@@ -1,0 +1,54 @@
+[
+  {
+    "id": "3601211003",
+    "kode": "36.01.21.1003",
+    "kode_tanpa_titik": "3601211003",
+    "nama": "BABAKAN KALANGANYAR (BABAKAN KALANG ANYAR)",
+    "nama_normal": "Babakan Kalanganyar (babakan Kalang Anyar)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3601",
+    "kecamatan_id": "360121",
+    "pos_code": "42219"
+  },
+  {
+    "id": "3601211004",
+    "kode": "36.01.21.1004",
+    "kode_tanpa_titik": "3601211004",
+    "nama": "KABAYAN",
+    "nama_normal": "Kabayan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3601",
+    "kecamatan_id": "360121",
+    "pos_code": "42212"
+  },
+  {
+    "id": "3601211002",
+    "kode": "36.01.21.1002",
+    "kode_tanpa_titik": "3601211002",
+    "nama": "KADOMAS",
+    "nama_normal": "Kadomas",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3601",
+    "kecamatan_id": "360121",
+    "pos_code": "42218"
+  },
+  {
+    "id": "3601211009",
+    "kode": "36.01.21.1009",
+    "kode_tanpa_titik": "3601211009",
+    "nama": "PANDEGLANG",
+    "nama_normal": "Pandeglang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3601",
+    "kecamatan_id": "360121",
+    "pos_code": "42211"
+  }
+]

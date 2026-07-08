@@ -1,0 +1,67 @@
+[
+  {
+    "id": "6502152001",
+    "kode": "65.02.15.2001",
+    "kode_tanpa_titik": "6502152001",
+    "nama": "LONG NYAU",
+    "nama_normal": "Long Nyau",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6502",
+    "kecamatan_id": "650215",
+    "pos_code": "77556"
+  },
+  {
+    "id": "6502152005",
+    "kode": "65.02.15.2005",
+    "kode_tanpa_titik": "6502152005",
+    "nama": "LONG PADA",
+    "nama_normal": "Long Pada",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6502",
+    "kecamatan_id": "650215",
+    "pos_code": "77556"
+  },
+  {
+    "id": "6502152003",
+    "kode": "65.02.15.2003",
+    "kode_tanpa_titik": "6502152003",
+    "nama": "LONG RANAU",
+    "nama_normal": "Long Ranau",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6502",
+    "kecamatan_id": "650215",
+    "pos_code": "77556"
+  },
+  {
+    "id": "6502152002",
+    "kode": "65.02.15.2002",
+    "kode_tanpa_titik": "6502152002",
+    "nama": "LONG TITI",
+    "nama_normal": "Long Titi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6502",
+    "kecamatan_id": "650215",
+    "pos_code": "77556"
+  },
+  {
+    "id": "6502152004",
+    "kode": "65.02.15.2004",
+    "kode_tanpa_titik": "6502152004",
+    "nama": "RIAN TUBU",
+    "nama_normal": "Rian Tubu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "65",
+    "kabupaten_id": "6502",
+    "kecamatan_id": "650215",
+    "pos_code": "77556"
+  }
+]

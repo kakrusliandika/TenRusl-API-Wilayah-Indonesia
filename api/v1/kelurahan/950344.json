@@ -1,0 +1,93 @@
+[
+  {
+    "id": "9503442004",
+    "kode": "95.03.44.2004",
+    "kode_tanpa_titik": "9503442004",
+    "nama": "BAHABOLMA (BAHBOLMA)",
+    "nama_normal": "Bahabolma (bahbolma)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950344",
+    "pos_code": "99734"
+  },
+  {
+    "id": "9503442006",
+    "kode": "95.03.44.2006",
+    "kode_tanpa_titik": "9503442006",
+    "nama": "BUAHUN",
+    "nama_normal": "Buahun",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950344",
+    "pos_code": "99734"
+  },
+  {
+    "id": "9503442007",
+    "kode": "95.03.44.2007",
+    "kode_tanpa_titik": "9503442007",
+    "nama": "DOMUL",
+    "nama_normal": "Domul",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950344",
+    "pos_code": "99734"
+  },
+  {
+    "id": "9503442001",
+    "kode": "95.03.44.2001",
+    "kode_tanpa_titik": "9503442001",
+    "nama": "KABIANGGAMA",
+    "nama_normal": "Kabianggama",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950344",
+    "pos_code": "99734"
+  },
+  {
+    "id": "9503442003",
+    "kode": "95.03.44.2003",
+    "kode_tanpa_titik": "9503442003",
+    "nama": "SOHAL",
+    "nama_normal": "Sohal",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950344",
+    "pos_code": "99734"
+  },
+  {
+    "id": "9503442002",
+    "kode": "95.03.44.2002",
+    "kode_tanpa_titik": "9503442002",
+    "nama": "SOHOBMA",
+    "nama_normal": "Sohobma",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950344",
+    "pos_code": "99734"
+  },
+  {
+    "id": "9503442005",
+    "kode": "95.03.44.2005",
+    "kode_tanpa_titik": "9503442005",
+    "nama": "SUBAYO",
+    "nama_normal": "Subayo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9503",
+    "kecamatan_id": "950344",
+    "pos_code": "99734"
+  }
+]

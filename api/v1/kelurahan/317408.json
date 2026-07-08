@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3174081006",
+    "kode": "31.74.08.1006",
+    "kode_tanpa_titik": "3174081006",
+    "nama": "CIKOKO",
+    "nama_normal": "Cikoko",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3174",
+    "kecamatan_id": "317408",
+    "pos_code": "12770"
+  },
+  {
+    "id": "3174081004",
+    "kode": "31.74.08.1004",
+    "kode_tanpa_titik": "3174081004",
+    "nama": "DUREN TIGA",
+    "nama_normal": "Duren Tiga",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3174",
+    "kecamatan_id": "317408",
+    "pos_code": "12760"
+  },
+  {
+    "id": "3174081002",
+    "kode": "31.74.08.1002",
+    "kode_tanpa_titik": "3174081002",
+    "nama": "KALIBATA",
+    "nama_normal": "Kalibata",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3174",
+    "kecamatan_id": "317408",
+    "pos_code": "12740"
+  },
+  {
+    "id": "3174081001",
+    "kode": "31.74.08.1001",
+    "kode_tanpa_titik": "3174081001",
+    "nama": "PANCORAN",
+    "nama_normal": "Pancoran",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3174",
+    "kecamatan_id": "317408",
+    "pos_code": "12780"
+  },
+  {
+    "id": "3174081005",
+    "kode": "31.74.08.1005",
+    "kode_tanpa_titik": "3174081005",
+    "nama": "PENGADEGAN",
+    "nama_normal": "Pengadegan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3174",
+    "kecamatan_id": "317408",
+    "pos_code": "12770"
+  },
+  {
+    "id": "3174081003",
+    "kode": "31.74.08.1003",
+    "kode_tanpa_titik": "3174081003",
+    "nama": "RAWAJATI (RAWA JATI)",
+    "nama_normal": "Rawajati (rawa Jati)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3174",
+    "kecamatan_id": "317408",
+    "pos_code": "12750"
+  }
+]

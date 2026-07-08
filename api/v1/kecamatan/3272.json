@@ -1,0 +1,72 @@
+[
+  {
+    "id": "327205",
+    "kode": "32.72.05",
+    "kode_tanpa_titik": "327205",
+    "nama": "BAROS",
+    "nama_normal": "Baros",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3272"
+  },
+  {
+    "id": "327207",
+    "kode": "32.72.07",
+    "kode_tanpa_titik": "327207",
+    "nama": "CIBEUREUM",
+    "nama_normal": "Cibeureum",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3272"
+  },
+  {
+    "id": "327202",
+    "kode": "32.72.02",
+    "kode_tanpa_titik": "327202",
+    "nama": "CIKOLE",
+    "nama_normal": "Cikole",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3272"
+  },
+  {
+    "id": "327203",
+    "kode": "32.72.03",
+    "kode_tanpa_titik": "327203",
+    "nama": "CITAMIANG",
+    "nama_normal": "Citamiang",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3272"
+  },
+  {
+    "id": "327201",
+    "kode": "32.72.01",
+    "kode_tanpa_titik": "327201",
+    "nama": "GUNUNG PUYUH (GUNUNGPUYUH)",
+    "nama_normal": "Gunung Puyuh (gunungpuyuh)",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3272"
+  },
+  {
+    "id": "327206",
+    "kode": "32.72.06",
+    "kode_tanpa_titik": "327206",
+    "nama": "LEMBURSITU",
+    "nama_normal": "Lembursitu",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3272"
+  },
+  {
+    "id": "327204",
+    "kode": "32.72.04",
+    "kode_tanpa_titik": "327204",
+    "nama": "WARUDOYONG",
+    "nama_normal": "Warudoyong",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3272"
+  }
+]

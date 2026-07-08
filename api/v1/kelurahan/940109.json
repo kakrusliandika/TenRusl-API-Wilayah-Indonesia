@@ -1,0 +1,67 @@
+[
+  {
+    "id": "9401092005",
+    "kode": "94.01.09.2005",
+    "kode_tanpa_titik": "9401092005",
+    "nama": "AIR MANDIDI",
+    "nama_normal": "Air Mandidi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9401",
+    "kecamatan_id": "940109",
+    "pos_code": "98831"
+  },
+  {
+    "id": "9401092003",
+    "kode": "94.01.09.2003",
+    "kode_tanpa_titik": "9401092003",
+    "nama": "KIMI",
+    "nama_normal": "Kimi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9401",
+    "kecamatan_id": "940109",
+    "pos_code": "98832"
+  },
+  {
+    "id": "9401092004",
+    "kode": "94.01.09.2004",
+    "kode_tanpa_titik": "9401092004",
+    "nama": "LANI",
+    "nama_normal": "Lani",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9401",
+    "kecamatan_id": "940109",
+    "pos_code": "98833"
+  },
+  {
+    "id": "9401092001",
+    "kode": "94.01.09.2001",
+    "kode_tanpa_titik": "9401092001",
+    "nama": "SAMABUSA",
+    "nama_normal": "Samabusa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9401",
+    "kecamatan_id": "940109",
+    "pos_code": "98834"
+  },
+  {
+    "id": "9401092002",
+    "kode": "94.01.09.2002",
+    "kode_tanpa_titik": "9401092002",
+    "nama": "WAHARIA",
+    "nama_normal": "Waharia",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9401",
+    "kecamatan_id": "940109",
+    "pos_code": "98835"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "2171051004",
+    "kode": "21.71.05.1004",
+    "kode_tanpa_titik": "2171051004",
+    "nama": "BATU LEGONG",
+    "nama_normal": "Batu Legong",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2171",
+    "kecamatan_id": "217105",
+    "pos_code": "29474"
+  },
+  {
+    "id": "2171051001",
+    "kode": "21.71.05.1001",
+    "kode_tanpa_titik": "2171051001",
+    "nama": "BULANG LINTANG",
+    "nama_normal": "Bulang Lintang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2171",
+    "kecamatan_id": "217105",
+    "pos_code": "29471"
+  },
+  {
+    "id": "2171051005",
+    "kode": "21.71.05.1005",
+    "kode_tanpa_titik": "2171051005",
+    "nama": "PANTAI GELAM",
+    "nama_normal": "Pantai Gelam",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2171",
+    "kecamatan_id": "217105",
+    "pos_code": "29473"
+  },
+  {
+    "id": "2171051002",
+    "kode": "21.71.05.1002",
+    "kode_tanpa_titik": "2171051002",
+    "nama": "PULAU BULUH",
+    "nama_normal": "Pulau Buluh",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2171",
+    "kecamatan_id": "217105",
+    "pos_code": "29472"
+  },
+  {
+    "id": "2171051006",
+    "kode": "21.71.05.1006",
+    "kode_tanpa_titik": "2171051006",
+    "nama": "PULAU SETOKOK",
+    "nama_normal": "Pulau Setokok",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2171",
+    "kecamatan_id": "217105",
+    "pos_code": "29476"
+  },
+  {
+    "id": "2171051003",
+    "kode": "21.71.05.1003",
+    "kode_tanpa_titik": "2171051003",
+    "nama": "TEMOYONG",
+    "nama_normal": "Temoyong",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "21",
+    "kabupaten_id": "2171",
+    "kecamatan_id": "217105",
+    "pos_code": "29475"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3403132003",
+    "kode": "34.03.13.2003",
+    "kode_tanpa_titik": "3403132003",
+    "nama": "JURANGJERO (JURANG JERO)",
+    "nama_normal": "Jurangjero (jurang Jero)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3403",
+    "kecamatan_id": "340313",
+    "pos_code": "55853"
+  },
+  {
+    "id": "3403132004",
+    "kode": "34.03.13.2004",
+    "kode_tanpa_titik": "3403132004",
+    "nama": "KAMPUNG",
+    "nama_normal": "Kampung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3403",
+    "kecamatan_id": "340313",
+    "pos_code": "55853"
+  },
+  {
+    "id": "3403132005",
+    "kode": "34.03.13.2005",
+    "kode_tanpa_titik": "3403132005",
+    "nama": "BEJI",
+    "nama_normal": "Beji",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3403",
+    "kecamatan_id": "340313",
+    "pos_code": "55853"
+  },
+  {
+    "id": "3403132001",
+    "kode": "34.03.13.2001",
+    "kode_tanpa_titik": "3403132001",
+    "nama": "TANCEP",
+    "nama_normal": "Tancep",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3403",
+    "kecamatan_id": "340313",
+    "pos_code": "55853"
+  },
+  {
+    "id": "3403132006",
+    "kode": "34.03.13.2006",
+    "kode_tanpa_titik": "3403132006",
+    "nama": "WATUSIGAR (WATU SIGAR)",
+    "nama_normal": "Watusigar (watu Sigar)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3403",
+    "kecamatan_id": "340313",
+    "pos_code": "55853"
+  },
+  {
+    "id": "3403132002",
+    "kode": "34.03.13.2002",
+    "kode_tanpa_titik": "3403132002",
+    "nama": "SAMBIREJO",
+    "nama_normal": "Sambirejo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "34",
+    "kabupaten_id": "3403",
+    "kecamatan_id": "340313",
+    "pos_code": "55853"
+  }
+]

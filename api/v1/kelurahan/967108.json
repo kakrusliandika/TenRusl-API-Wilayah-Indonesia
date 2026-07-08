@@ -1,0 +1,54 @@
+[
+  {
+    "id": "9671081004",
+    "kode": "96.71.08.1004",
+    "kode_tanpa_titik": "9671081004",
+    "nama": "GIWU",
+    "nama_normal": "Giwu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9671",
+    "kecamatan_id": "967108",
+    "pos_code": "98417"
+  },
+  {
+    "id": "9671081002",
+    "kode": "96.71.08.1002",
+    "kode_tanpa_titik": "9671081002",
+    "nama": "KLABLIM",
+    "nama_normal": "Klablim",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9671",
+    "kecamatan_id": "967108",
+    "pos_code": "98417"
+  },
+  {
+    "id": "9671081003",
+    "kode": "96.71.08.1003",
+    "kode_tanpa_titik": "9671081003",
+    "nama": "KLASAMAN",
+    "nama_normal": "Klasaman",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9671",
+    "kecamatan_id": "967108",
+    "pos_code": "98417"
+  },
+  {
+    "id": "9671081001",
+    "kode": "96.71.08.1001",
+    "kode_tanpa_titik": "9671081001",
+    "nama": "KLASUAT",
+    "nama_normal": "Klasuat",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9671",
+    "kecamatan_id": "967108",
+    "pos_code": "98417"
+  }
+]

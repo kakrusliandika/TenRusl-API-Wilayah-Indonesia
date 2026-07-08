@@ -1,0 +1,28 @@
+[
+  {
+    "id": "1302192002",
+    "kode": "13.02.19.2002",
+    "kode_tanpa_titik": "1302192002",
+    "nama": "KAMPUNG BATU DALAM",
+    "nama_normal": "Kampung Batu Dalam",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1302",
+    "kecamatan_id": "130219",
+    "pos_code": "27383"
+  },
+  {
+    "id": "1302192001",
+    "kode": "13.02.19.2001",
+    "kode_tanpa_titik": "1302192001",
+    "nama": "SIMPANG TANJUANG NAN AMPEK/IV",
+    "nama_normal": "Simpang Tanjuang Nan Ampek/iv",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1302",
+    "kecamatan_id": "130219",
+    "pos_code": "27383"
+  }
+]

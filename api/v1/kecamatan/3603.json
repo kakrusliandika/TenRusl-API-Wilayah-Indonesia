@@ -1,0 +1,292 @@
+[
+  {
+    "id": "360301",
+    "kode": "36.03.01",
+    "kode_tanpa_titik": "360301",
+    "nama": "BALARAJA",
+    "nama_normal": "Balaraja",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3603"
+  },
+  {
+    "id": "360318",
+    "kode": "36.03.18",
+    "kode_tanpa_titik": "360318",
+    "nama": "CIKUPA",
+    "nama_normal": "Cikupa",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3603"
+  },
+  {
+    "id": "360323",
+    "kode": "36.03.23",
+    "kode_tanpa_titik": "360323",
+    "nama": "CISAUK",
+    "nama_normal": "Cisauk",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3603"
+  },
+  {
+    "id": "360305",
+    "kode": "36.03.05",
+    "kode_tanpa_titik": "360305",
+    "nama": "CISOKA",
+    "nama_normal": "Cisoka",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3603"
+  },
+  {
+    "id": "360332",
+    "kode": "36.03.32",
+    "kode_tanpa_titik": "360332",
+    "nama": "GUNUNG KALER",
+    "nama_normal": "Gunung Kaler",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3603"
+  },
+  {
+    "id": "360304",
+    "kode": "36.03.04",
+    "kode_tanpa_titik": "360304",
+    "nama": "JAMBE",
+    "nama_normal": "Jambe",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3603"
+  },
+  {
+    "id": "360317",
+    "kode": "36.03.17",
+    "kode_tanpa_titik": "360317",
+    "nama": "CURUG",
+    "nama_normal": "Curug",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3603"
+  },
+  {
+    "id": "360302",
+    "kode": "36.03.02",
+    "kode_tanpa_titik": "360302",
+    "nama": "JAYANTI",
+    "nama_normal": "Jayanti",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3603"
+  },
+  {
+    "id": "360328",
+    "kode": "36.03.28",
+    "kode_tanpa_titik": "360328",
+    "nama": "KELAPA DUA",
+    "nama_normal": "Kelapa Dua",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3603"
+  },
+  {
+    "id": "360314",
+    "kode": "36.03.14",
+    "kode_tanpa_titik": "360314",
+    "nama": "KOSAMBI",
+    "nama_normal": "Kosambi",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3603"
+  },
+  {
+    "id": "360309",
+    "kode": "36.03.09",
+    "kode_tanpa_titik": "360309",
+    "nama": "KEMIRI",
+    "nama_normal": "Kemiri",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3603"
+  },
+  {
+    "id": "360306",
+    "kode": "36.03.06",
+    "kode_tanpa_titik": "360306",
+    "nama": "KRESEK",
+    "nama_normal": "Kresek",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3603"
+  },
+  {
+    "id": "360307",
+    "kode": "36.03.07",
+    "kode_tanpa_titik": "360307",
+    "nama": "KRONJO",
+    "nama_normal": "Kronjo",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3603"
+  },
+  {
+    "id": "360308",
+    "kode": "36.03.08",
+    "kode_tanpa_titik": "360308",
+    "nama": "MAUK",
+    "nama_normal": "Mauk",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3603"
+  },
+  {
+    "id": "360320",
+    "kode": "36.03.20",
+    "kode_tanpa_titik": "360320",
+    "nama": "LEGOK",
+    "nama_normal": "Legok",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3603"
+  },
+  {
+    "id": "360333",
+    "kode": "36.03.33",
+    "kode_tanpa_titik": "360333",
+    "nama": "MEKAR BARU",
+    "nama_normal": "Mekar Baru",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3603"
+  },
+  {
+    "id": "360315",
+    "kode": "36.03.15",
+    "kode_tanpa_titik": "360315",
+    "nama": "PAKUHAJI",
+    "nama_normal": "Pakuhaji",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3603"
+  },
+  {
+    "id": "360319",
+    "kode": "36.03.19",
+    "kode_tanpa_titik": "360319",
+    "nama": "PANONGAN",
+    "nama_normal": "Panongan",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3603"
+  },
+  {
+    "id": "360312",
+    "kode": "36.03.12",
+    "kode_tanpa_titik": "360312",
+    "nama": "PASAR KEMIS",
+    "nama_normal": "Pasar Kemis",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3603"
+  },
+  {
+    "id": "360322",
+    "kode": "36.03.22",
+    "kode_tanpa_titik": "360322",
+    "nama": "PAGEDANGAN",
+    "nama_normal": "Pagedangan",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3603"
+  },
+  {
+    "id": "360311",
+    "kode": "36.03.11",
+    "kode_tanpa_titik": "360311",
+    "nama": "RAJEG",
+    "nama_normal": "Rajeg",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3603"
+  },
+  {
+    "id": "360310",
+    "kode": "36.03.10",
+    "kode_tanpa_titik": "360310",
+    "nama": "SUKADIRI",
+    "nama_normal": "Sukadiri",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3603"
+  },
+  {
+    "id": "360329",
+    "kode": "36.03.29",
+    "kode_tanpa_titik": "360329",
+    "nama": "SINDANG JAYA",
+    "nama_normal": "Sindang Jaya",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3603"
+  },
+  {
+    "id": "360316",
+    "kode": "36.03.16",
+    "kode_tanpa_titik": "360316",
+    "nama": "SEPATAN",
+    "nama_normal": "Sepatan",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3603"
+  },
+  {
+    "id": "360330",
+    "kode": "36.03.30",
+    "kode_tanpa_titik": "360330",
+    "nama": "SEPATAN TIMUR",
+    "nama_normal": "Sepatan Timur",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3603"
+  },
+  {
+    "id": "360327",
+    "kode": "36.03.27",
+    "kode_tanpa_titik": "360327",
+    "nama": "SUKAMULYA",
+    "nama_normal": "Sukamulya",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3603"
+  },
+  {
+    "id": "360303",
+    "kode": "36.03.03",
+    "kode_tanpa_titik": "360303",
+    "nama": "TIGARAKSA",
+    "nama_normal": "Tigaraksa",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3603"
+  },
+  {
+    "id": "360331",
+    "kode": "36.03.31",
+    "kode_tanpa_titik": "360331",
+    "nama": "SOLEAR",
+    "nama_normal": "Solear",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3603"
+  },
+  {
+    "id": "360313",
+    "kode": "36.03.13",
+    "kode_tanpa_titik": "360313",
+    "nama": "TELUKNAGA",
+    "nama_normal": "Teluknaga",
+    "level": "kecamatan",
+    "provinsi_id": "36",
+    "kabupaten_id": "3603"
+  }
+]

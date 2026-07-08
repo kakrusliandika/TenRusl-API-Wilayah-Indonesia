@@ -1,0 +1,67 @@
+[
+  {
+    "id": "7324021007",
+    "kode": "73.24.02.1007",
+    "kode_tanpa_titik": "7324021007",
+    "nama": "MAGANI",
+    "nama_normal": "Magani",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7324",
+    "kecamatan_id": "732402",
+    "pos_code": "92983"
+  },
+  {
+    "id": "7324022005",
+    "kode": "73.24.02.2005",
+    "kode_tanpa_titik": "7324022005",
+    "nama": "MATANO",
+    "nama_normal": "Matano",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7324",
+    "kecamatan_id": "732402",
+    "pos_code": "92983"
+  },
+  {
+    "id": "7324022003",
+    "kode": "73.24.02.2003",
+    "kode_tanpa_titik": "7324022003",
+    "nama": "NEKKEL (NIKKEL)",
+    "nama_normal": "Nekkel (nikkel)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7324",
+    "kecamatan_id": "732402",
+    "pos_code": "92983"
+  },
+  {
+    "id": "7324022001",
+    "kode": "73.24.02.2001",
+    "kode_tanpa_titik": "7324022001",
+    "nama": "NUHA",
+    "nama_normal": "Nuha",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7324",
+    "kecamatan_id": "732402",
+    "pos_code": "92983"
+  },
+  {
+    "id": "7324022009",
+    "kode": "73.24.02.2009",
+    "kode_tanpa_titik": "7324022009",
+    "nama": "SOROWAKO (SOROAKO / SOROAKU)",
+    "nama_normal": "Sorowako (soroako / Soroaku)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "73",
+    "kabupaten_id": "7324",
+    "kecamatan_id": "732402",
+    "pos_code": "92983"
+  }
+]

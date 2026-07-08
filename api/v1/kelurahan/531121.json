@@ -1,0 +1,67 @@
+[
+  {
+    "id": "5311212003",
+    "kode": "53.11.21.2003",
+    "kode_tanpa_titik": "5311212003",
+    "nama": "HAMBAWUTANG (HAMBAUTANG / HAMBA WUTANG)",
+    "nama_normal": "Hambawutang (hambautang / Hamba Wutang)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5311",
+    "kecamatan_id": "531121",
+    "pos_code": "87172"
+  },
+  {
+    "id": "5311212004",
+    "kode": "53.11.21.2004",
+    "kode_tanpa_titik": "5311212004",
+    "nama": "KABANDA",
+    "nama_normal": "Kabanda",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5311",
+    "kecamatan_id": "531121",
+    "pos_code": "87172"
+  },
+  {
+    "id": "5311212002",
+    "kode": "53.11.21.2002",
+    "kode_tanpa_titik": "5311212002",
+    "nama": "KAKAHA",
+    "nama_normal": "Kakaha",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5311",
+    "kecamatan_id": "531121",
+    "pos_code": "87172"
+  },
+  {
+    "id": "5311212001",
+    "kode": "53.11.21.2001",
+    "kode_tanpa_titik": "5311212001",
+    "nama": "PRAIWITU (PRAI WITU)",
+    "nama_normal": "Praiwitu (prai Witu)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5311",
+    "kecamatan_id": "531121",
+    "pos_code": "87172"
+  },
+  {
+    "id": "5311212005",
+    "kode": "53.11.21.2005",
+    "kode_tanpa_titik": "5311212005",
+    "nama": "PRAURAMING",
+    "nama_normal": "Prauraming",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5311",
+    "kecamatan_id": "531121",
+    "pos_code": "87172"
+  }
+]

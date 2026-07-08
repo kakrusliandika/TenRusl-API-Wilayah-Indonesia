@@ -1,0 +1,54 @@
+[
+  {
+    "id": "1308172004",
+    "kode": "13.08.17.2004",
+    "kode_tanpa_titik": "1308172004",
+    "nama": "BAHAGIA PADANG GELUGUA",
+    "nama_normal": "Bahagia Padang Gelugua",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1308",
+    "kecamatan_id": "130817",
+    "pos_code": "26352"
+  },
+  {
+    "id": "1308172001",
+    "kode": "13.08.17.2001",
+    "kode_tanpa_titik": "1308172001",
+    "nama": "PADANG GELUGUR",
+    "nama_normal": "Padang Gelugur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1308",
+    "kecamatan_id": "130817",
+    "pos_code": "26352"
+  },
+  {
+    "id": "1308172003",
+    "kode": "13.08.17.2003",
+    "kode_tanpa_titik": "1308172003",
+    "nama": "SITOMBOL PADANG GELUGUA",
+    "nama_normal": "Sitombol Padang Gelugua",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1308",
+    "kecamatan_id": "130817",
+    "pos_code": "26352"
+  },
+  {
+    "id": "1308172002",
+    "kode": "13.08.17.2002",
+    "kode_tanpa_titik": "1308172002",
+    "nama": "SONTANG CUBADAK",
+    "nama_normal": "Sontang Cubadak",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "13",
+    "kabupaten_id": "1308",
+    "kecamatan_id": "130817",
+    "pos_code": "26352"
+  }
+]

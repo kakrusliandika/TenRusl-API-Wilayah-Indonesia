@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1801212004",
+    "kode": "18.01.21.2004",
+    "kode_tanpa_titik": "1801212004",
+    "nama": "BAKAUHENI",
+    "nama_normal": "Bakauheni",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1801",
+    "kecamatan_id": "180121",
+    "pos_code": "35592"
+  },
+  {
+    "id": "1801212003",
+    "kode": "18.01.21.2003",
+    "kode_tanpa_titik": "1801212003",
+    "nama": "HATTA (HATA)",
+    "nama_normal": "Hatta (hata)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1801",
+    "kecamatan_id": "180121",
+    "pos_code": "35592"
+  },
+  {
+    "id": "1801212005",
+    "kode": "18.01.21.2005",
+    "kode_tanpa_titik": "1801212005",
+    "nama": "KELAWI",
+    "nama_normal": "Kelawi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1801",
+    "kecamatan_id": "180121",
+    "pos_code": "35592"
+  },
+  {
+    "id": "1801212001",
+    "kode": "18.01.21.2001",
+    "kode_tanpa_titik": "1801212001",
+    "nama": "SEMANAK",
+    "nama_normal": "Semanak",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1801",
+    "kecamatan_id": "180121",
+    "pos_code": "35592"
+  },
+  {
+    "id": "1801212002",
+    "kode": "18.01.21.2002",
+    "kode_tanpa_titik": "1801212002",
+    "nama": "TOTO HARJO (TOTOHARJO)",
+    "nama_normal": "Toto Harjo (totoharjo)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1801",
+    "kecamatan_id": "180121",
+    "pos_code": "35592"
+  }
+]

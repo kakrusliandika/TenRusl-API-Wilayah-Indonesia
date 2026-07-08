@@ -1,0 +1,82 @@
+[
+  {
+    "id": "740704",
+    "kode": "74.07.04",
+    "kode_tanpa_titik": "740704",
+    "nama": "BINONGKO",
+    "nama_normal": "Binongko",
+    "level": "kecamatan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7407"
+  },
+  {
+    "id": "740702",
+    "kode": "74.07.02",
+    "kode_tanpa_titik": "740702",
+    "nama": "KALEDUPA",
+    "nama_normal": "Kaledupa",
+    "level": "kecamatan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7407"
+  },
+  {
+    "id": "740706",
+    "kode": "74.07.06",
+    "kode_tanpa_titik": "740706",
+    "nama": "KALEDUPA SELATAN",
+    "nama_normal": "Kaledupa Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7407"
+  },
+  {
+    "id": "740703",
+    "kode": "74.07.03",
+    "kode_tanpa_titik": "740703",
+    "nama": "TOMIA",
+    "nama_normal": "Tomia",
+    "level": "kecamatan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7407"
+  },
+  {
+    "id": "740707",
+    "kode": "74.07.07",
+    "kode_tanpa_titik": "740707",
+    "nama": "TOMIA TIMUR",
+    "nama_normal": "Tomia Timur",
+    "level": "kecamatan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7407"
+  },
+  {
+    "id": "740701",
+    "kode": "74.07.01",
+    "kode_tanpa_titik": "740701",
+    "nama": "WANGI WANGI",
+    "nama_normal": "Wangi Wangi",
+    "level": "kecamatan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7407"
+  },
+  {
+    "id": "740705",
+    "kode": "74.07.05",
+    "kode_tanpa_titik": "740705",
+    "nama": "WANGI WANGI SELATAN",
+    "nama_normal": "Wangi Wangi Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7407"
+  },
+  {
+    "id": "740708",
+    "kode": "74.07.08",
+    "kode_tanpa_titik": "740708",
+    "nama": "TOGO BINONGKO",
+    "nama_normal": "Togo Binongko",
+    "level": "kecamatan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7407"
+  }
+]

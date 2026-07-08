@@ -1,0 +1,67 @@
+[
+  {
+    "id": "7604131001",
+    "kode": "76.04.13.1001",
+    "kode_tanpa_titik": "7604131001",
+    "nama": "ANREAPI",
+    "nama_normal": "Anreapi",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7604",
+    "kecamatan_id": "760413",
+    "pos_code": "91315"
+  },
+  {
+    "id": "7604132002",
+    "kode": "76.04.13.2002",
+    "kode_tanpa_titik": "7604132002",
+    "nama": "DUAMPANUA",
+    "nama_normal": "Duampanua",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7604",
+    "kecamatan_id": "760413",
+    "pos_code": "91315"
+  },
+  {
+    "id": "7604132003",
+    "kode": "76.04.13.2003",
+    "kode_tanpa_titik": "7604132003",
+    "nama": "KELAPA DUA",
+    "nama_normal": "Kelapa Dua",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7604",
+    "kecamatan_id": "760413",
+    "pos_code": "91315"
+  },
+  {
+    "id": "7604132005",
+    "kode": "76.04.13.2005",
+    "kode_tanpa_titik": "7604132005",
+    "nama": "KUNYI",
+    "nama_normal": "Kunyi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7604",
+    "kecamatan_id": "760413",
+    "pos_code": "91315"
+  },
+  {
+    "id": "7604132004",
+    "kode": "76.04.13.2004",
+    "kode_tanpa_titik": "7604132004",
+    "nama": "PAPANDANGAN (PAPPANDANGAN)",
+    "nama_normal": "Papandangan (pappandangan)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "76",
+    "kabupaten_id": "7604",
+    "kecamatan_id": "760413",
+    "pos_code": "91315"
+  }
+]

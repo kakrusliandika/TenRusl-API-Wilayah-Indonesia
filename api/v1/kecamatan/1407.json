@@ -1,0 +1,182 @@
+[
+  {
+    "id": "140717",
+    "kode": "14.07.17",
+    "kode_tanpa_titik": "140717",
+    "nama": "BAGAN SINEMBAH RAYA",
+    "nama_normal": "Bagan Sinembah Raya",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1407"
+  },
+  {
+    "id": "140705",
+    "kode": "14.07.05",
+    "kode_tanpa_titik": "140705",
+    "nama": "BAGANSINEMBAH (BAGAN SINEMBAH)",
+    "nama_normal": "Bagansinembah (bagan Sinembah)",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1407"
+  },
+  {
+    "id": "140702",
+    "kode": "14.07.02",
+    "kode_tanpa_titik": "140702",
+    "nama": "BANGKO",
+    "nama_normal": "Bangko",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1407"
+  },
+  {
+    "id": "140710",
+    "kode": "14.07.10",
+    "kode_tanpa_titik": "140710",
+    "nama": "BANGKO PUSAKO / PUSAKA",
+    "nama_normal": "Bangko Pusako / Pusaka",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1407"
+  },
+  {
+    "id": "140718",
+    "kode": "14.07.18",
+    "kode_tanpa_titik": "140718",
+    "nama": "BALAI JAYA",
+    "nama_normal": "Balai Jaya",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1407"
+  },
+  {
+    "id": "140712",
+    "kode": "14.07.12",
+    "kode_tanpa_titik": "140712",
+    "nama": "BATU HAMPAR",
+    "nama_normal": "Batu Hampar",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1407"
+  },
+  {
+    "id": "140701",
+    "kode": "14.07.01",
+    "kode_tanpa_titik": "140701",
+    "nama": "KUBU",
+    "nama_normal": "Kubu",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1407"
+  },
+  {
+    "id": "140715",
+    "kode": "14.07.15",
+    "kode_tanpa_titik": "140715",
+    "nama": "KUBU BABUSSALAM",
+    "nama_normal": "Kubu Babussalam",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1407"
+  },
+  {
+    "id": "140714",
+    "kode": "14.07.14",
+    "kode_tanpa_titik": "140714",
+    "nama": "PEKAITAN",
+    "nama_normal": "Pekaitan",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1407"
+  },
+  {
+    "id": "140706",
+    "kode": "14.07.06",
+    "kode_tanpa_titik": "140706",
+    "nama": "PASIR LIMAU KAPAS",
+    "nama_normal": "Pasir Limau Kapas",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1407"
+  },
+  {
+    "id": "140713",
+    "kode": "14.07.13",
+    "kode_tanpa_titik": "140713",
+    "nama": "RANTAU KOPAR",
+    "nama_normal": "Rantau Kopar",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1407"
+  },
+  {
+    "id": "140704",
+    "kode": "14.07.04",
+    "kode_tanpa_titik": "140704",
+    "nama": "RIMBA MELINTANG",
+    "nama_normal": "Rimba Melintang",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1407"
+  },
+  {
+    "id": "140708",
+    "kode": "14.07.08",
+    "kode_tanpa_titik": "140708",
+    "nama": "PUJUD",
+    "nama_normal": "Pujud",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1407"
+  },
+  {
+    "id": "140711",
+    "kode": "14.07.11",
+    "kode_tanpa_titik": "140711",
+    "nama": "SIMPANG KANAN",
+    "nama_normal": "Simpang Kanan",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1407"
+  },
+  {
+    "id": "140707",
+    "kode": "14.07.07",
+    "kode_tanpa_titik": "140707",
+    "nama": "SINABOI (SENABOI)",
+    "nama_normal": "Sinaboi (senaboi)",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1407"
+  },
+  {
+    "id": "140703",
+    "kode": "14.07.03",
+    "kode_tanpa_titik": "140703",
+    "nama": "TANAH PUTIH",
+    "nama_normal": "Tanah Putih",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1407"
+  },
+  {
+    "id": "140709",
+    "kode": "14.07.09",
+    "kode_tanpa_titik": "140709",
+    "nama": "TANAH PUTIH TANJUNG MELAWAN",
+    "nama_normal": "Tanah Putih Tanjung Melawan",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1407"
+  },
+  {
+    "id": "140716",
+    "kode": "14.07.16",
+    "kode_tanpa_titik": "140716",
+    "nama": "TANJUNG MEDAN",
+    "nama_normal": "Tanjung Medan",
+    "level": "kecamatan",
+    "provinsi_id": "14",
+    "kabupaten_id": "1407"
+  }
+]

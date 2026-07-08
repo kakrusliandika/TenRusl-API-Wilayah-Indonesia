@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3578261005",
+    "kode": "35.78.26.1005",
+    "kode_tanpa_titik": "3578261005",
+    "nama": "DUKUH SUTOREJO",
+    "nama_normal": "Dukuh Sutorejo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357826",
+    "pos_code": "60113"
+  },
+  {
+    "id": "3578261006",
+    "kode": "35.78.26.1006",
+    "kode_tanpa_titik": "3578261006",
+    "nama": "KALIJUDAN",
+    "nama_normal": "Kalijudan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357826",
+    "pos_code": "60114"
+  },
+  {
+    "id": "3578261004",
+    "kode": "35.78.26.1004",
+    "kode_tanpa_titik": "3578261004",
+    "nama": "KALISARI",
+    "nama_normal": "Kalisari",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357826",
+    "pos_code": "60112"
+  },
+  {
+    "id": "3578261003",
+    "kode": "35.78.26.1003",
+    "kode_tanpa_titik": "3578261003",
+    "nama": "KEJAWAAN PUTIH TAMBAK (KEJAWEN PUTIH TAMBAK)",
+    "nama_normal": "Kejawaan Putih Tambak (kejawen Putih Tambak)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357826",
+    "pos_code": "60112"
+  },
+  {
+    "id": "3578261002",
+    "kode": "35.78.26.1002",
+    "kode_tanpa_titik": "3578261002",
+    "nama": "MANYAR SABRANGAN",
+    "nama_normal": "Manyar Sabrangan",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357826",
+    "pos_code": "60116"
+  },
+  {
+    "id": "3578261001",
+    "kode": "35.78.26.1001",
+    "kode_tanpa_titik": "3578261001",
+    "nama": "MULYOREJO",
+    "nama_normal": "Mulyorejo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3578",
+    "kecamatan_id": "357826",
+    "pos_code": "60115"
+  }
+]

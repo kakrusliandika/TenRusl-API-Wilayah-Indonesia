@@ -1,0 +1,80 @@
+[
+  {
+    "id": "6108082005",
+    "kode": "61.08.08.2005",
+    "kode_tanpa_titik": "6108082005",
+    "nama": "AMPADI",
+    "nama_normal": "Ampadi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6108",
+    "kecamatan_id": "610808",
+    "pos_code": "79366"
+  },
+  {
+    "id": "6108082002",
+    "kode": "61.08.08.2002",
+    "kode_tanpa_titik": "6108082002",
+    "nama": "KELAMPAI SETOLO",
+    "nama_normal": "Kelampai Setolo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6108",
+    "kecamatan_id": "610808",
+    "pos_code": "79366"
+  },
+  {
+    "id": "6108082001",
+    "kode": "61.08.08.2001",
+    "kode_tanpa_titik": "6108082001",
+    "nama": "MERANTI",
+    "nama_normal": "Meranti",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6108",
+    "kecamatan_id": "610808",
+    "pos_code": "79366"
+  },
+  {
+    "id": "6108082003",
+    "kode": "61.08.08.2003",
+    "kode_tanpa_titik": "6108082003",
+    "nama": "MORO BETUNG",
+    "nama_normal": "Moro Betung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6108",
+    "kecamatan_id": "610808",
+    "pos_code": "79366"
+  },
+  {
+    "id": "6108082004",
+    "kode": "61.08.08.2004",
+    "kode_tanpa_titik": "6108082004",
+    "nama": "SELANGE",
+    "nama_normal": "Selange",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6108",
+    "kecamatan_id": "610808",
+    "pos_code": "79366"
+  },
+  {
+    "id": "6108082006",
+    "kode": "61.08.08.2006",
+    "kode_tanpa_titik": "6108082006",
+    "nama": "TAHU",
+    "nama_normal": "Tahu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6108",
+    "kecamatan_id": "610808",
+    "pos_code": "79366"
+  }
+]

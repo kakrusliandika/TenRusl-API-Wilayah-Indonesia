@@ -1,0 +1,80 @@
+[
+  {
+    "id": "5311222006",
+    "kode": "53.11.22.2006",
+    "kode_tanpa_titik": "5311222006",
+    "nama": "HARAY (HARAI)",
+    "nama_normal": "Haray (harai)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5311",
+    "kecamatan_id": "531122",
+    "pos_code": "87170"
+  },
+  {
+    "id": "5311222001",
+    "kode": "53.11.22.2001",
+    "kode_tanpa_titik": "5311222001",
+    "nama": "LAHIRU (LA HIRU)",
+    "nama_normal": "Lahiru (la Hiru)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5311",
+    "kecamatan_id": "531122",
+    "pos_code": "87170"
+  },
+  {
+    "id": "5311222005",
+    "kode": "53.11.22.2005",
+    "kode_tanpa_titik": "5311222005",
+    "nama": "LULUNDILU (LUJUNDILU)",
+    "nama_normal": "Lulundilu (lujundilu)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5311",
+    "kecamatan_id": "531122",
+    "pos_code": "87170"
+  },
+  {
+    "id": "5311222002",
+    "kode": "53.11.22.2002",
+    "kode_tanpa_titik": "5311222002",
+    "nama": "PATAMAWAI",
+    "nama_normal": "Patamawai",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5311",
+    "kecamatan_id": "531122",
+    "pos_code": "87170"
+  },
+  {
+    "id": "5311222004",
+    "kode": "53.11.22.2004",
+    "kode_tanpa_titik": "5311222004",
+    "nama": "PRAIKALALA",
+    "nama_normal": "Praikalala",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5311",
+    "kecamatan_id": "531122",
+    "pos_code": "87170"
+  },
+  {
+    "id": "5311222003",
+    "kode": "53.11.22.2003",
+    "kode_tanpa_titik": "5311222003",
+    "nama": "WAIRARA",
+    "nama_normal": "Wairara",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "53",
+    "kabupaten_id": "5311",
+    "kecamatan_id": "531122",
+    "pos_code": "87170"
+  }
+]

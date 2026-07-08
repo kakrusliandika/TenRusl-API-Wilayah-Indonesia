@@ -1,0 +1,67 @@
+[
+  {
+    "id": "9103112001",
+    "kode": "91.03.11.2001",
+    "kode_tanpa_titik": "9103112001",
+    "nama": "LAPUA",
+    "nama_normal": "Lapua",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9103",
+    "kecamatan_id": "910311",
+    "pos_code": "99364"
+  },
+  {
+    "id": "9103112002",
+    "kode": "91.03.11.2002",
+    "kode_tanpa_titik": "9103112002",
+    "nama": "SEBUM",
+    "nama_normal": "Sebum",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9103",
+    "kecamatan_id": "910311",
+    "pos_code": "99364"
+  },
+  {
+    "id": "9103112003",
+    "kode": "91.03.11.2003",
+    "kode_tanpa_titik": "9103112003",
+    "nama": "SOSKOTEK",
+    "nama_normal": "Soskotek",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9103",
+    "kecamatan_id": "910311",
+    "pos_code": "99364"
+  },
+  {
+    "id": "9103112006",
+    "kode": "91.03.11.2006",
+    "kode_tanpa_titik": "9103112006",
+    "nama": "UMBRON",
+    "nama_normal": "Umbron",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9103",
+    "kecamatan_id": "910311",
+    "pos_code": "99364"
+  },
+  {
+    "id": "9103112004",
+    "kode": "91.03.11.2004",
+    "kode_tanpa_titik": "9103112004",
+    "nama": "YADOUW (YADAUW)",
+    "nama_normal": "Yadouw (yadauw)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "91",
+    "kabupaten_id": "9103",
+    "kecamatan_id": "910311",
+    "pos_code": "99364"
+  }
+]

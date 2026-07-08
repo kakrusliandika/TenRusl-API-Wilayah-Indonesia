@@ -1,0 +1,232 @@
+[
+  {
+    "id": "110707",
+    "kode": "11.07.07",
+    "kode_tanpa_titik": "110707",
+    "nama": "INDRAJAYA (INDRA JAYA)",
+    "nama_normal": "Indrajaya (indra Jaya)",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1107"
+  },
+  {
+    "id": "110704",
+    "kode": "11.07.04",
+    "kode_tanpa_titik": "110704",
+    "nama": "DELIMA",
+    "nama_normal": "Delima",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1107"
+  },
+  {
+    "id": "110705",
+    "kode": "11.07.05",
+    "kode_tanpa_titik": "110705",
+    "nama": "GEUMPANG",
+    "nama_normal": "Geumpang",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1107"
+  },
+  {
+    "id": "110703",
+    "kode": "11.07.03",
+    "kode_tanpa_titik": "110703",
+    "nama": "BATEE",
+    "nama_normal": "Batee",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1107"
+  },
+  {
+    "id": "110729",
+    "kode": "11.07.29",
+    "kode_tanpa_titik": "110729",
+    "nama": "GLUMPANG BARO",
+    "nama_normal": "Glumpang Baro",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1107"
+  },
+  {
+    "id": "110706",
+    "kode": "11.07.06",
+    "kode_tanpa_titik": "110706",
+    "nama": "GLUMPANG TIGA (GEULUMPANG TIGA)",
+    "nama_normal": "Glumpang Tiga (geulumpang Tiga)",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1107"
+  },
+  {
+    "id": "110725",
+    "kode": "11.07.25",
+    "kode_tanpa_titik": "110725",
+    "nama": "GRONG GRONG",
+    "nama_normal": "Grong Grong",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1107"
+  },
+  {
+    "id": "110708",
+    "kode": "11.07.08",
+    "kode_tanpa_titik": "110708",
+    "nama": "KEMBANG TANJONG",
+    "nama_normal": "Kembang Tanjong",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1107"
+  },
+  {
+    "id": "110709",
+    "kode": "11.07.09",
+    "kode_tanpa_titik": "110709",
+    "nama": "KOTA SIGLI",
+    "nama_normal": "Kota Sigli",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1107"
+  },
+  {
+    "id": "110722",
+    "kode": "11.07.22",
+    "kode_tanpa_titik": "110722",
+    "nama": "KEUMALA",
+    "nama_normal": "Keumala",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1107"
+  },
+  {
+    "id": "110711",
+    "kode": "11.07.11",
+    "kode_tanpa_titik": "110711",
+    "nama": "MILA",
+    "nama_normal": "Mila",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1107"
+  },
+  {
+    "id": "110727",
+    "kode": "11.07.27",
+    "kode_tanpa_titik": "110727",
+    "nama": "MANE",
+    "nama_normal": "Mane",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1107"
+  },
+  {
+    "id": "110712",
+    "kode": "11.07.12",
+    "kode_tanpa_titik": "110712",
+    "nama": "MUARA TIGA",
+    "nama_normal": "Muara Tiga",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1107"
+  },
+  {
+    "id": "110714",
+    "kode": "11.07.14",
+    "kode_tanpa_titik": "110714",
+    "nama": "PADANG TIJI",
+    "nama_normal": "Padang Tiji",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1107"
+  },
+  {
+    "id": "110713",
+    "kode": "11.07.13",
+    "kode_tanpa_titik": "110713",
+    "nama": "MUTIARA",
+    "nama_normal": "Mutiara",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1107"
+  },
+  {
+    "id": "110724",
+    "kode": "11.07.24",
+    "kode_tanpa_titik": "110724",
+    "nama": "MUTIARA TIMUR",
+    "nama_normal": "Mutiara Timur",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1107"
+  },
+  {
+    "id": "110715",
+    "kode": "11.07.15",
+    "kode_tanpa_titik": "110715",
+    "nama": "PEUKAN BARO",
+    "nama_normal": "Peukan Baro",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1107"
+  },
+  {
+    "id": "110716",
+    "kode": "11.07.16",
+    "kode_tanpa_titik": "110716",
+    "nama": "PIDIE",
+    "nama_normal": "Pidie",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1107"
+  },
+  {
+    "id": "110717",
+    "kode": "11.07.17",
+    "kode_tanpa_titik": "110717",
+    "nama": "SAKTI",
+    "nama_normal": "Sakti",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1107"
+  },
+  {
+    "id": "110718",
+    "kode": "11.07.18",
+    "kode_tanpa_titik": "110718",
+    "nama": "SIMPANG TIGA",
+    "nama_normal": "Simpang Tiga",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1107"
+  },
+  {
+    "id": "110719",
+    "kode": "11.07.19",
+    "kode_tanpa_titik": "110719",
+    "nama": "TANGSE",
+    "nama_normal": "Tangse",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1107"
+  },
+  {
+    "id": "110721",
+    "kode": "11.07.21",
+    "kode_tanpa_titik": "110721",
+    "nama": "TIRO/TRUSEB",
+    "nama_normal": "Tiro/truseb",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1107"
+  },
+  {
+    "id": "110731",
+    "kode": "11.07.31",
+    "kode_tanpa_titik": "110731",
+    "nama": "TITEUE",
+    "nama_normal": "Titeue",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1107"
+  }
+]

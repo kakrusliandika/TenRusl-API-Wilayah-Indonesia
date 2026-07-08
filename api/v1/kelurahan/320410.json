@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3204102006",
+    "kode": "32.04.10.2006",
+    "kode_tanpa_titik": "3204102006",
+    "nama": "CIGONDEWAH HILIR",
+    "nama_normal": "Cigondewah Hilir",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3204",
+    "kecamatan_id": "320410",
+    "pos_code": "40214"
+  },
+  {
+    "id": "3204102002",
+    "kode": "32.04.10.2002",
+    "kode_tanpa_titik": "3204102002",
+    "nama": "LAGADAR",
+    "nama_normal": "Lagadar",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3204",
+    "kecamatan_id": "320410",
+    "pos_code": "40216"
+  },
+  {
+    "id": "3204102001",
+    "kode": "32.04.10.2001",
+    "kode_tanpa_titik": "3204102001",
+    "nama": "MARGAASIH",
+    "nama_normal": "Margaasih",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3204",
+    "kecamatan_id": "320410",
+    "pos_code": "40215"
+  },
+  {
+    "id": "3204102004",
+    "kode": "32.04.10.2004",
+    "kode_tanpa_titik": "3204102004",
+    "nama": "MEKARRAHAYU (MEKAR RAHAYU)",
+    "nama_normal": "Mekarrahayu (mekar Rahayu)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3204",
+    "kecamatan_id": "320410",
+    "pos_code": "40218"
+  },
+  {
+    "id": "3204102003",
+    "kode": "32.04.10.2003",
+    "kode_tanpa_titik": "3204102003",
+    "nama": "NANJUNG",
+    "nama_normal": "Nanjung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3204",
+    "kecamatan_id": "320410",
+    "pos_code": "40217"
+  },
+  {
+    "id": "3204102005",
+    "kode": "32.04.10.2005",
+    "kode_tanpa_titik": "3204102005",
+    "nama": "RAHAYU",
+    "nama_normal": "Rahayu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3204",
+    "kecamatan_id": "320410",
+    "pos_code": "40218"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1507082005",
+    "kode": "15.07.08.2005",
+    "kode_tanpa_titik": "1507082005",
+    "nama": "MAJELIS HIDAYAH",
+    "nama_normal": "Majelis Hidayah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1507",
+    "kecamatan_id": "150708",
+    "pos_code": "36760"
+  },
+  {
+    "id": "1507082006",
+    "kode": "15.07.08.2006",
+    "kode_tanpa_titik": "1507082006",
+    "nama": "MANUNGGAL MAKMUR",
+    "nama_normal": "Manunggal Makmur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1507",
+    "kecamatan_id": "150708",
+    "pos_code": "36760"
+  },
+  {
+    "id": "1507081002",
+    "kode": "15.07.08.1002",
+    "kode_tanpa_titik": "1507081002",
+    "nama": "TANJUNGSOLOK (TANJUNG SOLOK)",
+    "nama_normal": "Tanjungsolok (tanjung Solok)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1507",
+    "kecamatan_id": "150708",
+    "pos_code": "36760"
+  },
+  {
+    "id": "1507082003",
+    "kode": "15.07.08.2003",
+    "kode_tanpa_titik": "1507082003",
+    "nama": "TELUK MAJELIS",
+    "nama_normal": "Teluk Majelis",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1507",
+    "kecamatan_id": "150708",
+    "pos_code": "36760"
+  },
+  {
+    "id": "1507081001",
+    "kode": "15.07.08.1001",
+    "kode_tanpa_titik": "1507081001",
+    "nama": "KAMPUNG LAUT",
+    "nama_normal": "Kampung Laut",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1507",
+    "kecamatan_id": "150708",
+    "pos_code": "36760"
+  },
+  {
+    "id": "1507082004",
+    "kode": "15.07.08.2004",
+    "kode_tanpa_titik": "1507082004",
+    "nama": "KUALA LAGAN",
+    "nama_normal": "Kuala Lagan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1507",
+    "kecamatan_id": "150708",
+    "pos_code": "36760"
+  }
+]

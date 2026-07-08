@@ -1,0 +1,93 @@
+[
+  {
+    "id": "1205051001",
+    "kode": "12.05.05.1001",
+    "kode_tanpa_titik": "1205051001",
+    "nama": "KWALA BEGUMIT",
+    "nama_normal": "Kwala Begumit",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1205",
+    "kecamatan_id": "120505",
+    "pos_code": "20761"
+  },
+  {
+    "id": "1205052006",
+    "kode": "12.05.05.2006",
+    "kode_tanpa_titik": "1205052006",
+    "nama": "PERDAMAIAN (PERDAMAINA / PERDAMEAN)",
+    "nama_normal": "Perdamaian (perdamaina / Perdamean)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1205",
+    "kecamatan_id": "120505",
+    "pos_code": "20761"
+  },
+  {
+    "id": "1205052002",
+    "kode": "12.05.05.2002",
+    "kode_tanpa_titik": "1205052002",
+    "nama": "SABI/SAMBI REJO",
+    "nama_normal": "Sabi/sambi Rejo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1205",
+    "kecamatan_id": "120505",
+    "pos_code": "20761"
+  },
+  {
+    "id": "1205052003",
+    "kode": "12.05.05.2003",
+    "kode_tanpa_titik": "1205052003",
+    "nama": "SENDANG REJO",
+    "nama_normal": "Sendang Rejo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1205",
+    "kecamatan_id": "120505",
+    "pos_code": "20761"
+  },
+  {
+    "id": "1205052005",
+    "kode": "12.05.05.2005",
+    "kode_tanpa_titik": "1205052005",
+    "nama": "SIDOMULYO (SIDO MULYO)",
+    "nama_normal": "Sidomulyo (sido Mulyo)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1205",
+    "kecamatan_id": "120505",
+    "pos_code": "20761"
+  },
+  {
+    "id": "1205052007",
+    "kode": "12.05.05.2007",
+    "kode_tanpa_titik": "1205052007",
+    "nama": "SUKA MAKMUR",
+    "nama_normal": "Suka Makmur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1205",
+    "kecamatan_id": "120505",
+    "pos_code": "20761"
+  },
+  {
+    "id": "1205052004",
+    "kode": "12.05.05.2004",
+    "kode_tanpa_titik": "1205052004",
+    "nama": "TANJUNG JATI",
+    "nama_normal": "Tanjung Jati",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1205",
+    "kecamatan_id": "120505",
+    "pos_code": "20761"
+  }
+]

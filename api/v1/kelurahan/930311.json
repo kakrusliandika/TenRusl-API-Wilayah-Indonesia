@@ -1,0 +1,80 @@
+[
+  {
+    "id": "9303112004",
+    "kode": "93.03.11.2004",
+    "kode_tanpa_titik": "9303112004",
+    "nama": "OSSO",
+    "nama_normal": "Osso",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9303",
+    "kecamatan_id": "930311",
+    "pos_code": "99853"
+  },
+  {
+    "id": "9303112003",
+    "kode": "93.03.11.2003",
+    "kode_tanpa_titik": "9303112003",
+    "nama": "ASSET",
+    "nama_normal": "Asset",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9303",
+    "kecamatan_id": "930311",
+    "pos_code": "99853"
+  },
+  {
+    "id": "9303112005",
+    "kode": "93.03.11.2005",
+    "kode_tanpa_titik": "9303112005",
+    "nama": "BOSMA",
+    "nama_normal": "Bosma",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9303",
+    "kecamatan_id": "930311",
+    "pos_code": "99853"
+  },
+  {
+    "id": "9303112001",
+    "kode": "93.03.11.2001",
+    "kode_tanpa_titik": "9303112001",
+    "nama": "HOMLIKIA (HOMILIKIA / HOMLIKYA)",
+    "nama_normal": "Homlikia (homilikia / Homlikya)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9303",
+    "kecamatan_id": "930311",
+    "pos_code": "99853"
+  },
+  {
+    "id": "9303112002",
+    "kode": "93.03.11.2002",
+    "kode_tanpa_titik": "9303112002",
+    "nama": "KOBETA",
+    "nama_normal": "Kobeta",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9303",
+    "kecamatan_id": "930311",
+    "pos_code": "99853"
+  },
+  {
+    "id": "9303112006",
+    "kode": "93.03.11.2006",
+    "kode_tanpa_titik": "9303112006",
+    "nama": "OGHOTO",
+    "nama_normal": "Oghoto",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9303",
+    "kecamatan_id": "930311",
+    "pos_code": "99853"
+  }
+]

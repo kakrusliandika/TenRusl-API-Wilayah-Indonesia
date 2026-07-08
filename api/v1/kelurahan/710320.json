@@ -1,0 +1,80 @@
+[
+  {
+    "id": "7103202002",
+    "kode": "71.03.20.2002",
+    "kode_tanpa_titik": "7103202002",
+    "nama": "BASAUH",
+    "nama_normal": "Basauh",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7103",
+    "kecamatan_id": "710320",
+    "pos_code": "95850"
+  },
+  {
+    "id": "7103202005",
+    "kode": "71.03.20.2005",
+    "kode_tanpa_titik": "7103202005",
+    "nama": "DALOKAWENG",
+    "nama_normal": "Dalokaweng",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7103",
+    "kecamatan_id": "710320",
+    "pos_code": "95850"
+  },
+  {
+    "id": "7103202006",
+    "kode": "71.03.20.2006",
+    "kode_tanpa_titik": "7103202006",
+    "nama": "MALISADE",
+    "nama_normal": "Malisade",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7103",
+    "kecamatan_id": "710320",
+    "pos_code": "95850"
+  },
+  {
+    "id": "7103202001",
+    "kode": "71.03.20.2001",
+    "kode_tanpa_titik": "7103202001",
+    "nama": "PINTARENG",
+    "nama_normal": "Pintareng",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7103",
+    "kecamatan_id": "710320",
+    "pos_code": "95850"
+  },
+  {
+    "id": "7103202004",
+    "kode": "71.03.20.2004",
+    "kode_tanpa_titik": "7103202004",
+    "nama": "SAMPAKANG",
+    "nama_normal": "Sampakang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7103",
+    "kecamatan_id": "710320",
+    "pos_code": "95850"
+  },
+  {
+    "id": "7103202003",
+    "kode": "71.03.20.2003",
+    "kode_tanpa_titik": "7103202003",
+    "nama": "TUMALEDE",
+    "nama_normal": "Tumalede",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7103",
+    "kecamatan_id": "710320",
+    "pos_code": "95850"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "3211122003",
+    "kode": "32.11.12.2003",
+    "kode_tanpa_titik": "3211122003",
+    "nama": "BANYURESMI",
+    "nama_normal": "Banyuresmi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3211",
+    "kecamatan_id": "321112",
+    "pos_code": "45366"
+  },
+  {
+    "id": "3211122002",
+    "kode": "32.11.12.2002",
+    "kode_tanpa_titik": "3211122002",
+    "nama": "GENTENG",
+    "nama_normal": "Genteng",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3211",
+    "kecamatan_id": "321112",
+    "pos_code": "45366"
+  },
+  {
+    "id": "3211122005",
+    "kode": "32.11.12.2005",
+    "kode_tanpa_titik": "3211122005",
+    "nama": "MEKARSARI",
+    "nama_normal": "Mekarsari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3211",
+    "kecamatan_id": "321112",
+    "pos_code": "45366"
+  },
+  {
+    "id": "3211122004",
+    "kode": "32.11.12.2004",
+    "kode_tanpa_titik": "3211122004",
+    "nama": "NANGGERANG",
+    "nama_normal": "Nanggerang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3211",
+    "kecamatan_id": "321112",
+    "pos_code": "45366"
+  },
+  {
+    "id": "3211122006",
+    "kode": "32.11.12.2006",
+    "kode_tanpa_titik": "3211122006",
+    "nama": "SINDANGSARI",
+    "nama_normal": "Sindangsari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3211",
+    "kecamatan_id": "321112",
+    "pos_code": "45366"
+  },
+  {
+    "id": "3211122007",
+    "kode": "32.11.12.2007",
+    "kode_tanpa_titik": "3211122007",
+    "nama": "SUKARAPIH",
+    "nama_normal": "Sukarapih",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3211",
+    "kecamatan_id": "321112",
+    "pos_code": "45366"
+  },
+  {
+    "id": "3211122001",
+    "kode": "32.11.12.2001",
+    "kode_tanpa_titik": "3211122001",
+    "nama": "SUKASARI",
+    "nama_normal": "Sukasari",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3211",
+    "kecamatan_id": "321112",
+    "pos_code": "45366"
+  }
+]

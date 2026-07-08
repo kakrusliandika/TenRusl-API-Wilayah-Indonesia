@@ -1,0 +1,93 @@
+[
+  {
+    "id": "8204102002",
+    "kode": "82.04.10.2002",
+    "kode_tanpa_titik": "8204102002",
+    "nama": "BOBAWAE",
+    "nama_normal": "Bobawae",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8204",
+    "kecamatan_id": "820410",
+    "pos_code": "97784"
+  },
+  {
+    "id": "8204102001",
+    "kode": "82.04.10.2001",
+    "kode_tanpa_titik": "8204102001",
+    "nama": "MALAPAT",
+    "nama_normal": "Malapat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8204",
+    "kecamatan_id": "820410",
+    "pos_code": "97784"
+  },
+  {
+    "id": "8204102005",
+    "kode": "82.04.10.2005",
+    "kode_tanpa_titik": "8204102005",
+    "nama": "MATEKETEN",
+    "nama_normal": "Mateketen",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8204",
+    "kecamatan_id": "820410",
+    "pos_code": "97784"
+  },
+  {
+    "id": "8204102003",
+    "kode": "82.04.10.2003",
+    "kode_tanpa_titik": "8204102003",
+    "nama": "OMBAWA",
+    "nama_normal": "Ombawa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8204",
+    "kecamatan_id": "820410",
+    "pos_code": "97784"
+  },
+  {
+    "id": "8204102007",
+    "kode": "82.04.10.2007",
+    "kode_tanpa_titik": "8204102007",
+    "nama": "SEBELEI",
+    "nama_normal": "Sebelei",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8204",
+    "kecamatan_id": "820410",
+    "pos_code": "97784"
+  },
+  {
+    "id": "8204102006",
+    "kode": "82.04.10.2006",
+    "kode_tanpa_titik": "8204102006",
+    "nama": "TALAPAON",
+    "nama_normal": "Talapaon",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8204",
+    "kecamatan_id": "820410",
+    "pos_code": "97784"
+  },
+  {
+    "id": "8204102004",
+    "kode": "82.04.10.2004",
+    "kode_tanpa_titik": "8204102004",
+    "nama": "TEGONO",
+    "nama_normal": "Tegono",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "82",
+    "kabupaten_id": "8204",
+    "kecamatan_id": "820410",
+    "pos_code": "97784"
+  }
+]

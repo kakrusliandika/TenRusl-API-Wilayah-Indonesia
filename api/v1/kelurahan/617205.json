@@ -1,0 +1,54 @@
+[
+  {
+    "id": "6172051004",
+    "kode": "61.72.05.1004",
+    "kode_tanpa_titik": "6172051004",
+    "nama": "PANGMILANG",
+    "nama_normal": "Pangmilang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6172",
+    "kecamatan_id": "617205",
+    "pos_code": "79163"
+  },
+  {
+    "id": "6172051002",
+    "kode": "61.72.05.1002",
+    "kode_tanpa_titik": "6172051002",
+    "nama": "SAGATANI",
+    "nama_normal": "Sagatani",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6172",
+    "kecamatan_id": "617205",
+    "pos_code": "79163"
+  },
+  {
+    "id": "6172051001",
+    "kode": "61.72.05.1001",
+    "kode_tanpa_titik": "6172051001",
+    "nama": "SEDAU",
+    "nama_normal": "Sedau",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6172",
+    "kecamatan_id": "617205",
+    "pos_code": "79163"
+  },
+  {
+    "id": "6172051003",
+    "kode": "61.72.05.1003",
+    "kode_tanpa_titik": "6172051003",
+    "nama": "SIJANGKUNG",
+    "nama_normal": "Sijangkung",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6172",
+    "kecamatan_id": "617205",
+    "pos_code": "79163"
+  }
+]

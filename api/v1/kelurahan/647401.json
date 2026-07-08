@@ -1,0 +1,80 @@
+[
+  {
+    "id": "6474011006",
+    "kode": "64.74.01.1006",
+    "kode_tanpa_titik": "6474011006",
+    "nama": "API-API",
+    "nama_normal": "Api-api",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6474",
+    "kecamatan_id": "647401",
+    "pos_code": "75311"
+  },
+  {
+    "id": "6474011002",
+    "kode": "64.74.01.1002",
+    "kode_tanpa_titik": "6474011002",
+    "nama": "BONTANG BARU",
+    "nama_normal": "Bontang Baru",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6474",
+    "kecamatan_id": "647401",
+    "pos_code": "75311"
+  },
+  {
+    "id": "6474011001",
+    "kode": "64.74.01.1001",
+    "kode_tanpa_titik": "6474011001",
+    "nama": "BONTANG KUALA",
+    "nama_normal": "Bontang Kuala",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6474",
+    "kecamatan_id": "647401",
+    "pos_code": "75312"
+  },
+  {
+    "id": "6474011004",
+    "kode": "64.74.01.1004",
+    "kode_tanpa_titik": "6474011004",
+    "nama": "GUNTUNG",
+    "nama_normal": "Guntung",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6474",
+    "kecamatan_id": "647401",
+    "pos_code": "75314"
+  },
+  {
+    "id": "6474011005",
+    "kode": "64.74.01.1005",
+    "kode_tanpa_titik": "6474011005",
+    "nama": "GUNUNG ELAI",
+    "nama_normal": "Gunung Elai",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6474",
+    "kecamatan_id": "647401",
+    "pos_code": "75311"
+  },
+  {
+    "id": "6474011003",
+    "kode": "64.74.01.1003",
+    "kode_tanpa_titik": "6474011003",
+    "nama": "LOKTUAN (LOK TUAN)",
+    "nama_normal": "Loktuan (lok Tuan)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6474",
+    "kecamatan_id": "647401",
+    "pos_code": "75314"
+  }
+]

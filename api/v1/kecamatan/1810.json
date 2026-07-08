@@ -1,0 +1,92 @@
+[
+  {
+    "id": "181006",
+    "kode": "18.10.06",
+    "kode_tanpa_titik": "181006",
+    "nama": "BANYUMAS",
+    "nama_normal": "Banyumas",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1810"
+  },
+  {
+    "id": "181002",
+    "kode": "18.10.02",
+    "kode_tanpa_titik": "181002",
+    "nama": "GADING REJO",
+    "nama_normal": "Gading Rejo",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1810"
+  },
+  {
+    "id": "181003",
+    "kode": "18.10.03",
+    "kode_tanpa_titik": "181003",
+    "nama": "AMBARAWA",
+    "nama_normal": "Ambarawa",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1810"
+  },
+  {
+    "id": "181007",
+    "kode": "18.10.07",
+    "kode_tanpa_titik": "181007",
+    "nama": "ADILUWIH (ADI LUWIH)",
+    "nama_normal": "Adiluwih (adi Luwih)",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1810"
+  },
+  {
+    "id": "181004",
+    "kode": "18.10.04",
+    "kode_tanpa_titik": "181004",
+    "nama": "PARDASUKA",
+    "nama_normal": "Pardasuka",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1810"
+  },
+  {
+    "id": "181001",
+    "kode": "18.10.01",
+    "kode_tanpa_titik": "181001",
+    "nama": "PRINGSEWU",
+    "nama_normal": "Pringsewu",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1810"
+  },
+  {
+    "id": "181005",
+    "kode": "18.10.05",
+    "kode_tanpa_titik": "181005",
+    "nama": "PAGELARAN",
+    "nama_normal": "Pagelaran",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1810"
+  },
+  {
+    "id": "181009",
+    "kode": "18.10.09",
+    "kode_tanpa_titik": "181009",
+    "nama": "PAGELARAN UTARA",
+    "nama_normal": "Pagelaran Utara",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1810"
+  },
+  {
+    "id": "181008",
+    "kode": "18.10.08",
+    "kode_tanpa_titik": "181008",
+    "nama": "SUKOHARJO",
+    "nama_normal": "Sukoharjo",
+    "level": "kecamatan",
+    "provinsi_id": "18",
+    "kabupaten_id": "1810"
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "1502192002",
+    "kode": "15.02.19.2002",
+    "kode_tanpa_titik": "1502192002",
+    "nama": "BUKIT BUNGKUL",
+    "nama_normal": "Bukit Bungkul",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1502",
+    "kecamatan_id": "150219",
+    "pos_code": "37351"
+  },
+  {
+    "id": "1502192004",
+    "kode": "15.02.19.2004",
+    "kode_tanpa_titik": "1502192004",
+    "nama": "LANTAK SERIBU",
+    "nama_normal": "Lantak Seribu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1502",
+    "kecamatan_id": "150219",
+    "pos_code": "37351"
+  },
+  {
+    "id": "1502192001",
+    "kode": "15.02.19.2001",
+    "kode_tanpa_titik": "1502192001",
+    "nama": "MERANTI",
+    "nama_normal": "Meranti",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1502",
+    "kecamatan_id": "150219",
+    "pos_code": "37351"
+  },
+  {
+    "id": "1502192003",
+    "kode": "15.02.19.2003",
+    "kode_tanpa_titik": "1502192003",
+    "nama": "RASAU",
+    "nama_normal": "Rasau",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "15",
+    "kabupaten_id": "1502",
+    "kecamatan_id": "150219",
+    "pos_code": "37351"
+  }
+]

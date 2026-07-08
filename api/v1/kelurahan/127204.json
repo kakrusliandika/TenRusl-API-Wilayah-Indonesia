@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1272041006",
+    "kode": "12.72.04.1006",
+    "kode_tanpa_titik": "1272041006",
+    "nama": "AEK NAULI",
+    "nama_normal": "Aek Nauli",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1272",
+    "kecamatan_id": "127204",
+    "pos_code": "21126"
+  },
+  {
+    "id": "1272041002",
+    "kode": "12.72.04.1002",
+    "kode_tanpa_titik": "1272041002",
+    "nama": "KARO",
+    "nama_normal": "Karo",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1272",
+    "kecamatan_id": "127204",
+    "pos_code": "21122"
+  },
+  {
+    "id": "1272041005",
+    "kode": "12.72.04.1005",
+    "kode_tanpa_titik": "1272041005",
+    "nama": "KRISTEN",
+    "nama_normal": "Kristen",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1272",
+    "kecamatan_id": "127204",
+    "pos_code": "21124"
+  },
+  {
+    "id": "1272041004",
+    "kode": "12.72.04.1004",
+    "kode_tanpa_titik": "1272041004",
+    "nama": "MARTIMBANG",
+    "nama_normal": "Martimbang",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1272",
+    "kecamatan_id": "127204",
+    "pos_code": "21125"
+  },
+  {
+    "id": "1272041003",
+    "kode": "12.72.04.1003",
+    "kode_tanpa_titik": "1272041003",
+    "nama": "SIMALUNGUN",
+    "nama_normal": "Simalungun",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1272",
+    "kecamatan_id": "127204",
+    "pos_code": "21121"
+  },
+  {
+    "id": "1272041001",
+    "kode": "12.72.04.1001",
+    "kode_tanpa_titik": "1272041001",
+    "nama": "TOBA",
+    "nama_normal": "Toba",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1272",
+    "kecamatan_id": "127204",
+    "pos_code": "21123"
+  }
+]

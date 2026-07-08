@@ -1,0 +1,342 @@
+[
+  {
+    "id": "950218",
+    "kode": "95.02.18",
+    "kode_tanpa_titik": "950218",
+    "nama": "AWINBON",
+    "nama_normal": "Awinbon",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502"
+  },
+  {
+    "id": "950206",
+    "kode": "95.02.06",
+    "kode_tanpa_titik": "950206",
+    "nama": "BORME",
+    "nama_normal": "Borme",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502"
+  },
+  {
+    "id": "950211",
+    "kode": "95.02.11",
+    "kode_tanpa_titik": "950211",
+    "nama": "ALEMSOM",
+    "nama_normal": "Alemsom",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502"
+  },
+  {
+    "id": "950210",
+    "kode": "95.02.10",
+    "kode_tanpa_titik": "950210",
+    "nama": "BIME",
+    "nama_normal": "Bime",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502"
+  },
+  {
+    "id": "950205",
+    "kode": "95.02.05",
+    "kode_tanpa_titik": "950205",
+    "nama": "BATOM",
+    "nama_normal": "Batom",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502"
+  },
+  {
+    "id": "950204",
+    "kode": "95.02.04",
+    "kode_tanpa_titik": "950204",
+    "nama": "IWUR",
+    "nama_normal": "Iwur",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502"
+  },
+  {
+    "id": "950226",
+    "kode": "95.02.26",
+    "kode_tanpa_titik": "950226",
+    "nama": "BATANI",
+    "nama_normal": "Batani",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502"
+  },
+  {
+    "id": "950232",
+    "kode": "95.02.32",
+    "kode_tanpa_titik": "950232",
+    "nama": "EIPUMEK",
+    "nama_normal": "Eipumek",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502"
+  },
+  {
+    "id": "950230",
+    "kode": "95.02.30",
+    "kode_tanpa_titik": "950230",
+    "nama": "JETFA",
+    "nama_normal": "Jetfa",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502"
+  },
+  {
+    "id": "950213",
+    "kode": "95.02.13",
+    "kode_tanpa_titik": "950213",
+    "nama": "KALOMDOL",
+    "nama_normal": "Kalomdol",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502"
+  },
+  {
+    "id": "950208",
+    "kode": "95.02.08",
+    "kode_tanpa_titik": "950208",
+    "nama": "ABOY",
+    "nama_normal": "Aboy",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502"
+  },
+  {
+    "id": "950202",
+    "kode": "95.02.02",
+    "kode_tanpa_titik": "950202",
+    "nama": "KIWIROK",
+    "nama_normal": "Kiwirok",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502"
+  },
+  {
+    "id": "950207",
+    "kode": "95.02.07",
+    "kode_tanpa_titik": "950207",
+    "nama": "KIWIROK TIMUR",
+    "nama_normal": "Kiwirok Timur",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502"
+  },
+  {
+    "id": "950217",
+    "kode": "95.02.17",
+    "kode_tanpa_titik": "950217",
+    "nama": "KAWOR",
+    "nama_normal": "Kawor",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502"
+  },
+  {
+    "id": "950229",
+    "kode": "95.02.29",
+    "kode_tanpa_titik": "950229",
+    "nama": "MOFINOP",
+    "nama_normal": "Mofinop",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502"
+  },
+  {
+    "id": "950228",
+    "kode": "95.02.28",
+    "kode_tanpa_titik": "950228",
+    "nama": "MURKIM",
+    "nama_normal": "Murkim",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502"
+  },
+  {
+    "id": "950234",
+    "kode": "95.02.34",
+    "kode_tanpa_titik": "950234",
+    "nama": "NONGME",
+    "nama_normal": "Nongme",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502"
+  },
+  {
+    "id": "950216",
+    "kode": "95.02.16",
+    "kode_tanpa_titik": "950216",
+    "nama": "OK AOM",
+    "nama_normal": "Ok Aom",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502"
+  },
+  {
+    "id": "950233",
+    "kode": "95.02.33",
+    "kode_tanpa_titik": "950233",
+    "nama": "PAMEK",
+    "nama_normal": "Pamek",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502"
+  },
+  {
+    "id": "950225",
+    "kode": "95.02.25",
+    "kode_tanpa_titik": "950225",
+    "nama": "OKBAB",
+    "nama_normal": "Okbab",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502"
+  },
+  {
+    "id": "950212",
+    "kode": "95.02.12",
+    "kode_tanpa_titik": "950212",
+    "nama": "OKBAPE",
+    "nama_normal": "Okbape",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502"
+  },
+  {
+    "id": "950223",
+    "kode": "95.02.23",
+    "kode_tanpa_titik": "950223",
+    "nama": "OKBEMTAU",
+    "nama_normal": "Okbemtau",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502"
+  },
+  {
+    "id": "950203",
+    "kode": "95.02.03",
+    "kode_tanpa_titik": "950203",
+    "nama": "OKBIBAB",
+    "nama_normal": "Okbibab",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502"
+  },
+  {
+    "id": "950220",
+    "kode": "95.02.20",
+    "kode_tanpa_titik": "950220",
+    "nama": "OKHIKA",
+    "nama_normal": "Okhika",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502"
+  },
+  {
+    "id": "950222",
+    "kode": "95.02.22",
+    "kode_tanpa_titik": "950222",
+    "nama": "OKLIP",
+    "nama_normal": "Oklip",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502"
+  },
+  {
+    "id": "950221",
+    "kode": "95.02.21",
+    "kode_tanpa_titik": "950221",
+    "nama": "OKSAMOL",
+    "nama_normal": "Oksamol",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502"
+  },
+  {
+    "id": "950224",
+    "kode": "95.02.24",
+    "kode_tanpa_titik": "950224",
+    "nama": "OKSEBANG",
+    "nama_normal": "Oksebang",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502"
+  },
+  {
+    "id": "950201",
+    "kode": "95.02.01",
+    "kode_tanpa_titik": "950201",
+    "nama": "OKSIBIL",
+    "nama_normal": "Oksibil",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502"
+  },
+  {
+    "id": "950214",
+    "kode": "95.02.14",
+    "kode_tanpa_titik": "950214",
+    "nama": "OKSOP",
+    "nama_normal": "Oksop",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502"
+  },
+  {
+    "id": "950209",
+    "kode": "95.02.09",
+    "kode_tanpa_titik": "950209",
+    "nama": "PEPERA",
+    "nama_normal": "Pepera",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502"
+  },
+  {
+    "id": "950215",
+    "kode": "95.02.15",
+    "kode_tanpa_titik": "950215",
+    "nama": "SERAMBAKON",
+    "nama_normal": "Serambakon",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502"
+  },
+  {
+    "id": "950219",
+    "kode": "95.02.19",
+    "kode_tanpa_titik": "950219",
+    "nama": "TARUP",
+    "nama_normal": "Tarup",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502"
+  },
+  {
+    "id": "950231",
+    "kode": "95.02.31",
+    "kode_tanpa_titik": "950231",
+    "nama": "TEIRAPLU",
+    "nama_normal": "Teiraplu",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502"
+  },
+  {
+    "id": "950227",
+    "kode": "95.02.27",
+    "kode_tanpa_titik": "950227",
+    "nama": "WEIME",
+    "nama_normal": "Weime",
+    "level": "kecamatan",
+    "provinsi_id": "95",
+    "kabupaten_id": "9502"
+  }
+]

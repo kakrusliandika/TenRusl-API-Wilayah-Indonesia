@@ -1,0 +1,52 @@
+[
+  {
+    "id": "940803",
+    "kode": "94.08.03",
+    "kode_tanpa_titik": "940803",
+    "nama": "BOWOBADO",
+    "nama_normal": "Bowobado",
+    "level": "kecamatan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9408"
+  },
+  {
+    "id": "940805",
+    "kode": "94.08.05",
+    "kode_tanpa_titik": "940805",
+    "nama": "KAPIRAYA",
+    "nama_normal": "Kapiraya",
+    "level": "kecamatan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9408"
+  },
+  {
+    "id": "940801",
+    "kode": "94.08.01",
+    "kode_tanpa_titik": "940801",
+    "nama": "TIGI",
+    "nama_normal": "Tigi",
+    "level": "kecamatan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9408"
+  },
+  {
+    "id": "940804",
+    "kode": "94.08.04",
+    "kode_tanpa_titik": "940804",
+    "nama": "TIGI BARAT",
+    "nama_normal": "Tigi Barat",
+    "level": "kecamatan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9408"
+  },
+  {
+    "id": "940802",
+    "kode": "94.08.02",
+    "kode_tanpa_titik": "940802",
+    "nama": "TIGI TIMUR",
+    "nama_normal": "Tigi Timur",
+    "level": "kecamatan",
+    "provinsi_id": "94",
+    "kabupaten_id": "9408"
+  }
+]

@@ -1,0 +1,172 @@
+[
+  {
+    "id": "120602",
+    "kode": "12.06.02",
+    "kode_tanpa_titik": "120602",
+    "nama": "BERASTAGI (BRASTAGI)",
+    "nama_normal": "Berastagi (brastagi)",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1206"
+  },
+  {
+    "id": "120603",
+    "kode": "12.06.03",
+    "kode_tanpa_titik": "120603",
+    "nama": "BARUSJAHE (BARUS JAHE)",
+    "nama_normal": "Barusjahe (barus Jahe)",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1206"
+  },
+  {
+    "id": "120614",
+    "kode": "12.06.14",
+    "kode_tanpa_titik": "120614",
+    "nama": "DOLAT RAYAT",
+    "nama_normal": "Dolat Rayat",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1206"
+  },
+  {
+    "id": "120607",
+    "kode": "12.06.07",
+    "kode_tanpa_titik": "120607",
+    "nama": "JUHAR",
+    "nama_normal": "Juhar",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1206"
+  },
+  {
+    "id": "120601",
+    "kode": "12.06.01",
+    "kode_tanpa_titik": "120601",
+    "nama": "KABANJAHE",
+    "nama_normal": "Kabanjahe",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1206"
+  },
+  {
+    "id": "120609",
+    "kode": "12.06.09",
+    "kode_tanpa_titik": "120609",
+    "nama": "LAUBALENG",
+    "nama_normal": "Laubaleng",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1206"
+  },
+  {
+    "id": "120610",
+    "kode": "12.06.10",
+    "kode_tanpa_titik": "120610",
+    "nama": "MARDINGDING (MARDINDING)",
+    "nama_normal": "Mardingding (mardinding)",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1206"
+  },
+  {
+    "id": "120615",
+    "kode": "12.06.15",
+    "kode_tanpa_titik": "120615",
+    "nama": "MERDEKA",
+    "nama_normal": "Merdeka",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1206"
+  },
+  {
+    "id": "120605",
+    "kode": "12.06.05",
+    "kode_tanpa_titik": "120605",
+    "nama": "MEREK",
+    "nama_normal": "Merek",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1206"
+  },
+  {
+    "id": "120613",
+    "kode": "12.06.13",
+    "kode_tanpa_titik": "120613",
+    "nama": "KUTABULUH (KUTA BULUH)",
+    "nama_normal": "Kutabuluh (kuta Buluh)",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1206"
+  },
+  {
+    "id": "120606",
+    "kode": "12.06.06",
+    "kode_tanpa_titik": "120606",
+    "nama": "MUNTE",
+    "nama_normal": "Munte",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1206"
+  },
+  {
+    "id": "120616",
+    "kode": "12.06.16",
+    "kode_tanpa_titik": "120616",
+    "nama": "NAMAN TERAN (NAMA TERAN)",
+    "nama_normal": "Naman Teran (nama Teran)",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1206"
+  },
+  {
+    "id": "120611",
+    "kode": "12.06.11",
+    "kode_tanpa_titik": "120611",
+    "nama": "PAYUNG",
+    "nama_normal": "Payung",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1206"
+  },
+  {
+    "id": "120612",
+    "kode": "12.06.12",
+    "kode_tanpa_titik": "120612",
+    "nama": "SIMPANG EMPAT",
+    "nama_normal": "Simpang Empat",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1206"
+  },
+  {
+    "id": "120617",
+    "kode": "12.06.17",
+    "kode_tanpa_titik": "120617",
+    "nama": "TIGANDERKET",
+    "nama_normal": "Tiganderket",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1206"
+  },
+  {
+    "id": "120604",
+    "kode": "12.06.04",
+    "kode_tanpa_titik": "120604",
+    "nama": "TIGAPANAH (TIGA PANAH)",
+    "nama_normal": "Tigapanah (tiga Panah)",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1206"
+  },
+  {
+    "id": "120608",
+    "kode": "12.06.08",
+    "kode_tanpa_titik": "120608",
+    "nama": "TIGABINANGA (TIGA BINANGA)",
+    "nama_normal": "Tigabinanga (tiga Binanga)",
+    "level": "kecamatan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1206"
+  }
+]

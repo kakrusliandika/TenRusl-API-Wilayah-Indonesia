@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3511182005",
+    "kode": "35.11.18.2005",
+    "kode_tanpa_titik": "3511182005",
+    "nama": "REJO AGUNG (REJOAGUNG)",
+    "nama_normal": "Rejo Agung (rejoagung)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3511",
+    "kecamatan_id": "351118",
+    "pos_code": "68289"
+  },
+  {
+    "id": "3511182001",
+    "kode": "35.11.18.2001",
+    "kode_tanpa_titik": "3511182001",
+    "nama": "SUKOREJO",
+    "nama_normal": "Sukorejo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3511",
+    "kecamatan_id": "351118",
+    "pos_code": "68289"
+  },
+  {
+    "id": "3511182003",
+    "kode": "35.11.18.2003",
+    "kode_tanpa_titik": "3511182003",
+    "nama": "SUKOSARI KIDUL",
+    "nama_normal": "Sukosari Kidul",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3511",
+    "kecamatan_id": "351118",
+    "pos_code": "68289"
+  },
+  {
+    "id": "3511182002",
+    "kode": "35.11.18.2002",
+    "kode_tanpa_titik": "3511182002",
+    "nama": "SUMBER GADING",
+    "nama_normal": "Sumber Gading",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3511",
+    "kecamatan_id": "351118",
+    "pos_code": "68289"
+  },
+  {
+    "id": "3511182006",
+    "kode": "35.11.18.2006",
+    "kode_tanpa_titik": "3511182006",
+    "nama": "SUMBERWRINGIN (SUMBER WRINGIN)",
+    "nama_normal": "Sumberwringin (sumber Wringin)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3511",
+    "kecamatan_id": "351118",
+    "pos_code": "68289"
+  },
+  {
+    "id": "3511182004",
+    "kode": "35.11.18.2004",
+    "kode_tanpa_titik": "3511182004",
+    "nama": "TEGALJATI",
+    "nama_normal": "Tegaljati",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "35",
+    "kabupaten_id": "3511",
+    "kecamatan_id": "351118",
+    "pos_code": "68289"
+  }
+]

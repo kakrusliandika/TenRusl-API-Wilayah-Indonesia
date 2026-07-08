@@ -1,0 +1,42 @@
+[
+  {
+    "id": "327901",
+    "kode": "32.79.01",
+    "kode_tanpa_titik": "327901",
+    "nama": "BANJAR",
+    "nama_normal": "Banjar",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3279"
+  },
+  {
+    "id": "327904",
+    "kode": "32.79.04",
+    "kode_tanpa_titik": "327904",
+    "nama": "LANGENSARI",
+    "nama_normal": "Langensari",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3279"
+  },
+  {
+    "id": "327902",
+    "kode": "32.79.02",
+    "kode_tanpa_titik": "327902",
+    "nama": "PATARUMAN",
+    "nama_normal": "Pataruman",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3279"
+  },
+  {
+    "id": "327903",
+    "kode": "32.79.03",
+    "kode_tanpa_titik": "327903",
+    "nama": "PURWAHARJA",
+    "nama_normal": "Purwaharja",
+    "level": "kecamatan",
+    "provinsi_id": "32",
+    "kabupaten_id": "3279"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "6403122005",
+    "kode": "64.03.12.2005",
+    "kode_tanpa_titik": "6403122005",
+    "nama": "AMPEN MEDANG",
+    "nama_normal": "Ampen Medang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6403",
+    "kecamatan_id": "640312",
+    "pos_code": "77373"
+  },
+  {
+    "id": "6403122006",
+    "kode": "64.03.12.2006",
+    "kode_tanpa_titik": "6403122006",
+    "nama": "BALIK KUKUK (BALIKUKUP)",
+    "nama_normal": "Balik Kukuk (balikukup)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6403",
+    "kecamatan_id": "640312",
+    "pos_code": "77373"
+  },
+  {
+    "id": "6403122003",
+    "kode": "64.03.12.2003",
+    "kode_tanpa_titik": "6403122003",
+    "nama": "BATU PUTIH",
+    "nama_normal": "Batu Putih",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6403",
+    "kecamatan_id": "640312",
+    "pos_code": "77373"
+  },
+  {
+    "id": "6403122002",
+    "kode": "64.03.12.2002",
+    "kode_tanpa_titik": "6403122002",
+    "nama": "KAYU INDAH",
+    "nama_normal": "Kayu Indah",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6403",
+    "kecamatan_id": "640312",
+    "pos_code": "77372"
+  },
+  {
+    "id": "6403122004",
+    "kode": "64.03.12.2004",
+    "kode_tanpa_titik": "6403122004",
+    "nama": "LOBANG KELATAK",
+    "nama_normal": "Lobang Kelatak",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6403",
+    "kecamatan_id": "640312",
+    "pos_code": "77373"
+  },
+  {
+    "id": "6403122007",
+    "kode": "64.03.12.2007",
+    "kode_tanpa_titik": "6403122007",
+    "nama": "SUMBER AGUNG",
+    "nama_normal": "Sumber Agung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6403",
+    "kecamatan_id": "640312",
+    "pos_code": "77372"
+  },
+  {
+    "id": "6403122001",
+    "kode": "64.03.12.2001",
+    "kode_tanpa_titik": "6403122001",
+    "nama": "TEMBUDAN",
+    "nama_normal": "Tembudan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "64",
+    "kabupaten_id": "6403",
+    "kecamatan_id": "640312",
+    "pos_code": "77372"
+  }
+]

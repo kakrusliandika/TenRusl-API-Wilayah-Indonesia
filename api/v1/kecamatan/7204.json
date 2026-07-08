@@ -1,0 +1,102 @@
+[
+  {
+    "id": "720407",
+    "kode": "72.04.07",
+    "kode_tanpa_titik": "720407",
+    "nama": "BAOLAN",
+    "nama_normal": "Baolan",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7204"
+  },
+  {
+    "id": "720404",
+    "kode": "72.04.04",
+    "kode_tanpa_titik": "720404",
+    "nama": "BASIDONDO",
+    "nama_normal": "Basidondo",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7204"
+  },
+  {
+    "id": "720403",
+    "kode": "72.04.03",
+    "kode_tanpa_titik": "720403",
+    "nama": "DONDO",
+    "nama_normal": "Dondo",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7204"
+  },
+  {
+    "id": "720410",
+    "kode": "72.04.10",
+    "kode_tanpa_titik": "720410",
+    "nama": "DAKO PEMEAN (DAKO PAMEAN)",
+    "nama_normal": "Dako Pemean (dako Pamean)",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7204"
+  },
+  {
+    "id": "720408",
+    "kode": "72.04.08",
+    "kode_tanpa_titik": "720408",
+    "nama": "GALANG",
+    "nama_normal": "Galang",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7204"
+  },
+  {
+    "id": "720401",
+    "kode": "72.04.01",
+    "kode_tanpa_titik": "720401",
+    "nama": "DAMPAL SELATAN",
+    "nama_normal": "Dampal Selatan",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7204"
+  },
+  {
+    "id": "720402",
+    "kode": "72.04.02",
+    "kode_tanpa_titik": "720402",
+    "nama": "DAMPAL UTARA",
+    "nama_normal": "Dampal Utara",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7204"
+  },
+  {
+    "id": "720406",
+    "kode": "72.04.06",
+    "kode_tanpa_titik": "720406",
+    "nama": "LAMPASIO",
+    "nama_normal": "Lampasio",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7204"
+  },
+  {
+    "id": "720405",
+    "kode": "72.04.05",
+    "kode_tanpa_titik": "720405",
+    "nama": "OGODEIDE",
+    "nama_normal": "Ogodeide",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7204"
+  },
+  {
+    "id": "720409",
+    "kode": "72.04.09",
+    "kode_tanpa_titik": "720409",
+    "nama": "TOLI-TOLI UTARA (TOLITOLI UTARA)",
+    "nama_normal": "Toli-toli Utara (tolitoli Utara)",
+    "level": "kecamatan",
+    "provinsi_id": "72",
+    "kabupaten_id": "7204"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "111609",
+    "kode": "11.16.09",
+    "kode_tanpa_titik": "111609",
+    "nama": "BANDA MULIA",
+    "nama_normal": "Banda Mulia",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1116"
+  },
+  {
+    "id": "111602",
+    "kode": "11.16.02",
+    "kode_tanpa_titik": "111602",
+    "nama": "BENDAHARA",
+    "nama_normal": "Bendahara",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1116"
+  },
+  {
+    "id": "111610",
+    "kode": "11.16.10",
+    "kode_tanpa_titik": "111610",
+    "nama": "BANDAR PUSAKA",
+    "nama_normal": "Bandar Pusaka",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1116"
+  },
+  {
+    "id": "111606",
+    "kode": "11.16.06",
+    "kode_tanpa_titik": "111606",
+    "nama": "KEJURUAN MUDA",
+    "nama_normal": "Kejuruan Muda",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1116"
+  },
+  {
+    "id": "111603",
+    "kode": "11.16.03",
+    "kode_tanpa_titik": "111603",
+    "nama": "KARANG BARU",
+    "nama_normal": "Karang Baru",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1116"
+  },
+  {
+    "id": "111605",
+    "kode": "11.16.05",
+    "kode_tanpa_titik": "111605",
+    "nama": "KOTA KUALASINPANG (KOTA KUALA SIMPANG)",
+    "nama_normal": "Kota Kualasinpang (kota Kuala Simpang)",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1116"
+  },
+  {
+    "id": "111601",
+    "kode": "11.16.01",
+    "kode_tanpa_titik": "111601",
+    "nama": "MANYAK PAYED",
+    "nama_normal": "Manyak Payed",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1116"
+  },
+  {
+    "id": "111608",
+    "kode": "11.16.08",
+    "kode_tanpa_titik": "111608",
+    "nama": "RANTAU",
+    "nama_normal": "Rantau",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1116"
+  },
+  {
+    "id": "111612",
+    "kode": "11.16.12",
+    "kode_tanpa_titik": "111612",
+    "nama": "SEKERAK",
+    "nama_normal": "Sekerak",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1116"
+  },
+  {
+    "id": "111607",
+    "kode": "11.16.07",
+    "kode_tanpa_titik": "111607",
+    "nama": "TAMIANG HULU",
+    "nama_normal": "Tamiang Hulu",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1116"
+  },
+  {
+    "id": "111604",
+    "kode": "11.16.04",
+    "kode_tanpa_titik": "111604",
+    "nama": "SERUWAY",
+    "nama_normal": "Seruway",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1116"
+  },
+  {
+    "id": "111611",
+    "kode": "11.16.11",
+    "kode_tanpa_titik": "111611",
+    "nama": "TENGGULUN",
+    "nama_normal": "Tenggulun",
+    "level": "kecamatan",
+    "provinsi_id": "11",
+    "kabupaten_id": "1116"
+  }
+]

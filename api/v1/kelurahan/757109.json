@@ -1,0 +1,67 @@
+[
+  {
+    "id": "7571091004",
+    "kode": "75.71.09.1004",
+    "kode_tanpa_titik": "7571091004",
+    "nama": "DONGGALA",
+    "nama_normal": "Donggala",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7571",
+    "kecamatan_id": "757109",
+    "pos_code": "96116"
+  },
+  {
+    "id": "7571091002",
+    "kode": "75.71.09.1002",
+    "kode_tanpa_titik": "7571091002",
+    "nama": "POHE",
+    "nama_normal": "Pohe",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7571",
+    "kecamatan_id": "757109",
+    "pos_code": "96117"
+  },
+  {
+    "id": "7571091005",
+    "kode": "75.71.09.1005",
+    "kode_tanpa_titik": "7571091005",
+    "nama": "SIENDENG",
+    "nama_normal": "Siendeng",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7571",
+    "kecamatan_id": "757109",
+    "pos_code": "96111"
+  },
+  {
+    "id": "7571091001",
+    "kode": "75.71.09.1001",
+    "kode_tanpa_titik": "7571091001",
+    "nama": "TANJUNG KRAMAT",
+    "nama_normal": "Tanjung Kramat",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7571",
+    "kecamatan_id": "757109",
+    "pos_code": "96111"
+  },
+  {
+    "id": "7571091003",
+    "kode": "75.71.09.1003",
+    "kode_tanpa_titik": "7571091003",
+    "nama": "TENDA",
+    "nama_normal": "Tenda",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7571",
+    "kecamatan_id": "757109",
+    "pos_code": "96117"
+  }
+]

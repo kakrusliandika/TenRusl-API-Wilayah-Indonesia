@@ -1,0 +1,67 @@
+[
+  {
+    "id": "7571071003",
+    "kode": "75.71.07.1003",
+    "kode_tanpa_titik": "7571071003",
+    "nama": "BULOTADAA BARAT",
+    "nama_normal": "Bulotadaa Barat",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7571",
+    "kecamatan_id": "757107",
+    "pos_code": "96124"
+  },
+  {
+    "id": "7571071004",
+    "kode": "75.71.07.1004",
+    "kode_tanpa_titik": "7571071004",
+    "nama": "BULOTADAA TIMUR",
+    "nama_normal": "Bulotadaa Timur",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7571",
+    "kecamatan_id": "757107",
+    "pos_code": "96121"
+  },
+  {
+    "id": "7571071005",
+    "kode": "75.71.07.1005",
+    "kode_tanpa_titik": "7571071005",
+    "nama": "MOLOSIFAT U (MOLOSIPAT U)",
+    "nama_normal": "Molosifat U (molosipat U)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7571",
+    "kecamatan_id": "757107",
+    "pos_code": "96126"
+  },
+  {
+    "id": "7571071001",
+    "kode": "75.71.07.1001",
+    "kode_tanpa_titik": "7571071001",
+    "nama": "TANGGIKIKI",
+    "nama_normal": "Tanggikiki",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7571",
+    "kecamatan_id": "757107",
+    "pos_code": "96126"
+  },
+  {
+    "id": "7571071002",
+    "kode": "75.71.07.1002",
+    "kode_tanpa_titik": "7571071002",
+    "nama": "TAPA",
+    "nama_normal": "Tapa",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "75",
+    "kabupaten_id": "7571",
+    "kecamatan_id": "757107",
+    "pos_code": "96125"
+  }
+]

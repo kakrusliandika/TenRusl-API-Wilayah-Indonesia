@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1214282001",
+    "kode": "12.14.28.2001",
+    "kode_tanpa_titik": "1214282001",
+    "nama": "GOBO",
+    "nama_normal": "Gobo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1214",
+    "kecamatan_id": "121428",
+    "pos_code": "22886"
+  },
+  {
+    "id": "1214282005",
+    "kode": "12.14.28.2005",
+    "kode_tanpa_titik": "1214282005",
+    "nama": "GOBO BARU",
+    "nama_normal": "Gobo Baru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1214",
+    "kecamatan_id": "121428",
+    "pos_code": "22886"
+  },
+  {
+    "id": "1214282004",
+    "kode": "12.14.28.2004",
+    "kode_tanpa_titik": "1214282004",
+    "nama": "GONDIA",
+    "nama_normal": "Gondia",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1214",
+    "kecamatan_id": "121428",
+    "pos_code": "22886"
+  },
+  {
+    "id": "1214282003",
+    "kode": "12.14.28.2003",
+    "kode_tanpa_titik": "1214282003",
+    "nama": "MAUFA",
+    "nama_normal": "Maufa",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1214",
+    "kecamatan_id": "121428",
+    "pos_code": "22886"
+  },
+  {
+    "id": "1214282002",
+    "kode": "12.14.28.2002",
+    "kode_tanpa_titik": "1214282002",
+    "nama": "SILINA",
+    "nama_normal": "Silina",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1214",
+    "kecamatan_id": "121428",
+    "pos_code": "22886"
+  },
+  {
+    "id": "1214282006",
+    "kode": "12.14.28.2006",
+    "kode_tanpa_titik": "1214282006",
+    "nama": "SILINA BARU",
+    "nama_normal": "Silina Baru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "12",
+    "kabupaten_id": "1214",
+    "kecamatan_id": "121428",
+    "pos_code": "22886"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "6101152001",
+    "kode": "61.01.15.2001",
+    "kode_tanpa_titik": "6101152001",
+    "nama": "RANTAU PANJANG",
+    "nama_normal": "Rantau Panjang",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6101",
+    "kecamatan_id": "610115",
+    "pos_code": "79464"
+  },
+  {
+    "id": "6101152005",
+    "kode": "61.01.15.2005",
+    "kode_tanpa_titik": "6101152005",
+    "nama": "SEBANGUN",
+    "nama_normal": "Sebangun",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6101",
+    "kecamatan_id": "610115",
+    "pos_code": "79464"
+  },
+  {
+    "id": "6101152003",
+    "kode": "61.01.15.2003",
+    "kode_tanpa_titik": "6101152003",
+    "nama": "SEBAWI",
+    "nama_normal": "Sebawi",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6101",
+    "kecamatan_id": "610115",
+    "pos_code": "79464"
+  },
+  {
+    "id": "6101152006",
+    "kode": "61.01.15.2006",
+    "kode_tanpa_titik": "6101152006",
+    "nama": "SEMPALAI SEBEDANG (SEMPELAI SEBEDANG)",
+    "nama_normal": "Sempalai Sebedang (sempelai Sebedang)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6101",
+    "kecamatan_id": "610115",
+    "pos_code": "79464"
+  },
+  {
+    "id": "6101152004",
+    "kode": "61.01.15.2004",
+    "kode_tanpa_titik": "6101152004",
+    "nama": "SEPUK TANJUNG",
+    "nama_normal": "Sepuk Tanjung",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6101",
+    "kecamatan_id": "610115",
+    "pos_code": "79464"
+  },
+  {
+    "id": "6101152002",
+    "kode": "61.01.15.2002",
+    "kode_tanpa_titik": "6101152002",
+    "nama": "TEBING BATU",
+    "nama_normal": "Tebing Batu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6101",
+    "kecamatan_id": "610115",
+    "pos_code": "79464"
+  },
+  {
+    "id": "6101152007",
+    "kode": "61.01.15.2007",
+    "kode_tanpa_titik": "6101152007",
+    "nama": "TEMPATAN",
+    "nama_normal": "Tempatan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "61",
+    "kabupaten_id": "6101",
+    "kecamatan_id": "610115",
+    "pos_code": "79464"
+  }
+]

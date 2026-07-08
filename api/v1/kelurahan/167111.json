@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1671111001",
+    "kode": "16.71.11.1001",
+    "kode_tanpa_titik": "1671111001",
+    "nama": "19 ILIR",
+    "nama_normal": "19 Ilir",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1671",
+    "kecamatan_id": "167111",
+    "pos_code": "30132"
+  },
+  {
+    "id": "1671111002",
+    "kode": "16.71.11.1002",
+    "kode_tanpa_titik": "1671111002",
+    "nama": "22 ILIR",
+    "nama_normal": "22 Ilir",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1671",
+    "kecamatan_id": "167111",
+    "pos_code": "30131"
+  },
+  {
+    "id": "1671111003",
+    "kode": "16.71.11.1003",
+    "kode_tanpa_titik": "1671111003",
+    "nama": "23 ILIR",
+    "nama_normal": "23 Ilir",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1671",
+    "kecamatan_id": "167111",
+    "pos_code": "30133"
+  },
+  {
+    "id": "1671111004",
+    "kode": "16.71.11.1004",
+    "kode_tanpa_titik": "1671111004",
+    "nama": "24 ILIR",
+    "nama_normal": "24 Ilir",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1671",
+    "kecamatan_id": "167111",
+    "pos_code": "30134"
+  },
+  {
+    "id": "1671111005",
+    "kode": "16.71.11.1005",
+    "kode_tanpa_titik": "1671111005",
+    "nama": "26 ILIR",
+    "nama_normal": "26 Ilir",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1671",
+    "kecamatan_id": "167111",
+    "pos_code": "30136"
+  },
+  {
+    "id": "1671111006",
+    "kode": "16.71.11.1006",
+    "kode_tanpa_titik": "1671111006",
+    "nama": "TALANG SEMUT",
+    "nama_normal": "Talang Semut",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "16",
+    "kabupaten_id": "1671",
+    "kecamatan_id": "167111",
+    "pos_code": "30135"
+  }
+]

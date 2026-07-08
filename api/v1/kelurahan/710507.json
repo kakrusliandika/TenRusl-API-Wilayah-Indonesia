@@ -1,0 +1,93 @@
+[
+  {
+    "id": "7105072015",
+    "kode": "71.05.07.2015",
+    "kode_tanpa_titik": "7105072015",
+    "nama": "LALUMPE",
+    "nama_normal": "Lalumpe",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7105",
+    "kecamatan_id": "710507",
+    "pos_code": "95941"
+  },
+  {
+    "id": "7105072001",
+    "kode": "71.05.07.2001",
+    "kode_tanpa_titik": "7105072001",
+    "nama": "MOTOLING",
+    "nama_normal": "Motoling",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7105",
+    "kecamatan_id": "710507",
+    "pos_code": "95941"
+  },
+  {
+    "id": "7105072003",
+    "kode": "71.05.07.2003",
+    "kode_tanpa_titik": "7105072003",
+    "nama": "MOTOLING I (MOTOLING SATU)",
+    "nama_normal": "Motoling I (motoling Satu)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7105",
+    "kecamatan_id": "710507",
+    "pos_code": "95941"
+  },
+  {
+    "id": "7105072004",
+    "kode": "71.05.07.2004",
+    "kode_tanpa_titik": "7105072004",
+    "nama": "MOTOLING II (MOTOLING DUA)",
+    "nama_normal": "Motoling Ii (motoling Dua)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7105",
+    "kecamatan_id": "710507",
+    "pos_code": "95941"
+  },
+  {
+    "id": "7105072002",
+    "kode": "71.05.07.2002",
+    "kode_tanpa_titik": "7105072002",
+    "nama": "MOTOLING MAWALE",
+    "nama_normal": "Motoling Mawale",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7105",
+    "kecamatan_id": "710507",
+    "pos_code": "95941"
+  },
+  {
+    "id": "7105072005",
+    "kode": "71.05.07.2005",
+    "kode_tanpa_titik": "7105072005",
+    "nama": "PICUAN BARU",
+    "nama_normal": "Picuan Baru",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7105",
+    "kecamatan_id": "710507",
+    "pos_code": "95941"
+  },
+  {
+    "id": "7105072021",
+    "kode": "71.05.07.2021",
+    "kode_tanpa_titik": "7105072021",
+    "nama": "RAANAN LAMA",
+    "nama_normal": "Raanan Lama",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "71",
+    "kabupaten_id": "7105",
+    "kecamatan_id": "710507",
+    "pos_code": "95941"
+  }
+]

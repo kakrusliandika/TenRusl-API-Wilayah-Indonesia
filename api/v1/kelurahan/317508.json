@@ -1,0 +1,67 @@
+[
+  {
+    "id": "3175081005",
+    "kode": "31.75.08.1005",
+    "kode_tanpa_titik": "3175081005",
+    "nama": "CIPINANG MELAYU",
+    "nama_normal": "Cipinang Melayu",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3175",
+    "kecamatan_id": "317508",
+    "pos_code": "13620"
+  },
+  {
+    "id": "3175081004",
+    "kode": "31.75.08.1004",
+    "kode_tanpa_titik": "3175081004",
+    "nama": "HALIM PERDANA KUSUMA (HALIM PERDANA KUSUMAH)",
+    "nama_normal": "Halim Perdana Kusuma (halim Perdana Kusumah)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3175",
+    "kecamatan_id": "317508",
+    "pos_code": "13610"
+  },
+  {
+    "id": "3175081003",
+    "kode": "31.75.08.1003",
+    "kode_tanpa_titik": "3175081003",
+    "nama": "KEBON PALA",
+    "nama_normal": "Kebon Pala",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3175",
+    "kecamatan_id": "317508",
+    "pos_code": "13650"
+  },
+  {
+    "id": "3175081001",
+    "kode": "31.75.08.1001",
+    "kode_tanpa_titik": "3175081001",
+    "nama": "MAKASAR",
+    "nama_normal": "Makasar",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3175",
+    "kecamatan_id": "317508",
+    "pos_code": "13570"
+  },
+  {
+    "id": "3175081002",
+    "kode": "31.75.08.1002",
+    "kode_tanpa_titik": "3175081002",
+    "nama": "PINANGRANTI (PINANG RANTI)",
+    "nama_normal": "Pinangranti (pinang Ranti)",
+    "jenis": "kelurahan",
+    "level": "kelurahan",
+    "provinsi_id": "31",
+    "kabupaten_id": "3175",
+    "kecamatan_id": "317508",
+    "pos_code": "13560"
+  }
+]

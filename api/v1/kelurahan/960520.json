@@ -1,0 +1,54 @@
+[
+  {
+    "id": "9605202004",
+    "kode": "96.05.20.2004",
+    "kode_tanpa_titik": "9605202004",
+    "nama": "AREFI SELATAN",
+    "nama_normal": "Arefi Selatan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605",
+    "kecamatan_id": "960520",
+    "pos_code": "98492"
+  },
+  {
+    "id": "9605202003",
+    "kode": "96.05.20.2003",
+    "kode_tanpa_titik": "9605202003",
+    "nama": "AREFI TIMUR",
+    "nama_normal": "Arefi Timur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605",
+    "kecamatan_id": "960520",
+    "pos_code": "98492"
+  },
+  {
+    "id": "9605202002",
+    "kode": "96.05.20.2002",
+    "kode_tanpa_titik": "9605202002",
+    "nama": "YENSAWAI BARAT",
+    "nama_normal": "Yensawai Barat",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605",
+    "kecamatan_id": "960520",
+    "pos_code": "98492"
+  },
+  {
+    "id": "9605202001",
+    "kode": "96.05.20.2001",
+    "kode_tanpa_titik": "9605202001",
+    "nama": "YENSAWAI TIMUR",
+    "nama_normal": "Yensawai Timur",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "96",
+    "kabupaten_id": "9605",
+    "kecamatan_id": "960520",
+    "pos_code": "98492"
+  }
+]

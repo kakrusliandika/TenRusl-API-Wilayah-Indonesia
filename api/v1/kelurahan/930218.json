@@ -1,0 +1,67 @@
+[
+  {
+    "id": "9302182005",
+    "kode": "93.02.18.2005",
+    "kode_tanpa_titik": "9302182005",
+    "nama": "AMBORAN",
+    "nama_normal": "Amboran",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9302",
+    "kecamatan_id": "930218",
+    "pos_code": "99664"
+  },
+  {
+    "id": "9302182002",
+    "kode": "93.02.18.2002",
+    "kode_tanpa_titik": "9302182002",
+    "nama": "ANGGAMBURAN",
+    "nama_normal": "Anggamburan",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9302",
+    "kecamatan_id": "930218",
+    "pos_code": "99664"
+  },
+  {
+    "id": "9302182003",
+    "kode": "93.02.18.2003",
+    "kode_tanpa_titik": "9302182003",
+    "nama": "KANGGUP",
+    "nama_normal": "Kanggup",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9302",
+    "kecamatan_id": "930218",
+    "pos_code": "99664"
+  },
+  {
+    "id": "9302182001",
+    "kode": "93.02.18.2001",
+    "kode_tanpa_titik": "9302182001",
+    "nama": "SESNUK",
+    "nama_normal": "Sesnuk",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9302",
+    "kecamatan_id": "930218",
+    "pos_code": "99664"
+  },
+  {
+    "id": "9302182004",
+    "kode": "93.02.18.2004",
+    "kode_tanpa_titik": "9302182004",
+    "nama": "YOMKONDO",
+    "nama_normal": "Yomkondo",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "93",
+    "kabupaten_id": "9302",
+    "kecamatan_id": "930218",
+    "pos_code": "99664"
+  }
+]

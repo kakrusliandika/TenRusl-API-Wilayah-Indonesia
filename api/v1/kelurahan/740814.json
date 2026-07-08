@@ -1,0 +1,93 @@
+[
+  {
+    "id": "7408142006",
+    "kode": "74.08.14.2006",
+    "kode_tanpa_titik": "7408142006",
+    "nama": "LAPOLU",
+    "nama_normal": "Lapolu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7408",
+    "kecamatan_id": "740814",
+    "pos_code": "93963"
+  },
+  {
+    "id": "7408142002",
+    "kode": "74.08.14.2002",
+    "kode_tanpa_titik": "7408142002",
+    "nama": "LAWADIA",
+    "nama_normal": "Lawadia",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7408",
+    "kecamatan_id": "740814",
+    "pos_code": "93963"
+  },
+  {
+    "id": "7408142001",
+    "kode": "74.08.14.2001",
+    "kode_tanpa_titik": "7408142001",
+    "nama": "MATTIRO BULU",
+    "nama_normal": "Mattiro Bulu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7408",
+    "kecamatan_id": "740814",
+    "pos_code": "93963"
+  },
+  {
+    "id": "7408142005",
+    "kode": "74.08.14.2005",
+    "kode_tanpa_titik": "7408142005",
+    "nama": "TAHIBUA",
+    "nama_normal": "Tahibua",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7408",
+    "kecamatan_id": "740814",
+    "pos_code": "93963"
+  },
+  {
+    "id": "7408142007",
+    "kode": "74.08.14.2007",
+    "kode_tanpa_titik": "7408142007",
+    "nama": "TANGGEAWO (TANGGEAU)",
+    "nama_normal": "Tanggeawo (tanggeau)",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7408",
+    "kecamatan_id": "740814",
+    "pos_code": "93963"
+  },
+  {
+    "id": "7408142004",
+    "kode": "74.08.14.2004",
+    "kode_tanpa_titik": "7408142004",
+    "nama": "TIWU",
+    "nama_normal": "Tiwu",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7408",
+    "kecamatan_id": "740814",
+    "pos_code": "93963"
+  },
+  {
+    "id": "7408142003",
+    "kode": "74.08.14.2003",
+    "kode_tanpa_titik": "7408142003",
+    "nama": "WATUMEA",
+    "nama_normal": "Watumea",
+    "jenis": "desa",
+    "level": "kelurahan",
+    "provinsi_id": "74",
+    "kabupaten_id": "7408",
+    "kecamatan_id": "740814",
+    "pos_code": "93963"
+  }
+]
