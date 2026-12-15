@@ -1,0 +1,148 @@
+[
+  {
+    "id": "6216101020073001",
+    "nama": "Purwodadi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "35.10.07.2001",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161010",
+    "kecamatan_id": "621610102007",
+    "kelurahan_id": "6216101020073001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "68486"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101020073002",
+    "nama": "Jajag",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "35.10.07.2002",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161010",
+    "kecamatan_id": "621610102007",
+    "kelurahan_id": "6216101020073002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "68486"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101020073003",
+    "nama": "Gambiran",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "35.10.07.2007",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161010",
+    "kecamatan_id": "621610102007",
+    "kelurahan_id": "6216101020073003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "68486"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101020073004",
+    "nama": "Yosomulyo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "35.10.07.2008",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161010",
+    "kecamatan_id": "621610102007",
+    "kelurahan_id": "6216101020073004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "68486"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101020073005",
+    "nama": "Wringinrejo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "35.10.07.2009",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161010",
+    "kecamatan_id": "621610102007",
+    "kelurahan_id": "6216101020073005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "68486"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101020073006",
+    "nama": "Wringinagung",
+    "nama_singkat_lain": [
+      "Wringin Agung"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "35.10.07.2010",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161010",
+    "kecamatan_id": "621610102007",
+    "kelurahan_id": "6216101020073006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "68486"
+    ],
+    "rukun_warga": null
+  }
+]

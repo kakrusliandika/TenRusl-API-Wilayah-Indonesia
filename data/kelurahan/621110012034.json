@@ -1,0 +1,122 @@
+[
+  {
+    "id": "6211100120343001",
+    "nama": "Sukaratu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "36.01.34.1001",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111001",
+    "kecamatan_id": "621110012034",
+    "kelurahan_id": "6211100120343001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42217"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100120343002",
+    "nama": "Karaton",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "36.01.34.1002",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111001",
+    "kecamatan_id": "621110012034",
+    "kelurahan_id": "6211100120343002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42211"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100120343003",
+    "nama": "Saruni",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "36.01.34.1003",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111001",
+    "kecamatan_id": "621110012034",
+    "kelurahan_id": "6211100120343003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42216"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100120343004",
+    "nama": "Pagerbatu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "36.01.34.1004",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111001",
+    "kecamatan_id": "621110012034",
+    "kelurahan_id": "6211100120343004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42215"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100120343005",
+    "nama": "Cilaja",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "36.01.34.1005",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111001",
+    "kecamatan_id": "621110012034",
+    "kelurahan_id": "6211100120343005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42214"
+    ],
+    "rukun_warga": null
+  }
+]

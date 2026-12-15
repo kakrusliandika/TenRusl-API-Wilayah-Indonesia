@@ -1,0 +1,122 @@
+[
+  {
+    "id": "6210100120033001",
+    "nama": "Tanjung Uban Kota",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "21.01.07.1001",
+    "kode_bps": null,
+    "provinsi_id": "6210",
+    "kabupaten_id": "62101001",
+    "kecamatan_id": "621010012003",
+    "kelurahan_id": "6210100120033001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29152"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6210100120033002",
+    "nama": "Tanjung Uban Utara",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "21.01.07.1002",
+    "kode_bps": null,
+    "provinsi_id": "6210",
+    "kabupaten_id": "62101001",
+    "kecamatan_id": "621010012003",
+    "kelurahan_id": "6210100120033002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29152"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6210100120033003",
+    "nama": "Tanjung Uban Selatan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "21.01.07.1003",
+    "kode_bps": null,
+    "provinsi_id": "6210",
+    "kabupaten_id": "62101001",
+    "kecamatan_id": "621010012003",
+    "kelurahan_id": "6210100120033003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29152"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6210100120033004",
+    "nama": "Tanjung Uban Timur",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "21.01.07.1011",
+    "kode_bps": null,
+    "provinsi_id": "6210",
+    "kabupaten_id": "62101001",
+    "kecamatan_id": "621010012003",
+    "kelurahan_id": "6210100120033004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29152"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6210100120033005",
+    "nama": "Lancang Kuning",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "21.01.07.2005",
+    "kode_bps": null,
+    "provinsi_id": "6210",
+    "kabupaten_id": "62101001",
+    "kecamatan_id": "621010012003",
+    "kelurahan_id": "6210100120033005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29152"
+    ],
+    "rukun_warga": null
+  }
+]

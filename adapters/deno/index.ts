@@ -1,124 +1,41 @@
-/**
- * TenRusl API - Deno Deploy Adapter
- * 
- * Adapter untuk Deno Deploy atau Deno server standalone.
- * Deploy menggunakan deployctl atau deno run.
- * 
- * @adapter deno
- */
-
-import { TenRuslRouter } from '../../src/core/tenrusl-router.ts';
-import { loadConfig } from '../../src/core/tenrusl-config.ts';
-import {
-  runSecurityChecks,
-  getCompleteResponseHeaders,
-  SAFE_ERRORS,
-  isBotRequest,
-} from '../../src/core/tenrusl-security.ts';
-import type { ApiConfig } from '../../src/core/tenrusl-types.ts';
-
-// ============================================================
-// Deno Serve Entry Point
-// ============================================================
-
-const config: ApiConfig = loadConfig();
-const router = new TenRuslRouter(config);
-
-/**
- * Convert Headers to Record
- */
-function headersToRecord(headers: Headers): Record<string, string | string[] | undefined> {
-  const record: Record<string, string | string[] | undefined> = {};
-  headers.forEach((value, key) => {
-    record[key] = value;
-  });
-  return record;
-}
-
-/**
- * Deno serve handler
- */
-async function handler(request: Request): Promise<Response> {
-  try {
-    const url = new URL(request.url);
-
-    // Parse query parameters
-    const query: Record<string, string | undefined> = {};
-    url.searchParams.forEach((value, key) => {
-      query[key] = value;
+/** TenRusl Deno adapter. Native read-only Deno filesystem and Deno.serve transport.
+ * Grant read permission only for the public/data roots, net for the listener and env for configured keys. */
+import { tenruslResolveClientIp, tenruslIsTrustedPeer } from '../../src/core/security.ts';
+import { tenruslCreateLocalRuntime, tenruslPort, tenruslListenHost, tenruslLoadLocalConfig, tenruslVerifyLocalRelease, type TenRuslLocalFs } from '../node/index.ts';
+const TENRUSL_DENO_FS: TenRuslLocalFs = {
+    async stat(tenruslPath) { const tenruslStat = await Deno.lstat(tenruslPath); return { isFile: tenruslStat.isFile, isDirectory: tenruslStat.isDirectory, isSymlink: tenruslStat.isSymlink }; },
+    realpath: (tenruslPath) => Deno.realPath(tenruslPath),
+    async open(tenruslPath) { const tenruslFile = await Deno.open(tenruslPath, { read: true }); try { if (!(await tenruslFile.stat()).isFile) throw new Error('Not a file'); } catch (tenruslError) { tenruslFile.close(); throw tenruslError; } return { read: (tenruslBuffer) => tenruslFile.read(tenruslBuffer), async close() { tenruslFile.close(); } }; },
+    missing: (tenruslError) => tenruslError instanceof Deno.errors.NotFound,
+};
+const TENRUSL_DENO_ENV_KEYS = ['NODE_ENV', 'PORT', 'HOST', 'TENRUSL_APP_NAME', 'TENRUSL_VERSION', 'TENRUSL_DATA_VERSION', 'TENRUSL_RELEASE_CHECKSUM_SHA256', 'TENRUSL_PUBLIC_DIR', 'TENRUSL_DATA_DIR', 'TENRUSL_MAX_QUERY_LENGTH', 'TENRUSL_MAX_SEARCH_RESULTS', 'TENRUSL_TRUSTED_PROXY_CIDRS', 'TENRUSL_CACHE_ENABLED', 'TENRUSL_CACHE_TTL', 'TENRUSL_CACHE_MAX_SIZE', 'TENRUSL_CACHE_MAX_BYTES', 'TENRUSL_CORS_ENABLED', 'TENRUSL_CORS_ORIGINS', 'TENRUSL_RATE_LIMIT_ENABLED', 'TENRUSL_RATE_LIMIT_MAX_REQUESTS', 'TENRUSL_RATE_LIMIT_WINDOW_MS', 'TENRUSL_RATE_LIMIT_MAX_ENTRIES', 'TENRUSL_SEARCH_CONCURRENCY', 'TENRUSL_DOWNLOAD_CONCURRENCY', 'TENRUSL_LOOKUP_CONCURRENCY', 'TENRUSL_REQUEST_TIMEOUT_MS', 'TENRUSL_DOWNLOAD_TIMEOUT_MS'] as const;
+export function tenruslStartDeno() {
+    const env = Object.fromEntries(TENRUSL_DENO_ENV_KEYS.map(key => [key, Deno.env.get(key)]));
+    const config = tenruslLoadLocalConfig(env);
+    tenruslVerifyLocalRelease(config);
+    const runtime = tenruslCreateLocalRuntime(config, TENRUSL_DENO_FS);
+    const abort = new AbortController();
+    const server = Deno.serve({ port: tenruslPort(env.PORT), hostname: tenruslListenHost(env.HOST), signal: abort.signal }, (request, info) => {
+        const peer = 'hostname' in info.remoteAddr ? info.remoteAddr.hostname : undefined;
+        const headers = Object.fromEntries(request.headers.entries());
+        const secure = new URL(request.url).protocol === 'https:' || (tenruslIsTrustedPeer(peer, config.trustedProxyCidrs ?? []) && request.headers.get('x-forwarded-proto') === 'https');
+        return runtime.fetch(request, tenruslResolveClientIp(headers, peer, config.trustedProxyCidrs), secure);
     });
-
-    // Convert headers
-    const headers = headersToRecord(request.headers);
-
-    // Security: block dangerous User-Agents
-    const ua = headers['user-agent'];
-    const uaStr = Array.isArray(ua) ? ua[0] : (typeof ua === 'string' ? ua : undefined);
-    if (isBotRequest(uaStr)) {
-      const errResponse = SAFE_ERRORS.NOT_FOUND();
-      return new Response(errResponse.body, {
-        status: errResponse.status,
-        headers: errResponse.headers,
-      });
+    if (import.meta.main) {
+        const signals: Deno.Signal[] = [];
+        let stopping = false;
+        const cleanup = () => { for (const signal of signals.splice(0)) Deno.removeSignalListener(signal, shutdown); };
+        const shutdown = () => {
+            if (stopping) return;
+            stopping = true;
+            const timer = setTimeout(() => abort.abort(), 10000);
+            void server.shutdown().catch(() => abort.abort()).finally(() => { clearTimeout(timer); cleanup(); });
+        };
+        for (const signal of (Deno.build.os === 'windows' ? ['SIGINT'] : ['SIGINT', 'SIGTERM']) as Deno.Signal[]) {
+            Deno.addSignalListener(signal, shutdown); signals.push(signal);
+        }
+        void server.finished.then(cleanup, cleanup);
     }
-
-    // Security: comprehensive security checks
-    const securityResult = runSecurityChecks(
-      request.method,
-      url.pathname,
-      headers,
-      config
-    );
-
-    if (!securityResult.safe && securityResult.errorResponse) {
-      return new Response(securityResult.errorResponse.body, {
-        status: securityResult.errorResponse.status,
-        headers: securityResult.errorResponse.headers,
-      });
-    }
-
-    // Handle request via router
-    const result = await router.handleRequest(
-      request.method,
-      url.pathname,
-      headers,
-      query
-    );
-
-    // Merge security headers
-    const responseHeaders = { ...result.headers };
-    const securityHeaders = getCompleteResponseHeaders(
-      headers['origin'],
-      config,
-      {
-        version: config.version,
-        dataVersion: config.dataVersion,
-        cacheStatus: (result.headers['X-TenRusl-Cache'] as 'HIT' | 'MISS' | 'BYPASS') || 'MISS',
-        requestId: securityResult.requestId,
-      },
-      url.pathname.startsWith('/api/')
-    );
-    Object.assign(responseHeaders, securityHeaders);
-
-    // Convert to Response
-    return new Response(result.body, {
-      status: result.status,
-      headers: responseHeaders,
-    });
-  } catch (error) {
-    console.error('Deno handler error:', error);
-    const errResponse = SAFE_ERRORS.INTERNAL_ERROR();
-    return new Response(errResponse.body, {
-      status: errResponse.status,
-      headers: errResponse.headers,
-    });
-  }
+    return server;
 }
-
-// ============================================================
-// Deno.serve (Deno 1.25+)
-// ============================================================
-
-const port = parseInt(Deno.env.get('PORT') || '8000', 10);
-
-Deno.serve({ port }, handler);
+if (import.meta.main) tenruslStartDeno();

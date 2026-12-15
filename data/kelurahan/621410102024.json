@@ -1,0 +1,198 @@
+[
+  {
+    "id": "6214101020243001",
+    "nama": "Barenglor",
+    "nama_singkat_lain": [
+      "Bareng Lor"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "33.10.24.1002",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141010",
+    "kecamatan_id": "621410102024",
+    "kelurahan_id": "6214101020243001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "57438"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214101020243002",
+    "nama": "Gergunung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "33.10.24.1007",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141010",
+    "kecamatan_id": "621410102024",
+    "kelurahan_id": "6214101020243002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "57434"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214101020243003",
+    "nama": "Sekarsuli",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "33.10.24.2001",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141010",
+    "kecamatan_id": "621410102024",
+    "kelurahan_id": "6214101020243003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "57432"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214101020243004",
+    "nama": "Karanganom",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "33.10.24.2003",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141010",
+    "kecamatan_id": "621410102024",
+    "kelurahan_id": "6214101020243004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "57438"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214101020243005",
+    "nama": "Ketandan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "33.10.24.2004",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141010",
+    "kecamatan_id": "621410102024",
+    "kelurahan_id": "6214101020243005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "57437"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214101020243006",
+    "nama": "Belangwetan",
+    "nama_singkat_lain": [
+      "Belang Wetan"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "33.10.24.2005",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141010",
+    "kecamatan_id": "621410102024",
+    "kelurahan_id": "6214101020243006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "57438"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214101020243007",
+    "nama": "Jonggrangan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "33.10.24.2006",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141010",
+    "kecamatan_id": "621410102024",
+    "kelurahan_id": "6214101020243007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "57435"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214101020243008",
+    "nama": "Jebugan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "33.10.24.2008",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141010",
+    "kecamatan_id": "621410102024",
+    "kelurahan_id": "6214101020243008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "57433"
+    ],
+    "rukun_warga": null
+  }
+]

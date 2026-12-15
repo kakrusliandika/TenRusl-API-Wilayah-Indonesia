@@ -1,0 +1,148 @@
+[
+  {
+    "id": "6219100420033001",
+    "nama": "Asumanu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "53.04.03.2001",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191004",
+    "kecamatan_id": "621910042003",
+    "kelurahan_id": "6219100420033001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85773"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100420033002",
+    "nama": "Tohe",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "53.04.03.2002",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191004",
+    "kecamatan_id": "621910042003",
+    "kelurahan_id": "6219100420033002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85773"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100420033003",
+    "nama": "Maumutin",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "53.04.03.2003",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191004",
+    "kecamatan_id": "621910042003",
+    "kelurahan_id": "6219100420033003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85773"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100420033004",
+    "nama": "Raifatus",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "53.04.03.2004",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191004",
+    "kecamatan_id": "621910042003",
+    "kelurahan_id": "6219100420033004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85773"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100420033005",
+    "nama": "Aitoun",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "53.04.03.2005",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191004",
+    "kecamatan_id": "621910042003",
+    "kelurahan_id": "6219100420033005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85773"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100420033006",
+    "nama": "Tohe Leten",
+    "nama_singkat_lain": [
+      "Toheleten"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "53.04.03.2006",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191004",
+    "kecamatan_id": "621910042003",
+    "kelurahan_id": "6219100420033006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85773"
+    ],
+    "rukun_warga": null
+  }
+]

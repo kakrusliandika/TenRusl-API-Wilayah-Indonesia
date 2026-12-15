@@ -1,0 +1,174 @@
+[
+  {
+    "id": "6206100220183001",
+    "nama": "Pulau Geronggang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "16.02.24.2001",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061002",
+    "kecamatan_id": "620610022018",
+    "kelurahan_id": "6206100220183001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30670"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100220183002",
+    "nama": "Sumber Hidup",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "16.02.24.2002",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061002",
+    "kecamatan_id": "620610022018",
+    "kelurahan_id": "6206100220183002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30670"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100220183003",
+    "nama": "Gading Raja",
+    "nama_singkat_lain": [
+      "Gading Rejo"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "16.02.24.2003",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061002",
+    "kecamatan_id": "620610022018",
+    "kelurahan_id": "6206100220183003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30670"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100220183004",
+    "nama": "Maribaya",
+    "nama_singkat_lain": [
+      "Mari Baya"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "16.02.24.2004",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061002",
+    "kecamatan_id": "620610022018",
+    "kelurahan_id": "6206100220183004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30670"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100220183005",
+    "nama": "Pancawarna",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "16.02.24.2005",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061002",
+    "kecamatan_id": "620610022018",
+    "kelurahan_id": "6206100220183005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30670"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100220183006",
+    "nama": "Tanjung Makmur",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "16.02.24.2006",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061002",
+    "kecamatan_id": "620610022018",
+    "kelurahan_id": "6206100220183006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30670"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100220183007",
+    "nama": "Kayu Labu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "16.02.24.2007",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061002",
+    "kecamatan_id": "620610022018",
+    "kelurahan_id": "6206100220183007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30670"
+    ],
+    "rukun_warga": null
+  }
+]

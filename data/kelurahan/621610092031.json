@@ -1,0 +1,228 @@
+[
+  {
+    "id": "6216100920313001",
+    "nama": "Plerean",
+    "nama_singkat_lain": [
+      "Plereyan"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "35.09.31.2001",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161009",
+    "kecamatan_id": "621610092031",
+    "kelurahan_id": "6216100920313001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "68195"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216100920313002",
+    "nama": "Sumberpakem",
+    "nama_singkat_lain": [
+      "Sumber Pakem"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "35.09.31.2002",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161009",
+    "kecamatan_id": "621610092031",
+    "kelurahan_id": "6216100920313002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "68195"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216100920313003",
+    "nama": "Pringgondani",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "35.09.31.2003",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161009",
+    "kecamatan_id": "621610092031",
+    "kelurahan_id": "6216100920313003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "68195"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216100920313004",
+    "nama": "Randuagung",
+    "nama_singkat_lain": [
+      "Randu Agung"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "35.09.31.2004",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161009",
+    "kecamatan_id": "621610092031",
+    "kelurahan_id": "6216100920313004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "68195"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216100920313005",
+    "nama": "Cumedak",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "35.09.31.2005",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161009",
+    "kecamatan_id": "621610092031",
+    "kelurahan_id": "6216100920313005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "68195"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216100920313006",
+    "nama": "Sumberjambe",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "35.09.31.2006",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161009",
+    "kecamatan_id": "621610092031",
+    "kelurahan_id": "6216100920313006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "68195"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216100920313007",
+    "nama": "Gunungmalang",
+    "nama_singkat_lain": [
+      "Gunung Malang"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "35.09.31.2007",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161009",
+    "kecamatan_id": "621610092031",
+    "kelurahan_id": "6216100920313007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "68195"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216100920313008",
+    "nama": "Jambearum",
+    "nama_singkat_lain": [
+      "Jambe Arum"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "35.09.31.2008",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161009",
+    "kecamatan_id": "621610092031",
+    "kelurahan_id": "6216100920313008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "68195"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216100920313009",
+    "nama": "Rowosari",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "35.09.31.2009",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161009",
+    "kecamatan_id": "621610092031",
+    "kelurahan_id": "6216100920313009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "68195"
+    ],
+    "rukun_warga": null
+  }
+]

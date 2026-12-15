@@ -1,0 +1,172 @@
+[
+  {
+    "id": "6228100820143001",
+    "nama": "Mattiro Bulu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "74.08.14.2001",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281008",
+    "kecamatan_id": "622810082014",
+    "kelurahan_id": "6228100820143001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93963"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100820143002",
+    "nama": "Lawadia",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "74.08.14.2002",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281008",
+    "kecamatan_id": "622810082014",
+    "kelurahan_id": "6228100820143002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93963"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100820143003",
+    "nama": "Watumea",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "74.08.14.2003",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281008",
+    "kecamatan_id": "622810082014",
+    "kelurahan_id": "6228100820143003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93963"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100820143004",
+    "nama": "Tiwu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "74.08.14.2004",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281008",
+    "kecamatan_id": "622810082014",
+    "kelurahan_id": "6228100820143004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93963"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100820143005",
+    "nama": "Tahibua",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "74.08.14.2005",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281008",
+    "kecamatan_id": "622810082014",
+    "kelurahan_id": "6228100820143005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93963"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100820143006",
+    "nama": "Lapolu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "74.08.14.2006",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281008",
+    "kecamatan_id": "622810082014",
+    "kelurahan_id": "6228100820143006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93963"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100820143007",
+    "nama": "Tanggeawo",
+    "nama_singkat_lain": [
+      "Tanggeau"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "74.08.14.2007",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281008",
+    "kecamatan_id": "622810082014",
+    "kelurahan_id": "6228100820143007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93963"
+    ],
+    "rukun_warga": null
+  }
+]

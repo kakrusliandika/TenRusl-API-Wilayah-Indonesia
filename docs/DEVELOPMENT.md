@@ -1,385 +1,92 @@
-# Development Guide — TenRusl API Wilayah Indonesia
+# Development, tests and quality gates
 
-Panduan untuk developer yang ingin berkontribusi atau memodifikasi API.
+[README](../README.md) · [Setup](SETUP.md) · [Deployment](DEPLOYMENT.md) · [Security](../SECURITY.md)
 
----
+## Daily workflow
 
-## Daftar Isi
-
-- [Development Workflow](#development-workflow)
-- [Scripts dan Commands](#scripts-dan-commands)
-- [Data Pipeline](#data-pipeline)
-- [Testing](#testing)
-- [Project Structure](#project-structure)
-- [Menambah Endpoint Baru](#menambah-endpoint-baru)
-- [Menambah Adapter Baru](#menambah-adapter-baru)
-- [Code Quality](#code-quality)
-- [Contribution Guidelines](#contribution-guidelines)
-
----
-
-## Development Workflow
-
-### Quick Start
+Work on a clean branch using Node 24.x/npm 11–12 and the exact lockfile. Follow [Setup](SETUP.md) for the candidate. Edit tracked sources, not `public/`, `dist/`, generated inventory or `.staging/`. Frontend edits belong in `frontend/`, shared labels in `src/core/i18n.ts`, endpoint specification in `docs/openapi.yaml`. Data edits require a reviewed registry transaction and evidence. Keep ID strings, canonical names, administrative types and parent relations stable. Test all consumers of a shared change. No automatic release approval from development.
 
 ```bash
-# 1. Install dependencies
-npm install
-
-# 2. Start dev server
-npm run dev
-
-# 3. Buka browser/curl
-curl http://localhost:3000/api/v1/health
+npm run frontend:build
+npm run frontend:check
+npm run lint
+npm run typecheck
+npm run build
+npm run validate:canonical
+npm run data:report
 ```
 
-### Typical Loop
+`frontend:build` generates/checks output; `frontend:check` reads only. `build` compiles Node and Worker. `build:node` and `build:worker` are separate targets, each with frontend prerequisites. `npm run dev` watches the Node TypeScript entry; rerun the frontend generator after editing JSON/CSS/JS. `npm run typecheck:all` also needs Bun types, Deno and Wrangler. Dependency versions and install permissions live in package/lockfile; do not add global allow-all script overrides, `--force`, legacy peer or engine bypass. `npm audit` and `npm audit --omit=dev` require current advisory access; review findings, never report an offline scan as clean.
 
-```
-Edit code → Typecheck → Test → Commit
-```
+## Regression tiers
+
+Prepare the configured candidate and export its local test pin as described in [Setup](SETUP.md). These commands are real scripts from [package.json](../package.json):
 
 ```bash
-npm run typecheck    # pastikan tidak ada TypeScript error
-npm test             # jalankan semua test
-git add . && git commit -m "feat: description"
+npm run test:api
+npm run test:security
+npm run test:headers
+npm run test:cache
+npm run test:data
+npm run test:shards
+npm run test:i18n
+npm run test
+npm run test:release
+npm run test:coverage
+npm run test:secrets
+node --test scripts/publish-release-safe.selftest.mjs
 ```
 
----
+`test` executes unit/integration; release-only tests are explicitly activated with `test:release` or `TENRUSL_RELEASE_TEST=1`. The browser suite is separate. Native V8 coverage thresholds in [vitest.config.ts](../vitest.config.ts) apply to `src/core/**/*.ts` in aggregate: lines 90%, branches 90%, statements 70%, functions 55%. Do not lower them or hide files to pass. Coverage is measured, not inferred from assertion counts. Local Node test-runner compatibility results are not native Vitest results.
 
-## Scripts dan Commands
-
-### Development
-
-| Command | Keterangan |
-|---------|------------|
-| `npm run dev` | Jalankan server lokal dengan tsx (hot reload) |
-| `npm run build` | TypeScript type-check (`tsc --noEmit`) |
-| `npm run lint` | TypeScript type-check (alias `build`) |
-| `npm run typecheck` | TypeScript type-check (alias `build`) |
-
-### Data Pipeline
-
-| Command | Keterangan |
-|---------|------------|
-| `npm run build:data` | Full pipeline: normalize → generate → validate |
-| `npm run validate:data` | Validasi JSON shards saja |
-
-**Individual data steps:**
-
-| Command | Keterangan |
-|---------|------------|
-| `npm run tenrusl:normalize-ids` | Normalisasi ID wilayah |
-| `npm run tenrusl:normalize-names` | Normalisasi nama wilayah |
-| `npm run tenrusl:validate-ids` | Validasi konsistensi ID |
-| `npm run tenrusl:validate-codes` | Validasi format kode |
-| `npm run tenrusl:generate-shards` | Generate JSON shards per parent |
-| `npm run tenrusl:generate-tree` | Generate tree.json |
-| `npm run tenrusl:generate-manifest` | Generate manifest.json |
-| `npm run tenrusl:generate-checksum` | Generate checksum file |
-| `npm run tenrusl:validate-shards` | Validasi hasil shards |
-
-### Testing
-
-| Command | Keterangan |
-|---------|------------|
-| `npm test` | Jalankan semua test |
-| `npm run test:watch` | Test dalam watch mode |
-| `npm run test:api` | Integration test: API endpoints |
-| `npm run test:security` | Unit test: security module |
-| `npm run test:headers` | Integration test: HTTP headers |
-| `npm run test:i18n` | Unit test: internationalization |
-| `npm run test:cache` | Integration test: caching |
-| `npm run test:data` | Integration test: data validity |
-| `npm run test:shards` | Integration test: shard structure |
-
-### Quality
-
-| Command | Keterangan |
-|---------|------------|
-| `npm run quality-gate` | Jalankan quality gate checks |
-| `npm run check:secrets` | Scan repository untuk secrets |
-| `npm run check:filesize` | Cek file size berlebihan |
-
-### Deployment
-
-| Command | Platform |
-|---------|----------|
-| `npm run deploy:vercel` | Vercel |
-| `npm run deploy:netlify` | Netlify |
-| `npm run deploy:cloudflare` | Cloudflare Workers |
-| `npm run deploy:deno` | Deno Deploy |
-| `npm run docker:build` | Docker image |
-| `npm run docker:run` | Docker container |
-
-### SQL Generation (opsional)
-
-| Command | Keterangan |
-|---------|------------|
-| `npm run tenrusl:build-sql` | Full SQL pipeline |
-| `npm run tenrusl:generate-sql-schema` | Generate SQL schema |
-| `npm run tenrusl:generate-sql-shards` | Generate SQL data shards |
-| `npm run tenrusl:generate-sql-indexes` | Generate SQL indexes |
-| `npm run tenrusl:validate-sql-output` | Validasi SQL output |
-
----
-
-## Data Pipeline
-
-### Alur Data
-
-```
-data/*.json (source)
-    │
-    ├── tenrusl:normalize-ids     ← standarisasi format ID
-    ├── tenrusl:normalize-names   ← standarisasi nama (uppercase, trim)
-    ├── tenrusl:validate-ids      ← validasi konsistensi ID
-    ├── tenrusl:validate-codes    ← validasi format kode
-    │
-    ├── tenrusl:generate-shards   ← pecah per parent ID → public/data/v1.0.1/
-    ├── tenrusl:generate-tree     ← buat tree.json (hierarki lengkap)
-    ├── tenrusl:generate-manifest ← buat manifest.json
-    ├── tenrusl:generate-checksum ← buat checksum
-    │
-    └── tenrusl:validate-shards   ← validasi hasil akhir
-```
-
-### Source Data
-
-Source data ada di [`data/`](../data/):
-- [`data/provinsi.json`](../data/provinsi.json)
-- [`data/kabupaten.json`](../data/kabupaten.json)
-- [`data/kecamatan.json`](../data/kecamatan.json)
-- [`data/kelurahan.json`](../data/kelurahan.json)
-
-### Generated Data
-
-Output di [`public/data/v1.0.1/`](../public/data/v1.0.1/). Jangan edit file ini langsung — selalu rebuild dari source.
-
-### Kapan Rebuild?
-
-- Source data berubah (edit di `data/`)
-- Script generate berubah
-- ID format berubah
+## Browser and accessibility
 
 ```bash
-npm run build:data
+python -m pip install playwright==1.57.0
+python -m playwright install chromium firefox webkit
+npm run test:browser
 ```
 
----
+Linux CI installs browsers with `--with-deps`. Set `TENRUSL_BROWSER_PYTHON` if required. Matrix: 28 routes × 3 locales × 4 light/dark/system schemes × 8 widths (320/375/390/430/768/820/1280/1440) × 3 engines = 8,064 layout cases; 84 sampled screenshots. Test focus, keyboard, Escape, RTL, overflow, navigation, error/cancel, Bogor optgroups, response state, download and real 404. Inspect screenshots and 200% zoom manually as well. This does not certify WCAG compliance. `TENRUSL_BROWSER_ARTIFACTS` defaults to `.staging/browser`; optional `TENRUSL_VISUAL_BASELINE_DIR` compares independently reviewed PNGs (Pillow required). Missing browser/policy errors are BLOCKED or FAIL, never skipped to green. Do not auto-accept visual baselines.
 
-## Testing
+## Benchmark and native verification
 
-### Stack
-
-- **Vitest** — test runner
-- **Globals mode** — `describe`, `it`, `expect` tersedia tanpa import
-- **Coverage:** v8 provider, output ke `text`, `json`, `html`
-
-### Konfigurasi
-
-[`vitest.config.ts`](../vitest.config.ts):
-
-- `globals: true` — tidak perlu import `describe`/`it`
-- `environment: 'node'`
-- `testTimeout: 30000` (30 detik)
-- `concurrent: false` — test berjalan sekuensial
-
-### Test Structure
-
-```
-tests/
-├── unit/                          ← Unit tests (isolated, mock dependencies)
-│   ├── tenrusl-config.test.ts     ← Config loading & validation
-│   ├── tenrusl-i18n.test.ts       ← Translation & language detection
-│   ├── tenrusl-minimal.test.ts    ← Smoke test
-│   ├── tenrusl-response.test.ts   ← Response builder
-│   ├── tenrusl-router.test.ts     ← Router logic
-│   ├── tenrusl-search.test.ts     ← Search scoring & filtering
-│   ├── tenrusl-security.test.ts   ← Security functions
-│   └── tenrusl-validator.test.ts  ← Input validation
-└── integration/                   ← Integration tests (use real router)
-    ├── tenrusl-api.test.ts        ← Endpoint response tests
-    ├── tenrusl-cache.test.ts      ← Cache behavior
-    ├── tenrusl-data.test.ts       ← Data validity & integrity
-    ├── tenrusl-headers.test.ts    ← HTTP headers
-    └── tenrusl-shards.test.ts     ← Shard file structure
-```
-
-### Menulis Test
-
-```typescript
-// tests/unit/tenrusl-example.test.ts
-
-describe('ModuleName', () => {
-  it('should do something', () => {
-    // Arrange
-    const input = 'test';
-
-    // Act
-    const result = myFunction(input);
-
-    // Assert
-    expect(result).toBe('expected');
-  });
-});
-```
-
-Karena `globals: true`, tidak perlu import `describe`/`it`/`expect`.
-
-### Menjalankan Test Spesifik
+Run against a controlled local server with validated candidate. Choose a load profile within configured rate limits; 429 stops the phase, not a reason to disable protection in production.
 
 ```bash
-# Jalankan satu file
-npx vitest run tests/unit/tenrusl-validator.test.ts
-
-# Jalankan test yang match pattern
-npx vitest run --grep "validateId"
-
-# Watch mode untuk satu file
-npx vitest tests/unit/tenrusl-validator.test.ts
+npm run test:load -- --origin http://127.0.0.1:3000 --version "$TENRUSL_DATA_VERSION" --requests 8 --concurrency 2 --downloads --report .staging/load.json
+npm run verify:native -- --node --docker --bun --deno --version "$TENRUSL_DATA_VERSION"
 ```
 
----
+Measure p50/p95/p99, errors, throughput, cold/warm behavior, concurrency and full download SHA-256. Benchmark process RSS is client memory, not server peak; collect server CPU/RSS and provider metrics separately. For remote authorized staging use `--authorize-load` and the explicit origin; never load-test third parties. `verify:native` supports `--load-origin` with `--authorize-load` for bounded HTTPS profiles and `--ci-run` plus `--ci-commit` for a completed hosted run against the exact clean checkout. Local evidence is not a production SLO.
 
-## Project Structure
-
-```
-├── src/core/                  ← Core library (runtime-agnostic)
-│   ├── tenrusl-cache.ts       ← LRU cache dengan TTL
-│   ├── tenrusl-config.ts      ← Config loading & validation
-│   ├── tenrusl-data-reader.ts ← File-based data reader
-│   ├── tenrusl-errors.ts      ← Error classes & helpers
-│   ├── tenrusl-geo-language.ts ← Geo-level localization
-│   ├── tenrusl-i18n.ts        ← Translation & language detection
-│   ├── tenrusl-platform.ts    ← Platform abstraction layer
-│   ├── tenrusl-response.ts    ← Response builders
-│   ├── tenrusl-router.ts      ← Main router (all endpoints)
-│   ├── tenrusl-search.ts      ← Fuzzy search dengan scoring
-│   ├── tenrusl-security.ts    ← Security functions (CORS, rate limit, etc)
-│   ├── tenrusl-types.ts       ← TypeScript types & interfaces
-│   ├── tenrusl-validator.ts   ← Input validation
-│   └── utils/
-│       ├── cache-control.ts   ← Cache-Control header helper
-│       └── etag.ts            ← ETag generation & matching
-│
-├── adapters/                  ← Platform-specific adapters
-│   ├── node/index.ts          ← Node.js http adapter
-│   ├── bun/index.ts           ← Bun adapter
-│   ├── deno/index.ts          ← Deno adapter
-│   ├── cloudflare-worker/     ← Cloudflare Workers
-│   ├── cloudflare-pages/      ← Cloudflare Pages
-│   ├── vercel/index.ts        ← Vercel serverless
-│   ├── netlify/index.ts       ← Netlify Functions
-│   └── docker/server.ts       ← Docker entrypoint
-│
-├── data/                      ← Source data (JSON)
-├── public/data/v1.0.1/        ← Generated shards (runtime)
-├── scripts/                   ← Build & validation scripts
-├── tests/                     ← Test files
-├── docs/                      ← Documentation
-└── config/                    ← Config templates (nginx, etc)
-```
-
-### Arsitektur Lapisan
-
-```
-Adapters (I/O) → Router (logic) → DataReader (data) → Cache → JSON Files
-```
-
-- **Core** (`src/core/`) — Tidak bergantung pada platform. Tidak ada import dari `node:*`, `bun:*`, atau `deno:*`.
-- **Adapters** (`adapters/`) — Translate platform-specific request/response ke format yang dimengerti core.
-
----
-
-## Menambah Endpoint Baru
-
-1. **Tambah route pattern** di [`src/core/tenrusl-router.ts`](../src/core/tenrusl-router.ts:32) — array `ROUTE_PATTERNS`.
-
-2. **Tambah handler case** di [`routeToHandler()`](../src/core/tenrusl-router.ts:239) — switch case.
-
-3. **Implementasikan handler** — method private di class `TenRuslRouter`.
-
-4. **Tambah validasi** di [`src/core/tenrusl-validator.ts`](../src/core/tenrusl-validator.ts) jika ada parameter baru.
-
-5. **Tambah type** di [`src/core/tenrusl-types.ts`](../src/core/tenrusl-types.ts) jika ada response type baru.
-
-6. **Tambah test** di `tests/unit/` atau `tests/integration/`.
-
-7. **Update docs** — tambah endpoint di [`docs/API-REFERENCE.md`](./API-REFERENCE.md).
-
----
-
-## Menambah Adapter Baru
-
-1. Buat folder `adapters/{platform}/index.ts`.
-2. Implementasikan fungsi yang meng-convert platform request ke parameter [`TenRuslRouter.handleRequest()`](../src/core/tenrusl-router.ts:87):
-   - `method: string`
-   - `url: string`
-   - `headers: Record<string, string | string[] | undefined>`
-   - `query: Record<string, string | undefined>`
-3. Convert response `{ status, headers, body }` ke format platform.
-4. Lihat adapter existing (misal [`adapters/node/index.ts`](../adapters/node/index.ts)) sebagai referensi.
-
----
-
-## Code Quality
-
-### Quality Gate
-
-```bash
-npm run quality-gate
-```
-
-Script ini menjalankan serangkaian checks otomatis sebelum commit.
-
-### Secret Scanning
+## Source packaging and acceptance
 
 ```bash
 npm run check:secrets
+npm run check:dependencies
+npm run check:filesize -- --version "$TENRUSL_DATA_VERSION"
+npm run package:source
+npm run check:deployment -- --live-origin http://127.0.0.1:3000
+npm run quality-gate -- --ci-candidate --native-docker --native-runtimes
 ```
 
-Scan repository untuk API keys, tokens, dan secrets yang tidak sengaja ter-commit.
+Source ZIP uses the shared exact allowlist and scans extracted bytes. Run gates without local `.env` in the source tree; export values instead. Generated `public/`, `dist/`, `src/core/frontend-inventory.ts`, coverage and staging must not be tracked; foreign source and symlinks are rejected. Archive legacy audit reports outside the active checkout. Keep canonical `data/` and `frontend/` in Git. `.gitignore` does not untrack old files. See [README cleanup](../README.md#struktur-dan-kebijakan-repository).
 
-### File Size Check
+Deployment validation also checks platform artifacts and origin; missing staging artifacts/credentials can block it. `quality-gate` exit 0 PASS, 1 FAIL, 2 BLOCKED. Candidate mode only excludes explicitly listed release-only blockers from its exit calculation; mandatory BLOCKED and all FAIL still fail. Full gate (without candidate flag) retains official reference, native, live and hosted evidence requirements. [CI workflow](../.github/workflows/ci.yml) builds a private candidate and collects evidence; edge verification is a separate protected manual job, no deployment. Review report details, not merely exit code.
 
-```bash
-npm run check:filesize
-```
+## Acceptance evidence and contribution
 
-Cek file yang terlalu besar untuk repository.
+Use `PASS` only for executed successful checks, `FAIL` for defects, `BLOCKED` for missing prerequisites/evidence. Prior local regression was run through Node 22 compatibility harness, not native Node 24/Vitest; native browser, coverage, hosted CI, provider, official data and approval remain outstanding. Keep reproducible logs with commit, version, pin, tool versions and authorized test profile. Never put credentials or private source evidence in reports. Submit focused changes, exact paths, tests, migration/rollback notes, and update Markdown and portal content when the contract changes. Update [CHANGELOG](../CHANGELOG.md) under Unreleased until actual publication is independently approved.
 
-### Type Safety
+### Acceptance evidence
 
-```bash
-npm run typecheck
-```
+After applying the cumulative data patches use a new immutable development version (`v1.0.1-canonical.5`); never replace `.4`. Use the local candidate checksum only for tests. The quality gate writes `.staging/ci-evidence/gate-results.json` with exact version, checksum, available commit, toolchain versions, mode, individual results and exit code. It runs Vitest regression and V8 threshold checks independently. The hosted candidate job checks report identity against the current GitHub commit, dataset version and checksum, and requires every mandatory native gate to pass before accepting the report. A candidate exit 0 is not an independent publication approval. Native browser failure or a missing runtime remains a blocker. The disposable loopback Docker smoke uses a 200-unit rate-limit budget with enforcement enabled (six download HEAD/GET checks alone cost 120 units); the production default remains 100. Real staging must respect its configured ingress quota.
 
-Semua code harus lolos `tsc --noEmit` tanpa error. TypeScript strict mode aktif.
+## Recover a clean local candidate and Git inventory
 
----
+On a fresh source checkout, `public/data/` is intentionally absent. Run `npm run data:prepare-candidate` before `npm run data:validate-shards`; the preparation command is also a prerequisite of `npm run test:release`. It generates only the configured current default local candidate if missing, or validates an existing immutable snapshot against the canonical source. A missing externally pinned artifact must be restored exactly; an obsolete version must not be rebuilt with new canonical data. A candidate checksum is not production approval. Explicit local `quality-gate -- --ci-candidate` can prepare the local candidate and use its digest internally if no external pin or remote origin is configured. Full release and remote gates still require independently reviewed inputs.
 
-## Contribution Guidelines
+For `tracked-file-missing` findings, review `git status --short`, `git ls-files --deleted` and `git diff --name-status --diff-filter=D`. Restore unintended deletions or stage intended changes after review. Remove generated outputs from the Git index (not from the working tree) with `git rm -r --cached --ignore-unmatch -- public dist src/core/frontend-inventory.ts worker-configuration.d.ts`. Stage only reviewed changes, never private environment files. The scanner distinguishes missing tracked paths from other findings; both remain failing conditions until resolved.
 
-1. Fork repository.
-2. Buat branch dari `main`.
-3. Pastikan `npm run typecheck` lolos.
-4. Pastikan `npm test` lolos.
-5. Jalankan `npm run quality-gate` sebelum commit.
-6. Buat PR dengan deskripsi jelas.
-
-### Commit Convention
-
-Gunakan prefix:
-- `feat:` — fitur baru
-- `fix:` — perbaikan bug
-- `docs:` — dokumentasi
-- `refactor:` — refactor tanpa perubahan behavior
-- `test:` — tambah/perbaiki test
-- `chore:` — maintenance
-
-### File Naming
-
-- Core modules: `tenrusl-{module}.ts`
-- Test files: `tenrusl-{module}.test.ts`
-- Scripts: `tenrusl-{action}.mjs`
+Run `npm run typecheck` and `npm run lint` directly for full compiler diagnostics. `npm run test:coverage` retains reports even on threshold failure; inspect `coverage/coverage-final.json` and the HTML report, and add actual behavioral assertions for uncovered paths. Thresholds are unchanged. For a Python interpreter mismatch on Windows, set `TENRUSL_BROWSER_PYTHON` to the exact executable selected for installation, install `playwright==1.57.0` using that executable's `-m pip` and run its `-m playwright install chromium firefox webkit` before `npm run test:browser`. A missing browser or runtime is BLOCKED, not a pass. Install/start the requested native tools before enabling their gates.

@@ -1,0 +1,324 @@
+[
+  {
+    "id": "6216102520183001",
+    "nama": "Gelam",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "35.25.18.2001",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161025",
+    "kecamatan_id": "621610252018",
+    "kelurahan_id": "6216102520183001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "61182"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102520183002",
+    "nama": "Sukaoneng",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "35.25.18.2002",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161025",
+    "kecamatan_id": "621610252018",
+    "kelurahan_id": "6216102520183002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "61182"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102520183003",
+    "nama": "Sukalela",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "35.25.18.2003",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161025",
+    "kecamatan_id": "621610252018",
+    "kelurahan_id": "6216102520183003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "61182"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102520183004",
+    "nama": "Pekalongan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "35.25.18.2004",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161025",
+    "kecamatan_id": "621610252018",
+    "kelurahan_id": "6216102520183004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "61182"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102520183005",
+    "nama": "Tambak",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "35.25.18.2005",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161025",
+    "kecamatan_id": "621610252018",
+    "kelurahan_id": "6216102520183005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "61182"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102520183006",
+    "nama": "Telukjatidawang",
+    "nama_singkat_lain": [
+      "Teluk Jatidawang"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "35.25.18.2006",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161025",
+    "kecamatan_id": "621610252018",
+    "kelurahan_id": "6216102520183006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "61182"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102520183007",
+    "nama": "Klumpanggubug",
+    "nama_singkat_lain": [
+      "Kelompang Gubug"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "35.25.18.2007",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161025",
+    "kecamatan_id": "621610252018",
+    "kelurahan_id": "6216102520183007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "61182"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102520183008",
+    "nama": "Grejeg",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "35.25.18.2008",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161025",
+    "kecamatan_id": "621610252018",
+    "kelurahan_id": "6216102520183008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "61182"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102520183009",
+    "nama": "Tanjungori",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "35.25.18.2009",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161025",
+    "kecamatan_id": "621610252018",
+    "kelurahan_id": "6216102520183009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "61182"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102520183010",
+    "nama": "Peromaan",
+    "nama_singkat_lain": [
+      "Paromaan"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "35.25.18.2010",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161025",
+    "kecamatan_id": "621610252018",
+    "kelurahan_id": "6216102520183010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "61182"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102520183011",
+    "nama": "Diponggo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "35.25.18.2011",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161025",
+    "kecamatan_id": "621610252018",
+    "kelurahan_id": "6216102520183011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "61182"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102520183012",
+    "nama": "Kepuhteluk",
+    "nama_singkat_lain": [
+      "Kepuh Teluk"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "35.25.18.2012",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161025",
+    "kecamatan_id": "621610252018",
+    "kelurahan_id": "6216102520183012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "61182"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102520183013",
+    "nama": "Kepuhlegundi",
+    "nama_singkat_lain": [
+      "Kepuh Legundi"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3013",
+    "kode_kemendagri": "35.25.18.2013",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161025",
+    "kecamatan_id": "621610252018",
+    "kelurahan_id": "6216102520183013",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "61182"
+    ],
+    "rukun_warga": null
+  }
+]

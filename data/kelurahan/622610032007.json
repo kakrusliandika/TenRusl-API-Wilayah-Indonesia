@@ -1,0 +1,150 @@
+[
+  {
+    "id": "6226100320073001",
+    "nama": "Gantarang Keke",
+    "nama_singkat_lain": [
+      "Gantarangkeke"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "73.03.07.1001",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261003",
+    "kecamatan_id": "622610032007",
+    "kelurahan_id": "6226100320073001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92461"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100320073002",
+    "nama": "Tanah Loe",
+    "nama_singkat_lain": [
+      "Tanahloe"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "73.03.07.1002",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261003",
+    "kecamatan_id": "622610032007",
+    "kelurahan_id": "6226100320073002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92461"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100320073003",
+    "nama": "Layoa",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "73.03.07.2003",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261003",
+    "kecamatan_id": "622610032007",
+    "kelurahan_id": "6226100320073003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92461"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100320073004",
+    "nama": "Bajiminasa",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "73.03.07.2004",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261003",
+    "kecamatan_id": "622610032007",
+    "kelurahan_id": "6226100320073004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92461"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100320073005",
+    "nama": "Tombolo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "73.03.07.2005",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261003",
+    "kecamatan_id": "622610032007",
+    "kelurahan_id": "6226100320073005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92461"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100320073006",
+    "nama": "Kaloling",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "73.03.07.2006",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261003",
+    "kecamatan_id": "622610032007",
+    "kelurahan_id": "6226100320073006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92461"
+    ],
+    "rukun_warga": null
+  }
+]

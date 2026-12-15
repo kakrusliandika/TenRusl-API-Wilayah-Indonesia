@@ -1,0 +1,230 @@
+[
+  {
+    "id": "6219101120143001",
+    "nama": "Kamanggih",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "53.11.14.2001",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191011",
+    "kecamatan_id": "621910112014",
+    "kelurahan_id": "6219101120143001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "87171"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219101120143002",
+    "nama": "Kambatabundung",
+    "nama_singkat_lain": [
+      "Kambata Bundung"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "53.11.14.2002",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191011",
+    "kecamatan_id": "621910112014",
+    "kelurahan_id": "6219101120143002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "87171"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219101120143003",
+    "nama": "Meurumba",
+    "nama_singkat_lain": [
+      "Meorumba"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "53.11.14.2003",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191011",
+    "kecamatan_id": "621910112014",
+    "kelurahan_id": "6219101120143003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "87171"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219101120143004",
+    "nama": "Laimbonga",
+    "nama_singkat_lain": [
+      "Lai Mbonga"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "53.11.14.2004",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191011",
+    "kecamatan_id": "621910112014",
+    "kelurahan_id": "6219101120143004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "87171"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219101120143005",
+    "nama": "Kota Kawau",
+    "nama_singkat_lain": [
+      "Kotak Kawau"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "53.11.14.2005",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191011",
+    "kecamatan_id": "621910112014",
+    "kelurahan_id": "6219101120143005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "87171"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219101120143006",
+    "nama": "Matawai Katingga",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "53.11.14.2006",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191011",
+    "kecamatan_id": "621910112014",
+    "kelurahan_id": "6219101120143006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "87171"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219101120143007",
+    "nama": "Kataka",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "53.11.14.2007",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191011",
+    "kecamatan_id": "621910112014",
+    "kelurahan_id": "6219101120143007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "87171"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219101120143008",
+    "nama": "Matawai Maringgu",
+    "nama_singkat_lain": [
+      "Matawai Maringu"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "53.11.14.2008",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191011",
+    "kecamatan_id": "621910112014",
+    "kelurahan_id": "6219101120143008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "87171"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219101120143009",
+    "nama": "Mauramba",
+    "nama_singkat_lain": [
+      "Mau Ramba"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "53.11.14.2009",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191011",
+    "kecamatan_id": "621910112014",
+    "kelurahan_id": "6219101120143009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "87171"
+    ],
+    "rukun_warga": null
+  }
+]

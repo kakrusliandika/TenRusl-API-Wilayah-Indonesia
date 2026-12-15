@@ -1,0 +1,224 @@
+[
+  {
+    "id": "6202102420093001",
+    "nama": "Afulu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "12.24.09.2001",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021024",
+    "kecamatan_id": "620210242009",
+    "kelurahan_id": "6202102420093001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22857"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102420093002",
+    "nama": "Lauru Fadoro",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "12.24.09.2002",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021024",
+    "kecamatan_id": "620210242009",
+    "kelurahan_id": "6202102420093002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22857"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102420093003",
+    "nama": "Lauru I",
+    "nama_singkat_lain": [
+      "Lauru I Afulu"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "12.24.09.2003",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021024",
+    "kecamatan_id": "620210242009",
+    "kelurahan_id": "6202102420093003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22857"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102420093004",
+    "nama": "Ombolata Afulu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "12.24.09.2004",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021024",
+    "kecamatan_id": "620210242009",
+    "kelurahan_id": "6202102420093004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22857"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102420093005",
+    "nama": "Harewakhe",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "12.24.09.2005",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021024",
+    "kecamatan_id": "620210242009",
+    "kelurahan_id": "6202102420093005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22857"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102420093006",
+    "nama": "Sisobahili",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "12.24.09.2006",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021024",
+    "kecamatan_id": "620210242009",
+    "kelurahan_id": "6202102420093006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22857"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102420093007",
+    "nama": "Lauru Lahewa",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "12.24.09.2007",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021024",
+    "kecamatan_id": "620210242009",
+    "kelurahan_id": "6202102420093007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22857"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102420093008",
+    "nama": "Sifaoro'asi",
+    "nama_singkat_lain": [
+      "Sifaoroasi"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "12.24.09.2008",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021024",
+    "kecamatan_id": "620210242009",
+    "kelurahan_id": "6202102420093008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22857"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102420093009",
+    "nama": "Faekhuna'a",
+    "nama_singkat_lain": [
+      "Faekhunaa"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "12.24.09.2009",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021024",
+    "kecamatan_id": "620210242009",
+    "kelurahan_id": "6202102420093009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22857"
+    ],
+    "rukun_warga": null
+  }
+]

@@ -1,0 +1,322 @@
+[
+  {
+    "id": "6204100920053001",
+    "nama": "Pasar Cerenti",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "14.09.05.1001",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041009",
+    "kecamatan_id": "620410092005",
+    "kelurahan_id": "6204100920053001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29555"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100920053002",
+    "nama": "Koto Peraku",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "14.09.05.1002",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041009",
+    "kecamatan_id": "620410092005",
+    "kelurahan_id": "6204100920053002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29555"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100920053003",
+    "nama": "Kompe Berangin",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "14.09.05.2003",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041009",
+    "kecamatan_id": "620410092005",
+    "kelurahan_id": "6204100920053003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29555"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100920053004",
+    "nama": "Sikakak",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "14.09.05.2004",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041009",
+    "kecamatan_id": "620410092005",
+    "kelurahan_id": "6204100920053004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29555"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100920053005",
+    "nama": "Kampung Baru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "14.09.05.2005",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041009",
+    "kecamatan_id": "620410092005",
+    "kelurahan_id": "6204100920053005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29555"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100920053006",
+    "nama": "Pulaujambu",
+    "nama_singkat_lain": [
+      "Pulau Jambu"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "14.09.05.2006",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041009",
+    "kecamatan_id": "620410092005",
+    "kelurahan_id": "6204100920053006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29555"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100920053007",
+    "nama": "Koto Cerenti",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "14.09.05.2007",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041009",
+    "kecamatan_id": "620410092005",
+    "kelurahan_id": "6204100920053007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29555"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100920053008",
+    "nama": "Pulaubayur",
+    "nama_singkat_lain": [
+      "Pulau Bayur"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "14.09.05.2008",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041009",
+    "kecamatan_id": "620410092005",
+    "kelurahan_id": "6204100920053008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29555"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100920053009",
+    "nama": "Pulau Panjang Cerenti",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "14.09.05.2009",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041009",
+    "kecamatan_id": "620410092005",
+    "kelurahan_id": "6204100920053009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29555"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100920053010",
+    "nama": "Pesikaian/Pasikaian",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "14.09.05.2010",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041009",
+    "kecamatan_id": "620410092005",
+    "kelurahan_id": "6204100920053010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29555"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100920053011",
+    "nama": "Telukpauh",
+    "nama_singkat_lain": [
+      "Teluk Pauh"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "14.09.05.2011",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041009",
+    "kecamatan_id": "620410092005",
+    "kelurahan_id": "6204100920053011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29555"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100920053012",
+    "nama": "Tanjungmedan",
+    "nama_singkat_lain": [
+      "Tanjung Medan"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "14.09.05.2012",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041009",
+    "kecamatan_id": "620410092005",
+    "kelurahan_id": "6204100920053012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29555"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100920053013",
+    "nama": "Kampung Baru Timur",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3013",
+    "kode_kemendagri": "14.09.05.2013",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041009",
+    "kecamatan_id": "620410092005",
+    "kelurahan_id": "6204100920053013",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29555"
+    ],
+    "rukun_warga": null
+  }
+]

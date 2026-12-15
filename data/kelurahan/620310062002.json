@@ -1,0 +1,124 @@
+[
+  {
+    "id": "6203100620023001",
+    "nama": "Lubuk Basung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "13.06.02.2001",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031006",
+    "kecamatan_id": "620310062002",
+    "kelurahan_id": "6203100620023001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "26451"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100620023002",
+    "nama": "Garagahan",
+    "nama_singkat_lain": [
+      "Geragahan"
+    ],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "13.06.02.2002",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031006",
+    "kecamatan_id": "620310062002",
+    "kelurahan_id": "6203100620023002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "26451"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100620023003",
+    "nama": "Kampung Pinang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "13.06.02.2003",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031006",
+    "kecamatan_id": "620310062002",
+    "kelurahan_id": "6203100620023003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "26451"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100620023004",
+    "nama": "Kampung Tangah",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "13.06.02.2004",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031006",
+    "kecamatan_id": "620310062002",
+    "kelurahan_id": "6203100620023004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "26451"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100620023005",
+    "nama": "Manggopoh",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "13.06.02.2005",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031006",
+    "kecamatan_id": "620310062002",
+    "kelurahan_id": "6203100620023005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "26451"
+    ],
+    "rukun_warga": null
+  }
+]

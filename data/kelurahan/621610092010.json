@@ -1,0 +1,202 @@
+[
+  {
+    "id": "6216100920103001",
+    "nama": "Karangduren",
+    "nama_singkat_lain": [
+      "Karang Duren"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "35.09.10.2001",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161009",
+    "kecamatan_id": "621610092010",
+    "kelurahan_id": "6216100920103001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "68161"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216100920103002",
+    "nama": "Karang Semanding",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "35.09.10.2002",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161009",
+    "kecamatan_id": "621610092010",
+    "kelurahan_id": "6216100920103002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "68161"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216100920103003",
+    "nama": "Tutul",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "35.09.10.2003",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161009",
+    "kecamatan_id": "621610092010",
+    "kelurahan_id": "6216100920103003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "68161"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216100920103004",
+    "nama": "Balungkulon",
+    "nama_singkat_lain": [
+      "Balung Kulon"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "35.09.10.2004",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161009",
+    "kecamatan_id": "621610092010",
+    "kelurahan_id": "6216100920103004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "68161"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216100920103005",
+    "nama": "Balunglor",
+    "nama_singkat_lain": [
+      "Balung Lor"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "35.09.10.2005",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161009",
+    "kecamatan_id": "621610092010",
+    "kelurahan_id": "6216100920103005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "68161"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216100920103006",
+    "nama": "Balungkidul",
+    "nama_singkat_lain": [
+      "Balung Kidul"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "35.09.10.2006",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161009",
+    "kecamatan_id": "621610092010",
+    "kelurahan_id": "6216100920103006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "68161"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216100920103007",
+    "nama": "Curahlele",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "35.09.10.2007",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161009",
+    "kecamatan_id": "621610092010",
+    "kelurahan_id": "6216100920103007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "68161"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216100920103008",
+    "nama": "Gumelar",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "35.09.10.2008",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161009",
+    "kecamatan_id": "621610092010",
+    "kelurahan_id": "6216100920103008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "68161"
+    ],
+    "rukun_warga": null
+  }
+]

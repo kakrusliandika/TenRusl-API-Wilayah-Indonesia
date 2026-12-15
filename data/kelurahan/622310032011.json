@@ -1,0 +1,106 @@
+[
+  {
+    "id": "6223100320113001",
+    "nama": "Bohe Silian",
+    "nama_singkat_lain": [
+      "Maratua Bohesilian"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "64.03.11.2001",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231003",
+    "kecamatan_id": "622310032011",
+    "kelurahan_id": "6223100320113001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "77381"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100320113002",
+    "nama": "Payung-Payung",
+    "nama_singkat_lain": [
+      "Maratua Payung-Payung"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "64.03.11.2002",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231003",
+    "kecamatan_id": "622310032011",
+    "kelurahan_id": "6223100320113002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "77381"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100320113003",
+    "nama": "Teluk Alulu",
+    "nama_singkat_lain": [
+      "Maratua Teluk Alulu"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "64.03.11.2003",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231003",
+    "kecamatan_id": "622310032011",
+    "kelurahan_id": "6223100320113003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "77381"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100320113004",
+    "nama": "Teluk Harapan",
+    "nama_singkat_lain": [
+      "Maratua Teluk Harapan"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "64.03.11.2004",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231003",
+    "kecamatan_id": "622310032011",
+    "kelurahan_id": "6223100320113004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "77381"
+    ],
+    "rukun_warga": null
+  }
+]

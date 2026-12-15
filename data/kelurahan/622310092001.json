@@ -1,0 +1,122 @@
+[
+  {
+    "id": "6223100920013001",
+    "nama": "Rawa Makmur",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "64.72.01.1001",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231009",
+    "kecamatan_id": "622310092001",
+    "kelurahan_id": "6223100920013001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75243"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100920013002",
+    "nama": "Handil Bakti",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "64.72.01.1002",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231009",
+    "kecamatan_id": "622310092001",
+    "kelurahan_id": "6223100920013002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75242"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100920013003",
+    "nama": "Bukuan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "64.72.01.1003",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231009",
+    "kecamatan_id": "622310092001",
+    "kelurahan_id": "6223100920013003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75241"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100920013004",
+    "nama": "Simpang Pasir",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "64.72.01.1004",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231009",
+    "kecamatan_id": "622310092001",
+    "kelurahan_id": "6223100920013004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75243"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100920013005",
+    "nama": "Bantuas",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "64.72.01.1005",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231009",
+    "kecamatan_id": "622310092001",
+    "kelurahan_id": "6223100920013005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75253"
+    ],
+    "rukun_warga": null
+  }
+]

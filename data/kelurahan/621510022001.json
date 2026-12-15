@@ -1,0 +1,50 @@
+[
+  {
+    "id": "6215100220013001",
+    "nama": "Poncosari",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kalurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "34.02.01.2001",
+    "kode_bps": null,
+    "provinsi_id": "6215",
+    "kabupaten_id": "62151002",
+    "kecamatan_id": "621510022001",
+    "kelurahan_id": "6215100220013001",
+    "luas_wilayah_m2": 11911000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "55762"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6215100220013002",
+    "nama": "Trimurti",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kalurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "34.02.01.2002",
+    "kode_bps": null,
+    "provinsi_id": "6215",
+    "kabupaten_id": "62151002",
+    "kecamatan_id": "621510022001",
+    "kelurahan_id": "6215100220013002",
+    "luas_wilayah_m2": 6599000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "55762"
+    ],
+    "rukun_warga": null
+  }
+]

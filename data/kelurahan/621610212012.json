@@ -1,0 +1,298 @@
+[
+  {
+    "id": "6216102120123001",
+    "nama": "Banyubiru",
+    "nama_singkat_lain": [
+      "Banyu Biru"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "35.21.12.2001",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161021",
+    "kecamatan_id": "621610212012",
+    "kelurahan_id": "6216102120123001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "63256"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102120123002",
+    "nama": "Kedunggudel",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "35.21.12.2002",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161021",
+    "kecamatan_id": "621610212012",
+    "kelurahan_id": "6216102120123002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "63256"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102120123003",
+    "nama": "Sekaralas",
+    "nama_singkat_lain": [
+      "Sekar Alas"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "35.21.12.2003",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161021",
+    "kecamatan_id": "621610212012",
+    "kelurahan_id": "6216102120123003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "63256"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102120123004",
+    "nama": "Sekarputih",
+    "nama_singkat_lain": [
+      "Sekar Putih"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "35.21.12.2004",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161021",
+    "kecamatan_id": "621610212012",
+    "kelurahan_id": "6216102120123004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "63256"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102120123005",
+    "nama": "Kayutrejo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "35.21.12.2005",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161021",
+    "kecamatan_id": "621610212012",
+    "kelurahan_id": "6216102120123005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "63256"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102120123006",
+    "nama": "Sidolaju",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "35.21.12.2006",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161021",
+    "kecamatan_id": "621610212012",
+    "kelurahan_id": "6216102120123006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "63256"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102120123007",
+    "nama": "Karangbanyu",
+    "nama_singkat_lain": [
+      "Karang Banyu"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "35.21.12.2007",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161021",
+    "kecamatan_id": "621610212012",
+    "kelurahan_id": "6216102120123007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "63256"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102120123008",
+    "nama": "Widodaren",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "35.21.12.2008",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161021",
+    "kecamatan_id": "621610212012",
+    "kelurahan_id": "6216102120123008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "63256"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102120123009",
+    "nama": "Gendingan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "35.21.12.2009",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161021",
+    "kecamatan_id": "621610212012",
+    "kelurahan_id": "6216102120123009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "63256"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102120123010",
+    "nama": "Kauman",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "35.21.12.2010",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161021",
+    "kecamatan_id": "621610212012",
+    "kelurahan_id": "6216102120123010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "63256"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102120123011",
+    "nama": "Sidomakmur",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "35.21.12.2011",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161021",
+    "kecamatan_id": "621610212012",
+    "kelurahan_id": "6216102120123011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "63256"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102120123012",
+    "nama": "Walikukun",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "35.21.12.2012",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161021",
+    "kecamatan_id": "621610212012",
+    "kelurahan_id": "6216102120123012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "63256"
+    ],
+    "rukun_warga": null
+  }
+]

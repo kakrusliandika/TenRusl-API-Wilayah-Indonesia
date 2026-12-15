@@ -1,0 +1,174 @@
+[
+  {
+    "id": "6231100820023001",
+    "nama": "Wulur",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "81.08.02.2001",
+    "kode_bps": null,
+    "provinsi_id": "6231",
+    "kabupaten_id": "62311008",
+    "kecamatan_id": "623110082002",
+    "kelurahan_id": "6231100820023001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97652"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6231100820023002",
+    "nama": "Batu Merah",
+    "nama_singkat_lain": [
+      "Batumerah"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "81.08.02.2002",
+    "kode_bps": null,
+    "provinsi_id": "6231",
+    "kabupaten_id": "62311008",
+    "kecamatan_id": "623110082002",
+    "kelurahan_id": "6231100820023002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97128"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6231100820023003",
+    "nama": "Kuaimelu",
+    "nama_singkat_lain": [
+      "Kuay Melu"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "81.08.02.2003",
+    "kode_bps": null,
+    "provinsi_id": "6231",
+    "kabupaten_id": "62311008",
+    "kecamatan_id": "623110082002",
+    "kelurahan_id": "6231100820023003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97652"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6231100820023004",
+    "nama": "Kumur",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "81.08.02.2004",
+    "kode_bps": null,
+    "provinsi_id": "6231",
+    "kabupaten_id": "62311008",
+    "kecamatan_id": "623110082002",
+    "kelurahan_id": "6231100820023004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97652"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6231100820023005",
+    "nama": "Bebar Timur",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "81.08.02.2005",
+    "kode_bps": null,
+    "provinsi_id": "6231",
+    "kabupaten_id": "62311008",
+    "kecamatan_id": "623110082002",
+    "kelurahan_id": "6231100820023005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97652"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6231100820023006",
+    "nama": "Ilih",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "81.08.02.2006",
+    "kode_bps": null,
+    "provinsi_id": "6231",
+    "kabupaten_id": "62311008",
+    "kecamatan_id": "623110082002",
+    "kelurahan_id": "6231100820023006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97652"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6231100820023007",
+    "nama": "Kehli",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "81.08.02.2007",
+    "kode_bps": null,
+    "provinsi_id": "6231",
+    "kabupaten_id": "62311008",
+    "kecamatan_id": "623110082002",
+    "kelurahan_id": "6231100820023007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97652"
+    ],
+    "rukun_warga": null
+  }
+]

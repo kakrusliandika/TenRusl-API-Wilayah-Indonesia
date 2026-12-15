@@ -1,0 +1,82 @@
+{
+  "route": "/docs/api/kelurahan/",
+  "locales": {
+    "id": {
+      "title": "API Desa / Kelurahan",
+      "description": "Akses level wilayah keempat dengan relasi induk lengkap dan metadata opsional.",
+      "sections": [
+        {
+          "heading": "Daftar dan detail",
+          "body": "GET /kelurahan memerlukan provinsi_id (4 digit), kabupaten_id (8 digit) dan kecamatan_id (12 digit). GET /kelurahan/{id} memakai string 16 digit; parameter induk opsional pada detail tetapi harus cocok. Alias /villages menerima province_id, regency_id dan district_id."
+        },
+        {
+          "heading": "Contoh aktual dan presisi ID",
+          "body": "Snapshot canonical.4: id=\"6201100120013001\", nama=\"Keude Bakongan\", jenis=\"gampong\", kecamatan_id=\"620110012001\", kabupaten_id=\"62011001\", provinsi_id=\"6201\". Simpan sebagai string di JSON, JavaScript dan spreadsheet; jangan ubah menjadi Number atau notasi ilmiah."
+        },
+        {
+          "heading": "Jenis lokal dan keterbatasan",
+          "body": "Level tetap kelurahan, sedangkan jenis dapat berupa desa, kelurahan, kalurahan, gampong, nagari, kampung, pekon dan jenis lokal lain dalam schema. Contoh record tersebut memiliki kode_pos=[\"23773\"] dan rukun_warga=null. Nilai canonical bukan bukti verifikasi; null bukan daftar kosong."
+        },
+        {
+          "heading": "Validasi dan cakupan",
+          "body": "Parent hilang atau tidak konsisten menghasilkan 400, dan ID valid yang tidak ada menghasilkan 404. Gunakan /data-quality pada release terpin untuk informasi coverage; jangan menyimpulkan semua metadata resmi lengkap dari jumlah wilayah."
+        }
+      ]
+    },
+    "en": {
+      "title": "Villages API",
+      "description": "Access fourth-level regions with complete ancestry and optional metadata.",
+      "sections": [
+        {
+          "heading": "List and detail",
+          "body": "GET /kelurahan requires provinsi_id (4 digits), kabupaten_id (8 digits) and kecamatan_id (12 digits). GET /kelurahan/{id} uses a 16-digit string; parent parameters are optional on detail but must match. /villages accepts province_id, regency_id and district_id."
+        },
+        {
+          "heading": "Actual example and ID precision",
+          "body": "Snapshot canonical.4: id=\"6201100120013001\", nama=\"Keude Bakongan\", jenis=\"gampong\", kecamatan_id=\"620110012001\", kabupaten_id=\"62011001\", provinsi_id=\"6201\". Keep identifiers as strings in JSON, JavaScript and spreadsheets; do not convert to Number or scientific notation."
+        },
+        {
+          "heading": "Local types and limitations",
+          "body": "The level remains kelurahan; jenis may be desa, kelurahan, kalurahan, gampong, nagari, kampung, pekon and other schema-supported local types. The example has kode_pos=[\"23773\"] and rukun_warga=null. Canonical values are not proof of verification; null is not an empty list."
+        },
+        {
+          "heading": "Validation and coverage",
+          "body": "Missing or inconsistent parents return 400, and a valid absent ID returns 404. Use /data-quality on a pinned release for coverage; region counts do not establish official metadata completeness."
+        }
+      ]
+    },
+    "ar": {
+      "title": "واجهة القرى والوحدات المحلية",
+      "description": "استعرض المستوى الرابع مع التسلسل الكامل والبيانات الوصفية الاختيارية.",
+      "sections": [
+        {
+          "heading": "القائمة والتفاصيل",
+          "body": "يتطلب GET /kelurahan المعرفات provinsi_id (4 أرقام) وkabupaten_id (8 أرقام) وkecamatan_id (12 رقمًا). يستخدم GET /kelurahan/{id} سلسلة من 16 رقمًا؛ معاملات الأب اختيارية في التفاصيل ويجب تطابقها. يقبل /villages المعاملات province_id وregency_id وdistrict_id."
+        },
+        {
+          "heading": "مثال فعلي ودقة المعرف",
+          "body": "في canonical.4: id=\"6201100120013001\" وnama=\"Keude Bakongan\" وjenis=\"gampong\" وkecamatan_id=\"620110012001\" وkabupaten_id=\"62011001\" وprovinsi_id=\"6201\". احفظ المعرفات كسلاسل في JSON وJavaScript والجداول؛ لا تحولها إلى Number أو صيغة علمية."
+        },
+        {
+          "heading": "الأنواع المحلية والقيود",
+          "body": "يبقى المستوى kelurahan وقد يكون jenis من الأنواع desa وkelurahan وkalurahan وgampong وnagari وkampung وpekon وغيرها في المخطط. يحتوي المثال على kode_pos=[\"23773\"] وrukun_warga=null. القيم الأصلية ليست دليل تحقق؛ null ليست قائمة فارغة."
+        },
+        {
+          "heading": "التحقق والتغطية",
+          "body": "يعيد الأب المفقود أو غير المتسق 400، والمعرف الصحيح غير الموجود 404. استخدم /data-quality على إصدار مثبت لمعرفة التغطية؛ عدد المناطق لا يثبت اكتمال البيانات الرسمية."
+        }
+      ]
+    }
+  },
+  "examples": [
+    "curl.exe \"http://localhost:3000/api/v1/kelurahan?provinsi_id=6201&kabupaten_id=62011001&kecamatan_id=620110012001\"",
+    "curl.exe \"http://localhost:3000/api/v1/kelurahan/6201100120013001?lang=id\"",
+    "curl.exe \"http://localhost:3000/api/v1/villages/6201100120013001?lang=en\"",
+    "curl.exe -i \"http://localhost:3000/api/v1/kelurahan?kecamatan_id=620110012001\""
+  ],
+  "feature": "api",
+  "apiPrefixes": [
+    "/kelurahan",
+    "/villages"
+  ]
+}

@@ -1,0 +1,256 @@
+[
+  {
+    "id": "6212100320023001",
+    "nama": "Tanjung Priok",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "31.72.02.1001",
+    "kode_bps": null,
+    "provinsi_id": "6212",
+    "kabupaten_id": "62121003",
+    "kecamatan_id": "621210032002",
+    "kelurahan_id": "6212100320023001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "14310"
+    ],
+    "rukun_warga": [
+      {
+        "id": "6212100320023001:rw:07",
+        "kelurahan_id": "6212100320023001",
+        "nomor": "07",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b02-31-72-02-1001",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6212100320023001:rw:11",
+        "kelurahan_id": "6212100320023001",
+        "nomor": "11",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b02-31-72-02-1001",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6212100320023001:rw:13",
+        "kelurahan_id": "6212100320023001",
+        "nomor": "13",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b02-31-72-02-1001",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6212100320023001:rw:15",
+        "kelurahan_id": "6212100320023001",
+        "nomor": "15",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b02-31-72-02-1001",
+        "rukun_tetangga": null
+      }
+    ]
+  },
+  {
+    "id": "6212100320023002",
+    "nama": "Sunter Jaya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "31.72.02.1002",
+    "kode_bps": null,
+    "provinsi_id": "6212",
+    "kabupaten_id": "62121003",
+    "kecamatan_id": "621210032002",
+    "kelurahan_id": "6212100320023002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "14360"
+    ],
+    "rukun_warga": [
+      {
+        "id": "6212100320023002:rw:02",
+        "kelurahan_id": "6212100320023002",
+        "nomor": "02",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b02-31-72-02-1002",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6212100320023002:rw:11",
+        "kelurahan_id": "6212100320023002",
+        "nomor": "11",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b02-31-72-02-1002",
+        "rukun_tetangga": null
+      }
+    ]
+  },
+  {
+    "id": "6212100320023003",
+    "nama": "Papanggo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "31.72.02.1003",
+    "kode_bps": null,
+    "provinsi_id": "6212",
+    "kabupaten_id": "62121003",
+    "kecamatan_id": "621210032002",
+    "kelurahan_id": "6212100320023003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "14340"
+    ],
+    "rukun_warga": [
+      {
+        "id": "6212100320023003:rw:05",
+        "kelurahan_id": "6212100320023003",
+        "nomor": "05",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b02-31-72-02-1003",
+        "rukun_tetangga": null
+      }
+    ]
+  },
+  {
+    "id": "6212100320023004",
+    "nama": "Sungai Bambu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "31.72.02.1004",
+    "kode_bps": null,
+    "provinsi_id": "6212",
+    "kabupaten_id": "62121003",
+    "kecamatan_id": "621210032002",
+    "kelurahan_id": "6212100320023004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "14330"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6212100320023005",
+    "nama": "Kebon Bawang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "31.72.02.1005",
+    "kode_bps": null,
+    "provinsi_id": "6212",
+    "kabupaten_id": "62121003",
+    "kecamatan_id": "621210032002",
+    "kelurahan_id": "6212100320023005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "14320"
+    ],
+    "rukun_warga": [
+      {
+        "id": "6212100320023005:rw:02",
+        "kelurahan_id": "6212100320023005",
+        "nomor": "02",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b02-31-72-02-1005",
+        "rukun_tetangga": null
+      }
+    ]
+  },
+  {
+    "id": "6212100320023006",
+    "nama": "Sunter Agung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "31.72.02.1006",
+    "kode_bps": null,
+    "provinsi_id": "6212",
+    "kabupaten_id": "62121003",
+    "kecamatan_id": "621210032002",
+    "kelurahan_id": "6212100320023006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "14350"
+    ],
+    "rukun_warga": [
+      {
+        "id": "6212100320023006:rw:01",
+        "kelurahan_id": "6212100320023006",
+        "nomor": "01",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b02-31-72-02-1006",
+        "rukun_tetangga": null
+      }
+    ]
+  },
+  {
+    "id": "6212100320023007",
+    "nama": "Warakas",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "31.72.02.1007",
+    "kode_bps": null,
+    "provinsi_id": "6212",
+    "kabupaten_id": "62121003",
+    "kecamatan_id": "621210032002",
+    "kelurahan_id": "6212100320023007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "14370"
+    ],
+    "rukun_warga": null
+  }
+]

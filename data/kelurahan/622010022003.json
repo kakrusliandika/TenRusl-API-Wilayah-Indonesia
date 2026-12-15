@@ -1,0 +1,222 @@
+[
+  {
+    "id": "6220100220033001",
+    "nama": "Sei/Sungai Pinyuh",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "61.02.07.1011",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201002",
+    "kecamatan_id": "622010022003",
+    "kelurahan_id": "6220100220033001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "78354"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6220100220033002",
+    "nama": "Sei/Sungai Rasau",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "61.02.07.2001",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201002",
+    "kecamatan_id": "622010022003",
+    "kelurahan_id": "6220100220033002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "78354"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6220100220033003",
+    "nama": "Sungai Rasau Besar Darat",
+    "nama_singkat_lain": [
+      "Sei Bakau Besar Darat"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "61.02.07.2002",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201002",
+    "kecamatan_id": "622010022003",
+    "kelurahan_id": "6220100220033003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "78354"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6220100220033004",
+    "nama": "Sei/Sungai Purun Kecil",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "61.02.07.2003",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201002",
+    "kecamatan_id": "622010022003",
+    "kelurahan_id": "6220100220033004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "78354"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6220100220033005",
+    "nama": "Sei/Sungai Bakau Besar Laut",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "61.02.07.2004",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201002",
+    "kecamatan_id": "622010022003",
+    "kelurahan_id": "6220100220033005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "78354"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6220100220033006",
+    "nama": "Sei/Sungai Batang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "61.02.07.2005",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201002",
+    "kecamatan_id": "622010022003",
+    "kelurahan_id": "6220100220033006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "78354"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6220100220033007",
+    "nama": "Peniraman",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "61.02.07.2006",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201002",
+    "kecamatan_id": "622010022003",
+    "kelurahan_id": "6220100220033007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "78354"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6220100220033008",
+    "nama": "Nusapati",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "61.02.07.2007",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201002",
+    "kecamatan_id": "622010022003",
+    "kelurahan_id": "6220100220033008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "78354"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6220100220033009",
+    "nama": "Galang",
+    "nama_singkat_lain": [
+      "Jalan Galang"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "61.02.07.2008",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201002",
+    "kecamatan_id": "622010022003",
+    "kelurahan_id": "6220100220033009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "78354"
+    ],
+    "rukun_warga": null
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "id": "620310162001",
+    "nama": "Padang Panjang Timur",
+    "nama_singkat_lain": [],
+    "level": "kecamatan",
+    "jenis": "kecamatan",
+    "kode_lokal": "2001",
+    "kode_kemendagri": "13.74.01",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031016",
+    "kecamatan_id": "620310162001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null
+  },
+  {
+    "id": "620310162002",
+    "nama": "Padang Panjang Barat",
+    "nama_singkat_lain": [],
+    "level": "kecamatan",
+    "jenis": "kecamatan",
+    "kode_lokal": "2002",
+    "kode_kemendagri": "13.74.02",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031016",
+    "kecamatan_id": "620310162002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null
+  }
+]

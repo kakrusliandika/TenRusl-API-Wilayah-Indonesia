@@ -1,0 +1,148 @@
+[
+  {
+    "id": "6205100820103001",
+    "nama": "Tanjung Menanti",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "dusun",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "15.08.10.2001",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051008",
+    "kecamatan_id": "620510082010",
+    "kelurahan_id": "6205100820103001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "37210"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205100820103002",
+    "nama": "Babeko",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "dusun",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "15.08.10.2002",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051008",
+    "kecamatan_id": "620510082010",
+    "kelurahan_id": "6205100820103002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "37210"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205100820103003",
+    "nama": "Sepunggur",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "dusun",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "15.08.10.2003",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051008",
+    "kecamatan_id": "620510082010",
+    "kelurahan_id": "6205100820103003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "37210"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205100820103004",
+    "nama": "Simpang Bebeko",
+    "nama_singkat_lain": [
+      "Simpang Babeko"
+    ],
+    "level": "kelurahan",
+    "jenis": "dusun",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "15.08.10.2004",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051008",
+    "kecamatan_id": "620510082010",
+    "kelurahan_id": "6205100820103004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "37210"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205100820103005",
+    "nama": "Suka Makmur",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "dusun",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "15.08.10.2005",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051008",
+    "kecamatan_id": "620510082010",
+    "kelurahan_id": "6205100820103005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "37210"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205100820103006",
+    "nama": "Tuo Sepunggur",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "dusun",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "15.08.10.2006",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051008",
+    "kecamatan_id": "620510082010",
+    "kelurahan_id": "6205100820103006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "37210"
+    ],
+    "rukun_warga": null
+  }
+]

@@ -1,0 +1,148 @@
+[
+  {
+    "id": "6219100420053001",
+    "nama": "Fatuketi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "53.04.05.2001",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191004",
+    "kecamatan_id": "621910042005",
+    "kelurahan_id": "6219100420053001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85752"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100420053002",
+    "nama": "Dualaus",
+    "nama_singkat_lain": [
+      "Dua Laus"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "53.04.05.2002",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191004",
+    "kecamatan_id": "621910042005",
+    "kelurahan_id": "6219100420053002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85752"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100420053003",
+    "nama": "Jenilu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "53.04.05.2003",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191004",
+    "kecamatan_id": "621910042005",
+    "kelurahan_id": "6219100420053003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85752"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100420053004",
+    "nama": "Kenebibi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "53.04.05.2004",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191004",
+    "kecamatan_id": "621910042005",
+    "kelurahan_id": "6219100420053004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85752"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100420053005",
+    "nama": "Leosama",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "53.04.05.2005",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191004",
+    "kecamatan_id": "621910042005",
+    "kelurahan_id": "6219100420053005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85752"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100420053006",
+    "nama": "Kabuna",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "53.04.05.2006",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191004",
+    "kecamatan_id": "621910042005",
+    "kelurahan_id": "6219100420053006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85752"
+    ],
+    "rukun_warga": null
+  }
+]

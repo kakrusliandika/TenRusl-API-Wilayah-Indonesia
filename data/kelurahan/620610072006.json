@@ -1,0 +1,498 @@
+[
+  {
+    "id": "6206100720063001",
+    "nama": "Jakabaring Selatan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "16.07.06.1021",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072006",
+    "kelurahan_id": "6206100720063001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30967"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720063002",
+    "nama": "Kebon Sahang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "16.07.06.2001",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072006",
+    "kelurahan_id": "6206100720063002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30967"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720063003",
+    "nama": "Siju",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "16.07.06.2002",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072006",
+    "kelurahan_id": "6206100720063003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30967"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720063004",
+    "nama": "Tanah Lembak",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "16.07.06.2003",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072006",
+    "kelurahan_id": "6206100720063004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30967"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720063005",
+    "nama": "Parit",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "16.07.06.2004",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072006",
+    "kelurahan_id": "6206100720063005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30967"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720063006",
+    "nama": "Pelajau",
+    "nama_singkat_lain": [
+      "Pelaju"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "16.07.06.2005",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072006",
+    "kelurahan_id": "6206100720063006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30967"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720063007",
+    "nama": "Suka Pindah",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "16.07.06.2006",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072006",
+    "kelurahan_id": "6206100720063007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30967"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720063008",
+    "nama": "Baru",
+    "nama_singkat_lain": [
+      "Desa Baru"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "16.07.06.2007",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072006",
+    "kelurahan_id": "6206100720063008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30967"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720063009",
+    "nama": "Tanjungkerang",
+    "nama_singkat_lain": [
+      "Tanjung Kerang"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "16.07.06.2008",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072006",
+    "kelurahan_id": "6206100720063009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30967"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720063010",
+    "nama": "Rambutan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "16.07.06.2009",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072006",
+    "kelurahan_id": "6206100720063010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30967"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720063011",
+    "nama": "Tanjungmerbu",
+    "nama_singkat_lain": [
+      "Tanjung Merbu"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "16.07.06.2010",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072006",
+    "kelurahan_id": "6206100720063011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30967"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720063012",
+    "nama": "Sako",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "16.07.06.2011",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072006",
+    "kelurahan_id": "6206100720063012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30967"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720063013",
+    "nama": "Gelebak Dalam",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3013",
+    "kode_kemendagri": "16.07.06.2012",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072006",
+    "kelurahan_id": "6206100720063013",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30967"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720063014",
+    "nama": "Menten",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3014",
+    "kode_kemendagri": "16.07.06.2013",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072006",
+    "kelurahan_id": "6206100720063014",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30967"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720063015",
+    "nama": "Pangkalan Gelebak",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3015",
+    "kode_kemendagri": "16.07.06.2014",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072006",
+    "kelurahan_id": "6206100720063015",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30967"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720063016",
+    "nama": "Sungaidua",
+    "nama_singkat_lain": [
+      "Sungai Dua"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3016",
+    "kode_kemendagri": "16.07.06.2015",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072006",
+    "kelurahan_id": "6206100720063016",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30967"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720063017",
+    "nama": "Sungaipinang",
+    "nama_singkat_lain": [
+      "Sungai Pinang"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3017",
+    "kode_kemendagri": "16.07.06.2016",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072006",
+    "kelurahan_id": "6206100720063017",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30967"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720063018",
+    "nama": "Sungaikedukan",
+    "nama_singkat_lain": [
+      "Sungai Kedukan"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3018",
+    "kode_kemendagri": "16.07.06.2017",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072006",
+    "kelurahan_id": "6206100720063018",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30967"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720063019",
+    "nama": "Durian Gadis",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3019",
+    "kode_kemendagri": "16.07.06.2019",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072006",
+    "kelurahan_id": "6206100720063019",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30967"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720063020",
+    "nama": "Pulauparang",
+    "nama_singkat_lain": [
+      "Pulau Parang"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3020",
+    "kode_kemendagri": "16.07.06.2020",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072006",
+    "kelurahan_id": "6206100720063020",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30967"
+    ],
+    "rukun_warga": null
+  }
+]

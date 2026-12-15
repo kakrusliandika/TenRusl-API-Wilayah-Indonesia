@@ -1,0 +1,324 @@
+[
+  {
+    "id": "6226101220013001",
+    "nama": "Labessi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "73.12.01.1001",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261012",
+    "kecamatan_id": "622610122001",
+    "kelurahan_id": "6226101220013001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90862"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101220013002",
+    "nama": "Tettikenrarae",
+    "nama_singkat_lain": [
+      "Tettikengrarae"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "73.12.01.1002",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261012",
+    "kecamatan_id": "622610122001",
+    "kelurahan_id": "6226101220013002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90862"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101220013003",
+    "nama": "Gattareng",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "73.12.01.2003",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261012",
+    "kecamatan_id": "622610122001",
+    "kelurahan_id": "6226101220013003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90862"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101220013004",
+    "nama": "Watu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "73.12.01.2004",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261012",
+    "kecamatan_id": "622610122001",
+    "kelurahan_id": "6226101220013004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90862"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101220013005",
+    "nama": "Goarie",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "73.12.01.2005",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261012",
+    "kecamatan_id": "622610122001",
+    "kelurahan_id": "6226101220013005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90862"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101220013006",
+    "nama": "Barae",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "73.12.01.2006",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261012",
+    "kecamatan_id": "622610122001",
+    "kelurahan_id": "6226101220013006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90862"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101220013007",
+    "nama": "Marioriaja",
+    "nama_singkat_lain": [
+      "Mario Riaja"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "73.12.01.2007",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261012",
+    "kecamatan_id": "622610122001",
+    "kelurahan_id": "6226101220013007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90862"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101220013008",
+    "nama": "Marioritengnga",
+    "nama_singkat_lain": [
+      "Mario Rittengnga"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "73.12.01.2008",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261012",
+    "kecamatan_id": "622610122001",
+    "kelurahan_id": "6226101220013008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90862"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101220013009",
+    "nama": "Mariorilau",
+    "nama_singkat_lain": [
+      "Mario Rilau"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "73.12.01.2009",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261012",
+    "kecamatan_id": "622610122001",
+    "kelurahan_id": "6226101220013009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90862"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101220013010",
+    "nama": "Watu Toa",
+    "nama_singkat_lain": [
+      "Watutoa"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "73.12.01.2010",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261012",
+    "kecamatan_id": "622610122001",
+    "kelurahan_id": "6226101220013010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90862"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101220013011",
+    "nama": "Congko",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "73.12.01.2011",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261012",
+    "kecamatan_id": "622610122001",
+    "kelurahan_id": "6226101220013011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90862"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101220013012",
+    "nama": "Gattareng Toa",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "73.12.01.2012",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261012",
+    "kecamatan_id": "622610122001",
+    "kelurahan_id": "6226101220013012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90862"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101220013013",
+    "nama": "Soga",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3013",
+    "kode_kemendagri": "73.12.01.2013",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261012",
+    "kecamatan_id": "622610122001",
+    "kelurahan_id": "6226101220013013",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90862"
+    ],
+    "rukun_warga": null
+  }
+]

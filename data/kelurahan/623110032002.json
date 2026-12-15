@@ -1,0 +1,172 @@
+[
+  {
+    "id": "6231100320023001",
+    "nama": "Adaut",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "81.03.02.2001",
+    "kode_bps": null,
+    "provinsi_id": "6231",
+    "kabupaten_id": "62311003",
+    "kecamatan_id": "623110032002",
+    "kelurahan_id": "6231100320023001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97481"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6231100320023002",
+    "nama": "Namtabung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "81.03.02.2002",
+    "kode_bps": null,
+    "provinsi_id": "6231",
+    "kabupaten_id": "62311003",
+    "kecamatan_id": "623110032002",
+    "kelurahan_id": "6231100320023002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97481"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6231100320023003",
+    "nama": "Kandar",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "81.03.02.2003",
+    "kode_bps": null,
+    "provinsi_id": "6231",
+    "kabupaten_id": "62311003",
+    "kecamatan_id": "623110032002",
+    "kelurahan_id": "6231100320023003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97481"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6231100320023004",
+    "nama": "Lingat",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "81.03.02.2004",
+    "kode_bps": null,
+    "provinsi_id": "6231",
+    "kabupaten_id": "62311003",
+    "kecamatan_id": "623110032002",
+    "kelurahan_id": "6231100320023004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97481"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6231100320023005",
+    "nama": "Fursuy",
+    "nama_singkat_lain": [
+      "Fursui"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "81.03.02.2005",
+    "kode_bps": null,
+    "provinsi_id": "6231",
+    "kabupaten_id": "62311003",
+    "kecamatan_id": "623110032002",
+    "kelurahan_id": "6231100320023005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97481"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6231100320023006",
+    "nama": "Werain",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "81.03.02.2006",
+    "kode_bps": null,
+    "provinsi_id": "6231",
+    "kabupaten_id": "62311003",
+    "kecamatan_id": "623110032002",
+    "kelurahan_id": "6231100320023006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97481"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6231100320023007",
+    "nama": "Eliasa",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "81.03.02.2007",
+    "kode_bps": null,
+    "provinsi_id": "6231",
+    "kabupaten_id": "62311003",
+    "kecamatan_id": "623110032002",
+    "kelurahan_id": "6231100320023007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97481"
+    ],
+    "rukun_warga": null
+  }
+]

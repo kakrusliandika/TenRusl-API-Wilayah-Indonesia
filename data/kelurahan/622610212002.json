@@ -1,0 +1,226 @@
+[
+  {
+    "id": "6226102120023001",
+    "nama": "Bori",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "73.26.02.1001",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261021",
+    "kecamatan_id": "622610212002",
+    "kelurahan_id": "6226102120023001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91844"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102120023002",
+    "nama": "Pangli",
+    "nama_singkat_lain": [
+      "Pangli Palawa"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "73.26.02.1002",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261021",
+    "kecamatan_id": "622610212002",
+    "kelurahan_id": "6226102120023002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91844"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102120023003",
+    "nama": "Palawa'",
+    "nama_singkat_lain": [
+      "Palawa"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "73.26.02.1004",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261021",
+    "kecamatan_id": "622610212002",
+    "kelurahan_id": "6226102120023003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91844"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102120023004",
+    "nama": "Deri'",
+    "nama_singkat_lain": [
+      "Deri"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "73.26.02.1005",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261021",
+    "kecamatan_id": "622610212002",
+    "kelurahan_id": "6226102120023004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91844"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102120023005",
+    "nama": "Pangli Selatan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "73.26.02.1009",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261021",
+    "kecamatan_id": "622610212002",
+    "kelurahan_id": "6226102120023005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91844"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102120023006",
+    "nama": "Buntu Lobo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "lembang",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "73.26.02.2003",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261021",
+    "kecamatan_id": "622610212002",
+    "kelurahan_id": "6226102120023006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91844"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102120023007",
+    "nama": "Parinding",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "lembang",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "73.26.02.2006",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261021",
+    "kecamatan_id": "622610212002",
+    "kelurahan_id": "6226102120023007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91844"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102120023008",
+    "nama": "Bori' Ranteletok",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "lembang",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "73.26.02.2007",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261021",
+    "kecamatan_id": "622610212002",
+    "kelurahan_id": "6226102120023008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91844"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102120023009",
+    "nama": "Bori' Lombongan",
+    "nama_singkat_lain": [
+      "Bori Lombongan"
+    ],
+    "level": "kelurahan",
+    "jenis": "lembang",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "73.26.02.2008",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261021",
+    "kecamatan_id": "622610212002",
+    "kelurahan_id": "6226102120023009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91844"
+    ],
+    "rukun_warga": null
+  }
+]

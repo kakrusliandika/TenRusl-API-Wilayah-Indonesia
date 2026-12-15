@@ -1,0 +1,76 @@
+[
+  {
+    "id": "6203100220033001",
+    "nama": "Supayang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "13.02.05.2001",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031002",
+    "kecamatan_id": "620310022003",
+    "kelurahan_id": "6203100220033001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "27387"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100220033002",
+    "nama": "Sirukam",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "13.02.05.2002",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031002",
+    "kecamatan_id": "620310022003",
+    "kelurahan_id": "6203100220033002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "27387"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100220033003",
+    "nama": "Aie Luo",
+    "nama_singkat_lain": [
+      "Aia Luo"
+    ],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "13.02.05.2003",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031002",
+    "kecamatan_id": "620310022003",
+    "kelurahan_id": "6203100220033003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "27387"
+    ],
+    "rukun_warga": null
+  }
+]

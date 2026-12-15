@@ -1,379 +1,76 @@
-# Setup Guide — TenRusl API Wilayah Indonesia
+# Setup — clean checkout and local candidate
 
-Panduan instalasi dan konfigurasi untuk development lokal dan production.
-
----
-
-## Daftar Isi
-
-- [Prerequisites](#prerequisites)
-- [Instalasi Lokal](#instalasi-lokal)
-- [Konfigurasi Environment Variables](#konfigurasi-environment-variables)
-- [Menjalankan Server](#menjalankan-server)
-- [Docker](#docker)
-- [Data Prerequisite](#data-prerequisite)
-- [Platform Deployment](#platform-deployment)
-- [Troubleshooting](#troubleshooting)
-
----
+[README](../README.md) · [Development](DEVELOPMENT.md) · [Deployment](DEPLOYMENT.md)
 
 ## Prerequisites
 
-| Tool | Versi Minimum | Keterangan |
-|------|---------------|------------|
-| Node.js | 18+ | Runtime utama (LTS: 20+) |
-| npm | 8+ | Package manager |
-| Git | 2+ | Version control |
+- Git, Node.js 24.x (CI pins 24.22.3), npm 11–12 (CI pins 12.0.1). Use the exact lockfile and project install-script policy.
+- Python 3.12 and Playwright 1.57.0 plus all three browser engines for native browser tests; Docker, Bun and Deno only for their native gates.
+- Canonical `data/` and `frontend/` must exist. `public/`, `dist/` and generated inventory are not required on clone. Use the root directory, not an obsolete API folder.
 
-**Runtime alternatif (opsional):**
+## Windows PowerShell
 
-| Runtime | Versi | Keterangan |
-|---------|-------|------------|
-| Bun | 1.0+ | Alternative runtime, faster startup |
-| Deno | 1.38+ | Secure runtime |
-
----
-
-## Instalasi Lokal
-
-### 1. Clone Repository
-
-```bash
-git clone https://github.com/username/tenrusl-api-wilayah-indonesia.git
-cd tenrusl-api-wilayah-indonesia
-```
-
-### 2. Install Dependencies
-
-```bash
-npm install
-```
-
-Project ini zero runtime dependency. `npm install` hanya menginstall devDependencies (TypeScript, Vitest, tsx).
-
-### 3. Setup Environment Variables
-
-```bash
-copy .env.example .env
-```
-
-Edit `.env` sesuai kebutuhan. Lihat [Konfigurasi Environment Variables](#konfigurasi-environment-variables).
-
-### 4. Build Data Pipeline
-
-Data wilayah sudah tersedia di [`public/data/v1.0.1/`](../public/data/v1.0.1/). Jika perlu rebuild dari source data:
-
-```bash
-npm run build:data
-```
-
-Pipeline ini menjalankan: normalize IDs → normalize names → generate shards → generate tree → generate manifest → generate checksum → validate shards.
-
-### 5. Jalankan Server
-
-```bash
-npm run dev
-```
-
-Server berjalan di `http://localhost:3000`.
-
----
-
-## Konfigurasi Environment Variables
-
-### Required
-
-Tidak ada environment variable yang wajib di-set. Semua memiliki default.
-
-### Server
-
-| Variable | Default | Keterangan |
-|----------|---------|------------|
-| `PORT` | `3000` | Port server |
-| `NODE_ENV` | `production` | Environment mode |
-
-### API
-
-| Variable | Default | Keterangan |
-|----------|---------|------------|
-| `TENRUSL_VERSION` | `1.0.1` | Versi API |
-| `TENRUSL_DATA_VERSION` | `v1.0.1` | Versi data |
-| `TENRUSL_DATA_DIR` | `./public/data/v1.0.1` | Path ke data JSON shards |
-| `TENRUSL_PUBLIC_DIR` | `./public` | Path ke public directory |
-
-### Cache
-
-| Variable | Default | Keterangan |
-|----------|---------|------------|
-| `TENRUSL_CACHE_ENABLED` | `true` | Enable/disable LRU cache |
-| `TENRUSL_CACHE_TTL` | `3600` | Cache TTL dalam detik (1 jam) |
-| `TENRUSL_CACHE_MAX_SIZE` | `1000` | Maximum cache entries |
-
-### Security
-
-| Variable | Default | Keterangan |
-|----------|---------|------------|
-| `TENRUSL_MAX_QUERY_LENGTH` | `100` | Maximum query string length |
-| `TENRUSL_MAX_SEARCH_RESULTS` | `50` | Maximum search results |
-| `TENRUSL_CORS_ENABLED` | `true` | Enable/disable CORS |
-| `TENRUSL_CORS_ORIGINS` | `*` | Allowed origins (comma-separated) |
-| `TENRUSL_RATE_LIMIT_ENABLED` | `false` | Enable/disable rate limiting |
-| `TENRUSL_RATE_LIMIT_MAX_REQUESTS` | `100` | Max requests per window |
-| `TENRUSL_RATE_LIMIT_WINDOW_MS` | `60000` | Rate limit window (ms, 1 menit) |
-
-### Logging
-
-| Variable | Default | Keterangan |
-|----------|---------|------------|
-| `LOG_LEVEL` | `info` | Log level: `debug`, `info`, `warn`, `error` |
-
-### Cloudflare (opsional)
-
-| Variable | Default | Keterangan |
-|----------|---------|------------|
-| `CF_ACCOUNT_ID` | - | Cloudflare Account ID |
-| `CF_API_TOKEN` | - | Cloudflare API Token |
-
----
-
-## Menjalankan Server
-
-### Node.js (default)
-
-```bash
-# Development (dengan hot reload via tsx)
-npm run dev
-
-# Production
-npm run start:node
-```
-
-### Bun
-
-```bash
-npm run start:bun
-# atau
-bun run adapters/bun/index.ts
-```
-
-### Deno
-
-```bash
-deno run --allow-net --allow-read adapters/deno/index.ts
-```
-
-### Verifikasi
-
-```bash
-curl http://localhost:3000/api/v1/health
-```
-
-Response yang diharapkan:
-
-```json
-{
-  "success": true,
-  "meta": { ... },
-  "total": 1,
-  "data": {
-    "status": "healthy",
-    "version": "1.0.1"
-  }
+```powershell
+git clone https://github.com/kakrusliandika/TenRusl-API-Wilayah-Indonesia.git
+Set-Location TenRusl-API-Wilayah-Indonesia
+node -v
+npm -v
+npm ci --include=dev --strict-peer-deps --engine-strict --strict-allow-scripts --legacy-peer-deps=false --force=false
+npm run frontend:build
+npm run validate:canonical
+$env:NODE_ENV = 'development'
+$env:TENRUSL_DATA_VERSION = 'v1.0.1-canonical.5'
+Remove-Item Env:TENRUSL_RELEASE_CHECKSUM_SHA256 -ErrorAction SilentlyContinue
+# Only create the candidate if it does not already exist.
+if (-not (Test-Path "public/data/$env:TENRUSL_DATA_VERSION")) {
+  npm run data:publish -- --version $env:TENRUSL_DATA_VERSION --compatibility-verified --allow-local-checksum
+  if ($LASTEXITCODE -ne 0) { throw 'Candidate build failed' }
 }
+npm run data:validate-shards -- --version $env:TENRUSL_DATA_VERSION
+if ($LASTEXITCODE -ne 0) { throw 'Invalid candidate' }
+npm run dev
 ```
 
----
-
-## Docker
-
-### Build & Run
+## Linux/macOS Bash
 
 ```bash
-# Build image
-npm run docker:build
-
-# Run container
-npm run docker:run
+set -e
+git clone https://github.com/kakrusliandika/TenRusl-API-Wilayah-Indonesia.git
+cd TenRusl-API-Wilayah-Indonesia
+node -v
+npm -v
+npm ci --include=dev --strict-peer-deps --engine-strict --strict-allow-scripts --legacy-peer-deps=false --force=false
+npm run frontend:build
+npm run validate:canonical
+export NODE_ENV=development TENRUSL_DATA_VERSION=v1.0.1-canonical.5
+unset TENRUSL_RELEASE_CHECKSUM_SHA256
+if [ ! -e "public/data/$TENRUSL_DATA_VERSION" ]; then
+  npm run data:publish -- --version "$TENRUSL_DATA_VERSION" --compatibility-verified --allow-local-checksum
+fi
+npm run data:validate-shards -- --version "$TENRUSL_DATA_VERSION"
+npm run dev
 ```
 
-Atau dengan docker-compose:
+Open `http://localhost:3000/` or request `http://127.0.0.1:3000/api/v1/health` and `/api/v1/provinsi/6201` in a second terminal. `npm run build` followed by `npm start` starts compiled Node. Stop with Ctrl+C. Existing invalid snapshots must be preserved for investigation or archived; do not overwrite an immutable version. The publication command above is local-only and assumes compatibility review of the candidate; never use the flag to approve production.
+
+## Environment and trust
+
+See [.env.example](../.env.example) for defaults. Export environment in the shell or copy the template to an ignored `.env` for local Node (`Copy-Item .env.example .env` or `cp .env.example .env`, only if absent). The npm data/gate scripts use the exported process environment, not automatically `.env`. Real environment takes precedence over Node's `.env` loader. Prefer clean shell exports for tests; do not package `.env`. For pinned local extension testing after shard validation:
+
+```powershell
+$env:TENRUSL_RELEASE_CHECKSUM_SHA256 = (Get-FileHash "public/data/$env:TENRUSL_DATA_VERSION/checksum.json" -Algorithm SHA256).Hash.ToLowerInvariant()
+npm run data:validate-shards -- --version $env:TENRUSL_DATA_VERSION --sha256 $env:TENRUSL_RELEASE_CHECKSUM_SHA256
+```
 
 ```bash
-docker-compose up -d
+export TENRUSL_RELEASE_CHECKSUM_SHA256="$(node -p "require('node:crypto').createHash('sha256').update(require('node:fs').readFileSync('public/data/'+process.env.TENRUSL_DATA_VERSION+'/checksum.json')).digest('hex')")"
+npm run data:validate-shards -- --version "$TENRUSL_DATA_VERSION" --sha256 "$TENRUSL_RELEASE_CHECKSUM_SHA256"
 ```
 
-### Docker Compose Services
+Restart the server to use new environment values. This locally computed digest tests bytes; it is **not** independent approval. Without a pin, lookup/data-quality/versions/OpenAPI extension operations can return 503. Production/edge require explicit version and independently reviewed checksum, active rate limiting and correct origin; see [Deployment](DEPLOYMENT.md).
 
-| Service | Port | Keterangan |
-|---------|------|------------|
-| `api` | `3000` | TenRusl API server |
-| `nginx` | `80`, `443` | Nginx reverse proxy (opsional) |
+## Private candidate and approved publication
 
-### Docker Environment
+To prepare a new release, choose a fresh version (do not reuse an existing snapshot), build with `npm run build:data -- --version "$FRESH_VERSION" --stage-only`, and use the actual printed stage path with `npm run data:validate-shards -- --stage "$RELEASE_STAGE"`. Review coverage, canonical parity, compatibility and all release evidence. Only after independent approval, publish using `npm run build:data -- --stage "$RELEASE_STAGE" --publish --compatibility-verified --sha256 "$APPROVED_SHA256"`. These variables must be supplied by the operator. `--allow-local-checksum` and an external pin are mutually exclusive. Do not publish public artifacts from a local test.
 
-Docker Compose sudah meng-include environment variables default. Untuk override, buat file `.env` di root project.
-
-### Health Check
-
-Docker Compose mengkonfigurasi health check otomatis:
-
-```
-wget --no-verbose --tries=1 --spider http://localhost:3000/api/v1/health
-```
-
-Interval: 30s, timeout: 3s, retries: 3, start period: 5s.
-
----
-
-## Data Prerequisite
-
-Data wilayah harus tersedia di [`public/data/v1.0.1/`](../public/data/v1.0.1/) sebelum server bisa melayani request data.
-
-### Struktur Data
-
-```
-public/data/v1.0.1/
-├── provinsi/
-│   └── index.json
-├── kabupaten/
-│   ├── 11.json      ← kabupaten di provinsi 11
-│   ├── 12.json
-│   └── ...
-├── kecamatan/
-│   ├── 1101.json    ← kecamatan di kabupaten 1101
-│   └── ...
-├── kelurahan/
-│   ├── 110101.json  ← kelurahan di kecamatan 110101
-│   └── ...
-├── meta.json
-├── manifest.json
-└── tree.json
-```
-
-### Rebuild Data
-
-Jika source data berubah (file di [`data/`](../data/)):
-
-```bash
-npm run build:data
-```
-
-Untuk validasi saja tanpa rebuild:
-
-```bash
-npm run validate:data
-```
-
----
-
-## Platform Deployment
-
-### Vercel
-
-```bash
-npm run deploy:vercel
-```
-
-Adapter: [`adapters/vercel/index.ts`](../adapters/vercel/index.ts).
-
-### Netlify
-
-```bash
-npm run deploy:netlify
-```
-
-Adapter: [`adapters/netlify/index.ts`](../adapters/netlify/index.ts). Konfigurasi di [`netlify.toml`](../netlify.toml).
-
-### Cloudflare Workers / Pages
-
-```bash
-npm run deploy:cloudflare
-```
-
-Adapter: [`adapters/cloudflare-worker/index.ts`](../adapters/cloudflare-worker/index.ts).
-
-### Deno Deploy
-
-```bash
-npm run deploy:deno
-```
-
-Adapter: [`adapters/deno/index.ts`](../adapters/deno/index.ts).
-
-### Fly.io
-
-Konfigurasi di [`fly.toml`](../fly.toml). Adapter: [`adapters/flyio/README.md`](../adapters/flyio/README.md).
-
-### Render
-
-Konfigurasi di [`render.yaml`](../render.yaml). Adapter: [`adapters/render/README.md`](../adapters/render/README.md).
-
-### Railway
-
-Konfigurasi di [`railway.json`](../railway.json). Adapter: [`adapters/railway/README.md`](../adapters/railway/README.md).
-
-### VPS + Nginx
-
-Adapter: [`adapters/vps-nginx/README.md`](../adapters/vps-nginx/README.md). Contoh konfigurasi Nginx: [`config/nginx.conf.example`](../config/nginx.conf.example).
-
-### Koyeb
-
-Adapter: [`adapters/koyeb/README.md`](../adapters/koyeb/README.md).
-
----
-
-## Troubleshooting
-
-### Server tidak mau start
-
-**Symptom:** `Error: Cannot find module` atau `ERR_MODULE_NOT_FOUND`.
-
-**Fix:** Pastikan dependencies ter-install:
-```bash
-npm install
-```
-
-### Data tidak ditemukan (404 untuk semua endpoint data)
-
-**Symptom:** Semua endpoint data mengembalikan 404, tapi `/api/v1/health` berhasil.
-
-**Fix:** Pastikan data tersedia:
-```bash
-ls public/data/v1.0.1/provinsi/index.json
-npm run build:data
-```
-
-### Port sudah digunakan
-
-**Symptom:** `Error: listen EADDRINUSE: address already in use :::3000`.
-
-**Fix:** Ganti port di `.env`:
-```
-PORT=3001
-```
-
-Atau matikan proses yang menggunakan port 3000.
-
-### TypeScript error saat build
-
-**Symptom:** `tsc --noEmit` menghasilkan error.
-
-**Fix:**
-```bash
-npm run typecheck
-```
-
-Periksa error dan perbaiki. Pastikan TypeScript version compatible:
-```bash
-npx tsc --version
-```
-
-### Docker build gagal
-
-**Symptom:** `COPY failed` atau `npm ci` gagal di Docker.
-
-**Fix:** Pastikan `package-lock.json` ada dan up-to-date:
-```bash
-npm install
-docker-compose build --no-cache
-```
+See [data quality](DATA-QUALITY.md) for official reference intake and [development](DEVELOPMENT.md) for native testing. [Deployment](DEPLOYMENT.md) is the operational authority for origin, Worker/Pages, Docker, provider packaging and rollback.

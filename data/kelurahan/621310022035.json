@@ -1,0 +1,122 @@
+[
+  {
+    "id": "6213100220353001",
+    "nama": "Cireunghas",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "32.02.35.2001",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131002",
+    "kecamatan_id": "621310022035",
+    "kelurahan_id": "6213100220353001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "43193"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100220353002",
+    "nama": "Cipurut",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "32.02.35.2002",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131002",
+    "kecamatan_id": "621310022035",
+    "kelurahan_id": "6213100220353002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "43193"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100220353003",
+    "nama": "Bencoy",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "32.02.35.2003",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131002",
+    "kecamatan_id": "621310022035",
+    "kelurahan_id": "6213100220353003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "43193"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100220353004",
+    "nama": "Cikurutug",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "32.02.35.2004",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131002",
+    "kecamatan_id": "621310022035",
+    "kelurahan_id": "6213100220353004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "43193"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100220353005",
+    "nama": "Tegalpanjang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "32.02.35.2005",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131002",
+    "kecamatan_id": "621310022035",
+    "kelurahan_id": "6213100220353005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "43193"
+    ],
+    "rukun_warga": null
+  }
+]

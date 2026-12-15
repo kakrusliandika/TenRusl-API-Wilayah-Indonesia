@@ -1,0 +1,148 @@
+[
+  {
+    "id": "6210100620013001",
+    "nama": "Pemping",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "21.71.01.1002",
+    "kode_bps": null,
+    "provinsi_id": "6210",
+    "kabupaten_id": "62101006",
+    "kecamatan_id": "621010062001",
+    "kelurahan_id": "6210100620013001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29412"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6210100620013002",
+    "nama": "Kasu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "21.71.01.1003",
+    "kode_bps": null,
+    "provinsi_id": "6210",
+    "kabupaten_id": "62101006",
+    "kecamatan_id": "621010062001",
+    "kelurahan_id": "6210100620013002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29413"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6210100620013003",
+    "nama": "Pulau Terong",
+    "nama_singkat_lain": [
+      "Pulau Terung"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "21.71.01.1004",
+    "kode_bps": null,
+    "provinsi_id": "6210",
+    "kabupaten_id": "62101006",
+    "kecamatan_id": "621010062001",
+    "kelurahan_id": "6210100620013003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29416"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6210100620013004",
+    "nama": "Pecong",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "21.71.01.1005",
+    "kode_bps": null,
+    "provinsi_id": "6210",
+    "kabupaten_id": "62101006",
+    "kecamatan_id": "621010062001",
+    "kelurahan_id": "6210100620013004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29414"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6210100620013005",
+    "nama": "Tanjung Sari",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "21.71.01.1006",
+    "kode_bps": null,
+    "provinsi_id": "6210",
+    "kabupaten_id": "62101006",
+    "kecamatan_id": "621010062001",
+    "kelurahan_id": "6210100620013005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29416"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6210100620013006",
+    "nama": "Sekanak Raya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "21.71.01.1007",
+    "kode_bps": null,
+    "provinsi_id": "6210",
+    "kabupaten_id": "62101006",
+    "kecamatan_id": "621010062001",
+    "kelurahan_id": "6210100620013006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29416"
+    ],
+    "rukun_warga": null
+  }
+]

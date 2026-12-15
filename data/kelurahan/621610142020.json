@@ -1,0 +1,382 @@
+[
+  {
+    "id": "6216101420203001",
+    "nama": "Gratitunon",
+    "nama_singkat_lain": [
+      "Grati Tunon"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "35.14.20.1005",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161014",
+    "kecamatan_id": "621610142020",
+    "kelurahan_id": "6216101420203001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67184"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101420203002",
+    "nama": "Kebonrejo",
+    "nama_singkat_lain": [
+      "Kebon Rejo"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "35.14.20.2001",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161014",
+    "kecamatan_id": "621610142020",
+    "kelurahan_id": "6216101420203002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67184"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101420203003",
+    "nama": "Karanglo",
+    "nama_singkat_lain": [
+      "Karang Lo"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "35.14.20.2002",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161014",
+    "kecamatan_id": "621610142020",
+    "kelurahan_id": "6216101420203003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67184"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101420203004",
+    "nama": "Rebalas",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "35.14.20.2003",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161014",
+    "kecamatan_id": "621610142020",
+    "kelurahan_id": "6216101420203004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67184"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101420203005",
+    "nama": "Plososari",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "35.14.20.2004",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161014",
+    "kecamatan_id": "621610142020",
+    "kelurahan_id": "6216101420203005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67184"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101420203006",
+    "nama": "Kalipang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "35.14.20.2006",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161014",
+    "kecamatan_id": "621610142020",
+    "kelurahan_id": "6216101420203006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67184"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101420203007",
+    "nama": "Trewung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "35.14.20.2007",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161014",
+    "kecamatan_id": "621610142020",
+    "kelurahan_id": "6216101420203007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67184"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101420203008",
+    "nama": "Kambinganrejo",
+    "nama_singkat_lain": [
+      "Kambingan Rejo"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "35.14.20.2008",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161014",
+    "kecamatan_id": "621610142020",
+    "kelurahan_id": "6216101420203008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67184"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101420203009",
+    "nama": "Karangkliwon",
+    "nama_singkat_lain": [
+      "Karang Kliwon"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "35.14.20.2009",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161014",
+    "kecamatan_id": "621610142020",
+    "kelurahan_id": "6216101420203009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67184"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101420203010",
+    "nama": "Kedawungkulon",
+    "nama_singkat_lain": [
+      "Kedawung Kulon"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "35.14.20.2010",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161014",
+    "kecamatan_id": "621610142020",
+    "kelurahan_id": "6216101420203010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67184"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101420203011",
+    "nama": "Kedawungwetan",
+    "nama_singkat_lain": [
+      "Kedawung Wetan"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "35.14.20.2011",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161014",
+    "kecamatan_id": "621610142020",
+    "kelurahan_id": "6216101420203011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67184"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101420203012",
+    "nama": "Sumberagung",
+    "nama_singkat_lain": [
+      "Sumber Agung"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "35.14.20.2012",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161014",
+    "kecamatan_id": "621610142020",
+    "kelurahan_id": "6216101420203012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67184"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101420203013",
+    "nama": "Ranuklindungan",
+    "nama_singkat_lain": [
+      "Ranu Klindungan"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3013",
+    "kode_kemendagri": "35.14.20.2013",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161014",
+    "kecamatan_id": "621610142020",
+    "kelurahan_id": "6216101420203013",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67184"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101420203014",
+    "nama": "Sumberdawesari",
+    "nama_singkat_lain": [
+      "Sumber Dawesari"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3014",
+    "kode_kemendagri": "35.14.20.2014",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161014",
+    "kecamatan_id": "621610142020",
+    "kelurahan_id": "6216101420203014",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67184"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101420203015",
+    "nama": "Cukurgondang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3015",
+    "kode_kemendagri": "35.14.20.2015",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161014",
+    "kecamatan_id": "621610142020",
+    "kelurahan_id": "6216101420203015",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67184"
+    ],
+    "rukun_warga": null
+  }
+]

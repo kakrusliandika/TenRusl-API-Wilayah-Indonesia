@@ -1,0 +1,264 @@
+[
+  {
+    "id": "6237100920043001",
+    "nama": "Koya Barat",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "91.71.04.1004",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371009",
+    "kecamatan_id": "623710092004",
+    "kelurahan_id": "6237100920043001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99312"
+    ],
+    "rukun_warga": [
+      {
+        "id": "6237100920043001:rw:001",
+        "kelurahan_id": "6237100920043001",
+        "nomor": "001",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-d7001-d7285-91-71-04-1004-historical",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6237100920043001:rw:002",
+        "kelurahan_id": "6237100920043001",
+        "nomor": "002",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-d7001-d7285-91-71-04-1004-historical",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6237100920043001:rw:003",
+        "kelurahan_id": "6237100920043001",
+        "nomor": "003",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-d7001-d7285-91-71-04-1004-historical",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6237100920043001:rw:004",
+        "kelurahan_id": "6237100920043001",
+        "nomor": "004",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-d7001-d7285-91-71-04-1004-historical",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6237100920043001:rw:005",
+        "kelurahan_id": "6237100920043001",
+        "nomor": "005",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-d7001-d7285-91-71-04-1004-historical",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6237100920043001:rw:006",
+        "kelurahan_id": "6237100920043001",
+        "nomor": "006",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-d7001-d7285-91-71-04-1004-historical",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6237100920043001:rw:007",
+        "kelurahan_id": "6237100920043001",
+        "nomor": "007",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-d7001-d7285-91-71-04-1004-historical",
+        "rukun_tetangga": null
+      }
+    ]
+  },
+  {
+    "id": "6237100920043002",
+    "nama": "Koya Timur",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "91.71.04.1005",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371009",
+    "kecamatan_id": "623710092004",
+    "kelurahan_id": "6237100920043002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99314"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100920043003",
+    "nama": "Skow Mabo",
+    "nama_singkat_lain": [
+      "Skouw Mabo"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "91.71.04.2001",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371009",
+    "kecamatan_id": "623710092004",
+    "kelurahan_id": "6237100920043003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99316"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100920043004",
+    "nama": "Skow Yambe",
+    "nama_singkat_lain": [
+      "Skouw Yambe"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "91.71.04.2002",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371009",
+    "kecamatan_id": "623710092004",
+    "kelurahan_id": "6237100920043004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99315"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100920043005",
+    "nama": "Skow Sae",
+    "nama_singkat_lain": [
+      "Skouw Sae"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "91.71.04.2003",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371009",
+    "kecamatan_id": "623710092004",
+    "kelurahan_id": "6237100920043005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99317"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100920043006",
+    "nama": "Holtekamp",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "91.71.04.2006",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371009",
+    "kecamatan_id": "623710092004",
+    "kelurahan_id": "6237100920043006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99311"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100920043007",
+    "nama": "Koya Tengah",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "91.71.04.2007",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371009",
+    "kecamatan_id": "623710092004",
+    "kelurahan_id": "6237100920043007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99313"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100920043008",
+    "nama": "Mosso",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "91.71.04.2008",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371009",
+    "kecamatan_id": "623710092004",
+    "kelurahan_id": "6237100920043008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99318"
+    ],
+    "rukun_warga": null
+  }
+]

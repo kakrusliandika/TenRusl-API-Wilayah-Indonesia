@@ -1,0 +1,148 @@
+[
+  {
+    "id": "6203100120123001",
+    "nama": "Puluik Puluik",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "13.01.12.2001",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031001",
+    "kecamatan_id": "620310012012",
+    "kelurahan_id": "6203100120123001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25653"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100120123002",
+    "nama": "Koto Ranah",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "13.01.12.2002",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031001",
+    "kecamatan_id": "620310012012",
+    "kelurahan_id": "6203100120123002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25653"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100120123003",
+    "nama": "Muaro Aie",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "13.01.12.2003",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031001",
+    "kecamatan_id": "620310012012",
+    "kelurahan_id": "6203100120123003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25653"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100120123004",
+    "nama": "Pancuang Taba",
+    "nama_singkat_lain": [
+      "Pancung Taba"
+    ],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "13.01.12.2004",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031001",
+    "kecamatan_id": "620310012012",
+    "kelurahan_id": "6203100120123004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25653"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100120123005",
+    "nama": "Puluik-Puluik Selatan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "13.01.12.2005",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031001",
+    "kecamatan_id": "620310012012",
+    "kelurahan_id": "6203100120123005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25653"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100120123006",
+    "nama": "Limau Gadang Pancung Taba",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "13.01.12.2006",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031001",
+    "kecamatan_id": "620310012012",
+    "kelurahan_id": "6203100120123006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25653"
+    ],
+    "rukun_warga": null
+  }
+]

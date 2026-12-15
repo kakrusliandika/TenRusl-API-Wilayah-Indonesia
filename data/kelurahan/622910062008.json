@@ -1,0 +1,122 @@
+[
+  {
+    "id": "6229100620083001",
+    "nama": "Leato Utara",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "75.71.08.1001",
+    "kode_bps": null,
+    "provinsi_id": "6229",
+    "kabupaten_id": "62291006",
+    "kecamatan_id": "622910062008",
+    "kelurahan_id": "6229100620083001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "96119"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6229100620083002",
+    "nama": "Leato Selatan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "75.71.08.1002",
+    "kode_bps": null,
+    "provinsi_id": "6229",
+    "kabupaten_id": "62291006",
+    "kecamatan_id": "622910062008",
+    "kelurahan_id": "6229100620083002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "96119"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6229100620083003",
+    "nama": "Talumolo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "75.71.08.1003",
+    "kode_bps": null,
+    "provinsi_id": "6229",
+    "kabupaten_id": "62291006",
+    "kecamatan_id": "622910062008",
+    "kelurahan_id": "6229100620083003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "96118"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6229100620083004",
+    "nama": "Botu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "75.71.08.1004",
+    "kode_bps": null,
+    "provinsi_id": "6229",
+    "kabupaten_id": "62291006",
+    "kecamatan_id": "622910062008",
+    "kelurahan_id": "6229100620083004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "96118"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6229100620083005",
+    "nama": "Bugis",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "75.71.08.1005",
+    "kode_bps": null,
+    "provinsi_id": "6229",
+    "kabupaten_id": "62291006",
+    "kecamatan_id": "622910062008",
+    "kelurahan_id": "6229100620083005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "96112"
+    ],
+    "rukun_warga": null
+  }
+]

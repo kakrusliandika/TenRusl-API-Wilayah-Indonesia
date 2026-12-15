@@ -1,0 +1,224 @@
+[
+  {
+    "id": "6219100820023001",
+    "nama": "Aejeti",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "53.08.02.2001",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191008",
+    "kecamatan_id": "621910082002",
+    "kelurahan_id": "6219100820023001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "86362"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100820023002",
+    "nama": "Puutara",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "53.08.02.2002",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191008",
+    "kecamatan_id": "621910082002",
+    "kelurahan_id": "6219100820023002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "86362"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100820023003",
+    "nama": "Paderape",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "53.08.02.2003",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191008",
+    "kecamatan_id": "621910082002",
+    "kelurahan_id": "6219100820023003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "86362"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100820023004",
+    "nama": "Ndoriwoi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "53.08.02.2004",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191008",
+    "kecamatan_id": "621910082002",
+    "kelurahan_id": "6219100820023004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "86362"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100820023005",
+    "nama": "Rorurangga",
+    "nama_singkat_lain": [
+      "Rendo Ranga"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "53.08.02.2005",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191008",
+    "kecamatan_id": "621910082002",
+    "kelurahan_id": "6219100820023005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "86362"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100820023006",
+    "nama": "Rendoraterua",
+    "nama_singkat_lain": [
+      "Rendo Raterua"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "53.08.02.2006",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191008",
+    "kecamatan_id": "621910082002",
+    "kelurahan_id": "6219100820023006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "86362"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100820023007",
+    "nama": "Redodori",
+    "nama_singkat_lain": [
+      "Redorory"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "53.08.02.2007",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191008",
+    "kecamatan_id": "621910082002",
+    "kelurahan_id": "6219100820023007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "86362"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100820023008",
+    "nama": "Kazo Kapo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "53.08.02.2008",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191008",
+    "kecamatan_id": "621910082002",
+    "kelurahan_id": "6219100820023008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "86362"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100820023009",
+    "nama": "Renga Menge",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "53.08.02.2009",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191008",
+    "kecamatan_id": "621910082002",
+    "kelurahan_id": "6219100820023009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "86362"
+    ],
+    "rukun_warga": null
+  }
+]

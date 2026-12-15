@@ -1,0 +1,222 @@
+[
+  {
+    "id": "6222100420103001",
+    "nama": "Lepasan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "63.04.10.1001",
+    "kode_bps": null,
+    "provinsi_id": "6222",
+    "kabupaten_id": "62221004",
+    "kecamatan_id": "622210042010",
+    "kelurahan_id": "6222100420103001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "70512"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6222100420103002",
+    "nama": "Banua Anyar",
+    "nama_singkat_lain": [
+      "Benua Anyar"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "63.04.10.2002",
+    "kode_bps": null,
+    "provinsi_id": "6222",
+    "kabupaten_id": "62221004",
+    "kecamatan_id": "622210042010",
+    "kelurahan_id": "6222100420103002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "70513"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6222100420103003",
+    "nama": "Murung Raya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "63.04.10.2003",
+    "kode_bps": null,
+    "provinsi_id": "6222",
+    "kabupaten_id": "62221004",
+    "kecamatan_id": "622210042010",
+    "kelurahan_id": "6222100420103003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "70513"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6222100420103004",
+    "nama": "Palingkau",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "63.04.10.2004",
+    "kode_bps": null,
+    "provinsi_id": "6222",
+    "kabupaten_id": "62221004",
+    "kecamatan_id": "622210042010",
+    "kelurahan_id": "6222100420103004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "70513"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6222100420103005",
+    "nama": "Balukung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "63.04.10.2005",
+    "kode_bps": null,
+    "provinsi_id": "6222",
+    "kabupaten_id": "62221004",
+    "kecamatan_id": "622210042010",
+    "kelurahan_id": "6222100420103005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "70513"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6222100420103006",
+    "nama": "Banitan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "63.04.10.2006",
+    "kode_bps": null,
+    "provinsi_id": "6222",
+    "kabupaten_id": "62221004",
+    "kecamatan_id": "622210042010",
+    "kelurahan_id": "6222100420103006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "70513"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6222100420103007",
+    "nama": "Batik",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "63.04.10.2007",
+    "kode_bps": null,
+    "provinsi_id": "6222",
+    "kabupaten_id": "62221004",
+    "kecamatan_id": "622210042010",
+    "kelurahan_id": "6222100420103007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "70513"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6222100420103008",
+    "nama": "Bahalayung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "63.04.10.2008",
+    "kode_bps": null,
+    "provinsi_id": "6222",
+    "kabupaten_id": "62221004",
+    "kecamatan_id": "622210042010",
+    "kelurahan_id": "6222100420103008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "70513"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6222100420103009",
+    "nama": "Sungai Selirik",
+    "nama_singkat_lain": [
+      "Sei / Sungai Lirik"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "63.04.10.2009",
+    "kode_bps": null,
+    "provinsi_id": "6222",
+    "kabupaten_id": "62221004",
+    "kecamatan_id": "622210042010",
+    "kelurahan_id": "6222100420103009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "70513"
+    ],
+    "rukun_warga": null
+  }
+]

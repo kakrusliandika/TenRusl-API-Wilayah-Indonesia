@@ -1,0 +1,104 @@
+[
+  {
+    "id": "6213102120273001",
+    "nama": "Cimenerang",
+    "nama_singkat_lain": [
+      "Cimincrang"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "32.73.27.1001",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131021",
+    "kecamatan_id": "621310212027",
+    "kelurahan_id": "6213102120273001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "40294"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213102120273002",
+    "nama": "Cisantren Kidul",
+    "nama_singkat_lain": [
+      "Cisaranten Kidul"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "32.73.27.1002",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131021",
+    "kecamatan_id": "621310212027",
+    "kelurahan_id": "6213102120273002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "40294"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213102120273003",
+    "nama": "Rancabolang",
+    "nama_singkat_lain": [
+      "Rancabalong"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "32.73.27.1003",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131021",
+    "kecamatan_id": "621310212027",
+    "kelurahan_id": "6213102120273003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "40294"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213102120273004",
+    "nama": "Rancanumpang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "32.73.27.1004",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131021",
+    "kecamatan_id": "621310212027",
+    "kelurahan_id": "6213102120273004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "40294"
+    ],
+    "rukun_warga": null
+  }
+]

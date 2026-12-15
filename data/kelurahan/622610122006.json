@@ -1,0 +1,222 @@
+[
+  {
+    "id": "6226101220063001",
+    "nama": "Donri-Donri",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "73.12.06.2002",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261012",
+    "kecamatan_id": "622610122006",
+    "kelurahan_id": "6226101220063001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90853"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101220063002",
+    "nama": "Lalabatariaja",
+    "nama_singkat_lain": [
+      "Lalabata Riaja"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "73.12.06.2003",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261012",
+    "kecamatan_id": "622610122006",
+    "kelurahan_id": "6226101220063002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90853"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101220063003",
+    "nama": "Leworeng",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "73.12.06.2004",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261012",
+    "kecamatan_id": "622610122006",
+    "kelurahan_id": "6226101220063003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90853"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101220063004",
+    "nama": "Labokong",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "73.12.06.2005",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261012",
+    "kecamatan_id": "622610122006",
+    "kelurahan_id": "6226101220063004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90853"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101220063005",
+    "nama": "Sering",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "73.12.06.2006",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261012",
+    "kecamatan_id": "622610122006",
+    "kelurahan_id": "6226101220063005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90853"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101220063006",
+    "nama": "Pesse",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "73.12.06.2007",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261012",
+    "kecamatan_id": "622610122006",
+    "kelurahan_id": "6226101220063006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90853"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101220063007",
+    "nama": "Tottong",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "73.12.06.2008",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261012",
+    "kecamatan_id": "622610122006",
+    "kelurahan_id": "6226101220063007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90853"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101220063008",
+    "nama": "Kessing",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "73.12.06.2009",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261012",
+    "kecamatan_id": "622610122006",
+    "kelurahan_id": "6226101220063008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90853"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101220063009",
+    "nama": "Pising",
+    "nama_singkat_lain": [
+      "Solie"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "73.12.06.2010",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261012",
+    "kecamatan_id": "622610122006",
+    "kelurahan_id": "6226101220063009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90853"
+    ],
+    "rukun_warga": null
+  }
+]

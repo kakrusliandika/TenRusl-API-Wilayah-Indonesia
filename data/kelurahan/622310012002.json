@@ -1,0 +1,172 @@
+[
+  {
+    "id": "6223100120023001",
+    "nama": "Keladen",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "64.01.02.2004",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231001",
+    "kecamatan_id": "622310012002",
+    "kelurahan_id": "6223100120023001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "76260"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100120023002",
+    "nama": "Tanjung Aru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "64.01.02.2006",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231001",
+    "kecamatan_id": "622310012002",
+    "kelurahan_id": "6223100120023002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "76260"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100120023003",
+    "nama": "Labuangkallo",
+    "nama_singkat_lain": [
+      "Labuangkalo"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "64.01.02.2007",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231001",
+    "kecamatan_id": "622310012002",
+    "kelurahan_id": "6223100120023003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "76260"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100120023004",
+    "nama": "Lori",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "64.01.02.2012",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231001",
+    "kecamatan_id": "622310012002",
+    "kelurahan_id": "6223100120023004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "76260"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100120023005",
+    "nama": "Selengot",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "64.01.02.2013",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231001",
+    "kecamatan_id": "622310012002",
+    "kelurahan_id": "6223100120023005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "76260"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100120023006",
+    "nama": "Random",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "64.01.02.2014",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231001",
+    "kecamatan_id": "622310012002",
+    "kelurahan_id": "6223100120023006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "76260"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100120023007",
+    "nama": "Senipah",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "64.01.02.2015",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231001",
+    "kecamatan_id": "622310012002",
+    "kelurahan_id": "6223100120023007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "76260"
+    ],
+    "rukun_warga": null
+  }
+]

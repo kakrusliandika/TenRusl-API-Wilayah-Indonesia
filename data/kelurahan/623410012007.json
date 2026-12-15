@@ -1,0 +1,450 @@
+[
+  {
+    "id": "6234100120073001",
+    "nama": "Sowi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "92.02.15.1001",
+    "kode_bps": null,
+    "provinsi_id": "6234",
+    "kabupaten_id": "62341001",
+    "kecamatan_id": "623410012007",
+    "kelurahan_id": "6234100120073001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98313"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6234100120073002",
+    "nama": "Anday",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "92.02.15.1002",
+    "kode_bps": null,
+    "provinsi_id": "6234",
+    "kabupaten_id": "62341001",
+    "kecamatan_id": "623410012007",
+    "kelurahan_id": "6234100120073002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98313"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6234100120073003",
+    "nama": "Katebu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "92.02.15.2003",
+    "kode_bps": null,
+    "provinsi_id": "6234",
+    "kabupaten_id": "62341001",
+    "kecamatan_id": "623410012007",
+    "kelurahan_id": "6234100120073003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98313"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6234100120073004",
+    "nama": "Masyepi",
+    "nama_singkat_lain": [
+      "Masiepi"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "92.02.15.2004",
+    "kode_bps": null,
+    "provinsi_id": "6234",
+    "kabupaten_id": "62341001",
+    "kecamatan_id": "623410012007",
+    "kelurahan_id": "6234100120073004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98313"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6234100120073005",
+    "nama": "Warmomi",
+    "nama_singkat_lain": [
+      "Warmumi"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "92.02.15.2005",
+    "kode_bps": null,
+    "provinsi_id": "6234",
+    "kabupaten_id": "62341001",
+    "kecamatan_id": "623410012007",
+    "kelurahan_id": "6234100120073005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98313"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6234100120073006",
+    "nama": "Dihara",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "92.02.15.2006",
+    "kode_bps": null,
+    "provinsi_id": "6234",
+    "kabupaten_id": "62341001",
+    "kecamatan_id": "623410012007",
+    "kelurahan_id": "6234100120073006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98313"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6234100120073007",
+    "nama": "Waluri",
+    "nama_singkat_lain": [
+      "Waruri / Weluri"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "92.02.15.2007",
+    "kode_bps": null,
+    "provinsi_id": "6234",
+    "kabupaten_id": "62341001",
+    "kecamatan_id": "623410012007",
+    "kelurahan_id": "6234100120073007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98313"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6234100120073008",
+    "nama": "Maruni",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "92.02.15.2008",
+    "kode_bps": null,
+    "provinsi_id": "6234",
+    "kabupaten_id": "62341001",
+    "kecamatan_id": "623410012007",
+    "kelurahan_id": "6234100120073008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98313"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6234100120073009",
+    "nama": "Misapmeysi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "92.02.15.2009",
+    "kode_bps": null,
+    "provinsi_id": "6234",
+    "kabupaten_id": "62341001",
+    "kecamatan_id": "623410012007",
+    "kelurahan_id": "6234100120073009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98313"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6234100120073010",
+    "nama": "Wasai",
+    "nama_singkat_lain": [
+      "Wasay"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "92.02.15.2010",
+    "kode_bps": null,
+    "provinsi_id": "6234",
+    "kabupaten_id": "62341001",
+    "kecamatan_id": "623410012007",
+    "kelurahan_id": "6234100120073010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98313"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6234100120073011",
+    "nama": "Anggresi",
+    "nama_singkat_lain": [
+      "Angrisi"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "92.02.15.2011",
+    "kode_bps": null,
+    "provinsi_id": "6234",
+    "kabupaten_id": "62341001",
+    "kecamatan_id": "623410012007",
+    "kelurahan_id": "6234100120073011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98313"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6234100120073012",
+    "nama": "Mupi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "92.02.15.2012",
+    "kode_bps": null,
+    "provinsi_id": "6234",
+    "kabupaten_id": "62341001",
+    "kecamatan_id": "623410012007",
+    "kelurahan_id": "6234100120073012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98313"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6234100120073013",
+    "nama": "Warswami",
+    "nama_singkat_lain": [
+      "Warsuami"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3013",
+    "kode_kemendagri": "92.02.15.2013",
+    "kode_bps": null,
+    "provinsi_id": "6234",
+    "kabupaten_id": "62341001",
+    "kecamatan_id": "623410012007",
+    "kelurahan_id": "6234100120073013",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98313"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6234100120073014",
+    "nama": "Acemo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3014",
+    "kode_kemendagri": "92.02.15.2014",
+    "kode_bps": null,
+    "provinsi_id": "6234",
+    "kabupaten_id": "62341001",
+    "kecamatan_id": "623410012007",
+    "kelurahan_id": "6234100120073014",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98313"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6234100120073015",
+    "nama": "Wamesa",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3015",
+    "kode_kemendagri": "92.02.15.2015",
+    "kode_bps": null,
+    "provinsi_id": "6234",
+    "kabupaten_id": "62341001",
+    "kecamatan_id": "623410012007",
+    "kelurahan_id": "6234100120073015",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98313"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6234100120073016",
+    "nama": "Dobut",
+    "nama_singkat_lain": [
+      "Doopud/Doput"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3016",
+    "kode_kemendagri": "92.02.15.2016",
+    "kode_bps": null,
+    "provinsi_id": "6234",
+    "kabupaten_id": "62341001",
+    "kecamatan_id": "623410012007",
+    "kelurahan_id": "6234100120073016",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98313"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6234100120073017",
+    "nama": "Warkomi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3017",
+    "kode_kemendagri": "92.02.15.2017",
+    "kode_bps": null,
+    "provinsi_id": "6234",
+    "kabupaten_id": "62341001",
+    "kecamatan_id": "623410012007",
+    "kelurahan_id": "6234100120073017",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98313"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6234100120073018",
+    "nama": "Ngunimbouw",
+    "nama_singkat_lain": [
+      "Ngunibouw"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3018",
+    "kode_kemendagri": "92.02.15.2018",
+    "kode_bps": null,
+    "provinsi_id": "6234",
+    "kabupaten_id": "62341001",
+    "kecamatan_id": "623410012007",
+    "kelurahan_id": "6234100120073018",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98313"
+    ],
+    "rukun_warga": null
+  }
+]

@@ -1,0 +1,150 @@
+[
+  {
+    "id": "6203100220043001",
+    "nama": "Batu Banyak",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "13.02.06.2001",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031002",
+    "kecamatan_id": "620310022004",
+    "kelurahan_id": "6203100220043001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "27384"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100220043002",
+    "nama": "Batu Bajanjang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "13.02.06.2002",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031002",
+    "kecamatan_id": "620310022004",
+    "kelurahan_id": "6203100220043002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "27384"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100220043003",
+    "nama": "Koto Laweh",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "13.02.06.2003",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031002",
+    "kecamatan_id": "620310022004",
+    "kelurahan_id": "6203100220043003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "27384"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100220043004",
+    "nama": "Limau Lunggo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "13.02.06.2004",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031002",
+    "kecamatan_id": "620310022004",
+    "kelurahan_id": "6203100220043004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "27384"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100220043005",
+    "nama": "Koto Gadang Koto Anau",
+    "nama_singkat_lain": [
+      "Koto Anau"
+    ],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "13.02.06.2005",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031002",
+    "kecamatan_id": "620310022004",
+    "kelurahan_id": "6203100220043005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "27384"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100220043006",
+    "nama": "Selayo Tanang B. Sileh",
+    "nama_singkat_lain": [
+      "Salayo"
+    ],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "13.02.06.2006",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031002",
+    "kecamatan_id": "620310022004",
+    "kelurahan_id": "6203100220043006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "27384"
+    ],
+    "rukun_warga": null
+  }
+]

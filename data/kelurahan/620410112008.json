@@ -1,0 +1,122 @@
+[
+  {
+    "id": "6204101120083001",
+    "nama": "Simpangbaru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "14.71.08.1001",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041011",
+    "kecamatan_id": "620410112008",
+    "kelurahan_id": "6204101120083001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "28293"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204101120083002",
+    "nama": "Delima",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "14.71.08.1008",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041011",
+    "kecamatan_id": "620410112008",
+    "kelurahan_id": "6204101120083002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "28290"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204101120083003",
+    "nama": "Tobekgodang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "14.71.08.1009",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041011",
+    "kecamatan_id": "620410112008",
+    "kelurahan_id": "6204101120083003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "28297"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204101120083004",
+    "nama": "Binawidya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "14.71.08.1010",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041011",
+    "kecamatan_id": "620410112008",
+    "kelurahan_id": "6204101120083004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "28295"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204101120083005",
+    "nama": "Sungaisibam",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "14.71.08.1014",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041011",
+    "kecamatan_id": "620410112008",
+    "kelurahan_id": "6204101120083005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "28292"
+    ],
+    "rukun_warga": null
+  }
+]

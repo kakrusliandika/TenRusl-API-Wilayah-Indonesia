@@ -1,0 +1,348 @@
+[
+  {
+    "id": "6202102520033001",
+    "nama": "Onolimbu Raya",
+    "nama_singkat_lain": [
+      "Onolimburaya"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "12.25.03.2001",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021025",
+    "kecamatan_id": "620210252003",
+    "kelurahan_id": "6202102520033001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22812"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102520033002",
+    "nama": "Ononamolo III",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "12.25.03.2002",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021025",
+    "kecamatan_id": "620210252003",
+    "kelurahan_id": "6202102520033002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22812"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102520033003",
+    "nama": "Sisobaoho",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "12.25.03.2003",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021025",
+    "kecamatan_id": "620210252003",
+    "kelurahan_id": "6202102520033003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22812"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102520033004",
+    "nama": "Iraonogeba",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "12.25.03.2004",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021025",
+    "kecamatan_id": "620210252003",
+    "kelurahan_id": "6202102520033004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22812"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102520033005",
+    "nama": "Lolohia",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "12.25.03.2005",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021025",
+    "kecamatan_id": "620210252003",
+    "kelurahan_id": "6202102520033005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22812"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102520033006",
+    "nama": "Fadorosifulubanua",
+    "nama_singkat_lain": [
+      "Fadoro Sifulu Banua"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "12.25.03.2006",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021025",
+    "kecamatan_id": "620210252003",
+    "kelurahan_id": "6202102520033006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22812"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102520033007",
+    "nama": "Hillidaura",
+    "nama_singkat_lain": [
+      "Hilidaura"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "12.25.03.2007",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021025",
+    "kecamatan_id": "620210252003",
+    "kelurahan_id": "6202102520033007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22812"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102520033008",
+    "nama": "Sisarahili II",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "12.25.03.2008",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021025",
+    "kecamatan_id": "620210252003",
+    "kelurahan_id": "6202102520033008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22812"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102520033009",
+    "nama": "Lasara Bagawu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "12.25.03.2009",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021025",
+    "kecamatan_id": "620210252003",
+    "kelurahan_id": "6202102520033009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22812"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102520033010",
+    "nama": "Sisobandrao",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "12.25.03.2010",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021025",
+    "kecamatan_id": "620210252003",
+    "kelurahan_id": "6202102520033010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22812"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102520033011",
+    "nama": "Mazingo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "12.25.03.2011",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021025",
+    "kecamatan_id": "620210252003",
+    "kelurahan_id": "6202102520033011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22812"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102520033012",
+    "nama": "Onolimbu You",
+    "nama_singkat_lain": [
+      "Onolimbuyou"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "12.25.03.2012",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021025",
+    "kecamatan_id": "620210252003",
+    "kelurahan_id": "6202102520033012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22812"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102520033013",
+    "nama": "Lasarafaga",
+    "nama_singkat_lain": [
+      "Lasara Faga"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3013",
+    "kode_kemendagri": "12.25.03.2013",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021025",
+    "kecamatan_id": "620210252003",
+    "kelurahan_id": "6202102520033013",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22812"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102520033014",
+    "nama": "Orahili Badalu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3014",
+    "kode_kemendagri": "12.25.03.2014",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021025",
+    "kecamatan_id": "620210252003",
+    "kelurahan_id": "6202102520033014",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22812"
+    ],
+    "rukun_warga": null
+  }
+]

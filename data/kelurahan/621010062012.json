@@ -1,0 +1,98 @@
+[
+  {
+    "id": "6210100620123001",
+    "nama": "Tanjung Uncang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "21.71.12.1001",
+    "kode_bps": null,
+    "provinsi_id": "6210",
+    "kabupaten_id": "62101006",
+    "kecamatan_id": "621010062012",
+    "kelurahan_id": "6210100620123001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29424"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6210100620123002",
+    "nama": "Buliang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "21.71.12.1002",
+    "kode_bps": null,
+    "provinsi_id": "6210",
+    "kabupaten_id": "62101006",
+    "kecamatan_id": "621010062012",
+    "kelurahan_id": "6210100620123002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29438"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6210100620123003",
+    "nama": "Kibing",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "21.71.12.1003",
+    "kode_bps": null,
+    "provinsi_id": "6210",
+    "kabupaten_id": "62101006",
+    "kecamatan_id": "621010062012",
+    "kelurahan_id": "6210100620123003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29422"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6210100620123004",
+    "nama": "Bukit Tempayan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "21.71.12.1004",
+    "kode_bps": null,
+    "provinsi_id": "6210",
+    "kabupaten_id": "62101006",
+    "kecamatan_id": "621010062012",
+    "kelurahan_id": "6210100620123004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29438"
+    ],
+    "rukun_warga": null
+  }
+]

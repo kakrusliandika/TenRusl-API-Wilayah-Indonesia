@@ -1,0 +1,216 @@
+[
+  {
+    "id": "6213102120133001",
+    "nama": "Cijagra",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "32.73.13.1001",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131021",
+    "kecamatan_id": "621310212013",
+    "kelurahan_id": "6213102120133001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "40265"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213102120133002",
+    "nama": "Lingkar Selatan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "32.73.13.1002",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131021",
+    "kecamatan_id": "621310212013",
+    "kelurahan_id": "6213102120133002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "40263"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213102120133003",
+    "nama": "Burangrang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "32.73.13.1003",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131021",
+    "kecamatan_id": "621310212013",
+    "kelurahan_id": "6213102120133003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "40262"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213102120133004",
+    "nama": "Paledang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "32.73.13.1004",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131021",
+    "kecamatan_id": "621310212013",
+    "kelurahan_id": "6213102120133004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "40261"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213102120133005",
+    "nama": "Turangga",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "32.73.13.1005",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131021",
+    "kecamatan_id": "621310212013",
+    "kelurahan_id": "6213102120133005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "40264"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213102120133006",
+    "nama": "Malabar",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "32.73.13.1006",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131021",
+    "kecamatan_id": "621310212013",
+    "kelurahan_id": "6213102120133006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "40262"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213102120133007",
+    "nama": "Cikawao",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "32.73.13.1007",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131021",
+    "kecamatan_id": "621310212013",
+    "kelurahan_id": "6213102120133007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "40261"
+    ],
+    "rukun_warga": [
+      {
+        "id": "6213102120133007:rw:05",
+        "kelurahan_id": "6213102120133007",
+        "nomor": "05",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b04-32-73-13-1007",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6213102120133007:rw:06",
+        "kelurahan_id": "6213102120133007",
+        "nomor": "06",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b04-32-73-13-1007",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6213102120133007:rw:07",
+        "kelurahan_id": "6213102120133007",
+        "nomor": "07",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b04-32-73-13-1007",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6213102120133007:rw:08",
+        "kelurahan_id": "6213102120133007",
+        "nomor": "08",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b04-32-73-13-1007",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6213102120133007:rw:09",
+        "kelurahan_id": "6213102120133007",
+        "nomor": "09",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b04-32-73-13-1007",
+        "rukun_tetangga": null
+      }
+    ]
+  }
+]

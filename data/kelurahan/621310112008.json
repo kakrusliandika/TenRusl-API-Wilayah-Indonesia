@@ -1,0 +1,248 @@
+[
+  {
+    "id": "6213101120083001",
+    "nama": "Pasehkidul",
+    "nama_singkat_lain": [
+      "Paseh Kidul"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "32.11.08.2001",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131011",
+    "kecamatan_id": "621310112008",
+    "kelurahan_id": "6213101120083001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "45381"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101120083002",
+    "nama": "Paseh Kaler",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "32.11.08.2002",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131011",
+    "kecamatan_id": "621310112008",
+    "kelurahan_id": "6213101120083002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "45381"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101120083003",
+    "nama": "Legok Kidul",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "32.11.08.2003",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131011",
+    "kecamatan_id": "621310112008",
+    "kelurahan_id": "6213101120083003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "45381"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101120083004",
+    "nama": "Legok Kaler",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "32.11.08.2004",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131011",
+    "kecamatan_id": "621310112008",
+    "kelurahan_id": "6213101120083004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "45381"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101120083005",
+    "nama": "Bongkok",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "32.11.08.2005",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131011",
+    "kecamatan_id": "621310112008",
+    "kelurahan_id": "6213101120083005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "45381"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101120083006",
+    "nama": "Padanan",
+    "nama_singkat_lain": [
+      "Padanaan"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "32.11.08.2006",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131011",
+    "kecamatan_id": "621310112008",
+    "kelurahan_id": "6213101120083006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "45381"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101120083007",
+    "nama": "Pasirreungit",
+    "nama_singkat_lain": [
+      "Pasireungit"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "32.11.08.2007",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131011",
+    "kecamatan_id": "621310112008",
+    "kelurahan_id": "6213101120083007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "45381"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101120083008",
+    "nama": "Cijambe",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "32.11.08.2008",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131011",
+    "kecamatan_id": "621310112008",
+    "kelurahan_id": "6213101120083008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "45381"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101120083009",
+    "nama": "Haurkuning",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "32.11.08.2009",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131011",
+    "kecamatan_id": "621310112008",
+    "kelurahan_id": "6213101120083009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "45381"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101120083010",
+    "nama": "Citepok",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "32.11.08.2010",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131011",
+    "kecamatan_id": "621310112008",
+    "kelurahan_id": "6213101120083010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "45381"
+    ],
+    "rukun_warga": null
+  }
+]

@@ -1,0 +1,174 @@
+[
+  {
+    "id": "6213101720023001",
+    "nama": "Karyawangi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "32.17.02.2001",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131017",
+    "kecamatan_id": "621310172002",
+    "kelurahan_id": "6213101720023001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "40559"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101720023002",
+    "nama": "Cihanjuang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "32.17.02.2002",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131017",
+    "kecamatan_id": "621310172002",
+    "kelurahan_id": "6213101720023002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "40559"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101720023003",
+    "nama": "Cihanjuangrahayu",
+    "nama_singkat_lain": [
+      "Cihanjuang Rahayu"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "32.17.02.2003",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131017",
+    "kecamatan_id": "621310172002",
+    "kelurahan_id": "6213101720023003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "40559"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101720023004",
+    "nama": "Cihideung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "32.17.02.2004",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131017",
+    "kecamatan_id": "621310172002",
+    "kelurahan_id": "6213101720023004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "40559"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101720023005",
+    "nama": "Ciwaruga",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "32.17.02.2005",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131017",
+    "kecamatan_id": "621310172002",
+    "kelurahan_id": "6213101720023005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "40559"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101720023006",
+    "nama": "Cigugurgirang",
+    "nama_singkat_lain": [
+      "Cigugur Girang"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "32.17.02.2006",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131017",
+    "kecamatan_id": "621310172002",
+    "kelurahan_id": "6213101720023006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "40559"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101720023007",
+    "nama": "Sariwangi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "32.17.02.2007",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131017",
+    "kecamatan_id": "621310172002",
+    "kelurahan_id": "6213101720023007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "40559"
+    ],
+    "rukun_warga": null
+  }
+]

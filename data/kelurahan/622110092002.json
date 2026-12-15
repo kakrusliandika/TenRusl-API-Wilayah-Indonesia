@@ -1,0 +1,272 @@
+[
+  {
+    "id": "6221100920023001",
+    "nama": "Kudangan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "62.09.02.1017",
+    "kode_bps": null,
+    "provinsi_id": "6221",
+    "kabupaten_id": "62211009",
+    "kecamatan_id": "622110092002",
+    "kelurahan_id": "6221100920023001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "74665"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6221100920023002",
+    "nama": "Riam Panahan",
+    "nama_singkat_lain": [
+      "Riam Penahan"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "62.09.02.2004",
+    "kode_bps": null,
+    "provinsi_id": "6221",
+    "kabupaten_id": "62211009",
+    "kecamatan_id": "622110092002",
+    "kelurahan_id": "6221100920023002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "74665"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6221100920023003",
+    "nama": "Sepoyu",
+    "nama_singkat_lain": [
+      "Sepoyo"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "62.09.02.2005",
+    "kode_bps": null,
+    "provinsi_id": "6221",
+    "kabupaten_id": "62211009",
+    "kecamatan_id": "622110092002",
+    "kelurahan_id": "6221100920023003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "74665"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6221100920023004",
+    "nama": "Nyalang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "62.09.02.2010",
+    "kode_bps": null,
+    "provinsi_id": "6221",
+    "kabupaten_id": "62211009",
+    "kecamatan_id": "622110092002",
+    "kelurahan_id": "6221100920023004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "74665"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6221100920023005",
+    "nama": "Riam Tinggi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "62.09.02.2011",
+    "kode_bps": null,
+    "provinsi_id": "6221",
+    "kabupaten_id": "62211009",
+    "kecamatan_id": "622110092002",
+    "kelurahan_id": "6221100920023005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "74665"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6221100920023006",
+    "nama": "Landau Kantu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "62.09.02.2012",
+    "kode_bps": null,
+    "provinsi_id": "6221",
+    "kabupaten_id": "62211009",
+    "kecamatan_id": "622110092002",
+    "kelurahan_id": "6221100920023006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "74665"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6221100920023007",
+    "nama": "Lopus",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "62.09.02.2013",
+    "kode_bps": null,
+    "provinsi_id": "6221",
+    "kabupaten_id": "62211009",
+    "kecamatan_id": "622110092002",
+    "kelurahan_id": "6221100920023007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "74665"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6221100920023008",
+    "nama": "Kubung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "62.09.02.2014",
+    "kode_bps": null,
+    "provinsi_id": "6221",
+    "kabupaten_id": "62211009",
+    "kecamatan_id": "622110092002",
+    "kelurahan_id": "6221100920023008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "74665"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6221100920023009",
+    "nama": "Sekombulan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "62.09.02.2015",
+    "kode_bps": null,
+    "provinsi_id": "6221",
+    "kabupaten_id": "62211009",
+    "kecamatan_id": "622110092002",
+    "kelurahan_id": "6221100920023009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "74665"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6221100920023010",
+    "nama": "Penyombaan",
+    "nama_singkat_lain": [
+      "Penyobaan"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "62.09.02.2016",
+    "kode_bps": null,
+    "provinsi_id": "6221",
+    "kabupaten_id": "62211009",
+    "kecamatan_id": "622110092002",
+    "kelurahan_id": "6221100920023010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "74665"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6221100920023011",
+    "nama": "Hulu Jojabo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "62.09.02.2020",
+    "kode_bps": null,
+    "provinsi_id": "6221",
+    "kabupaten_id": "62211009",
+    "kecamatan_id": "622110092002",
+    "kelurahan_id": "6221100920023011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "74665"
+    ],
+    "rukun_warga": null
+  }
+]

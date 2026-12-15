@@ -1,0 +1,348 @@
+[
+  {
+    "id": "6204100920033001",
+    "nama": "Muara Lembu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "14.09.03.1003",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041009",
+    "kecamatan_id": "620410092003",
+    "kelurahan_id": "6204100920033001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29563"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100920033002",
+    "nama": "Pangkalan Indarung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "14.09.03.2001",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041009",
+    "kecamatan_id": "620410092003",
+    "kelurahan_id": "6204100920033002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29563"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100920033003",
+    "nama": "Pulaupadang",
+    "nama_singkat_lain": [
+      "Pulau Padang"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "14.09.03.2002",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041009",
+    "kecamatan_id": "620410092003",
+    "kelurahan_id": "6204100920033003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29563"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100920033004",
+    "nama": "Logas",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "14.09.03.2004",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041009",
+    "kecamatan_id": "620410092003",
+    "kelurahan_id": "6204100920033004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29563"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100920033005",
+    "nama": "Kebun Lado",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "14.09.03.2005",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041009",
+    "kecamatan_id": "620410092003",
+    "kelurahan_id": "6204100920033005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29563"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100920033006",
+    "nama": "Sungaikuning",
+    "nama_singkat_lain": [
+      "Sungai Kuning"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "14.09.03.2006",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041009",
+    "kecamatan_id": "620410092003",
+    "kelurahan_id": "6204100920033006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29563"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100920033007",
+    "nama": "Sungaisirih",
+    "nama_singkat_lain": [
+      "Sungai Sirih"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "14.09.03.2007",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041009",
+    "kecamatan_id": "620410092003",
+    "kelurahan_id": "6204100920033007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29563"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100920033008",
+    "nama": "Sungaibawang",
+    "nama_singkat_lain": [
+      "Sungai Bawang"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "14.09.03.2008",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041009",
+    "kecamatan_id": "620410092003",
+    "kelurahan_id": "6204100920033008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29563"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100920033009",
+    "nama": "Air Mas/Emas",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "14.09.03.2009",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041009",
+    "kecamatan_id": "620410092003",
+    "kelurahan_id": "6204100920033009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29563"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100920033010",
+    "nama": "Pasir Emas",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "14.09.03.2010",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041009",
+    "kecamatan_id": "620410092003",
+    "kelurahan_id": "6204100920033010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29563"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100920033011",
+    "nama": "Petai Baru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "14.09.03.2011",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041009",
+    "kecamatan_id": "620410092003",
+    "kelurahan_id": "6204100920033011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29563"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100920033012",
+    "nama": "Sungaikeranji",
+    "nama_singkat_lain": [
+      "Sungai Keranji"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "14.09.03.2012",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041009",
+    "kecamatan_id": "620410092003",
+    "kelurahan_id": "6204100920033012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29563"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100920033013",
+    "nama": "Sumber Datar",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3013",
+    "kode_kemendagri": "14.09.03.2013",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041009",
+    "kecamatan_id": "620410092003",
+    "kelurahan_id": "6204100920033013",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29563"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100920033014",
+    "nama": "Logas Hilir",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3014",
+    "kode_kemendagri": "14.09.03.2014",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041009",
+    "kecamatan_id": "620410092003",
+    "kelurahan_id": "6204100920033014",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29563"
+    ],
+    "rukun_warga": null
+  }
+]

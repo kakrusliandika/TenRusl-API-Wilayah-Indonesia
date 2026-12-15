@@ -1,599 +1,157 @@
-# API Reference — TenRusl API Wilayah Indonesia
+# API Reference — TenRusl v1 / schema 2
 
-Base URL: `http://localhost:3000/api/v1`
+[README](../README.md) · [Architecture](ARCHITECTURE.md) · [Setup](SETUP.md)
 
-Semua response dalam format JSON. Method yang diizinkan: `GET`, `HEAD`, `OPTIONS`.
+Local base: `http://127.0.0.1:3000/api/v1`. Application `1.0.1`, legacy dataset `v1.0.1-canonical.1`; current local candidate `v1.0.1-canonical.5` (not approved). This is the canonical contract, not an assertion of public deployment.
 
----
+## Stable endpoints (23 patterns including aliases)
 
-## Daftar Isi
+| No | GET path relative to `/api/v1` | Required query |
+|---:|---|---|
+| 1 | `/` (also empty suffix) | — |
+| 2 | `/meta` | — |
+| 3 | `/health` | — |
+| 4 | `/provinsi` | — |
+| 5 | `/provinsi/:id` | — |
+| 6 | `/kabupaten` | `provinsi_id` |
+| 7 | `/kabupaten/:id` | — |
+| 8 | `/kecamatan` | `provinsi_id`, `kabupaten_id` |
+| 9 | `/kecamatan/:id` | — |
+| 10 | `/kelurahan` | `provinsi_id`, `kabupaten_id`, `kecamatan_id` |
+| 11 | `/kelurahan/:id` | — |
+| 12 | `/search` | `q` |
+| 13 | `/download/json` | — |
+| 14 | `/download/csv` | — |
+| 15 | `/download/ndjson` | — |
+| 16 | `/provinces` | — |
+| 17 | `/provinces/:id` | — |
+| 18 | `/regencies` | `province_id` or `provinsi_id` |
+| 19 | `/regencies/:id` | — |
+| 20 | `/districts` | `province_id`, `regency_id` (or canonical equivalents) |
+| 21 | `/districts/:id` | — |
+| 22 | `/villages` | `province_id`, `regency_id`, `district_id` (or canonical equivalents) |
+| 23 | `/villages/:id` | — |
 
-- [Authentication](#authentication)
-- [HTTP Methods](#http-methods)
-- [Language Selection](#language-selection)
-- [Response Headers](#response-headers)
-- [ETag / Conditional Request](#etag--conditional-request)
-- [Endpoints](#endpoints)
-  - [Root](#root)
-  - [Health](#health)
-  - [Meta](#meta)
-  - [Provinsi](#provinsi)
-  - [Kabupaten / Regencies](#kabupaten--regencies)
-  - [Kecamatan / Districts](#kecamatan--districts)
-  - [Kelurahan / Villages](#kelurahan--villages)
-  - [Search](#search)
-  - [Download](#download)
-- [Response Schemas](#response-schemas)
-  - [Success Response](#success-response)
-  - [Error Response](#error-response)
-  - [Entity Schemas](#entity-schemas)
-- [Error Codes](#error-codes)
-- [Status Codes](#status-codes)
+HEAD has no body. OPTIONS handles CORS. Unsupported methods return 405. Root API and `/meta` return metadata. Frontend `/` is HTML and is not an API endpoint.
 
----
+## ID and parameters
 
-## Authentication
+All IDs are **strings**, not numbers. Province `62pp` (4 digits), regency `62pp1xxx` (8), district `62pp1xxx2xxx` (12), village `62pp1xxx2xxx3xxx` (16). Segments `xxx` cannot be `000`; actual existence checked independently. Do not convert `kode_kemendagri` or `kode_bps` into internal ID by stripping dots. Example chain `6201` → `62011001` → `620110012001` → `6201100120013001`. Detail accepts matching optional ancestor filters. List requires every ancestor in its hierarchy.
 
-API ini tidak memerlukan authentication. Rate limiting aktif berdasarkan IP address.
+Common options: `lang=id|en|ar` (`language` alias), `cache=false|0` for bypass (`no-cache` legacy flag). Default language ID on Indonesian routes, EN on English aliases unless explicitly selected; `Accept-Language` may influence selection. `province_id`, `regency_id`, `district_id` are aliases of `provinsi_id`, `kabupaten_id`, `kecamatan_id`. Sending both aliases or duplicate/unknown params is rejected. Query keys and ID formats are strict.
 
-## HTTP Methods
+Search accepts `q`, `level=all|provinsi|kabupaten|kecamatan|kelurahan` (English level aliases allowed), `limit` positive integer up to configured maximum (default 50), optional matching ancestor filters. `q` nonblank, maximum configured length (default 100). Searches official names, alias names, ID and official codes and postcode. List has no pagination; search limit is not pagination. Search `total` in public envelope counts returned items only; `meta.matched_total` reports the matched count for a completed search. Short/nonblank queries remain supported, but unscoped queries without a token of at least three characters can require a wide scan. Scope with `provinsi_id`, `kabupaten_id`, or `kecamatan_id` when possible. Default search resource budgets are 64 MiB, 150,000 rows and 8 seconds; exhaustion fails rather than returning partial success. Names may repeat; always use IDs and parent context.
 
-| Method | Status |
-|--------|--------|
-| `GET` | 200 OK |
-| `HEAD` | 200 OK (tanpa body) |
-| `OPTIONS` | 204 No Content (CORS preflight) |
-| `POST`, `PUT`, `DELETE`, `PATCH` | 405 Method Not Allowed |
-
-## Language Selection
-
-Response field names dan messages bisa dalam Bahasa Indonesia atau English.
-
-**Prioritas deteksi:**
-
-1. Query parameter: `?language=en` atau `?lang=en`
-2. Custom header: `X-TenRusl-Language: en`
-3. `Accept-Language` header (deteksi substring `en`)
-4. Default: `id` (Bahasa Indonesia)
-
-Nilai yang valid: `id`, `en`.
-
-**Nama endpoint per bahasa:**
-
-| Level | Indonesia (`id`) | English (`en`) |
-|-------|------------------|----------------|
-| Provinsi | `/provinsi` | `/provinces` |
-| Kabupaten | `/kabupaten` | `/regencies` |
-| Kecamatan | `/kecamatan` | `/districts` |
-| Kelurahan | `/kelurahan` | `/villages` |
-
-## Response Headers
-
-Semua response menyertakan header berikut:
-
-| Header | Contoh | Keterangan |
-|--------|--------|------------|
-| `Content-Type` | `application/json` | Selalu JSON |
-| `X-TenRusl-Version` | `1.0.1` | Versi API |
-| `X-TenRusl-Data-Version` | `v1.0.1` | Versi data |
-| `Access-Control-Allow-Origin` | `*` | CORS |
-| `Access-Control-Allow-Methods` | `GET, HEAD, OPTIONS` | Allowed methods |
-| `Access-Control-Allow-Headers` | `Content-Type, Authorization, ...` | Allowed headers |
-| `Cache-Control` | `public, max-age=3600` | Cache directive |
-| `ETag` | `"d41d8cd98f00b204e..."` | ETag untuk conditional request |
-
-## ETag / Conditional Request
-
-Semua endpoint data mendukung ETag. Kirim header `If-None-Match` dengan nilai ETag sebelumnya. Jika data tidak berubah, server mengembalikan `304 Not Modified` tanpa body.
-
-```
-GET /api/v1/provinsi
-→ 200, ETag: "abc123", body: { ... }
-
-GET /api/v1/provinsi
-If-None-Match: "abc123"
-→ 304, body kosong
+```powershell
+$base = 'http://127.0.0.1:3000/api/v1'
+curl.exe -i "$base/provinsi/6201?lang=en"
+curl.exe -i "$base/regencies?province_id=6201"
+curl.exe -i "$base/kecamatan?provinsi_id=6201&kabupaten_id=62011001"
+curl.exe -i "$base/kelurahan/6201100120013001"
+curl.exe -i "$base/search?q=Aceh&limit=10"
 ```
 
----
+## JSON contract
 
-## Endpoints
+Success: `success: true`, `meta` (`app`, `prefix`, `version`, `data_version`, `endpoint`, `language`, `cache`, `source`), `total`, `data`. List/search data is array; detail/meta/health data is object. `total` equals array length or one for object. `cache` is `HIT`, `MISS` or `BYPASS`. `data` of a detail is a canonical record. Metadata can include localized presentation fields. Official names are unchanged.
 
-### Root
+| Field | Type / applies to |
+|---|---|
+| `id`, `nama`, `kode_lokal`, `kode_kemendagri`, `provinsi_id` | string, all levels |
+| `nama_singkat_lain` | string array, all |
+| `level` | canonical level string, all |
+| `kode_bps` | string or null, all |
+| `luas_wilayah_m2` | number or null, all |
+| `ibu_kota`, `logo`, `dasar_hukum` | string or null, all |
+| `tahun_berdiri`, `tahun_resmi` | number or null, all |
+| `jenis` | enum string, kabupaten/kecamatan/kelurahan only |
+| `kabupaten_id` | string, kabupaten and descendants |
+| `kecamatan_id` | string, kecamatan and descendants |
+| `kelurahan_id` | string, kelurahan only |
+| `kode_pos` | string array or null, kelurahan only |
+| `rukun_warga` | typed nested local-unit array or null, kelurahan only; see [Database](DATABASE.md) |
 
-```
-GET /api/v1/
-```
+`null` means unknown/unavailable unless attested not applicable; `[]` is an empty collection, not automatically verified. Never invent unknown metadata. Record field counts: 14/16/17/20. Jenis kabupaten: `kabupaten`, `kota`, `kabupaten_administrasi`, `kota_administrasi`. Kecamatan: `kecamatan`, `distrik`, `kapanewon`, `kemantren`. Kelurahan: `desa`, `kelurahan`, `kalurahan`, `kampung`, `kampung_adat`, `gampong`, `nagari`, `pekon`, `nagori`, `kute`, `lembang`, `kepenghuluan`, `dusun`, `tiyuh`, `kampong`.
 
-Mengembalikan metadata aplikasi. Identik dengan [Meta](#meta).
+Search item fields: `id`, `kode_kemendagri`, `kode_bps`, `nama`, `nama_singkat_lain`, `level`, `score`, `path` (official code), `apiPath` (detail URL), `highlight` (plain text), `jenis` and parent IDs as applicable. Treat highlight as text, not HTML.
 
----
-
-### Health
-
-```
-GET /api/v1/health
-```
-
-Health check endpoint. Cache di-bypass (`no-cache`).
-
-**Response:**
+Actual canonical record from `data/provinsi.json` (detail `data` payload):
 
 ```json
 {
-  "success": true,
-  "meta": {
-    "app": "TenRusl API",
-    "endpoint": "/api/v1/health",
-    "language": "id",
-    "cache": "BYPASS",
-    "source": "health-check"
-  },
-  "total": 1,
-  "data": {
-    "status": "healthy",
-    "version": "1.0.1",
-    "timestamp": "2025-01-01T00:00:00.000Z",
-    "checks": { ... }
-  }
-}
-```
-
----
-
-### Meta
-
-```
-GET /api/v1/meta
-```
-
-Mengembalikan metadata konfigurasi API.
-
----
-
-### Provinsi
-
-**List semua provinsi:**
-
-```
-GET /api/v1/provinsi
-GET /api/v1/provinces          ← English
-```
-
-Tidak ada parameter wajib.
-
-**Response data:** Array of [Provinsi](#provinsi-1).
-
----
-
-**Detail provinsi:**
-
-```
-GET /api/v1/provinsi/{id}
-GET /api/v1/provinces/{id}     ← English
-```
-
-| Parameter | Tipe | Keterangan |
-|-----------|------|------------|
-| `id` (path) | string | 2 digit, contoh: `31` |
-
-**Response data:** Object [Provinsi](#provinsi-1).
-
----
-
-### Kabupaten / Regencies
-
-**List kabupaten per provinsi:**
-
-```
-GET /api/v1/kabupaten?provinsi_id={id}
-GET /api/v1/regencies?provinsi_id={id}    ← English
-```
-
-| Parameter | Tipe | Required | Keterangan |
-|-----------|------|----------|------------|
-| `provinsi_id` (query) | string | ✅ | 2 digit provinsi ID |
-
-**Response data:** Array of [Kabupaten](#kabupaten-1).
-
----
-
-**Detail kabupaten:**
-
-```
-GET /api/v1/kabupaten/{id}
-GET /api/v1/regencies/{id}               ← English
-```
-
-| Parameter | Tipe | Keterangan |
-|-----------|------|------------|
-| `id` (path) | string | 4 digit, contoh: `3171` |
-
-**Response data:** Object [Kabupaten](#kabupaten-1).
-
----
-
-### Kecamatan / Districts
-
-**List kecamatan per kabupaten:**
-
-```
-GET /api/v1/kecamatan?provinsi_id={prov_id}&kabupaten_id={kab_id}
-GET /api/v1/districts?provinsi_id={prov_id}&kabupaten_id={kab_id}   ← English
-```
-
-| Parameter | Tipe | Required | Keterangan |
-|-----------|------|----------|------------|
-| `provinsi_id` (query) | string | ✅ | 2 digit provinsi ID |
-| `kabupaten_id` (query) | string | ✅ | 4 digit kabupaten ID |
-
-**Response data:** Array of [Kecamatan](#kecamatan-1).
-
----
-
-**Detail kecamatan:**
-
-```
-GET /api/v1/kecamatan/{id}
-GET /api/v1/districts/{id}              ← English
-```
-
-| Parameter | Tipe | Keterangan |
-|-----------|------|------------|
-| `id` (path) | string | 6 digit, contoh: `317101` |
-
-**Response data:** Object [Kecamatan](#kecamatan-1).
-
----
-
-### Kelurahan / Villages
-
-**List kelurahan per kecamatan:**
-
-```
-GET /api/v1/kelurahan?provinsi_id={prov_id}&kabupaten_id={kab_id}&kecamatan_id={kec_id}
-GET /api/v1/villages?provinsi_id={prov_id}&kabupaten_id={kab_id}&kecamatan_id={kec_id}   ← English
-```
-
-| Parameter | Tipe | Required | Keterangan |
-|-----------|------|----------|------------|
-| `provinsi_id` (query) | string | ✅ | 2 digit provinsi ID |
-| `kabupaten_id` (query) | string | ✅ | 4 digit kabupaten ID |
-| `kecamatan_id` (query) | string | ✅ | 6 digit kecamatan ID |
-
-**Response data:** Array of [Kelurahan](#kelurahan-1).
-
----
-
-**Detail kelurahan:**
-
-```
-GET /api/v1/kelurahan/{id}
-GET /api/v1/villages/{id}              ← English
-```
-
-| Parameter | Tipe | Keterangan |
-|-----------|------|------------|
-| `id` (path) | string | 10 digit, contoh: `3171010001` |
-
-**Response data:** Object [Kelurahan](#kelurahan-1).
-
----
-
-### Search
-
-```
-GET /api/v1/search?q={query}
-```
-
-| Parameter | Tipe | Required | Default | Keterangan |
-|-----------|------|----------|---------|------------|
-| `q` (query) | string | ✅ | - | Kata kunci pencarian |
-| `level` (query) | string | ❌ | `all` | Filter level: `all`, `provinsi`, `kabupaten`, `kecamatan`, `kelurahan` |
-| `limit` (query) | number | ❌ | 50 | Maksimal hasil (max: `TENRUSL_MAX_SEARCH_RESULTS`) |
-
-**Response data:** Array of [SearchResult](#searchresult).
-
-**Scoring:**
-- Exact match: 100
-- Starts with: 80
-- Contains: 60
-- Bonus untuk parent-child match
-
----
-
-### Download
-
-```
-GET /api/v1/download/json
-GET /api/v1/download/csv
-GET /api/v1/download/ndjson
-```
-
-Mengunduh seluruh data wilayah dalam format yang dipilih. Response menggunakan `Content-Disposition: attachment`.
-
-| Format | Content-Type |
-|--------|-------------|
-| `json` | `application/json` |
-| `csv` | `text/csv` |
-| `ndjson` | `application/x-ndjson` |
-
----
-
-## Response Schemas
-
-### Success Response
-
-```json
-{
-  "success": true,
-  "meta": {
-    "app": "TenRusl API",
-    "prefix": "TenRusl",
-    "version": "1.0.1",
-    "data_version": "v1.0.1",
-    "endpoint": "/api/v1/provinsi",
-    "language": "id",
-    "cache": "HIT",
-    "source": "static-json-shard"
-  },
-  "total": 38,
-  "data": [ ... ]
-}
-```
-
-| Field | Tipe | Keterangan |
-|-------|------|------------|
-| `success` | `true` | Selalu `true` untuk success |
-| `meta.app` | string | Nama aplikasi |
-| `meta.prefix` | string | Prefix aplikasi |
-| `meta.version` | string | Versi API |
-| `meta.data_version` | string | Versi data |
-| `meta.endpoint` | string | Endpoint yang dipanggil |
-| `meta.language` | string | Bahasa response (`id`/`en`) |
-| `meta.cache` | `'HIT'` \| `'MISS'` \| `'BYPASS'` | Status cache |
-| `meta.source` | string | Sumber data |
-| `total` | number | Jumlah item dalam `data` (1 untuk detail) |
-| `data` | array \| object | Data response |
-
-### Error Response
-
-```json
-{
-  "success": false,
-  "error": {
-    "code": "MISSING_PARAMETER",
-    "message": "Parameter provinsi_id wajib diisi",
-    "field": "provinsi_id",
-    "hint": "Gunakan ID provinsi 2 digit"
-  }
-}
-```
-
-| Field | Tipe | Keterangan |
-|-------|------|------------|
-| `success` | `false` | Selalu `false` untuk error |
-| `error.code` | string | Error code (lihat [Error Codes](#error-codes)) |
-| `error.message` | string | Pesan error (sesuai bahasa) |
-| `error.field` | string? | Field yang bermasalah |
-| `error.hint` | string? | Saran perbaikan |
-| `error.received` | string? | Nilai yang diterima |
-
-### Entity Schemas
-
-#### Provinsi
-
-```json
-{
-  "id": "31",
-  "kode": "31",
-  "kode_tanpa_titik": "31",
-  "nama": "DKI JAKARTA",
-  "nama_normal": "dki jakarta",
-  "level": "provinsi"
-}
-```
-
-| Field | Tipe | Contoh |
-|-------|------|--------|
-| `id` | string | `"31"` |
-| `kode` | string | `"31"` |
-| `kode_tanpa_titik` | string | `"31"` |
-| `nama` | string | `"DKI JAKARTA"` |
-| `nama_normal` | string | `"dki jakarta"` |
-| `level` | string | `"provinsi"` |
-
-#### Kabupaten
-
-```json
-{
-  "id": "3171",
-  "kode": "31.71",
-  "kode_tanpa_titik": "3171",
-  "nama": "KOTA JAKARTA PUSAT",
-  "nama_normal": "kota jakarta pusat",
-  "level": "kabupaten",
-  "jenis": "Kota",
-  "provinsi_id": "31"
-}
-```
-
-| Field | Tipe | Contoh |
-|-------|------|--------|
-| `id` | string | `"3171"` |
-| `kode` | string | `"31.71"` |
-| `kode_tanpa_titik` | string | `"3171"` |
-| `nama` | string | `"KOTA JAKARTA PUSAT"` |
-| `nama_normal` | string | `"kota jakarta pusat"` |
-| `level` | string | `"kabupaten"` |
-| `jenis` | `"Kabupaten"` \| `"Kota"` | `"Kota"` |
-| `provinsi_id` | string | `"31"` |
-
-#### Kecamatan
-
-```json
-{
-  "id": "317101",
-  "kode": "31.71.01",
-  "kode_tanpa_titik": "317101",
-  "nama": "MENTENG",
-  "nama_normal": "menteng",
-  "level": "kecamatan",
-  "provinsi_id": "31",
-  "kabupaten_id": "3171"
-}
-```
-
-| Field | Tipe | Contoh |
-|-------|------|--------|
-| `id` | string | `"317101"` |
-| `kode` | string | `"31.71.01"` |
-| `kode_tanpa_titik` | string | `"317101"` |
-| `nama` | string | `"MENTENG"` |
-| `nama_normal` | string | `"menteng"` |
-| `level` | string | `"kecamatan"` |
-| `provinsi_id` | string | `"31"` |
-| `kabupaten_id` | string | `"3171"` |
-
-#### Kelurahan
-
-```json
-{
-  "id": "3171010001",
-  "kode": "31.71.01.1001",
-  "kode_tanpa_titik": "3171010001",
-  "nama": "MENTENG",
-  "nama_normal": "menteng",
-  "level": "kelurahan",
-  "jenis": "Kelurahan",
-  "provinsi_id": "31",
-  "kabupaten_id": "3171",
-  "kecamatan_id": "317101",
-  "pos_code": "10310"
-}
-```
-
-| Field | Tipe | Contoh |
-|-------|------|--------|
-| `id` | string | `"3171010001"` |
-| `kode` | string | `"31.71.01.1001"` |
-| `kode_tanpa_titik` | string | `"3171010001"` |
-| `nama` | string | `"MENTENG"` |
-| `nama_normal` | string | `"menteng"` |
-| `level` | string | `"kelurahan"` |
-| `jenis` | `"Kelurahan"` \| `"Desa"` | `"Kelurahan"` |
-| `provinsi_id` | string | `"31"` |
-| `kabupaten_id` | string | `"3171"` |
-| `kecamatan_id` | string | `"317101"` |
-| `pos_code` | string? | `"10310"` (opsional) |
-
-#### SearchResult
-
-```json
-{
-  "id": "31",
-  "kode": "31",
-  "nama": "DKI JAKARTA",
+  "id": "6201",
+  "nama": "Aceh",
+  "nama_singkat_lain": [
+    "Nanggroe Aceh Darussalam",
+    "NAD",
+    "Daerah Istimewa Aceh"
+  ],
   "level": "provinsi",
-  "score": 100,
-  "highlight": "<mark>DKI JAKARTA</mark>",
-  "path": "DKI JAKARTA"
+  "kode_lokal": "01",
+  "kode_kemendagri": "11",
+  "kode_bps": "11",
+  "provinsi_id": "6201",
+  "luas_wilayah_m2": 56835020000,
+  "ibu_kota": "Banda Aceh",
+  "logo": null,
+  "tahun_berdiri": 1956,
+  "tahun_resmi": 1956,
+  "dasar_hukum": "UU Nomor 24 Tahun 1956"
 }
 ```
 
-| Field | Tipe | Keterangan |
-|-------|------|------------|
-| `id` | string | ID wilayah |
-| `kode` | string | Kode wilayah |
-| `nama` | string | Nama wilayah |
-| `level` | string | Level wilayah |
-| `score` | number | Skor kecocokan (0–100) |
-| `highlight` | string | Nama dengan tag `<mark>` untuk highlight |
-| `path` | string | Path hierarki (nama provinsi > kabupaten > ...) |
+## Errors, caching and downloads
 
----
+Error envelope `success: false`, `error.code`, `error.message` (may be absent on transport errors), optional validation detail. HTTP 400 invalid input, 403 denied preflight, 404 route/record missing, 405 method, 413 payload, 429 quota (`Retry-After`), 500 internal, 503 unavailable. Health degraded deliberately returns HTTP 503 with `success: true` and `data.status: degraded`; always check HTTP status. Healthy 200. Global preflight OPTIONS can return 204 even for an unknown API route; it does not prove route existence. Conditional GET 304 and HEAD responses have no body. `If-None-Match` with ETag supports revalidation; `Cache-Control: no-cache` triggers fresh application read, explicit bypass/no-store disables cache. Successful verified downloads provide SHA-256 `Content-Digest` and `Repr-Digest` in `sha-256=:<base64>:` form, with `Cache-Control` including `no-transform`. For cacheable pinned downloads, the weak ETag is derived from the approved object digest; explicit bypass or unpinned development removes it. HEAD/304 omit Content-Digest while retaining the representation digest. Do not confuse ETag with a cryptographic signature. Weighted rate limit default production budget 100 units/min per instance; search 5 (unscoped wide search 10, except province-level scope), lookup 3, download 20, other request 1. See [security](../SECURITY.md).
 
-## Error Codes
+Downloads are streamed attachments, not API envelopes. JSON = object of level arrays; NDJSON = one canonical object per line; CSV = union of canonical fields, arrays encoded as JSON. Verify SHA-256 against the pinned release checksum and preserve ID/code/postcode columns as text in spreadsheets. Abort long downloads when no longer needed. Downloads are fully verified before response construction, then verified in blocks during transfer. A later storage mutation can interrupt an already started stream; discard partial output. Health is sampled readiness, not proof that every byte of every download is currently intact. Application host `/data/` and `/distribution-routing.json` are denied (404); raw distribution uses a separately configured immutable HTTPS origin. No arbitrary origin selection by query.
 
-| Code | HTTP Status | Keterangan |
-|------|-------------|------------|
-| `VALIDATION_ERROR` | 400 | Validasi input gagal |
-| `MISSING_PARAMETER` | 400 | Parameter wajib tidak ada |
-| `INVALID_PARAMETER` | 400 | Parameter tidak valid |
-| `NOT_FOUND` | 404 | Endpoint atau data tidak ditemukan |
-| `METHOD_NOT_ALLOWED` | 405 | HTTP method tidak diizinkan |
-| `RATE_LIMITED` | 429 | Rate limit tercapai |
-| `INTERNAL_ERROR` | 500 | Kesalahan internal server |
+## Migration
 
----
+Old ID 2/4/6/10 and fields `kode`, `kode_tanpa_titik`, `nama_normal`, `pos_code` are not accepted as the canonical contract. Use `kode_kemendagri`, `kode_bps`, `kode_lokal`, `nama_singkat_lain`, `kode_pos`. Map via reviewed official codes and registry; do not prefix or pad old IDs blindly. Update clients, types, fixtures and stored references before switching. Keep old immutable version only for rollback with matching old application; no claim of old API compatibility.
 
-## Status Codes
+## Lookup extension and release availability
 
-| Status | Keterangan |
-|--------|------------|
-| `200` | Success |
-| `304` | Not Modified (ETag match) |
-| `400` | Bad Request (validasi gagal) |
-| `404` | Not Found |
-| `405` | Method Not Allowed |
-| `429` | Too Many Requests (rate limited) |
-| `500` | Internal Server Error |
+Machine-readable contract: [OpenAPI 3.1](openapi.yaml). `public/assets/openapi.json` is generated from it for the portal; `/api/v1/openapi.json` returns the pinned release artifact, not an unreviewed newer specification. A legacy release may return 503 for extension operations. Never interpret 503 as absence of a region.
 
----
+| GET path | Parameter | Meaning |
+|---|---|---|
+| `/kode-pos` | `kode_pos` (five ASCII digits) | 1:N reviewed field attestations only; empty matches do not certify national absence |
+| `/lookup` | `kode_kemendagri` (dotted canonical format) | canonical identity, explicitly unverified source scope |
+| `/rukun-warga` | `kelurahan_id` | local units with coverage status; null is unknown, [] means an observed empty collection |
+| `/rukun-warga/:id` | string ID `<village-id>:rw:<nomor>` | local unit detail |
+| `/rukun-tetangga` | `rw_id` | nested RT under RW |
+| `/rukun-tetangga/:id` | `<rw-id>:rt:<nomor>` | local unit detail |
+| `/data-quality` | — | versioned coverage and provenance |
+| `/versions` | — | configured pinned release only, not historical/staging discovery |
+| `/openapi.json` | — | release OpenAPI document (raw JSON, not success envelope) |
 
-## Contoh Penggunaan
-
-### cURL
+Examples (availability depends on the active pinned version; response data is not fabricated):
 
 ```bash
-# List semua provinsi
-curl http://localhost:3000/api/v1/provinsi
-
-# Detail provinsi DKI Jakarta
-curl http://localhost:3000/api/v1/provinsi/31
-
-# Kabupaten di DKI Jakarta
-curl http://localhost:3000/api/v1/kabupaten?provinsi_id=31
-
-# Kecamatan di Jakarta Pusat
-curl http://localhost:3000/api/v1/kecamatan?provinsi_id=31&kabupaten_id=3171
-
-# Kelurahan di Menteng
-curl http://localhost:3000/api/v1/kelurahan?provinsi_id=31&kabupaten_id=3171&kecamatan_id=317101
-
-# Search dengan bahasa Inggris
-curl "http://localhost:3000/api/v1/search?q=jakarta&language=en"
-
-# Conditional request (ETag)
-curl -H "If-None-Match: \"abc123\"" http://localhost:3000/api/v1/provinsi
-
-# English endpoints
-curl http://localhost:3000/api/v1/provinces
-curl http://localhost:3000/api/v1/regencies?provinsi_id=31
+curl --fail-with-body 'http://127.0.0.1:3000/api/v1/lookup?kode_kemendagri=11&lang=ar'
+curl --fail-with-body 'http://127.0.0.1:3000/api/v1/kode-pos?kode_pos=10110'
+curl --fail-with-body 'http://127.0.0.1:3000/api/v1/rukun-warga?kelurahan_id=6201100120013001'
+curl --fail-with-body 'http://127.0.0.1:3000/api/v1/data-quality'
+curl --fail-with-body 'http://127.0.0.1:3000/api/v1/versions'
 ```
 
-### JavaScript / Fetch
+Missing/invalid input: 400. Valid but absent identity: 404. Rate quota exhaustion: 429 with Retry-After; concurrent admission saturation: 503. Missing or unverifiable release artifact: 503. Do not retry 400; honor Retry-After and backoff for 429/503. Error text may use ID, EN or AR, but codes and official region names stay stable. JSON `Content-Language` and `Vary: Accept-Language` distinguish locale variants; raw download and OpenAPI documents are not translated. See [data quality](DATA-QUALITY.md) and [security](../SECURITY.md).
 
-```javascript
-// List provinsi
-const res = await fetch('http://localhost:3000/api/v1/provinsi');
-const data = await res.json();
+All production examples require verification against the actual staging origin; the local fixture suite is not proof of staging availability.
 
-if (data.success) {
-  console.log(`Total provinsi: ${data.total}`);
-  data.data.forEach(p => console.log(p.nama));
-}
 
-// Search dengan limit
-const search = await fetch('http://localhost:3000/api/v1/search?q=bandung&level=kabupaten&limit=10');
-const results = await search.json();
+## Identity disambiguation and conditional requests
+
+```bash
+BASE=http://127.0.0.1:3000/api/v1
+curl --fail-with-body "$BASE/kabupaten?provinsi_id=6213"
+curl --fail-with-body "$BASE/kabupaten/62131001"
+curl --fail-with-body "$BASE/kabupaten/62131019"
+curl --fail-with-body "$BASE/search?q=Bogor&level=kabupaten&provinsi_id=6213&limit=10"
+curl -I "$BASE/download/csv"
 ```
 
----
+Both Bogor records have canonical name `Bogor`; the first has kind `kabupaten`, the second `kota`. Do not merge them or rewrite their canonical names. The dropdown uses type-specific labels and preserves the string IDs. Administrative variants remain under the same endpoint.
 
-## Catatan Teknis
-
-- **Prefix API:** `/api/v1` — versi API terikat pada path.
-- **ID Format:** Provinsi 2 digit, Kabupaten 4 digit, Kecamatan 6 digit, Kelurahan 10 digit. ID bersifat hierarkis — 4 digit pertama kabupaten = 2 digit provinsi induk.
-- **Cache:** `HIT` jika data dari cache, `MISS` jika baru dimuat, `BYPASS` untuk health check.
-- **Data Source:** `static-json-shard` — data dari file JSON statis yang di-shard per level dan parent.
+For conditional GET, copy the ETag returned by the same URL/locale and send `If-None-Match` with that exact value; a matching cacheable representation returns 304 without JSON body. `Content-Digest` applies to transferred GET bytes; `Repr-Digest` is also present on HEAD. Do not parse a digest as hexadecimal directly: the header encodes SHA-256 in base64. See [download and verification](../README.md#download-dan-integritas). The 23 stable route patterns plus 9 extension patterns are described by the [OpenAPI source](openapi.yaml); runtime OpenAPI reflects the active pinned snapshot, not a newer build.

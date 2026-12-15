@@ -1,0 +1,122 @@
+[
+  {
+    "id": "6215100220133001",
+    "nama": "Wonokromo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kalurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "34.02.13.2001",
+    "kode_bps": null,
+    "provinsi_id": "6215",
+    "kabupaten_id": "62151002",
+    "kecamatan_id": "621510022013",
+    "kelurahan_id": "6215100220133001",
+    "luas_wilayah_m2": 4001000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "55791"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6215100220133002",
+    "nama": "Pleret",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kalurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "34.02.13.2002",
+    "kode_bps": null,
+    "provinsi_id": "6215",
+    "kabupaten_id": "62151002",
+    "kecamatan_id": "621510022013",
+    "kelurahan_id": "6215100220133002",
+    "luas_wilayah_m2": 4800000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "55791"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6215100220133003",
+    "nama": "Segoroyoso",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kalurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "34.02.13.2003",
+    "kode_bps": null,
+    "provinsi_id": "6215",
+    "kabupaten_id": "62151002",
+    "kecamatan_id": "621510022013",
+    "kelurahan_id": "6215100220133003",
+    "luas_wilayah_m2": 5927000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "55791"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6215100220133004",
+    "nama": "Bawuran",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kalurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "34.02.13.2004",
+    "kode_bps": null,
+    "provinsi_id": "6215",
+    "kabupaten_id": "62151002",
+    "kecamatan_id": "621510022013",
+    "kelurahan_id": "6215100220133004",
+    "luas_wilayah_m2": 3925000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "55791"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6215100220133005",
+    "nama": "Wonolelo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kalurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "34.02.13.2005",
+    "kode_bps": null,
+    "provinsi_id": "6215",
+    "kabupaten_id": "62151002",
+    "kecamatan_id": "621510022013",
+    "kelurahan_id": "6215100220133005",
+    "luas_wilayah_m2": 5547000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "55791"
+    ],
+    "rukun_warga": null
+  }
+]

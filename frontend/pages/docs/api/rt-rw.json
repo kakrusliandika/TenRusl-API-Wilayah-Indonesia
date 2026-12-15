@@ -1,0 +1,81 @@
+{
+  "route": "/docs/api/rt-rw/",
+  "locales": {
+    "id": {
+      "title": "API RT / RW",
+      "description": "Unit lingkungan di dalam desa/kelurahan, tersedia sesuai cakupan data yang ditinjau.",
+      "sections": [
+        {
+          "heading": "Rute dan identitas",
+          "body": "GET /rukun-warga?kelurahan_id=6201100120013001 meminta daftar RW. GET /rukun-warga/{id} meminta detail RW. GET /rukun-tetangga?rw_id=... meminta daftar RT; GET /rukun-tetangga/{id} meminta detail RT. Ambil ID RW/RT dari response, jangan membuat ID lokal dari dugaan nomor."
+        },
+        {
+          "heading": "Struktur nested",
+          "body": "RW berada dalam rukun_warga dan RT di dalam rukun_tetangga suatu RW. Nomor adalah string; ID RW berbentuk {kelurahan_id}:rw:{nomor} dan ID RT berbentuk {rw_id}:rt:{nomor}. Ini bukan tambahan level administratif Kemendagri. Response extension menggunakan data.status, data.source_id dan data.items (array, objek detail atau null)."
+        },
+        {
+          "heading": "Makna coverage",
+          "body": "verified berarti ada bukti field yang ditinjau; unverified berarti nilai belum ditinjau; not_available berarti data tidak tersedia; not_applicable berarti unit tidak berlaku berdasarkan bukti. Daftar RW tanpa coverage verified dapat mengembalikan items=null; [] pada daftar verified berarti daftar kosong dalam cakupan itu. Contoh canonical Keude Bakongan memiliki rukun_warga=null."
+        },
+        {
+          "heading": "Prasyarat dan kegagalan",
+          "body": "Extension membutuhkan release terpin dan artefak lookup valid. ID tidak valid menghasilkan 400; parent/record tidak ada atau unit tidak berlaku pada detail/RT dapat menghasilkan 404; pin atau coverage detail/RT yang belum tersedia dapat menghasilkan 503. Daftar RT verified dengan field null mengembalikan status not_available dan items=null. Jangan menganggap kegagalan sebagai daftar kosong."
+        }
+      ]
+    },
+    "en": {
+      "title": "RT / RW API",
+      "description": "Neighbourhood units inside villages, available according to reviewed data coverage.",
+      "sections": [
+        {
+          "heading": "Routes and identity",
+          "body": "GET /rukun-warga?kelurahan_id=6201100120013001 requests the RW list. GET /rukun-warga/{id} requests RW detail. GET /rukun-tetangga?rw_id=... requests the RT list; GET /rukun-tetangga/{id} requests RT detail. Obtain RW/RT IDs from responses, never guess local numbers."
+        },
+        {
+          "heading": "Nested structure",
+          "body": "RW units are in rukun_warga; RT units are nested in a RW rukun_tetangga field. Numbers are strings; RW IDs follow {kelurahan_id}:rw:{nomor} and RT IDs follow {rw_id}:rt:{nomor}. They are not additional Kemendagri levels. Extension responses use data.status, data.source_id and data.items (array, detail object or null)."
+        },
+        {
+          "heading": "Coverage semantics",
+          "body": "verified means reviewed field evidence exists; unverified means the value is not reviewed; not_available means unavailable; not_applicable means evidence indicates the unit does not apply. An RW list without verified coverage may return items=null; [] in a verified list means empty within that scope. Canonical Keude Bakongan has rukun_warga=null."
+        },
+        {
+          "heading": "Prerequisites and failures",
+          "body": "The extension needs a pinned release and valid lookup artifacts. Invalid IDs return 400; absent parents/records or non-applicable detail/RT units may return 404; missing pin or unavailable detail/RT coverage may return 503. A verified RT list with a null field returns not_available and items=null. Never treat failure as an empty list."
+        }
+      ]
+    },
+    "ar": {
+      "title": "واجهة وحدات RT وRW",
+      "description": "وحدات أحياء داخل القرى تتوفر وفق تغطية البيانات المراجعة.",
+      "sections": [
+        {
+          "heading": "المسارات والهوية",
+          "body": "يطلب GET /rukun-warga?kelurahan_id=6201100120013001 قائمة RW. ويطلب GET /rukun-warga/{id} التفاصيل. يطلب GET /rukun-tetangga?rw_id=... قائمة RT ويطلب GET /rukun-tetangga/{id} التفاصيل. خذ معرفات RW وRT من الاستجابات ولا تخمن الأرقام المحلية."
+        },
+        {
+          "heading": "البنية المتداخلة",
+          "body": "توجد وحدات RW في rukun_warga ووحدات RT داخل rukun_tetangga لوحدة RW. الأرقام سلاسل؛ صيغة RW هي {kelurahan_id}:rw:{nomor} وصيغة RT هي {rw_id}:rt:{nomor}. ليست مستويات إدارية إضافية. تستخدم الاستجابة data.status وdata.source_id وdata.items (مصفوفة أو كائن تفاصيل أو null)."
+        },
+        {
+          "heading": "معاني التغطية",
+          "body": "تعني verified وجود دليل مراجع؛ وunverified أن القيمة غير مراجعة؛ وnot_available عدم توفر البيانات؛ وnot_applicable عدم انطباق الوحدة وفق الدليل. قد تعيد قائمة RW غير المتحققة items=null؛ وتعني [] في القائمة المتحققة أنها فارغة ضمن نطاقها. يحتوي سجل Keude Bakongan الأصلي على rukun_warga=null."
+        },
+        {
+          "heading": "المتطلبات والأخطاء",
+          "body": "تتطلب الإضافة إصدارًا مثبتًا وفهارس صالحة. تعيد المعرفات غير الصالحة 400؛ وقد تعيد الوحدة أو الأب غير الموجود أو غير المنطبق في التفاصيل أو RT الرمز 404؛ وقد يؤدي غياب البصمة أو التغطية إلى 503. تعيد قائمة RT المتحققة ذات الحقل null الحالة not_available وitems=null. لا تعامل الفشل كقائمة فارغة."
+        }
+      ]
+    }
+  },
+  "examples": [
+    "curl.exe -i \"http://localhost:3000/api/v1/rukun-warga?kelurahan_id=6201100120013001\"",
+    "curl.exe -i \"http://localhost:3000/api/v1/rukun-warga?kelurahan_id=6201\"",
+    "# PowerShell: use only an RW ID returned in a verified list\n$rw = Read-Host \"RW ID from API\"\ncurl.exe -i \"http://localhost:3000/api/v1/rukun-tetangga?rw_id=$([uri]::EscapeDataString($rw))\""
+  ],
+  "feature": "api",
+  "apiPrefixes": [
+    "/rukun-warga",
+    "/rukun-tetangga"
+  ]
+}

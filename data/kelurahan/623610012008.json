@@ -1,0 +1,198 @@
+[
+  {
+    "id": "6236100120083001",
+    "nama": "Wolo",
+    "nama_singkat_lain": [
+      "Wollo"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "95.01.08.2001",
+    "kode_bps": null,
+    "provinsi_id": "6236",
+    "kabupaten_id": "62361001",
+    "kecamatan_id": "623610012008",
+    "kelurahan_id": "6236100120083001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99548"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6236100120083002",
+    "nama": "Kukurima",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "95.01.08.2008",
+    "kode_bps": null,
+    "provinsi_id": "6236",
+    "kabupaten_id": "62361001",
+    "kecamatan_id": "623610012008",
+    "kelurahan_id": "6236100120083002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99548"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6236100120083003",
+    "nama": "Pirambor",
+    "nama_singkat_lain": [
+      "Pirambot"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "95.01.08.2011",
+    "kode_bps": null,
+    "provinsi_id": "6236",
+    "kabupaten_id": "62361001",
+    "kecamatan_id": "623610012008",
+    "kelurahan_id": "6236100120083003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99548"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6236100120083004",
+    "nama": "Tegabaga",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "95.01.08.2015",
+    "kode_bps": null,
+    "provinsi_id": "6236",
+    "kabupaten_id": "62361001",
+    "kecamatan_id": "623610012008",
+    "kelurahan_id": "6236100120083004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99548"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6236100120083005",
+    "nama": "Wollo Timur",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "95.01.08.2016",
+    "kode_bps": null,
+    "provinsi_id": "6236",
+    "kabupaten_id": "62361001",
+    "kecamatan_id": "623610012008",
+    "kelurahan_id": "6236100120083005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99548"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6236100120083006",
+    "nama": "Alugi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "95.01.08.2017",
+    "kode_bps": null,
+    "provinsi_id": "6236",
+    "kabupaten_id": "62361001",
+    "kecamatan_id": "623610012008",
+    "kelurahan_id": "6236100120083006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99548"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6236100120083007",
+    "nama": "Wunan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "95.01.08.2027",
+    "kode_bps": null,
+    "provinsi_id": "6236",
+    "kabupaten_id": "62361001",
+    "kecamatan_id": "623610012008",
+    "kelurahan_id": "6236100120083007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99548"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6236100120083008",
+    "nama": "Wodloma",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "95.01.08.2028",
+    "kode_bps": null,
+    "provinsi_id": "6236",
+    "kabupaten_id": "62361001",
+    "kecamatan_id": "623610012008",
+    "kelurahan_id": "6236100120083008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99548"
+    ],
+    "rukun_warga": null
+  }
+]

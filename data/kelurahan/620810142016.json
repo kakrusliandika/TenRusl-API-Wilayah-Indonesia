@@ -1,0 +1,130 @@
+[
+  {
+    "id": "6208101420163001",
+    "nama": "Langkapura",
+    "nama_singkat_lain": [
+      "Langka Pura"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "18.71.16.1001",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081014",
+    "kecamatan_id": "620810142016",
+    "kelurahan_id": "6208101420163001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "35154"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208101420163002",
+    "nama": "Langkapura Baru",
+    "nama_singkat_lain": [
+      "Langka Pura Baru"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "18.71.16.1002",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081014",
+    "kecamatan_id": "620810142016",
+    "kelurahan_id": "6208101420163002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "35154"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208101420163003",
+    "nama": "Gunungterang",
+    "nama_singkat_lain": [
+      "Gunung Terang"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "18.71.16.1003",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081014",
+    "kecamatan_id": "620810142016",
+    "kelurahan_id": "6208101420163003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "35152"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208101420163004",
+    "nama": "Bilabong Jaya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "18.71.16.1005",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081014",
+    "kecamatan_id": "620810142016",
+    "kelurahan_id": "6208101420163004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "35155"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208101420163005",
+    "nama": "Gunungagung",
+    "nama_singkat_lain": [
+      "Gunung Agung"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "18.71.16.1006",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081014",
+    "kecamatan_id": "620810142016",
+    "kelurahan_id": "6208101420163005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "35157"
+    ],
+    "rukun_warga": null
+  }
+]

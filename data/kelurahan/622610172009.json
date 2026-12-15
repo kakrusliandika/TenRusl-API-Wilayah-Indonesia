@@ -1,0 +1,248 @@
+[
+  {
+    "id": "6226101720093001",
+    "nama": "Lamasi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "73.17.09.1001",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261017",
+    "kecamatan_id": "622610172009",
+    "kelurahan_id": "6226101720093001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91952"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101720093002",
+    "nama": "Salujambu",
+    "nama_singkat_lain": [
+      "Salu Jambu"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "73.17.09.2007",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261017",
+    "kecamatan_id": "622610172009",
+    "kelurahan_id": "6226101720093002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91952"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101720093003",
+    "nama": "Wiwitan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "73.17.09.2008",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261017",
+    "kecamatan_id": "622610172009",
+    "kelurahan_id": "6226101720093003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91952"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101720093004",
+    "nama": "Setiarejo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "73.17.09.2010",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261017",
+    "kecamatan_id": "622610172009",
+    "kelurahan_id": "6226101720093004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91952"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101720093005",
+    "nama": "Pongsamelung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "73.17.09.2011",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261017",
+    "kecamatan_id": "622610172009",
+    "kelurahan_id": "6226101720093005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91952"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101720093006",
+    "nama": "Padang Kalua",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "73.17.09.2014",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261017",
+    "kecamatan_id": "622610172009",
+    "kelurahan_id": "6226101720093006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91952"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101720093007",
+    "nama": "To'pongo",
+    "nama_singkat_lain": [
+      "To Pongo"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "73.17.09.2020",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261017",
+    "kecamatan_id": "622610172009",
+    "kelurahan_id": "6226101720093007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91952"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101720093008",
+    "nama": "Se'pon",
+    "nama_singkat_lain": [
+      "Se Pong"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "73.17.09.2022",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261017",
+    "kecamatan_id": "622610172009",
+    "kelurahan_id": "6226101720093008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91952"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101720093009",
+    "nama": "Awo' Gading",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "73.17.09.2024",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261017",
+    "kecamatan_id": "622610172009",
+    "kelurahan_id": "6226101720093009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91952"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101720093010",
+    "nama": "Wiwitan Timur",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "73.17.09.2026",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261017",
+    "kecamatan_id": "622610172009",
+    "kelurahan_id": "6226101720093010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91952"
+    ],
+    "rukun_warga": null
+  }
+]

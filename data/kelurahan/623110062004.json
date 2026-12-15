@@ -1,0 +1,174 @@
+[
+  {
+    "id": "6231100620043001",
+    "nama": "Waesala",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "81.06.04.2001",
+    "kode_bps": null,
+    "provinsi_id": "6231",
+    "kabupaten_id": "62311006",
+    "kecamatan_id": "623110062004",
+    "kelurahan_id": "6231100620043001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97567"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6231100620043002",
+    "nama": "Allang Asaude",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "81.06.04.2002",
+    "kode_bps": null,
+    "provinsi_id": "6231",
+    "kabupaten_id": "62311006",
+    "kecamatan_id": "623110062004",
+    "kelurahan_id": "6231100620043002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97567"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6231100620043003",
+    "nama": "Sole",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "81.06.04.2003",
+    "kode_bps": null,
+    "provinsi_id": "6231",
+    "kabupaten_id": "62311006",
+    "kecamatan_id": "623110062004",
+    "kelurahan_id": "6231100620043003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97567"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6231100620043004",
+    "nama": "Tonu Jaya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "81.06.04.2004",
+    "kode_bps": null,
+    "provinsi_id": "6231",
+    "kabupaten_id": "62311006",
+    "kecamatan_id": "623110062004",
+    "kelurahan_id": "6231100620043004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97567"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6231100620043005",
+    "nama": "Tahalupu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "81.06.04.2005",
+    "kode_bps": null,
+    "provinsi_id": "6231",
+    "kabupaten_id": "62311006",
+    "kecamatan_id": "623110062004",
+    "kelurahan_id": "6231100620043005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97567"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6231100620043006",
+    "nama": "Buano Utara",
+    "nama_singkat_lain": [
+      "Boano Utara"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "81.06.04.2006",
+    "kode_bps": null,
+    "provinsi_id": "6231",
+    "kabupaten_id": "62311006",
+    "kecamatan_id": "623110062004",
+    "kelurahan_id": "6231100620043006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97567"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6231100620043007",
+    "nama": "Buano Selatan",
+    "nama_singkat_lain": [
+      "Boano Selatan"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "81.06.04.2007",
+    "kode_bps": null,
+    "provinsi_id": "6231",
+    "kabupaten_id": "62311006",
+    "kecamatan_id": "623110062004",
+    "kelurahan_id": "6231100620043007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97567"
+    ],
+    "rukun_warga": null
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "6230100920093001",
+    "nama": "Salili",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "71.09.09.2001",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301009",
+    "kecamatan_id": "623010092009",
+    "kelurahan_id": "6230100920093001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95860"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230100920093002",
+    "nama": "Beong",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "71.09.09.2002",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301009",
+    "kecamatan_id": "623010092009",
+    "kelurahan_id": "6230100920093002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95860"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230100920093003",
+    "nama": "Lai",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "71.09.09.2003",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301009",
+    "kecamatan_id": "623010092009",
+    "kelurahan_id": "6230100920093003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95860"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230100920093004",
+    "nama": "Dompase",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "71.09.09.2004",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301009",
+    "kecamatan_id": "623010092009",
+    "kelurahan_id": "6230100920093004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95860"
+    ],
+    "rukun_warga": null
+  }
+]

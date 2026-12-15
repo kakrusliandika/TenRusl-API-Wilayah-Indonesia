@@ -1,0 +1,40 @@
+[
+  {
+    "id": "620310142001",
+    "nama": "Lubuk Sikarah",
+    "nama_singkat_lain": [],
+    "level": "kecamatan",
+    "jenis": "kecamatan",
+    "kode_lokal": "2001",
+    "kode_kemendagri": "13.72.01",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031014",
+    "kecamatan_id": "620310142001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null
+  },
+  {
+    "id": "620310142002",
+    "nama": "Tanjung Harapan",
+    "nama_singkat_lain": [],
+    "level": "kecamatan",
+    "jenis": "kecamatan",
+    "kode_lokal": "2002",
+    "kode_kemendagri": "13.72.02",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031014",
+    "kecamatan_id": "620310142002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null
+  }
+]

@@ -1,44 +1,15 @@
-# TenRusl API - Render Deployment
+# TenRusl — Render deployment
 
-Deploy TenRusl API ke Render menggunakan Docker atau Node.js.
+[README](../../README.md) · [Deployment](../../docs/DEPLOYMENT.md) · [Security](../../SECURITY.md)
 
-## Deploy via Git
+## Deployment contract
 
-1. Push repository ke GitHub/GitLab
-2. Login ke Render dashboard
-3. Click "New" > "Web Service"
-4. Connect repository
-5. Select "Docker" as runtime
-6. Configure environment variables
-7. Click "Create Web Service"
+[render.yaml](../../render.yaml) defines a Docker web service, root Dockerfile/context, health path and auto-deploy disabled. The checked-in plan is a configuration default, not a claim about current availability or pricing. Review environment entries and explicitly supply build arguments, or use a separately approved image if the service supports it. Do not use mutable persistent data mounts for the immutable snapshot.
 
-## Environment Variables
+## Required build and runtime inputs
 
-| Variable | Default | Description |
-|----------|---------|-------------|
-| `PORT` | `3000` | Server port |
-| `TENRUSL_DATA_DIR` | `./public/data/v1.0.1` | Data directory |
-| `TENRUSL_CACHE_ENABLED` | `true` | Enable cache |
-| `TENRUSL_CACHE_TTL` | `3600` | Cache TTL in seconds |
+Set `TENRUSL_DATA_VERSION` and `TENRUSL_RELEASE_CHECKSUM_SHA256` to independently approved version and checksum in both Docker build arguments and runtime environment. Configure `NODE_ENV=production`, `TENRUSL_RATE_LIMIT_ENABLED=true`, and the actual runtime port (container default 3000). Do not use local-only checksum opt-in. Supply credentials through provider secret management, not Docker build args or repository files. The pin is a digest, not a credential. If the provider cannot inject build args, build the image in an authorized CI environment and use an independently verified image artifact if supported; do not weaken the Dockerfile validation. Review the actual provider plan, limits and deployment interface before provisioning.
 
-## Free Tier
+## Staging acceptance and rollback
 
-Render free tier akan sleep setelah 15 menit tidak ada request. Untuk production, gunakan paid plan.
-
-## Custom Domain
-
-1. Go to Render dashboard
-2. Select your web service
-3. Go to "Settings" > "Custom Domains"
-4. Add your domain
-5. Configure DNS records
-
-## Logs
-
-Logs tersedia di dashboard Render di tab "Logs".
-
-## Troubleshooting
-
-- Pastikan Dockerfile ada di root repository
-- Pastikan port sesuai dengan environment variable PORT
-- Free tier mungkin lambat karena cold start
+The [Dockerfile](../../Dockerfile) rebuilds from source and validates exact immutable snapshot bytes; the runtime image does not need a remote data origin for its local snapshot. Health path `/api/v1/health` must return HTTP 200; check `/api/v1/meta` for version, test static routes, JSON 404, headers and download digests. Health is sampled readiness, not full integrity. Configure TLS, trusted ingress, traffic and resource protection; per-instance rate limit is not global. Run native Docker verification and authorized staging checks per [Development](../../docs/DEVELOPMENT.md) and [Deployment](../../docs/DEPLOYMENT.md). No live deploy or native provider acceptance is asserted. Roll back to matching previously approved image/version/pin, never edit snapshot bytes.

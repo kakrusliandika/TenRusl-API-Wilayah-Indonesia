@@ -1,0 +1,172 @@
+[
+  {
+    "id": "6214103320043001",
+    "nama": "Tambakrejo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "33.74.04.1001",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141033",
+    "kecamatan_id": "621410332004",
+    "kelurahan_id": "6214103320043001",
+    "luas_wilayah_m2": 990000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "50174"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214103320043002",
+    "nama": "Kaligawe",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "33.74.04.1002",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141033",
+    "kecamatan_id": "621410332004",
+    "kelurahan_id": "6214103320043002",
+    "luas_wilayah_m2": 800000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "50164"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214103320043003",
+    "nama": "Sawah Besar",
+    "nama_singkat_lain": [
+      "Sawahbesar"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "33.74.04.1003",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141033",
+    "kecamatan_id": "621410332004",
+    "kelurahan_id": "6214103320043003",
+    "luas_wilayah_m2": 600000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "50163"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214103320043004",
+    "nama": "Sambirejo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "33.74.04.1004",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141033",
+    "kecamatan_id": "621410332004",
+    "kelurahan_id": "6214103320043004",
+    "luas_wilayah_m2": 1110000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "50166"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214103320043005",
+    "nama": "Siwalan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "33.74.04.1005",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141033",
+    "kecamatan_id": "621410332004",
+    "kelurahan_id": "6214103320043005",
+    "luas_wilayah_m2": 520000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "50162"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214103320043006",
+    "nama": "Pandean Lamper",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "33.74.04.1006",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141033",
+    "kecamatan_id": "621410332004",
+    "kelurahan_id": "6214103320043006",
+    "luas_wilayah_m2": 1030000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "50249"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214103320043007",
+    "nama": "Gayamsari",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "33.74.04.1007",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141033",
+    "kecamatan_id": "621410332004",
+    "kelurahan_id": "6214103320043007",
+    "luas_wilayah_m2": 1170000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "50248"
+    ],
+    "rukun_warga": null
+  }
+]

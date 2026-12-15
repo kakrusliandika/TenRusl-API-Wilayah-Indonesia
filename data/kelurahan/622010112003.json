@@ -1,0 +1,176 @@
+[
+  {
+    "id": "6220101120033001",
+    "nama": "Mas Bangun",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "61.11.03.2001",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201011",
+    "kecamatan_id": "622010112003",
+    "kelurahan_id": "6220101120033001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "78856"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6220101120033002",
+    "nama": "Alur Bandung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "61.11.03.2002",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201011",
+    "kecamatan_id": "622010112003",
+    "kelurahan_id": "6220101120033002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "78856"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6220101120033003",
+    "nama": "Telukbatang",
+    "nama_singkat_lain": [
+      "Teluk Batang"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "61.11.03.2003",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201011",
+    "kecamatan_id": "622010112003",
+    "kelurahan_id": "6220101120033003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "78856"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6220101120033004",
+    "nama": "Sei/Sungai Paduan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "61.11.03.2004",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201011",
+    "kecamatan_id": "622010112003",
+    "kelurahan_id": "6220101120033004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "78856"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6220101120033005",
+    "nama": "Banyu Abang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "61.11.03.2005",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201011",
+    "kecamatan_id": "622010112003",
+    "kelurahan_id": "6220101120033005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "78856"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6220101120033006",
+    "nama": "Telukbatang Selatan",
+    "nama_singkat_lain": [
+      "Teluk Batang Selatan"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "61.11.03.2006",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201011",
+    "kecamatan_id": "622010112003",
+    "kelurahan_id": "6220101120033006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "78856"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6220101120033007",
+    "nama": "Telukbatang Utara",
+    "nama_singkat_lain": [
+      "Teluk Batang Utara"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "61.11.03.2007",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201011",
+    "kecamatan_id": "622010112003",
+    "kelurahan_id": "6220101120033007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "78856"
+    ],
+    "rukun_warga": null
+  }
+]

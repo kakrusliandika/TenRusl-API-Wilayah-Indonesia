@@ -1,0 +1,222 @@
+[
+  {
+    "id": "6208100320143001",
+    "nama": "Tatakarya",
+    "nama_singkat_lain": [
+      "Tata Karya"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "18.03.14.2001",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081003",
+    "kecamatan_id": "620810032014",
+    "kelurahan_id": "6208100320143001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34585"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100320143002",
+    "nama": "Bandar Abung",
+    "nama_singkat_lain": [
+      "Bandar Agung"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "18.03.14.2002",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081003",
+    "kecamatan_id": "620810032014",
+    "kelurahan_id": "6208100320143002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34585"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100320143003",
+    "nama": "Bangun Sari",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "18.03.14.2003",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081003",
+    "kecamatan_id": "620810032014",
+    "kelurahan_id": "6208100320143003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34585"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100320143004",
+    "nama": "Purba Sakti",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "18.03.14.2004",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081003",
+    "kecamatan_id": "620810032014",
+    "kelurahan_id": "6208100320143004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34585"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100320143005",
+    "nama": "Bumi Raharja",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "18.03.14.2005",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081003",
+    "kecamatan_id": "620810032014",
+    "kelurahan_id": "6208100320143005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34585"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100320143006",
+    "nama": "Bumi Restu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "18.03.14.2006",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081003",
+    "kecamatan_id": "620810032014",
+    "kelurahan_id": "6208100320143006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34585"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100320143007",
+    "nama": "Bandar Sakti",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "18.03.14.2007",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081003",
+    "kecamatan_id": "620810032014",
+    "kelurahan_id": "6208100320143007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34585"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100320143008",
+    "nama": "Karya Sakti",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "18.03.14.2008",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081003",
+    "kecamatan_id": "620810032014",
+    "kelurahan_id": "6208100320143008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34585"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100320143009",
+    "nama": "Sukoharjo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "18.03.14.2009",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081003",
+    "kecamatan_id": "620810032014",
+    "kelurahan_id": "6208100320143009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34585"
+    ],
+    "rukun_warga": null
+  }
+]

@@ -1,0 +1,298 @@
+[
+  {
+    "id": "6204100420193001",
+    "nama": "Kempas Jaya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "14.04.19.1002",
+    "kode_bps": "1403071003",
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042019",
+    "kelurahan_id": "6204100420193001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29261"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100420193002",
+    "nama": "Harapan Tani",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "14.04.19.1007",
+    "kode_bps": "1403071005",
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042019",
+    "kelurahan_id": "6204100420193002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29261"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100420193003",
+    "nama": "Pekan Tua",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "14.04.19.2001",
+    "kode_bps": "1403071002",
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042019",
+    "kelurahan_id": "6204100420193003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29261"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100420193004",
+    "nama": "Rumbai Jaya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "14.04.19.2003",
+    "kode_bps": "1403071007",
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042019",
+    "kelurahan_id": "6204100420193004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29261"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100420193005",
+    "nama": "Bayas Jaya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "14.04.19.2004",
+    "kode_bps": "1403071001",
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042019",
+    "kelurahan_id": "6204100420193005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29261"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100420193006",
+    "nama": "Sungaiara",
+    "nama_singkat_lain": [
+      "Sungai Arah"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "14.04.19.2005",
+    "kode_bps": "1403071004",
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042019",
+    "kelurahan_id": "6204100420193006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29261"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100420193007",
+    "nama": "Sungaigantang",
+    "nama_singkat_lain": [
+      "Sungai Gantang"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "14.04.19.2006",
+    "kode_bps": "1403071008",
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042019",
+    "kelurahan_id": "6204100420193007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29261"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100420193008",
+    "nama": "Karya Tani",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "14.04.19.2008",
+    "kode_bps": "1403071006",
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042019",
+    "kelurahan_id": "6204100420193008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29261"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100420193009",
+    "nama": "Kerta Jaya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "14.04.19.2009",
+    "kode_bps": "1403071010",
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042019",
+    "kelurahan_id": "6204100420193009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29261"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100420193010",
+    "nama": "Kulim Jaya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "14.04.19.2010",
+    "kode_bps": "1403071011",
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042019",
+    "kelurahan_id": "6204100420193010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29261"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100420193011",
+    "nama": "Danaupulai Indah",
+    "nama_singkat_lain": [
+      "Danau Pulai Indah"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "14.04.19.2011",
+    "kode_bps": "1403071012",
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042019",
+    "kelurahan_id": "6204100420193011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29261"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100420193012",
+    "nama": "Sungairabit",
+    "nama_singkat_lain": [
+      "Sungai Rabit"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "14.04.19.2012",
+    "kode_bps": "1403071009",
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042019",
+    "kelurahan_id": "6204100420193012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29261"
+    ],
+    "rukun_warga": null
+  }
+]

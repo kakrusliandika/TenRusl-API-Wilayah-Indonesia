@@ -1,0 +1,202 @@
+[
+  {
+    "id": "6213100120393001",
+    "nama": "Leuwisadeng",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "32.01.39.2001",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131001",
+    "kecamatan_id": "621310012039",
+    "kelurahan_id": "6213100120393001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16641"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100120393002",
+    "nama": "Babakan Sadeng",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "32.01.39.2002",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131001",
+    "kecamatan_id": "621310012039",
+    "kelurahan_id": "6213100120393002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16641"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100120393003",
+    "nama": "Sadeng Kolot",
+    "nama_singkat_lain": [
+      "Sadengkolot"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "32.01.39.2003",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131001",
+    "kecamatan_id": "621310012039",
+    "kelurahan_id": "6213100120393003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16641"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100120393004",
+    "nama": "Wangunjaya",
+    "nama_singkat_lain": [
+      "Wangun Jaya"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "32.01.39.2004",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131001",
+    "kecamatan_id": "621310012039",
+    "kelurahan_id": "6213100120393004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16641"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100120393005",
+    "nama": "Kalong I",
+    "nama_singkat_lain": [
+      "Kalong 1"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "32.01.39.2005",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131001",
+    "kecamatan_id": "621310012039",
+    "kelurahan_id": "6213100120393005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16641"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100120393006",
+    "nama": "Kalong II",
+    "nama_singkat_lain": [
+      "Kalong 2"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "32.01.39.2006",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131001",
+    "kecamatan_id": "621310012039",
+    "kelurahan_id": "6213100120393006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16641"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100120393007",
+    "nama": "Sadeng",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "32.01.39.2007",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131001",
+    "kecamatan_id": "621310012039",
+    "kelurahan_id": "6213100120393007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16641"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100120393008",
+    "nama": "Sibanteng",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "32.01.39.2008",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131001",
+    "kecamatan_id": "621310012039",
+    "kelurahan_id": "6213100120393008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16641"
+    ],
+    "rukun_warga": null
+  }
+]

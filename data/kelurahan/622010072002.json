@@ -1,0 +1,172 @@
+[
+  {
+    "id": "6220100720023001",
+    "nama": "Samalantan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "61.07.02.2001",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201007",
+    "kecamatan_id": "622010072002",
+    "kelurahan_id": "6220100720023001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "79280"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6220100720023002",
+    "nama": "Sabau",
+    "nama_singkat_lain": [
+      "Saba'u"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "61.07.02.2002",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201007",
+    "kecamatan_id": "622010072002",
+    "kelurahan_id": "6220100720023002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "79280"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6220100720023003",
+    "nama": "Tumiang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "61.07.02.2003",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201007",
+    "kecamatan_id": "622010072002",
+    "kelurahan_id": "6220100720023003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "79280"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6220100720023004",
+    "nama": "Babane",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "61.07.02.2004",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201007",
+    "kecamatan_id": "622010072002",
+    "kelurahan_id": "6220100720023004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "79280"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6220100720023005",
+    "nama": "Pasti Jaya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "61.07.02.2005",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201007",
+    "kecamatan_id": "622010072002",
+    "kelurahan_id": "6220100720023005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "79280"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6220100720023006",
+    "nama": "Bukit Serayan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "61.07.02.2006",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201007",
+    "kecamatan_id": "622010072002",
+    "kelurahan_id": "6220100720023006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "79280"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6220100720023007",
+    "nama": "Marunsu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "61.07.02.2007",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201007",
+    "kecamatan_id": "622010072002",
+    "kelurahan_id": "6220100720023007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "79280"
+    ],
+    "rukun_warga": null
+  }
+]

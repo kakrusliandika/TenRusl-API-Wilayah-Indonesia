@@ -1,0 +1,148 @@
+[
+  {
+    "id": "6202102620113001",
+    "nama": "Suka Maju",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "12.71.11.1001",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021026",
+    "kecamatan_id": "620210262011",
+    "kelurahan_id": "6202102620113001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20146"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102620113002",
+    "nama": "Titi Kuning",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "12.71.11.1002",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021026",
+    "kecamatan_id": "620210262011",
+    "kelurahan_id": "6202102620113002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20146"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102620113003",
+    "nama": "Kedai Durian",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "12.71.11.1003",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021026",
+    "kecamatan_id": "620210262011",
+    "kelurahan_id": "6202102620113003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20145"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102620113004",
+    "nama": "Pangkalan Mansur",
+    "nama_singkat_lain": [
+      "Pangkalan Masyhur"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "12.71.11.1004",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021026",
+    "kecamatan_id": "620210262011",
+    "kelurahan_id": "6202102620113004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20143"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102620113005",
+    "nama": "Gedung Johor",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "12.71.11.1005",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021026",
+    "kecamatan_id": "620210262011",
+    "kelurahan_id": "6202102620113005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20144"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102620113006",
+    "nama": "Kwala Bekala",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "12.71.11.1006",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021026",
+    "kecamatan_id": "620210262011",
+    "kelurahan_id": "6202102620113006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20142"
+    ],
+    "rukun_warga": null
+  }
+]

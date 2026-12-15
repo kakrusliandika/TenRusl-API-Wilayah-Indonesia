@@ -1,0 +1,200 @@
+[
+  {
+    "id": "6217100720063001",
+    "nama": "Bungaya",
+    "nama_singkat_lain": [
+      "Bungaya Kauh"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "51.07.06.2001",
+    "kode_bps": null,
+    "provinsi_id": "6217",
+    "kabupaten_id": "62171007",
+    "kecamatan_id": "621710072006",
+    "kelurahan_id": "6217100720063001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "80861"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6217100720063002",
+    "nama": "Budekeling",
+    "nama_singkat_lain": [
+      "Budakeling / Bude Keling"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "51.07.06.2002",
+    "kode_bps": null,
+    "provinsi_id": "6217",
+    "kabupaten_id": "62171007",
+    "kecamatan_id": "621710072006",
+    "kelurahan_id": "6217100720063002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "80861"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6217100720063003",
+    "nama": "Bebanden",
+    "nama_singkat_lain": [
+      "Bebandem"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "51.07.06.2003",
+    "kode_bps": null,
+    "provinsi_id": "6217",
+    "kabupaten_id": "62171007",
+    "kecamatan_id": "621710072006",
+    "kelurahan_id": "6217100720063003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "80861"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6217100720063004",
+    "nama": "Sibetan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "51.07.06.2004",
+    "kode_bps": null,
+    "provinsi_id": "6217",
+    "kabupaten_id": "62171007",
+    "kecamatan_id": "621710072006",
+    "kelurahan_id": "6217100720063004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "80861"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6217100720063005",
+    "nama": "Jungutan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "51.07.06.2005",
+    "kode_bps": null,
+    "provinsi_id": "6217",
+    "kabupaten_id": "62171007",
+    "kecamatan_id": "621710072006",
+    "kelurahan_id": "6217100720063005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "80861"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6217100720063006",
+    "nama": "Bungaya Kangin",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "51.07.06.2006",
+    "kode_bps": null,
+    "provinsi_id": "6217",
+    "kabupaten_id": "62171007",
+    "kecamatan_id": "621710072006",
+    "kelurahan_id": "6217100720063006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "80861"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6217100720063007",
+    "nama": "Buana Giri",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "51.07.06.2007",
+    "kode_bps": null,
+    "provinsi_id": "6217",
+    "kabupaten_id": "62171007",
+    "kecamatan_id": "621710072006",
+    "kelurahan_id": "6217100720063007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "80861"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6217100720063008",
+    "nama": "Macang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "51.07.06.2008",
+    "kode_bps": null,
+    "provinsi_id": "6217",
+    "kabupaten_id": "62171007",
+    "kecamatan_id": "621710072006",
+    "kelurahan_id": "6217100720063008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "80861"
+    ],
+    "rukun_warga": null
+  }
+]

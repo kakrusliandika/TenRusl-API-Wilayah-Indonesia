@@ -1,0 +1,122 @@
+[
+  {
+    "id": "6235100520243001",
+    "nama": "Mundidok",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "94.05.24.2001",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351005",
+    "kecamatan_id": "623510052024",
+    "kelurahan_id": "6235100520243001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98964"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6235100520243002",
+    "nama": "Yaiki Maiki",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "94.05.24.2002",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351005",
+    "kecamatan_id": "623510052024",
+    "kelurahan_id": "6235100520243002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98964"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6235100520243003",
+    "nama": "Tobenggi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "94.05.24.2003",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351005",
+    "kecamatan_id": "623510052024",
+    "kelurahan_id": "6235100520243003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98964"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6235100520243004",
+    "nama": "Towenggi II",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "94.05.24.2004",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351005",
+    "kecamatan_id": "623510052024",
+    "kelurahan_id": "6235100520243004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98964"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6235100520243005",
+    "nama": "Welenggaru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "94.05.24.2005",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351005",
+    "kecamatan_id": "623510052024",
+    "kelurahan_id": "6235100520243005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98964"
+    ],
+    "rukun_warga": null
+  }
+]

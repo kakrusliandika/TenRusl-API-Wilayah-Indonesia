@@ -1,0 +1,75 @@
+{
+  "route": "/docs/architecture/",
+  "locales": {
+    "id": {
+      "title": "Arsitektur",
+      "description": "JSON Native, shared TypeScript core dan adapter multi-runtime dengan release immutable.",
+      "sections": [
+        {
+          "heading": "Canonical dan release pipeline",
+          "body": "data/ dan registry adalah sumber canonical. Validator ID, kode dan relasi berjalan sebelum generator membuat shard, manifest, indeks dan checksum. Kandidat divalidasi terhadap canonical, lalu approval eksternal diperlukan untuk pin production."
+        },
+        {
+          "heading": "Shared core dan runtime",
+          "body": "adapters/ menangani transport dan identitas ingress. src/core/router.ts menjalankan security, validasi dan routing; data-reader.ts menggunakan release reader, cache.ts dan search.ts membantu membaca dan mencari data dengan batas resource. response.ts membangun envelope dan header."
+        },
+        {
+          "heading": "Frontend dan artefak build",
+          "body": "frontend/ menyimpan template, page JSON dan aset manual. scripts/build-frontend.mjs menghasilkan public/ serta src/core/frontend-inventory.ts; TypeScript menghasilkan dist/. Output tidak masuk Git. public/data/<version> adalah distribusi release terpisah, bukan canonical dan tidak ditimpa generator frontend."
+        },
+        {
+          "heading": "Batas kepercayaan dan deployment",
+          "body": "Web Explorer dan client eksternal membaca REST API. Node, Worker, Pages dan adapter lain memakai kontrak core bersama; distribusi remote memerlukan origin terpercaya dan checksum yang dipin. Host aplikasi menolak akses mentah /data/. Tidak ada SQL atau operasi tulis publik."
+        }
+      ]
+    },
+    "en": {
+      "title": "Architecture",
+      "description": "Native JSON, a shared TypeScript core and multi-runtime adapters with immutable releases.",
+      "sections": [
+        {
+          "heading": "Canonical and release pipeline",
+          "body": "data/ and its registry are canonical. ID, code and relation validators run before the generator creates shards, manifests, indexes and checksums. Candidates are validated against canonical data, then external approval is needed for the production pin."
+        },
+        {
+          "heading": "Shared core and runtime",
+          "body": "adapters/ handles transport and ingress identity. src/core/router.ts applies security, validation and routing; data-reader.ts uses the release reader, while cache.ts and search.ts support bounded reads and search. response.ts builds envelopes and headers."
+        },
+        {
+          "heading": "Frontend and build artifacts",
+          "body": "frontend/ contains templates, page JSON and authored assets. scripts/build-frontend.mjs produces public/ and src/core/frontend-inventory.ts; TypeScript produces dist/. Outputs are not tracked in Git. public/data/<version> is separate release distribution, not canonical, and the frontend generator does not overwrite it."
+        },
+        {
+          "heading": "Trust boundary and deployment",
+          "body": "Web Explorer and external clients read the REST API. Node, Worker, Pages and other adapters use the shared core contract; remote distribution requires a trusted origin and pinned checksum. The application host denies raw /data/ access. No SQL or public write operations are used."
+        }
+      ]
+    },
+    "ar": {
+      "title": "البنية",
+      "description": "JSON أصلي ونواة TypeScript مشتركة ومحولات متعددة البيئات بإصدارات ثابتة.",
+      "sections": [
+        {
+          "heading": "البيانات الأصلية ومسار الإصدار",
+          "body": "تعد data/ والسجل المصدر الأصلي. تعمل مدققات المعرفات والرموز والعلاقات قبل إنشاء الأجزاء والبيانات الوصفية والفهارس والبصمات. يتحقق من المرشحين مقابل المصدر ثم تلزم موافقة خارجية لبصمة الإنتاج."
+        },
+        {
+          "heading": "النواة المشتركة وبيئة التشغيل",
+          "body": "تتعامل adapters/ مع النقل وهوية الدخول. يطبق src/core/router.ts الأمان والتحقق والتوجيه؛ ويستخدم data-reader.ts قارئ الإصدار، بينما يدعم cache.ts وsearch.ts القراءة والبحث المحدودين. يبني response.ts الأغلفة والترويسات."
+        },
+        {
+          "heading": "الواجهة ومخرجات البناء",
+          "body": "تحتوي frontend/ على القوالب وJSON الصفحات والأصول المصدرية. ينشئ scripts/build-frontend.mjs المجلد public/ وsrc/core/frontend-inventory.ts، وينشئ TypeScript المجلد dist/. لا تتبع المخرجات في Git. يعد public/data/<version> توزيعًا منفصلًا للإصدار وليس المصدر الأصلي ولا يكتب فوقه مولد الواجهة."
+        },
+        {
+          "heading": "حدود الثقة والنشر",
+          "body": "تقرأ واجهة الاستكشاف والعملاء الخارجيون REST API. يستخدم Node وWorker وPages والمحولات الأخرى عقد النواة المشترك؛ ويتطلب التوزيع البعيد أصلًا موثوقًا وبصمة مثبتة. يمنع مضيف التطبيق الوصول المباشر إلى /data/. لا توجد SQL أو عمليات كتابة عامة."
+        }
+      ]
+    }
+  },
+  "examples": [
+    "data/ + registry\n  -> canonical validation\n  -> JSON shards + indexes + manifest + checksum\n  -> immutable release + independent approval\n  -> shared core (reader / cache / search / router)\n  -> runtime adapter\n  -> REST API /api/v1 -> Web Explorer / external client",
+    "frontend/ + docs/openapi.yaml + src/core/i18n.ts\n  -> scripts/build-frontend.mjs\n  -> public/ + src/core/frontend-inventory.ts\n  -> TypeScript build -> dist/"
+  ]
+}

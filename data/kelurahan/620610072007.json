@@ -1,0 +1,374 @@
+[
+  {
+    "id": "6206100720073001",
+    "nama": "Muara Padang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "16.07.07.2001",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072007",
+    "kelurahan_id": "6206100720073001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30975"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720073002",
+    "nama": "Tanjungbaru",
+    "nama_singkat_lain": [
+      "Tanjung Baru"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "16.07.07.2002",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072007",
+    "kelurahan_id": "6206100720073002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30975"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720073003",
+    "nama": "Karang Anyar",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "16.07.07.2003",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072007",
+    "kelurahan_id": "6206100720073003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30975"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720073004",
+    "nama": "Purwodadi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "16.07.07.2006",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072007",
+    "kelurahan_id": "6206100720073004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30975"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720073005",
+    "nama": "Sumber Makmur",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "16.07.07.2007",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072007",
+    "kelurahan_id": "6206100720073005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30975"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720073006",
+    "nama": "Air Gading",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "16.07.07.2008",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072007",
+    "kelurahan_id": "6206100720073006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30975"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720073007",
+    "nama": "Tirto Raharjo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "16.07.07.2009",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072007",
+    "kelurahan_id": "6206100720073007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30975"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720073008",
+    "nama": "Daya Utama",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "16.07.07.2010",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072007",
+    "kelurahan_id": "6206100720073008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30975"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720073009",
+    "nama": "Daya Makmur",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "16.07.07.2011",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072007",
+    "kelurahan_id": "6206100720073009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30975"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720073010",
+    "nama": "Sido Mulyo 18",
+    "nama_singkat_lain": [
+      "Sidomulyo 18"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "16.07.07.2012",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072007",
+    "kelurahan_id": "6206100720073010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30975"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720073011",
+    "nama": "Sido Rejo",
+    "nama_singkat_lain": [
+      "Sidorejo"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "16.07.07.2013",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072007",
+    "kelurahan_id": "6206100720073011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30975"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720073012",
+    "nama": "Sido Mulyo 20",
+    "nama_singkat_lain": [
+      "Sidomulyo 20"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "16.07.07.2018",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072007",
+    "kelurahan_id": "6206100720073012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30975"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720073013",
+    "nama": "Margo Mulyo 20",
+    "nama_singkat_lain": [
+      "Margomulyo 20"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3013",
+    "kode_kemendagri": "16.07.07.2037",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072007",
+    "kelurahan_id": "6206100720073013",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30975"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720073014",
+    "nama": "Margo Sugihan",
+    "nama_singkat_lain": [
+      "Marga Sugihan"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3014",
+    "kode_kemendagri": "16.07.07.2038",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072007",
+    "kelurahan_id": "6206100720073014",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30975"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720073015",
+    "nama": "Tirta Jaya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3015",
+    "kode_kemendagri": "16.07.07.2042",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072007",
+    "kelurahan_id": "6206100720073015",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30975"
+    ],
+    "rukun_warga": null
+  }
+]

@@ -1,0 +1,148 @@
+[
+  {
+    "id": "6203100520123001",
+    "nama": "Koto Baru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "13.05.12.2001",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031005",
+    "kecamatan_id": "620310052012",
+    "kelurahan_id": "6203100520123001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25573"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100520123002",
+    "nama": "Koto Dalam",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "13.05.12.2002",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031005",
+    "kecamatan_id": "620310052012",
+    "kelurahan_id": "6203100520123002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25573"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100520123003",
+    "nama": "Batu Kalang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "13.05.12.2003",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031005",
+    "kecamatan_id": "620310052012",
+    "kelurahan_id": "6203100520123003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25573"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100520123004",
+    "nama": "Koto Dalam Barat",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "13.05.12.2004",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031005",
+    "kecamatan_id": "620310052012",
+    "kelurahan_id": "6203100520123004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25573"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100520123005",
+    "nama": "Koto Dalam Selatan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "13.05.12.2005",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031005",
+    "kecamatan_id": "620310052012",
+    "kelurahan_id": "6203100520123005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25573"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100520123006",
+    "nama": "Batu Kalang Utara",
+    "nama_singkat_lain": [
+      "Koto Dalam Utara"
+    ],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "13.05.12.2006",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031005",
+    "kecamatan_id": "620310052012",
+    "kelurahan_id": "6203100520123006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25573"
+    ],
+    "rukun_warga": null
+  }
+]

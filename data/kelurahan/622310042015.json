@@ -1,0 +1,376 @@
+[
+  {
+    "id": "6223100420153001",
+    "nama": "Tering Baru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "64.07.19.2001",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231004",
+    "kecamatan_id": "622310042015",
+    "kelurahan_id": "6223100420153001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75760"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100420153002",
+    "nama": "Tering Lama",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "64.07.19.2002",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231004",
+    "kecamatan_id": "622310042015",
+    "kelurahan_id": "6223100420153002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75760"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100420153003",
+    "nama": "Linggang Tering Seberang",
+    "nama_singkat_lain": [
+      "Tering Seberang"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "64.07.19.2003",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231004",
+    "kecamatan_id": "622310042015",
+    "kelurahan_id": "6223100420153003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75760"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100420153004",
+    "nama": "Tukul",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "64.07.19.2004",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231004",
+    "kecamatan_id": "622310042015",
+    "kelurahan_id": "6223100420153004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75760"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100420153005",
+    "nama": "Linggang Kelubaq",
+    "nama_singkat_lain": [
+      "Kelubaq"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "64.07.19.2005",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231004",
+    "kecamatan_id": "622310042015",
+    "kelurahan_id": "6223100420153005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75760"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100420153006",
+    "nama": "Linggang Purworejo",
+    "nama_singkat_lain": [
+      "Purworejo"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "64.07.19.2006",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231004",
+    "kecamatan_id": "622310042015",
+    "kelurahan_id": "6223100420153006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75760"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100420153007",
+    "nama": "Linggang Jelemuq",
+    "nama_singkat_lain": [
+      "Jelemuq"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "64.07.19.2007",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231004",
+    "kecamatan_id": "622310042015",
+    "kelurahan_id": "6223100420153007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75760"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100420153008",
+    "nama": "Kelian Dalam",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "64.07.19.2008",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231004",
+    "kecamatan_id": "622310042015",
+    "kelurahan_id": "6223100420153008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75760"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100420153009",
+    "nama": "Linggang Muara Mujan",
+    "nama_singkat_lain": [
+      "Muara Mujan"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "64.07.19.2009",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231004",
+    "kecamatan_id": "622310042015",
+    "kelurahan_id": "6223100420153009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75760"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100420153010",
+    "nama": "Muyub Ulu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "64.07.19.2010",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231004",
+    "kecamatan_id": "622310042015",
+    "kelurahan_id": "6223100420153010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75760"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100420153011",
+    "nama": "Muyub Aket",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "64.07.19.2011",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231004",
+    "kecamatan_id": "622310042015",
+    "kelurahan_id": "6223100420153011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75760"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100420153012",
+    "nama": "Linggang Muyub Ilir",
+    "nama_singkat_lain": [
+      "Muyub Ilir"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "64.07.19.2013",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231004",
+    "kecamatan_id": "622310042015",
+    "kelurahan_id": "6223100420153012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75760"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100420153013",
+    "nama": "Gabung Baru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3013",
+    "kode_kemendagri": "64.07.19.2014",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231004",
+    "kecamatan_id": "622310042015",
+    "kelurahan_id": "6223100420153013",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75760"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100420153014",
+    "nama": "Linggang Banjarejo",
+    "nama_singkat_lain": [
+      "Banjarejo"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3014",
+    "kode_kemendagri": "64.07.19.2015",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231004",
+    "kecamatan_id": "622310042015",
+    "kelurahan_id": "6223100420153014",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75760"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100420153015",
+    "nama": "Tering Lama Ulu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3015",
+    "kode_kemendagri": "64.07.19.2016",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231004",
+    "kecamatan_id": "622310042015",
+    "kelurahan_id": "6223100420153015",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75760"
+    ],
+    "rukun_warga": null
+  }
+]

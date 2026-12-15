@@ -1,0 +1,250 @@
+[
+  {
+    "id": "6206101120103001",
+    "nama": "Muaralintang Lama",
+    "nama_singkat_lain": [
+      "Muara Lintang Lama"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "16.11.10.2001",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061011",
+    "kecamatan_id": "620610112010",
+    "kelurahan_id": "6206101120103001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "31599"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206101120103002",
+    "nama": "Muaralintang Baru",
+    "nama_singkat_lain": [
+      "Muara Lintang Baru"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "16.11.10.2002",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061011",
+    "kecamatan_id": "620610112010",
+    "kelurahan_id": "6206101120103002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "31599"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206101120103003",
+    "nama": "Tebat Payang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "16.11.10.2003",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061011",
+    "kecamatan_id": "620610112010",
+    "kelurahan_id": "6206101120103003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "31599"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206101120103004",
+    "nama": "Karang Caya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "16.11.10.2004",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061011",
+    "kecamatan_id": "620610112010",
+    "kelurahan_id": "6206101120103004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "31599"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206101120103005",
+    "nama": "Tanjungraya",
+    "nama_singkat_lain": [
+      "Tanjung Raya"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "16.11.10.2005",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061011",
+    "kecamatan_id": "620610112010",
+    "kelurahan_id": "6206101120103005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "31599"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206101120103006",
+    "nama": "Padang Bindu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "16.11.10.2006",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061011",
+    "kecamatan_id": "620610112010",
+    "kelurahan_id": "6206101120103006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "31599"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206101120103007",
+    "nama": "Air Kandis",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "16.11.10.2007",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061011",
+    "kecamatan_id": "620610112010",
+    "kelurahan_id": "6206101120103007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "31599"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206101120103008",
+    "nama": "Lingge",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "16.11.10.2008",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061011",
+    "kecamatan_id": "620610112010",
+    "kelurahan_id": "6206101120103008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "31599"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206101120103009",
+    "nama": "Rantau Dodor",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "16.11.10.2009",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061011",
+    "kecamatan_id": "620610112010",
+    "kelurahan_id": "6206101120103009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "31599"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206101120103010",
+    "nama": "Kungkilan",
+    "nama_singkat_lain": [
+      "Nungkilan"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "16.11.10.2010",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061011",
+    "kecamatan_id": "620610112010",
+    "kelurahan_id": "6206101120103010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "31599"
+    ],
+    "rukun_warga": null
+  }
+]

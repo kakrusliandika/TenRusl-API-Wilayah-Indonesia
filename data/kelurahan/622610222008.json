@@ -1,0 +1,222 @@
+[
+  {
+    "id": "6226102220083001",
+    "nama": "Tabaringan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "73.71.08.1002",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261022",
+    "kecamatan_id": "622610222008",
+    "kelurahan_id": "6226102220083001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90165"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102220083002",
+    "nama": "Patingalloang",
+    "nama_singkat_lain": [
+      "Pattingalloang"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "73.71.08.1003",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261022",
+    "kecamatan_id": "622610222008",
+    "kelurahan_id": "6226102220083002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90161"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102220083003",
+    "nama": "Gusung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "73.71.08.1004",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261022",
+    "kecamatan_id": "622610222008",
+    "kelurahan_id": "6226102220083003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90163"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102220083004",
+    "nama": "Cambaya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "73.71.08.1005",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261022",
+    "kecamatan_id": "622610222008",
+    "kelurahan_id": "6226102220083004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90162"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102220083005",
+    "nama": "Ujung Tanah",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "73.71.08.1006",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261022",
+    "kecamatan_id": "622610222008",
+    "kelurahan_id": "6226102220083005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90164"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102220083006",
+    "nama": "Totaka",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "73.71.08.1009",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261022",
+    "kecamatan_id": "622610222008",
+    "kelurahan_id": "6226102220083006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90165"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102220083007",
+    "nama": "Tamalabba",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "73.71.08.1010",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261022",
+    "kecamatan_id": "622610222008",
+    "kelurahan_id": "6226102220083007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90164"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102220083008",
+    "nama": "Camba Berua",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "73.71.08.1011",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261022",
+    "kecamatan_id": "622610222008",
+    "kelurahan_id": "6226102220083008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90162"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102220083009",
+    "nama": "Patingalloang Baru",
+    "nama_singkat_lain": [
+      "Pattingalloang Baru"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "73.71.08.1012",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261022",
+    "kecamatan_id": "622610222008",
+    "kelurahan_id": "6226102220083009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90161"
+    ],
+    "rukun_warga": null
+  }
+]

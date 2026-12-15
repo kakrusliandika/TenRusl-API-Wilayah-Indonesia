@@ -1,0 +1,228 @@
+[
+  {
+    "id": "6213102120103001",
+    "nama": "Karasak",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "32.73.10.1001",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131021",
+    "kecamatan_id": "621310212010",
+    "kelurahan_id": "6213102120103001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "40243"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213102120103002",
+    "nama": "Nyengseret",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "32.73.10.1002",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131021",
+    "kecamatan_id": "621310212010",
+    "kelurahan_id": "6213102120103002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "40242"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213102120103003",
+    "nama": "Karanganyar",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "32.73.10.1003",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131021",
+    "kecamatan_id": "621310212010",
+    "kelurahan_id": "6213102120103003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "40241"
+    ],
+    "rukun_warga": [
+      {
+        "id": "6213102120103003:rw:01",
+        "kelurahan_id": "6213102120103003",
+        "nomor": "01",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b04-32-73-10-1003",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6213102120103003:rw:02",
+        "kelurahan_id": "6213102120103003",
+        "nomor": "02",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b04-32-73-10-1003",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6213102120103003:rw:03",
+        "kelurahan_id": "6213102120103003",
+        "nomor": "03",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b04-32-73-10-1003",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6213102120103003:rw:04",
+        "kelurahan_id": "6213102120103003",
+        "nomor": "04",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b04-32-73-10-1003",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6213102120103003:rw:05",
+        "kelurahan_id": "6213102120103003",
+        "nomor": "05",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b04-32-73-10-1003",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6213102120103003:rw:06",
+        "kelurahan_id": "6213102120103003",
+        "nomor": "06",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b04-32-73-10-1003",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6213102120103003:rw:07",
+        "kelurahan_id": "6213102120103003",
+        "nomor": "07",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b04-32-73-10-1003",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6213102120103003:rw:08",
+        "kelurahan_id": "6213102120103003",
+        "nomor": "08",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b04-32-73-10-1003",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6213102120103003:rw:09",
+        "kelurahan_id": "6213102120103003",
+        "nomor": "09",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b04-32-73-10-1003",
+        "rukun_tetangga": null
+      }
+    ]
+  },
+  {
+    "id": "6213102120103004",
+    "nama": "Panjunan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "32.73.10.1004",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131021",
+    "kecamatan_id": "621310212010",
+    "kelurahan_id": "6213102120103004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "40242"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213102120103005",
+    "nama": "Cibadak",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "32.73.10.1005",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131021",
+    "kecamatan_id": "621310212010",
+    "kelurahan_id": "6213102120103005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "40241"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213102120103006",
+    "nama": "Pelindung Hewan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "32.73.10.1006",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131021",
+    "kecamatan_id": "621310212010",
+    "kelurahan_id": "6213102120103006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "40243"
+    ],
+    "rukun_warga": null
+  }
+]

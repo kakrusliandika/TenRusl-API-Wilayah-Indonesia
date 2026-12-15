@@ -1,0 +1,254 @@
+[
+  {
+    "id": "6216100120123001",
+    "nama": "Pagerkidul",
+    "nama_singkat_lain": [
+      "Pager Kidul"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "35.01.12.2001",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161001",
+    "kecamatan_id": "621610012012",
+    "kelurahan_id": "6216100120123001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "63573"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216100120123002",
+    "nama": "Pagerlor",
+    "nama_singkat_lain": [
+      "Pager Lor"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "35.01.12.2002",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161001",
+    "kecamatan_id": "621610012012",
+    "kelurahan_id": "6216100120123002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "63573"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216100120123003",
+    "nama": "Sukorejo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "35.01.12.2003",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161001",
+    "kecamatan_id": "621610012012",
+    "kelurahan_id": "6216100120123003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "63573"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216100120123004",
+    "nama": "Sudimoro",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "35.01.12.2004",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161001",
+    "kecamatan_id": "621610012012",
+    "kelurahan_id": "6216100120123004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "63573"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216100120123005",
+    "nama": "Ketanggung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "35.01.12.2005",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161001",
+    "kecamatan_id": "621610012012",
+    "kelurahan_id": "6216100120123005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "63573"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216100120123006",
+    "nama": "Klepu",
+    "nama_singkat_lain": [
+      "Kelepu"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "35.01.12.2006",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161001",
+    "kecamatan_id": "621610012012",
+    "kelurahan_id": "6216100120123006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "63573"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216100120123007",
+    "nama": "Sembowo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "35.01.12.2007",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161001",
+    "kecamatan_id": "621610012012",
+    "kelurahan_id": "6216100120123007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "63573"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216100120123008",
+    "nama": "Karangmulyo",
+    "nama_singkat_lain": [
+      "Karang Mulyo"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "35.01.12.2008",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161001",
+    "kecamatan_id": "621610012012",
+    "kelurahan_id": "6216100120123008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "63573"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216100120123009",
+    "nama": "Gunungrejo",
+    "nama_singkat_lain": [
+      "Gunung Rejo"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "35.01.12.2009",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161001",
+    "kecamatan_id": "621610012012",
+    "kelurahan_id": "6216100120123009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "63573"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216100120123010",
+    "nama": "Sumberejo",
+    "nama_singkat_lain": [
+      "Sumber Rejo"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "35.01.12.2010",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161001",
+    "kecamatan_id": "621610012012",
+    "kelurahan_id": "6216100120123010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "63573"
+    ],
+    "rukun_warga": null
+  }
+]

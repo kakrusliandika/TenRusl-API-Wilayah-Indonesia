@@ -1,0 +1,198 @@
+[
+  {
+    "id": "6221100720033001",
+    "nama": "Telaga Pulang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "62.07.03.2001",
+    "kode_bps": null,
+    "provinsi_id": "6221",
+    "kabupaten_id": "62211007",
+    "kecamatan_id": "622110072003",
+    "kelurahan_id": "6221100720033001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "74261"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6221100720033002",
+    "nama": "Cempaka Baru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "62.07.03.2002",
+    "kode_bps": null,
+    "provinsi_id": "6221",
+    "kabupaten_id": "62211007",
+    "kecamatan_id": "622110072003",
+    "kelurahan_id": "6221100720033002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "74261"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6221100720033003",
+    "nama": "Palingkau",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "62.07.03.2003",
+    "kode_bps": null,
+    "provinsi_id": "6221",
+    "kabupaten_id": "62211007",
+    "kecamatan_id": "622110072003",
+    "kelurahan_id": "6221100720033003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "74261"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6221100720033004",
+    "nama": "Ulak Batu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "62.07.03.2004",
+    "kode_bps": null,
+    "provinsi_id": "6221",
+    "kabupaten_id": "62211007",
+    "kecamatan_id": "622110072003",
+    "kelurahan_id": "6221100720033004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "74261"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6221100720033005",
+    "nama": "Paren",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "62.07.03.2005",
+    "kode_bps": null,
+    "provinsi_id": "6221",
+    "kabupaten_id": "62211007",
+    "kecamatan_id": "622110072003",
+    "kelurahan_id": "6221100720033005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "74261"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6221100720033006",
+    "nama": "Banua Usang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "62.07.03.2006",
+    "kode_bps": null,
+    "provinsi_id": "6221",
+    "kabupaten_id": "62211007",
+    "kecamatan_id": "622110072003",
+    "kelurahan_id": "6221100720033006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "74261"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6221100720033007",
+    "nama": "Sembuluh I",
+    "nama_singkat_lain": [
+      "Satu"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "62.07.03.2013",
+    "kode_bps": null,
+    "provinsi_id": "6221",
+    "kabupaten_id": "62211007",
+    "kecamatan_id": "622110072003",
+    "kelurahan_id": "6221100720033007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "74261"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6221100720033008",
+    "nama": "Sembuluh II",
+    "nama_singkat_lain": [
+      "Dua"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "62.07.03.2014",
+    "kode_bps": null,
+    "provinsi_id": "6221",
+    "kabupaten_id": "62211007",
+    "kecamatan_id": "622110072003",
+    "kelurahan_id": "6221100720033008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "74261"
+    ],
+    "rukun_warga": null
+  }
+]

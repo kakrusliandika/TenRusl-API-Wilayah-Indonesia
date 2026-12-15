@@ -1,0 +1,172 @@
+[
+  {
+    "id": "6213101520213001",
+    "nama": "Majalaya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "32.15.21.2001",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131015",
+    "kecamatan_id": "621310152021",
+    "kelurahan_id": "6213101520213001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "41370"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101520213002",
+    "nama": "Ciranggon",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "32.15.21.2002",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131015",
+    "kecamatan_id": "621310152021",
+    "kelurahan_id": "6213101520213002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "41370"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101520213003",
+    "nama": "Pasirjengkol",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "32.15.21.2003",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131015",
+    "kecamatan_id": "621310152021",
+    "kelurahan_id": "6213101520213003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "41370"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101520213004",
+    "nama": "Sarijaya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "32.15.21.2005",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131015",
+    "kecamatan_id": "621310152021",
+    "kelurahan_id": "6213101520213004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "41370"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101520213005",
+    "nama": "Pasirmulya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "32.15.21.2006",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131015",
+    "kecamatan_id": "621310152021",
+    "kelurahan_id": "6213101520213005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "41370"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101520213006",
+    "nama": "Lemahmulya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "32.15.21.2007",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131015",
+    "kecamatan_id": "621310152021",
+    "kelurahan_id": "6213101520213006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "41370"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101520213007",
+    "nama": "Bangle",
+    "nama_singkat_lain": [
+      "Bengle"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "32.15.21.2008",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131015",
+    "kecamatan_id": "621310152021",
+    "kelurahan_id": "6213101520213007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "41370"
+    ],
+    "rukun_warga": null
+  }
+]

@@ -1,0 +1,430 @@
+[
+  {
+    "id": "6224100320183001",
+    "nama": "Pa' Betung",
+    "nama_singkat_lain": [
+      "Pa Betung"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "65.03.18.2001",
+    "kode_bps": null,
+    "provinsi_id": "6224",
+    "kabupaten_id": "62241003",
+    "kecamatan_id": "622410032018",
+    "kelurahan_id": "6224100320183001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "77459"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6224100320183002",
+    "nama": "Long Sepayang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "65.03.18.2002",
+    "kode_bps": null,
+    "provinsi_id": "6224",
+    "kabupaten_id": "62241003",
+    "kecamatan_id": "622410032018",
+    "kelurahan_id": "6224100320183002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "77459"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6224100320183003",
+    "nama": "Pa' Pawan",
+    "nama_singkat_lain": [
+      "Pa Pawan"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "65.03.18.2003",
+    "kode_bps": null,
+    "provinsi_id": "6224",
+    "kabupaten_id": "62241003",
+    "kecamatan_id": "622410032018",
+    "kelurahan_id": "6224100320183003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "77459"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6224100320183004",
+    "nama": "Pa' Melade",
+    "nama_singkat_lain": [
+      "Pa Melade"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "65.03.18.2004",
+    "kode_bps": null,
+    "provinsi_id": "6224",
+    "kabupaten_id": "62241003",
+    "kecamatan_id": "622410032018",
+    "kelurahan_id": "6224100320183004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "77459"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6224100320183005",
+    "nama": "Pa' Kebuan",
+    "nama_singkat_lain": [
+      "Pa Kebuan"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "65.03.18.2005",
+    "kode_bps": null,
+    "provinsi_id": "6224",
+    "kabupaten_id": "62241003",
+    "kecamatan_id": "622410032018",
+    "kelurahan_id": "6224100320183005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "77459"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6224100320183006",
+    "nama": "Pa' Umung",
+    "nama_singkat_lain": [
+      "Pa Umung"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "65.03.18.2006",
+    "kode_bps": null,
+    "provinsi_id": "6224",
+    "kabupaten_id": "62241003",
+    "kecamatan_id": "622410032018",
+    "kelurahan_id": "6224100320183006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "77459"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6224100320183007",
+    "nama": "Pa' Rangeb",
+    "nama_singkat_lain": [
+      "Pa Rangeb"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "65.03.18.2007",
+    "kode_bps": null,
+    "provinsi_id": "6224",
+    "kabupaten_id": "62241003",
+    "kecamatan_id": "622410032018",
+    "kelurahan_id": "6224100320183007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "77459"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6224100320183008",
+    "nama": "Long Umung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "65.03.18.2008",
+    "kode_bps": null,
+    "provinsi_id": "6224",
+    "kabupaten_id": "62241003",
+    "kecamatan_id": "622410032018",
+    "kelurahan_id": "6224100320183008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "77459"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6224100320183009",
+    "nama": "Long Tenem",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "65.03.18.2009",
+    "kode_bps": null,
+    "provinsi_id": "6224",
+    "kabupaten_id": "62241003",
+    "kecamatan_id": "622410032018",
+    "kelurahan_id": "6224100320183009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "77459"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6224100320183010",
+    "nama": "Long Nuat",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "65.03.18.2010",
+    "kode_bps": null,
+    "provinsi_id": "6224",
+    "kabupaten_id": "62241003",
+    "kecamatan_id": "622410032018",
+    "kelurahan_id": "6224100320183010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "77459"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6224100320183011",
+    "nama": "Pa' Pala",
+    "nama_singkat_lain": [
+      "Pa Pala"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "65.03.18.2011",
+    "kode_bps": null,
+    "provinsi_id": "6224",
+    "kabupaten_id": "62241003",
+    "kecamatan_id": "622410032018",
+    "kelurahan_id": "6224100320183011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "77459"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6224100320183012",
+    "nama": "Sinar Baru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "65.03.18.2012",
+    "kode_bps": null,
+    "provinsi_id": "6224",
+    "kabupaten_id": "62241003",
+    "kecamatan_id": "622410032018",
+    "kelurahan_id": "6224100320183012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "77459"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6224100320183013",
+    "nama": "Pa' Lidung",
+    "nama_singkat_lain": [
+      "Pa Lidung"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3013",
+    "kode_kemendagri": "65.03.18.2013",
+    "kode_bps": null,
+    "provinsi_id": "6224",
+    "kabupaten_id": "62241003",
+    "kecamatan_id": "622410032018",
+    "kelurahan_id": "6224100320183013",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "77459"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6224100320183014",
+    "nama": "Pa' Raye",
+    "nama_singkat_lain": [
+      "Pa Raye"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3014",
+    "kode_kemendagri": "65.03.18.2014",
+    "kode_bps": null,
+    "provinsi_id": "6224",
+    "kabupaten_id": "62241003",
+    "kecamatan_id": "622410032018",
+    "kelurahan_id": "6224100320183014",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "77459"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6224100320183015",
+    "nama": "Bungayan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3015",
+    "kode_kemendagri": "65.03.18.2015",
+    "kode_bps": null,
+    "provinsi_id": "6224",
+    "kabupaten_id": "62241003",
+    "kecamatan_id": "622410032018",
+    "kelurahan_id": "6224100320183015",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "77459"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6224100320183016",
+    "nama": "Wa' Yagung",
+    "nama_singkat_lain": [
+      "Wa Yagung"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3016",
+    "kode_kemendagri": "65.03.18.2016",
+    "kode_bps": null,
+    "provinsi_id": "6224",
+    "kabupaten_id": "62241003",
+    "kecamatan_id": "622410032018",
+    "kelurahan_id": "6224100320183016",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "77459"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6224100320183017",
+    "nama": "Kampung Baru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3017",
+    "kode_kemendagri": "65.03.18.2017",
+    "kode_bps": null,
+    "provinsi_id": "6224",
+    "kabupaten_id": "62241003",
+    "kecamatan_id": "622410032018",
+    "kelurahan_id": "6224100320183017",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "77459"
+    ],
+    "rukun_warga": null
+  }
+]

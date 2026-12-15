@@ -1,0 +1,77 @@
+{
+  "route": "/docs/data-quality/",
+  "locales": {
+    "id": {
+      "title": "Kualitas data",
+      "description": "Periksa kelengkapan dan bukti sumber pada release aktif, tanpa menyamakan keduanya.",
+      "sections": [
+        {
+          "heading": "Versi dan statistik aktif",
+          "body": "Panel di bawah membaca /api/v1/meta untuk version, schema_version, stats, provenance dan official_verification. Angka hanya berlaku untuk release yang sedang dilayani. Status pending bukan approval; keberhasilan HTTP atau checksum tidak membuktikan kesesuaian resmi."
+        },
+        {
+          "heading": "Kelengkapan per field",
+          "body": "Pada /data-quality, coverage dikelompokkan menurut level dan field. total adalah jumlah record pada cakupan itu; filled berarti nilai terisi, bukan verified. null menandakan nilai tidak tersedia dalam record; empty_array berarti array kosong, bukan bukti tidak ada entitas di dunia nyata. not_applicable hanya untuk cakupan yang dinyatakan tidak berlaku."
+        },
+        {
+          "heading": "Bukti dan sumber",
+          "body": "Pisahkan verified, unverified, not_available dan not_applicable; baca scope dan basis laporan sebelum menghitung persentase. Periksa data/registry/sources.json, bukti field-level, tanggal efektif dan riwayat perubahan. Referensi pemerintah, transkripsi pihak ketiga dan kandidat belum ditinjau tidak memiliki status kepercayaan yang sama."
+        },
+        {
+          "heading": "Batasan dan kegagalan",
+          "body": "Kode pos dan RT/RW bergantung pada bukti cakupan; hasil kosong bukan jaminan bahwa wilayah atau kode tidak ada. /data-quality memerlukan release terpin; 503 berarti laporan tidak tersedia, bukan coverage nol. Rekonsiliasi resmi harus membandingkan ID/kode, parent dan pemekaran, bukan hanya jumlah nasional."
+        }
+      ]
+    },
+    "en": {
+      "title": "Data quality",
+      "description": "Inspect completeness and source evidence for the active release without equating them.",
+      "sections": [
+        {
+          "heading": "Active version and statistics",
+          "body": "The panel below reads /api/v1/meta for version, schema_version, stats, provenance and official_verification. Figures describe only the served release. Pending is not approval; HTTP success or a checksum does not establish official parity."
+        },
+        {
+          "heading": "Field completeness",
+          "body": "In /data-quality, coverage is grouped by level and field. total counts records in that scope; filled means populated, not verified. null marks an unavailable record value; empty_array means an empty array, not proof that no real-world entity exists. not_applicable applies only to an explicitly inapplicable scope."
+        },
+        {
+          "heading": "Evidence and sources",
+          "body": "Distinguish verified, unverified, not_available and not_applicable; read the report scope and basis before computing percentages. Review data/registry/sources.json, field-level evidence, effective dates and change history. Government references, third-party transcriptions and unreviewed candidates do not have equivalent trust status."
+        },
+        {
+          "heading": "Limitations and failures",
+          "body": "Postal and RT/RW lookup depends on coverage evidence; an empty result does not prove a region or code does not exist. /data-quality requires a pinned release; 503 means the report is unavailable, not zero coverage. Official reconciliation must compare IDs/codes, parents and boundary changes, not just national totals."
+        }
+      ]
+    },
+    "ar": {
+      "title": "جودة البيانات",
+      "description": "افحص اكتمال البيانات وأدلة المصادر للإصدار النشط دون الخلط بينهما.",
+      "sections": [
+        {
+          "heading": "الإصدار والإحصاءات النشطة",
+          "body": "تقرأ اللوحة أدناه /api/v1/meta للإصدار وschema_version وstats وprovenance وofficial_verification. تصف الأرقام الإصدار المخدوم فقط. حالة pending ليست اعتمادًا؛ نجاح HTTP أو البصمة لا يثبت المطابقة الرسمية."
+        },
+        {
+          "heading": "اكتمال الحقول",
+          "body": "في /data-quality تجمع coverage حسب المستوى والحقل. total عدد السجلات في النطاق؛ filled تعني أن القيمة موجودة لا أنها verified. تشير null إلى قيمة غير متاحة وempty_array إلى مصفوفة فارغة لا إلى انعدام الكيانات في الواقع. تستخدم not_applicable للنطاق المحدد غير المنطبق."
+        },
+        {
+          "heading": "الأدلة والمصادر",
+          "body": "ميّز verified وunverified وnot_available وnot_applicable واقرأ نطاق التقرير وأساسه قبل حساب النسب. راجع data/registry/sources.json وأدلة الحقول والتواريخ الفعلية وسجل التغييرات. لا تتساوى مراجع الحكومة والنقول الخارجية والمرشحون غير المراجعين في الثقة."
+        },
+        {
+          "heading": "القيود والإخفاقات",
+          "body": "يعتمد البحث البريدي وRT/RW على أدلة التغطية؛ النتيجة الفارغة لا تثبت عدم وجود المنطقة أو الرمز. يتطلب /data-quality إصدارًا مثبت البصمة؛ 503 يعني عدم توفر التقرير لا تغطية صفرية. تتطلب المطابقة الرسمية مقارنة المعرّفات والرموز والأصول وتغييرات الحدود لا الإجماليات فقط."
+        }
+      ]
+    }
+  },
+  "feature": "quality",
+  "examples": [
+    "curl.exe \"http://localhost:3000/api/v1/meta\"",
+    "curl.exe \"http://localhost:3000/api/v1/data-quality\"",
+    "curl.exe \"http://localhost:3000/api/v1/versions\""
+  ]
+}

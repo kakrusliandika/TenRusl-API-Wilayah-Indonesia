@@ -1,0 +1,100 @@
+[
+  {
+    "id": "6218100420093001",
+    "nama": "Lape",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "52.04.12.2003",
+    "kode_bps": null,
+    "provinsi_id": "6218",
+    "kabupaten_id": "62181004",
+    "kecamatan_id": "621810042009",
+    "kelurahan_id": "6218100420093001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "84382"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6218100420093002",
+    "nama": "Labuhan Kuris",
+    "nama_singkat_lain": [
+      "Labuan Kuris"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "52.04.12.2005",
+    "kode_bps": null,
+    "provinsi_id": "6218",
+    "kabupaten_id": "62181004",
+    "kecamatan_id": "621810042009",
+    "kelurahan_id": "6218100420093002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "84382"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6218100420093003",
+    "nama": "Dete",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "52.04.12.2006",
+    "kode_bps": null,
+    "provinsi_id": "6218",
+    "kabupaten_id": "62181004",
+    "kecamatan_id": "621810042009",
+    "kelurahan_id": "6218100420093003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "84382"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6218100420093004",
+    "nama": "Hijrah",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "52.04.12.2009",
+    "kode_bps": null,
+    "provinsi_id": "6218",
+    "kabupaten_id": "62181004",
+    "kecamatan_id": "621810042009",
+    "kelurahan_id": "6218100420093004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "84382"
+    ],
+    "rukun_warga": null
+  }
+]

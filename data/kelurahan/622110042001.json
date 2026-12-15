@@ -1,0 +1,122 @@
+[
+  {
+    "id": "6221100420013001",
+    "nama": "Rantau Kujang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "62.04.01.1003",
+    "kode_bps": null,
+    "provinsi_id": "6221",
+    "kabupaten_id": "62211004",
+    "kecamatan_id": "622110042001",
+    "kelurahan_id": "6221100420013001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "73763"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6221100420013002",
+    "nama": "Tampulang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "62.04.01.2001",
+    "kode_bps": null,
+    "provinsi_id": "6221",
+    "kabupaten_id": "62211004",
+    "kecamatan_id": "622110042001",
+    "kelurahan_id": "6221100420013002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "73763"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6221100420013003",
+    "nama": "Rantau Bahuang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "62.04.01.2002",
+    "kode_bps": null,
+    "provinsi_id": "6221",
+    "kabupaten_id": "62211004",
+    "kecamatan_id": "622110042001",
+    "kelurahan_id": "6221100420013003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "73763"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6221100420013004",
+    "nama": "Rangga Ilung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "62.04.01.2004",
+    "kode_bps": null,
+    "provinsi_id": "6221",
+    "kabupaten_id": "62211004",
+    "kecamatan_id": "622110042001",
+    "kelurahan_id": "6221100420013004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "73763"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6221100420013005",
+    "nama": "Tabatan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "62.04.01.2005",
+    "kode_bps": null,
+    "provinsi_id": "6221",
+    "kabupaten_id": "62211004",
+    "kecamatan_id": "622110042001",
+    "kelurahan_id": "6221100420013005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "73763"
+    ],
+    "rukun_warga": null
+  }
+]

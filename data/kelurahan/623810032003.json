@@ -1,0 +1,174 @@
+[
+  {
+    "id": "6238100320033001",
+    "nama": "Bidneu",
+    "nama_singkat_lain": [
+      "Bidnew"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "93.03.03.2003",
+    "kode_bps": null,
+    "provinsi_id": "6238",
+    "kabupaten_id": "62381003",
+    "kecamatan_id": "623810032003",
+    "kelurahan_id": "6238100320033001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99875"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6238100320033002",
+    "nama": "Senggo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "93.03.03.2004",
+    "kode_bps": null,
+    "provinsi_id": "6238",
+    "kabupaten_id": "62381003",
+    "kecamatan_id": "623810032003",
+    "kelurahan_id": "6238100320033002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99875"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6238100320033003",
+    "nama": "Kumasma",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "93.03.03.2005",
+    "kode_bps": null,
+    "provinsi_id": "6238",
+    "kabupaten_id": "62381003",
+    "kecamatan_id": "623810032003",
+    "kelurahan_id": "6238100320033003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99875"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6238100320033004",
+    "nama": "Womin",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "93.03.03.2012",
+    "kode_bps": null,
+    "provinsi_id": "6238",
+    "kabupaten_id": "62381003",
+    "kecamatan_id": "623810032003",
+    "kelurahan_id": "6238100320033004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99875"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6238100320033005",
+    "nama": "Tamanin",
+    "nama_singkat_lain": [
+      "Tamanim"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "93.03.03.2013",
+    "kode_bps": null,
+    "provinsi_id": "6238",
+    "kabupaten_id": "62381003",
+    "kecamatan_id": "623810032003",
+    "kelurahan_id": "6238100320033005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99875"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6238100320033006",
+    "nama": "Epem",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "93.03.03.2014",
+    "kode_bps": null,
+    "provinsi_id": "6238",
+    "kabupaten_id": "62381003",
+    "kecamatan_id": "623810032003",
+    "kelurahan_id": "6238100320033006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99875"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6238100320033007",
+    "nama": "Abau",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "93.03.03.2015",
+    "kode_bps": null,
+    "provinsi_id": "6238",
+    "kabupaten_id": "62381003",
+    "kecamatan_id": "623810032003",
+    "kelurahan_id": "6238100320033007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99875"
+    ],
+    "rukun_warga": null
+  }
+]

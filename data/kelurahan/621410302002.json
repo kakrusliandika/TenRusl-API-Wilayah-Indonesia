@@ -1,0 +1,122 @@
+[
+  {
+    "id": "6214103020023001",
+    "nama": "Wates",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "33.71.02.1003",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141030",
+    "kecamatan_id": "621410302002",
+    "kelurahan_id": "6214103020023001",
+    "luas_wilayah_m2": 1180000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "56113"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214103020023002",
+    "nama": "Potrobangsan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "33.71.02.1004",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141030",
+    "kecamatan_id": "621410302002",
+    "kelurahan_id": "6214103020023002",
+    "luas_wilayah_m2": 1330000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "56116"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214103020023003",
+    "nama": "Kedungsari",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "33.71.02.1005",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141030",
+    "kecamatan_id": "621410302002",
+    "kelurahan_id": "6214103020023003",
+    "luas_wilayah_m2": 1330000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "56114"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214103020023004",
+    "nama": "Kramat Utara",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "33.71.02.1008",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141030",
+    "kecamatan_id": "621410302002",
+    "kelurahan_id": "6214103020023004",
+    "luas_wilayah_m2": 990000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "56115"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214103020023005",
+    "nama": "Kramat Selatan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "33.71.02.1009",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141030",
+    "kecamatan_id": "621410302002",
+    "kelurahan_id": "6214103020023005",
+    "luas_wilayah_m2": 1460000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "56115"
+    ],
+    "rukun_warga": null
+  }
+]

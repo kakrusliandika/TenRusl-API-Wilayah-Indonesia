@@ -1,0 +1,80 @@
+[
+  {
+    "id": "6224100120103001",
+    "nama": "Bunyu Barat",
+    "nama_singkat_lain": [
+      "Pulau Bunyu Barat"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "65.01.10.2001",
+    "kode_bps": null,
+    "provinsi_id": "6224",
+    "kabupaten_id": "62241001",
+    "kecamatan_id": "622410012010",
+    "kelurahan_id": "6224100120103001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "77281"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6224100120103002",
+    "nama": "Bunyu Selatan",
+    "nama_singkat_lain": [
+      "Pulau Bunyu Selatan"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "65.01.10.2002",
+    "kode_bps": null,
+    "provinsi_id": "6224",
+    "kabupaten_id": "62241001",
+    "kecamatan_id": "622410012010",
+    "kelurahan_id": "6224100120103002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "77281"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6224100120103003",
+    "nama": "Bunyu Timur",
+    "nama_singkat_lain": [
+      "Pulau Bunyu Timur"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "65.01.10.2003",
+    "kode_bps": null,
+    "provinsi_id": "6224",
+    "kabupaten_id": "62241001",
+    "kecamatan_id": "622410012010",
+    "kelurahan_id": "6224100120103003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "77281"
+    ],
+    "rukun_warga": null
+  }
+]

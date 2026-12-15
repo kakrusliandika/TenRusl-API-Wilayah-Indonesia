@@ -1,0 +1,172 @@
+[
+  {
+    "id": "6214103320083001",
+    "nama": "Candi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "33.74.08.1001",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141033",
+    "kecamatan_id": "621410332008",
+    "kelurahan_id": "6214103320083001",
+    "luas_wilayah_m2": 660000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "50257"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214103320083002",
+    "nama": "Jatingaleh",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "33.74.08.1002",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141033",
+    "kecamatan_id": "621410332008",
+    "kelurahan_id": "6214103320083002",
+    "luas_wilayah_m2": 1160000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "50254"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214103320083003",
+    "nama": "Kaliwiru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "33.74.08.1003",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141033",
+    "kecamatan_id": "621410332008",
+    "kelurahan_id": "6214103320083003",
+    "luas_wilayah_m2": 510000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "50253"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214103320083004",
+    "nama": "Jomblang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "33.74.08.1004",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141033",
+    "kecamatan_id": "621410332008",
+    "kelurahan_id": "6214103320083004",
+    "luas_wilayah_m2": 1100000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "50256"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214103320083005",
+    "nama": "Karanganyar Gunung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "33.74.08.1005",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141033",
+    "kecamatan_id": "621410332008",
+    "kelurahan_id": "6214103320083005",
+    "luas_wilayah_m2": 1180000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "50255"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214103320083006",
+    "nama": "Tegalsari",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "33.74.08.1006",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141033",
+    "kecamatan_id": "621410332008",
+    "kelurahan_id": "6214103320083006",
+    "luas_wilayah_m2": 1000000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "50614"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214103320083007",
+    "nama": "Wonotinggal",
+    "nama_singkat_lain": [
+      "Wonotingal"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "33.74.08.1007",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141033",
+    "kecamatan_id": "621410332008",
+    "kelurahan_id": "6214103320083007",
+    "luas_wilayah_m2": 790000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "50252"
+    ],
+    "rukun_warga": null
+  }
+]

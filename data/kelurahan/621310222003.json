@@ -1,0 +1,122 @@
+[
+  {
+    "id": "6213102220033001",
+    "nama": "Kalijaga",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "32.74.03.1001",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131022",
+    "kecamatan_id": "621310222003",
+    "kelurahan_id": "6213102220033001",
+    "luas_wilayah_m2": 4650000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "45144"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213102220033002",
+    "nama": "Harjamukti",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "32.74.03.1002",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131022",
+    "kecamatan_id": "621310222003",
+    "kelurahan_id": "6213102220033002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "45143"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213102220033003",
+    "nama": "Kecapi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "32.74.03.1003",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131022",
+    "kecamatan_id": "621310222003",
+    "kelurahan_id": "6213102220033003",
+    "luas_wilayah_m2": 2010000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "45142"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213102220033004",
+    "nama": "Larangan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "32.74.03.1004",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131022",
+    "kecamatan_id": "621310222003",
+    "kelurahan_id": "6213102220033004",
+    "luas_wilayah_m2": 1980000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "45141"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213102220033005",
+    "nama": "Argasunya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "32.74.03.1005",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131022",
+    "kecamatan_id": "621310222003",
+    "kelurahan_id": "6213102220033005",
+    "luas_wilayah_m2": 6750000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "45145"
+    ],
+    "rukun_warga": null
+  }
+]

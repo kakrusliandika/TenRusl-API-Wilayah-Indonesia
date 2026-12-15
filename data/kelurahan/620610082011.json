@@ -1,0 +1,200 @@
+[
+  {
+    "id": "6206100820113001",
+    "nama": "Batu Raja Bungin",
+    "nama_singkat_lain": [
+      "Baturaja Bungin"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "16.08.11.2001",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061008",
+    "kecamatan_id": "620610082011",
+    "kelurahan_id": "6206100820113001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "32387"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100820113002",
+    "nama": "Tulang Bawang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "16.08.11.2002",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061008",
+    "kecamatan_id": "620610082011",
+    "kelurahan_id": "6206100820113002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "32387"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100820113003",
+    "nama": "Sabahlioh",
+    "nama_singkat_lain": [
+      "Sabah Lioh"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "16.08.11.2003",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061008",
+    "kecamatan_id": "620610082011",
+    "kelurahan_id": "6206100820113003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "32387"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100820113004",
+    "nama": "Negeri Ratu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "16.08.11.2004",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061008",
+    "kecamatan_id": "620610082011",
+    "kelurahan_id": "6206100820113004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "32387"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100820113005",
+    "nama": "Peracak",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "16.08.11.2005",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061008",
+    "kecamatan_id": "620610082011",
+    "kelurahan_id": "6206100820113005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "32387"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100820113006",
+    "nama": "Negeri Ratu Baru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "16.08.11.2006",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061008",
+    "kecamatan_id": "620610082011",
+    "kelurahan_id": "6206100820113006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "32387"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100820113007",
+    "nama": "Tunas Peracak",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "16.08.11.2007",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061008",
+    "kecamatan_id": "620610082011",
+    "kelurahan_id": "6206100820113007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "32387"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100820113008",
+    "nama": "Sukabaru",
+    "nama_singkat_lain": [
+      "Suka Baru"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "16.08.11.2008",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061008",
+    "kecamatan_id": "620610082011",
+    "kelurahan_id": "6206100820113008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "32387"
+    ],
+    "rukun_warga": null
+  }
+]

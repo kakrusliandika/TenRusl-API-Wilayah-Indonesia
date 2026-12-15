@@ -1,0 +1,224 @@
+[
+  {
+    "id": "6228100220173001",
+    "nama": "Meluhu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "74.02.25.1003",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281002",
+    "kecamatan_id": "622810022017",
+    "kelurahan_id": "6228100220173001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93472"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100220173002",
+    "nama": "Woerahi",
+    "nama_singkat_lain": [
+      "Weorahi"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "74.02.25.2001",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281002",
+    "kecamatan_id": "622810022017",
+    "kelurahan_id": "6228100220173002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93472"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100220173003",
+    "nama": "Lamelai",
+    "nama_singkat_lain": [
+      "Lamelay"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "74.02.25.2002",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281002",
+    "kecamatan_id": "622810022017",
+    "kelurahan_id": "6228100220173003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93472"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100220173004",
+    "nama": "Ahuhu",
+    "nama_singkat_lain": [
+      "Abuhu"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "74.02.25.2004",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281002",
+    "kecamatan_id": "622810022017",
+    "kelurahan_id": "6228100220173004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93472"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100220173005",
+    "nama": "Tudameaso",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "74.02.25.2005",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281002",
+    "kecamatan_id": "622810022017",
+    "kelurahan_id": "6228100220173005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93472"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100220173006",
+    "nama": "Larowiu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "74.02.25.2006",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281002",
+    "kecamatan_id": "622810022017",
+    "kelurahan_id": "6228100220173006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93472"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100220173007",
+    "nama": "Ahuloa",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "74.02.25.2007",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281002",
+    "kecamatan_id": "622810022017",
+    "kelurahan_id": "6228100220173007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93472"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100220173008",
+    "nama": "Sambasule",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "74.02.25.2008",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281002",
+    "kecamatan_id": "622810022017",
+    "kelurahan_id": "6228100220173008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93472"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100220173009",
+    "nama": "Lalopisi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "74.02.25.2009",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281002",
+    "kecamatan_id": "622810022017",
+    "kelurahan_id": "6228100220173009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93472"
+    ],
+    "rukun_warga": null
+  }
+]

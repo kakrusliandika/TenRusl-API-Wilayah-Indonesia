@@ -1,0 +1,274 @@
+[
+  {
+    "id": "6204100420083001",
+    "nama": "Tagaraja",
+    "nama_singkat_lain": [
+      "Tegaraja"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "14.04.08.1001",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042008",
+    "kelurahan_id": "6204100420083001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29255"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100420083002",
+    "nama": "Amal Bakti",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "14.04.08.1009",
+    "kode_bps": "1403120010",
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042008",
+    "kelurahan_id": "6204100420083002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29255"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100420083003",
+    "nama": "Bandar Sri Gemilang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "14.04.08.1010",
+    "kode_bps": "1403120011",
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042008",
+    "kelurahan_id": "6204100420083003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29255"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100420083004",
+    "nama": "Kuala Selat",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "14.04.08.2002",
+    "kode_bps": "1403120002",
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042008",
+    "kelurahan_id": "6204100420083004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29255"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100420083005",
+    "nama": "Sungaisimbar",
+    "nama_singkat_lain": [
+      "Sungai Simbar"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "14.04.08.2003",
+    "kode_bps": "1403120001",
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042008",
+    "kelurahan_id": "6204100420083005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29255"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100420083006",
+    "nama": "Penjuru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "14.04.08.2004",
+    "kode_bps": "1403120003",
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042008",
+    "kelurahan_id": "6204100420083006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29255"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100420083007",
+    "nama": "Sari Mulia/Mulya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "14.04.08.2005",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042008",
+    "kelurahan_id": "6204100420083007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29255"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100420083008",
+    "nama": "Air Tawar",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "14.04.08.2006",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042008",
+    "kelurahan_id": "6204100420083008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29255"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100420083009",
+    "nama": "Tanjungraja",
+    "nama_singkat_lain": [
+      "Tanjung Raja"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "14.04.08.2007",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042008",
+    "kelurahan_id": "6204100420083009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29255"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100420083010",
+    "nama": "Sungaiteritip",
+    "nama_singkat_lain": [
+      "Sungai Teritip"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "14.04.08.2008",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042008",
+    "kelurahan_id": "6204100420083010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29255"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100420083011",
+    "nama": "Makmur Jaya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "14.04.08.2011",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042008",
+    "kelurahan_id": "6204100420083011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29255"
+    ],
+    "rukun_warga": null
+  }
+]

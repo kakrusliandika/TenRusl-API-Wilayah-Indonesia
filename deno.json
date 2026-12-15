@@ -1,58 +1,29 @@
 {
-  "$schema": "https://deno.land/x/deno/schema.json",
-  "name": "tenrusl-api",
-  "version": "1.0.1",
-  "description": "TenRusl API Wilayah Indonesia - Deno Deployment",
-
+  "$schema": "https://deno.land/x/deno/cli/schemas/config-file.v1.json",
   "tasks": {
-    "dev": "deno run --allow-net --allow-read --allow-env adapters/deno/index.ts",
-    "start": "deno run --allow-net --allow-read --allow-env adapters/deno/index.ts",
-    "deploy": "deployctl deploy --project=tenrusl-api adapters/deno/index.ts"
+    "check": "deno check adapters/deno/index.ts",
+    "dev": "deno run --no-prompt --allow-read=./public --allow-net=0.0.0.0:3000 --allow-env=NODE_ENV,PORT,HOST,TENRUSL_APP_NAME,TENRUSL_VERSION,TENRUSL_DATA_VERSION,TENRUSL_RELEASE_CHECKSUM_SHA256,TENRUSL_PUBLIC_DIR,TENRUSL_DATA_DIR,TENRUSL_MAX_QUERY_LENGTH,TENRUSL_MAX_SEARCH_RESULTS,TENRUSL_TRUSTED_PROXY_CIDRS,TENRUSL_CACHE_ENABLED,TENRUSL_CACHE_TTL,TENRUSL_CACHE_MAX_SIZE,TENRUSL_CACHE_MAX_BYTES,TENRUSL_CORS_ENABLED,TENRUSL_CORS_ORIGINS,TENRUSL_RATE_LIMIT_ENABLED,TENRUSL_RATE_LIMIT_MAX_REQUESTS,TENRUSL_RATE_LIMIT_WINDOW_MS,TENRUSL_RATE_LIMIT_MAX_ENTRIES,TENRUSL_SEARCH_CONCURRENCY,TENRUSL_DOWNLOAD_CONCURRENCY,TENRUSL_LOOKUP_CONCURRENCY,TENRUSL_REQUEST_TIMEOUT_MS,TENRUSL_DOWNLOAD_TIMEOUT_MS adapters/deno/index.ts",
+    "start": "deno run --no-prompt --allow-read=./public --allow-net=0.0.0.0:3000 --allow-env=NODE_ENV,PORT,HOST,TENRUSL_APP_NAME,TENRUSL_VERSION,TENRUSL_DATA_VERSION,TENRUSL_RELEASE_CHECKSUM_SHA256,TENRUSL_PUBLIC_DIR,TENRUSL_DATA_DIR,TENRUSL_MAX_QUERY_LENGTH,TENRUSL_MAX_SEARCH_RESULTS,TENRUSL_TRUSTED_PROXY_CIDRS,TENRUSL_CACHE_ENABLED,TENRUSL_CACHE_TTL,TENRUSL_CACHE_MAX_SIZE,TENRUSL_CACHE_MAX_BYTES,TENRUSL_CORS_ENABLED,TENRUSL_CORS_ORIGINS,TENRUSL_RATE_LIMIT_ENABLED,TENRUSL_RATE_LIMIT_MAX_REQUESTS,TENRUSL_RATE_LIMIT_WINDOW_MS,TENRUSL_RATE_LIMIT_MAX_ENTRIES,TENRUSL_SEARCH_CONCURRENCY,TENRUSL_DOWNLOAD_CONCURRENCY,TENRUSL_LOOKUP_CONCURRENCY,TENRUSL_REQUEST_TIMEOUT_MS,TENRUSL_DOWNLOAD_TIMEOUT_MS adapters/deno/index.ts",
+    "deploy": "deno eval \"console.error('TenRusl: remote Deno deployment is not configured; use deno task start on a validated host'); Deno.exit(1)\"",
+    "prepare": "npm run frontend:build"
   },
-
-  "imports": {
-    "@std/": "https://deno.land/std@0.224.0/",
-    "@std/fs": "https://deno.land/std@0.224.0/fs/mod.ts",
-    "@std/path": "https://deno.land/std@0.224.0/path/mod.ts",
-    "@std/http": "https://deno.land/std@0.224.0/http/mod.ts"
-  },
-
   "compilerOptions": {
-    "allowJs": true,
-    "allowSyntheticDefaultImports": true,
-    "esModuleInterop": true,
     "strict": true,
-    "lib": ["deno.ns", "deno.window"],
-    "types": ["deno"]
+    "lib": [
+      "deno.ns",
+      "deno.window"
+    ]
   },
-
-  "lint": {
-    "rules": {
-      "tags": ["recommended"]
-    }
-  },
-
+  "nodeModulesDir": "none",
   "fmt": {
-    "options": {
-      "useTabs": false,
-      "indentWidth": 2,
-      "lineWidth": 100,
-      "proseWrap": "preserve"
-    }
+    "useTabs": false,
+    "indentWidth": 2,
+    "lineWidth": 100,
+    "proseWrap": "preserve"
   },
-
-  "nodeModulesDir": false,
-
-  "publish": {
+  "lint": {
     "include": [
-      "adapters/deno/",
-      "src/core/",
-      "public/"
-    ],
-    "exclude": [
-      "node_modules/",
-      ".git/",
-      "*.md"
+      "adapters/deno/"
     ]
   }
 }

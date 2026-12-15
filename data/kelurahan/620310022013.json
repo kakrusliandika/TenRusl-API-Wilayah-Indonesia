@@ -1,0 +1,124 @@
+[
+  {
+    "id": "6203100220133001",
+    "nama": "Rangkiang Luluih",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "13.02.18.2001",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031002",
+    "kecamatan_id": "620310022013",
+    "kelurahan_id": "6203100220133001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "27374"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100220133002",
+    "nama": "Batu Bajanjang",
+    "nama_singkat_lain": [
+      "Batu Banjajang"
+    ],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "13.02.18.2002",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031002",
+    "kecamatan_id": "620310022013",
+    "kelurahan_id": "6203100220133002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "27374"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100220133003",
+    "nama": "Garabak Data",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "13.02.18.2003",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031002",
+    "kecamatan_id": "620310022013",
+    "kelurahan_id": "6203100220133003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "27374"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100220133004",
+    "nama": "Tanjung Balik Sumiso",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "13.02.18.2004",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031002",
+    "kecamatan_id": "620310022013",
+    "kelurahan_id": "6203100220133004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "27374"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100220133005",
+    "nama": "Simanau",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "13.02.18.2005",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031002",
+    "kecamatan_id": "620310022013",
+    "kelurahan_id": "6203100220133005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "27374"
+    ],
+    "rukun_warga": null
+  }
+]

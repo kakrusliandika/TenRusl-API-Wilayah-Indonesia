@@ -1,0 +1,104 @@
+[
+  {
+    "id": "6206101420163001",
+    "nama": "Sri Mulya",
+    "nama_singkat_lain": [
+      "Srimulyo"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "16.71.16.1001",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061014",
+    "kecamatan_id": "620610142016",
+    "kelurahan_id": "6206101420163001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30162"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206101420163002",
+    "nama": "Sukamulya",
+    "nama_singkat_lain": [
+      "Suka Mulya"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "16.71.16.1002",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061014",
+    "kecamatan_id": "620610142016",
+    "kelurahan_id": "6206101420163002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30161"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206101420163003",
+    "nama": "Lebong/Lebung Gajah",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "16.71.16.1003",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061014",
+    "kecamatan_id": "620610142016",
+    "kelurahan_id": "6206101420163003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30161"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206101420163004",
+    "nama": "Karya Mulia",
+    "nama_singkat_lain": [
+      "Karya Mulya"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "16.71.16.1005",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061014",
+    "kecamatan_id": "620610142016",
+    "kelurahan_id": "6206101420163004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30161"
+    ],
+    "rukun_warga": null
+  }
+]

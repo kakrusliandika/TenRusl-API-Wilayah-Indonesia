@@ -1,0 +1,424 @@
+[
+  {
+    "id": "6214102620103001",
+    "nama": "Sragi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "33.26.10.1017",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141026",
+    "kecamatan_id": "621410262010",
+    "kelurahan_id": "6214102620103001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "51155"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214102620103002",
+    "nama": "Ketanonageng",
+    "nama_singkat_lain": [
+      "Ketanon Ageng"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "33.26.10.2001",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141026",
+    "kecamatan_id": "621410262010",
+    "kelurahan_id": "6214102620103002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "51155"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214102620103003",
+    "nama": "Mrican",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "33.26.10.2002",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141026",
+    "kecamatan_id": "621410262010",
+    "kelurahan_id": "6214102620103003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "51155"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214102620103004",
+    "nama": "Bulaksari",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "33.26.10.2003",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141026",
+    "kecamatan_id": "621410262010",
+    "kelurahan_id": "6214102620103004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "51155"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214102620103005",
+    "nama": "Sumubkidul",
+    "nama_singkat_lain": [
+      "Sumub Kidul"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "33.26.10.2004",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141026",
+    "kecamatan_id": "621410262010",
+    "kelurahan_id": "6214102620103005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "51155"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214102620103006",
+    "nama": "Kalijambe",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "33.26.10.2005",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141026",
+    "kecamatan_id": "621410262010",
+    "kelurahan_id": "6214102620103006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "51155"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214102620103007",
+    "nama": "Sumublor",
+    "nama_singkat_lain": [
+      "Sumub Lor"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "33.26.10.2006",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141026",
+    "kecamatan_id": "621410262010",
+    "kelurahan_id": "6214102620103007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "51155"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214102620103008",
+    "nama": "Krasakageng",
+    "nama_singkat_lain": [
+      "Krsakageng"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "33.26.10.2007",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141026",
+    "kecamatan_id": "621410262010",
+    "kelurahan_id": "6214102620103008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "51155"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214102620103009",
+    "nama": "Sijeruk",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "33.26.10.2008",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141026",
+    "kecamatan_id": "621410262010",
+    "kelurahan_id": "6214102620103009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "51155"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214102620103010",
+    "nama": "Tegalsuruh",
+    "nama_singkat_lain": [
+      "Tegal Suruh"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "33.26.10.2009",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141026",
+    "kecamatan_id": "621410262010",
+    "kelurahan_id": "6214102620103010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "51155"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214102620103011",
+    "nama": "Bulakpelem",
+    "nama_singkat_lain": [
+      "Bulak Pelem"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "33.26.10.2010",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141026",
+    "kecamatan_id": "621410262010",
+    "kelurahan_id": "6214102620103011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "51155"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214102620103012",
+    "nama": "Gebangkerep",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "33.26.10.2011",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141026",
+    "kecamatan_id": "621410262010",
+    "kelurahan_id": "6214102620103012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "51155"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214102620103013",
+    "nama": "Porworejo",
+    "nama_singkat_lain": [
+      "Purworejo"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3013",
+    "kode_kemendagri": "33.26.10.2012",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141026",
+    "kecamatan_id": "621410262010",
+    "kelurahan_id": "6214102620103013",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "51155"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214102620103014",
+    "nama": "Kedungjaran",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3014",
+    "kode_kemendagri": "33.26.10.2013",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141026",
+    "kecamatan_id": "621410262010",
+    "kelurahan_id": "6214102620103014",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "51155"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214102620103015",
+    "nama": "Klunjukan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3015",
+    "kode_kemendagri": "33.26.10.2014",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141026",
+    "kecamatan_id": "621410262010",
+    "kelurahan_id": "6214102620103015",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "51155"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214102620103016",
+    "nama": "Tegalontar",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3016",
+    "kode_kemendagri": "33.26.10.2015",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141026",
+    "kecamatan_id": "621410262010",
+    "kelurahan_id": "6214102620103016",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "51155"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214102620103017",
+    "nama": "Purwodadi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3017",
+    "kode_kemendagri": "33.26.10.2016",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141026",
+    "kecamatan_id": "621410262010",
+    "kelurahan_id": "6214102620103017",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "51155"
+    ],
+    "rukun_warga": null
+  }
+]

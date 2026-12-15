@@ -1,0 +1,148 @@
+[
+  {
+    "id": "6230100320133001",
+    "nama": "Pananekeng",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "71.03.23.1001",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301003",
+    "kecamatan_id": "623010032013",
+    "kelurahan_id": "6230100320133001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95811"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230100320133002",
+    "nama": "Angges",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "71.03.23.1002",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301003",
+    "kecamatan_id": "623010032013",
+    "kelurahan_id": "6230100320133002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95817"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230100320133003",
+    "nama": "Kolongan Mitung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "71.03.23.1003",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301003",
+    "kecamatan_id": "623010032013",
+    "kelurahan_id": "6230100320133003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95817"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230100320133004",
+    "nama": "Kolongan Beha",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "71.03.23.1004",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301003",
+    "kecamatan_id": "623010032013",
+    "kelurahan_id": "6230100320133004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95818"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230100320133005",
+    "nama": "Kolongan Beha Baru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "71.03.23.1005",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301003",
+    "kecamatan_id": "623010032013",
+    "kelurahan_id": "6230100320133005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95815"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230100320133006",
+    "nama": "Kolongan Akembawi",
+    "nama_singkat_lain": [
+      "Akembawi"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "71.03.23.1006",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301003",
+    "kecamatan_id": "623010032013",
+    "kelurahan_id": "6230100320133006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95818"
+    ],
+    "rukun_warga": null
+  }
+]

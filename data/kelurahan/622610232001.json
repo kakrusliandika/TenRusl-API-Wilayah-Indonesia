@@ -1,0 +1,100 @@
+[
+  {
+    "id": "6226102320013001",
+    "nama": "Lompoe",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "73.72.01.1004",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261023",
+    "kecamatan_id": "622610232001",
+    "kelurahan_id": "6226102320013001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91125"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102320013002",
+    "nama": "WT. Bacukiki",
+    "nama_singkat_lain": [
+      "Wattang Bacukiki"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "73.72.01.1005",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261023",
+    "kecamatan_id": "622610232001",
+    "kelurahan_id": "6226102320013002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91121"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102320013003",
+    "nama": "Lemoe",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "73.72.01.1009",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261023",
+    "kecamatan_id": "622610232001",
+    "kelurahan_id": "6226102320013003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91121"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102320013004",
+    "nama": "Galung Maloang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "73.72.01.1010",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261023",
+    "kecamatan_id": "622610232001",
+    "kelurahan_id": "6226102320013004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91121"
+    ],
+    "rukun_warga": null
+  }
+]

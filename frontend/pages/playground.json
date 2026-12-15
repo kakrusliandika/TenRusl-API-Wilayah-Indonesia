@@ -1,0 +1,48 @@
+{
+  "route": "/playground/",
+  "locales": {
+    "id": {
+      "title": "API Playground",
+      "description": "Jelajahi wilayah, susun request GET, atau cari nama dan kode. Periksa hasil API dalam satu response viewer.",
+      "sections": [
+        {
+          "heading": "1. Pilih mode",
+          "body": "Region Explorer mengikuti empat level wilayah. Kabupaten Bogor (62131001) dan Kota Bogor (62131019) dibedakan menurut jenis; ID tetap menjadi nilai pilihan. Request Builder memakai parameter OpenAPI. Search memiliki filter provinsi sendiri dan dapat mencari secara nasional."
+        },
+        {
+          "heading": "2. Baca hasil",
+          "body": "Viewer menampilkan operasi terakhir yang dimulai, URL aktual, status HTTP, durasi, ukuran body dan JSON jika tersedia, termasuk error. Batalkan menghentikan request aktif; reset hanya mengatur ulang Request Builder. Perubahan bahasa mempertahankan pilihan dan input; respons sebelumnya tetap dalam bahasa asalnya. File besar tersedia melalui Unduhan; ekstensi tertentu membutuhkan release terpin."
+        }
+      ]
+    },
+    "en": {
+      "title": "API Playground",
+      "description": "Explore regions, compose GET requests, or search by name and code. Inspect API results in one response viewer.",
+      "sections": [
+        {
+          "heading": "1. Choose an operation",
+          "body": "Region Explorer follows four region levels. Bogor Regency (62131001) and Bogor City (62131019) are distinguished by type; the ID remains the option value. Request Builder uses OpenAPI parameters. Search has its own province filter and can search nationally."
+        },
+        {
+          "heading": "2. Inspect the result",
+          "body": "The viewer shows the most recently started operation, actual URL, HTTP status, duration, body size and JSON when available, including errors. Cancel stops active requests; reset only resets Request Builder. Language changes preserve selections and inputs; previous responses remain in their original language. Use Downloads for large files; some extensions require a pinned release."
+        }
+      ]
+    },
+    "ar": {
+      "title": "ساحة تجربة API",
+      "description": "استكشف المناطق أو أنشئ طلب GET أو ابحث بالاسم والرمز. افحص نتائج الواجهة في عارض استجابة واحد.",
+      "sections": [
+        {
+          "heading": "١. اختر العملية",
+          "body": "يتبع مستكشف المناطق المستويات الأربعة. يتم التمييز بين مقاطعة Bogor (62131001) ومدينة Bogor (62131019) حسب النوع؛ يبقى المعرف قيمة الخيار. يستخدم منشئ الطلب معاملات OpenAPI. للبحث مرشح محافظة مستقل ويمكن البحث على المستوى الوطني."
+        },
+        {
+          "heading": "٢. افحص النتيجة",
+          "body": "يعرض العارض آخر عملية بدأت، والعنوان الفعلي وحالة HTTP والمدة وحجم النص وJSON عند توفره، بما في ذلك الأخطاء. يوقف الإلغاء الطلبات النشطة؛ وتعيد إعادة الضبط منشئ الطلب فقط. يحافظ تغيير اللغة على الاختيارات والمدخلات وتبقى الاستجابات السابقة بلغتها الأصلية. استخدم التنزيلات للملفات الكبيرة؛ تتطلب بعض الامتدادات إصدارًا مثبت البصمة."
+        }
+      ]
+    }
+  },
+  "feature": "playground"
+}

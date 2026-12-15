@@ -1,0 +1,172 @@
+[
+  {
+    "id": "6222100920083001",
+    "nama": "Madang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "63.09.08.2001",
+    "kode_bps": null,
+    "provinsi_id": "6222",
+    "kabupaten_id": "62221009",
+    "kecamatan_id": "622210092008",
+    "kelurahan_id": "6222100920083001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "71555"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6222100920083002",
+    "nama": "Tanta Ringin",
+    "nama_singkat_lain": [
+      "Tantaringin"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "63.09.08.2002",
+    "kode_bps": null,
+    "provinsi_id": "6222",
+    "kabupaten_id": "62221009",
+    "kecamatan_id": "622210092008",
+    "kelurahan_id": "6222100920083002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "71555"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6222100920083003",
+    "nama": "Murung Karangan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "63.09.08.2003",
+    "kode_bps": null,
+    "provinsi_id": "6222",
+    "kabupaten_id": "62221009",
+    "kecamatan_id": "622210092008",
+    "kelurahan_id": "6222100920083003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "71555"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6222100920083004",
+    "nama": "Padangin",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "63.09.08.2004",
+    "kode_bps": null,
+    "provinsi_id": "6222",
+    "kabupaten_id": "62221009",
+    "kecamatan_id": "622210092008",
+    "kelurahan_id": "6222100920083004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "71555"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6222100920083005",
+    "nama": "Manduin",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "63.09.08.2005",
+    "kode_bps": null,
+    "provinsi_id": "6222",
+    "kabupaten_id": "62221009",
+    "kecamatan_id": "622210092008",
+    "kelurahan_id": "6222100920083005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "71555"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6222100920083006",
+    "nama": "Mantuil",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "63.09.08.2006",
+    "kode_bps": null,
+    "provinsi_id": "6222",
+    "kabupaten_id": "62221009",
+    "kecamatan_id": "622210092008",
+    "kelurahan_id": "6222100920083006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "71555"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6222100920083007",
+    "nama": "Harus",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "63.09.08.2007",
+    "kode_bps": null,
+    "provinsi_id": "6222",
+    "kabupaten_id": "62221009",
+    "kecamatan_id": "622210092008",
+    "kelurahan_id": "6222100920083007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "71555"
+    ],
+    "rukun_warga": null
+  }
+]

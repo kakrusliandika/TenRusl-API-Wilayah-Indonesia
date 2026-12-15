@@ -1,0 +1,122 @@
+[
+  {
+    "id": "6208101420113001",
+    "nama": "Tanjung Senang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "18.71.11.1001",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081014",
+    "kecamatan_id": "620810142011",
+    "kelurahan_id": "6208101420113001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "35141"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208101420113002",
+    "nama": "Way Kandis",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "18.71.11.1002",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081014",
+    "kecamatan_id": "620810142011",
+    "kelurahan_id": "6208101420113002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "35143"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208101420113003",
+    "nama": "Labuhan Dalam",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "18.71.11.1003",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081014",
+    "kecamatan_id": "620810142011",
+    "kelurahan_id": "6208101420113003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "35142"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208101420113004",
+    "nama": "Perumnas Way Kandis",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "18.71.11.1004",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081014",
+    "kecamatan_id": "620810142011",
+    "kelurahan_id": "6208101420113004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "35141"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208101420113005",
+    "nama": "Pematang Wangi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "18.71.11.1005",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081014",
+    "kecamatan_id": "620810142011",
+    "kelurahan_id": "6208101420113005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "35141"
+    ],
+    "rukun_warga": null
+  }
+]

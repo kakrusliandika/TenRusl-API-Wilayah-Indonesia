@@ -1,0 +1,209 @@
+[
+  {
+    "id": "6213102420073001",
+    "nama": "Cipayung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "32.76.07.1001",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131024",
+    "kecamatan_id": "621310242007",
+    "kelurahan_id": "6213102420073001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16437"
+    ],
+    "rukun_warga": [
+      {
+        "id": "6213102420073001:rw:09",
+        "kelurahan_id": "6213102420073001",
+        "nomor": "09",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b03-32-76-07-1001",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6213102420073001:rw:10",
+        "kelurahan_id": "6213102420073001",
+        "nomor": "10",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b03-32-76-07-1001",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6213102420073001:rw:11",
+        "kelurahan_id": "6213102420073001",
+        "nomor": "11",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b03-32-76-07-1001",
+        "rukun_tetangga": null
+      }
+    ]
+  },
+  {
+    "id": "6213102420073002",
+    "nama": "Cipayung Jaya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "32.76.07.1002",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131024",
+    "kecamatan_id": "621310242007",
+    "kelurahan_id": "6213102420073002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16437"
+    ],
+    "rukun_warga": [
+      {
+        "id": "6213102420073002:rw:01",
+        "kelurahan_id": "6213102420073002",
+        "nomor": "01",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b03-32-76-07-1002",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6213102420073002:rw:03",
+        "kelurahan_id": "6213102420073002",
+        "nomor": "03",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b03-32-76-07-1002",
+        "rukun_tetangga": null
+      }
+    ]
+  },
+  {
+    "id": "6213102420073003",
+    "nama": "Ratu Jaya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "32.76.07.1003",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131024",
+    "kecamatan_id": "621310242007",
+    "kelurahan_id": "6213102420073003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16439"
+    ],
+    "rukun_warga": [
+      {
+        "id": "6213102420073003:rw:05",
+        "kelurahan_id": "6213102420073003",
+        "nomor": "05",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b03-32-76-07-1003",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6213102420073003:rw:06",
+        "kelurahan_id": "6213102420073003",
+        "nomor": "06",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b03-32-76-07-1003",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6213102420073003:rw:07",
+        "kelurahan_id": "6213102420073003",
+        "nomor": "07",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b03-32-76-07-1003",
+        "rukun_tetangga": null
+      }
+    ]
+  },
+  {
+    "id": "6213102420073004",
+    "nama": "Bojong Pondok Terong",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "32.76.07.1004",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131024",
+    "kecamatan_id": "621310242007",
+    "kelurahan_id": "6213102420073004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16436"
+    ],
+    "rukun_warga": [
+      {
+        "id": "6213102420073004:rw:01",
+        "kelurahan_id": "6213102420073004",
+        "nomor": "01",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b03-32-76-07-1004",
+        "rukun_tetangga": null
+      }
+    ]
+  },
+  {
+    "id": "6213102420073005",
+    "nama": "Pondok Jaya",
+    "nama_singkat_lain": [
+      "Pondokjaya"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "32.76.07.1005",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131024",
+    "kecamatan_id": "621310242007",
+    "kelurahan_id": "6213102420073005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16438"
+    ],
+    "rukun_warga": null
+  }
+]

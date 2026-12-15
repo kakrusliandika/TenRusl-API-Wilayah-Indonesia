@@ -1,0 +1,122 @@
+[
+  {
+    "id": "6237100720023001",
+    "nama": "Warsa",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "91.19.02.2003",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371007",
+    "kecamatan_id": "623710072002",
+    "kelurahan_id": "6237100720023001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98582"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100720023002",
+    "nama": "Warbor",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "91.19.02.2008",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371007",
+    "kecamatan_id": "623710072002",
+    "kelurahan_id": "6237100720023002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98582"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100720023003",
+    "nama": "Kobari Jaya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "91.19.02.2009",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371007",
+    "kecamatan_id": "623710072002",
+    "kelurahan_id": "6237100720023003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98582"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100720023004",
+    "nama": "Fanjur",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "91.19.02.2010",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371007",
+    "kecamatan_id": "623710072002",
+    "kelurahan_id": "6237100720023004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98582"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100720023005",
+    "nama": "Puweri",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "91.19.02.2015",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371007",
+    "kecamatan_id": "623710072002",
+    "kelurahan_id": "6237100720023005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98582"
+    ],
+    "rukun_warga": null
+  }
+]

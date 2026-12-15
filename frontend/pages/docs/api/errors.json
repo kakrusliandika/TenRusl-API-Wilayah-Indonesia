@@ -1,0 +1,77 @@
+{
+  "route": "/docs/api/errors/",
+  "locales": {
+    "id": {
+      "title": "Referensi Error API",
+      "description": "Tangani status HTTP dan error.code secara terstruktur tanpa mengandalkan teks pesan.",
+      "sections": [
+        {
+          "heading": "Envelope dan status",
+          "body": "Success response JSON memiliki success=true, meta, total dan data. Error dari core memiliki success=false dan error berisi code, message, field opsional serta hint opsional. Teks message/hint dilokalkan; gunakan code untuk logika. HTTP status tetap otoritatif: health yang degraded dapat berstatus 503 meski memakai success envelope."
+        },
+        {
+          "heading": "Kesalahan request (4xx)",
+          "body": "400: VALIDATION_ERROR, MISSING_PARAMETER atau INVALID_PARAMETER; 404: NOT_FOUND; 405: METHOD_NOT_ALLOWED (periksa Allow); 413: PAYLOAD_TOO_LARGE pada batas request core; 429: RATE_LIMITED. Perbaiki parameter/metode pada 400/405 dan jangan retry tanpa perubahan. Proxy dapat mengembalikan format/status berbeda."
+        },
+        {
+          "heading": "Rate limit dan server error",
+          "body": "429 adalah rate limit berbobot per instance; hormati Retry-After (detik pada core) jika ada. 500 INTERNAL_ERROR berarti kegagalan internal; 503 SERVICE_UNAVAILABLE mencakup storage, integrity, extension, deadline atau concurrency saturation. Gunakan backoff terbatas dengan jitter untuk GET yang dapat diulang; jangan retry pembatalan pengguna."
+        },
+        {
+          "heading": "Penanganan di Playground",
+          "body": "Tampilkan HTTP status, body JSON error jika valid, dan pesan fallback untuk network/non-JSON/timeout. Raw body harus ditampilkan sebagai teks, bukan HTML; batasi ukuran dan jangan log token. HEAD dan 304 tidak memiliki body. Untuk GET download, kegagalan stream setelah 200 tetap harus dianggap gagal."
+        }
+      ]
+    },
+    "en": {
+      "title": "API Error Reference",
+      "description": "Handle HTTP status and error.code structurally rather than relying on message text.",
+      "sections": [
+        {
+          "heading": "Envelope and status",
+          "body": "JSON success responses have success=true, meta, total and data. Core errors have success=false and error with code, message, optional field and optional hint. Messages/hints are localized; use code for logic. HTTP status is authoritative: degraded health may be 503 despite using a success envelope."
+        },
+        {
+          "heading": "Request errors (4xx)",
+          "body": "400: VALIDATION_ERROR, MISSING_PARAMETER or INVALID_PARAMETER; 404: NOT_FOUND; 405: METHOD_NOT_ALLOWED (inspect Allow); 413: PAYLOAD_TOO_LARGE at core request limits; 429: RATE_LIMITED. Correct parameters/method on 400/405; do not retry unchanged. Proxies may return different formats/statuses."
+        },
+        {
+          "heading": "Rate limits and server errors",
+          "body": "429 is a weighted per-instance rate limit; respect Retry-After (seconds in the core) when present. 500 INTERNAL_ERROR indicates internal failure; 503 SERVICE_UNAVAILABLE covers storage, integrity, extension, deadline or concurrency saturation. Use bounded backoff with jitter for retryable GETs; do not retry user cancellation."
+        },
+        {
+          "heading": "Playground handling",
+          "body": "Display HTTP status, JSON error body when valid, and fallback messages for network/non-JSON/timeout. Render raw bodies as text, not HTML; bound size and never log tokens. HEAD and 304 have no body. A download stream failure after 200 still counts as failure."
+        }
+      ]
+    },
+    "ar": {
+      "title": "مرجع أخطاء API",
+      "description": "عالج حالة HTTP وerror.code بصورة منظمة بدل الاعتماد على نص الرسالة.",
+      "sections": [
+        {
+          "heading": "الغلاف والحالة",
+          "body": "تتضمن استجابة نجاح JSON الحقول success=true وmeta وtotal وdata. تتضمن أخطاء النواة success=false وerror مع code وmessage وfield وhint الاختياريين. الرسائل مترجمة؛ استخدم code للمنطق. حالة HTTP هي المرجع؛ قد تكون health المتدهورة 503 رغم غلاف النجاح."
+        },
+        {
+          "heading": "أخطاء الطلب (4xx)",
+          "body": "400: VALIDATION_ERROR أو MISSING_PARAMETER أو INVALID_PARAMETER؛ 404: NOT_FOUND؛ 405: METHOD_NOT_ALLOWED (افحص Allow)؛ 413: PAYLOAD_TOO_LARGE عند حدود النواة؛ 429: RATE_LIMITED. صحح المعاملات أو الطريقة في 400 و405 ولا تعد الطلب دون تغيير. قد يعيد الوكيل صيغًا أو حالات مختلفة."
+        },
+        {
+          "heading": "حدود المعدل وأخطاء الخادم",
+          "body": "429 حد موزون لكل مثيل؛ احترم Retry-After (بالثواني في النواة) عند وجوده. يدل 500 INTERNAL_ERROR على خطأ داخلي؛ ويشمل 503 SERVICE_UNAVAILABLE التخزين والسلامة والإضافات والمهلة أو امتلاء التزامن. استخدم تراجعًا محدودًا مع تفاوت زمني لطلبات GET القابلة للتكرار؛ لا تعد الطلب الملغى من المستخدم."
+        },
+        {
+          "heading": "المعالجة في ساحة التجربة",
+          "body": "اعرض حالة HTTP وجسم خطأ JSON إن كان صالحًا ورسالة بديلة لأخطاء الشبكة أو الصيغة أو المهلة. اعرض الجسم الخام كنص لا HTML وحد حجمه ولا تسجل الرموز السرية. لا يحتوي HEAD أو 304 على جسم. يعد فشل بث التنزيل بعد 200 فشلًا."
+        }
+      ]
+    }
+  },
+  "examples": [
+    "curl.exe -i \"http://localhost:3000/api/v1/provinsi?lang=xx\"",
+    "curl.exe -i \"http://localhost:3000/api/v1/kabupaten\"",
+    "curl.exe -i \"http://localhost:3000/api/v1/provinsi/6299\"",
+    "curl.exe -i -X POST \"http://localhost:3000/api/v1/provinsi\""
+  ]
+}

@@ -1,0 +1,172 @@
+[
+  {
+    "id": "6219100220183001",
+    "nama": "Neke",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "53.02.18.2001",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191002",
+    "kecamatan_id": "621910022018",
+    "kelurahan_id": "6219100220183001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85583"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100220183002",
+    "nama": "Pene Utara",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "53.02.18.2002",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191002",
+    "kecamatan_id": "621910022018",
+    "kelurahan_id": "6219100220183002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85583"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100220183003",
+    "nama": "Noenoni",
+    "nama_singkat_lain": [
+      "Noe Noni"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "53.02.18.2003",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191002",
+    "kecamatan_id": "621910022018",
+    "kelurahan_id": "6219100220183003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85583"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100220183004",
+    "nama": "Hoi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "53.02.18.2004",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191002",
+    "kecamatan_id": "621910022018",
+    "kelurahan_id": "6219100220183004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85583"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100220183005",
+    "nama": "Niki Niki Un",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "53.02.18.2005",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191002",
+    "kecamatan_id": "621910022018",
+    "kelurahan_id": "6219100220183005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85583"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100220183006",
+    "nama": "Oenino",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "53.02.18.2006",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191002",
+    "kecamatan_id": "621910022018",
+    "kelurahan_id": "6219100220183006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85583"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100220183007",
+    "nama": "Abi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "53.02.18.2007",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191002",
+    "kecamatan_id": "621910022018",
+    "kelurahan_id": "6219100220183007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85583"
+    ],
+    "rukun_warga": null
+  }
+]

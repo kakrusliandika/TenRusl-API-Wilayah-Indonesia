@@ -1,0 +1,122 @@
+[
+  {
+    "id": "6236100320333001",
+    "nama": "Dirwemna",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "95.03.33.2001",
+    "kode_bps": null,
+    "provinsi_id": "6236",
+    "kabupaten_id": "62361003",
+    "kecamatan_id": "623610032033",
+    "kelurahan_id": "6236100320333001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99752"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6236100320333002",
+    "nama": "Aksal",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "95.03.33.2002",
+    "kode_bps": null,
+    "provinsi_id": "6236",
+    "kabupaten_id": "62361003",
+    "kecamatan_id": "623610032033",
+    "kelurahan_id": "6236100320333002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99752"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6236100320333003",
+    "nama": "Dolsen",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "95.03.33.2003",
+    "kode_bps": null,
+    "provinsi_id": "6236",
+    "kabupaten_id": "62361003",
+    "kecamatan_id": "623610032033",
+    "kelurahan_id": "6236100320333003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99752"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6236100320333004",
+    "nama": "Salengkomo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "95.03.33.2004",
+    "kode_bps": null,
+    "provinsi_id": "6236",
+    "kabupaten_id": "62361003",
+    "kecamatan_id": "623610032033",
+    "kelurahan_id": "6236100320333004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99752"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6236100320333005",
+    "nama": "Silion",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "95.03.33.2005",
+    "kode_bps": null,
+    "provinsi_id": "6236",
+    "kabupaten_id": "62361003",
+    "kecamatan_id": "623610032033",
+    "kelurahan_id": "6236100320333005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99752"
+    ],
+    "rukun_warga": null
+  }
+]

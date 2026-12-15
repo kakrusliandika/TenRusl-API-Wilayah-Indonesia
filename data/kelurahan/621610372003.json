@@ -1,0 +1,150 @@
+[
+  {
+    "id": "6216103720033001",
+    "nama": "Kalirungkut",
+    "nama_singkat_lain": [
+      "Kali Rungkut"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "35.78.03.1001",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161037",
+    "kecamatan_id": "621610372003",
+    "kelurahan_id": "6216103720033001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "60293"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103720033002",
+    "nama": "Rungkut Kidul",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "35.78.03.1002",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161037",
+    "kecamatan_id": "621610372003",
+    "kelurahan_id": "6216103720033002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "60293"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103720033003",
+    "nama": "Kedung Baruk",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "35.78.03.1003",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161037",
+    "kecamatan_id": "621610372003",
+    "kelurahan_id": "6216103720033003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "60298"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103720033004",
+    "nama": "Penjaringansari",
+    "nama_singkat_lain": [
+      "Penjaringan Sari"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "35.78.03.1004",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161037",
+    "kecamatan_id": "621610372003",
+    "kelurahan_id": "6216103720033004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "60297"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103720033005",
+    "nama": "Wonorejo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "35.78.03.1005",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161037",
+    "kecamatan_id": "621610372003",
+    "kelurahan_id": "6216103720033005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "60296"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103720033006",
+    "nama": "Medokan Ayu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "35.78.03.1006",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161037",
+    "kecamatan_id": "621610372003",
+    "kelurahan_id": "6216103720033006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "60295"
+    ],
+    "rukun_warga": null
+  }
+]

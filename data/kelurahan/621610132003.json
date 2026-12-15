@@ -1,0 +1,172 @@
+[
+  {
+    "id": "6216101320033001",
+    "nama": "Wonoasri",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "35.13.03.2001",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161013",
+    "kecamatan_id": "621610132003",
+    "kelurahan_id": "6216101320033001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67262"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101320033002",
+    "nama": "Jatisari",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "35.13.03.2002",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161013",
+    "kecamatan_id": "621610132003",
+    "kelurahan_id": "6216101320033002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67262"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101320033003",
+    "nama": "Kedawung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "35.13.03.2003",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161013",
+    "kecamatan_id": "621610132003",
+    "kelurahan_id": "6216101320033003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67262"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101320033004",
+    "nama": "Karangrejo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "35.13.03.2004",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161013",
+    "kecamatan_id": "621610132003",
+    "kelurahan_id": "6216101320033004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67262"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101320033005",
+    "nama": "Resongo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "35.13.03.2005",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161013",
+    "kecamatan_id": "621610132003",
+    "kelurahan_id": "6216101320033005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67262"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101320033006",
+    "nama": "Menyono",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "35.13.03.2006",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161013",
+    "kecamatan_id": "621610132003",
+    "kelurahan_id": "6216101320033006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67262"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101320033007",
+    "nama": "Wringinanom",
+    "nama_singkat_lain": [
+      "Wringin Anom"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "35.13.03.2007",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161013",
+    "kecamatan_id": "621610132003",
+    "kelurahan_id": "6216101320033007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67262"
+    ],
+    "rukun_warga": null
+  }
+]

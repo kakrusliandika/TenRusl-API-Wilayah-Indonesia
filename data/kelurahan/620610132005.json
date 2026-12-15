@@ -1,0 +1,222 @@
+[
+  {
+    "id": "6206101320053001",
+    "nama": "Karang Dapo I",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "16.13.05.1004",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061013",
+    "kecamatan_id": "620610132005",
+    "kelurahan_id": "6206101320053001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "31658"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206101320053002",
+    "nama": "Aringin",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "16.13.05.2001",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061013",
+    "kecamatan_id": "620610132005",
+    "kelurahan_id": "6206101320053002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "31658"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206101320053003",
+    "nama": "Biaro Baru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "16.13.05.2002",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061013",
+    "kecamatan_id": "620610132005",
+    "kelurahan_id": "6206101320053003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "31658"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206101320053004",
+    "nama": "Biaro Lama",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "16.13.05.2003",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061013",
+    "kecamatan_id": "620610132005",
+    "kelurahan_id": "6206101320053004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "31658"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206101320053005",
+    "nama": "Rantau Kadam",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "16.13.05.2005",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061013",
+    "kecamatan_id": "620610132005",
+    "kelurahan_id": "6206101320053005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "31658"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206101320053006",
+    "nama": "Kerta Sari",
+    "nama_singkat_lain": [
+      "Kertasari"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "16.13.05.2006",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061013",
+    "kecamatan_id": "620610132005",
+    "kelurahan_id": "6206101320053006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "31658"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206101320053007",
+    "nama": "Karang Dapo II",
+    "nama_singkat_lain": [
+      "Karang Dapo"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "16.13.05.2007",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061013",
+    "kecamatan_id": "620610132005",
+    "kelurahan_id": "6206101320053007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "31658"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206101320053008",
+    "nama": "Setia Marga",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "16.13.05.2008",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061013",
+    "kecamatan_id": "620610132005",
+    "kelurahan_id": "6206101320053008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "31658"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206101320053009",
+    "nama": "Bina Karya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "16.13.05.2009",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061013",
+    "kecamatan_id": "620610132005",
+    "kelurahan_id": "6206101320053009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "31658"
+    ],
+    "rukun_warga": null
+  }
+]

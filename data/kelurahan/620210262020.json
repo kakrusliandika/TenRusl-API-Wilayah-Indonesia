@@ -1,0 +1,272 @@
+[
+  {
+    "id": "6202102620203001",
+    "nama": "Gang Buntu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "12.71.20.1001",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021026",
+    "kecamatan_id": "620210262020",
+    "kelurahan_id": "6202102620203001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20231"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102620203002",
+    "nama": "Sidodadi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "12.71.20.1002",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021026",
+    "kecamatan_id": "620210262020",
+    "kelurahan_id": "6202102620203002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20234"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102620203003",
+    "nama": "Durian",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "12.71.20.1003",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021026",
+    "kecamatan_id": "620210262020",
+    "kelurahan_id": "6202102620203003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20235"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102620203004",
+    "nama": "Glugur Darat I",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "12.71.20.1004",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021026",
+    "kecamatan_id": "620210262020",
+    "kelurahan_id": "6202102620203004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20238"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102620203005",
+    "nama": "Glugur Darat II",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "12.71.20.1005",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021026",
+    "kecamatan_id": "620210262020",
+    "kelurahan_id": "6202102620203005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20238"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102620203006",
+    "nama": "P Berayan Darat I",
+    "nama_singkat_lain": [
+      "Pulo Brayan Darat I"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "12.71.20.1006",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021026",
+    "kecamatan_id": "620210262020",
+    "kelurahan_id": "6202102620203006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20239"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102620203007",
+    "nama": "P Berayan Darat II",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "12.71.20.1007",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021026",
+    "kecamatan_id": "620210262020",
+    "kelurahan_id": "6202102620203007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20239"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102620203008",
+    "nama": "P Berayan Bengkel",
+    "nama_singkat_lain": [
+      "Pulo Brayan Bengkel"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "12.71.20.1008",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021026",
+    "kecamatan_id": "620210262020",
+    "kelurahan_id": "6202102620203008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20239"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102620203009",
+    "nama": "PB Bengkel Baru",
+    "nama_singkat_lain": [
+      "Pulo Brayan Bengkel Baru"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "12.71.20.1009",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021026",
+    "kecamatan_id": "620210262020",
+    "kelurahan_id": "6202102620203009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20239"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102620203010",
+    "nama": "Perintis",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "12.71.20.1010",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021026",
+    "kecamatan_id": "620210262020",
+    "kelurahan_id": "6202102620203010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20231"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102620203011",
+    "nama": "Gaharu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "12.71.20.1011",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021026",
+    "kecamatan_id": "620210262020",
+    "kelurahan_id": "6202102620203011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20235"
+    ],
+    "rukun_warga": null
+  }
+]

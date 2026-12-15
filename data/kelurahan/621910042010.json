@@ -1,0 +1,100 @@
+[
+  {
+    "id": "6219100420103001",
+    "nama": "Bardao",
+    "nama_singkat_lain": [
+      "Berdao"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "53.04.21.1001",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191004",
+    "kecamatan_id": "621910042010",
+    "kelurahan_id": "6219100420103001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85715"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100420103002",
+    "nama": "Tulamalae",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "53.04.21.1002",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191004",
+    "kecamatan_id": "621910042010",
+    "kelurahan_id": "6219100420103002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85714"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100420103003",
+    "nama": "Umanen",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "53.04.21.1003",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191004",
+    "kecamatan_id": "621910042010",
+    "kelurahan_id": "6219100420103003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85713"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100420103004",
+    "nama": "Beirafu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "53.04.21.1004",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191004",
+    "kecamatan_id": "621910042010",
+    "kelurahan_id": "6219100420103004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85718"
+    ],
+    "rukun_warga": null
+  }
+]

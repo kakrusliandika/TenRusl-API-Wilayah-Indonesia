@@ -1,0 +1,322 @@
+[
+  {
+    "id": "6208100220103001",
+    "nama": "Sumber Bahagia",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "18.02.10.2001",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081002",
+    "kecamatan_id": "620810022010",
+    "kelurahan_id": "6208100220103001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34156"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100220103002",
+    "nama": "Tanjung Harapan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "18.02.10.2002",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081002",
+    "kecamatan_id": "620810022010",
+    "kelurahan_id": "6208100220103002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34156"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100220103003",
+    "nama": "Setia Budi",
+    "nama_singkat_lain": [
+      "Setia Bumi"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "18.02.10.2003",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081002",
+    "kecamatan_id": "620810022010",
+    "kelurahan_id": "6208100220103003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34156"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100220103004",
+    "nama": "Sumber Baru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "18.02.10.2004",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081002",
+    "kecamatan_id": "620810022010",
+    "kelurahan_id": "6208100220103004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34156"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100220103005",
+    "nama": "Siswo Binangun",
+    "nama_singkat_lain": [
+      "Siswa Bangun"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "18.02.10.2005",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081002",
+    "kecamatan_id": "620810022010",
+    "kelurahan_id": "6208100220103005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34156"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100220103006",
+    "nama": "Sanggar Buana",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "18.02.10.2006",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081002",
+    "kecamatan_id": "620810022010",
+    "kelurahan_id": "6208100220103006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34156"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100220103007",
+    "nama": "Sakti Buana",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "18.02.10.2007",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081002",
+    "kecamatan_id": "620810022010",
+    "kelurahan_id": "6208100220103007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34156"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100220103008",
+    "nama": "Setia Bakti",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "18.02.10.2008",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081002",
+    "kecamatan_id": "620810022010",
+    "kelurahan_id": "6208100220103008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34156"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100220103009",
+    "nama": "Sri Basuki",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "18.02.10.2009",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081002",
+    "kecamatan_id": "620810022010",
+    "kelurahan_id": "6208100220103009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34156"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100220103010",
+    "nama": "Sri Bhakti",
+    "nama_singkat_lain": [
+      "Sari Bakti"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "18.02.10.2010",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081002",
+    "kecamatan_id": "620810022010",
+    "kelurahan_id": "6208100220103010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34156"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100220103011",
+    "nama": "Swastika Buana",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "18.02.10.2011",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081002",
+    "kecamatan_id": "620810022010",
+    "kelurahan_id": "6208100220103011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34156"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100220103012",
+    "nama": "Sumber Fajar",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "18.02.10.2012",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081002",
+    "kecamatan_id": "620810022010",
+    "kelurahan_id": "6208100220103012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34156"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100220103013",
+    "nama": "Tanjung Kerajan",
+    "nama_singkat_lain": [
+      "Tanjungkerajan"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3013",
+    "kode_kemendagri": "18.02.10.2013",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081002",
+    "kecamatan_id": "620810022010",
+    "kelurahan_id": "6208100220103013",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34156"
+    ],
+    "rukun_warga": null
+  }
+]

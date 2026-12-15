@@ -1,0 +1,130 @@
+[
+  {
+    "id": "6212100320063001",
+    "nama": "Kelapa Gading Timur",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "31.72.06.1001",
+    "kode_bps": null,
+    "provinsi_id": "6212",
+    "kabupaten_id": "62121003",
+    "kecamatan_id": "621210032006",
+    "kelurahan_id": "6212100320063001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "14240"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6212100320063002",
+    "nama": "Pegangsaan Dua",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "31.72.06.1002",
+    "kode_bps": null,
+    "provinsi_id": "6212",
+    "kabupaten_id": "62121003",
+    "kecamatan_id": "621210032006",
+    "kelurahan_id": "6212100320063002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "14250"
+    ],
+    "rukun_warga": [
+      {
+        "id": "6212100320063002:rw:01",
+        "kelurahan_id": "6212100320063002",
+        "nomor": "01",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b02-31-72-06-1002",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6212100320063002:rw:02",
+        "kelurahan_id": "6212100320063002",
+        "nomor": "02",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b02-31-72-06-1002",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6212100320063002:rw:03",
+        "kelurahan_id": "6212100320063002",
+        "nomor": "03",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b02-31-72-06-1002",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6212100320063002:rw:04",
+        "kelurahan_id": "6212100320063002",
+        "nomor": "04",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b02-31-72-06-1002",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6212100320063002:rw:05",
+        "kelurahan_id": "6212100320063002",
+        "nomor": "05",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b02-31-72-06-1002",
+        "rukun_tetangga": null
+      }
+    ]
+  },
+  {
+    "id": "6212100320063003",
+    "nama": "Kelapa Gading Barat",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "31.72.06.1003",
+    "kode_bps": null,
+    "provinsi_id": "6212",
+    "kabupaten_id": "62121003",
+    "kecamatan_id": "621210032006",
+    "kelurahan_id": "6212100320063003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "14240"
+    ],
+    "rukun_warga": [
+      {
+        "id": "6212100320063003:rw:22",
+        "kelurahan_id": "6212100320063003",
+        "nomor": "22",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b02-31-72-06-1003",
+        "rukun_tetangga": null
+      }
+    ]
+  }
+]

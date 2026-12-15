@@ -1,0 +1,222 @@
+[
+  {
+    "id": "6216101220153001",
+    "nama": "Tamankursi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "35.12.15.2001",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161012",
+    "kecamatan_id": "621610122015",
+    "kelurahan_id": "6216101220153001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "68355"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101220153002",
+    "nama": "Sumberargo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "35.12.15.2002",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161012",
+    "kecamatan_id": "621610122015",
+    "kelurahan_id": "6216101220153002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "68355"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101220153003",
+    "nama": "Tamansari",
+    "nama_singkat_lain": [
+      "Taman Sari"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "35.12.15.2003",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161012",
+    "kecamatan_id": "621610122015",
+    "kelurahan_id": "6216101220153003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "68355"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101220153004",
+    "nama": "Kalirejo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "35.12.15.2004",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161012",
+    "kecamatan_id": "621610122015",
+    "kelurahan_id": "6216101220153004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "68355"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101220153005",
+    "nama": "Baderan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "35.12.15.2005",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161012",
+    "kecamatan_id": "621610122015",
+    "kelurahan_id": "6216101220153005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "68355"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101220153006",
+    "nama": "Alastengah",
+    "nama_singkat_lain": [
+      "Alas Tengah"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "35.12.15.2006",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161012",
+    "kecamatan_id": "621610122015",
+    "kelurahan_id": "6216101220153006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "68355"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101220153007",
+    "nama": "Taman",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "35.12.15.2007",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161012",
+    "kecamatan_id": "621610122015",
+    "kelurahan_id": "6216101220153007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "68355"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101220153008",
+    "nama": "Tlogosari",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "35.12.15.2008",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161012",
+    "kecamatan_id": "621610122015",
+    "kelurahan_id": "6216101220153008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "68355"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101220153009",
+    "nama": "Plalangan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "35.12.15.2009",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161012",
+    "kecamatan_id": "621610122015",
+    "kelurahan_id": "6216101220153009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "68355"
+    ],
+    "rukun_warga": null
+  }
+]

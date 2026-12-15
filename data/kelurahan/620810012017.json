@@ -1,0 +1,104 @@
+[
+  {
+    "id": "6208100120173001",
+    "nama": "Sidoharjo",
+    "nama_singkat_lain": [
+      "Sido Harjo"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "18.01.24.2001",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081001",
+    "kecamatan_id": "620810012017",
+    "kelurahan_id": "6208100120173001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "35354"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100120173002",
+    "nama": "Sidomakmur",
+    "nama_singkat_lain": [
+      "Sido Makmur"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "18.01.24.2002",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081001",
+    "kecamatan_id": "620810012017",
+    "kelurahan_id": "6208100120173002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "35354"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100120173003",
+    "nama": "Sidoreno",
+    "nama_singkat_lain": [
+      "Sido Reno"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "18.01.24.2003",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081001",
+    "kecamatan_id": "620810012017",
+    "kelurahan_id": "6208100120173003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "35354"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100120173004",
+    "nama": "Bali Nuraga",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "18.01.24.2004",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081001",
+    "kecamatan_id": "620810012017",
+    "kelurahan_id": "6208100120173004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "35354"
+    ],
+    "rukun_warga": null
+  }
+]

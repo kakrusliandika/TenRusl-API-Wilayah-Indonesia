@@ -1,0 +1,248 @@
+[
+  {
+    "id": "6202102220013001",
+    "nama": "Kotapinang",
+    "nama_singkat_lain": [
+      "Kota Pinang"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "12.22.01.1001",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021022",
+    "kecamatan_id": "620210222001",
+    "kelurahan_id": "6202102220013001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21464"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102220013002",
+    "nama": "Simatahari",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "12.22.01.2002",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021022",
+    "kecamatan_id": "620210222001",
+    "kelurahan_id": "6202102220013002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21464"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102220013003",
+    "nama": "Mampang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "12.22.01.2003",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021022",
+    "kecamatan_id": "620210222001",
+    "kelurahan_id": "6202102220013003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21464"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102220013004",
+    "nama": "Pasir Tuntung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "12.22.01.2004",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021022",
+    "kecamatan_id": "620210222001",
+    "kelurahan_id": "6202102220013004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21464"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102220013005",
+    "nama": "Sisumut",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "12.22.01.2005",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021022",
+    "kecamatan_id": "620210222001",
+    "kelurahan_id": "6202102220013005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21464"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102220013006",
+    "nama": "Hadundung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "12.22.01.2006",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021022",
+    "kecamatan_id": "620210222001",
+    "kelurahan_id": "6202102220013006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21464"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102220013007",
+    "nama": "Sosopan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "12.22.01.2007",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021022",
+    "kecamatan_id": "620210222001",
+    "kelurahan_id": "6202102220013007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21464"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102220013008",
+    "nama": "Perkebunan Nomark",
+    "nama_singkat_lain": [
+      "Perkebunan Normark"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "12.22.01.2008",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021022",
+    "kecamatan_id": "620210222001",
+    "kelurahan_id": "6202102220013008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21464"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102220013009",
+    "nama": "Perkebunan Nagodang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "12.22.01.2009",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021022",
+    "kecamatan_id": "620210222001",
+    "kelurahan_id": "6202102220013009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21464"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102220013010",
+    "nama": "Sungai Rumbia",
+    "nama_singkat_lain": [
+      "Perkebunan Sei Rumbia"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "12.22.01.2010",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021022",
+    "kecamatan_id": "620210222001",
+    "kelurahan_id": "6202102220013010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21464"
+    ],
+    "rukun_warga": null
+  }
+]

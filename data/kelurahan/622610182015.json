@@ -1,0 +1,122 @@
+[
+  {
+    "id": "6226101820153001",
+    "nama": "Rante Alang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "73.18.33.1005",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261018",
+    "kecamatan_id": "622610182015",
+    "kelurahan_id": "6226101820153001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91882"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101820153002",
+    "nama": "Batualu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "lembang",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "73.18.33.2001",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261018",
+    "kecamatan_id": "622610182015",
+    "kelurahan_id": "6226101820153002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91882"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101820153003",
+    "nama": "Tokesan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "lembang",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "73.18.33.2002",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261018",
+    "kecamatan_id": "622610182015",
+    "kelurahan_id": "6226101820153003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91882"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101820153004",
+    "nama": "Batualu Selatan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "lembang",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "73.18.33.2003",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261018",
+    "kecamatan_id": "622610182015",
+    "kelurahan_id": "6226101820153004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91882"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101820153005",
+    "nama": "Raru Sibunuan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "lembang",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "73.18.33.2004",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261018",
+    "kecamatan_id": "622610182015",
+    "kelurahan_id": "6226101820153005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91882"
+    ],
+    "rukun_warga": null
+  }
+]

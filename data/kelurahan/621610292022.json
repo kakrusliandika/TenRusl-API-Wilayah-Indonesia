@@ -1,0 +1,222 @@
+[
+  {
+    "id": "6216102920223001",
+    "nama": "Ketupat",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "35.29.22.2001",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161029",
+    "kecamatan_id": "621610292022",
+    "kelurahan_id": "6216102920223001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "69485"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102920223002",
+    "nama": "Jungkat",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "35.29.22.2002",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161029",
+    "kecamatan_id": "621610292022",
+    "kelurahan_id": "6216102920223002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "69485"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102920223003",
+    "nama": "Kropoh",
+    "nama_singkat_lain": [
+      "Karopoh"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "35.29.22.2003",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161029",
+    "kecamatan_id": "621610292022",
+    "kelurahan_id": "6216102920223003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "69485"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102920223004",
+    "nama": "Karangnangka",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "35.29.22.2004",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161029",
+    "kecamatan_id": "621610292022",
+    "kelurahan_id": "6216102920223004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "69485"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102920223005",
+    "nama": "Alas Malang",
+    "nama_singkat_lain": [
+      "Alasmalang"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "35.29.22.2005",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161029",
+    "kecamatan_id": "621610292022",
+    "kelurahan_id": "6216102920223005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "69485"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102920223006",
+    "nama": "Poteran",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "35.29.22.2006",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161029",
+    "kecamatan_id": "621610292022",
+    "kelurahan_id": "6216102920223006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "69485"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102920223007",
+    "nama": "Brakas",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "35.29.22.2007",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161029",
+    "kecamatan_id": "621610292022",
+    "kelurahan_id": "6216102920223007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "69485"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102920223008",
+    "nama": "Tonduk",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "35.29.22.2008",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161029",
+    "kecamatan_id": "621610292022",
+    "kelurahan_id": "6216102920223008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "69485"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102920223009",
+    "nama": "Guwa Guwa",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "35.29.22.2009",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161029",
+    "kecamatan_id": "621610292022",
+    "kelurahan_id": "6216102920223009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "69485"
+    ],
+    "rukun_warga": null
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "6224100520013001",
+    "nama": "Karang Anyar",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "65.71.01.1001",
+    "kode_bps": null,
+    "provinsi_id": "6224",
+    "kabupaten_id": "62241005",
+    "kecamatan_id": "622410052001",
+    "kelurahan_id": "6224100520013001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "77111"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6224100520013002",
+    "nama": "Karang Rejo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "65.71.01.1002",
+    "kode_bps": null,
+    "provinsi_id": "6224",
+    "kabupaten_id": "62241005",
+    "kecamatan_id": "622410052001",
+    "kelurahan_id": "6224100520013002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "77112"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6224100520013003",
+    "nama": "Karang Anyar Pantai",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "65.71.01.1003",
+    "kode_bps": null,
+    "provinsi_id": "6224",
+    "kabupaten_id": "62241005",
+    "kecamatan_id": "622410052001",
+    "kelurahan_id": "6224100520013003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "77111"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6224100520013004",
+    "nama": "Karang Balik",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "65.71.01.1004",
+    "kode_bps": null,
+    "provinsi_id": "6224",
+    "kabupaten_id": "62241005",
+    "kecamatan_id": "622410052001",
+    "kelurahan_id": "6224100520013004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "77112"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6224100520013005",
+    "nama": "Karang Harapan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "65.71.01.1005",
+    "kode_bps": null,
+    "provinsi_id": "6224",
+    "kabupaten_id": "62241005",
+    "kecamatan_id": "622410052001",
+    "kelurahan_id": "6224100520013005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "77111"
+    ],
+    "rukun_warga": null
+  }
+]

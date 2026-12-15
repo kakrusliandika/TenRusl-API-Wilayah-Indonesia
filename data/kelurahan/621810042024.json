@@ -1,0 +1,98 @@
+[
+  {
+    "id": "6218100420243001",
+    "nama": "Lantung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "52.04.29.2001",
+    "kode_bps": null,
+    "provinsi_id": "6218",
+    "kabupaten_id": "62181004",
+    "kecamatan_id": "621810042024",
+    "kelurahan_id": "6218100420243001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "84372"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6218100420243002",
+    "nama": "Sepukur",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "52.04.29.2002",
+    "kode_bps": null,
+    "provinsi_id": "6218",
+    "kabupaten_id": "62181004",
+    "kecamatan_id": "621810042024",
+    "kelurahan_id": "6218100420243002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "84372"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6218100420243003",
+    "nama": "Ai Mual",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "52.04.29.2003",
+    "kode_bps": null,
+    "provinsi_id": "6218",
+    "kabupaten_id": "62181004",
+    "kecamatan_id": "621810042024",
+    "kelurahan_id": "6218100420243003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "84372"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6218100420243004",
+    "nama": "Padesa",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "52.04.29.2004",
+    "kode_bps": null,
+    "provinsi_id": "6218",
+    "kabupaten_id": "62181004",
+    "kecamatan_id": "621810042024",
+    "kelurahan_id": "6218100420243004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "84372"
+    ],
+    "rukun_warga": null
+  }
+]

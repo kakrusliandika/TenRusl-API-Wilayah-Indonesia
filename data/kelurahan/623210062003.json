@@ -1,0 +1,222 @@
+[
+  {
+    "id": "6232100620033001",
+    "nama": "Bicoli",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "82.06.03.2001",
+    "kode_bps": null,
+    "provinsi_id": "6232",
+    "kabupaten_id": "62321006",
+    "kecamatan_id": "623210062003",
+    "kelurahan_id": "6232100620033001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97861"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6232100620033002",
+    "nama": "Waci",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "82.06.03.2002",
+    "kode_bps": null,
+    "provinsi_id": "6232",
+    "kabupaten_id": "62321006",
+    "kecamatan_id": "623210062003",
+    "kelurahan_id": "6232100620033002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97861"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6232100620033003",
+    "nama": "Pateley",
+    "nama_singkat_lain": [
+      "Petelei"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "82.06.03.2003",
+    "kode_bps": null,
+    "provinsi_id": "6232",
+    "kabupaten_id": "62321006",
+    "kecamatan_id": "623210062003",
+    "kelurahan_id": "6232100620033003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97861"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6232100620033004",
+    "nama": "Loleo Lamo",
+    "nama_singkat_lain": [
+      "Loloelamo"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "82.06.03.2004",
+    "kode_bps": null,
+    "provinsi_id": "6232",
+    "kabupaten_id": "62321006",
+    "kecamatan_id": "623210062003",
+    "kelurahan_id": "6232100620033004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97861"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6232100620033005",
+    "nama": "Gotowasi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "82.06.03.2005",
+    "kode_bps": null,
+    "provinsi_id": "6232",
+    "kabupaten_id": "62321006",
+    "kecamatan_id": "623210062003",
+    "kelurahan_id": "6232100620033005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97861"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6232100620033006",
+    "nama": "Kasuba",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "82.06.03.2010",
+    "kode_bps": null,
+    "provinsi_id": "6232",
+    "kabupaten_id": "62321006",
+    "kecamatan_id": "623210062003",
+    "kelurahan_id": "6232100620033006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97861"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6232100620033007",
+    "nama": "Momole",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "82.06.03.2012",
+    "kode_bps": null,
+    "provinsi_id": "6232",
+    "kabupaten_id": "62321006",
+    "kecamatan_id": "623210062003",
+    "kelurahan_id": "6232100620033007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97861"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6232100620033008",
+    "nama": "Sil",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "82.06.03.2013",
+    "kode_bps": null,
+    "provinsi_id": "6232",
+    "kabupaten_id": "62321006",
+    "kecamatan_id": "623210062003",
+    "kelurahan_id": "6232100620033008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97861"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6232100620033009",
+    "nama": "Sowoli",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "82.06.03.2014",
+    "kode_bps": null,
+    "provinsi_id": "6232",
+    "kabupaten_id": "62321006",
+    "kecamatan_id": "623210062003",
+    "kelurahan_id": "6232100620033009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97861"
+    ],
+    "rukun_warga": null
+  }
+]

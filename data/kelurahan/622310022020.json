@@ -1,0 +1,250 @@
+[
+  {
+    "id": "6223100220203001",
+    "nama": "Bukit Merdeka",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "64.02.20.1001",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231002",
+    "kecamatan_id": "622310022020",
+    "kelurahan_id": "6223100220203001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75271"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100220203002",
+    "nama": "Sungai Merdeka",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "64.02.20.1002",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231002",
+    "kecamatan_id": "622310022020",
+    "kelurahan_id": "6223100220203002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75271"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100220203003",
+    "nama": "Karya Merdeka",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "64.02.20.1003",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231002",
+    "kecamatan_id": "622310022020",
+    "kelurahan_id": "6223100220203003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75271"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100220203004",
+    "nama": "Amborawang Darat",
+    "nama_singkat_lain": [
+      "Ambarawang Darat"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "64.02.20.1005",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231002",
+    "kecamatan_id": "622310022020",
+    "kelurahan_id": "6223100220203004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75274"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100220203005",
+    "nama": "Argo Sari",
+    "nama_singkat_lain": [
+      "Argosari"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "64.02.20.1006",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231002",
+    "kecamatan_id": "622310022020",
+    "kelurahan_id": "6223100220203005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75271"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100220203006",
+    "nama": "Salok Api Darat",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "64.02.20.1007",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231002",
+    "kecamatan_id": "622310022020",
+    "kelurahan_id": "6223100220203006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75271"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100220203007",
+    "nama": "Salok Api Laut",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "64.02.20.1008",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231002",
+    "kecamatan_id": "622310022020",
+    "kelurahan_id": "6223100220203007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75271"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100220203008",
+    "nama": "Amborawang Laut",
+    "nama_singkat_lain": [
+      "Ambarawang Laut"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "64.02.20.1009",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231002",
+    "kecamatan_id": "622310022020",
+    "kelurahan_id": "6223100220203008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75274"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100220203009",
+    "nama": "Margomulyo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "64.02.20.1010",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231002",
+    "kecamatan_id": "622310022020",
+    "kelurahan_id": "6223100220203009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75273"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100220203010",
+    "nama": "Tani Bhakti",
+    "nama_singkat_lain": [
+      "Tani Bakti"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "64.02.20.2004",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231002",
+    "kecamatan_id": "622310022020",
+    "kelurahan_id": "6223100220203010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75271"
+    ],
+    "rukun_warga": null
+  }
+]

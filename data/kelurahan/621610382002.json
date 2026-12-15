@@ -1,0 +1,228 @@
+[
+  {
+    "id": "6216103820023001",
+    "nama": "Punten",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "35.79.02.2001",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161038",
+    "kecamatan_id": "621610382002",
+    "kelurahan_id": "6216103820023001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "65338"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103820023002",
+    "nama": "Gunungsari",
+    "nama_singkat_lain": [
+      "Gunung Sari"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "35.79.02.2002",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161038",
+    "kecamatan_id": "621610382002",
+    "kelurahan_id": "6216103820023002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "65337"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103820023003",
+    "nama": "Tulungrejo",
+    "nama_singkat_lain": [
+      "Tulung Rejo"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "35.79.02.2003",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161038",
+    "kecamatan_id": "621610382002",
+    "kelurahan_id": "6216103820023003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "65336"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103820023004",
+    "nama": "Sumbergondo",
+    "nama_singkat_lain": [
+      "Sumber Gondo"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "35.79.02.2004",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161038",
+    "kecamatan_id": "621610382002",
+    "kelurahan_id": "6216103820023004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "65335"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103820023005",
+    "nama": "Pandanrejo",
+    "nama_singkat_lain": [
+      "Pandan Rejo"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "35.79.02.2005",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161038",
+    "kecamatan_id": "621610382002",
+    "kelurahan_id": "6216103820023005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "65332"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103820023006",
+    "nama": "Bumiaji",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "35.79.02.2006",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161038",
+    "kecamatan_id": "621610382002",
+    "kelurahan_id": "6216103820023006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "65331"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103820023007",
+    "nama": "Giripurno",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "35.79.02.2007",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161038",
+    "kecamatan_id": "621610382002",
+    "kelurahan_id": "6216103820023007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "65333"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103820023008",
+    "nama": "Bulukerto",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "35.79.02.2008",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161038",
+    "kecamatan_id": "621610382002",
+    "kelurahan_id": "6216103820023008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "65334"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103820023009",
+    "nama": "Sumberbrantas",
+    "nama_singkat_lain": [
+      "Sumber Brantas"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "35.79.02.2009",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161038",
+    "kecamatan_id": "621610382002",
+    "kelurahan_id": "6216103820023009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "65338"
+    ],
+    "rukun_warga": null
+  }
+]

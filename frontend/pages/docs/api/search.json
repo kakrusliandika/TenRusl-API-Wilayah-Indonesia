@@ -1,0 +1,81 @@
+{
+  "route": "/docs/api/search/",
+  "locales": {
+    "id": {
+      "title": "API Pencarian Wilayah",
+      "description": "Cari nama, alias, ID atau kode wilayah dengan filter hierarki dan limit yang terukur.",
+      "sections": [
+        {
+          "heading": "Query dan batas",
+          "body": "GET /search membutuhkan q non-kosong. Default panjang maksimum query 100 karakter dan limit maksimum/default 50; operator dapat mengubahnya melalui TENRUSL_MAX_QUERY_LENGTH dan TENRUSL_MAX_SEARCH_RESULTS. limit harus bilangan bulat positif dalam batas aktif. level menerima all, provinsi, kabupaten, kecamatan, kelurahan serta alias Inggris."
+        },
+        {
+          "heading": "Scoped search",
+          "body": "Gunakan provinsi_id, kabupaten_id atau kecamatan_id untuk membatasi area. Parent yang disertakan harus konsisten; berbeda dengan endpoint daftar, filter ini opsional. Gunakan URL encoding untuk q. Hindari pencarian nasional yang terlalu pendek dan lakukan debounce pada input."
+        },
+        {
+          "heading": "Disambiguasi hasil",
+          "body": "Contoh canonical.4: q=Bogor, level=kabupaten, provinsi_id=6213, limit=10 menghasilkan dua record, id=\"62131001\" (kabupaten) dan id=\"62131019\" (kota). Gunakan id, level, jenis dan parent untuk identitas/label. total adalah jumlah item dikembalikan, meta.matched_total adalah jumlah kecocokan sebelum limit. Jangan deduplikasi berdasarkan nama."
+        },
+        {
+          "heading": "Kegagalan dan biaya",
+          "body": "Query/filter/limit invalid menghasilkan 400. Tanpa kecocokan, respons sukses berisi array kosong. Gunakan pembatalan request lama, hormati Retry-After jika ada pada 429, dan backoff terbatas pada 503. Ranking bukan verifikasi resmi; hasil dapat berubah antar versi."
+        }
+      ]
+    },
+    "en": {
+      "title": "Region Search API",
+      "description": "Search names, aliases, IDs or region codes with hierarchical filters and bounded limits.",
+      "sections": [
+        {
+          "heading": "Query and limits",
+          "body": "GET /search requires a non-blank q. Default maximum query length is 100 characters and default/maximum limit is 50; operators can configure TENRUSL_MAX_QUERY_LENGTH and TENRUSL_MAX_SEARCH_RESULTS. limit must be a positive integer within the active bound. level accepts all, provinsi, kabupaten, kecamatan, kelurahan and English aliases."
+        },
+        {
+          "heading": "Scoped search",
+          "body": "Use provinsi_id, kabupaten_id or kecamatan_id to narrow the area. Supplied parents must agree; unlike list endpoints these filters are optional. URL-encode q. Avoid very short nationwide queries and debounce input."
+        },
+        {
+          "heading": "Disambiguation",
+          "body": "Example from canonical.4: q=Bogor, level=kabupaten, provinsi_id=6213, limit=10 returns two records, id=\"62131001\" (kabupaten) and id=\"62131019\" (kota). Use id, level, jenis and parents for identity/labels. total is the returned item count; meta.matched_total is the count before limiting. Do not deduplicate by name."
+        },
+        {
+          "heading": "Failures and cost",
+          "body": "Invalid query/filter/limit returns 400. No matches returns a successful empty array. Cancel superseded requests, respect Retry-After when present on 429, and use bounded backoff for 503. Ranking is not official verification; results may differ between versions."
+        }
+      ]
+    },
+    "ar": {
+      "title": "واجهة البحث عن المناطق",
+      "description": "ابحث عن الأسماء والأسماء البديلة والمعرفات والرموز مع مرشحات هرمية وحدود مضبوطة.",
+      "sections": [
+        {
+          "heading": "الاستعلام والحدود",
+          "body": "يتطلب GET /search قيمة q غير فارغة. الحد الافتراضي لطول الاستعلام 100 حرف والحد الافتراضي والأقصى لـ limit هو 50؛ يمكن للمشغل ضبط TENRUSL_MAX_QUERY_LENGTH وTENRUSL_MAX_SEARCH_RESULTS. يجب أن يكون limit عددًا صحيحًا موجبًا ضمن الحد النشط. يقبل level القيم all وprovinsi وkabupaten وkecamatan وkelurahan وأسماءها الإنجليزية."
+        },
+        {
+          "heading": "البحث المحدد بالنطاق",
+          "body": "استخدم provinsi_id أو kabupaten_id أو kecamatan_id لتضييق النطاق. يجب اتساق المعرفات المرسلة؛ وهي اختيارية خلافًا لواجهات القوائم. رمّز q لعنوان URL. تجنب الاستعلامات الوطنية القصيرة جدًا وأخر التنفيذ حتى يستقر الإدخال."
+        },
+        {
+          "heading": "تمييز النتائج",
+          "body": "مثال من canonical.4: q=Bogor وlevel=kabupaten وprovinsi_id=6213 وlimit=10 يعيد سجلين، id=\"62131001\" (kabupaten) وid=\"62131019\" (kota). استخدم id وlevel وjenis والأب للهوية والتسمية. total عدد العناصر المعادة وmeta.matched_total عدد المطابقات قبل الحد. لا تزل التكرار حسب الاسم."
+        },
+        {
+          "heading": "الأخطاء والكلفة",
+          "body": "يعيد الاستعلام أو المرشح أو الحد غير الصالح 400. تعيد عدم المطابقة مصفوفة فارغة ناجحة. ألغ الطلبات القديمة واحترم Retry-After عند وجوده في 429 واستخدم تراجعًا محدودًا مع 503. الترتيب ليس تحققًا رسميًا وقد تتغير النتائج بين الإصدارات."
+        }
+      ]
+    }
+  },
+  "examples": [
+    "curl.exe \"http://localhost:3000/api/v1/search?q=Bogor&level=kabupaten&provinsi_id=6213&limit=10\"",
+    "curl.exe \"http://localhost:3000/api/v1/search?q=Bogor&level=kabupaten&provinsi_id=6213&limit=1\"",
+    "curl.exe \"http://localhost:3000/api/v1/search?q=Bakongan&kabupaten_id=62011001&limit=10\"",
+    "curl.exe -i \"http://localhost:3000/api/v1/search?q=Bogor&limit=0\""
+  ],
+  "feature": "api",
+  "apiPrefixes": [
+    "/search"
+  ]
+}

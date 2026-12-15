@@ -1,0 +1,82 @@
+{
+  "route": "/docs/api/provinsi/",
+  "locales": {
+    "id": {
+      "title": "API Provinsi",
+      "description": "Daftar dan detail provinsi Indonesia melalui ID internal yang stabil dalam dataset.",
+      "sections": [
+        {
+          "heading": "Daftar dan detail",
+          "body": "GET /provinsi mengembalikan array; GET /provinsi/{id} mengembalikan objek. ID adalah string 4 digit berawalan 62. Alias /provinces mendukung kedua operasi tanpa membuat dataset lain."
+        },
+        {
+          "heading": "Identitas dan metadata",
+          "body": "Contoh snapshot canonical.4: id=\"6201\", nama=\"Aceh\", kode_kemendagri=\"11\", kode_bps=\"11\", logo=null. Gunakan id untuk relasi; kode resmi merupakan field terpisah. Null berarti nilai tidak tersedia, bukan nol."
+        },
+        {
+          "heading": "Bahasa dan hasil",
+          "body": "Gunakan lang=id, en atau ar untuk metadata/pesan yang dilokalkan. Nama canonical dan ID tidak diterjemahkan. Alias Inggris memakai bahasa Inggris sebagai fallback. Success envelope memiliki success, meta, total dan data; total detail bernilai 1."
+        },
+        {
+          "heading": "Validasi dan langkah berikutnya",
+          "body": "Format ID atau bahasa tidak valid menghasilkan 400; ID valid yang tidak ada menghasilkan 404. Ambil ID dari daftar sebelum memanggil /kabupaten?provinsi_id=6201. Cek /meta untuk versi dan statistik aktif."
+        }
+      ]
+    },
+    "en": {
+      "title": "Provinces API",
+      "description": "List and retrieve Indonesian provinces using internal dataset identifiers.",
+      "sections": [
+        {
+          "heading": "List and detail",
+          "body": "GET /provinsi returns an array; GET /provinsi/{id} returns an object. IDs are four-digit strings starting with 62. The /provinces alias supports both operations over the same dataset."
+        },
+        {
+          "heading": "Identity and metadata",
+          "body": "Example from canonical.4: id=\"6201\", nama=\"Aceh\", kode_kemendagri=\"11\", kode_bps=\"11\", logo=null. Use id for relations; official codes are separate fields. Null means unavailable, not zero."
+        },
+        {
+          "heading": "Language and response",
+          "body": "Use lang=id, en or ar for localized metadata/messages. Canonical names and IDs are unchanged. English aliases default to English when no other preference applies. The success envelope contains success, meta, total and data; detail total is 1."
+        },
+        {
+          "heading": "Validation and next step",
+          "body": "Invalid ID format or language returns 400; a valid but absent ID returns 404. Obtain an ID from the list before calling /kabupaten?provinsi_id=6201. Check /meta for the active version and statistics."
+        }
+      ]
+    },
+    "ar": {
+      "title": "واجهة المحافظات",
+      "description": "استعرض المحافظات الإندونيسية وتفاصيلها باستخدام معرفات مجموعة البيانات الداخلية.",
+      "sections": [
+        {
+          "heading": "القائمة والتفاصيل",
+          "body": "يعيد GET /provinsi مصفوفة ويعيد GET /provinsi/{id} كائنًا. المعرف سلسلة من أربعة أرقام تبدأ بـ 62. يدعم /provinces العمليتين على البيانات نفسها."
+        },
+        {
+          "heading": "الهوية والبيانات الوصفية",
+          "body": "مثال من canonical.4: id=\"6201\" وnama=\"Aceh\" وkode_kemendagri=\"11\" وkode_bps=\"11\" وlogo=null. استخدم id للعلاقات؛ الرموز الرسمية حقول مستقلة. تعني null عدم توفر القيمة لا الصفر."
+        },
+        {
+          "heading": "اللغة والاستجابة",
+          "body": "استخدم lang=id أو en أو ar للبيانات الوصفية والرسائل المترجمة. تبقى الأسماء والمعرفات الأصلية دون تغيير. الاسم المستعار الإنجليزي يستخدم الإنجليزية عند غياب تفضيل آخر. تتضمن الاستجابة success وmeta وtotal وdata؛ قيمة total للتفاصيل هي 1."
+        },
+        {
+          "heading": "التحقق والخطوة التالية",
+          "body": "يعيد المعرف أو اللغة غير الصالحين 400، والمعرف الصحيح غير الموجود 404. خذ المعرف من القائمة قبل طلب /kabupaten?provinsi_id=6201. افحص /meta لمعرفة الإصدار والإحصاءات النشطة."
+        }
+      ]
+    }
+  },
+  "examples": [
+    "curl.exe \"http://localhost:3000/api/v1/provinsi?lang=id\"",
+    "curl.exe \"http://localhost:3000/api/v1/provinsi/6201?lang=ar\"",
+    "curl.exe \"http://localhost:3000/api/v1/provinces/6201?lang=en\"",
+    "curl.exe -i \"http://localhost:3000/api/v1/provinsi/62\""
+  ],
+  "feature": "api",
+  "apiPrefixes": [
+    "/provinsi",
+    "/provinces"
+  ]
+}

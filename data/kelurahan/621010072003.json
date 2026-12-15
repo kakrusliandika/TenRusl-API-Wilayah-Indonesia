@@ -1,0 +1,98 @@
+[
+  {
+    "id": "6210100720033001",
+    "nama": "Tanjung Pinang Kota",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "21.72.03.1001",
+    "kode_bps": null,
+    "provinsi_id": "6210",
+    "kabupaten_id": "62101007",
+    "kecamatan_id": "621010072003",
+    "kelurahan_id": "6210100720033001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29111"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6210100720033002",
+    "nama": "Senggarang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "21.72.03.1003",
+    "kode_bps": null,
+    "provinsi_id": "6210",
+    "kabupaten_id": "62101007",
+    "kecamatan_id": "621010072003",
+    "kelurahan_id": "6210100720033002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29111"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6210100720033003",
+    "nama": "Penyengat",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "21.72.03.1004",
+    "kode_bps": null,
+    "provinsi_id": "6210",
+    "kabupaten_id": "62101007",
+    "kecamatan_id": "621010072003",
+    "kelurahan_id": "6210100720033003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29114"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6210100720033004",
+    "nama": "Kampung Bugis",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "21.72.03.1005",
+    "kode_bps": null,
+    "provinsi_id": "6210",
+    "kabupaten_id": "62101007",
+    "kecamatan_id": "621010072003",
+    "kelurahan_id": "6210100720033004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29115"
+    ],
+    "rukun_warga": null
+  }
+]

@@ -1,0 +1,170 @@
+[
+  {
+    "id": "620610162001",
+    "nama": "Lubuk Linggau Timur Satu",
+    "nama_singkat_lain": [
+      "Lubuk Linggau Timur I"
+    ],
+    "level": "kecamatan",
+    "jenis": "kecamatan",
+    "kode_lokal": "2001",
+    "kode_kemendagri": "16.73.01",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061016",
+    "kecamatan_id": "620610162001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null
+  },
+  {
+    "id": "620610162002",
+    "nama": "Lubuk Linggau Barat Satu",
+    "nama_singkat_lain": [
+      "Lubuk Linggau Barat I"
+    ],
+    "level": "kecamatan",
+    "jenis": "kecamatan",
+    "kode_lokal": "2002",
+    "kode_kemendagri": "16.73.02",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061016",
+    "kecamatan_id": "620610162002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null
+  },
+  {
+    "id": "620610162003",
+    "nama": "Lubuk Linggau Selatan Satu",
+    "nama_singkat_lain": [
+      "Lubuk Linggau Selatan I"
+    ],
+    "level": "kecamatan",
+    "jenis": "kecamatan",
+    "kode_lokal": "2003",
+    "kode_kemendagri": "16.73.03",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061016",
+    "kecamatan_id": "620610162003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null
+  },
+  {
+    "id": "620610162004",
+    "nama": "Lubuk Linggau Utara Satu",
+    "nama_singkat_lain": [
+      "Lubuk Linggau Utara I"
+    ],
+    "level": "kecamatan",
+    "jenis": "kecamatan",
+    "kode_lokal": "2004",
+    "kode_kemendagri": "16.73.04",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061016",
+    "kecamatan_id": "620610162004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null
+  },
+  {
+    "id": "620610162005",
+    "nama": "Lubuk Linggau Timur Dua",
+    "nama_singkat_lain": [
+      "Lubuk Linggau Timur II"
+    ],
+    "level": "kecamatan",
+    "jenis": "kecamatan",
+    "kode_lokal": "2005",
+    "kode_kemendagri": "16.73.05",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061016",
+    "kecamatan_id": "620610162005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null
+  },
+  {
+    "id": "620610162006",
+    "nama": "Lubuk Linggau Barat Dua",
+    "nama_singkat_lain": [
+      "Lubuk Linggau Barat II"
+    ],
+    "level": "kecamatan",
+    "jenis": "kecamatan",
+    "kode_lokal": "2006",
+    "kode_kemendagri": "16.73.06",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061016",
+    "kecamatan_id": "620610162006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null
+  },
+  {
+    "id": "620610162007",
+    "nama": "Lubuk Linggau Selatan Dua",
+    "nama_singkat_lain": [
+      "Lubuk Linggau Selatan II"
+    ],
+    "level": "kecamatan",
+    "jenis": "kecamatan",
+    "kode_lokal": "2007",
+    "kode_kemendagri": "16.73.07",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061016",
+    "kecamatan_id": "620610162007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null
+  },
+  {
+    "id": "620610162008",
+    "nama": "Lubuk Linggau Utara Dua",
+    "nama_singkat_lain": [
+      "Lubuk Linggau Utara II"
+    ],
+    "level": "kecamatan",
+    "jenis": "kecamatan",
+    "kode_lokal": "2008",
+    "kode_kemendagri": "16.73.08",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061016",
+    "kecamatan_id": "620610162008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null
+  }
+]

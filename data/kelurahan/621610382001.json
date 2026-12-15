@@ -1,0 +1,198 @@
+[
+  {
+    "id": "6216103820013001",
+    "nama": "Temas",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "35.79.01.1001",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161038",
+    "kecamatan_id": "621610382001",
+    "kelurahan_id": "6216103820013001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "65315"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103820013002",
+    "nama": "Ngaglik",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "35.79.01.1002",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161038",
+    "kecamatan_id": "621610382001",
+    "kelurahan_id": "6216103820013002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "65311"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103820013003",
+    "nama": "Songgokerto",
+    "nama_singkat_lain": [
+      "Songgo Kerto"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "35.79.01.1003",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161038",
+    "kecamatan_id": "621610382001",
+    "kelurahan_id": "6216103820013003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "65312"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103820013004",
+    "nama": "Sisir",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "35.79.01.1004",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161038",
+    "kecamatan_id": "621610382001",
+    "kelurahan_id": "6216103820013004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "65314"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103820013005",
+    "nama": "Sumberejo",
+    "nama_singkat_lain": [
+      "Sumber Rejo"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "35.79.01.2005",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161038",
+    "kecamatan_id": "621610382001",
+    "kelurahan_id": "6216103820013005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "65318"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103820013006",
+    "nama": "Oro-Oro Ombo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "35.79.01.2006",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161038",
+    "kecamatan_id": "621610382001",
+    "kelurahan_id": "6216103820013006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "65316"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103820013007",
+    "nama": "Sidomulyo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "35.79.01.2007",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161038",
+    "kecamatan_id": "621610382001",
+    "kelurahan_id": "6216103820013007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "65317"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103820013008",
+    "nama": "Pesanggrahan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "35.79.01.2008",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161038",
+    "kecamatan_id": "621610382001",
+    "kelurahan_id": "6216103820013008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "65313"
+    ],
+    "rukun_warga": null
+  }
+]

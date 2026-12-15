@@ -1,0 +1,252 @@
+[
+  {
+    "id": "6204100420103001",
+    "nama": "Kuala Enok",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "14.04.10.1001",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042010",
+    "kelurahan_id": "6204100420103001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29271"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100420103002",
+    "nama": "Selatnama",
+    "nama_singkat_lain": [
+      "Selat Nama"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "14.04.10.2002",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042010",
+    "kelurahan_id": "6204100420103002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29271"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100420103003",
+    "nama": "Sungainyiur",
+    "nama_singkat_lain": [
+      "Sungai Nyiur"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "14.04.10.2003",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042010",
+    "kelurahan_id": "6204100420103003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29271"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100420103004",
+    "nama": "Tanjungbaru",
+    "nama_singkat_lain": [
+      "Tanjung Baru"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "14.04.10.2004",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042010",
+    "kelurahan_id": "6204100420103004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29271"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100420103005",
+    "nama": "Tekulai Hilir",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "14.04.10.2005",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042010",
+    "kelurahan_id": "6204100420103005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29271"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100420103006",
+    "nama": "Tekulai Hulu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "14.04.10.2006",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042010",
+    "kelurahan_id": "6204100420103006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29271"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100420103007",
+    "nama": "Tekulai Bugis",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "14.04.10.2007",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042010",
+    "kelurahan_id": "6204100420103007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29271"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100420103008",
+    "nama": "Tanjungpasir",
+    "nama_singkat_lain": [
+      "Tanjung Pasir"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "14.04.10.2008",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042010",
+    "kelurahan_id": "6204100420103008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29271"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100420103009",
+    "nama": "Tanah Merah",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "14.04.10.2009",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042010",
+    "kelurahan_id": "6204100420103009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29271"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100420103010",
+    "nama": "Sungailaut",
+    "nama_singkat_lain": [
+      "Sungai Laut"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "14.04.10.2010",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042010",
+    "kelurahan_id": "6204100420103010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29271"
+    ],
+    "rukun_warga": null
+  }
+]

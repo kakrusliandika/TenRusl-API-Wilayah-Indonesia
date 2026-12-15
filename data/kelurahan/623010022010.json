@@ -1,0 +1,398 @@
+[
+  {
+    "id": "6230100220103001",
+    "nama": "Koyawas",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "71.02.10.2001",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301002",
+    "kecamatan_id": "623010022010",
+    "kelurahan_id": "6230100220103001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95694"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230100220103002",
+    "nama": "Walewangko",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "71.02.10.2002",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301002",
+    "kecamatan_id": "623010022010",
+    "kelurahan_id": "6230100220103002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95694"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230100220103003",
+    "nama": "Noongan",
+    "nama_singkat_lain": [
+      "Noongan I"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "71.02.10.2003",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301002",
+    "kecamatan_id": "623010022010",
+    "kelurahan_id": "6230100220103003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95694"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230100220103004",
+    "nama": "Raringis",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "71.02.10.2004",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301002",
+    "kecamatan_id": "623010022010",
+    "kelurahan_id": "6230100220103004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95694"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230100220103005",
+    "nama": "Ampreng",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "71.02.10.2005",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301002",
+    "kecamatan_id": "623010022010",
+    "kelurahan_id": "6230100220103005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95694"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230100220103006",
+    "nama": "Tumaratas",
+    "nama_singkat_lain": [
+      "Tumaratas I"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "71.02.10.2006",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301002",
+    "kecamatan_id": "623010022010",
+    "kelurahan_id": "6230100220103006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95694"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230100220103007",
+    "nama": "Paslateh",
+    "nama_singkat_lain": [
+      "Paslaten"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "71.02.10.2009",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301002",
+    "kecamatan_id": "623010022010",
+    "kelurahan_id": "6230100220103007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95694"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230100220103008",
+    "nama": "Lowian",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "71.02.10.2010",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301002",
+    "kecamatan_id": "623010022010",
+    "kelurahan_id": "6230100220103008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95694"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230100220103009",
+    "nama": "Tounelet",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "71.02.10.2011",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301002",
+    "kecamatan_id": "623010022010",
+    "kelurahan_id": "6230100220103009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95694"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230100220103010",
+    "nama": "Kopiwangker",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "71.02.10.2014",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301002",
+    "kecamatan_id": "623010022010",
+    "kelurahan_id": "6230100220103010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95694"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230100220103011",
+    "nama": "Noongan Dua",
+    "nama_singkat_lain": [
+      "Noongan II"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "71.02.10.2015",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301002",
+    "kecamatan_id": "623010022010",
+    "kelurahan_id": "6230100220103011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95694"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230100220103012",
+    "nama": "Noongan Tiga",
+    "nama_singkat_lain": [
+      "Noongan III"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "71.02.10.2016",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301002",
+    "kecamatan_id": "623010022010",
+    "kelurahan_id": "6230100220103012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95694"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230100220103013",
+    "nama": "Tumaratas Dua",
+    "nama_singkat_lain": [
+      "Tumaratas II"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3013",
+    "kode_kemendagri": "71.02.10.2017",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301002",
+    "kecamatan_id": "623010022010",
+    "kelurahan_id": "6230100220103013",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95694"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230100220103014",
+    "nama": "Raranon",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3014",
+    "kode_kemendagri": "71.02.10.2018",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301002",
+    "kecamatan_id": "623010022010",
+    "kelurahan_id": "6230100220103014",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95694"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230100220103015",
+    "nama": "Raringis Utara",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3015",
+    "kode_kemendagri": "71.02.10.2019",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301002",
+    "kecamatan_id": "623010022010",
+    "kelurahan_id": "6230100220103015",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95694"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230100220103016",
+    "nama": "Raringis Selatan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3016",
+    "kode_kemendagri": "71.02.10.2020",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301002",
+    "kecamatan_id": "623010022010",
+    "kelurahan_id": "6230100220103016",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95694"
+    ],
+    "rukun_warga": null
+  }
+]

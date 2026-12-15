@@ -1,0 +1,172 @@
+[
+  {
+    "id": "6210100320033001",
+    "nama": "Serasan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "21.03.06.1003",
+    "kode_bps": null,
+    "provinsi_id": "6210",
+    "kabupaten_id": "62101003",
+    "kecamatan_id": "621010032003",
+    "kelurahan_id": "6210100320033001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29781"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6210100320033002",
+    "nama": "Kampung Hilir",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "21.03.06.2002",
+    "kode_bps": null,
+    "provinsi_id": "6210",
+    "kabupaten_id": "62101003",
+    "kecamatan_id": "621010032003",
+    "kelurahan_id": "6210100320033002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29781"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6210100320033003",
+    "nama": "Batu Berlian",
+    "nama_singkat_lain": [
+      "Batu Berian"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "21.03.06.2005",
+    "kode_bps": null,
+    "provinsi_id": "6210",
+    "kabupaten_id": "62101003",
+    "kecamatan_id": "621010032003",
+    "kelurahan_id": "6210100320033003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29781"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6210100320033004",
+    "nama": "Tanjung Setelung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "21.03.06.2006",
+    "kode_bps": null,
+    "provinsi_id": "6210",
+    "kabupaten_id": "62101003",
+    "kecamatan_id": "621010032003",
+    "kelurahan_id": "6210100320033004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29781"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6210100320033005",
+    "nama": "Tanjung Balau",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "21.03.06.2007",
+    "kode_bps": null,
+    "provinsi_id": "6210",
+    "kabupaten_id": "62101003",
+    "kecamatan_id": "621010032003",
+    "kelurahan_id": "6210100320033005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29781"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6210100320033006",
+    "nama": "Pangkalan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "21.03.06.2010",
+    "kode_bps": null,
+    "provinsi_id": "6210",
+    "kabupaten_id": "62101003",
+    "kecamatan_id": "621010032003",
+    "kelurahan_id": "6210100320033006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29781"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6210100320033007",
+    "nama": "Jermalik",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "21.03.06.2011",
+    "kode_bps": null,
+    "provinsi_id": "6210",
+    "kabupaten_id": "62101003",
+    "kecamatan_id": "621010032003",
+    "kelurahan_id": "6210100320033007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29781"
+    ],
+    "rukun_warga": null
+  }
+]

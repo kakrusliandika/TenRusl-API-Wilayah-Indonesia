@@ -1,0 +1,81 @@
+{
+  "route": "/docs/api/kode-pos/",
+  "locales": {
+    "id": {
+      "title": "API Kode Pos",
+      "description": "Reverse lookup kode pos berbasis bukti field yang telah ditinjau, bukan seluruh nilai canonical.",
+      "sections": [
+        {
+          "heading": "Parameter dan bentuk data",
+          "body": "GET /kode-pos?kode_pos=23773 membutuhkan tepat lima digit sebagai string. Satu wilayah dapat memiliki beberapa kode_pos dan satu kode pos dapat menunjuk banyak wilayah. Response sukses memiliki data berupa objek dengan kode_pos, scope, coverage, total dan matches; setiap match memuat kelurahan_id, source_id dan status."
+        },
+        {
+          "heading": "Canonical versus terverifikasi",
+          "body": "Field kode_pos pada detail desa merupakan array atau null. Lookup hanya mengindeks attestation yang ditinjau, dengan scope=\"reviewed_field_attestations_only\" dan coverage=\"partial_or_unknown\". Jumlah field terisi bukan ukuran validitas resmi; data-quality membedakan coverage dan verifikasi."
+        },
+        {
+          "heading": "Hasil kosong dan error",
+          "body": "Pada release dengan extension dan pin yang valid, tidak ada match yang ditinjau berarti HTTP 200 dengan data.total=0 dan data.matches=[]. Top-level total tetap 1 karena data adalah objek. Ini tidak membuktikan kode pos tidak ada. Format salah menghasilkan 400; tanpa pin atau extension yang dapat diverifikasi menghasilkan 503."
+        },
+        {
+          "heading": "Integrasi aman",
+          "body": "Gunakan kelurahan_id dari matches untuk membuka detail wilayah. Tampilkan semua match tanpa memilih satu secara diam-diam. Contoh 23773 berasal dari field canonical Keude Bakongan, bukan klaim match terverifikasi. Jangan menggunakan pin kandidat sebagai approval produksi."
+        }
+      ]
+    },
+    "en": {
+      "title": "Postal Code API",
+      "description": "Reverse postal lookup over reviewed field attestations, not every canonical value.",
+      "sections": [
+        {
+          "heading": "Parameters and shape",
+          "body": "GET /kode-pos?kode_pos=23773 requires exactly five digits as a string. A region may have multiple kode_pos values and a postal code may match multiple regions. The success data object contains kode_pos, scope, coverage, total and matches; each match contains kelurahan_id, source_id and status."
+        },
+        {
+          "heading": "Canonical versus verified",
+          "body": "The village detail kode_pos field is an array or null. Lookup indexes only reviewed attestations, with scope=\"reviewed_field_attestations_only\" and coverage=\"partial_or_unknown\". Populated fields are not a measure of official accuracy; data-quality separates coverage and verification."
+        },
+        {
+          "heading": "Empty results and errors",
+          "body": "On a release with a valid pin and extension, no reviewed matches means HTTP 200 with data.total=0 and data.matches=[]. Top-level total remains 1 because data is an object. This does not prove that the postal code does not exist. Invalid format returns 400; missing pin or unverifiable extension returns 503."
+        },
+        {
+          "heading": "Safe integration",
+          "body": "Use kelurahan_id from matches to retrieve region details. Display all matches rather than silently selecting one. Example 23773 comes from the Keude Bakongan canonical field, not a claim of a verified match. Never treat a candidate pin as production approval."
+        }
+      ]
+    },
+    "ar": {
+      "title": "واجهة الرموز البريدية",
+      "description": "بحث عكسي للرموز البريدية وفق أدلة الحقول المراجعة لا جميع القيم الأصلية.",
+      "sections": [
+        {
+          "heading": "المعاملات وبنية البيانات",
+          "body": "يتطلب GET /kode-pos?kode_pos=23773 خمسة أرقام بالضبط كسلسلة. قد تحمل المنطقة عدة قيم kode_pos وقد يشير الرمز إلى عدة مناطق. يحتوي كائن data على kode_pos وscope وcoverage وtotal وmatches؛ وكل نتيجة تتضمن kelurahan_id وsource_id وstatus."
+        },
+        {
+          "heading": "القيم الأصلية مقابل المتحققة",
+          "body": "حقل kode_pos في تفاصيل القرية مصفوفة أو null. يفهرس البحث الأدلة المراجعة فقط مع scope=\"reviewed_field_attestations_only\" وcoverage=\"partial_or_unknown\". لا يقيس عدد الحقول المعبأة الدقة الرسمية؛ يفصل data-quality التغطية عن التحقق."
+        },
+        {
+          "heading": "النتائج الفارغة والأخطاء",
+          "body": "في إصدار ذي بصمة وإضافة صالحتين تعني عدم وجود نتائج مراجعة HTTP 200 مع data.total=0 وdata.matches=[]. تبقى total العليا 1 لأن data كائن. لا يثبت ذلك عدم وجود الرمز. يعيد التنسيق الخاطئ 400 ويعيد غياب البصمة أو الإضافة القابلة للتحقق 503."
+        },
+        {
+          "heading": "التكامل الآمن",
+          "body": "استخدم kelurahan_id من النتائج لاسترجاع تفاصيل المنطقة. اعرض جميع النتائج بدل اختيار واحدة دون تنبيه. المثال 23773 مأخوذ من الحقل الأصلي لـ Keude Bakongan وليس ادعاء نتيجة متحققة. لا تعتبر بصمة الإصدار المرشح اعتمادًا للإنتاج."
+        }
+      ]
+    }
+  },
+  "examples": [
+    "curl.exe \"http://localhost:3000/api/v1/kelurahan/6201100120013001\"",
+    "curl.exe -i \"http://localhost:3000/api/v1/kode-pos?kode_pos=23773\"",
+    "curl.exe -i \"http://localhost:3000/api/v1/kode-pos?kode_pos=123\"",
+    "curl.exe \"http://localhost:3000/api/v1/data-quality\""
+  ],
+  "feature": "api",
+  "apiPrefixes": [
+    "/kode-pos"
+  ]
+}

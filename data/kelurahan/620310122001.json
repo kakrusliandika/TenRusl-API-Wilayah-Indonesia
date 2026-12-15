@@ -1,0 +1,26 @@
+[
+  {
+    "id": "6203101220013001",
+    "nama": "Aia Bangih",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "13.12.01.2001",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031012",
+    "kecamatan_id": "620310122001",
+    "kelurahan_id": "6203101220013001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "26573"
+    ],
+    "rukun_warga": null
+  }
+]

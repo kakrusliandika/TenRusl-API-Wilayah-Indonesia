@@ -1,0 +1,248 @@
+[
+  {
+    "id": "6223100720043001",
+    "nama": "Long Penaneh I",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "64.11.04.2001",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231007",
+    "kecamatan_id": "622310072004",
+    "kelurahan_id": "6223100720043001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75769"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100720043002",
+    "nama": "Long Kerioq",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "64.11.04.2002",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231007",
+    "kecamatan_id": "622310072004",
+    "kelurahan_id": "6223100720043002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75769"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100720043003",
+    "nama": "Long Penaneh II",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "64.11.04.2003",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231007",
+    "kecamatan_id": "622310072004",
+    "kelurahan_id": "6223100720043003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75769"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100720043004",
+    "nama": "Tiong Ohang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "64.11.04.2004",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231007",
+    "kecamatan_id": "622310072004",
+    "kelurahan_id": "6223100720043004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75769"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100720043005",
+    "nama": "Long Penaneh III",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "64.11.04.2005",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231007",
+    "kecamatan_id": "622310072004",
+    "kelurahan_id": "6223100720043005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75769"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100720043006",
+    "nama": "Tiong Bu'u",
+    "nama_singkat_lain": [
+      "Tiong Buu"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "64.11.04.2006",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231007",
+    "kecamatan_id": "622310072004",
+    "kelurahan_id": "6223100720043006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75769"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100720043007",
+    "nama": "Naha Buan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "64.11.04.2007",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231007",
+    "kecamatan_id": "622310072004",
+    "kelurahan_id": "6223100720043007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75769"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100720043008",
+    "nama": "Naha Tifab",
+    "nama_singkat_lain": [
+      "Naha Tivab"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "64.11.04.2008",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231007",
+    "kecamatan_id": "622310072004",
+    "kelurahan_id": "6223100720043008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75769"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100720043009",
+    "nama": "Naha Silat",
+    "nama_singkat_lain": [
+      "Noha Silat"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "64.11.04.2009",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231007",
+    "kecamatan_id": "622310072004",
+    "kelurahan_id": "6223100720043009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75769"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100720043010",
+    "nama": "Long Apari",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "64.11.04.2010",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231007",
+    "kecamatan_id": "622310072004",
+    "kelurahan_id": "6223100720043010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75769"
+    ],
+    "rukun_warga": null
+  }
+]

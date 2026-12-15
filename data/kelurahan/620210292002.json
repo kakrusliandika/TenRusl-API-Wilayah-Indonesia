@@ -1,0 +1,128 @@
+[
+  {
+    "id": "6202102920023001",
+    "nama": "Tanjung Balai Kota III",
+    "nama_singkat_lain": [
+      "Tanjungbalai Kota III"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "12.74.02.1001",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021029",
+    "kecamatan_id": "620210292002",
+    "kelurahan_id": "6202102920023001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21321"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102920023002",
+    "nama": "Tanjung Balai Kota IV",
+    "nama_singkat_lain": [
+      "Tanjungbalai Kota IV"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "12.74.02.1002",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021029",
+    "kecamatan_id": "620210292002",
+    "kelurahan_id": "6202102920023002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21322"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102920023003",
+    "nama": "Sejahtera",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "12.74.02.1003",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021029",
+    "kecamatan_id": "620210292002",
+    "kelurahan_id": "6202102920023003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21323"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102920023004",
+    "nama": "Kuala Silo Bestari",
+    "nama_singkat_lain": [
+      "Kuala Silau Bestari"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "12.74.02.1004",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021029",
+    "kecamatan_id": "620210292002",
+    "kelurahan_id": "6202102920023004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21324"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102920023005",
+    "nama": "Matahalasan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "12.74.02.1005",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021029",
+    "kecamatan_id": "620210292002",
+    "kelurahan_id": "6202102920023005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21325"
+    ],
+    "rukun_warga": null
+  }
+]

@@ -1,0 +1,198 @@
+[
+  {
+    "id": "6221101120073001",
+    "nama": "Garung",
+    "nama_singkat_lain": [
+      "Garong"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "62.11.07.2001",
+    "kode_bps": null,
+    "provinsi_id": "6221",
+    "kabupaten_id": "62211011",
+    "kecamatan_id": "622110112007",
+    "kelurahan_id": "6221101120073001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "74816"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6221101120073002",
+    "nama": "Henda",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "62.11.07.2002",
+    "kode_bps": null,
+    "provinsi_id": "6221",
+    "kabupaten_id": "62211011",
+    "kecamatan_id": "622110112007",
+    "kelurahan_id": "6221101120073002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "74816"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6221101120073003",
+    "nama": "Simpur",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "62.11.07.2003",
+    "kode_bps": null,
+    "provinsi_id": "6221",
+    "kabupaten_id": "62211011",
+    "kecamatan_id": "622110112007",
+    "kelurahan_id": "6221101120073003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "74816"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6221101120073004",
+    "nama": "Sakakajang",
+    "nama_singkat_lain": [
+      "Saka Kajang"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "62.11.07.2004",
+    "kode_bps": null,
+    "provinsi_id": "6221",
+    "kabupaten_id": "62211011",
+    "kecamatan_id": "622110112007",
+    "kelurahan_id": "6221101120073004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "74816"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6221101120073005",
+    "nama": "Jabiren",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "62.11.07.2005",
+    "kode_bps": null,
+    "provinsi_id": "6221",
+    "kabupaten_id": "62211011",
+    "kecamatan_id": "622110112007",
+    "kelurahan_id": "6221101120073005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "74816"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6221101120073006",
+    "nama": "Pilang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "62.11.07.2006",
+    "kode_bps": null,
+    "provinsi_id": "6221",
+    "kabupaten_id": "62211011",
+    "kecamatan_id": "622110112007",
+    "kelurahan_id": "6221101120073006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "74816"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6221101120073007",
+    "nama": "Tumbang Nusa",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "62.11.07.2007",
+    "kode_bps": null,
+    "provinsi_id": "6221",
+    "kabupaten_id": "62211011",
+    "kecamatan_id": "622110112007",
+    "kelurahan_id": "6221101120073007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "74816"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6221101120073008",
+    "nama": "Tanjung Taruna",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "62.11.07.2008",
+    "kode_bps": null,
+    "provinsi_id": "6221",
+    "kabupaten_id": "62211011",
+    "kecamatan_id": "622110112007",
+    "kelurahan_id": "6221101120073008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "74816"
+    ],
+    "rukun_warga": null
+  }
+]

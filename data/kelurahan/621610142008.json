@@ -1,0 +1,374 @@
+[
+  {
+    "id": "6216101420083001",
+    "nama": "Purwosari",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "35.14.08.1006",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161014",
+    "kecamatan_id": "621610142008",
+    "kelurahan_id": "6216101420083001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67162"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101420083002",
+    "nama": "Sumberrejo",
+    "nama_singkat_lain": [
+      "Sumber Rejo"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "35.14.08.2001",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161014",
+    "kecamatan_id": "621610142008",
+    "kelurahan_id": "6216101420083002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67162"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101420083003",
+    "nama": "Sekarmojo",
+    "nama_singkat_lain": [
+      "Sekar Mojo"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "35.14.08.2002",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161014",
+    "kecamatan_id": "621610142008",
+    "kelurahan_id": "6216101420083003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67162"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101420083004",
+    "nama": "Tejowangi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "35.14.08.2003",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161014",
+    "kecamatan_id": "621610142008",
+    "kelurahan_id": "6216101420083004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67162"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101420083005",
+    "nama": "Kertosari",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "35.14.08.2004",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161014",
+    "kecamatan_id": "621610142008",
+    "kelurahan_id": "6216101420083005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67162"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101420083006",
+    "nama": "Martopuro",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "35.14.08.2005",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161014",
+    "kecamatan_id": "621610142008",
+    "kelurahan_id": "6216101420083006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67162"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101420083007",
+    "nama": "Sengonagung",
+    "nama_singkat_lain": [
+      "Sengon Agung"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "35.14.08.2007",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161014",
+    "kecamatan_id": "621610142008",
+    "kelurahan_id": "6216101420083007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67162"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101420083008",
+    "nama": "Pager",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "35.14.08.2008",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161014",
+    "kecamatan_id": "621610142008",
+    "kelurahan_id": "6216101420083008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67162"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101420083009",
+    "nama": "Cendono",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "35.14.08.2009",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161014",
+    "kecamatan_id": "621610142008",
+    "kelurahan_id": "6216101420083009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67162"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101420083010",
+    "nama": "Karangrejo",
+    "nama_singkat_lain": [
+      "Karang Rejo"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "35.14.08.2010",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161014",
+    "kecamatan_id": "621610142008",
+    "kelurahan_id": "6216101420083010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67162"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101420083011",
+    "nama": "Sumbersuko",
+    "nama_singkat_lain": [
+      "Sumber Suko"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "35.14.08.2011",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161014",
+    "kecamatan_id": "621610142008",
+    "kelurahan_id": "6216101420083011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67162"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101420083012",
+    "nama": "Pucang Sari",
+    "nama_singkat_lain": [
+      "Pucangsari"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "35.14.08.2012",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161014",
+    "kecamatan_id": "621610142008",
+    "kelurahan_id": "6216101420083012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67162"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101420083013",
+    "nama": "Kayoman",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3013",
+    "kode_kemendagri": "35.14.08.2013",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161014",
+    "kecamatan_id": "621610142008",
+    "kelurahan_id": "6216101420083013",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67162"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101420083014",
+    "nama": "Sukodermo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3014",
+    "kode_kemendagri": "35.14.08.2014",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161014",
+    "kecamatan_id": "621610142008",
+    "kelurahan_id": "6216101420083014",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67162"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101420083015",
+    "nama": "Bakalan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3015",
+    "kode_kemendagri": "35.14.08.2015",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161014",
+    "kecamatan_id": "621610142008",
+    "kelurahan_id": "6216101420083015",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67162"
+    ],
+    "rukun_warga": null
+  }
+]

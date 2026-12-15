@@ -1,0 +1,66 @@
+{
+  "route": "/docs/examples/",
+  "locales": {
+    "id": {
+      "title": "Contoh integrasi",
+      "description": "Request nyata dengan cURL, PowerShell, JavaScript, Python dan PHP; satu base URL yang dapat dikonfigurasi.",
+      "sections": [
+        {
+          "heading": "Konfigurasi dan identitas",
+          "body": "Contoh menggunakan localhost:3000 sebagai default development. Atur TENRUSL_BASE_URL ke origin deployment yang telah diverifikasi (tanpa /api/v1). Simpan ID sebagai string; gunakan nama untuk tampilan dan jenis untuk label administratif."
+        },
+        {
+          "heading": "Hierarki dan pencarian",
+          "body": "Daftar kabupaten memakai provinsi_id; kecamatan memerlukan provinsi_id dan kabupaten_id; kelurahan memerlukan ketiga ID induk. Contoh pencarian Bogor membatasi level kabupaten, provinsi Jawa Barat (6213) dan limit 10."
+        },
+        {
+          "heading": "Respons dan penanganan error",
+          "body": "Envelope sukses memiliki success=true, meta, total dan data. Error JSON menggunakan success=false dan error.code; transport atau JSON invalid juga dapat gagal. Terapkan timeout, jangan retry 400/404 tanpa perubahan request, hormati Retry-After pada 429 bila tersedia, dan batasi retry 503. Contoh ini tidak melakukan retry otomatis."
+        }
+      ]
+    },
+    "en": {
+      "title": "Integration examples",
+      "description": "Real requests with cURL, PowerShell, JavaScript, Python and PHP; a configurable base URL.",
+      "sections": [
+        {
+          "heading": "Configuration and identity",
+          "body": "Examples default to localhost:3000 for development. Set TENRUSL_BASE_URL to the verified deployment origin (without /api/v1). Store IDs as strings; use nama for display and jenis for administrative labels."
+        },
+        {
+          "heading": "Hierarchy and search",
+          "body": "Regency lists use provinsi_id; district lists require provinsi_id and kabupaten_id; village lists require all three parent IDs. The Bogor search restricts results to the kabupaten level, West Java (6213) and limit 10."
+        },
+        {
+          "heading": "Response and error handling",
+          "body": "Success envelopes contain success=true, meta, total and data. JSON errors use success=false and error.code; transport or invalid JSON may also fail. Apply timeouts, do not retry 400/404 without changing the request, respect Retry-After on 429 when present, and bound retries for 503. These examples do not retry automatically."
+        }
+      ]
+    },
+    "ar": {
+      "title": "أمثلة التكامل",
+      "description": "طلبات فعلية باستخدام cURL وPowerShell وJavaScript وPython وPHP مع عنوان أساسي قابل للتكوين.",
+      "sections": [
+        {
+          "heading": "التكوين والهوية",
+          "body": "تستخدم الأمثلة localhost:3000 افتراضيًا للتطوير. اضبط TENRUSL_BASE_URL على أصل النشر المتحقق منه (دون /api/v1). احفظ المعرفات كنصوص؛ استخدم nama للعرض وjenis للتسميات الإدارية."
+        },
+        {
+          "heading": "التسلسل والبحث",
+          "body": "تستخدم قوائم المقاطعات provinsi_id؛ وتتطلب قوائم النواحي provinsi_id وkabupaten_id؛ وتتطلب قوائم القرى المعرفات الثلاثة للأصول. يحصر مثال بحث Bogor النتائج في مستوى kabupaten ومحافظة جاوة الغربية (6213) وحد 10."
+        },
+        {
+          "heading": "الاستجابة ومعالجة الأخطاء",
+          "body": "تحتوي الاستجابة الناجحة على success=true وmeta وtotal وdata. تستخدم أخطاء JSON الحقل success=false وerror.code؛ وقد يفشل النقل أو JSON غير الصالح أيضًا. عيّن مهلة، ولا تكرر 400/404 دون تعديل الطلب، واحترم Retry-After في 429 عند توفره، وحدد عدد محاولات 503. لا تعيد هذه الأمثلة الطلب تلقائيًا."
+        }
+      ]
+    }
+  },
+  "examples": [
+    "# Bash\nBASE=\"${TENRUSL_BASE_URL:-http://localhost:3000}\"\ncurl --fail-with-body --max-time 15 \"${BASE%/}/api/v1/kabupaten?provinsi_id=6213&lang=id\"",
+    "# PowerShell\n$base = if ($env:TENRUSL_BASE_URL) { $env:TENRUSL_BASE_URL.TrimEnd(\"/\") } else { \"http://localhost:3000\" }\n$result = Invoke-RestMethod -Uri \"$base/api/v1/provinsi/6201?lang=id\" -TimeoutSec 15\nif (-not $result.success) { throw \"Invalid response\" }\n$result.data",
+    "// Node.js 24+ (ES module)\nconst base = (process.env.TENRUSL_BASE_URL || 'http://localhost:3000').replace(/\\/+$/, '');\nasync function getApi(path, params = {}) {\n  const url = new URL(base + '/api/v1' + path);\n  for (const [key, value] of Object.entries(params)) url.searchParams.set(key, value);\n  const response = await fetch(url, {\n    signal: AbortSignal.timeout(15000),\n    headers: { Accept: 'application/json' }\n  });\n  const body = await response.json();\n  if (!response.ok || body.success !== true) {\n    throw new Error(`HTTP ${response.status}: ${body.error?.code ?? 'INVALID_RESPONSE'}`);\n  }\n  return body;\n}\ntry {\n  const provinces = await getApi('/provinsi', { lang: 'id' });\n  const province = provinces.data.find(row => row.id === '6213');\n  if (!province) throw new Error('Province not found');\n  const result = await getApi('/kabupaten', { provinsi_id: province.id });\n  console.log(result.meta, result.data.map(({ id, nama, jenis }) => ({ id, nama, jenis })));\n} catch (error) {\n  console.error(error.message);\n  process.exitCode = 1;\n}",
+    "import os, json, urllib.request, urllib.parse, urllib.error\nbase = os.getenv(\"TENRUSL_BASE_URL\", \"http://localhost:3000\").rstrip(\"/\")\nquery = urllib.parse.urlencode({\"q\": \"Bogor\", \"level\": \"kabupaten\", \"provinsi_id\": \"6213\", \"limit\": 10})\ntry:\n    with urllib.request.urlopen(base + \"/api/v1/search?\" + query, timeout=15) as response:\n        body = json.load(response)\n        if body.get(\"success\") is not True:\n            raise ValueError(\"Invalid response envelope\")\n        print(body[\"data\"])\nexcept urllib.error.HTTPError as error:\n    print(\"HTTP\", error.code)\n    raise\nexcept (urllib.error.URLError, TimeoutError, ValueError) as error:\n    print(type(error).__name__, str(error))\n    raise",
+    "<?php\n$base = rtrim(getenv('TENRUSL_BASE_URL') ?: 'http://localhost:3000', '/');\n$ch = curl_init($base . '/api/v1/provinsi/6201?lang=id');\ntry {\n    curl_setopt_array($ch, [CURLOPT_RETURNTRANSFER => true, CURLOPT_CONNECTTIMEOUT => 5,\n        CURLOPT_TIMEOUT => 15, CURLOPT_HTTPHEADER => ['Accept: application/json']]);\n    $raw = curl_exec($ch);\n    if ($raw === false) throw new RuntimeException(curl_error($ch));\n    $status = curl_getinfo($ch, CURLINFO_RESPONSE_CODE);\n    $body = json_decode($raw, true, 512, JSON_THROW_ON_ERROR);\n    if ($status !== 200 || ($body['success'] ?? false) !== true) {\n        throw new RuntimeException('HTTP ' . $status . ': ' . ($body['error']['code'] ?? 'INVALID_RESPONSE'));\n    }\n    print_r($body['data']);\n} finally {\n    curl_close($ch);\n}"
+  ]
+}

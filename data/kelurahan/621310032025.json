@@ -1,0 +1,122 @@
+[
+  {
+    "id": "6213100320253001",
+    "nama": "Cibanggala",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "32.03.25.2001",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131003",
+    "kecamatan_id": "621310032025",
+    "kelurahan_id": "6213100320253001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "43269"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100320253002",
+    "nama": "Campakawarna",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "32.03.25.2002",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131003",
+    "kecamatan_id": "621310032025",
+    "kelurahan_id": "6213100320253002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "43269"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100320253003",
+    "nama": "Sukasirna",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "32.03.25.2003",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131003",
+    "kecamatan_id": "621310032025",
+    "kelurahan_id": "6213100320253003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "43269"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100320253004",
+    "nama": "Campakamulya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "32.03.25.2004",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131003",
+    "kecamatan_id": "621310032025",
+    "kelurahan_id": "6213100320253004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "43269"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100320253005",
+    "nama": "Sukabungah",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "32.03.25.2005",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131003",
+    "kecamatan_id": "621310032025",
+    "kelurahan_id": "6213100320253005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "43269"
+    ],
+    "rukun_warga": null
+  }
+]

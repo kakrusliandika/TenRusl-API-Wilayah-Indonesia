@@ -1,0 +1,150 @@
+[
+  {
+    "id": "6213102420013001",
+    "nama": "Depok",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "32.76.01.1006",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131024",
+    "kecamatan_id": "621310242001",
+    "kelurahan_id": "6213102420013001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16431"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213102420013002",
+    "nama": "Depok Jaya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "32.76.01.1007",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131024",
+    "kecamatan_id": "621310242001",
+    "kelurahan_id": "6213102420013002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16432"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213102420013003",
+    "nama": "Pancoran Mas",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "32.76.01.1008",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131024",
+    "kecamatan_id": "621310242001",
+    "kelurahan_id": "6213102420013003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16436"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213102420013004",
+    "nama": "Mampang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "32.76.01.1009",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131024",
+    "kecamatan_id": "621310242001",
+    "kelurahan_id": "6213102420013004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16433"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213102420013005",
+    "nama": "Rangkapan Jaya Baru",
+    "nama_singkat_lain": [
+      "Rangkapanjaya Baru"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "32.76.01.1010",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131024",
+    "kecamatan_id": "621310242001",
+    "kelurahan_id": "6213102420013005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16434"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213102420013006",
+    "nama": "Rangkapan Jaya",
+    "nama_singkat_lain": [
+      "Rangkapanjaya"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "32.76.01.1011",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131024",
+    "kecamatan_id": "621310242001",
+    "kelurahan_id": "6213102420013006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16435"
+    ],
+    "rukun_warga": null
+  }
+]

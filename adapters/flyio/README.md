@@ -1,75 +1,15 @@
-# TenRusl API - Fly.io Deployment
+# TenRusl — Fly.io deployment
 
-Deploy TenRusl API ke Fly.io menggunakan Docker.
+[README](../../README.md) · [Deployment](../../docs/DEPLOYMENT.md) · [Security](../../SECURITY.md)
 
-## Deploy via CLI
+## Deployment contract
 
-```bash
-# Install flyctl
-curl -L https://fly.io/install.sh | sh
+[fly.toml](../../fly.toml) selects Dockerfile, internal port 3000, health check, rolling strategy and initial 512 MiB memory. Review app name, region, auto-stop and resource settings; these are configuration defaults, not measured capacity. Use an existing authorized app/staging project. Inject build arguments via the selected image build mechanism and runtime values via provider settings; a runtime-only secret does not satisfy the build.
 
-# Login
-fly auth login
+## Required build and runtime inputs
 
-# Launch app
-fly launch
+Set `TENRUSL_DATA_VERSION` and `TENRUSL_RELEASE_CHECKSUM_SHA256` to independently approved version and checksum in both Docker build arguments and runtime environment. Configure `NODE_ENV=production`, `TENRUSL_RATE_LIMIT_ENABLED=true`, and the actual runtime port (container default 3000). Do not use local-only checksum opt-in. Supply credentials through provider secret management, not Docker build args or repository files. The pin is a digest, not a credential. If the provider cannot inject build args, build the image in an authorized CI environment and use an independently verified image artifact if supported; do not weaken the Dockerfile validation. Review the actual provider plan, limits and deployment interface before provisioning.
 
-# Set secrets
-fly secrets set PORT=3000
+## Staging acceptance and rollback
 
-# Deploy
-fly deploy
-```
-
-## Deploy via Dashboard
-
-1. Login ke Fly.io dashboard
-2. Click "New App"
-3. Select "Dockerfile" as source
-4. Configure app name and region
-5. Click "Deploy"
-
-## Environment Variables
-
-| Variable | Default | Description |
-|----------|---------|-------------|
-| `PORT` | `3000` | Server port |
-| `TENRUSL_DATA_DIR` | `./public/data/v1.0.1` | Data directory |
-| `TENRUSL_CACHE_ENABLED` | `true` | Enable cache |
-| `TENRUSL_CACHE_TTL` | `3600` | Cache TTL in seconds |
-
-## fly.toml
-
-Konfigurasi sudah disediakan di `fly.toml` di root repository.
-
-## Custom Domain
-
-```bash
-# Add custom domain
-fly certs add example.com
-
-# Check certificate status
-fly certs list
-```
-
-## Logs
-
-```bash
-fly logs
-```
-
-## Scaling
-
-```bash
-# Scale to 2 instances
-fly scale count 2
-
-# Scale memory
-fly scale memory 256
-```
-
-## Troubleshooting
-
-- Pastikan Dockerfile ada di root repository
-- Pastikan fly.toml sudah dikonfigurasi dengan benar
-- Cek logs jika ada error
+The [Dockerfile](../../Dockerfile) rebuilds from source and validates exact immutable snapshot bytes; the runtime image does not need a remote data origin for its local snapshot. Health path `/api/v1/health` must return HTTP 200; check `/api/v1/meta` for version, test static routes, JSON 404, headers and download digests. Health is sampled readiness, not full integrity. Configure TLS, trusted ingress, traffic and resource protection; per-instance rate limit is not global. Run native Docker verification and authorized staging checks per [Development](../../docs/DEVELOPMENT.md) and [Deployment](../../docs/DEPLOYMENT.md). No live deploy or native provider acceptance is asserted. Roll back to matching previously approved image/version/pin, never edit snapshot bytes.

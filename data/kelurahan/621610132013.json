@@ -1,0 +1,430 @@
+[
+  {
+    "id": "6216101320133001",
+    "nama": "Bago",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "35.13.13.2001",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161013",
+    "kecamatan_id": "621610132013",
+    "kelurahan_id": "6216101320133001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67283"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101320133002",
+    "nama": "Kecik",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "35.13.13.2002",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161013",
+    "kecamatan_id": "621610132013",
+    "kelurahan_id": "6216101320133002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67283"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101320133003",
+    "nama": "Alasnyiur",
+    "nama_singkat_lain": [
+      "Alas Nyiur"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "35.13.13.2003",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161013",
+    "kecamatan_id": "621610132013",
+    "kelurahan_id": "6216101320133003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67283"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101320133004",
+    "nama": "Sindetlami",
+    "nama_singkat_lain": [
+      "Sindet Lami"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "35.13.13.2004",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161013",
+    "kecamatan_id": "621610132013",
+    "kelurahan_id": "6216101320133004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67283"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101320133005",
+    "nama": "Jambangan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "35.13.13.2005",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161013",
+    "kecamatan_id": "621610132013",
+    "kelurahan_id": "6216101320133005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67283"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101320133006",
+    "nama": "Klampokan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "35.13.13.2006",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161013",
+    "kecamatan_id": "621610132013",
+    "kelurahan_id": "6216101320133006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67283"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101320133007",
+    "nama": "Matekan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "35.13.13.2007",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161013",
+    "kecamatan_id": "621610132013",
+    "kelurahan_id": "6216101320133007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67283"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101320133008",
+    "nama": "Krampilan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "35.13.13.2008",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161013",
+    "kecamatan_id": "621610132013",
+    "kelurahan_id": "6216101320133008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67283"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101320133009",
+    "nama": "Besukagung",
+    "nama_singkat_lain": [
+      "Besuk Agung"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "35.13.13.2009",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161013",
+    "kecamatan_id": "621610132013",
+    "kelurahan_id": "6216101320133009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67283"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101320133010",
+    "nama": "Besukkidul",
+    "nama_singkat_lain": [
+      "Besuk Kidul"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "35.13.13.2010",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161013",
+    "kecamatan_id": "621610132013",
+    "kelurahan_id": "6216101320133010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67283"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101320133011",
+    "nama": "Sumurdalam",
+    "nama_singkat_lain": [
+      "Sumur Dalam"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "35.13.13.2011",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161013",
+    "kecamatan_id": "621610132013",
+    "kelurahan_id": "6216101320133011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67283"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101320133012",
+    "nama": "Sindetanyar",
+    "nama_singkat_lain": [
+      "Sindet Anyar"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "35.13.13.2012",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161013",
+    "kecamatan_id": "621610132013",
+    "kelurahan_id": "6216101320133012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67283"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101320133013",
+    "nama": "Randujalak",
+    "nama_singkat_lain": [
+      "Randu Jalak"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3013",
+    "kode_kemendagri": "35.13.13.2013",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161013",
+    "kecamatan_id": "621610132013",
+    "kelurahan_id": "6216101320133013",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67283"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101320133014",
+    "nama": "Alastengah",
+    "nama_singkat_lain": [
+      "Alas Tengah"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3014",
+    "kode_kemendagri": "35.13.13.2014",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161013",
+    "kecamatan_id": "621610132013",
+    "kelurahan_id": "6216101320133014",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67283"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101320133015",
+    "nama": "Alaskandang",
+    "nama_singkat_lain": [
+      "Alas Kandang"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3015",
+    "kode_kemendagri": "35.13.13.2015",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161013",
+    "kecamatan_id": "621610132013",
+    "kelurahan_id": "6216101320133015",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67283"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101320133016",
+    "nama": "Alassumurlor",
+    "nama_singkat_lain": [
+      "Alas Sumur Lor"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3016",
+    "kode_kemendagri": "35.13.13.2016",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161013",
+    "kecamatan_id": "621610132013",
+    "kelurahan_id": "6216101320133016",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67283"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101320133017",
+    "nama": "Sumberan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3017",
+    "kode_kemendagri": "35.13.13.2017",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161013",
+    "kecamatan_id": "621610132013",
+    "kelurahan_id": "6216101320133017",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67283"
+    ],
+    "rukun_warga": null
+  }
+]

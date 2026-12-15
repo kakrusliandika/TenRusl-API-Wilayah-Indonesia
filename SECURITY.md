@@ -1,323 +1,59 @@
-# 🔒 Security Policy — TenRusl API Wilayah Indonesia
+# Security Policy — TenRusl
 
-## Reporting a Vulnerability
+[README](README.md) · [Architecture](docs/ARCHITECTURE.md) · [API reference](docs/API-REFERENCE.md) · [Setup](docs/SETUP.md)
 
-If you discover a security vulnerability within this project, please send an email to **security@tenrusl-api.pages.dev**. All security vulnerabilities will be promptly addressed.
+## Reporting
 
-**Do NOT open a public GitHub issue for security vulnerabilities.**
+Laporkan kerentanan secara privat melalui private vulnerability reporting pada repository [TenRusl-API-Wilayah-Indonesia](https://github.com/kakrusliandika/TenRusl-API-Wilayah-Indonesia), jika tersedia. Jika tidak tersedia, minta kanal privat kepada maintainer tanpa mempublikasikan detail eksploitasi. Sertakan versi aplikasi, versi dataset, adapter, langkah reproduksi minimal, dampak, dan mitigasi. Redaksi token, kredensial, alamat IP pengguna, dan data sensitif. Tidak ada SLA respons atau kontak email aktif yang telah diverifikasi.
 
-### Response Timeline
+## Supported releases and trust boundary
 
-| Stage | Timeline |
-|-------|----------|
-| Acknowledgment | ≤ 24 hours |
-| Initial assessment | ≤ 72 hours |
-| Fix development | ≤ 7 days |
-| Public disclosure | After fix is deployed |
+API publik read-only, Zero SQL, menggunakan canonical JSON schema 2 dan ID TenRusl berupa string 4/8/12/16 digit. URL API tetap v1 tetapi kontrak canonical berbeda dari schema lama; consumer wajib memigrasikan ID dan field. Snapshot historis `.1`/`.3` dan kandidat development `v1.0.1-canonical.5` bukan sertifikasi production. Tidak ada versi production supported yang disahkan oleh paket ini. Periksa `/api/v1/meta` untuk versi aktif. Hanya release immutable yang lolos seluruh quality gate dan smoke native dapat ditetapkan sebagai supported release. Jangan menimpa release yang telah dipublikasikan.
 
----
-
-## Security Hardening Checklist
-
-Berikut adalah checklist keamanan yang diterapkan pada TenRusl API:
-
-### 1. HTTP Security Headers
-
-| Header | Value | Purpose |
-|--------|-------|---------|
-| `X-Content-Type-Options` | `nosniff` | Prevent MIME type sniffing |
-| `X-Frame-Options` | `DENY` | Prevent clickjacking |
-| `X-XSS-Protection` | `1; mode=block` | Legacy XSS filter (backward compat) |
-| `Referrer-Policy` | `strict-origin-when-cross-origin` | Limit referrer leakage |
-| `Permissions-Policy` | `camera=(), microphone=(), geolocation=()` | Disable unused browser features |
-| `Strict-Transport-Security` | `max-age=31536000; includeSubDomains; preload` | Force HTTPS |
-| `Content-Security-Policy` | `default-src 'none'; script-src 'none'; ...` | Prevent XSS/injection |
-
-### 2. Content Security Policy (CSP)
-
-**API endpoints** menggunakan CSP yang sangat ketat:
-```
-default-src 'none'; script-src 'none'; style-src 'none'; img-src 'none'; connect-src 'none'; font-src 'none'; object-src 'none'; media-src 'none'; frame-src 'none'; child-src 'none'; worker-src 'none'; form-action 'none'; frame-ancestors 'none'; base-uri 'none'; upgrade-insecure-requests
-```
-
-**Documentation pages** menggunakan CSP yang lebih longgar untuk memungkinkan font dan style:
-```
-default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; upgrade-insecure-requests
-```
-
-### 3. Method Whitelist
+| Control | Kebijakan |
+|---|---|
+| Input | GET/HEAD/OPTIONS; bounded headers dan URL; no body; validasi ID dari validator canonical, reject query duplikat/unknown, validasi relasi parent-child. |
+| Rate limit | Satu fixed-window budget berbobot per identitas transport per instance; deny saat quota atau kapasitas Map habis; 429 dan Retry-After. |
+| Trusted proxy | Identitas dari peer transport atau metadata provider yang diverifikasi adapter. X-Forwarded-For hanya diproses dari peer dalam CIDR yang diizinkan; berjalan dari kanan ke kiri. Prefix /0 tidak dipercaya. |
+| CORS | Origin allowlist atau wildcard tanpa credentials; preflight memeriksa metode dan header; CORS bukan autentikasi. |
+| Storage | Allowlist, containment, symlink rejection pada local provider; HTTPS origin tetap yang dikonfigurasi operator, tanpa redirect arbitrer. |
+| Integrity | Schema, parent relation, unique ID/kode, registry/provenance, manifest dan SHA-256 release diperiksa pipeline; data korup harus gagal tertutup. |
+| HTTP | MIME dan ETag dipertahankan; no-store pada error/health/bypass; nosniff, frame protection, referrer/permissions policy; HSTS hanya pada transport HTTPS terverifikasi. |
+| Browser | DOM textContent, bukan HTML dari API; CSP untuk aset lokal; hash untuk inline script yang diizinkan, tanpa unsafe-inline script atau event attributes; meta CSP mengunci style hash, runtime HTTP header melarang framing. |
+| Resource | Bounded cache, search budget/deadline/concurrency, streaming dan cancellation; biaya download lebih tinggi daripada request biasa. |
+| Errors | Respons error terstruktur; tidak memaparkan stack, internal path, atau credential. |
 
-API **hanya** menerima metode HTTP:
-- `GET` — Read data
-- `HEAD` — Health check
-- `OPTIONS` — CORS preflight
-
-Metode lain (`POST`, `PUT`, `DELETE`, `PATCH`, dll) akan ditolak dengan `405 Method Not Allowed`.
-
-### 4. Path Traversal Protection
-
-Deteksi dan block percobaan path traversal:
-- `../` dan variasi encoding (`%2f`, `%5c`, double-encoding)
-- Null bytes (`\x00`)
-- Hex-encoded dots
-- Validasi path tetap dalam direktori yang diizinkan
+### Weighted rate limits
 
-### 5. Query Validation & Input Limits
-
-| Parameter | Max Length | Sanitization |
-|-----------|-----------|--------------|
-| URL path | 2,048 chars | Path traversal check |
-| Query parameter | 100 chars | HTML/SQL injection filter |
-| Search query (`q`) | 100 chars | Special character removal |
-| ID parameter | 20 chars | Digits only |
-| Accept header | 500 chars | Length check |
-| User-Agent | 500 chars | Length check |
-
-### 6. Suspicious Pattern Detection
-
-Request akan ditolak jika mengandung pola berikut:
-- `<script>` — XSS
-- `javascript:` — Protocol injection
-- `on*=` — Event handler injection
-- `UNION SELECT`, `DROP TABLE`, `INSERT INTO` — SQL injection
-- `EXEC(`, `EVAL(` — Code execution
-- `../` — Path traversal
-- `/etc/passwd`, `/proc/self` — File system access
+Jika diaktifkan, budget default 100 unit per 60 detik per client dengan maksimal 10.000 identitas aktif. GET/HEAD biasa dan OPTIONS menggunakan 1 unit, search GET/HEAD 5 unit (wide scan 10), lookup GET/HEAD 3 unit, download JSON/CSV/NDJSON GET/HEAD 20 unit. Biaya maksimum dibatasi oleh konfigurasi budget agar konfigurasi kecil tetap dapat melayani satu request mahal per window. Search/download tidak memiliki budget tambahan yang dapat dipakai untuk melewati batas umum. Trailing slash dan query tidak mengubah klasifikasi. Identitas yang tidak diketahui berbagi bucket `unknown`. IPv4-mapped IPv6 dinormalisasi. Quota yang masih aktif tidak di-evict; kapasitas penuh menolak identitas baru sampai window kedaluwarsa.
 
-### 7. Bot & Scraper Protection
+Mode production/edge mewajibkan rate limit aktif. Konfigurasi development dapat menonaktifkannya. Limiter ini bukan kuota global: setiap process/isolate memiliki Map sendiri, restart mereset state, fixed windows memungkinkan burst di batas window, dan traffic static/CDN dapat melewati router. Terapkan proteksi WAF/CDN dan concurrency/bandwidth budget untuk search/download di target deployment; batasi akses langsung ke origin. Lindungi endpoint health dari overload tanpa mengganggu monitor. Verifikasi aturan secara native; tidak ada jaminan DDoS absolut.
 
-User-Agent yang mengandung pola bot/crawler akan menerima `404 Not Found` untuk API endpoints:
-- Search engine crawlers (Googlebot, Bingbot, Baiduspider, Yandexbot)
-- AI training bots (GPTBot, ChatGPT-User, CCBot, ClaudeBot, anthropic-ai)
-- SEO tools (SemrushBot, AhrefsBot, MJ12bot)
-- Archival (ia_archiver / Wayback Machine)
-
-### 8. Dangerous Tool Detection
-
-Request dari tools keamanan/scanner akan ditolak dengan `403 Forbidden`:
-- SQLmap, Nikto, Nessus, OpenVAS
-- Nmap, Masscan
-- DirBuster, Gobuster, ffuf, wfuzz
-- Burp Suite, OWASP ZAP
-- Acunetix, Netsparker, Havij
-
-### 9. Safe Error Responses
-
-Semua error response **tidak** mengekspos:
-- ❌ Stack traces
-- ❌ Internal file paths
-- ❌ Database connection info
-- ❌ Server version information
-- ❌ Environment variables
-
-Error response format:
-```json
-{
-  "success": false,
-  "error": {
-    "code": "ERROR_CODE",
-    "message": "User-friendly message",
-    "hint": "Helpful suggestion"
-  }
-}
-```
-
-### 10. JSON-Only API
-
-API hanya melayani response JSON:
-- Content-Type response: `application/json; charset=utf-8`
-- Accept header validation untuk request body
-- Rejection terhadap request yang eksplisit meminta HTML/XML
-
-### 11. CORS Policy
-
-- Default: All origins allowed (`*`) untuk public API
-- Credential mode didukung dengan origin validation
-- Preflight cache: 24 jam (`Access-Control-Max-Age: 86400`)
-- Headers yang diizinkan: `Content-Type`, `Accept`, `Origin`, `X-Requested-With`
-
-### 12. Cache Security
-
-- `Cache-Control: no-store, no-cache, must-revalidate` untuk API responses
-- ETag support untuk conditional requests (304 Not Modified)
-- Cache HIT/MISS status di-expose via `X-TenRusl-Cache` header
-- Tidak ada sensitive data yang di-cache oleh CDN/proxy
-
-### 13. Rate Limiting Guidance
-
-Untuk production deployment, gunakan platform-level rate limiting:
-
-| Platform | Rate Limit |
-|----------|-----------|
-| Cloudflare Workers (Free) | 100K requests/day |
-| Cloudflare Workers (Paid) | 10M+ requests/month |
-| Vercel (Free) | 100K function calls/month |
-| Netlify (Free) | 125K requests/month |
-| Deno Deploy (Free) | 100K requests/day |
-
-**Rekomendasi:** Gunakan Cloudflare Rate Limiting Rules untuk rate limit granular per IP.
-
-### 14. Custom Response Headers
-
-| Header | Description |
-|--------|------------|
-| `X-TenRusl-Version` | API version (e.g., `1.0.1`) |
-| `X-TenRusl-Data-Version` | Data version (e.g., `v1.0.1`) |
-| `X-TenRusl-Cache` | Cache status: `HIT`, `MISS`, or `BYPASS` |
-| `X-TenRusl-Request-Id` | Unique request identifier for tracing |
-
-### 15. Safe Logging
-
-Logging utility tidak mengekspos:
-- IP addresses (kecuali untuk debugging lokal)
-- API keys atau tokens
-- Cookie values
-- Authorization headers
-- Request bodies yang panjang (> 200 chars di-truncate)
-
----
-
-## Production Security Checklist
-
-Sebelum deploy ke production, pastikan:
-
-### Infrastructure
-- [ ] HTTPS aktif dan valid (Let's Encrypt atau Cloudflare SSL)
-- [ ] HSTS header aktif dengan `includeSubDomains` dan `preload`
-- [ ] DNS records terproteksi dari zone transfer
-- [ ] Cloudflare WAF aktif (jika menggunakan Cloudflare)
-- [ ] Rate limiting rules terkonfigurasi
-
-### Application
-- [ ] Security headers aktif (CSP, HSTS, X-Content-Type-Options, dll)
-- [ ] Method whitelist hanya mengizinkan GET/HEAD/OPTIONS
-- [ ] Path traversal protection aktif
-- [ ] Input validation dan sanitization aktif
-- [ ] Bot/scraper protection aktif
-- [ ] Safe error responses (tidak expose stack trace)
-- [ ] JSON-only responses
-- [ ] CORS policy terkonfigurasi dengan benar
-- [ ] Cache-Control headers benar untuk API vs static files
-
-### Data
-- [ ] Tidak ada hardcoded credentials di source code
-- [ ] Tidak ada `.env` file yang di-commit
-- [ ] API keys di-rotate secara berkala
-- [ ] Data provinsi/kabupaten/kecamatan/kelurahan dari sumber resmi (BPS)
-- [ ] Checksum data JSON terverifikasi
-
-### Monitoring
-- [ ] Error logging aktif (tanpa sensitive data)
-- [ ] Uptime monitoring aktif
-- [ ] Alert untuk abnormal traffic patterns
-- [ ] Security contact (security.txt) terpublikasi
-
-### Dependencies
-- [ ] `npm audit` / `deno audit` tidak ada critical vulnerabilities
-- [ ] Dependencies di-update secara berkala
-- [ ] Lock file (package-lock.json / deno.lock) di-commit
-
----
-
-## WAF Configuration Guidance
-
-### Cloudflare WAF Rules
-
-```
-# Block known vulnerability scanners
-(http.user_agent contains "sqlmap") or
-(http.user_agent contains "nikto") or
-(http.user_agent contains "nmap") or
-(http.user_agent contains "masscan") or
-(http.user_agent contains "gobuster") or
-(http.user_agent contains "ffuf") or
-(http.user_agent contains "dirbuster")
-→ Action: Block
-
-# Block AI training bots on API endpoints
-(http.request.uri.path startswith "/api/") and
-(http.user_agent contains "GPTBot" or
- http.user_agent contains "ChatGPT-User" or
- http.user_agent contains "CCBot" or
- http.user_agent contains "anthropic-ai" or
- http.user_agent contains "ClaudeBot")
-→ Action: Block
-
-# Rate limit per IP (100 req/min for API)
-(http.request.uri.path startswith "/api/") and
-(not http.request.uri.path contains ".json")
-→ Action: Rate Limit (100 req/min per IP)
-```
-
-### Nginx Rate Limiting (untuk self-hosted)
-
-```nginx
-http {
-    # Define rate limit zone
-    limit_req_zone $binary_remote_addr zone=api_limit:10m rate=30r/s;
-
-    server {
-        location /api/ {
-            limit_req zone=api_limit burst=50 nodelay;
-            limit_req_status 429;
-
-            # Proxy to Node.js/Bun server
-            proxy_pass http://127.0.0.1:3000;
-        }
-    }
-}
-```
-
----
-
-## Abuse Prevention
-
-### Common Attack Mitigation
-
-| Attack | Mitigation |
-|--------|-----------|
-| **SQL Injection** | Input sanitization, regex pattern blocking |
-| **XSS** | CSP headers, HTML entity escaping, input filtering |
-| **Path Traversal** | Pattern detection, path normalization, directory confinement |
-| **DDoS** | Platform-level rate limiting (Cloudflare, Vercel) |
-| **Scraping** | Bot detection, User-Agent filtering |
-| **API Abuse** | Rate limiting, query length limits |
-| **Clickjacking** | `X-Frame-Options: DENY`, `frame-ancestors 'none'` |
-| **MIME Sniffing** | `X-Content-Type-Options: nosniff` |
-| **Protocol Downgrade** | HSTS with preload |
-
-### Data Validation
-
-Semua data wilayah Indonesia yang di-serve berasal dari:
-- **Kementerian Dalam Negeri RI** — Data administrasi resmi
-- **BPS (Badan Pusat Statistik)** — Referensi kode wilayah
-
-Data tidak dimodifikasi secara manual. Setiap perubahan melalui script generate yang teraudit.
-
----
-
-## Acknowledgements
-
-Kami menghargai laporan keamanan dari komunitas. Jika Anda menemukan kerentanan:
-
-1. **JANGAN** publikasikan secara terbuka
-2. Email ke: **security@tenrusl-api.pages.dev**
-3. Sertakan: deskripsi, langkah replikasi, dampak, saran perbaikan
-4. Kami akan merespon dalam 24 jam
-5. Setelah perbaikan dikonfirmasi, kami akan memberikan kredit di halaman ini
-
----
-
-## Changelog
-
-| Date | Change |
-|------|--------|
-| 2026-07-02 | Initial security policy published |
-| 2026-07-02 | Security hardening module implemented |
-| 2026-07-02 | CSP, HSTS, and all security headers deployed |
-| 2026-07-02 | Bot protection and abuse prevention active |
-
----
-
-**Last updated:** 2026-07-02
-**Maintained by:** TenRusl Team
+### Configuration and data integrity
+
+- Gunakan `.env.example` sebagai template lokal; `.env` tidak boleh masuk repository, ZIP distribusi, container context atau public root. Secret aktual disimpan dalam secret manager atau environment privat. Rotasi secret yang terekspos; secret scanner heuristik bukan audit riwayat Git.
+- `TENRUSL_TRUSTED_PROXY_CIDRS` kosong secara default. Daftarkan hanya subnet reverse proxy nyata yang dikendalikan dan pastikan proxy menimpa atau menambahkan forwarding header dengan benar. Jangan mempercayai jaringan publik. Provider-specific client identity hanya valid di lingkungan provider yang sesuai.
+- Gunakan release terverifikasi dan storage read-only; checksum bukan tanda tangan digital atau bukti akurasi pemerintah. Production/edge wajib menerima `TENRUSL_RELEASE_CHECKSUM_SHA256` dari jalur review independen; katalog dan payload yang diganti bersama tetap harus gagal terhadap pin tersebut. Audit sumber, metadata dan perubahan ID tetap terpisah. Dataset tidak boleh dapat ditulis oleh pengguna tidak tepercaya. Host distribusi besar ditentukan operator, bukan input pengguna.
+- Setelah perubahan kontrak/i18n/HTML, jalankan `npm run frontend:sync` lalu `npm run frontend:check`. Hash CSP HTTP untuk adapter static harus mengikuti HTML yang sama. Jangan menghapus CSP atau mengizinkan inline script untuk mengatasi hash lama; sinkronisasi melalui build deployment yang menggunakan HTML aktual.
+
+## Release security gate
+
+1. Jalankan Node 24 dan npm 11–12; `npm ci --include=dev --strict-peer-deps --engine-strict --strict-allow-scripts --legacy-peer-deps=false --force=false` tanpa bypass, exact lock pins, lalu audit dependency terbaru (`npm audit` dan `npm audit --omit=dev`). Review advisory, remediation dan residual risk; quality gate yang berlaku menolak advisory pada seluruh severity; jangan menurunkan ambang untuk meloloskan release.
+2. `npm run check:secrets`, `npm run validate:canonical`, `npm run data:validate-shards`, `npm run check:filesize`, dan `npm run frontend:check` wajib berhasil.
+3. Jalankan typecheck/lint, unit dan integration canonical, regression browser, negative HTTP dan load test; cakup XSS, spoofing, CORS, traversal/symlink, 429, timeout/cancel, malformed inputs, ETag dan CSP.
+4. Jalankan `npm run check:deployment` dan `npm run quality-gate` setelah seluruh fase terkait tersedia. Exit 0 = PASS, 1 = FAIL, 2 = BLOCKED. Cloudflare dry-run dan native deployment smoke, Docker dan origin distribusi perlu bukti independen. Jangan menyatakan PASS untuk gate yang tidak dijalankan.
+
+## Runtime threat model & release status
+
+Public read-only dataset: tidak ada autentikasi akun, mutasi wilayah, atau data privat yang dijanjikan. Keamanan berfokus pada integritas snapshot, validasi input, trust boundary origin, dan resource exhaustion. Rate limit per instance bukan kuota global; application host menolak `/data/` dan routing snapshot. Dedicated origin/CDN harus memiliki aturan quota/abuse tersendiri. Unduhan memeriksa digest lengkap sebelum respons dan blok 256 KiB saat transfer; consumer harus menolak stream terputus atau digest tidak cocok. Readiness bersifat sampled, bukan deep integrity. Lakukan validasi offline berkala dengan pin yang disetujui.
+
+Refactoring kategori 01–15 adalah remediation candidate, bukan release resmi. Native Node 24/npm clean install, Vitest coverage, Chromium/Firefox/WebKit, hosted CI, provider deployment, data resmi dan production stress/ingress evidence belum disahkan. Jangan mengklaim bebas kerentanan dari hasil scan atau unit test. Laporan historis tetap tidak diubah.
+
+## Portal and final acceptance
+
+The public HTML portal uses exact static paths and local external assets. API and HTML 404 remain distinct. Do not expose raw data paths, candidate manifests, `.staging`, `.env`, private evidence or provider credentials. Never weaken CSP with `unsafe-inline`, wildcard scripts, or remote dependencies for convenience. Limit expensive query/download concurrency and enforce trusted ingress at the actual provider. A verified checksum proves bytes, not official truth or authorization.
+
+
+## Operational evidence and incident response
+
+If corruption or compromise is suspected, isolate the affected origin/instance, stop promotion, preserve evidence privately, and compare exact catalog and object bytes against the approved pin. Restore the previously reviewed matching app/version/pin/origin; revoke exposed credentials and review logs. Do not change checksum or weaken CSP to recover service. Reject partial downloads even if the HTTP status was 200. Do not conflate 429 quota with 503 concurrency/unavailable. Health is not full verification. Run the full [development gates](docs/DEVELOPMENT.md) and [deployment verification](docs/DEPLOYMENT.md) before restoring traffic. Never claim global rate limiting from instance counters or official data approval from a checksum. No bug bounty, SLA or independently certified security guarantee is asserted.

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "6236100220293001",
+    "nama": "Mot / Moot",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "95.02.29.2001",
+    "kode_bps": null,
+    "provinsi_id": "6236",
+    "kabupaten_id": "62361002",
+    "kecamatan_id": "623610022029",
+    "kelurahan_id": "6236100220293001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99443"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6236100220293002",
+    "nama": "Milki",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "95.02.29.2002",
+    "kode_bps": null,
+    "provinsi_id": "6236",
+    "kabupaten_id": "62361002",
+    "kecamatan_id": "623610022029",
+    "kelurahan_id": "6236100220293002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99443"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6236100220293003",
+    "nama": "Yubu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "95.02.29.2003",
+    "kode_bps": null,
+    "provinsi_id": "6236",
+    "kabupaten_id": "62361002",
+    "kecamatan_id": "623610022029",
+    "kelurahan_id": "6236100220293003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99443"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6236100220293004",
+    "nama": "Muara Asbi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "95.02.29.2004",
+    "kode_bps": null,
+    "provinsi_id": "6236",
+    "kabupaten_id": "62361002",
+    "kecamatan_id": "623610022029",
+    "kelurahan_id": "6236100220293004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99443"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6236100220293005",
+    "nama": "Tual",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "95.02.29.2005",
+    "kode_bps": null,
+    "provinsi_id": "6236",
+    "kabupaten_id": "62361002",
+    "kecamatan_id": "623610022029",
+    "kelurahan_id": "6236100220293005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99443"
+    ],
+    "rukun_warga": null
+  }
+]

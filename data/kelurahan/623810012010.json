@@ -1,0 +1,298 @@
+[
+  {
+    "id": "6238100120103001",
+    "nama": "Bupul",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "93.01.10.2001",
+    "kode_bps": null,
+    "provinsi_id": "6238",
+    "kabupaten_id": "62381001",
+    "kecamatan_id": "623810012010",
+    "kelurahan_id": "6238100120103001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99633"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6238100120103002",
+    "nama": "Tanas",
+    "nama_singkat_lain": [
+      "Tanaas"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "93.01.10.2002",
+    "kode_bps": null,
+    "provinsi_id": "6238",
+    "kabupaten_id": "62381001",
+    "kecamatan_id": "623810012010",
+    "kelurahan_id": "6238100120103002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99633"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6238100120103003",
+    "nama": "Kweel",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "93.01.10.2003",
+    "kode_bps": null,
+    "provinsi_id": "6238",
+    "kabupaten_id": "62381001",
+    "kecamatan_id": "623810012010",
+    "kelurahan_id": "6238100120103003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99633"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6238100120103004",
+    "nama": "Sipias",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "93.01.10.2004",
+    "kode_bps": null,
+    "provinsi_id": "6238",
+    "kabupaten_id": "62381001",
+    "kecamatan_id": "623810012010",
+    "kelurahan_id": "6238100120103004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99633"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6238100120103005",
+    "nama": "Metaat Makmur",
+    "nama_singkat_lain": [
+      "Mantaat Makmur"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "93.01.10.2005",
+    "kode_bps": null,
+    "provinsi_id": "6238",
+    "kabupaten_id": "62381001",
+    "kecamatan_id": "623810012010",
+    "kelurahan_id": "6238100120103005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99633"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6238100120103006",
+    "nama": "Enggal Jaya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "93.01.10.2006",
+    "kode_bps": null,
+    "provinsi_id": "6238",
+    "kabupaten_id": "62381001",
+    "kecamatan_id": "623810012010",
+    "kelurahan_id": "6238100120103006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99633"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6238100120103007",
+    "nama": "Gerisar",
+    "nama_singkat_lain": [
+      "Geriser"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "93.01.10.2007",
+    "kode_bps": null,
+    "provinsi_id": "6238",
+    "kabupaten_id": "62381001",
+    "kecamatan_id": "623810012010",
+    "kelurahan_id": "6238100120103007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99633"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6238100120103008",
+    "nama": "Bupul Indah",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "93.01.10.2008",
+    "kode_bps": null,
+    "provinsi_id": "6238",
+    "kabupaten_id": "62381001",
+    "kecamatan_id": "623810012010",
+    "kelurahan_id": "6238100120103008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99633"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6238100120103009",
+    "nama": "Tof-Tof",
+    "nama_singkat_lain": [
+      "Taftof"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "93.01.10.2009",
+    "kode_bps": null,
+    "provinsi_id": "6238",
+    "kabupaten_id": "62381001",
+    "kecamatan_id": "623810012010",
+    "kelurahan_id": "6238100120103009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99633"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6238100120103010",
+    "nama": "Bunggay",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "93.01.10.2010",
+    "kode_bps": null,
+    "provinsi_id": "6238",
+    "kabupaten_id": "62381001",
+    "kecamatan_id": "623810012010",
+    "kelurahan_id": "6238100120103010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99633"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6238100120103011",
+    "nama": "Bouwer",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "93.01.10.2011",
+    "kode_bps": null,
+    "provinsi_id": "6238",
+    "kabupaten_id": "62381001",
+    "kecamatan_id": "623810012010",
+    "kelurahan_id": "6238100120103011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99633"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6238100120103012",
+    "nama": "Bumun",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "93.01.10.2012",
+    "kode_bps": null,
+    "provinsi_id": "6238",
+    "kabupaten_id": "62381001",
+    "kecamatan_id": "623810012010",
+    "kelurahan_id": "6238100120103012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99633"
+    ],
+    "rukun_warga": null
+  }
+]

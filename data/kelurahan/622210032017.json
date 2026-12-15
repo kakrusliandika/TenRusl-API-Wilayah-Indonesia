@@ -1,0 +1,102 @@
+[
+  {
+    "id": "6222100320173001",
+    "nama": "Paramasan Atas",
+    "nama_singkat_lain": [
+      "Peramasan Atas"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "63.03.17.2001",
+    "kode_bps": null,
+    "provinsi_id": "6222",
+    "kabupaten_id": "62221003",
+    "kecamatan_id": "622210032017",
+    "kelurahan_id": "6222100320173001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "70675"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6222100320173002",
+    "nama": "Paramasan Bawah",
+    "nama_singkat_lain": [
+      "Peramasan Bawah"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "63.03.17.2002",
+    "kode_bps": null,
+    "provinsi_id": "6222",
+    "kabupaten_id": "62221003",
+    "kecamatan_id": "622210032017",
+    "kelurahan_id": "6222100320173002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "70675"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6222100320173003",
+    "nama": "Remo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "63.03.17.2003",
+    "kode_bps": null,
+    "provinsi_id": "6222",
+    "kabupaten_id": "62221003",
+    "kecamatan_id": "622210032017",
+    "kelurahan_id": "6222100320173003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "70675"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6222100320173004",
+    "nama": "Angkipih",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "63.03.17.2004",
+    "kode_bps": null,
+    "provinsi_id": "6222",
+    "kabupaten_id": "62221003",
+    "kecamatan_id": "622210032017",
+    "kelurahan_id": "6222100320173004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "70675"
+    ],
+    "rukun_warga": null
+  }
+]

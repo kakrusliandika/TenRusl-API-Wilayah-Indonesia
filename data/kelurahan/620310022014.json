@@ -1,0 +1,50 @@
+[
+  {
+    "id": "6203100220143001",
+    "nama": "Simpang Tanjuang Nan Ampek/IV",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "13.02.19.2001",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031002",
+    "kecamatan_id": "620310022014",
+    "kelurahan_id": "6203100220143001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "27383"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100220143002",
+    "nama": "Kampung Batu Dalam",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "13.02.19.2002",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031002",
+    "kecamatan_id": "620310022014",
+    "kelurahan_id": "6203100220143002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "27383"
+    ],
+    "rukun_warga": null
+  }
+]

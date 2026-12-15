@@ -1,0 +1,478 @@
+[
+  {
+    "id": "6202101120023001",
+    "nama": "Pagagan Julu I",
+    "nama_singkat_lain": [
+      "Pegagan Julu I"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "12.11.02.1007",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021011",
+    "kecamatan_id": "620210112002",
+    "kelurahan_id": "6202101120023001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22284"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202101120023002",
+    "nama": "Pagagan Julu X",
+    "nama_singkat_lain": [
+      "Pegagan Julu X"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "12.11.02.2001",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021011",
+    "kecamatan_id": "620210112002",
+    "kelurahan_id": "6202101120023002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22284"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202101120023003",
+    "nama": "Pagagan Julu IX",
+    "nama_singkat_lain": [
+      "Pegagan Julu IX"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "12.11.02.2002",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021011",
+    "kecamatan_id": "620210112002",
+    "kelurahan_id": "6202101120023003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22284"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202101120023004",
+    "nama": "Pagagan Julu VIII",
+    "nama_singkat_lain": [
+      "Pegagan Julu VIII"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "12.11.02.2003",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021011",
+    "kecamatan_id": "620210112002",
+    "kelurahan_id": "6202101120023004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22284"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202101120023005",
+    "nama": "Pagagan Julu VII",
+    "nama_singkat_lain": [
+      "Pegagan Julu VII"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "12.11.02.2004",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021011",
+    "kecamatan_id": "620210112002",
+    "kelurahan_id": "6202101120023005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22284"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202101120023006",
+    "nama": "Pagagan Julu VI",
+    "nama_singkat_lain": [
+      "Pegagan Julu VI"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "12.11.02.2005",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021011",
+    "kecamatan_id": "620210112002",
+    "kelurahan_id": "6202101120023006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22284"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202101120023007",
+    "nama": "Pagagan Julu V",
+    "nama_singkat_lain": [
+      "Pegagan Julu V"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "12.11.02.2006",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021011",
+    "kecamatan_id": "620210112002",
+    "kelurahan_id": "6202101120023007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22284"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202101120023008",
+    "nama": "Pagagan Julu IV",
+    "nama_singkat_lain": [
+      "Pegagan Julu IV"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "12.11.02.2008",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021011",
+    "kecamatan_id": "620210112002",
+    "kelurahan_id": "6202101120023008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22284"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202101120023009",
+    "nama": "Pagagan Julu III",
+    "nama_singkat_lain": [
+      "Pegagan Julu III"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "12.11.02.2009",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021011",
+    "kecamatan_id": "620210112002",
+    "kelurahan_id": "6202101120023009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22284"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202101120023010",
+    "nama": "Pagagan Julu II",
+    "nama_singkat_lain": [
+      "Pegagan Julu II"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "12.11.02.2010",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021011",
+    "kecamatan_id": "620210112002",
+    "kelurahan_id": "6202101120023010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22284"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202101120023011",
+    "nama": "Tanjung Beringin",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "12.11.02.2014",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021011",
+    "kecamatan_id": "620210112002",
+    "kelurahan_id": "6202101120023011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22284"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202101120023012",
+    "nama": "Dolok Tolong",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "12.11.02.2015",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021011",
+    "kecamatan_id": "620210112002",
+    "kelurahan_id": "6202101120023012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22284"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202101120023013",
+    "nama": "Pargambiran",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3013",
+    "kode_kemendagri": "12.11.02.2017",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021011",
+    "kecamatan_id": "620210112002",
+    "kelurahan_id": "6202101120023013",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22284"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202101120023014",
+    "nama": "Perjuangan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3014",
+    "kode_kemendagri": "12.11.02.2018",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021011",
+    "kecamatan_id": "620210112002",
+    "kelurahan_id": "6202101120023014",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22284"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202101120023015",
+    "nama": "Kuta Gugung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3015",
+    "kode_kemendagri": "12.11.02.2020",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021011",
+    "kecamatan_id": "620210112002",
+    "kelurahan_id": "6202101120023015",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22284"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202101120023016",
+    "nama": "Sileuh leuh Parsaoran",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3016",
+    "kode_kemendagri": "12.11.02.2024",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021011",
+    "kecamatan_id": "620210112002",
+    "kelurahan_id": "6202101120023016",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22284"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202101120023017",
+    "nama": "Barisan Nauli",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3017",
+    "kode_kemendagri": "12.11.02.2025",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021011",
+    "kecamatan_id": "620210112002",
+    "kelurahan_id": "6202101120023017",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22284"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202101120023018",
+    "nama": "Pangguruan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3018",
+    "kode_kemendagri": "12.11.02.2026",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021011",
+    "kecamatan_id": "620210112002",
+    "kelurahan_id": "6202101120023018",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22284"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202101120023019",
+    "nama": "Tanjung Beringin I",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3019",
+    "kode_kemendagri": "12.11.02.2027",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021011",
+    "kecamatan_id": "620210112002",
+    "kelurahan_id": "6202101120023019",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22284"
+    ],
+    "rukun_warga": null
+  }
+]

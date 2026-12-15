@@ -1,0 +1,150 @@
+[
+  {
+    "id": "6202102620063001",
+    "nama": "Titipapan",
+    "nama_singkat_lain": [
+      "Titi Papan"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "12.71.06.1001",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021026",
+    "kecamatan_id": "620210262006",
+    "kelurahan_id": "6202102620063001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20244"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102620063002",
+    "nama": "Tanjung Mulia Hilir",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "12.71.06.1002",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021026",
+    "kecamatan_id": "620210262006",
+    "kelurahan_id": "6202102620063002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20241"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102620063003",
+    "nama": "Tanjung Mulya",
+    "nama_singkat_lain": [
+      "Tanjung Mulia"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "12.71.06.1003",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021026",
+    "kecamatan_id": "620210262006",
+    "kelurahan_id": "6202102620063003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20241"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102620063004",
+    "nama": "Kota Bangun",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "12.71.06.1004",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021026",
+    "kecamatan_id": "620210262006",
+    "kelurahan_id": "6202102620063004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20243"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102620063005",
+    "nama": "Mabar",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "12.71.06.1005",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021026",
+    "kecamatan_id": "620210262006",
+    "kelurahan_id": "6202102620063005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20242"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102620063006",
+    "nama": "Mabar Hilir",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "12.71.06.1006",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021026",
+    "kecamatan_id": "620210262006",
+    "kelurahan_id": "6202102620063006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20242"
+    ],
+    "rukun_warga": null
+  }
+]

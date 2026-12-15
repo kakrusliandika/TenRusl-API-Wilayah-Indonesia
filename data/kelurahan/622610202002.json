@@ -1,0 +1,126 @@
+[
+  {
+    "id": "6226102020023001",
+    "nama": "Magani",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "73.24.02.1007",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261020",
+    "kecamatan_id": "622610202002",
+    "kelurahan_id": "6226102020023001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92983"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102020023002",
+    "nama": "Nuha",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "73.24.02.2001",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261020",
+    "kecamatan_id": "622610202002",
+    "kelurahan_id": "6226102020023002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92983"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102020023003",
+    "nama": "Nekkel",
+    "nama_singkat_lain": [
+      "Nikkel"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "73.24.02.2003",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261020",
+    "kecamatan_id": "622610202002",
+    "kelurahan_id": "6226102020023003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92983"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102020023004",
+    "nama": "Matano",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "73.24.02.2005",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261020",
+    "kecamatan_id": "622610202002",
+    "kelurahan_id": "6226102020023004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92983"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102020023005",
+    "nama": "Sorowako",
+    "nama_singkat_lain": [
+      "Soroako / Soroaku"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "73.24.02.2009",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261020",
+    "kecamatan_id": "622610202002",
+    "kelurahan_id": "6226102020023005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92983"
+    ],
+    "rukun_warga": null
+  }
+]

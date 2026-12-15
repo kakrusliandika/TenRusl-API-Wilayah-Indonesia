@@ -1,0 +1,99 @@
+{
+  "route": "/docs/faq/",
+  "locales": {
+    "id": {
+      "title": "FAQ dan troubleshooting",
+      "description": "Jawaban singkat untuk integrasi, data, cache dan deployment.",
+      "sections": [
+        {
+          "heading": "Mengapa JSON Native, bukan SQL?",
+          "body": "Dataset publik read-only memakai canonical JSON dalam data/, parent-index dan shard pencarian pada release immutable. Backend membaca snapshot terverifikasi. Tidak ada server SQL atau migrasi SQL yang dibutuhkan. public/ dan dist/ adalah hasil build, bukan canonical source."
+        },
+        {
+          "heading": "Apa perbedaan ID dan kode resmi?",
+          "body": "ID TenRusl adalah string hierarkis 4/8/12/16 digit; kode_kemendagri dan kode_bps adalah field terpisah dengan aturan format masing-masing. Jangan konversi ID ke number, terutama ID 16 digit. Gunakan registry untuk riwayat perubahan, bukan menebak ID dari kode resmi."
+        },
+        {
+          "heading": "Mengapa ada dua Bogor?",
+          "body": "Kabupaten Bogor dan Kota Bogor memiliki nama canonical sama tetapi ID dan jenis berbeda. Empat jenis adalah kabupaten, kota, kabupaten_administrasi dan kota_administrasi. Gunakan jenis untuk label presentasi dan ID untuk value/relasi; jangan memodifikasi nama sumber atau menganggap nama sama sebagai duplikat."
+        },
+        {
+          "heading": "Apakah data resmi sudah lengkap?",
+          "body": "Tidak dapat disimpulkan dari jumlah record atau filled. Periksa /meta, /data-quality dan provenance. Kode pos/RT/RW memerlukan bukti cakupan; null atau array kosong tidak boleh diisi asumsi. 503 pada extension tanpa pin berarti laporan tidak tersedia, bukan tidak ada data di dunia nyata."
+        },
+        {
+          "heading": "Cache, bahasa dan error",
+          "body": "ETag dapat digunakan dengan If-None-Match; 304 tidak memiliki body. Cache dibatasi dan terisolasi per versi; Cache-Control: no-cache meminta bypass sesuai kontrak. lang=id/en/ar melokalisasi respons tanpa menerjemahkan nama wilayah. Untuk 429 patuhi Retry-After; untuk 503 periksa health, pin dan kapasitas, lalu retry terbatas."
+        },
+        {
+          "heading": "Mengapa API atau deployment gagal?",
+          "body": "Pastikan adapter berjalan, port/origin benar, frontend dan snapshot sudah dibangun, serta toolchain sesuai engines. Static hosting saja tidak menjalankan router. Production/edge wajib versi dan checksum yang ditinjau, origin HTTPS yang benar bila diperlukan dan proteksi ingress. Jangan nonaktifkan security gate untuk meloloskan startup."
+        }
+      ]
+    },
+    "en": {
+      "title": "FAQ and troubleshooting",
+      "description": "Short answers for integration, data, cache and deployment.",
+      "sections": [
+        {
+          "heading": "Why JSON Native instead of SQL?",
+          "body": "The public read-only dataset uses canonical JSON in data/, parent indexes and search shards in immutable releases. The backend reads verified snapshots. No SQL server or SQL migration is required. public/ and dist/ are build outputs, not canonical source."
+        },
+        {
+          "heading": "What is the difference between IDs and official codes?",
+          "body": "TenRusl IDs are hierarchical 4/8/12/16-digit strings; kode_kemendagri and kode_bps are separate fields with their own formats. Do not convert IDs to numbers, especially 16-digit IDs. Use the registry for change history rather than guessing IDs from official codes."
+        },
+        {
+          "heading": "Why are there two Bogors?",
+          "body": "Bogor Regency and Bogor City share a canonical name but have distinct IDs and types. The four types are kabupaten, kota, kabupaten_administrasi and kota_administrasi. Use type for display labels and ID for values/relations; do not mutate source names or deduplicate equal names."
+        },
+        {
+          "heading": "Is official data complete?",
+          "body": "Record counts or filled values cannot establish this. Inspect /meta, /data-quality and provenance. Postal/RT/RW lookup needs coverage evidence; do not invent values for null or empty arrays. An unpinned extension returning 503 means the report is unavailable, not that real-world data does not exist."
+        },
+        {
+          "heading": "Cache, language and errors",
+          "body": "Use ETag with If-None-Match; 304 has no body. Cache is bounded and version-isolated; Cache-Control: no-cache requests bypass per contract. lang=id/en/ar localizes responses without translating region names. For 429 honor Retry-After; for 503 check health, pin and capacity, then retry sparingly."
+        },
+        {
+          "heading": "Why does API startup or deployment fail?",
+          "body": "Ensure the adapter is running, port/origin is correct, frontend and snapshot are built and the toolchain matches engines. Static hosting alone does not execute the router. Production/edge requires reviewed version and checksum, correct HTTPS origin where needed and ingress protection. Do not disable security gates to make startup pass."
+        }
+      ]
+    },
+    "ar": {
+      "title": "الأسئلة الشائعة واستكشاف الأخطاء",
+      "description": "إجابات موجزة للتكامل والبيانات والتخزين المؤقت والنشر.",
+      "sections": [
+        {
+          "heading": "لماذا JSON Native بدل SQL؟",
+          "body": "تستخدم البيانات العامة للقراءة فقط JSON أصليًا في data/ وفهارس الأصول وأجزاء البحث في إصدارات ثابتة. يقرأ الخلفية لقطات متحققًا منها. لا يلزم خادم SQL أو ترحيل SQL. public/ وdist/ مخرجات بناء وليسا مصدرًا أصليًا."
+        },
+        {
+          "heading": "ما الفرق بين المعرف والرمز الرسمي؟",
+          "body": "معرّفات TenRusl نصوص هرمية من 4/8/12/16 رقمًا؛ kode_kemendagri وkode_bps حقلان منفصلان بصيغ خاصة. لا تحوّل المعرّفات إلى أعداد خصوصًا ذات 16 رقمًا. استخدم السجل لتاريخ التغييرات بدل تخمين المعرف من الرمز الرسمي."
+        },
+        {
+          "heading": "لماذا توجد منطقتان باسم Bogor؟",
+          "body": "تشترك مقاطعة Bogor ومدينة Bogor في الاسم الأصلي لكن بمعرّفين ونوعين مختلفين. الأنواع الأربعة هي kabupaten وkota وkabupaten_administrasi وkota_administrasi. استخدم النوع للعرض والمعرف للقيمة والعلاقات ولا تغير الاسم أو تحذف الأسماء المتطابقة كتكرار."
+        },
+        {
+          "heading": "هل البيانات الرسمية مكتملة؟",
+          "body": "لا يمكن استنتاج ذلك من عدد السجلات أو filled. افحص /meta و/data-quality والمصادر. يحتاج البحث البريدي وRT/RW إلى دليل تغطية؛ لا تخترع قيمًا لـ null أو المصفوفات الفارغة. تعني 503 لإضافة غير مثبتة البصمة عدم توفر التقرير لا انعدام البيانات في الواقع."
+        },
+        {
+          "heading": "التخزين المؤقت واللغة والأخطاء",
+          "body": "استخدم ETag مع If-None-Match؛ 304 بلا جسم. التخزين المؤقت محدود ومعزول حسب الإصدار؛ يطلب Cache-Control: no-cache التجاوز حسب العقد. يوطّن lang=id/en/ar الاستجابة دون ترجمة أسماء المناطق. عند 429 احترم Retry-After وعند 503 افحص الصحة والبصمة والسعة ثم أعد المحاولة بشكل محدود."
+        },
+        {
+          "heading": "لماذا يفشل تشغيل الواجهة أو النشر؟",
+          "body": "تأكد من تشغيل المحول وصحة المنفذ والأصل وبناء الواجهة واللقطة ومطابقة الأدوات لـ engines. الاستضافة الثابتة لا تشغل الموجّه. يتطلب الإنتاج والحافة إصدارًا وبصمة مراجعين وأصل HTTPS صحيحًا عند الحاجة وحماية الدخول. لا تعطّل بوابات الأمان لإنجاح التشغيل."
+        }
+      ]
+    }
+  },
+  "examples": [
+    "curl.exe -i \"http://localhost:3000/api/v1/health\"",
+    "curl.exe \"http://localhost:3000/api/v1/meta\""
+  ]
+}

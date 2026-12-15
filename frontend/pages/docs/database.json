@@ -1,0 +1,100 @@
+{
+  "route": "/docs/database/",
+  "locales": {
+    "id": {
+      "title": "Database JSON Native",
+      "description": "Model canonical, identitas stabil, jenis administratif, provenance dan distribusi immutable tanpa SQL.",
+      "sections": [
+        {
+          "heading": "Source of truth",
+          "body": "Source berada di data/provinsi.json, data/kabupaten/{provinsi_id}.json, data/kecamatan/{kabupaten_id}.json dan data/kelurahan/{kecamatan_id}.json. Empat level memakai ID string 4/8/12/16 digit; simpan sebagai string termasuk pada CSV/spreadsheet. Kode BPS dan Kemendagri adalah sistem kode terpisah, bukan pengganti ID lokal."
+        },
+        {
+          "heading": "Jenis administratif dan nama",
+          "body": "Level kabupaten mencakup jenis kabupaten, kota, kabupaten_administrasi dan kota_administrasi. Kabupaten Bogor (62131001) dan Kota Bogor (62131019) sama-sama memiliki nama Bogor dan parent 6213. Label UI diturunkan dari jenis + nama; jangan mengubah nama canonical. Kecamatan dapat bertipe distrik; desa/kelurahan mencakup nomenklatur lokal. RT/RW adalah metadata nested, bukan level wilayah kelima."
+        },
+        {
+          "heading": "Registry, relasi dan provenance",
+          "body": "data/registry/ids.json melacak identitas; migrations.json mencatat perubahan administratif; sources.json menyimpan sumber dan attestation. Parent ID harus konsisten dengan hierarki. Nilai null menandakan informasi tidak tersedia; array kosong tidak membuktikan coverage resmi. Field terisi dan validasi struktur bukan bukti keakuratan pemerintah. Rekonsiliasi dan review evidence tetap diperlukan."
+        },
+        {
+          "heading": "Release dan distribusi",
+          "body": "Generator menghasilkan shard, indeks, manifest, checksum dan file unduhan JSON/CSV/NDJSON di public/data/{version}/. Snapshot immutable bukan source; jangan commit output generated atau mengedit release yang sudah dipublikasikan. canonical.5 adalah kandidat development, bukan release production approved. Production memerlukan version dan SHA-256 dari approval terpisah."
+        },
+        {
+          "heading": "Pemeliharaan tanpa SQL",
+          "body": "Validasi ID, kode, relasi dan registry sebelum build. Jalankan enrichment sebagai dry-run dan tinjau evidence per field sebelum apply; jangan mengisi null dengan tebakan. Perubahan data menghasilkan versi baru dan verifikasi parity. Tidak diperlukan migrasi SQL atau database server untuk arsitektur read-only ini."
+        },
+        {
+          "heading": "Contoh record",
+          "body": "Dua potongan record berikut diambil dari canonical.5 untuk menunjukkan perbedaan jenis dan ID; bukan schema lengkap."
+        }
+      ]
+    },
+    "en": {
+      "title": "Native JSON database",
+      "description": "Canonical model, stable identities, administrative types, provenance and immutable distribution without SQL.",
+      "sections": [
+        {
+          "heading": "Source of truth",
+          "body": "Sources are data/provinsi.json, data/kabupaten/{provinsi_id}.json, data/kecamatan/{kabupaten_id}.json and data/kelurahan/{kecamatan_id}.json. Four levels use 4/8/12/16-digit string IDs; keep them as strings even in CSV/spreadsheets. BPS and Kemendagri codes are separate coding systems, not replacements for local IDs."
+        },
+        {
+          "heading": "Administrative type and name",
+          "body": "The kabupaten level covers kabupaten, kota, kabupaten_administrasi and kota_administrasi. Bogor Regency (62131001) and Bogor City (62131019) both have nama Bogor and parent 6213. UI labels derive from jenis + nama; never alter canonical names. Districts may use distrik; villages include local nomenclature. RT/RW are nested metadata, not a fifth region level."
+        },
+        {
+          "heading": "Registry, relations and provenance",
+          "body": "data/registry/ids.json tracks identities; migrations.json records administrative changes; sources.json stores sources and attestations. Parent IDs must agree with the hierarchy. Null indicates unavailable information; empty arrays do not prove official coverage. Filled fields and structural validation are not proof of government accuracy. Reconciliation and evidence review remain necessary."
+        },
+        {
+          "heading": "Release and distribution",
+          "body": "The generator creates shards, indexes, manifests, checksums and JSON/CSV/NDJSON downloads in public/data/{version}/. Immutable snapshots are not source; do not commit generated output or edit a published release. canonical.5 is a development candidate, not an approved production release. Production requires version and SHA-256 from separate approval."
+        },
+        {
+          "heading": "Maintenance without SQL",
+          "body": "Validate IDs, codes, relations and registry before building. Run enrichment as a dry-run and review field-level evidence before applying; never guess missing values. Data changes produce a new version and parity validation. This read-only architecture requires neither SQL migration nor a database server."
+        },
+        {
+          "heading": "Record examples",
+          "body": "The following two partial records are from canonical.5 and illustrate different types and IDs; they are not the full schema."
+        }
+      ]
+    },
+    "ar": {
+      "title": "قاعدة بيانات JSON الأصلية",
+      "description": "النموذج الأصلي والمعرفات الثابتة والأنواع الإدارية والمصادر والتوزيع غير القابل للتعديل دون SQL.",
+      "sections": [
+        {
+          "heading": "المصدر المرجعي",
+          "body": "المصادر هي data/provinsi.json وdata/kabupaten/{provinsi_id}.json وdata/kecamatan/{kabupaten_id}.json وdata/kelurahan/{kecamatan_id}.json. تستخدم المستويات الأربعة معرفات نصية بطول 4/8/12/16 رقمًا؛ احفظها كنصوص حتى في CSV والجداول. رموز BPS وKemendagri أنظمة مستقلة وليست بدائل للمعرف المحلي."
+        },
+        {
+          "heading": "النوع الإداري والاسم",
+          "body": "يشمل مستوى kabupaten الأنواع kabupaten وkota وkabupaten_administrasi وkota_administrasi. تشترك مقاطعة Bogor (62131001) ومدينة Bogor (62131019) في الاسم Bogor والأصل 6213. تشتق تسميات الواجهة من jenis وnama؛ لا تعدّل الأسماء الأصلية. قد تستخدم النواحي نوع distrik وتشمل القرى تسميات محلية. RT/RW بيانات وصفية متداخلة وليست مستوى خامسًا."
+        },
+        {
+          "heading": "السجل والعلاقات والمصادر",
+          "body": "يتتبع data/registry/ids.json الهوية ويسجل migrations.json التغييرات الإدارية ويحفظ sources.json المصادر والإثباتات. يجب أن تتطابق معرفات الأصول مع التسلسل. تعني null عدم توفر المعلومات؛ ولا تثبت المصفوفات الفارغة التغطية الرسمية. امتلاء الحقول والتحقق البنيوي لا يثبتان الدقة الحكومية. تظل المطابقة ومراجعة الأدلة ضروريتين."
+        },
+        {
+          "heading": "الإصدار والتوزيع",
+          "body": "ينشئ المولد الأجزاء والفهارس والبيانات الوصفية والبصمات وتنزيلات JSON/CSV/NDJSON في public/data/{version}/. اللقطات الثابتة ليست مصدرًا؛ لا تودع المخرجات المولدة ولا تعدّل إصدارًا منشورًا. canonical.5 مرشح تطوير وليس إصدار إنتاج معتمدًا. يتطلب الإنتاج الإصدار وبصمة SHA-256 من اعتماد مستقل."
+        },
+        {
+          "heading": "الصيانة دون SQL",
+          "body": "تحقق من المعرفات والرموز والعلاقات والسجل قبل البناء. شغّل الإثراء كتجربة وراجع أدلة كل حقل قبل التطبيق؛ لا تخمّن القيم الناقصة. تنتج تغييرات البيانات إصدارًا جديدًا وتحققًا من التطابق. لا تتطلب بنية القراءة فقط ترحيل SQL أو خادم قاعدة بيانات."
+        },
+        {
+          "heading": "أمثلة السجلات",
+          "body": "المقتطفان التاليان من سجلات canonical.5 يوضحان اختلاف النوع والمعرف؛ ولا يمثلان المخطط الكامل."
+        }
+      ]
+    }
+  },
+  "examples": [
+    "{\n  \"id\": \"62131001\",\n  \"nama\": \"Bogor\",\n  \"level\": \"kabupaten\",\n  \"jenis\": \"kabupaten\",\n  \"provinsi_id\": \"6213\",\n  \"kabupaten_id\": \"62131001\",\n  \"kode_kemendagri\": \"32.01\",\n  \"kode_bps\": \"3201\",\n  \"logo\": null\n}",
+    "{\n  \"id\": \"62131019\",\n  \"nama\": \"Bogor\",\n  \"level\": \"kabupaten\",\n  \"jenis\": \"kota\",\n  \"provinsi_id\": \"6213\",\n  \"kabupaten_id\": \"62131019\",\n  \"kode_kemendagri\": \"32.71\",\n  \"kode_bps\": \"3271\",\n  \"logo\": null\n}",
+    "npm run validate:canonical\nnpm run data:report\nnpm run data:validate-shards -- --version v1.0.1-canonical.5"
+  ]
+}

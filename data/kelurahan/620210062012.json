@@ -1,0 +1,426 @@
+[
+  {
+    "id": "6202100620123001",
+    "nama": "Kutatengah",
+    "nama_singkat_lain": [
+      "Kuta Tengah"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "12.06.12.2005",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021006",
+    "kecamatan_id": "620210062012",
+    "kelurahan_id": "6202100620123001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22150"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100620123002",
+    "nama": "Tigapancur",
+    "nama_singkat_lain": [
+      "Tiga Pancur"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "12.06.12.2006",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021006",
+    "kecamatan_id": "620210062012",
+    "kelurahan_id": "6202100620123002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22150"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100620123003",
+    "nama": "Pintumbesi",
+    "nama_singkat_lain": [
+      "Pintu Besi"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "12.06.12.2007",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021006",
+    "kecamatan_id": "620210062012",
+    "kelurahan_id": "6202100620123003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22150"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100620123004",
+    "nama": "Gamber",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "12.06.12.2009",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021006",
+    "kecamatan_id": "620210062012",
+    "kelurahan_id": "6202100620123004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22150"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100620123005",
+    "nama": "Sirumbia",
+    "nama_singkat_lain": [
+      "Serumbia"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "12.06.12.2012",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021006",
+    "kecamatan_id": "620210062012",
+    "kelurahan_id": "6202100620123005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22150"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100620123006",
+    "nama": "Ndokumsiroga",
+    "nama_singkat_lain": [
+      "Ndokum Siroga"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "12.06.12.2014",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021006",
+    "kecamatan_id": "620210062012",
+    "kelurahan_id": "6202100620123006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22150"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100620123007",
+    "nama": "Linggajulu",
+    "nama_singkat_lain": [
+      "Lingga Julu"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "12.06.12.2016",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021006",
+    "kecamatan_id": "620210062012",
+    "kelurahan_id": "6202100620123007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22150"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100620123008",
+    "nama": "Gajah",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "12.06.12.2017",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021006",
+    "kecamatan_id": "620210062012",
+    "kelurahan_id": "6202100620123008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22150"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100620123009",
+    "nama": "Lingga",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "12.06.12.2018",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021006",
+    "kecamatan_id": "620210062012",
+    "kelurahan_id": "6202100620123009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22150"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100620123010",
+    "nama": "Nangbelawan",
+    "nama_singkat_lain": [
+      "Nang Belawan"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "12.06.12.2019",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021006",
+    "kecamatan_id": "620210062012",
+    "kelurahan_id": "6202100620123010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22150"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100620123011",
+    "nama": "Beganding",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "12.06.12.2022",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021006",
+    "kecamatan_id": "620210062012",
+    "kelurahan_id": "6202100620123011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22150"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100620123012",
+    "nama": "Torong",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "12.06.12.2024",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021006",
+    "kecamatan_id": "620210062012",
+    "kelurahan_id": "6202100620123012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22150"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100620123013",
+    "nama": "Berastepu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3013",
+    "kode_kemendagri": "12.06.12.2025",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021006",
+    "kecamatan_id": "620210062012",
+    "kelurahan_id": "6202100620123013",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22150"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100620123014",
+    "nama": "Surbakti",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3014",
+    "kode_kemendagri": "12.06.12.2026",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021006",
+    "kecamatan_id": "620210062012",
+    "kelurahan_id": "6202100620123014",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22150"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100620123015",
+    "nama": "Jeraya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3015",
+    "kode_kemendagri": "12.06.12.2028",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021006",
+    "kecamatan_id": "620210062012",
+    "kelurahan_id": "6202100620123015",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22150"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100620123016",
+    "nama": "Perteguhen",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3016",
+    "kode_kemendagri": "12.06.12.2030",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021006",
+    "kecamatan_id": "620210062012",
+    "kelurahan_id": "6202100620123016",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22150"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100620123017",
+    "nama": "Bulanbaru",
+    "nama_singkat_lain": [
+      "Bulan Baru"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3017",
+    "kode_kemendagri": "12.06.12.2035",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021006",
+    "kecamatan_id": "620210062012",
+    "kelurahan_id": "6202100620123017",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22150"
+    ],
+    "rukun_warga": null
+  }
+]

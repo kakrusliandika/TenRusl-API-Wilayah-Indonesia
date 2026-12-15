@@ -1,0 +1,274 @@
+[
+  {
+    "id": "6237100220033001",
+    "nama": "Korombobi",
+    "nama_singkat_lain": [
+      "Karombobi"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "91.05.03.2004",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371002",
+    "kecamatan_id": "623710022003",
+    "kelurahan_id": "6237100220033001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98644"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100220033002",
+    "nama": "Dawai",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "91.05.03.2005",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371002",
+    "kecamatan_id": "623710022003",
+    "kelurahan_id": "6237100220033002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98644"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100220033003",
+    "nama": "Wabo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "91.05.03.2010",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371002",
+    "kecamatan_id": "623710022003",
+    "kelurahan_id": "6237100220033003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98644"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100220033004",
+    "nama": "Nunsembai",
+    "nama_singkat_lain": [
+      "Hunsembai"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "91.05.03.2014",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371002",
+    "kecamatan_id": "623710022003",
+    "kelurahan_id": "6237100220033004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98644"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100220033005",
+    "nama": "Nunsiari",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "91.05.03.2015",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371002",
+    "kecamatan_id": "623710022003",
+    "kelurahan_id": "6237100220033005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98644"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100220033006",
+    "nama": "Woinsupi",
+    "nama_singkat_lain": [
+      "Waisopi"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "91.05.03.2023",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371002",
+    "kecamatan_id": "623710022003",
+    "kelurahan_id": "6237100220033006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98644"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100220033007",
+    "nama": "Awunawai",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "91.05.03.2024",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371002",
+    "kecamatan_id": "623710022003",
+    "kelurahan_id": "6237100220033007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98644"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100220033008",
+    "nama": "Mareruni",
+    "nama_singkat_lain": [
+      "Mereruni / Maseruni"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "91.05.03.2025",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371002",
+    "kecamatan_id": "623710022003",
+    "kelurahan_id": "6237100220033008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98644"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100220033009",
+    "nama": "Wabompi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "91.05.03.2031",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371002",
+    "kecamatan_id": "623710022003",
+    "kelurahan_id": "6237100220033009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98644"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100220033010",
+    "nama": "Duai",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "91.05.03.2036",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371002",
+    "kecamatan_id": "623710022003",
+    "kelurahan_id": "6237100220033010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98644"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100220033011",
+    "nama": "Sere Sere",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "91.05.03.2037",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371002",
+    "kecamatan_id": "623710022003",
+    "kelurahan_id": "6237100220033011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98644"
+    ],
+    "rukun_warga": null
+  }
+]

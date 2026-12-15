@@ -1,0 +1,250 @@
+[
+  {
+    "id": "6208100520153001",
+    "nama": "Lebuh Dalam",
+    "nama_singkat_lain": [
+      "Lebuh Dalem"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "18.05.30.2001",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081005",
+    "kecamatan_id": "620810052015",
+    "kelurahan_id": "6208100520153001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34615"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100520153002",
+    "nama": "Menggala",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "18.05.30.2002",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081005",
+    "kecamatan_id": "620810052015",
+    "kelurahan_id": "6208100520153002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34616"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100520153003",
+    "nama": "Lingai",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "18.05.30.2003",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081005",
+    "kecamatan_id": "620810052015",
+    "kelurahan_id": "6208100520153003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34619"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100520153004",
+    "nama": "Kibang Pacing",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "18.05.30.2004",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081005",
+    "kecamatan_id": "620810052015",
+    "kelurahan_id": "6208100520153004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34617"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100520153005",
+    "nama": "Sungai Luar",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "18.05.30.2005",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081005",
+    "kecamatan_id": "620810052015",
+    "kelurahan_id": "6208100520153005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34616"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100520153006",
+    "nama": "Kahuripan Dalam",
+    "nama_singkat_lain": [
+      "Kuripan Dalem"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "18.05.30.2006",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081005",
+    "kecamatan_id": "620810052015",
+    "kelurahan_id": "6208100520153006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34619"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100520153007",
+    "nama": "Cempaka Dalem",
+    "nama_singkat_lain": [
+      "Cempaka Dalam"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "18.05.30.2007",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081005",
+    "kecamatan_id": "620810052015",
+    "kelurahan_id": "6208100520153007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34619"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100520153008",
+    "nama": "Bedarou Indah",
+    "nama_singkat_lain": [
+      "Badarow Indah"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "18.05.30.2008",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081005",
+    "kecamatan_id": "620810052015",
+    "kelurahan_id": "6208100520153008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34616"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100520153009",
+    "nama": "Tri Makmur Jaya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "18.05.30.2009",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081005",
+    "kecamatan_id": "620810052015",
+    "kelurahan_id": "6208100520153009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34618"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100520153010",
+    "nama": "Cempaka Jaya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "18.05.30.2010",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081005",
+    "kecamatan_id": "620810052015",
+    "kelurahan_id": "6208100520153010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34617"
+    ],
+    "rukun_warga": null
+  }
+]

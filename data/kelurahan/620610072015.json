@@ -1,0 +1,350 @@
+[
+  {
+    "id": "6206100720153001",
+    "nama": "Bentayan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "16.07.15.2001",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072015",
+    "kelurahan_id": "6206100720153001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30956"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720153002",
+    "nama": "Teluktenggulang",
+    "nama_singkat_lain": [
+      "Teluk Tenggulang"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "16.07.15.2002",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072015",
+    "kelurahan_id": "6206100720153002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30956"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720153003",
+    "nama": "Suka Mulya",
+    "nama_singkat_lain": [
+      "Sukamulya"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "16.07.15.2004",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072015",
+    "kelurahan_id": "6206100720153003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30956"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720153004",
+    "nama": "Suka Raja",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "16.07.15.2005",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072015",
+    "kelurahan_id": "6206100720153004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30956"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720153005",
+    "nama": "Karang Anyar",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "16.07.15.2006",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072015",
+    "kelurahan_id": "6206100720153005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30956"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720153006",
+    "nama": "Karang Asem",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "16.07.15.2007",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072015",
+    "kelurahan_id": "6206100720153006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30956"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720153007",
+    "nama": "Marga Rahayu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "16.07.15.2008",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072015",
+    "kelurahan_id": "6206100720153007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30956"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720153008",
+    "nama": "Sido Mulyo",
+    "nama_singkat_lain": [
+      "Sidomulyo"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "16.07.15.2009",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072015",
+    "kelurahan_id": "6206100720153008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30956"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720153009",
+    "nama": "Keluang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "16.07.15.2010",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072015",
+    "kelurahan_id": "6206100720153009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30956"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720153010",
+    "nama": "Bumi Serdang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "16.07.15.2011",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072015",
+    "kelurahan_id": "6206100720153010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30956"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720153011",
+    "nama": "Karang Mulya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "16.07.15.2012",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072015",
+    "kelurahan_id": "6206100720153011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30956"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720153012",
+    "nama": "Sukakarya",
+    "nama_singkat_lain": [
+      "Suka Karya"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "16.07.15.2013",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072015",
+    "kelurahan_id": "6206100720153012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30956"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720153013",
+    "nama": "Panca Mulya",
+    "nama_singkat_lain": [
+      "Pancamulya"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3013",
+    "kode_kemendagri": "16.07.15.2014",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072015",
+    "kelurahan_id": "6206100720153013",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30956"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720153014",
+    "nama": "Suka Jaya",
+    "nama_singkat_lain": [
+      "Sukajaya"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3014",
+    "kode_kemendagri": "16.07.15.2015",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072015",
+    "kelurahan_id": "6206100720153014",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30956"
+    ],
+    "rukun_warga": null
+  }
+]

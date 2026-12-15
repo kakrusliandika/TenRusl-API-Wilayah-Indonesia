@@ -1,0 +1,174 @@
+[
+  {
+    "id": "6214100220243001",
+    "nama": "Karangklesem",
+    "nama_singkat_lain": [
+      "Karang Klesem"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "33.02.24.1001",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141002",
+    "kecamatan_id": "621410022024",
+    "kelurahan_id": "6214100220243001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "53144"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214100220243002",
+    "nama": "Teluk",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "33.02.24.1002",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141002",
+    "kecamatan_id": "621410022024",
+    "kelurahan_id": "6214100220243002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "53145"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214100220243003",
+    "nama": "Berkoh",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "33.02.24.1003",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141002",
+    "kecamatan_id": "621410022024",
+    "kelurahan_id": "6214100220243003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "53146"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214100220243004",
+    "nama": "Purwokerto Kidul",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "33.02.24.1004",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141002",
+    "kecamatan_id": "621410022024",
+    "kelurahan_id": "6214100220243004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "53147"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214100220243005",
+    "nama": "Purwokerto Kulon",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "33.02.24.1005",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141002",
+    "kecamatan_id": "621410022024",
+    "kelurahan_id": "6214100220243005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "53141"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214100220243006",
+    "nama": "Karangpucung",
+    "nama_singkat_lain": [
+      "Karang Pucung"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "33.02.24.1006",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141002",
+    "kecamatan_id": "621410022024",
+    "kelurahan_id": "6214100220243006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "53142"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214100220243007",
+    "nama": "Tanjung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "33.02.24.1007",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141002",
+    "kecamatan_id": "621410022024",
+    "kelurahan_id": "6214100220243007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "53144"
+    ],
+    "rukun_warga": null
+  }
+]

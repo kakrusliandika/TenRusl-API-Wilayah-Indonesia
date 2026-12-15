@@ -1,0 +1,352 @@
+[
+  {
+    "id": "6208100220053001",
+    "nama": "Adi Puro",
+    "nama_singkat_lain": [
+      "Adipuro"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "18.02.05.1003",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081002",
+    "kecamatan_id": "620810022005",
+    "kelurahan_id": "6208100220053001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34172"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100220053002",
+    "nama": "Trimurjo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "18.02.05.1004",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081002",
+    "kecamatan_id": "620810022005",
+    "kelurahan_id": "6208100220053002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34172"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100220053003",
+    "nama": "Simbar Waringin",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "18.02.05.1007",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081002",
+    "kecamatan_id": "620810022005",
+    "kelurahan_id": "6208100220053003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34171"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100220053004",
+    "nama": "Depok Rejo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "18.02.05.2001",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081002",
+    "kecamatan_id": "620810022005",
+    "kelurahan_id": "6208100220053004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34172"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100220053005",
+    "nama": "Leman/Liman Benawi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "18.02.05.2002",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081002",
+    "kecamatan_id": "620810022005",
+    "kelurahan_id": "6208100220053005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34172"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100220053006",
+    "nama": "Noto Harjo",
+    "nama_singkat_lain": [
+      "Notoharjo"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "18.02.05.2005",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081002",
+    "kecamatan_id": "620810022005",
+    "kelurahan_id": "6208100220053006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34172"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100220053007",
+    "nama": "Purwo Dadi",
+    "nama_singkat_lain": [
+      "Purwodadi"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "18.02.05.2006",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081002",
+    "kecamatan_id": "620810022005",
+    "kelurahan_id": "6208100220053007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34172"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100220053008",
+    "nama": "Tempuran",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "18.02.05.2008",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081002",
+    "kecamatan_id": "620810022005",
+    "kelurahan_id": "6208100220053008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34172"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100220053009",
+    "nama": "Purwo Adi",
+    "nama_singkat_lain": [
+      "Purwoadi"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "18.02.05.2009",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081002",
+    "kecamatan_id": "620810022005",
+    "kelurahan_id": "6208100220053009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34172"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100220053010",
+    "nama": "Pujo Dadi",
+    "nama_singkat_lain": [
+      "Pujodadi"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "18.02.05.2010",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081002",
+    "kecamatan_id": "620810022005",
+    "kelurahan_id": "6208100220053010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34172"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100220053011",
+    "nama": "Pujo Kerto",
+    "nama_singkat_lain": [
+      "Pujokerto"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "18.02.05.2011",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081002",
+    "kecamatan_id": "620810022005",
+    "kelurahan_id": "6208100220053011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34172"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100220053012",
+    "nama": "Untoro",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "18.02.05.2012",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081002",
+    "kecamatan_id": "620810022005",
+    "kelurahan_id": "6208100220053012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34172"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100220053013",
+    "nama": "Pujo Asri",
+    "nama_singkat_lain": [
+      "Pujoasri"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3013",
+    "kode_kemendagri": "18.02.05.2013",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081002",
+    "kecamatan_id": "620810022005",
+    "kelurahan_id": "6208100220053013",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34172"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100220053014",
+    "nama": "Pujo Basuki",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3014",
+    "kode_kemendagri": "18.02.05.2014",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081002",
+    "kecamatan_id": "620810022005",
+    "kelurahan_id": "6208100220053014",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34172"
+    ],
+    "rukun_warga": null
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "6220100320033001",
+    "nama": "Noyan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "61.03.03.2001",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201003",
+    "kecamatan_id": "622010032003",
+    "kelurahan_id": "6220100320033001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "78554"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6220100320033002",
+    "nama": "Empoto",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "61.03.03.2002",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201003",
+    "kecamatan_id": "622010032003",
+    "kelurahan_id": "6220100320033002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "78554"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6220100320033003",
+    "nama": "Semongan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "61.03.03.2003",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201003",
+    "kecamatan_id": "622010032003",
+    "kelurahan_id": "6220100320033003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "78554"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6220100320033004",
+    "nama": "Sei/Sungai Dangin",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "61.03.03.2004",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201003",
+    "kecamatan_id": "622010032003",
+    "kelurahan_id": "6220100320033004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "78554"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6220100320033005",
+    "nama": "Idas",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "61.03.03.2005",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201003",
+    "kecamatan_id": "622010032003",
+    "kelurahan_id": "6220100320033005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "78554"
+    ],
+    "rukun_warga": null
+  }
+]

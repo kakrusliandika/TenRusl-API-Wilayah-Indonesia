@@ -1,0 +1,158 @@
+[
+  {
+    "id": "6201100820273001",
+    "nama": "Alue Dua",
+    "nama_singkat_lain": [
+      "Gampong Alue Dua"
+    ],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "11.08.27.2001",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011008",
+    "kecamatan_id": "620110082027",
+    "kelurahan_id": "6201100820273001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24379"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100820273002",
+    "nama": "Seumirah",
+    "nama_singkat_lain": [
+      "Gampong Seumirah"
+    ],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "11.08.27.2002",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011008",
+    "kecamatan_id": "620110082027",
+    "kelurahan_id": "6201100820273002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24379"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100820273003",
+    "nama": "Darussalam",
+    "nama_singkat_lain": [
+      "Gampong Darussalam"
+    ],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "11.08.27.2003",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011008",
+    "kecamatan_id": "620110082027",
+    "kelurahan_id": "6201100820273003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24379"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100820273004",
+    "nama": "Alue Papeun",
+    "nama_singkat_lain": [
+      "Gampong Alue Papeun"
+    ],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "11.08.27.2004",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011008",
+    "kecamatan_id": "620110082027",
+    "kelurahan_id": "6201100820273004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24379"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100820273005",
+    "nama": "Blang Jrat",
+    "nama_singkat_lain": [
+      "Gampong Blang Jrat"
+    ],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "11.08.27.2005",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011008",
+    "kecamatan_id": "620110082027",
+    "kelurahan_id": "6201100820273005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24379"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100820273006",
+    "nama": "Blang Pohroh",
+    "nama_singkat_lain": [
+      "Gampong Blang Pohroh"
+    ],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "11.08.27.2006",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011008",
+    "kecamatan_id": "620110082027",
+    "kelurahan_id": "6201100820273006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24379"
+    ],
+    "rukun_warga": null
+  }
+]

@@ -1,0 +1,272 @@
+[
+  {
+    "id": "6206100520133001",
+    "nama": "Banpres",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "16.05.20.2001",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061005",
+    "kecamatan_id": "620610052013",
+    "kelurahan_id": "6206100520133001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "31664"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100520133002",
+    "nama": "Jaya Tunggal",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "16.05.20.2002",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061005",
+    "kecamatan_id": "620610052013",
+    "kelurahan_id": "6206100520133002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "31664"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100520133003",
+    "nama": "Sukamulya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "16.05.20.2003",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061005",
+    "kecamatan_id": "620610052013",
+    "kelurahan_id": "6206100520133003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "31664"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100520133004",
+    "nama": "Dharma/Darma Sakti",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "16.05.20.2004",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061005",
+    "kecamatan_id": "620610052013",
+    "kelurahan_id": "6206100520133004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "31664"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100520133005",
+    "nama": "Jaya Bhakti",
+    "nama_singkat_lain": [
+      "Jaya Bakti"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "16.05.20.2005",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061005",
+    "kecamatan_id": "620610052013",
+    "kelurahan_id": "6206100520133005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "31664"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100520133006",
+    "nama": "Remayu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "16.05.20.2006",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061005",
+    "kecamatan_id": "620610052013",
+    "kelurahan_id": "6206100520133006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "31664"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100520133007",
+    "nama": "Petunang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "16.05.20.2007",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061005",
+    "kecamatan_id": "620610052013",
+    "kelurahan_id": "6206100520133007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "31664"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100520133008",
+    "nama": "Lubuk Rumbai",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "16.05.20.2008",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061005",
+    "kecamatan_id": "620610052013",
+    "kelurahan_id": "6206100520133008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "31664"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100520133009",
+    "nama": "Air Beliti",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "16.05.20.2009",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061005",
+    "kecamatan_id": "620610052013",
+    "kelurahan_id": "6206100520133009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "31664"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100520133010",
+    "nama": "Leban Jaya",
+    "nama_singkat_lain": [
+      "Lebanjaya"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "16.05.20.2010",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061005",
+    "kecamatan_id": "620610052013",
+    "kelurahan_id": "6206100520133010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "31664"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100520133011",
+    "nama": "Bamasco",
+    "nama_singkat_lain": [
+      "Bamasko"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "16.05.20.2011",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061005",
+    "kecamatan_id": "620610052013",
+    "kelurahan_id": "6206100520133011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "31664"
+    ],
+    "rukun_warga": null
+  }
+]

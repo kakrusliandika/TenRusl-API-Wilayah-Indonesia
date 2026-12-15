@@ -1,0 +1,252 @@
+[
+  {
+    "id": "6208100820143001",
+    "nama": "Pisang Baru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "18.08.14.2001",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081008",
+    "kecamatan_id": "620810082014",
+    "kelurahan_id": "6208100820143001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34760"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100820143002",
+    "nama": "Pisang Indah",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "18.08.14.2002",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081008",
+    "kecamatan_id": "620810082014",
+    "kelurahan_id": "6208100820143002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34760"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100820143003",
+    "nama": "Srinumpi",
+    "nama_singkat_lain": [
+      "Sri Numpi"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "18.08.14.2003",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081008",
+    "kecamatan_id": "620810082014",
+    "kelurahan_id": "6208100820143003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34760"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100820143004",
+    "nama": "Mulyoharjo",
+    "nama_singkat_lain": [
+      "Mulyo Harjo"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "18.08.14.2004",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081008",
+    "kecamatan_id": "620810082014",
+    "kelurahan_id": "6208100820143004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34760"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100820143005",
+    "nama": "Bumi Agung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "18.08.14.2005",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081008",
+    "kecamatan_id": "620810082014",
+    "kelurahan_id": "6208100820143005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34760"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100820143006",
+    "nama": "Karangan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "18.08.14.2006",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081008",
+    "kecamatan_id": "620810082014",
+    "kelurahan_id": "6208100820143006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34760"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100820143007",
+    "nama": "Wonoharjo",
+    "nama_singkat_lain": [
+      "Wono Harjo"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "18.08.14.2007",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081008",
+    "kecamatan_id": "620810082014",
+    "kelurahan_id": "6208100820143007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34760"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100820143008",
+    "nama": "Sukamaju",
+    "nama_singkat_lain": [
+      "Suka Maju"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "18.08.14.2008",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081008",
+    "kecamatan_id": "620810082014",
+    "kelurahan_id": "6208100820143008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34760"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100820143009",
+    "nama": "Tanjung Dalam",
+    "nama_singkat_lain": [
+      "Tanjung Dalom"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "18.08.14.2009",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081008",
+    "kecamatan_id": "620810082014",
+    "kelurahan_id": "6208100820143009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34760"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100820143010",
+    "nama": "Bumi Say Agung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "18.08.14.2010",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081008",
+    "kecamatan_id": "620810082014",
+    "kelurahan_id": "6208100820143010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34760"
+    ],
+    "rukun_warga": null
+  }
+]

@@ -1,0 +1,222 @@
+[
+  {
+    "id": "6227100520073001",
+    "nama": "Boilan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "72.05.07.2001",
+    "kode_bps": null,
+    "provinsi_id": "6227",
+    "kabupaten_id": "62271005",
+    "kecamatan_id": "622710052007",
+    "kelurahan_id": "6227100520073001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "94566"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6227100520073002",
+    "nama": "Kokobuka",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "72.05.07.2002",
+    "kode_bps": null,
+    "provinsi_id": "6227",
+    "kabupaten_id": "62271005",
+    "kecamatan_id": "622710052007",
+    "kelurahan_id": "6227100520073002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "94566"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6227100520073003",
+    "nama": "Air Terang",
+    "nama_singkat_lain": [
+      "Airterang"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "72.05.07.2003",
+    "kode_bps": null,
+    "provinsi_id": "6227",
+    "kabupaten_id": "62271005",
+    "kecamatan_id": "622710052007",
+    "kelurahan_id": "6227100520073003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "94566"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6227100520073004",
+    "nama": "Panilan Jaya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "72.05.07.2004",
+    "kode_bps": null,
+    "provinsi_id": "6227",
+    "kabupaten_id": "62271005",
+    "kecamatan_id": "622710052007",
+    "kelurahan_id": "6227100520073004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "94566"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6227100520073005",
+    "nama": "Jatimulya",
+    "nama_singkat_lain": [
+      "Jatimulyo"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "72.05.07.2005",
+    "kode_bps": null,
+    "provinsi_id": "6227",
+    "kabupaten_id": "62271005",
+    "kecamatan_id": "622710052007",
+    "kelurahan_id": "6227100520073005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "94566"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6227100520073006",
+    "nama": "Lomuli",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "72.05.07.2006",
+    "kode_bps": null,
+    "provinsi_id": "6227",
+    "kabupaten_id": "62271005",
+    "kecamatan_id": "622710052007",
+    "kelurahan_id": "6227100520073006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "94566"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6227100520073007",
+    "nama": "Balau",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "72.05.07.2007",
+    "kode_bps": null,
+    "provinsi_id": "6227",
+    "kabupaten_id": "62271005",
+    "kecamatan_id": "622710052007",
+    "kelurahan_id": "6227100520073007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "94566"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6227100520073008",
+    "nama": "Maniala",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "72.05.07.2008",
+    "kode_bps": null,
+    "provinsi_id": "6227",
+    "kabupaten_id": "62271005",
+    "kecamatan_id": "622710052007",
+    "kelurahan_id": "6227100520073008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "94566"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6227100520073009",
+    "nama": "Monggonit",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "72.05.07.2009",
+    "kode_bps": null,
+    "provinsi_id": "6227",
+    "kabupaten_id": "62271005",
+    "kecamatan_id": "622710052007",
+    "kelurahan_id": "6227100520073009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "94566"
+    ],
+    "rukun_warga": null
+  }
+]

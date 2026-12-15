@@ -1,0 +1,124 @@
+[
+  {
+    "id": "6230101420053001",
+    "nama": "Paslaten Satu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "71.73.05.1001",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301014",
+    "kecamatan_id": "623010142005",
+    "kelurahan_id": "6230101420053001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95446"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230101420053002",
+    "nama": "Paslaten Dua",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "71.73.05.1002",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301014",
+    "kecamatan_id": "623010142005",
+    "kelurahan_id": "6230101420053002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95446"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230101420053003",
+    "nama": "Rurukan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "71.73.05.1003",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301014",
+    "kecamatan_id": "623010142005",
+    "kelurahan_id": "6230101420053003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95447"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230101420053004",
+    "nama": "Rurukan Satu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "71.73.05.1004",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301014",
+    "kecamatan_id": "623010142005",
+    "kelurahan_id": "6230101420053004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95449"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230101420053005",
+    "nama": "Kumelembuai",
+    "nama_singkat_lain": [
+      "Kumelembuay"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "71.73.05.1005",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301014",
+    "kecamatan_id": "623010142005",
+    "kelurahan_id": "6230101420053005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95449"
+    ],
+    "rukun_warga": null
+  }
+]

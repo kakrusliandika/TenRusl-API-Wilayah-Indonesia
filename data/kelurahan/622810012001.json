@@ -1,0 +1,272 @@
+[
+  {
+    "id": "6228100120013001",
+    "nama": "19 Nopember",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "74.01.01.1001",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281001",
+    "kecamatan_id": "622810012001",
+    "kelurahan_id": "6228100120013001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93560"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100120013002",
+    "nama": "Wundulako",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "74.01.01.1002",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281001",
+    "kecamatan_id": "622810012001",
+    "kelurahan_id": "6228100120013002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93560"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100120013003",
+    "nama": "Lamekongga",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "74.01.01.1003",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281001",
+    "kecamatan_id": "622810012001",
+    "kelurahan_id": "6228100120013003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93560"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100120013004",
+    "nama": "Kowioha",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "74.01.01.1004",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281001",
+    "kecamatan_id": "622810012001",
+    "kelurahan_id": "6228100120013004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93560"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100120013005",
+    "nama": "Silea",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "74.01.01.1005",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281001",
+    "kecamatan_id": "622810012001",
+    "kelurahan_id": "6228100120013005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93560"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100120013006",
+    "nama": "Ngapa",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "74.01.01.1011",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281001",
+    "kecamatan_id": "622810012001",
+    "kelurahan_id": "6228100120013006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93560"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100120013007",
+    "nama": "Towua",
+    "nama_singkat_lain": [
+      "Towua I"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "74.01.01.2006",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281001",
+    "kecamatan_id": "622810012001",
+    "kelurahan_id": "6228100120013007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93560"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100120013008",
+    "nama": "Bende",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "74.01.01.2007",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281001",
+    "kecamatan_id": "622810012001",
+    "kelurahan_id": "6228100120013008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93560"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100120013009",
+    "nama": "Unamendaa",
+    "nama_singkat_lain": [
+      "Una Mendaa"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "74.01.01.2008",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281001",
+    "kecamatan_id": "622810012001",
+    "kelurahan_id": "6228100120013009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93560"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100120013010",
+    "nama": "Tikonu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "74.01.01.2009",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281001",
+    "kecamatan_id": "622810012001",
+    "kelurahan_id": "6228100120013010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93560"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100120013011",
+    "nama": "Sabiona",
+    "nama_singkat_lain": [
+      "Sabiano"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "74.01.01.2010",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281001",
+    "kecamatan_id": "622810012001",
+    "kelurahan_id": "6228100120013011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93560"
+    ],
+    "rukun_warga": null
+  }
+]

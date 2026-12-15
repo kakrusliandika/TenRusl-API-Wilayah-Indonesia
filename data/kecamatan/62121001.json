@@ -1,0 +1,40 @@
+[
+  {
+    "id": "621210012001",
+    "nama": "Kepulauan Seribu Utara",
+    "nama_singkat_lain": [],
+    "level": "kecamatan",
+    "jenis": "kecamatan",
+    "kode_lokal": "2001",
+    "kode_kemendagri": "31.01.01",
+    "kode_bps": "3101020",
+    "provinsi_id": "6212",
+    "kabupaten_id": "62121001",
+    "kecamatan_id": "621210012001",
+    "luas_wilayah_m2": 6710000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null
+  },
+  {
+    "id": "621210012002",
+    "nama": "Kepulauan Seribu Selatan",
+    "nama_singkat_lain": [],
+    "level": "kecamatan",
+    "jenis": "kecamatan",
+    "kode_lokal": "2002",
+    "kode_kemendagri": "31.01.02",
+    "kode_bps": "3101010",
+    "provinsi_id": "6212",
+    "kabupaten_id": "62121001",
+    "kecamatan_id": "621210012002",
+    "luas_wilayah_m2": 4020000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null
+  }
+]

@@ -1,0 +1,150 @@
+[
+  {
+    "id": "6223100820043001",
+    "nama": "Gunungsari Ulu",
+    "nama_singkat_lain": [
+      "Gunung Sari Ulu"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "64.71.04.1001",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231008",
+    "kecamatan_id": "622310082004",
+    "kelurahan_id": "6223100820043001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "76122"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100820043002",
+    "nama": "Gunungsari Ilir",
+    "nama_singkat_lain": [
+      "Gunung Sari Ilir"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "64.71.04.1002",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231008",
+    "kecamatan_id": "622310082004",
+    "kelurahan_id": "6223100820043002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "76121"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100820043003",
+    "nama": "Karang Rejo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "64.71.04.1003",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231008",
+    "kecamatan_id": "622310082004",
+    "kelurahan_id": "6223100820043003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "76124"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100820043004",
+    "nama": "Karang Jati",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "64.71.04.1004",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231008",
+    "kecamatan_id": "622310082004",
+    "kelurahan_id": "6223100820043004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "76123"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100820043005",
+    "nama": "Mekar Sari",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "64.71.04.1005",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231008",
+    "kecamatan_id": "622310082004",
+    "kelurahan_id": "6223100820043005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "76122"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100820043006",
+    "nama": "Sumber Rejo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "64.71.04.1006",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231008",
+    "kecamatan_id": "622310082004",
+    "kelurahan_id": "6223100820043006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "76124"
+    ],
+    "rukun_warga": null
+  }
+]

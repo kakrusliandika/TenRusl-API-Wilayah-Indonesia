@@ -1,0 +1,122 @@
+[
+  {
+    "id": "6215100420163001",
+    "nama": "Purwobinangun",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kalurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "34.04.16.2001",
+    "kode_bps": "3404160001",
+    "provinsi_id": "6215",
+    "kabupaten_id": "62151004",
+    "kecamatan_id": "621510042016",
+    "kelurahan_id": "6215100420163001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "55582"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6215100420163002",
+    "nama": "Candibinangun",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kalurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "34.04.16.2002",
+    "kode_bps": null,
+    "provinsi_id": "6215",
+    "kabupaten_id": "62151004",
+    "kecamatan_id": "621510042016",
+    "kelurahan_id": "6215100420163002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "55582"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6215100420163003",
+    "nama": "Harjobinangun",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kalurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "34.04.16.2003",
+    "kode_bps": null,
+    "provinsi_id": "6215",
+    "kabupaten_id": "62151004",
+    "kecamatan_id": "621510042016",
+    "kelurahan_id": "6215100420163003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "55582"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6215100420163004",
+    "nama": "Pakembinangun",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kalurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "34.04.16.2004",
+    "kode_bps": null,
+    "provinsi_id": "6215",
+    "kabupaten_id": "62151004",
+    "kecamatan_id": "621510042016",
+    "kelurahan_id": "6215100420163004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "55582"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6215100420163005",
+    "nama": "Hargobinangun",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kalurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "34.04.16.2005",
+    "kode_bps": null,
+    "provinsi_id": "6215",
+    "kabupaten_id": "62151004",
+    "kecamatan_id": "621510042016",
+    "kelurahan_id": "6215100420163005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "55582"
+    ],
+    "rukun_warga": null
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "id": "6233100120263001",
+    "nama": "Maladuk",
+    "nama_singkat_lain": [
+      "Keladum"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "96.01.26.2001",
+    "kode_bps": null,
+    "provinsi_id": "6233",
+    "kabupaten_id": "62331001",
+    "kecamatan_id": "623310012026",
+    "kelurahan_id": "6233100120263001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98442"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6233100120263002",
+    "nama": "Klamono Olie",
+    "nama_singkat_lain": [
+      "Klamono Oil"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "96.01.26.2002",
+    "kode_bps": null,
+    "provinsi_id": "6233",
+    "kabupaten_id": "62331001",
+    "kecamatan_id": "623310012026",
+    "kelurahan_id": "6233100120263002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98442"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6233100120263003",
+    "nama": "Barros",
+    "nama_singkat_lain": [
+      "Bar Ros"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "96.01.26.2003",
+    "kode_bps": null,
+    "provinsi_id": "6233",
+    "kabupaten_id": "62331001",
+    "kecamatan_id": "623310012026",
+    "kelurahan_id": "6233100120263003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98442"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6233100120263004",
+    "nama": "Pusu Tiligum",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "96.01.26.2004",
+    "kode_bps": null,
+    "provinsi_id": "6233",
+    "kabupaten_id": "62331001",
+    "kecamatan_id": "623310012026",
+    "kelurahan_id": "6233100120263004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98442"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6233100120263005",
+    "nama": "Klawilibe",
+    "nama_singkat_lain": [
+      "Klawili Be"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "96.01.26.2005",
+    "kode_bps": null,
+    "provinsi_id": "6233",
+    "kabupaten_id": "62331001",
+    "kecamatan_id": "623310012026",
+    "kelurahan_id": "6233100120263005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98442"
+    ],
+    "rukun_warga": null
+  }
+]

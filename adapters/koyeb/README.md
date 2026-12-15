@@ -1,57 +1,15 @@
-# TenRusl API - Koyeb Deployment
+# TenRusl — Koyeb deployment
 
-Deploy TenRusl API ke Koyeb menggunakan Docker atau Git.
+[README](../../README.md) · [Deployment](../../docs/DEPLOYMENT.md) · [Security](../../SECURITY.md)
 
-## Deploy via Git
+## Deployment contract
 
-1. Push repository ke GitHub/GitLab
-2. Login ke Koyeb dashboard
-3. Click "Create App"
-4. Select "Git" as source
-5. Connect repository
-6. Select "Dockerfile" as build method
-7. Configure environment variables
-8. Click "Deploy"
+No Koyeb-specific build configuration is committed. Use the root Dockerfile in an authorized service, or a separately built verified image. Set exposed port 3000 (or actual PORT), HTTP health path and build/runtime variables. Do not assume the provider automatically forwards runtime values into Docker build arguments.
 
-## Deploy via CLI
+## Required build and runtime inputs
 
-```bash
-# Install Koyeb CLI
-curl -fsSL https://cli.koyeb.com/install.sh | bash
+Set `TENRUSL_DATA_VERSION` and `TENRUSL_RELEASE_CHECKSUM_SHA256` to independently approved version and checksum in both Docker build arguments and runtime environment. Configure `NODE_ENV=production`, `TENRUSL_RATE_LIMIT_ENABLED=true`, and the actual runtime port (container default 3000). Do not use local-only checksum opt-in. Supply credentials through provider secret management, not Docker build args or repository files. The pin is a digest, not a credential. If the provider cannot inject build args, build the image in an authorized CI environment and use an independently verified image artifact if supported; do not weaken the Dockerfile validation. Review the actual provider plan, limits and deployment interface before provisioning.
 
-# Login
-koyeb auth login
+## Staging acceptance and rollback
 
-# Create app
-koyeb app create tenrusl-api --type docker
-
-# Deploy
-koyeb service update tenrusl-api --docker Dockerfile
-```
-
-## Environment Variables
-
-| Variable | Default | Description |
-|----------|---------|-------------|
-| `PORT` | `3000` | Server port |
-| `TENRUSL_DATA_DIR` | `./public/data/v1.0.1` | Data directory |
-| `TENRUSL_CACHE_ENABLED` | `true` | Enable cache |
-| `TENRUSL_CACHE_TTL` | `3600` | Cache TTL in seconds |
-
-## Custom Domain
-
-1. Go to Koyeb dashboard
-2. Select your app
-3. Go to "Settings" > "Domains"
-4. Add your domain
-5. Configure DNS records
-
-## Logs
-
-Logs tersedia di dashboard Koyeb di tab "Logs".
-
-## Troubleshooting
-
-- Pastikan Dockerfile ada di root repository
-- Pastikan port sesuai dengan environment variable PORT
-- Cek logs jika ada error
+The [Dockerfile](../../Dockerfile) rebuilds from source and validates exact immutable snapshot bytes; the runtime image does not need a remote data origin for its local snapshot. Health path `/api/v1/health` must return HTTP 200; check `/api/v1/meta` for version, test static routes, JSON 404, headers and download digests. Health is sampled readiness, not full integrity. Configure TLS, trusted ingress, traffic and resource protection; per-instance rate limit is not global. Run native Docker verification and authorized staging checks per [Development](../../docs/DEVELOPMENT.md) and [Deployment](../../docs/DEPLOYMENT.md). No live deploy or native provider acceptance is asserted. Roll back to matching previously approved image/version/pin, never edit snapshot bytes.

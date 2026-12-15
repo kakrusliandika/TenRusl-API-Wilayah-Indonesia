@@ -1,0 +1,87 @@
+{
+  "route": "/docs/configuration/",
+  "locales": {
+    "id": {
+      "title": "Konfigurasi",
+      "description": "Kontrak environment lokal dan deployment: versi dataset, storage, trust anchor, cache dan batas request.",
+      "sections": [
+        {
+          "heading": "Development dan kandidat",
+          "body": "NODE_ENV=development, PORT=3000 dan TENRUSL_DATA_VERSION=v1.0.1-canonical.5 adalah contoh lokal. TENRUSL_PUBLIC_DIR default ./public; TENRUSL_DATA_DIR default diturunkan dari public/data/<version>. Pin boleh kosong hanya dalam mode non-production yang didukung; kandidat lokal bukan approval."
+        },
+        {
+          "heading": "Production dan edge",
+          "body": "Supply TENRUSL_DATA_VERSION dan TENRUSL_RELEASE_CHECKSUM_SHA256 dari persetujuan release independen. Pin adalah SHA-256 64 digit heksadesimal dari byte checksum.json yang disetujui, bukan hash yang diambil begitu saja dari storage mutable. Aktifkan rate limiter. Konfigurasi hilang atau digest salah harus gagal tertutup."
+        },
+        {
+          "heading": "Storage dan distribusi",
+          "body": "Node menggunakan path lokal. Workers/Pages menggunakan binding aset; Vercel/Netlify membutuhkan TENRUSL_ASSET_ORIGIN berupa root HTTPS terpercaya. Origin distribusi terpisah harus menyajikan artefak immutable yang sesuai dengan pin; jangan mengarahkan ke /data/ pada host aplikasi."
+        },
+        {
+          "heading": "Cache dan resource protection",
+          "body": "Default template: cache 32 MiB, 1.000 entry, TTL 3.600 detik; rate budget 100 unit per 60.000 ms per instance; query 100 karakter dan hasil search 50. Ukur concurrency, timeout dan memory sebelum mengubahnya. Rate limiter instance bukan limiter global; gunakan ingress/WAF."
+        },
+        {
+          "heading": "CORS, proxy dan secrets",
+          "body": "CORS wildcard cocok untuk API publik tanpa credential. TENRUSL_TRUSTED_PROXY_CIDRS hanya berisi CIDR ingress yang benar-benar dipercaya; biarkan kosong untuk koneksi langsung. Simpan konfigurasi approval dan credential provider di environment deployment, bukan Git atau image."
+        }
+      ]
+    },
+    "en": {
+      "title": "Configuration",
+      "description": "Local and deployment environment contract: dataset version, storage, trust anchor, cache and request limits.",
+      "sections": [
+        {
+          "heading": "Development and candidates",
+          "body": "NODE_ENV=development, PORT=3000 and TENRUSL_DATA_VERSION=v1.0.1-canonical.5 are local examples. TENRUSL_PUBLIC_DIR defaults to ./public; TENRUSL_DATA_DIR is derived from public/data/<version>. A pin may be absent only in supported non-production modes; a local candidate is not approval."
+        },
+        {
+          "heading": "Production and edge",
+          "body": "Supply TENRUSL_DATA_VERSION and TENRUSL_RELEASE_CHECKSUM_SHA256 from independent release approval. The pin is the 64-digit hexadecimal SHA-256 of approved checksum.json bytes, not a hash simply copied from mutable storage. Enable rate limiting. Missing configuration or a mismatched digest must fail closed."
+        },
+        {
+          "heading": "Storage and distribution",
+          "body": "Node uses local paths. Workers/Pages use asset bindings; Vercel/Netlify require TENRUSL_ASSET_ORIGIN as a trusted HTTPS root. A separate distribution origin must serve immutable artifacts matching the pin; do not point it at /data/ on the application host."
+        },
+        {
+          "heading": "Cache and resource protection",
+          "body": "Template defaults: 32 MiB cache, 1,000 entries, 3,600-second TTL; 100 rate units per 60,000 ms per instance; 100 query characters and 50 search results. Measure concurrency, timeouts and memory before tuning. Instance rate limits are not global; use ingress/WAF."
+        },
+        {
+          "heading": "CORS, proxy and secrets",
+          "body": "Wildcard CORS is appropriate for a public API without credentials. Set TENRUSL_TRUSTED_PROXY_CIDRS only to trusted ingress CIDRs; leave it empty for direct connections. Keep approval configuration and provider credentials in deployment environment, not Git or images."
+        }
+      ]
+    },
+    "ar": {
+      "title": "الإعداد",
+      "description": "عقد بيئة التطوير والنشر: إصدار البيانات والتخزين ومرجع الثقة والتخزين المؤقت وحدود الطلبات.",
+      "sections": [
+        {
+          "heading": "التطوير والمرشحون",
+          "body": "NODE_ENV=development وPORT=3000 وTENRUSL_DATA_VERSION=v1.0.1-canonical.5 أمثلة محلية. افتراضي TENRUSL_PUBLIC_DIR هو ./public ويشتق TENRUSL_DATA_DIR من public/data/<version>. يجوز غياب البصمة فقط في أوضاع غير إنتاجية مدعومة؛ المرشح المحلي ليس موافقة."
+        },
+        {
+          "heading": "الإنتاج والحافة",
+          "body": "زوّد TENRUSL_DATA_VERSION وTENRUSL_RELEASE_CHECKSUM_SHA256 من موافقة إصدار مستقلة. البصمة هي SHA-256 سداسية عشرية من 64 خانة لبايتات checksum.json المعتمدة، وليست قيمة من تخزين قابل للتعديل. فعّل تحديد المعدل. يجب أن يؤدي غياب الإعداد أو اختلاف البصمة إلى الرفض."
+        },
+        {
+          "heading": "التخزين والتوزيع",
+          "body": "يستخدم Node مسارات محلية. تستخدم Workers/Pages روابط الأصول؛ ويتطلب Vercel/Netlify أصل HTTPS موثوقًا في TENRUSL_ASSET_ORIGIN. يجب أن يقدم أصل التوزيع المستقل ملفات ثابتة مطابقة للبصمة؛ لا توجهه إلى /data/ على مضيف التطبيق."
+        },
+        {
+          "heading": "التخزين المؤقت وحماية الموارد",
+          "body": "إعدادات القالب: ذاكرة مؤقتة 32 MiB و1000 مدخل ومدة 3600 ثانية؛ و100 وحدة طلب لكل 60000 مللي ثانية لكل مثيل؛ و100 حرف للاستعلام و50 نتيجة بحث. قِس التزامن والمهل والذاكرة قبل التعديل. الحد لكل مثيل وليس عالميًا؛ استخدم بوابة الدخول أو WAF."
+        },
+        {
+          "heading": "CORS والوكيل والأسرار",
+          "body": "يناسب CORS العام واجهة عامة بلا بيانات اعتماد. اضبط TENRUSL_TRUSTED_PROXY_CIDRS فقط لشبكات الدخول الموثوقة واتركه فارغًا للاتصال المباشر. احفظ إعدادات الموافقة وبيانات اعتماد المزود في بيئة النشر لا في Git أو الصور."
+        }
+      ]
+    }
+  },
+  "examples": [
+    "# Local .env (not for production)\nNODE_ENV=development\nPORT=3000\nTENRUSL_DATA_VERSION=v1.0.1-canonical.5\nTENRUSL_PUBLIC_DIR=./public\nTENRUSL_RELEASE_CHECKSUM_SHA256=\nTENRUSL_RATE_LIMIT_ENABLED=true",
+    "TENRUSL_CACHE_ENABLED=true\nTENRUSL_CACHE_TTL=3600\nTENRUSL_CACHE_MAX_SIZE=1000\nTENRUSL_CACHE_MAX_BYTES=33554432\nTENRUSL_REQUEST_TIMEOUT_MS=15000\nTENRUSL_DOWNLOAD_TIMEOUT_MS=120000"
+  ]
+}

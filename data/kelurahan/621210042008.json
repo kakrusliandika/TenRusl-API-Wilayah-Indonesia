@@ -1,0 +1,235 @@
+[
+  {
+    "id": "6212100420083001",
+    "nama": "Kembangan Utara",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "31.73.08.1001",
+    "kode_bps": null,
+    "provinsi_id": "6212",
+    "kabupaten_id": "62121004",
+    "kecamatan_id": "621210042008",
+    "kelurahan_id": "6212100420083001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "11610"
+    ],
+    "rukun_warga": [
+      {
+        "id": "6212100420083001:rw:04",
+        "kelurahan_id": "6212100420083001",
+        "nomor": "04",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b02-31-73-08-1001",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6212100420083001:rw:06",
+        "kelurahan_id": "6212100420083001",
+        "nomor": "06",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b02-31-73-08-1001",
+        "rukun_tetangga": null
+      }
+    ]
+  },
+  {
+    "id": "6212100420083002",
+    "nama": "Meruya Utara",
+    "nama_singkat_lain": [
+      "Meruya Ilir"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "31.73.08.1002",
+    "kode_bps": null,
+    "provinsi_id": "6212",
+    "kabupaten_id": "62121004",
+    "kecamatan_id": "621210042008",
+    "kelurahan_id": "6212100420083002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "11620"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6212100420083003",
+    "nama": "Meruya Selatan",
+    "nama_singkat_lain": [
+      "Meruya Udik"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "31.73.08.1003",
+    "kode_bps": null,
+    "provinsi_id": "6212",
+    "kabupaten_id": "62121004",
+    "kecamatan_id": "621210042008",
+    "kelurahan_id": "6212100420083003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "11650"
+    ],
+    "rukun_warga": [
+      {
+        "id": "6212100420083003:rw:01",
+        "kelurahan_id": "6212100420083003",
+        "nomor": "01",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b02-31-73-08-1003",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6212100420083003:rw:04",
+        "kelurahan_id": "6212100420083003",
+        "nomor": "04",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b02-31-73-08-1003",
+        "rukun_tetangga": null
+      }
+    ]
+  },
+  {
+    "id": "6212100420083004",
+    "nama": "Srengseng",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "31.73.08.1004",
+    "kode_bps": null,
+    "provinsi_id": "6212",
+    "kabupaten_id": "62121004",
+    "kecamatan_id": "621210042008",
+    "kelurahan_id": "6212100420083004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "11630"
+    ],
+    "rukun_warga": [
+      {
+        "id": "6212100420083004:rw:01",
+        "kelurahan_id": "6212100420083004",
+        "nomor": "01",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b04-31-73-08-1004",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6212100420083004:rw:02",
+        "kelurahan_id": "6212100420083004",
+        "nomor": "02",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b04-31-73-08-1004",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6212100420083004:rw:03",
+        "kelurahan_id": "6212100420083004",
+        "nomor": "03",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b04-31-73-08-1004",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6212100420083004:rw:06",
+        "kelurahan_id": "6212100420083004",
+        "nomor": "06",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b04-31-73-08-1004",
+        "rukun_tetangga": null
+      }
+    ]
+  },
+  {
+    "id": "6212100420083005",
+    "nama": "Joglo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "31.73.08.1005",
+    "kode_bps": null,
+    "provinsi_id": "6212",
+    "kabupaten_id": "62121004",
+    "kecamatan_id": "621210042008",
+    "kelurahan_id": "6212100420083005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "11640"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6212100420083006",
+    "nama": "Kembangan Selatan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "31.73.08.1006",
+    "kode_bps": null,
+    "provinsi_id": "6212",
+    "kabupaten_id": "62121004",
+    "kecamatan_id": "621210042008",
+    "kelurahan_id": "6212100420083006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "11610"
+    ],
+    "rukun_warga": [
+      {
+        "id": "6212100420083006:rw:04",
+        "kelurahan_id": "6212100420083006",
+        "nomor": "04",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b03-31-73-08-1006",
+        "rukun_tetangga": null
+      }
+    ]
+  }
+]

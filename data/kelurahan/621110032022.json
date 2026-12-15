@@ -1,0 +1,148 @@
+[
+  {
+    "id": "6211100320223001",
+    "nama": "Cisauk",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "36.03.23.1001",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111003",
+    "kecamatan_id": "621110032022",
+    "kelurahan_id": "6211100320223001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "15341"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100320223002",
+    "nama": "Mekar Wangi",
+    "nama_singkat_lain": [
+      "Mekarwangi"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "36.03.23.2003",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111003",
+    "kecamatan_id": "621110032022",
+    "kelurahan_id": "6211100320223002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "15340"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100320223003",
+    "nama": "Suradita",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "36.03.23.2005",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111003",
+    "kecamatan_id": "621110032022",
+    "kelurahan_id": "6211100320223003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "15343"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100320223004",
+    "nama": "Sampora",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "36.03.23.2006",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111003",
+    "kecamatan_id": "621110032022",
+    "kelurahan_id": "6211100320223004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "15345"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100320223005",
+    "nama": "Dangdang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "36.03.23.2009",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111003",
+    "kecamatan_id": "621110032022",
+    "kelurahan_id": "6211100320223005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "15342"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100320223006",
+    "nama": "Cibogo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "36.03.23.2011",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111003",
+    "kecamatan_id": "621110032022",
+    "kelurahan_id": "6211100320223006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "15344"
+    ],
+    "rukun_warga": null
+  }
+]

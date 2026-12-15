@@ -1,0 +1,198 @@
+[
+  {
+    "id": "6203100420023001",
+    "nama": "Andaleh",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "13.04.02.2001",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031004",
+    "kecamatan_id": "620310042002",
+    "kelurahan_id": "6203100420023001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "27265"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100420023002",
+    "nama": "Sabu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "13.04.02.2002",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031004",
+    "kecamatan_id": "620310042002",
+    "kelurahan_id": "6203100420023002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "27265"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100420023003",
+    "nama": "Batipuh Ateh",
+    "nama_singkat_lain": [
+      "Batipuah Ateh"
+    ],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "13.04.02.2003",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031004",
+    "kecamatan_id": "620310042002",
+    "kelurahan_id": "6203100420023003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "27265"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100420023004",
+    "nama": "Batipuah Baruh",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "13.04.02.2004",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031004",
+    "kecamatan_id": "620310042002",
+    "kelurahan_id": "6203100420023004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "27265"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100420023005",
+    "nama": "Gunung Rajo",
+    "nama_singkat_lain": [
+      "Gunuang Rajo"
+    ],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "13.04.02.2005",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031004",
+    "kecamatan_id": "620310042002",
+    "kelurahan_id": "6203100420023005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "27265"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100420023006",
+    "nama": "Pitalah",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "13.04.02.2006",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031004",
+    "kecamatan_id": "620310042002",
+    "kelurahan_id": "6203100420023006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "27265"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100420023007",
+    "nama": "Tanjung Barulak",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "13.04.02.2007",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031004",
+    "kecamatan_id": "620310042002",
+    "kelurahan_id": "6203100420023007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "27265"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100420023008",
+    "nama": "Bungo Tanjung/Tanjuang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "13.04.02.2008",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031004",
+    "kecamatan_id": "620310042002",
+    "kelurahan_id": "6203100420023008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "27265"
+    ],
+    "rukun_warga": null
+  }
+]

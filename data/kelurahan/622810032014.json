@@ -1,0 +1,124 @@
+[
+  {
+    "id": "6228100320143001",
+    "nama": "Bone Tondo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "74.03.26.2006",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281003",
+    "kecamatan_id": "622810032014",
+    "kelurahan_id": "6228100320143001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93663"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100320143002",
+    "nama": "Bhone Kainsetala",
+    "nama_singkat_lain": [
+      "Bone Kancitala"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "74.03.26.2007",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281003",
+    "kecamatan_id": "622810032014",
+    "kelurahan_id": "6228100320143002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93663"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100320143003",
+    "nama": "Bone Lolibu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "74.03.26.2008",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281003",
+    "kecamatan_id": "622810032014",
+    "kelurahan_id": "6228100320143003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93663"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100320143004",
+    "nama": "Oelongko",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "74.03.26.2009",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281003",
+    "kecamatan_id": "622810032014",
+    "kelurahan_id": "6228100320143004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93663"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100320143005",
+    "nama": "Matombura",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "74.03.26.2010",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281003",
+    "kecamatan_id": "622810032014",
+    "kelurahan_id": "6228100320143005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93663"
+    ],
+    "rukun_warga": null
+  }
+]

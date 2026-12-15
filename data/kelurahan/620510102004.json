@@ -1,0 +1,98 @@
+[
+  {
+    "id": "6205101020043001",
+    "nama": "Beringin",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "15.71.04.1001",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051010",
+    "kecamatan_id": "620510102004",
+    "kelurahan_id": "6205101020043001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "36112"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205101020043002",
+    "nama": "Orang Kayo Hitam",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "15.71.04.1002",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051010",
+    "kecamatan_id": "620510102004",
+    "kelurahan_id": "6205101020043002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "36111"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205101020043003",
+    "nama": "Pasar Jambi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "15.71.04.1003",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051010",
+    "kecamatan_id": "620510102004",
+    "kelurahan_id": "6205101020043003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "36133"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205101020043004",
+    "nama": "Sungai Asam",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "15.71.04.1004",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051010",
+    "kecamatan_id": "620510102004",
+    "kelurahan_id": "6205101020043004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "36134"
+    ],
+    "rukun_warga": null
+  }
+]

@@ -1,0 +1,324 @@
+[
+  {
+    "id": "6216101720203001",
+    "nama": "Turipinggir",
+    "nama_singkat_lain": [
+      "Turi Pinggir"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "35.17.20.2001",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161017",
+    "kecamatan_id": "621610172020",
+    "kelurahan_id": "6216101720203001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "61457"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101720203002",
+    "nama": "Gongseng",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "35.17.20.2002",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161017",
+    "kecamatan_id": "621610172020",
+    "kelurahan_id": "6216101720203002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "61457"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101720203003",
+    "nama": "Megaluh",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "35.17.20.2003",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161017",
+    "kecamatan_id": "621610172020",
+    "kelurahan_id": "6216101720203003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "61457"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101720203004",
+    "nama": "Sudimoro",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "35.17.20.2004",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161017",
+    "kecamatan_id": "621610172020",
+    "kelurahan_id": "6216101720203004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "61457"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101720203005",
+    "nama": "Balongsari",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "35.17.20.2005",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161017",
+    "kecamatan_id": "621610172020",
+    "kelurahan_id": "6216101720203005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "61457"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101720203006",
+    "nama": "Sumbersari",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "35.17.20.2006",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161017",
+    "kecamatan_id": "621610172020",
+    "kelurahan_id": "6216101720203006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "61457"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101720203007",
+    "nama": "Ngogri",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "35.17.20.2007",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161017",
+    "kecamatan_id": "621610172020",
+    "kelurahan_id": "6216101720203007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "61457"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101720203008",
+    "nama": "Sidomulyo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "35.17.20.2008",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161017",
+    "kecamatan_id": "621610172020",
+    "kelurahan_id": "6216101720203008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "61457"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101720203009",
+    "nama": "Balonggemek",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "35.17.20.2009",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161017",
+    "kecamatan_id": "621610172020",
+    "kelurahan_id": "6216101720203009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "61457"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101720203010",
+    "nama": "Dukuharum",
+    "nama_singkat_lain": [
+      "Dukuh Arum"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "35.17.20.2010",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161017",
+    "kecamatan_id": "621610172020",
+    "kelurahan_id": "6216101720203010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "61457"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101720203011",
+    "nama": "Sumberagung",
+    "nama_singkat_lain": [
+      "Sumber Agung"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "35.17.20.2011",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161017",
+    "kecamatan_id": "621610172020",
+    "kelurahan_id": "6216101720203011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "61457"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101720203012",
+    "nama": "Pacarpeluk",
+    "nama_singkat_lain": [
+      "Pacar Peluk"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "35.17.20.2012",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161017",
+    "kecamatan_id": "621610172020",
+    "kelurahan_id": "6216101720203012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "61457"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101720203013",
+    "nama": "Kedungrejo",
+    "nama_singkat_lain": [
+      "Kedung Rejo"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3013",
+    "kode_kemendagri": "35.17.20.2013",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161017",
+    "kecamatan_id": "621610172020",
+    "kelurahan_id": "6216101720203013",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "61457"
+    ],
+    "rukun_warga": null
+  }
+]

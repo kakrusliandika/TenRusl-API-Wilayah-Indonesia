@@ -1,0 +1,378 @@
+[
+  {
+    "id": "6203101320063001",
+    "nama": "Cengkeh/Cangkeh Nan XX",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "13.71.06.1001",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031013",
+    "kecamatan_id": "620310132006",
+    "kelurahan_id": "6203101320063001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25225"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203101320063002",
+    "nama": "Kampung Baru Nan XX",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "13.71.06.1002",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031013",
+    "kecamatan_id": "620310132006",
+    "kelurahan_id": "6203101320063002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25225"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203101320063003",
+    "nama": "Tanah Sirah Piai Nan XX",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "13.71.06.1003",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031013",
+    "kecamatan_id": "620310132006",
+    "kelurahan_id": "6203101320063003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25224"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203101320063004",
+    "nama": "Tanjung Saba Pitamen Nan XX",
+    "nama_singkat_lain": [
+      "Pitameh"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "13.71.06.1004",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031013",
+    "kecamatan_id": "620310132006",
+    "kelurahan_id": "6203101320063004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25224"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203101320063005",
+    "nama": "Lubuk Begalung Nan XX",
+    "nama_singkat_lain": [
+      "Lubuk Begalung"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "13.71.06.1005",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031013",
+    "kecamatan_id": "620310132006",
+    "kelurahan_id": "6203101320063005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25221"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203101320063006",
+    "nama": "Gurun Laweh Nan XX",
+    "nama_singkat_lain": [
+      "Gurun Laweh / Lawas"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "13.71.06.1006",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031013",
+    "kecamatan_id": "620310132006",
+    "kelurahan_id": "6203101320063006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25221"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203101320063007",
+    "nama": "Tanjung Aua Nan XX",
+    "nama_singkat_lain": [
+      "Tanjung Aur / Tanjuang Aua"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "13.71.06.1007",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031013",
+    "kecamatan_id": "620310132006",
+    "kelurahan_id": "6203101320063007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25222"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203101320063008",
+    "nama": "Koto Baru Nan XX",
+    "nama_singkat_lain": [
+      "Koto Baru"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "13.71.06.1008",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031013",
+    "kecamatan_id": "620310132006",
+    "kelurahan_id": "6203101320063008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25227"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203101320063009",
+    "nama": "Banuaran Nan XX",
+    "nama_singkat_lain": [
+      "Banuaran"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "13.71.06.1009",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031013",
+    "kecamatan_id": "620310132006",
+    "kelurahan_id": "6203101320063009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25222"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203101320063010",
+    "nama": "Parak Laweh Pulau Aia Nan XX",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "13.71.06.1010",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031013",
+    "kecamatan_id": "620310132006",
+    "kelurahan_id": "6203101320063010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25223"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203101320063011",
+    "nama": "Batung Taba Nan XX",
+    "nama_singkat_lain": [
+      "Batang Taba Nan XX"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "13.71.06.1011",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031013",
+    "kecamatan_id": "620310132006",
+    "kelurahan_id": "6203101320063011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25223"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203101320063012",
+    "nama": "Pagambiran Ampalu Nan XX",
+    "nama_singkat_lain": [
+      "Pangambiran"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "13.71.06.1012",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031013",
+    "kecamatan_id": "620310132006",
+    "kelurahan_id": "6203101320063012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25226"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203101320063013",
+    "nama": "Pampangan Nan XX",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3013",
+    "kode_kemendagri": "13.71.06.1013",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031013",
+    "kecamatan_id": "620310132006",
+    "kelurahan_id": "6203101320063013",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25227"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203101320063014",
+    "nama": "Gates Nan XX",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3014",
+    "kode_kemendagri": "13.71.06.1014",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031013",
+    "kecamatan_id": "620310132006",
+    "kelurahan_id": "6203101320063014",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25227"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203101320063015",
+    "nama": "Kampung Jua Nan XX",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3015",
+    "kode_kemendagri": "13.71.06.1015",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031013",
+    "kecamatan_id": "620310132006",
+    "kelurahan_id": "6203101320063015",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25225"
+    ],
+    "rukun_warga": null
+  }
+]

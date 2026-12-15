@@ -1,0 +1,98 @@
+[
+  {
+    "id": "6226102420073001",
+    "nama": "Mawa",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "73.73.07.1001",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261024",
+    "kecamatan_id": "622610242007",
+    "kelurahan_id": "6226102420073001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91925"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102420073002",
+    "nama": "Purangi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "73.73.07.1002",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261024",
+    "kecamatan_id": "622610242007",
+    "kelurahan_id": "6226102420073002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91959"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102420073003",
+    "nama": "Peta",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "73.73.07.1003",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261024",
+    "kecamatan_id": "622610242007",
+    "kelurahan_id": "6226102420073003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91959"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102420073004",
+    "nama": "Sendana",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "73.73.07.1004",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261024",
+    "kecamatan_id": "622610242007",
+    "kelurahan_id": "6226102420073004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91959"
+    ],
+    "rukun_warga": null
+  }
+]

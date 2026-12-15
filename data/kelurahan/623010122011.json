@@ -1,0 +1,172 @@
+[
+  {
+    "id": "6230101220113001",
+    "nama": "Ranomuut",
+    "nama_singkat_lain": [
+      "Ranomut"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "71.71.11.1001",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301012",
+    "kecamatan_id": "623010122011",
+    "kelurahan_id": "6230101220113001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95128"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230101220113002",
+    "nama": "Kairagi Weru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "71.71.11.1002",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301012",
+    "kecamatan_id": "623010122011",
+    "kelurahan_id": "6230101220113002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95129"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230101220113003",
+    "nama": "Paal Dua",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "71.71.11.1003",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301012",
+    "kecamatan_id": "623010122011",
+    "kelurahan_id": "6230101220113003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95129"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230101220113004",
+    "nama": "Perkamil",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "71.71.11.1004",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301012",
+    "kecamatan_id": "623010122011",
+    "kelurahan_id": "6230101220113004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95129"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230101220113005",
+    "nama": "Malendeng",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "71.71.11.1005",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301012",
+    "kecamatan_id": "623010122011",
+    "kelurahan_id": "6230101220113005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95129"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230101220113006",
+    "nama": "Dendengan Dalam",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "71.71.11.1006",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301012",
+    "kecamatan_id": "623010122011",
+    "kelurahan_id": "6230101220113006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95127"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230101220113007",
+    "nama": "Dendengan Luar",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "71.71.11.1007",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301012",
+    "kecamatan_id": "623010122011",
+    "kelurahan_id": "6230101220113007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95127"
+    ],
+    "rukun_warga": null
+  }
+]

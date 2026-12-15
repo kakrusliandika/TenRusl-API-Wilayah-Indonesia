@@ -1,0 +1,100 @@
+[
+  {
+    "id": "6211100120213001",
+    "nama": "Kadomas",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "36.01.21.1002",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111001",
+    "kecamatan_id": "621110012021",
+    "kelurahan_id": "6211100120213001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42218"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100120213002",
+    "nama": "Babakan Kalanganyar",
+    "nama_singkat_lain": [
+      "Babakan Kalang Anyar"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "36.01.21.1003",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111001",
+    "kecamatan_id": "621110012021",
+    "kelurahan_id": "6211100120213002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42219"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100120213003",
+    "nama": "Kabayan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "36.01.21.1004",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111001",
+    "kecamatan_id": "621110012021",
+    "kelurahan_id": "6211100120213003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42212"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100120213004",
+    "nama": "Pandeglang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "36.01.21.1009",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111001",
+    "kecamatan_id": "621110012021",
+    "kelurahan_id": "6211100120213004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42211"
+    ],
+    "rukun_warga": null
+  }
+]

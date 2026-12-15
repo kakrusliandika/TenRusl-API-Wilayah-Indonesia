@@ -1,0 +1,228 @@
+[
+  {
+    "id": "6213100120133001",
+    "nama": "Pabuaran",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "32.01.13.1007",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131001",
+    "kecamatan_id": "621310012013",
+    "kelurahan_id": "6213100120133001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16921"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100120133002",
+    "nama": "Bojongbaru",
+    "nama_singkat_lain": [
+      "Bojong Baru"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "32.01.13.2001",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131001",
+    "kecamatan_id": "621310012013",
+    "kelurahan_id": "6213100120133002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16920"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100120133003",
+    "nama": "Cimanggis",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "32.01.13.2002",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131001",
+    "kecamatan_id": "621310012013",
+    "kelurahan_id": "6213100120133003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16920"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100120133004",
+    "nama": "Susukan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "32.01.13.2003",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131001",
+    "kecamatan_id": "621310012013",
+    "kelurahan_id": "6213100120133004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16920"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100120133005",
+    "nama": "Ragajaya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "32.01.13.2004",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131001",
+    "kecamatan_id": "621310012013",
+    "kelurahan_id": "6213100120133005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16920"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100120133006",
+    "nama": "Kedungwaringin",
+    "nama_singkat_lain": [
+      "Kedung Waringin"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "32.01.13.2005",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131001",
+    "kecamatan_id": "621310012013",
+    "kelurahan_id": "6213100120133006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16923"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100120133007",
+    "nama": "Waringinjaya",
+    "nama_singkat_lain": [
+      "Waringin Jaya"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "32.01.13.2006",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131001",
+    "kecamatan_id": "621310012013",
+    "kelurahan_id": "6213100120133007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16920"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100120133008",
+    "nama": "Rawapanjang",
+    "nama_singkat_lain": [
+      "Rawa Panjang"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "32.01.13.2008",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131001",
+    "kecamatan_id": "621310012013",
+    "kelurahan_id": "6213100120133008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16920"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100120133009",
+    "nama": "Bojonggede",
+    "nama_singkat_lain": [
+      "Bojong Gede"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "32.01.13.2009",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131001",
+    "kecamatan_id": "621310012013",
+    "kelurahan_id": "6213100120133009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16922"
+    ],
+    "rukun_warga": null
+  }
+]

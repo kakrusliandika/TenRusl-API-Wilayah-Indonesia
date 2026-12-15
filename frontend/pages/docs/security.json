@@ -1,0 +1,86 @@
+{
+  "route": "/docs/security/",
+  "locales": {
+    "id": {
+      "title": "Keamanan",
+      "description": "Trust boundary, integritas byte dan perlindungan resource untuk API publik read-only.",
+      "sections": [
+        {
+          "heading": "Permukaan API",
+          "body": "GET, HEAD dan OPTIONS saja. Router memvalidasi metode, ukuran request, path, query duplikat/unknown, format ID dan relasi parent. API tidak menawarkan mutasi database atau akun pengguna. CORS wildcard hanya untuk akses publik tanpa credentials; CORS bukan autentikasi dan tidak menghentikan client non-browser."
+        },
+        {
+          "heading": "Resource dan rate limit",
+          "body": "Default konfigurasi: 100 unit per 60 detik per identitas, maksimum 10.000 identitas per instance. Biaya biasa/preflight 1, search 5 (wide 10), lookup 3 dan download 20; biaya dibatasi budget. 429 untuk limit, 503 untuk kapasitas/layanan. Production/edge mewajibkan limiter aktif. Terapkan WAF, batas concurrency dan bandwidth di ingress; limiter lokal bukan kuota global."
+        },
+        {
+          "heading": "Trusted proxy dan HTTPS",
+          "body": "TENRUSL_TRUSTED_PROXY_CIDRS kosong secara default. Percayai forwarded headers hanya dari peer dalam CIDR proxy yang dikendalikan; jangan percayai /0 atau header client arbitrer. Batasi akses langsung ke origin, terminasi TLS pada ingress yang sah dan gunakan identitas provider hanya pada lingkungan provider yang tepat."
+        },
+        {
+          "heading": "Integritas dan supply chain",
+          "body": "Production/edge memerlukan versi eksplisit serta TENRUSL_RELEASE_CHECKSUM_SHA256 yang ditinjau independen. Katalog dan payload diverifikasi; snapshot tidak boleh ditimpa. Origin HTTPS ditentukan operator. Jangan ekspos raw /data/ pada application host, .env atau staging. Pertahankan CSP script lokal, textContent, exact lockfile dan audit dependency. Checksum bukan tanda tangan atau bukti kebenaran data resmi."
+        },
+        {
+          "heading": "Responsible disclosure",
+          "body": "Ikuti SECURITY.md di root repository. Laporkan secara privat melalui GitHub private vulnerability reporting jika tersedia; jika tidak, minta kanal privat maintainer. Sertakan versi aplikasi/dataset, adapter, dampak dan reproduksi minimal yang diizinkan; redaksi secret dan data pribadi. Tidak ada SLA, bug bounty atau email terverifikasi yang dijanjikan."
+        }
+      ]
+    },
+    "en": {
+      "title": "Security",
+      "description": "Trust boundaries, byte integrity and resource protection for a public read-only API.",
+      "sections": [
+        {
+          "heading": "API surface",
+          "body": "GET, HEAD and OPTIONS only. The router validates methods, request bounds, paths, duplicate/unknown queries, IDs and parent relations. The API exposes no database mutation or user accounts. Wildcard CORS is for public access without credentials; CORS is not authentication and cannot block non-browser clients."
+        },
+        {
+          "heading": "Resources and rate limits",
+          "body": "Configuration defaults: 100 units per 60 seconds per identity, up to 10,000 identities per instance. Standard/preflight costs 1, search 5 (wide 10), lookup 3 and download 20; cost is capped by the budget. 429 indicates rate limiting, 503 capacity/service issues. Production/edge requires limiting. Enforce WAF, concurrency and bandwidth at ingress; local limiting is not a global quota."
+        },
+        {
+          "heading": "Trusted proxies and HTTPS",
+          "body": "TENRUSL_TRUSTED_PROXY_CIDRS is empty by default. Trust forwarded headers only from peers in controlled proxy CIDRs; never trust /0 or arbitrary client headers. Restrict direct origin access, terminate TLS at the legitimate ingress and use provider identity only in its proper environment."
+        },
+        {
+          "heading": "Integrity and supply chain",
+          "body": "Production/edge requires an explicit version and independently reviewed TENRUSL_RELEASE_CHECKSUM_SHA256. Catalog and payload are verified; snapshots must not be overwritten. The operator chooses the HTTPS origin. Do not expose raw /data/ on the application host, .env or staging. Preserve local-script CSP, textContent, exact lockfile and dependency audits. A checksum is neither a signature nor proof of official accuracy."
+        },
+        {
+          "heading": "Responsible disclosure",
+          "body": "Follow SECURITY.md in the repository root. Report privately through GitHub private vulnerability reporting if enabled; otherwise request a private maintainer channel. Include app/dataset versions, adapter, impact and authorized minimal reproduction; redact secrets and personal data. No SLA, bounty or verified email is promised."
+        }
+      ]
+    },
+    "ar": {
+      "title": "الأمان",
+      "description": "حدود الثقة وسلامة البايتات وحماية الموارد لواجهة عامة للقراءة فقط.",
+      "sections": [
+        {
+          "heading": "سطح الواجهة",
+          "body": "تقبل GET وHEAD وOPTIONS فقط. يتحقق الموجّه من الطرق وحدود الطلب والمسارات والمعاملات المكررة أو المجهولة والمعرّفات وعلاقات الأصول. لا تتيح الواجهة تعديل قاعدة البيانات أو حسابات المستخدمين. CORS الشامل للوصول العام دون بيانات اعتماد وليس مصادقة ولا يمنع العملاء خارج المتصفح."
+        },
+        {
+          "heading": "الموارد وحدود المعدل",
+          "body": "القيم الافتراضية: 100 وحدة لكل 60 ثانية لكل هوية وحتى 10,000 هوية لكل مثيل. تكلفة الطلب العادي أو التمهيدي 1 والبحث 5 (الواسع 10) والاستعلام 3 والتنزيل 20، ضمن الميزانية. 429 للحد و503 للسعة أو الخدمة. يلزم الحد في الإنتاج والحافة. طبّق WAF وحدود التزامن والنطاق الترددي عند الدخول؛ الحد المحلي ليس حصة عالمية."
+        },
+        {
+          "heading": "الوكيل الموثوق وHTTPS",
+          "body": "القيمة الافتراضية لـ TENRUSL_TRUSTED_PROXY_CIDRS فارغة. ثق بالترويسات الممررة من أقران ضمن CIDR للوكلاء الخاضعين للتحكم فقط؛ لا تثق بـ /0 أو ترويسات عميل عشوائية. قيّد الوصول المباشر للأصل وأنهِ TLS عند المدخل الشرعي واستخدم هوية المزود في بيئته الصحيحة."
+        },
+        {
+          "heading": "السلامة وسلسلة التوريد",
+          "body": "يلزم في الإنتاج والحافة إصدار صريح وTENRUSL_RELEASE_CHECKSUM_SHA256 مراجع مستقلًا. يتحقق النظام من الفهرس والحمولة ولا تستبدل اللقطات. يحدد المشغل أصل HTTPS. لا تكشف /data/ الخام على مضيف التطبيق أو .env أو بيئة التجهيز. حافظ على CSP للبرامج المحلية وtextContent وملف القفل وتدقيق التبعيات. البصمة ليست توقيعًا ولا دليلًا على الدقة الرسمية."
+        },
+        {
+          "heading": "الإفصاح المسؤول",
+          "body": "اتبع SECURITY.md في جذر المستودع. أبلغ سرًا عبر GitHub private vulnerability reporting إن كانت مفعلة وإلا اطلب قناة خاصة من المشرف. أرفق إصدار التطبيق والبيانات والمحول والأثر وإعادة إنتاج مصرح بها ومختصرة؛ احذف الأسرار والبيانات الشخصية. لا يوجد وعد باتفاقية خدمة أو مكافأة أو بريد موثّق."
+        }
+      ]
+    }
+  },
+  "examples": [
+    "npm run test:security\nnpm run test:headers\nnpm run check:secrets\nnpm audit\nnpm audit --omit=dev"
+  ]
+}

@@ -1,0 +1,124 @@
+[
+  {
+    "id": "6208101420053001",
+    "nama": "Kota Baru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "18.71.05.1002",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081014",
+    "kecamatan_id": "620810142005",
+    "kelurahan_id": "6208101420053001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "35121"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208101420053002",
+    "nama": "Tanjung Agung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "18.71.05.1003",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081014",
+    "kecamatan_id": "620810142005",
+    "kelurahan_id": "6208101420053002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "35126"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208101420053003",
+    "nama": "Kebon Jeruk",
+    "nama_singkat_lain": [
+      "Kebonjeruk"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "18.71.05.1004",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081014",
+    "kecamatan_id": "620810142005",
+    "kelurahan_id": "6208101420053003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "35121"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208101420053004",
+    "nama": "Sawah Lama",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "18.71.05.1005",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081014",
+    "kecamatan_id": "620810142005",
+    "kelurahan_id": "6208101420053004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "35125"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208101420053005",
+    "nama": "Sawah Brebes",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "18.71.05.1006",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081014",
+    "kecamatan_id": "620810142005",
+    "kelurahan_id": "6208101420053005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "35124"
+    ],
+    "rukun_warga": null
+  }
+]

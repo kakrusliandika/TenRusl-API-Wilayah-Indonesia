@@ -1,0 +1,172 @@
+[
+  {
+    "id": "6232100420253001",
+    "nama": "Gonone",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "82.04.25.2001",
+    "kode_bps": null,
+    "provinsi_id": "6232",
+    "kabupaten_id": "62321004",
+    "kecamatan_id": "623210042025",
+    "kelurahan_id": "6232100420253001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97786"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6232100420253002",
+    "nama": "Kakupang",
+    "nama_singkat_lain": [
+      "Kukupang"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "82.04.25.2002",
+    "kode_bps": null,
+    "provinsi_id": "6232",
+    "kabupaten_id": "62321004",
+    "kecamatan_id": "623210042025",
+    "kelurahan_id": "6232100420253002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97786"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6232100420253003",
+    "nama": "Kurunga",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "82.04.25.2003",
+    "kode_bps": null,
+    "provinsi_id": "6232",
+    "kabupaten_id": "62321004",
+    "kecamatan_id": "623210042025",
+    "kelurahan_id": "6232100420253003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97786"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6232100420253004",
+    "nama": "Liboba Hijrah",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "82.04.25.2004",
+    "kode_bps": null,
+    "provinsi_id": "6232",
+    "kabupaten_id": "62321004",
+    "kecamatan_id": "623210042025",
+    "kelurahan_id": "6232100420253004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97786"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6232100420253005",
+    "nama": "Pulau Gala",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "82.04.25.2005",
+    "kode_bps": null,
+    "provinsi_id": "6232",
+    "kabupaten_id": "62321004",
+    "kecamatan_id": "623210042025",
+    "kelurahan_id": "6232100420253005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97786"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6232100420253006",
+    "nama": "Tawabi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "82.04.25.2006",
+    "kode_bps": null,
+    "provinsi_id": "6232",
+    "kabupaten_id": "62321004",
+    "kecamatan_id": "623210042025",
+    "kelurahan_id": "6232100420253006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97786"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6232100420253007",
+    "nama": "Yomen",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "82.04.25.2007",
+    "kode_bps": null,
+    "provinsi_id": "6232",
+    "kabupaten_id": "62321004",
+    "kecamatan_id": "623210042025",
+    "kelurahan_id": "6232100420253007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97786"
+    ],
+    "rukun_warga": null
+  }
+]

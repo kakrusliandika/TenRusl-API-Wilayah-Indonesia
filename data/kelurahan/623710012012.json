@@ -1,0 +1,130 @@
+[
+  {
+    "id": "6237100120123001",
+    "nama": "Ebungfa",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "91.03.12.2001",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371001",
+    "kecamatan_id": "623710012012",
+    "kelurahan_id": "6237100120123001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99351"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100120123002",
+    "nama": "Abar",
+    "nama_singkat_lain": [
+      "Atabar"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "91.03.12.2002",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371001",
+    "kecamatan_id": "623710012012",
+    "kelurahan_id": "6237100120123002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99351"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100120123003",
+    "nama": "Babrongko",
+    "nama_singkat_lain": [
+      "Ifar Bobrongko"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "91.03.12.2003",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371001",
+    "kecamatan_id": "623710012012",
+    "kelurahan_id": "6237100120123003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99351"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100120123004",
+    "nama": "Khameyoka",
+    "nama_singkat_lain": [
+      "Khameyaka / Kameyoka / Khamaeka"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "91.03.12.2004",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371001",
+    "kecamatan_id": "623710012012",
+    "kelurahan_id": "6237100120123004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99351"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100120123005",
+    "nama": "Simporo",
+    "nama_singkat_lain": [
+      "Babo/Yosiba/Homf"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "91.03.12.2005",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371001",
+    "kecamatan_id": "623710012012",
+    "kelurahan_id": "6237100120123005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99351"
+    ],
+    "rukun_warga": null
+  }
+]

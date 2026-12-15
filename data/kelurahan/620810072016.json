@@ -1,0 +1,174 @@
+[
+  {
+    "id": "6208100720163001",
+    "nama": "Mataram Baru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "18.07.16.2001",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081007",
+    "kecamatan_id": "620810072016",
+    "kelurahan_id": "6208100720163001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34199"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100720163002",
+    "nama": "Rajabasa Baru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "18.07.16.2002",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081007",
+    "kecamatan_id": "620810072016",
+    "kelurahan_id": "6208100720163002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34199"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100720163003",
+    "nama": "Teluk Dalem",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "18.07.16.2003",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081007",
+    "kecamatan_id": "620810072016",
+    "kelurahan_id": "6208100720163003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34199"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100720163004",
+    "nama": "Way Areng",
+    "nama_singkat_lain": [
+      "Wai Arang"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "18.07.16.2004",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081007",
+    "kecamatan_id": "620810072016",
+    "kelurahan_id": "6208100720163004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34199"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100720163005",
+    "nama": "Tulung Pasik",
+    "nama_singkat_lain": [
+      "Tulungpasik"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "18.07.16.2005",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081007",
+    "kecamatan_id": "620810072016",
+    "kelurahan_id": "6208100720163005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34199"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100720163006",
+    "nama": "Mandala Sari",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "18.07.16.2006",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081007",
+    "kecamatan_id": "620810072016",
+    "kelurahan_id": "6208100720163006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34199"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100720163007",
+    "nama": "Kebon Damar",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "18.07.16.2007",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081007",
+    "kecamatan_id": "620810072016",
+    "kelurahan_id": "6208100720163007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34199"
+    ],
+    "rukun_warga": null
+  }
+]

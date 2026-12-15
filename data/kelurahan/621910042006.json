@@ -1,0 +1,100 @@
+[
+  {
+    "id": "6219100420063001",
+    "nama": "Kota Atambua",
+    "nama_singkat_lain": [
+      "Atambua kota"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "53.04.12.1001",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191004",
+    "kecamatan_id": "621910042006",
+    "kelurahan_id": "6219100420063001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85711"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100420063002",
+    "nama": "Tenukiik",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "53.04.12.1002",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191004",
+    "kecamatan_id": "621910042006",
+    "kelurahan_id": "6219100420063002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85711"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100420063003",
+    "nama": "Manumutin",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "53.04.12.1003",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191004",
+    "kecamatan_id": "621910042006",
+    "kelurahan_id": "6219100420063003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85712"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100420063004",
+    "nama": "Fatubenao",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "53.04.12.1010",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191004",
+    "kecamatan_id": "621910042006",
+    "kelurahan_id": "6219100420063004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85718"
+    ],
+    "rukun_warga": null
+  }
+]

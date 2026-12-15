@@ -1,0 +1,124 @@
+[
+  {
+    "id": "6206101420023001",
+    "nama": "1 Ulu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "16.71.02.1002",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061014",
+    "kecamatan_id": "620610142002",
+    "kelurahan_id": "6206101420023001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30257"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206101420023002",
+    "nama": "2 Ulu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "16.71.02.1003",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061014",
+    "kecamatan_id": "620610142002",
+    "kelurahan_id": "6206101420023002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30257"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206101420023003",
+    "nama": "3 / 4 Ulu",
+    "nama_singkat_lain": [
+      "3-4 Ulu"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "16.71.02.1004",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061014",
+    "kecamatan_id": "620610142002",
+    "kelurahan_id": "6206101420023003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30255"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206101420023004",
+    "nama": "5 Ulu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "16.71.02.1005",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061014",
+    "kecamatan_id": "620610142002",
+    "kelurahan_id": "6206101420023004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30254"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206101420023005",
+    "nama": "7 Ulu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "16.71.02.1006",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061014",
+    "kecamatan_id": "620610142002",
+    "kelurahan_id": "6206101420023005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30253"
+    ],
+    "rukun_warga": null
+  }
+]

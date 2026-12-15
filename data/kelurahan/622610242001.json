@@ -1,0 +1,150 @@
+[
+  {
+    "id": "6226102420013001",
+    "nama": "Tompotikka",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "73.73.01.1001",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261024",
+    "kecamatan_id": "622610242001",
+    "kelurahan_id": "6226102420013001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91921"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102420013002",
+    "nama": "Boting",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "73.73.01.1002",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261024",
+    "kecamatan_id": "622610242001",
+    "kelurahan_id": "6226102420013002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91923"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102420013003",
+    "nama": "Amasangan",
+    "nama_singkat_lain": [
+      "Amassangan"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "73.73.01.1003",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261024",
+    "kecamatan_id": "622610242001",
+    "kelurahan_id": "6226102420013003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91922"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102420013004",
+    "nama": "Lagaligo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "73.73.01.1005",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261024",
+    "kecamatan_id": "622610242001",
+    "kelurahan_id": "6226102420013004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91921"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102420013005",
+    "nama": "Dangerekko",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "73.73.01.1011",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261024",
+    "kecamatan_id": "622610242001",
+    "kelurahan_id": "6226102420013005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91921"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102420013006",
+    "nama": "Pajalesang",
+    "nama_singkat_lain": [
+      "Panjelesang"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "73.73.01.1012",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261024",
+    "kecamatan_id": "622610242001",
+    "kelurahan_id": "6226102420013006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91921"
+    ],
+    "rukun_warga": null
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "6201100720033001",
+    "nama": "Bangkeh",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "11.07.05.2001",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011007",
+    "kecamatan_id": "620110072003",
+    "kelurahan_id": "6201100720033001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24167"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100720033002",
+    "nama": "Pucok",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "11.07.05.2002",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011007",
+    "kecamatan_id": "620110072003",
+    "kelurahan_id": "6201100720033002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24167"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100720033003",
+    "nama": "Leupu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "11.07.05.2004",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011007",
+    "kecamatan_id": "620110072003",
+    "kelurahan_id": "6201100720033003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24167"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100720033004",
+    "nama": "Pulo Loih/Lhoh",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "11.07.05.2005",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011007",
+    "kecamatan_id": "620110072003",
+    "kelurahan_id": "6201100720033004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24167"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100720033005",
+    "nama": "Keune",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "11.07.05.2006",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011007",
+    "kecamatan_id": "620110072003",
+    "kelurahan_id": "6201100720033005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24167"
+    ],
+    "rukun_warga": null
+  }
+]

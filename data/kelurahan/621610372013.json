@@ -1,0 +1,124 @@
+[
+  {
+    "id": "6216103720133001",
+    "nama": "Alun-alun Contong",
+    "nama_singkat_lain": [
+      "Alon Alon Contong"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "35.78.13.1001",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161037",
+    "kecamatan_id": "621610372013",
+    "kelurahan_id": "6216103720133001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "60174"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103720133002",
+    "nama": "Bubutan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "35.78.13.1002",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161037",
+    "kecamatan_id": "621610372013",
+    "kelurahan_id": "6216103720133002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "60174"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103720133003",
+    "nama": "Gundih",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "35.78.13.1003",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161037",
+    "kecamatan_id": "621610372013",
+    "kelurahan_id": "6216103720133003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "60172"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103720133004",
+    "nama": "Jepara",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "35.78.13.1004",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161037",
+    "kecamatan_id": "621610372013",
+    "kelurahan_id": "6216103720133004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "60171"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103720133005",
+    "nama": "Tembok Dukuh",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "35.78.13.1005",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161037",
+    "kecamatan_id": "621610372013",
+    "kelurahan_id": "6216103720133005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "60173"
+    ],
+    "rukun_warga": null
+  }
+]

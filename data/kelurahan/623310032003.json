@@ -1,0 +1,122 @@
+[
+  {
+    "id": "6233100320033001",
+    "nama": "Saonek",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "96.03.03.2001",
+    "kode_bps": null,
+    "provinsi_id": "6233",
+    "kabupaten_id": "62331003",
+    "kecamatan_id": "623310032003",
+    "kelurahan_id": "6233100320033001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98475"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6233100320033002",
+    "nama": "Saporkren",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "96.03.03.2002",
+    "kode_bps": null,
+    "provinsi_id": "6233",
+    "kabupaten_id": "62331003",
+    "kecamatan_id": "623310032003",
+    "kelurahan_id": "6233100320033002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98475"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6233100320033003",
+    "nama": "Yenbeser",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "96.03.03.2003",
+    "kode_bps": null,
+    "provinsi_id": "6233",
+    "kabupaten_id": "62331003",
+    "kecamatan_id": "623310032003",
+    "kelurahan_id": "6233100320033003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98475"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6233100320033004",
+    "nama": "Friwen",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "96.03.03.2004",
+    "kode_bps": null,
+    "provinsi_id": "6233",
+    "kabupaten_id": "62331003",
+    "kecamatan_id": "623310032003",
+    "kelurahan_id": "6233100320033004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98475"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6233100320033005",
+    "nama": "Wawiyai",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "96.03.03.2005",
+    "kode_bps": null,
+    "provinsi_id": "6233",
+    "kabupaten_id": "62331003",
+    "kecamatan_id": "623310032003",
+    "kelurahan_id": "6233100320033005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98475"
+    ],
+    "rukun_warga": null
+  }
+]

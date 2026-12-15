@@ -1,0 +1,224 @@
+[
+  {
+    "id": "6211100420153001",
+    "nama": "Tanjung Teja",
+    "nama_singkat_lain": [
+      "Tunjung Teja"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "36.04.20.2001",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111004",
+    "kecamatan_id": "621110042015",
+    "kelurahan_id": "6211100420153001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42174"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100420153002",
+    "nama": "Sukasari",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "36.04.20.2002",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111004",
+    "kecamatan_id": "621110042015",
+    "kelurahan_id": "6211100420153002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42174"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100420153003",
+    "nama": "Panunggulan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "36.04.20.2003",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111004",
+    "kecamatan_id": "621110042015",
+    "kelurahan_id": "6211100420153003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42174"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100420153004",
+    "nama": "Malanggah",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "36.04.20.2004",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111004",
+    "kecamatan_id": "621110042015",
+    "kelurahan_id": "6211100420153004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42174"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100420153005",
+    "nama": "Kemuning",
+    "nama_singkat_lain": [
+      "Kamuning"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "36.04.20.2005",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111004",
+    "kecamatan_id": "621110042015",
+    "kelurahan_id": "6211100420153005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42174"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100420153006",
+    "nama": "Bojong Menteng",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "36.04.20.2006",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111004",
+    "kecamatan_id": "621110042015",
+    "kelurahan_id": "6211100420153006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42174"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100420153007",
+    "nama": "Bojong Catang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "36.04.20.2007",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111004",
+    "kecamatan_id": "621110042015",
+    "kelurahan_id": "6211100420153007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42174"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100420153008",
+    "nama": "Bojong Pandan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "36.04.20.2008",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111004",
+    "kecamatan_id": "621110042015",
+    "kelurahan_id": "6211100420153008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42174"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100420153009",
+    "nama": "Pancaregang",
+    "nama_singkat_lain": [
+      "Pancarecang"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "36.04.20.2009",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111004",
+    "kecamatan_id": "621110042015",
+    "kelurahan_id": "6211100420153009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42174"
+    ],
+    "rukun_warga": null
+  }
+]

@@ -1,0 +1,198 @@
+[
+  {
+    "id": "6226100820233001",
+    "nama": "Bajoe",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "73.08.23.1001",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261008",
+    "kecamatan_id": "622610082023",
+    "kelurahan_id": "6226100820233001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92716"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100820233002",
+    "nama": "Cellu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "73.08.23.1002",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261008",
+    "kecamatan_id": "622610082023",
+    "kelurahan_id": "6226100820233002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92715"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100820233003",
+    "nama": "Panyula",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "73.08.23.1003",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261008",
+    "kecamatan_id": "622610082023",
+    "kelurahan_id": "6226100820233003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92717"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100820233004",
+    "nama": "Waetuo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "73.08.23.1004",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261008",
+    "kecamatan_id": "622610082023",
+    "kelurahan_id": "6226100820233004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92718"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100820233005",
+    "nama": "Palette",
+    "nama_singkat_lain": [
+      "Pallette"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "73.08.23.1005",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261008",
+    "kecamatan_id": "622610082023",
+    "kelurahan_id": "6226100820233005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92719"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100820233006",
+    "nama": "Tipojong",
+    "nama_singkat_lain": [
+      "Tibojong"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "73.08.23.1006",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261008",
+    "kecamatan_id": "622610082023",
+    "kelurahan_id": "6226100820233006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92716"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100820233007",
+    "nama": "Toro",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "73.08.23.1007",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261008",
+    "kecamatan_id": "622610082023",
+    "kelurahan_id": "6226100820233007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92715"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100820233008",
+    "nama": "Lonrae",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "73.08.23.1008",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261008",
+    "kecamatan_id": "622610082023",
+    "kelurahan_id": "6226100820233008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92716"
+    ],
+    "rukun_warga": null
+  }
+]

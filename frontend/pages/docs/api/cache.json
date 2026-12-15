@@ -1,0 +1,77 @@
+{
+  "route": "/docs/api/cache/",
+  "locales": {
+    "id": {
+      "title": "Cache HTTP dan ETag",
+      "description": "Gunakan conditional request, cache policy dan isolasi versi tanpa mencampur data antar bahasa.",
+      "sections": [
+        {
+          "heading": "Cache-Control dan cache aplikasi",
+          "body": "Saat cache aktif, respons data/metadata dapat memiliki public, max-age, s-maxage dan must-revalidate. TTL bergantung konfigurasi; health dan error memakai no-store. X-TenRusl-Cache menjelaskan cache aplikasi, bukan bukti CDN hit. Development dapat menonaktifkan cache; aktifkan TENRUSL_CACHE_ENABLED=true untuk menguji revalidation lokal."
+        },
+        {
+          "heading": "ETag dan 304",
+          "body": "Simpan ETag dari GET sukses bersama representasi dan kirim If-None-Match dengan nilai persis (termasuk W/ dan tanda kutip bila ada). Jika representasi cocok, server dapat mengembalikan 304 tanpa body; gunakan body tersimpan. Jika berubah, terima 200 dan perbarui cache. HEAD juga tidak membawa body. Jangan parse JSON pada 304."
+        },
+        {
+          "heading": "Bypass versus revalidation",
+          "body": "cache=false atau cache=0 serta Cache-Control: no-store melewati cache aplikasi dan menghasilkan kebijakan no-store tanpa ETag. Cache-Control: no-cache meminta pembacaan ulang aplikasi tetapi tetap mengizinkan conditional response. Jangan gunakan bypass untuk setiap request; ini meningkatkan beban storage."
+        },
+        {
+          "heading": "Isolasi versi dan bahasa",
+          "body": "Cache client harus membedakan URL lengkap/query, Vary (termasuk bahasa dan origin jika berlaku), dan X-TenRusl-Data-Version yang diketahui. Jangan menggunakan ETag dari bahasa atau release lain; invalidasi cache saat versi aktif berubah. Unduhan memakai digest file, dan tanpa pin release kebijakannya no-store. Jangan menyimpan response error sebagai data sukses."
+        }
+      ]
+    },
+    "en": {
+      "title": "HTTP Cache and ETag",
+      "description": "Use conditional requests, cache policy and version isolation without mixing languages.",
+      "sections": [
+        {
+          "heading": "Cache-Control and application cache",
+          "body": "With caching enabled, data/metadata responses may have public, max-age, s-maxage and must-revalidate. TTL depends on configuration; health and errors use no-store. X-TenRusl-Cache describes application caching, not a CDN hit. Development may disable caching; set TENRUSL_CACHE_ENABLED=true to test local revalidation."
+        },
+        {
+          "heading": "ETag and 304",
+          "body": "Save the ETag from a successful GET with its representation and send the exact If-None-Match value (including W/ and quotes when present). On a match, the server may return 304 without a body; reuse the stored body. If changed, accept 200 and update cache. HEAD also has no body. Do not parse JSON on 304."
+        },
+        {
+          "heading": "Bypass versus revalidation",
+          "body": "cache=false or cache=0 and Cache-Control: no-store bypass application caching and produce no-store without ETag. Cache-Control: no-cache requests a fresh application read while still allowing a conditional response. Avoid bypassing every request; that increases storage load."
+        },
+        {
+          "heading": "Version and language isolation",
+          "body": "Client caches must distinguish the full URL/query, Vary (including language and origin when applicable), and known X-TenRusl-Data-Version. Do not reuse ETags from another language or release; invalidate when the active version changes. Downloads use file digests and are no-store without a release pin. Never cache errors as successful data."
+        }
+      ]
+    },
+    "ar": {
+      "title": "التخزين المؤقت HTTP وETag",
+      "description": "استخدم الطلبات الشرطية وسياسة التخزين وعزل الإصدارات دون خلط اللغات.",
+      "sections": [
+        {
+          "heading": "سياسة التخزين وتخزين التطبيق",
+          "body": "عند تفعيل التخزين قد تحتوي استجابات البيانات على public وmax-age وs-maxage وmust-revalidate. تعتمد المهلة على الإعدادات؛ تستخدم health والأخطاء no-store. يصف X-TenRusl-Cache تخزين التطبيق لا إصابة CDN. قد يعطله وضع التطوير؛ فعّل TENRUSL_CACHE_ENABLED=true لاختبار إعادة التحقق محليًا."
+        },
+        {
+          "heading": "ETag و304",
+          "body": "احفظ ETag من GET الناجح مع التمثيل وأرسل If-None-Match بالقيمة الدقيقة بما فيها W/ وعلامات الاقتباس عند وجودها. عند التطابق قد يعيد الخادم 304 دون جسم؛ استخدم الجسم المخزن. عند التغير اقبل 200 وحدّث التخزين. لا يحمل HEAD جسمًا أيضًا. لا تحلل JSON عند 304."
+        },
+        {
+          "heading": "التجاوز مقابل إعادة التحقق",
+          "body": "يتجاوز cache=false أو cache=0 وكذلك Cache-Control: no-store تخزين التطبيق وينتج no-store دون ETag. يطلب Cache-Control: no-cache قراءة جديدة مع السماح باستجابة شرطية. تجنب التجاوز لكل طلب لأنه يزيد حمل التخزين."
+        },
+        {
+          "heading": "عزل الإصدار واللغة",
+          "body": "يجب أن يميز تخزين العميل عنوان URL والاستعلام كاملين وVary (بما في ذلك اللغة والأصل عند انطباقهما) وX-TenRusl-Data-Version المعروف. لا تعِد استخدام ETag من لغة أو إصدار آخر وأبطل التخزين عند تغير الإصدار. تستخدم التنزيلات بصمات الملفات وتكون no-store دون بصمة إصدار. لا تخزن الأخطاء كبيانات ناجحة."
+        }
+      ]
+    }
+  },
+  "examples": [
+    "curl.exe -I \"http://localhost:3000/api/v1/provinsi/6201?lang=id\"",
+    "# Bash: run with application cache enabled\nurl=\"http://localhost:3000/api/v1/provinsi/6201?lang=id\"\netag=$(curl -fsS -D - -o /dev/null \"$url\" | sed -n 's/^[Ee][Tt][Aa][Gg]:[[:space:]]*//p' | tr -d '\\r')\nif [ -n \"$etag\" ]; then\n  curl -i -H \"If-None-Match: $etag\" \"$url\"\nfi",
+    "# PowerShell: run with application cache enabled\n$url = \"http://localhost:3000/api/v1/provinsi/6201?lang=id\"\n$headers = curl.exe -fsS -D - -o NUL $url\n$line = $headers | Where-Object { $_ -match \"^ETag:\" } | Select-Object -First 1\nif ($line) {\n  $etag = ($line -replace \"^ETag:\\s*\", \"\").Trim()\n  $headerFile = [IO.Path]::GetTempFileName()\n  try {\n    [IO.File]::WriteAllText($headerFile, \"If-None-Match: $etag`n\", [Text.Encoding]::ASCII)\n    curl.exe -i -H \"@$headerFile\" $url\n  } finally {\n    Remove-Item -LiteralPath $headerFile -Force\n  }\n}",
+    "curl.exe -i \"http://localhost:3000/api/v1/provinsi/6201?cache=false\""
+  ]
+}

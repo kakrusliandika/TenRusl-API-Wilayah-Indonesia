@@ -1,0 +1,222 @@
+[
+  {
+    "id": "6226101020043001",
+    "nama": "Jagong",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "73.10.04.1001",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261010",
+    "kecamatan_id": "622610102004",
+    "kelurahan_id": "6226101020043001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90611"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101020043002",
+    "nama": "Mappa Saile",
+    "nama_singkat_lain": [
+      "Mappasaile"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "73.10.04.1002",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261010",
+    "kecamatan_id": "622610102004",
+    "kelurahan_id": "6226101020043002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90617"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101020043003",
+    "nama": "Pabundukang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "73.10.04.1003",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261010",
+    "kecamatan_id": "622610102004",
+    "kelurahan_id": "6226101020043003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90616"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101020043004",
+    "nama": "Anrong Appaka",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "73.10.04.1004",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261010",
+    "kecamatan_id": "622610102004",
+    "kelurahan_id": "6226101020043004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90612"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101020043005",
+    "nama": "Sibatua",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "73.10.04.1005",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261010",
+    "kecamatan_id": "622610102004",
+    "kelurahan_id": "6226101020043005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90613"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101020043006",
+    "nama": "Padoang Doangan",
+    "nama_singkat_lain": [
+      "Paddoang Doangan"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "73.10.04.1006",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261010",
+    "kecamatan_id": "622610102004",
+    "kelurahan_id": "6226101020043006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90617"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101020043007",
+    "nama": "Tumampua",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "73.10.04.1007",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261010",
+    "kecamatan_id": "622610102004",
+    "kelurahan_id": "6226101020043007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90611"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101020043008",
+    "nama": "Tekolabbua",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "73.10.04.1008",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261010",
+    "kecamatan_id": "622610102004",
+    "kelurahan_id": "6226101020043008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90617"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101020043009",
+    "nama": "Bonto Perak",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "73.10.04.1009",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261010",
+    "kecamatan_id": "622610102004",
+    "kelurahan_id": "6226101020043009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90617"
+    ],
+    "rukun_warga": null
+  }
+]

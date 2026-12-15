@@ -1,0 +1,122 @@
+[
+  {
+    "id": "6213101420153001",
+    "nama": "Kutamanah",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "32.14.15.2001",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131014",
+    "kecamatan_id": "621310142015",
+    "kelurahan_id": "6213101420153001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "41116"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101420153002",
+    "nama": "Kertamanah",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "32.14.15.2002",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131014",
+    "kecamatan_id": "621310142015",
+    "kelurahan_id": "6213101420153002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "41116"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101420153003",
+    "nama": "Ciririp",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "32.14.15.2003",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131014",
+    "kecamatan_id": "621310142015",
+    "kelurahan_id": "6213101420153003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "41116"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101420153004",
+    "nama": "Sukasari",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "32.14.15.2004",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131014",
+    "kecamatan_id": "621310142015",
+    "kelurahan_id": "6213101420153004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "41116"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101420153005",
+    "nama": "Parungbanteng",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "32.14.15.2005",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131014",
+    "kecamatan_id": "621310142015",
+    "kelurahan_id": "6213101420153005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "41116"
+    ],
+    "rukun_warga": null
+  }
+]

@@ -1,0 +1,174 @@
+[
+  {
+    "id": "6211100820043001",
+    "nama": "Sawah Baru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "36.74.04.1001",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111008",
+    "kecamatan_id": "621110082004",
+    "kelurahan_id": "6211100820043001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "15413"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100820043002",
+    "nama": "Sarua",
+    "nama_singkat_lain": [
+      "Serua"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "36.74.04.1002",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111008",
+    "kecamatan_id": "621110082004",
+    "kelurahan_id": "6211100820043002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "15414"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100820043003",
+    "nama": "Ciputat",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "36.74.04.1003",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111008",
+    "kecamatan_id": "621110082004",
+    "kelurahan_id": "6211100820043003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "15411"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100820043004",
+    "nama": "Sawah Lama",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "36.74.04.1004",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111008",
+    "kecamatan_id": "621110082004",
+    "kelurahan_id": "6211100820043004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "15413"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100820043005",
+    "nama": "Serua Indah",
+    "nama_singkat_lain": [
+      "Sarua Indah"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "36.74.04.1005",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111008",
+    "kecamatan_id": "621110082004",
+    "kelurahan_id": "6211100820043005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "15414"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100820043006",
+    "nama": "Jombang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "36.74.04.1006",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111008",
+    "kecamatan_id": "621110082004",
+    "kelurahan_id": "6211100820043006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "15414"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100820043007",
+    "nama": "Cipayung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "36.74.04.1007",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111008",
+    "kecamatan_id": "621110082004",
+    "kelurahan_id": "6211100820043007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "15411"
+    ],
+    "rukun_warga": null
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "id": "6220101320013001",
+    "nama": "Benuamelayu Laut",
+    "nama_singkat_lain": [
+      "Benua Melayu Laut"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "61.71.01.1002",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201013",
+    "kecamatan_id": "622010132001",
+    "kelurahan_id": "6220101320013001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "78123"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6220101320013002",
+    "nama": "Benuamelayu Darat",
+    "nama_singkat_lain": [
+      "Benua Melayu Darat"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "61.71.01.1003",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201013",
+    "kecamatan_id": "622010132001",
+    "kelurahan_id": "6220101320013002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "78122"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6220101320013003",
+    "nama": "Parittokaya",
+    "nama_singkat_lain": [
+      "Parit Tokaya"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "61.71.01.1004",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201013",
+    "kecamatan_id": "622010132001",
+    "kelurahan_id": "6220101320013003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "78121"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6220101320013004",
+    "nama": "Kotabaru",
+    "nama_singkat_lain": [
+      "Kota Baru"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "61.71.01.1005",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201013",
+    "kecamatan_id": "622010132001",
+    "kelurahan_id": "6220101320013004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "78121"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6220101320013005",
+    "nama": "Akcaya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "61.71.01.1006",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201013",
+    "kecamatan_id": "622010132001",
+    "kelurahan_id": "6220101320013005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "78121"
+    ],
+    "rukun_warga": null
+  }
+]

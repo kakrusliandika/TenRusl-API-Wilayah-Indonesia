@@ -1,0 +1,322 @@
+[
+  {
+    "id": "6219100920123001",
+    "nama": "Paupaga",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "53.09.20.2001",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191009",
+    "kecamatan_id": "621910092012",
+    "kelurahan_id": "6219100920123001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "86450"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100920123002",
+    "nama": "Sebowuli",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "53.09.20.2002",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191009",
+    "kecamatan_id": "621910092012",
+    "kelurahan_id": "6219100920123002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "86450"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100920123003",
+    "nama": "Inerie",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "53.09.20.2003",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191009",
+    "kecamatan_id": "621910092012",
+    "kelurahan_id": "6219100920123003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "86450"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100920123004",
+    "nama": "Warupele Satu",
+    "nama_singkat_lain": [
+      "Warupele I"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "53.09.20.2004",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191009",
+    "kecamatan_id": "621910092012",
+    "kelurahan_id": "6219100920123004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "86450"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100920123005",
+    "nama": "Warupele Dua",
+    "nama_singkat_lain": [
+      "Warupele II"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "53.09.20.2005",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191009",
+    "kecamatan_id": "621910092012",
+    "kelurahan_id": "6219100920123005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "86450"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100920123006",
+    "nama": "Kelitei",
+    "nama_singkat_lain": [
+      "Kelitey"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "53.09.20.2006",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191009",
+    "kecamatan_id": "621910092012",
+    "kelurahan_id": "6219100920123006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "86450"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100920123007",
+    "nama": "Waebela",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "53.09.20.2007",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191009",
+    "kecamatan_id": "621910092012",
+    "kelurahan_id": "6219100920123007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "86450"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100920123008",
+    "nama": "Tiwurana",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "53.09.20.2008",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191009",
+    "kecamatan_id": "621910092012",
+    "kelurahan_id": "6219100920123008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "86450"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100920123009",
+    "nama": "Legeriwu",
+    "nama_singkat_lain": [
+      "Legariwu"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "53.09.20.2009",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191009",
+    "kecamatan_id": "621910092012",
+    "kelurahan_id": "6219100920123009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "86450"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100920123010",
+    "nama": "Manubhara",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "53.09.20.2010",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191009",
+    "kecamatan_id": "621910092012",
+    "kelurahan_id": "6219100920123010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "86450"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100920123011",
+    "nama": "Ruto",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "53.09.20.2011",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191009",
+    "kecamatan_id": "621910092012",
+    "kelurahan_id": "6219100920123011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "86450"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100920123012",
+    "nama": "Enabhara",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "53.09.20.2012",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191009",
+    "kecamatan_id": "621910092012",
+    "kelurahan_id": "6219100920123012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "86450"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100920123013",
+    "nama": "Nagebaru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3013",
+    "kode_kemendagri": "53.09.20.2013",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191009",
+    "kecamatan_id": "621910092012",
+    "kelurahan_id": "6219100920123013",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "86450"
+    ],
+    "rukun_warga": null
+  }
+]

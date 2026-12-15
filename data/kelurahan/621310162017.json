@@ -1,0 +1,148 @@
+[
+  {
+    "id": "6213101620173001",
+    "nama": "Pantai Mekar",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "32.16.17.2001",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131016",
+    "kecamatan_id": "621310162017",
+    "kelurahan_id": "6213101620173001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "17730"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101620173002",
+    "nama": "Pantai Bahagia",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "32.16.17.2002",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131016",
+    "kecamatan_id": "621310162017",
+    "kelurahan_id": "6213101620173002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "17730"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101620173003",
+    "nama": "Pantai Bakti",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "32.16.17.2003",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131016",
+    "kecamatan_id": "621310162017",
+    "kelurahan_id": "6213101620173003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "17730"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101620173004",
+    "nama": "Pantai Harapanjaya",
+    "nama_singkat_lain": [
+      "Pantai Harapan Jaya"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "32.16.17.2004",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131016",
+    "kecamatan_id": "621310162017",
+    "kelurahan_id": "6213101620173004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "17730"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101620173005",
+    "nama": "Pantai Sederhana",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "32.16.17.2005",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131016",
+    "kecamatan_id": "621310162017",
+    "kelurahan_id": "6213101620173005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "17730"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101620173006",
+    "nama": "Jayasakti",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "32.16.17.2006",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131016",
+    "kecamatan_id": "621310162017",
+    "kelurahan_id": "6213101620173006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "17730"
+    ],
+    "rukun_warga": null
+  }
+]

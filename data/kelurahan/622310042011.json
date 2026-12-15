@@ -1,0 +1,276 @@
+[
+  {
+    "id": "6223100420113001",
+    "nama": "Linggang Melapeh Baru",
+    "nama_singkat_lain": [
+      "Melapeh Baru"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "64.07.15.2001",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231004",
+    "kecamatan_id": "622310042011",
+    "kelurahan_id": "6223100420113001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75576"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100420113002",
+    "nama": "Linggang Bigung Baru",
+    "nama_singkat_lain": [
+      "Bigung Baru"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "64.07.15.2002",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231004",
+    "kecamatan_id": "622310042011",
+    "kelurahan_id": "6223100420113002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75576"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100420113003",
+    "nama": "Linggang Tutung",
+    "nama_singkat_lain": [
+      "Tutuh / Tutung"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "64.07.15.2003",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231004",
+    "kecamatan_id": "622310042011",
+    "kelurahan_id": "6223100420113003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75576"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100420113004",
+    "nama": "Linggang Melapeh",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "64.07.15.2004",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231004",
+    "kecamatan_id": "622310042011",
+    "kelurahan_id": "6223100420113004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75576"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100420113005",
+    "nama": "Linggang Mapan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "64.07.15.2005",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231004",
+    "kecamatan_id": "622310042011",
+    "kelurahan_id": "6223100420113005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75576"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100420113006",
+    "nama": "Linggang Bigung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "64.07.15.2006",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231004",
+    "kecamatan_id": "622310042011",
+    "kelurahan_id": "6223100420113006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75576"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100420113007",
+    "nama": "Linggang Amer",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "64.07.15.2007",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231004",
+    "kecamatan_id": "622310042011",
+    "kelurahan_id": "6223100420113007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75576"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100420113008",
+    "nama": "Linggang Bangunsari",
+    "nama_singkat_lain": [
+      "Bangun Sari"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "64.07.15.2008",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231004",
+    "kecamatan_id": "622310042011",
+    "kelurahan_id": "6223100420113008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75576"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100420113009",
+    "nama": "Linggang Purwodadi",
+    "nama_singkat_lain": [
+      "Purwadadi"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "64.07.15.2009",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231004",
+    "kecamatan_id": "622310042011",
+    "kelurahan_id": "6223100420113009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75576"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100420113010",
+    "nama": "Linggang Mencelew",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "64.07.15.2010",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231004",
+    "kecamatan_id": "622310042011",
+    "kelurahan_id": "6223100420113010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75576"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100420113011",
+    "nama": "Linggang Kebut",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "64.07.15.2011",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231004",
+    "kecamatan_id": "622310042011",
+    "kelurahan_id": "6223100420113011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75576"
+    ],
+    "rukun_warga": null
+  }
+]

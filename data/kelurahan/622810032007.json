@@ -1,0 +1,172 @@
+[
+  {
+    "id": "6228100320073001",
+    "nama": "Palangga",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "74.03.17.1002",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281003",
+    "kecamatan_id": "622810032007",
+    "kelurahan_id": "6228100320073001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93618"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100320073002",
+    "nama": "Wapunto",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "74.03.17.1005",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281003",
+    "kecamatan_id": "622810032007",
+    "kelurahan_id": "6228100320073002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93618"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100320073003",
+    "nama": "Ghonsuma",
+    "nama_singkat_lain": [
+      "Ghonsume"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "74.03.17.2001",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281003",
+    "kecamatan_id": "622810032007",
+    "kelurahan_id": "6228100320073003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93618"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100320073004",
+    "nama": "Lagasa",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "74.03.17.2003",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281003",
+    "kecamatan_id": "622810032007",
+    "kelurahan_id": "6228100320073004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93618"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100320073005",
+    "nama": "Ghone Bhalano",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "74.03.17.2004",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281003",
+    "kecamatan_id": "622810032007",
+    "kelurahan_id": "6228100320073005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93618"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100320073006",
+    "nama": "Lasunapa",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "74.03.17.2006",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281003",
+    "kecamatan_id": "622810032007",
+    "kelurahan_id": "6228100320073006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93618"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100320073007",
+    "nama": "Banggai",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "74.03.17.2007",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281003",
+    "kecamatan_id": "622810032007",
+    "kelurahan_id": "6228100320073007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93618"
+    ],
+    "rukun_warga": null
+  }
+]

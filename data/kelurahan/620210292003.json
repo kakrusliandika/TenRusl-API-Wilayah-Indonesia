@@ -1,0 +1,122 @@
+[
+  {
+    "id": "6202102920033001",
+    "nama": "Keramat Kubah",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "12.74.03.1001",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021029",
+    "kecamatan_id": "620210292003",
+    "kelurahan_id": "6202102920033001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21344"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102920033002",
+    "nama": "Sumber Sari",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "12.74.03.1002",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021029",
+    "kecamatan_id": "620210292003",
+    "kelurahan_id": "6202102920033002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21343"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102920033003",
+    "nama": "Muara Sentosa",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "12.74.03.1003",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021029",
+    "kecamatan_id": "620210292003",
+    "kelurahan_id": "6202102920033003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21342"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102920033004",
+    "nama": "Pasar Baru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "12.74.03.1004",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021029",
+    "kecamatan_id": "620210292003",
+    "kelurahan_id": "6202102920033004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21341"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102920033005",
+    "nama": "Sei Raja",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "12.74.03.1005",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021029",
+    "kecamatan_id": "620210292003",
+    "kelurahan_id": "6202102920033005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21345"
+    ],
+    "rukun_warga": null
+  }
+]

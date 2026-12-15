@@ -1,0 +1,124 @@
+[
+  {
+    "id": "6234100320213001",
+    "nama": "Weriagar",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "92.06.21.2001",
+    "kode_bps": null,
+    "provinsi_id": "6234",
+    "kabupaten_id": "62341003",
+    "kecamatan_id": "623410032021",
+    "kelurahan_id": "6234100320213001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98157"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6234100320213002",
+    "nama": "Mogotira",
+    "nama_singkat_lain": [
+      "Mogmesa"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "92.06.21.2002",
+    "kode_bps": null,
+    "provinsi_id": "6234",
+    "kabupaten_id": "62341003",
+    "kecamatan_id": "623410032021",
+    "kelurahan_id": "6234100320213002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98157"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6234100320213003",
+    "nama": "Weriagar Baru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "92.06.21.2003",
+    "kode_bps": null,
+    "provinsi_id": "6234",
+    "kabupaten_id": "62341003",
+    "kecamatan_id": "623410032021",
+    "kelurahan_id": "6234100320213003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98157"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6234100320213004",
+    "nama": "Weriagar Utara",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "92.06.21.2004",
+    "kode_bps": null,
+    "provinsi_id": "6234",
+    "kabupaten_id": "62341003",
+    "kecamatan_id": "623410032021",
+    "kelurahan_id": "6234100320213004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98157"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6234100320213005",
+    "nama": "Tuanaikin",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "92.06.21.2005",
+    "kode_bps": null,
+    "provinsi_id": "6234",
+    "kabupaten_id": "62341003",
+    "kecamatan_id": "623410032021",
+    "kelurahan_id": "6234100320213005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98157"
+    ],
+    "rukun_warga": null
+  }
+]

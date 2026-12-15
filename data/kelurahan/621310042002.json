@@ -1,0 +1,400 @@
+[
+  {
+    "id": "6213100420023001",
+    "nama": "Padasuka",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "32.04.06.1001",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131004",
+    "kecamatan_id": "621310042002",
+    "kelurahan_id": "6213100420023001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "40191"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100420023002",
+    "nama": "Cibeunying",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "32.04.06.1002",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131004",
+    "kecamatan_id": "621310042002",
+    "kelurahan_id": "6213100420023002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "40191"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100420023003",
+    "nama": "Cimenyan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "32.04.06.2003",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131004",
+    "kecamatan_id": "621310042002",
+    "kelurahan_id": "6213100420023003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "40197"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100420023004",
+    "nama": "Mandalamekar",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "32.04.06.2004",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131004",
+    "kecamatan_id": "621310042002",
+    "kelurahan_id": "6213100420023004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "40193"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100420023005",
+    "nama": "Cikadut",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "32.04.06.2005",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131004",
+    "kecamatan_id": "621310042002",
+    "kelurahan_id": "6213100420023005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "40191"
+    ],
+    "rukun_warga": [
+      {
+        "id": "6213100420023005:rw:01",
+        "kelurahan_id": "6213100420023005",
+        "nomor": "01",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b04-32-04-06-2005",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6213100420023005:rw:02",
+        "kelurahan_id": "6213100420023005",
+        "nomor": "02",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b04-32-04-06-2005",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6213100420023005:rw:03",
+        "kelurahan_id": "6213100420023005",
+        "nomor": "03",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b04-32-04-06-2005",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6213100420023005:rw:04",
+        "kelurahan_id": "6213100420023005",
+        "nomor": "04",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b04-32-04-06-2005",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6213100420023005:rw:05",
+        "kelurahan_id": "6213100420023005",
+        "nomor": "05",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b04-32-04-06-2005",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6213100420023005:rw:06",
+        "kelurahan_id": "6213100420023005",
+        "nomor": "06",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b04-32-04-06-2005",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6213100420023005:rw:07",
+        "kelurahan_id": "6213100420023005",
+        "nomor": "07",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b04-32-04-06-2005",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6213100420023005:rw:08",
+        "kelurahan_id": "6213100420023005",
+        "nomor": "08",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b04-32-04-06-2005",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6213100420023005:rw:09",
+        "kelurahan_id": "6213100420023005",
+        "nomor": "09",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b04-32-04-06-2005",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6213100420023005:rw:10",
+        "kelurahan_id": "6213100420023005",
+        "nomor": "10",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b04-32-04-06-2005",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6213100420023005:rw:11",
+        "kelurahan_id": "6213100420023005",
+        "nomor": "11",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b04-32-04-06-2005",
+        "rukun_tetangga": null
+      }
+    ]
+  },
+  {
+    "id": "6213100420023006",
+    "nama": "Ciburial",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "32.04.06.2006",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131004",
+    "kecamatan_id": "621310042002",
+    "kelurahan_id": "6213100420023006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "40198"
+    ],
+    "rukun_warga": [
+      {
+        "id": "6213100420023006:rw:01",
+        "kelurahan_id": "6213100420023006",
+        "nomor": "01",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b03-32-04-06-2006",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6213100420023006:rw:02",
+        "kelurahan_id": "6213100420023006",
+        "nomor": "02",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b03-32-04-06-2006",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6213100420023006:rw:03",
+        "kelurahan_id": "6213100420023006",
+        "nomor": "03",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b03-32-04-06-2006",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6213100420023006:rw:04",
+        "kelurahan_id": "6213100420023006",
+        "nomor": "04",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b03-32-04-06-2006",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6213100420023006:rw:05",
+        "kelurahan_id": "6213100420023006",
+        "nomor": "05",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b03-32-04-06-2006",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6213100420023006:rw:06",
+        "kelurahan_id": "6213100420023006",
+        "nomor": "06",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b03-32-04-06-2006",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6213100420023006:rw:07",
+        "kelurahan_id": "6213100420023006",
+        "nomor": "07",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b03-32-04-06-2006",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6213100420023006:rw:11",
+        "kelurahan_id": "6213100420023006",
+        "nomor": "11",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b03-32-04-06-2006",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6213100420023006:rw:12",
+        "kelurahan_id": "6213100420023006",
+        "nomor": "12",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b03-32-04-06-2006",
+        "rukun_tetangga": null
+      }
+    ]
+  },
+  {
+    "id": "6213100420023007",
+    "nama": "Sindanglaya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "32.04.06.2007",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131004",
+    "kecamatan_id": "621310042002",
+    "kelurahan_id": "6213100420023007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "40195"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100420023008",
+    "nama": "Mekarsaluyu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "32.04.06.2008",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131004",
+    "kecamatan_id": "621310042002",
+    "kelurahan_id": "6213100420023008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "40198"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100420023009",
+    "nama": "Mekarmanik",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "32.04.06.2009",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131004",
+    "kecamatan_id": "621310042002",
+    "kelurahan_id": "6213100420023009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "40196"
+    ],
+    "rukun_warga": null
+  }
+]

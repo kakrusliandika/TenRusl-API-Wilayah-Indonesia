@@ -1,0 +1,122 @@
+[
+  {
+    "id": "6204100620163001",
+    "nama": "Pendalian",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "14.06.16.2001",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041006",
+    "kecamatan_id": "620410062016",
+    "kelurahan_id": "6204100620163001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "28555"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100620163002",
+    "nama": "Bengkolan Salak",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "14.06.16.2002",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041006",
+    "kecamatan_id": "620410062016",
+    "kelurahan_id": "6204100620163002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "28555"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100620163003",
+    "nama": "Suligi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "14.06.16.2003",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041006",
+    "kecamatan_id": "620410062016",
+    "kelurahan_id": "6204100620163003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "28555"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100620163004",
+    "nama": "Air Panas",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "14.06.16.2004",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041006",
+    "kecamatan_id": "620410062016",
+    "kelurahan_id": "6204100620163004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "28555"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100620163005",
+    "nama": "Sei Kandis",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "14.06.16.2005",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041006",
+    "kecamatan_id": "620410062016",
+    "kelurahan_id": "6204100620163005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "28555"
+    ],
+    "rukun_warga": null
+  }
+]

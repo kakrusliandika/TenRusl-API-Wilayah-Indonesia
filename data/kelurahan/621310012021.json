@@ -1,0 +1,276 @@
+[
+  {
+    "id": "6213100120213001",
+    "nama": "Malasari",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "32.01.21.2001",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131001",
+    "kecamatan_id": "621310012021",
+    "kelurahan_id": "6213100120213001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16650"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100120213002",
+    "nama": "Curugbitung",
+    "nama_singkat_lain": [
+      "Curug Bitung"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "32.01.21.2002",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131001",
+    "kecamatan_id": "621310012021",
+    "kelurahan_id": "6213100120213002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16650"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100120213003",
+    "nama": "Cisarua",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "32.01.21.2003",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131001",
+    "kecamatan_id": "621310012021",
+    "kelurahan_id": "6213100120213003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16650"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100120213004",
+    "nama": "Bantarkaret",
+    "nama_singkat_lain": [
+      "Bantar Karet"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "32.01.21.2004",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131001",
+    "kecamatan_id": "621310012021",
+    "kelurahan_id": "6213100120213004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16650"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100120213005",
+    "nama": "Hambaro",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "32.01.21.2005",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131001",
+    "kecamatan_id": "621310012021",
+    "kelurahan_id": "6213100120213005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16650"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100120213006",
+    "nama": "Kalongliud",
+    "nama_singkat_lain": [
+      "Kalong Liud"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "32.01.21.2006",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131001",
+    "kecamatan_id": "621310012021",
+    "kelurahan_id": "6213100120213006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16650"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100120213007",
+    "nama": "Nanggung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "32.01.21.2007",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131001",
+    "kecamatan_id": "621310012021",
+    "kelurahan_id": "6213100120213007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16650"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100120213008",
+    "nama": "Parakanmuncang",
+    "nama_singkat_lain": [
+      "Parakan Muncang"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "32.01.21.2008",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131001",
+    "kecamatan_id": "621310012021",
+    "kelurahan_id": "6213100120213008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16650"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100120213009",
+    "nama": "Pangkaljaya",
+    "nama_singkat_lain": [
+      "Pangkal Jaya"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "32.01.21.2009",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131001",
+    "kecamatan_id": "621310012021",
+    "kelurahan_id": "6213100120213009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16650"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100120213010",
+    "nama": "Sukaluyu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "32.01.21.2010",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131001",
+    "kecamatan_id": "621310012021",
+    "kelurahan_id": "6213100120213010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16650"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100120213011",
+    "nama": "Batu Tulis",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "32.01.21.2011",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131001",
+    "kecamatan_id": "621310012021",
+    "kelurahan_id": "6213100120213011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16650"
+    ],
+    "rukun_warga": null
+  }
+]

@@ -1,0 +1,200 @@
+[
+  {
+    "id": "6202100520143001",
+    "nama": "Pelawi Utara",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "12.05.14.1001",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021005",
+    "kecamatan_id": "620210052014",
+    "kelurahan_id": "6202100520143001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20857"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100520143002",
+    "nama": "Berandan Barat",
+    "nama_singkat_lain": [
+      "Brandan Barat"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "12.05.14.1006",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021005",
+    "kecamatan_id": "620210052014",
+    "kelurahan_id": "6202100520143002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20857"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100520143003",
+    "nama": "Berandan Timur Baru",
+    "nama_singkat_lain": [
+      "Brandan Timur Baru"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "12.05.14.1007",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021005",
+    "kecamatan_id": "620210052014",
+    "kelurahan_id": "6202100520143003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20857"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100520143004",
+    "nama": "Berandan Timur",
+    "nama_singkat_lain": [
+      "Brandan Timur"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "12.05.14.1008",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021005",
+    "kecamatan_id": "620210052014",
+    "kelurahan_id": "6202100520143004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20857"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100520143005",
+    "nama": "Securai Utara",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "12.05.14.2002",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021005",
+    "kecamatan_id": "620210052014",
+    "kelurahan_id": "6202100520143005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20857"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100520143006",
+    "nama": "Teluk Meku",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "12.05.14.2003",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021005",
+    "kecamatan_id": "620210052014",
+    "kelurahan_id": "6202100520143006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20857"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100520143007",
+    "nama": "Pelawi Selatan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "12.05.14.2004",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021005",
+    "kecamatan_id": "620210052014",
+    "kelurahan_id": "6202100520143007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20857"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100520143008",
+    "nama": "Securai Selatan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "12.05.14.2005",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021005",
+    "kecamatan_id": "620210052014",
+    "kelurahan_id": "6202100520143008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20857"
+    ],
+    "rukun_warga": null
+  }
+]

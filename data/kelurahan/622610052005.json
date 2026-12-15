@@ -1,0 +1,324 @@
+[
+  {
+    "id": "6226100520053001",
+    "nama": "Bonto Kanang",
+    "nama_singkat_lain": [
+      "Bontokanang"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "73.05.05.2006",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261005",
+    "kecamatan_id": "622610052005",
+    "kelurahan_id": "6226100520053001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92254"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100520053002",
+    "nama": "Bontomarannu",
+    "nama_singkat_lain": [
+      "Bonto Marannu"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "73.05.05.2007",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261005",
+    "kecamatan_id": "622610052005",
+    "kelurahan_id": "6226100520053002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92254"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100520053003",
+    "nama": "Mangindara",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "73.05.05.2008",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261005",
+    "kecamatan_id": "622610052005",
+    "kelurahan_id": "6226100520053003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92254"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100520053004",
+    "nama": "Bontokassi",
+    "nama_singkat_lain": [
+      "Bonto Kassi"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "73.05.05.2009",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261005",
+    "kecamatan_id": "622610052005",
+    "kelurahan_id": "6226100520053004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92254"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100520053005",
+    "nama": "Bentang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "73.05.05.2011",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261005",
+    "kecamatan_id": "622610052005",
+    "kelurahan_id": "6226100520053005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92254"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100520053006",
+    "nama": "Barangmamase",
+    "nama_singkat_lain": [
+      "Baramamase"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "73.05.05.2012",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261005",
+    "kecamatan_id": "622610052005",
+    "kelurahan_id": "6226100520053006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92254"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100520053007",
+    "nama": "Sawakong",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "73.05.05.2013",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261005",
+    "kecamatan_id": "622610052005",
+    "kelurahan_id": "6226100520053007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92254"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100520053008",
+    "nama": "Popo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "73.05.05.2015",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261005",
+    "kecamatan_id": "622610052005",
+    "kelurahan_id": "6226100520053008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92254"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100520053009",
+    "nama": "Tarowang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "73.05.05.2016",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261005",
+    "kecamatan_id": "622610052005",
+    "kelurahan_id": "6226100520053009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92254"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100520053010",
+    "nama": "Kalukubodo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "73.05.05.2017",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261005",
+    "kecamatan_id": "622610052005",
+    "kelurahan_id": "6226100520053010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92254"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100520053011",
+    "nama": "Kadatong",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "73.05.05.2018",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261005",
+    "kecamatan_id": "622610052005",
+    "kelurahan_id": "6226100520053011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92254"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100520053012",
+    "nama": "Kale Bentang",
+    "nama_singkat_lain": [
+      "Kale Bentan"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "73.05.05.2019",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261005",
+    "kecamatan_id": "622610052005",
+    "kelurahan_id": "6226100520053012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92254"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100520053013",
+    "nama": "Kanaeng",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3013",
+    "kode_kemendagri": "73.05.05.2020",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261005",
+    "kecamatan_id": "622610052005",
+    "kelurahan_id": "6226100520053013",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92254"
+    ],
+    "rukun_warga": null
+  }
+]

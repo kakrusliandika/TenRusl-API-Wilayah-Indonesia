@@ -1,0 +1,124 @@
+[
+  {
+    "id": "6223100220153001",
+    "nama": "Jawa",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "64.02.15.1001",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231002",
+    "kecamatan_id": "622310022015",
+    "kelurahan_id": "6223100220153001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75251"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100220153002",
+    "nama": "Pendingin",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "64.02.15.1002",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231002",
+    "kecamatan_id": "622310022015",
+    "kelurahan_id": "6223100220153002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75256"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100220153003",
+    "nama": "Sanga-Sanga Dalam",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "64.02.15.1003",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231002",
+    "kecamatan_id": "622310022015",
+    "kelurahan_id": "6223100220153003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75254"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100220153004",
+    "nama": "Sari Jaya",
+    "nama_singkat_lain": [
+      "Sarijaya"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "64.02.15.1004",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231002",
+    "kecamatan_id": "622310022015",
+    "kelurahan_id": "6223100220153004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75251"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100220153005",
+    "nama": "Sanga-Sanga Muara",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "64.02.15.1005",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231002",
+    "kecamatan_id": "622310022015",
+    "kelurahan_id": "6223100220153005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75251"
+    ],
+    "rukun_warga": null
+  }
+]

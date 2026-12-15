@@ -1,0 +1,282 @@
+[
+  {
+    "id": "6212100220083001",
+    "nama": "Johar Baru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "31.71.08.1001",
+    "kode_bps": null,
+    "provinsi_id": "6212",
+    "kabupaten_id": "62121002",
+    "kecamatan_id": "621210022008",
+    "kelurahan_id": "6212100220083001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "10560"
+    ],
+    "rukun_warga": [
+      {
+        "id": "6212100220083001:rw:01",
+        "kelurahan_id": "6212100220083001",
+        "nomor": "01",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b02-31-71-08-1001",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6212100220083001:rw:02",
+        "kelurahan_id": "6212100220083001",
+        "nomor": "02",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b02-31-71-08-1001",
+        "rukun_tetangga": null
+      }
+    ]
+  },
+  {
+    "id": "6212100220083002",
+    "nama": "Kampung Rawa",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "31.71.08.1002",
+    "kode_bps": null,
+    "provinsi_id": "6212",
+    "kabupaten_id": "62121002",
+    "kecamatan_id": "621210022008",
+    "kelurahan_id": "6212100220083002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "10550"
+    ],
+    "rukun_warga": [
+      {
+        "id": "6212100220083002:rw:01",
+        "kelurahan_id": "6212100220083002",
+        "nomor": "01",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b02-31-71-08-1002",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6212100220083002:rw:02",
+        "kelurahan_id": "6212100220083002",
+        "nomor": "02",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b02-31-71-08-1002",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6212100220083002:rw:03",
+        "kelurahan_id": "6212100220083002",
+        "nomor": "03",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b02-31-71-08-1002",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6212100220083002:rw:04",
+        "kelurahan_id": "6212100220083002",
+        "nomor": "04",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b02-31-71-08-1002",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6212100220083002:rw:06",
+        "kelurahan_id": "6212100220083002",
+        "nomor": "06",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b02-31-71-08-1002",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6212100220083002:rw:07",
+        "kelurahan_id": "6212100220083002",
+        "nomor": "07",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b02-31-71-08-1002",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6212100220083002:rw:08",
+        "kelurahan_id": "6212100220083002",
+        "nomor": "08",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b02-31-71-08-1002",
+        "rukun_tetangga": null
+      }
+    ]
+  },
+  {
+    "id": "6212100220083003",
+    "nama": "Galur",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "31.71.08.1003",
+    "kode_bps": null,
+    "provinsi_id": "6212",
+    "kabupaten_id": "62121002",
+    "kecamatan_id": "621210022008",
+    "kelurahan_id": "6212100220083003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "10530"
+    ],
+    "rukun_warga": [
+      {
+        "id": "6212100220083003:rw:04",
+        "kelurahan_id": "6212100220083003",
+        "nomor": "04",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b02-31-71-08-1003",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6212100220083003:rw:06",
+        "kelurahan_id": "6212100220083003",
+        "nomor": "06",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b02-31-71-08-1003",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6212100220083003:rw:07",
+        "kelurahan_id": "6212100220083003",
+        "nomor": "07",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b02-31-71-08-1003",
+        "rukun_tetangga": null
+      }
+    ]
+  },
+  {
+    "id": "6212100220083004",
+    "nama": "Tanah Tinggi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "31.71.08.1004",
+    "kode_bps": null,
+    "provinsi_id": "6212",
+    "kabupaten_id": "62121002",
+    "kecamatan_id": "621210022008",
+    "kelurahan_id": "6212100220083004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "10540"
+    ],
+    "rukun_warga": [
+      {
+        "id": "6212100220083004:rw:04",
+        "kelurahan_id": "6212100220083004",
+        "nomor": "04",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b02-31-71-08-1004",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6212100220083004:rw:05",
+        "kelurahan_id": "6212100220083004",
+        "nomor": "05",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b02-31-71-08-1004",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6212100220083004:rw:06",
+        "kelurahan_id": "6212100220083004",
+        "nomor": "06",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b02-31-71-08-1004",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6212100220083004:rw:07",
+        "kelurahan_id": "6212100220083004",
+        "nomor": "07",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b02-31-71-08-1004",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6212100220083004:rw:08",
+        "kelurahan_id": "6212100220083004",
+        "nomor": "08",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b02-31-71-08-1004",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6212100220083004:rw:09",
+        "kelurahan_id": "6212100220083004",
+        "nomor": "09",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b02-31-71-08-1004",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6212100220083004:rw:11",
+        "kelurahan_id": "6212100220083004",
+        "nomor": "11",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b02-31-71-08-1004",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6212100220083004:rw:12",
+        "kelurahan_id": "6212100220083004",
+        "nomor": "12",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-research-b02-31-71-08-1004",
+        "rukun_tetangga": null
+      }
+    ]
+  }
+]

@@ -1,0 +1,124 @@
+[
+  {
+    "id": "6206101520043001",
+    "nama": "Lubuk Buntak",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "16.72.04.1002",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061015",
+    "kecamatan_id": "620610152004",
+    "kelurahan_id": "6206101520043001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "31521"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206101520043002",
+    "nama": "Prabu Dipo",
+    "nama_singkat_lain": [
+      "Prahu Dipo"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "16.72.04.1018",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061015",
+    "kecamatan_id": "620610152004",
+    "kelurahan_id": "6206101520043002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "31521"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206101520043003",
+    "nama": "Kance Diwe",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "16.72.04.1020",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061015",
+    "kecamatan_id": "620610152004",
+    "kelurahan_id": "6206101520043003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "31521"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206101520043004",
+    "nama": "Atung Bungsu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "16.72.04.1021",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061015",
+    "kecamatan_id": "620610152004",
+    "kelurahan_id": "6206101520043004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "31521"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206101520043005",
+    "nama": "Penjalang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "16.72.04.1022",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061015",
+    "kecamatan_id": "620610152004",
+    "kelurahan_id": "6206101520043005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "31521"
+    ],
+    "rukun_warga": null
+  }
+]

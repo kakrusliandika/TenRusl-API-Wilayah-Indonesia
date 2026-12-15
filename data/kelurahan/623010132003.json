@@ -1,0 +1,278 @@
+[
+  {
+    "id": "6230101320033001",
+    "nama": "Karondoran",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "71.72.03.1001",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301013",
+    "kecamatan_id": "623010132003",
+    "kelurahan_id": "6230101320033001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95536"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230101320033002",
+    "nama": "Kumersot",
+    "nama_singkat_lain": [
+      "Kumeresot"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "71.72.03.1002",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301013",
+    "kecamatan_id": "623010132003",
+    "kelurahan_id": "6230101320033002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95538"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230101320033003",
+    "nama": "Pinokalan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "71.72.03.1004",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301013",
+    "kecamatan_id": "623010132003",
+    "kelurahan_id": "6230101320033003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95531"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230101320033004",
+    "nama": "Tewaan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "71.72.03.1005",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301013",
+    "kecamatan_id": "623010132003",
+    "kelurahan_id": "6230101320033004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95532"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230101320033005",
+    "nama": "Danowudu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "71.72.03.1006",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301013",
+    "kecamatan_id": "623010132003",
+    "kelurahan_id": "6230101320033005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95533"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230101320033006",
+    "nama": "Dua Sudara",
+    "nama_singkat_lain": [
+      "Duasadara"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "71.72.03.1007",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301013",
+    "kecamatan_id": "623010132003",
+    "kelurahan_id": "6230101320033006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95531"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230101320033007",
+    "nama": "Apela Dua",
+    "nama_singkat_lain": [
+      "II"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "71.72.03.1008",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301013",
+    "kecamatan_id": "623010132003",
+    "kelurahan_id": "6230101320033007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95537"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230101320033008",
+    "nama": "Apela Satu",
+    "nama_singkat_lain": [
+      "I"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "71.72.03.1009",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301013",
+    "kecamatan_id": "623010132003",
+    "kelurahan_id": "6230101320033008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95537"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230101320033009",
+    "nama": "Pinasungkulan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "71.72.03.1010",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301013",
+    "kecamatan_id": "623010132003",
+    "kelurahan_id": "6230101320033009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95535"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230101320033010",
+    "nama": "Batuputih Atas",
+    "nama_singkat_lain": [
+      "Batu Putih Atas"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "71.72.03.1011",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301013",
+    "kecamatan_id": "623010132003",
+    "kelurahan_id": "6230101320033010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95535"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230101320033011",
+    "nama": "Batuputih Bawah",
+    "nama_singkat_lain": [
+      "Batu Putih Bawah"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "71.72.03.1012",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301013",
+    "kecamatan_id": "623010132003",
+    "kelurahan_id": "6230101320033011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95535"
+    ],
+    "rukun_warga": null
+  }
+]

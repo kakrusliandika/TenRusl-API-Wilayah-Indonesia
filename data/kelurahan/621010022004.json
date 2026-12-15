@@ -1,0 +1,148 @@
+[
+  {
+    "id": "6210100220043001",
+    "nama": "Meral Kota",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "21.02.04.1001",
+    "kode_bps": null,
+    "provinsi_id": "6210",
+    "kabupaten_id": "62101002",
+    "kecamatan_id": "621010022004",
+    "kelurahan_id": "6210100220043001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29666"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6210100220043002",
+    "nama": "Baran Barat",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "21.02.04.1002",
+    "kode_bps": null,
+    "provinsi_id": "6210",
+    "kabupaten_id": "62101002",
+    "kecamatan_id": "621010022004",
+    "kelurahan_id": "6210100220043002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29666"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6210100220043003",
+    "nama": "Sungai Raya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "21.02.04.1003",
+    "kode_bps": null,
+    "provinsi_id": "6210",
+    "kabupaten_id": "62101002",
+    "kecamatan_id": "621010022004",
+    "kelurahan_id": "6210100220043003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29666"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6210100220043004",
+    "nama": "Baran Timur",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "21.02.04.1006",
+    "kode_bps": null,
+    "provinsi_id": "6210",
+    "kabupaten_id": "62101002",
+    "kecamatan_id": "621010022004",
+    "kelurahan_id": "6210100220043004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29666"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6210100220043005",
+    "nama": "Sungai Pasir",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "21.02.04.1007",
+    "kode_bps": null,
+    "provinsi_id": "6210",
+    "kabupaten_id": "62101002",
+    "kecamatan_id": "621010022004",
+    "kelurahan_id": "6210100220043005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29666"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6210100220043006",
+    "nama": "Parit Benut",
+    "nama_singkat_lain": [
+      "Pasir Benut"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "21.02.04.1008",
+    "kode_bps": null,
+    "provinsi_id": "6210",
+    "kabupaten_id": "62101002",
+    "kecamatan_id": "621010022004",
+    "kelurahan_id": "6210100220043006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29666"
+    ],
+    "rukun_warga": null
+  }
+]

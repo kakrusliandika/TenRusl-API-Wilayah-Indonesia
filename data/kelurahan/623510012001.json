@@ -1,0 +1,298 @@
+[
+  {
+    "id": "6235100120013001",
+    "nama": "Wonorejo",
+    "nama_singkat_lain": [
+      "Bumi Wonorejo"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "94.01.01.1001",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351001",
+    "kecamatan_id": "623510012001",
+    "kelurahan_id": "6235100120013001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98813"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6235100120013002",
+    "nama": "Kali Bobo",
+    "nama_singkat_lain": [
+      "Kalibobo"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "94.01.01.1002",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351001",
+    "kecamatan_id": "623510012001",
+    "kelurahan_id": "6235100120013002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98818"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6235100120013003",
+    "nama": "Morgo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "94.01.01.1003",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351001",
+    "kecamatan_id": "623510012001",
+    "kelurahan_id": "6235100120013003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98811"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6235100120013004",
+    "nama": "Girimulyo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "94.01.01.1004",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351001",
+    "kecamatan_id": "623510012001",
+    "kelurahan_id": "6235100120013004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98814"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6235100120013005",
+    "nama": "Karang Tumaritis",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "94.01.01.1005",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351001",
+    "kecamatan_id": "623510012001",
+    "kelurahan_id": "6235100120013005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98812"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6235100120013006",
+    "nama": "Oyehe",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "94.01.01.1006",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351001",
+    "kecamatan_id": "623510012001",
+    "kelurahan_id": "6235100120013006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98816"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6235100120013007",
+    "nama": "Karang Mulia",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "94.01.01.1007",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351001",
+    "kecamatan_id": "623510012001",
+    "kelurahan_id": "6235100120013007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98815"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6235100120013008",
+    "nama": "Nabarua",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "94.01.01.1009",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351001",
+    "kecamatan_id": "623510012001",
+    "kelurahan_id": "6235100120013008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98817"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6235100120013009",
+    "nama": "Siriwini",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "94.01.01.1010",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351001",
+    "kecamatan_id": "623510012001",
+    "kelurahan_id": "6235100120013009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98820"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6235100120013010",
+    "nama": "Kalisusu",
+    "nama_singkat_lain": [
+      "Kali Susu"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "94.01.01.2011",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351001",
+    "kecamatan_id": "623510012001",
+    "kelurahan_id": "6235100120013010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98821"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6235100120013011",
+    "nama": "Kali Harapan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "94.01.01.2012",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351001",
+    "kecamatan_id": "623510012001",
+    "kelurahan_id": "6235100120013011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98822"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6235100120013012",
+    "nama": "Sanoba",
+    "nama_singkat_lain": [
+      "Sanoba Pantai"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "94.01.01.2013",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351001",
+    "kecamatan_id": "623510012001",
+    "kelurahan_id": "6235100120013012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98819"
+    ],
+    "rukun_warga": null
+  }
+]

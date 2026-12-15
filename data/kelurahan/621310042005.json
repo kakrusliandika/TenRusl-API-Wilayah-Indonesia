@@ -1,0 +1,126 @@
+[
+  {
+    "id": "6213100420053001",
+    "nama": "Sulaiman",
+    "nama_singkat_lain": [
+      "Sulaeman"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "32.04.09.1004",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131004",
+    "kecamatan_id": "621310042005",
+    "kelurahan_id": "6213100420053001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "40229"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100420053002",
+    "nama": "Margahayu Tengah",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "32.04.09.2001",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131004",
+    "kecamatan_id": "621310042005",
+    "kelurahan_id": "6213100420053002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "40225"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100420053003",
+    "nama": "Magahayu Selatan",
+    "nama_singkat_lain": [
+      "Margahayu Selatan"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "32.04.09.2002",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131004",
+    "kecamatan_id": "621310042005",
+    "kelurahan_id": "6213100420053003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "40226"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100420053004",
+    "nama": "Sukamenak",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "32.04.09.2003",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131004",
+    "kecamatan_id": "621310042005",
+    "kelurahan_id": "6213100420053004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "40227"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100420053005",
+    "nama": "Sayati",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "32.04.09.2005",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131004",
+    "kecamatan_id": "621310042005",
+    "kelurahan_id": "6213100420053005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "40228"
+    ],
+    "rukun_warga": null
+  }
+]

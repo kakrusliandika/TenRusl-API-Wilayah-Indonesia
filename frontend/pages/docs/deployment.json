@@ -1,0 +1,90 @@
+{
+  "route": "/docs/deployment/",
+  "locales": {
+    "id": {
+      "title": "Deployment",
+      "description": "Cloudflare First, artifact immutable dan approval terpisah dari build.",
+      "sections": [
+        {
+          "heading": "1. Siapkan release dan review",
+          "body": "Dari source bersih, gunakan Node 24/npm 11–12, npm ci, validate:canonical, frontend:build dan build. Buat kandidat immutable di public/data/ menggunakan workflow data:publish hanya untuk versi baru. Validasi parity, digest, provenance, security, browser dan native gates; kandidat lokal bukan approved release. Jangan menimpa snapshot lama."
+        },
+        {
+          "heading": "2. Konfigurasi dan trust",
+          "body": "Set TENRUSL_DATA_VERSION serta TENRUSL_RELEASE_CHECKSUM_SHA256 (SHA-256 exact bytes checksum.json dari approval independen) pada build dan runtime. Untuk provider remote/edge, siapkan TENRUSL_ASSET_ORIGIN sebagai HTTPS origin yang ditinjau; jangan memasukkan path atau credential. Packaging memerlukan snapshot tersedia atau private staging build yang diaktifkan operator. Jangan pakai --allow-local-checksum pada production."
+        },
+        {
+          "heading": "3. Cloudflare Workers dan Pages",
+          "body": "Bangun distribution-origin terlebih dahulu; operator menyediakan origin HTTPS immutable yang lolos verifikasi. Worker memakai .staging/worker-public dan binding ASSETS; Pages memakai .staging/pages-public (advanced mode). Build memverifikasi origin dan digest; konfigurasi staging terpisah dari production. File distribusi besar tidak dibundel ke assets Worker. Dry-run tidak melakukan deployment live."
+        },
+        {
+          "heading": "4. Node, Docker dan provider lain",
+          "body": "Node membaca public/ dan snapshot lokal; npm run start memakai dist/ setelah build. Docker Compose membutuhkan versi dan pin eksplisit; image Node dibangun dari source dan release terverifikasi. Bun/Deno menggunakan adapter lokal, Vercel/Netlify menggunakan origin remote dan output packaging. Fly/Render/Railway menjalankan image atau Node dengan konfigurasi release eksplisit; uji konfigurasi ingress dan health di tiap provider."
+        },
+        {
+          "heading": "5. Staging, approval dan rollback",
+          "body": "Gunakan check:deployment, quality-gate, verify:native dan smoke pada staging yang diizinkan. Periksa health, versi, header, 404 HTML/JSON, digest unduhan, rate limit, cold/warm latency dan rollback. Tool, credential atau bukti yang tidak tersedia berarti BLOCKED. Promosi production hanya setelah persetujuan operator; rollback menggunakan pasangan versi/pin lama dan artifact immutable yang masih tersedia."
+        }
+      ]
+    },
+    "en": {
+      "title": "Deployment",
+      "description": "Cloudflare first, immutable artifacts and approval separate from build.",
+      "sections": [
+        {
+          "heading": "1. Prepare and review a release",
+          "body": "From clean source use Node 24/npm 11–12, npm ci, validate:canonical, frontend:build and build. Create an immutable candidate in public/data/ via data:publish only for a new version. Validate parity, digests, provenance, security, browser and native gates; a local candidate is not an approved release. Never overwrite old snapshots."
+        },
+        {
+          "heading": "2. Configuration and trust",
+          "body": "Set TENRUSL_DATA_VERSION and TENRUSL_RELEASE_CHECKSUM_SHA256 (SHA-256 of exact checksum.json bytes from independent approval) at build and runtime. For remote/edge providers configure TENRUSL_ASSET_ORIGIN as a reviewed HTTPS origin without path or credentials. Packaging requires the snapshot or an operator-enabled private staging build. Do not use --allow-local-checksum in production."
+        },
+        {
+          "heading": "3. Cloudflare Workers and Pages",
+          "body": "Build distribution-origin first; the operator supplies an immutable HTTPS origin that passes verification. Worker uses .staging/worker-public with ASSETS; Pages uses .staging/pages-public (advanced mode). Build verifies origin and digests; keep staging separate from production. Large distribution files are not bundled into Worker assets. Dry-run does not deploy live."
+        },
+        {
+          "heading": "4. Node, Docker and other providers",
+          "body": "Node reads public/ and a local snapshot; npm run start uses dist/ after build. Docker Compose requires explicit version and pin; the Node image builds from source and a verified release. Bun/Deno use local adapters, Vercel/Netlify remote origins and packaged output. Fly/Render/Railway run an image or Node with explicit release configuration; test ingress and health on each provider."
+        },
+        {
+          "heading": "5. Staging, approval and rollback",
+          "body": "Run check:deployment, quality-gate, verify:native and smoke tests on authorized staging. Verify health, version, headers, HTML/JSON 404, download digests, rate limits, cold/warm latency and rollback. Missing tools, credentials or evidence mean BLOCKED. Promote to production only after operator approval; roll back using the previous version/pin pair and retained immutable artifacts."
+        }
+      ]
+    },
+    "ar": {
+      "title": "النشر",
+      "description": "Cloudflare أولًا وملفات إصدار ثابتة واعتماد منفصل عن البناء.",
+      "sections": [
+        {
+          "heading": "١. إعداد الإصدار ومراجعته",
+          "body": "ابدأ من مصدر نظيف باستخدام Node 24 وnpm 11–12 وnpm ci ثم validate:canonical وfrontend:build وbuild. أنشئ مرشحًا ثابتًا في public/data/ عبر data:publish لإصدار جديد فقط. تحقق من المطابقة والبصمات والمصادر والأمان والمتصفح والبيئات الأصلية؛ المرشح المحلي ليس معتمدًا. لا تستبدل اللقطات القديمة."
+        },
+        {
+          "heading": "٢. الإعداد والثقة",
+          "body": "اضبط TENRUSL_DATA_VERSION وTENRUSL_RELEASE_CHECKSUM_SHA256 (SHA-256 للبايتات الدقيقة من checksum.json باعتماد مستقل) للبناء والتشغيل. للمزودين البعيدين والحافة اضبط TENRUSL_ASSET_ORIGIN كأصل HTTPS مراجع بلا مسار أو بيانات اعتماد. يتطلب التغليف اللقطة أو بناء تجهيز خاص يفعّله المشغل. لا تستخدم --allow-local-checksum في الإنتاج."
+        },
+        {
+          "heading": "٣. Cloudflare Workers وPages",
+          "body": "ابنِ distribution-origin أولًا؛ يوفر المشغل أصل HTTPS ثابتًا يجتاز التحقق. يستخدم Worker المسار .staging/worker-public والربط ASSETS، وتستخدم Pages المسار .staging/pages-public في الوضع المتقدم. يتحقق البناء من الأصل والبصمات؛ افصل التجهيز عن الإنتاج. لا تُضمّن ملفات التوزيع الكبيرة في أصول Worker. التجربة لا تنشر حيًا."
+        },
+        {
+          "heading": "٤. Node وDocker والمزودون الآخرون",
+          "body": "يقرأ Node public/ ولقطة محلية؛ يستخدم npm run start المجلد dist/ بعد البناء. يتطلب Docker Compose إصدارًا وبصمة صريحين؛ تبنى صورة Node من المصدر وإصدار متحقق منه. يستخدم Bun/Deno محولات محلية وVercel/Netlify أصولًا بعيدة ومخرجات التغليف. يشغل Fly/Render/Railway صورة أو Node بإعداد إصدار صريح؛ اختبر الدخول والصحة لدى كل مزود."
+        },
+        {
+          "heading": "٥. التجهيز والاعتماد والتراجع",
+          "body": "نفّذ check:deployment وquality-gate وverify:native واختبارات الدخان في تجهيز مصرح به. تحقق من الصحة والإصدار والترويسات و404 بصيغتي HTML وJSON وبصمات التنزيل والحدود وزمن الاستجابة البارد والدافئ والتراجع. غياب الأدوات أو الاعتماد أو الدليل يعني BLOCKED. لا ترقّ إلى الإنتاج إلا بموافقة المشغل؛ استخدم زوج الإصدار والبصمة السابق والملفات الثابتة المحفوظة للتراجع."
+        }
+      ]
+    }
+  },
+  "examples": [
+    "npm run validate:canonical\nnpm run frontend:build\nnpm run build",
+    "node scripts/build-deployment.mjs origin\n# Operator: provide the verified immutable HTTPS origin before edge/remote packaging.",
+    "node scripts/build-deployment.mjs worker\nnode scripts/build-deployment.mjs pages\nnpm run deploy:cloudflare:dry-run -- --env staging",
+    "node scripts/build-deployment.mjs vercel\nnode scripts/build-deployment.mjs netlify",
+    "npm run check:deployment\nnpm run quality-gate\nnpm run verify:native"
+  ]
+}

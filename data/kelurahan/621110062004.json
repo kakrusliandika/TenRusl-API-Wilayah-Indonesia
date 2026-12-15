@@ -1,0 +1,150 @@
+[
+  {
+    "id": "6211100620043001",
+    "nama": "Banjar Negara",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "36.72.04.1001",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111006",
+    "kecamatan_id": "621110062004",
+    "kelurahan_id": "6211100620043001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42441"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100620043002",
+    "nama": "Tegal Ratu",
+    "nama_singkat_lain": [
+      "Tegalratu"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "36.72.04.1002",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111006",
+    "kecamatan_id": "621110062004",
+    "kelurahan_id": "6211100620043002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42445"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100620043003",
+    "nama": "Kubangsari",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "36.72.04.1003",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111006",
+    "kecamatan_id": "621110062004",
+    "kelurahan_id": "6211100620043003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42445"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100620043004",
+    "nama": "Gunung Sugih",
+    "nama_singkat_lain": [
+      "Gunungsugih"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "36.72.04.1004",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111006",
+    "kecamatan_id": "621110062004",
+    "kelurahan_id": "6211100620043004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42447"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100620043005",
+    "nama": "Kepuh",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "36.72.04.1005",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111006",
+    "kecamatan_id": "621110062004",
+    "kelurahan_id": "6211100620043005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42446"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100620043006",
+    "nama": "Randakari",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "36.72.04.1006",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111006",
+    "kecamatan_id": "621110062004",
+    "kelurahan_id": "6211100620043006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42446"
+    ],
+    "rukun_warga": null
+  }
+]

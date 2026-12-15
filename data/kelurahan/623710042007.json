@@ -1,0 +1,148 @@
+[
+  {
+    "id": "6237100420073001",
+    "nama": "Amsira",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "91.10.12.2001",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371004",
+    "kecamatan_id": "623710042007",
+    "kelurahan_id": "6237100420073001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99376"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100420073002",
+    "nama": "Siaratesa",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "91.10.12.2002",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371004",
+    "kecamatan_id": "623710042007",
+    "kelurahan_id": "6237100420073002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99376"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100420073003",
+    "nama": "Munukania",
+    "nama_singkat_lain": [
+      "Manukania"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "91.10.12.2003",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371004",
+    "kecamatan_id": "623710042007",
+    "kelurahan_id": "6237100420073003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99376"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100420073004",
+    "nama": "Kasukwe",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "91.10.12.2004",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371004",
+    "kecamatan_id": "623710042007",
+    "kelurahan_id": "6237100420073004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99376"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100420073005",
+    "nama": "Wapo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "91.10.12.2005",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371004",
+    "kecamatan_id": "623710042007",
+    "kelurahan_id": "6237100420073005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99376"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100420073006",
+    "nama": "Angkasa Dua",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "91.10.12.2008",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371004",
+    "kecamatan_id": "623710042007",
+    "kelurahan_id": "6237100420073006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99376"
+    ],
+    "rukun_warga": null
+  }
+]

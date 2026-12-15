@@ -1,0 +1,98 @@
+[
+  {
+    "id": "6213102720033001",
+    "nama": "Purwaharja",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "32.79.03.1001",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131027",
+    "kecamatan_id": "621310272003",
+    "kelurahan_id": "6213102720033001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "46331"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213102720033002",
+    "nama": "Karangpanimbal",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "32.79.03.1004",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131027",
+    "kecamatan_id": "621310272003",
+    "kelurahan_id": "6213102720033002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "46332"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213102720033003",
+    "nama": "Raharja",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "32.79.03.2002",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131027",
+    "kecamatan_id": "621310272003",
+    "kelurahan_id": "6213102720033003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "46333"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213102720033004",
+    "nama": "Mekarharja",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "32.79.03.2003",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131027",
+    "kecamatan_id": "621310272003",
+    "kelurahan_id": "6213102720033004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "46334"
+    ],
+    "rukun_warga": null
+  }
+]

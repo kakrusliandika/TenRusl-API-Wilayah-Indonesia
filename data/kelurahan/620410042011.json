@@ -1,0 +1,328 @@
+[
+  {
+    "id": "6204100420113001",
+    "nama": "Sungaipiring",
+    "nama_singkat_lain": [
+      "Sungai Piring"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "14.04.11.1001",
+    "kode_bps": "1403080006",
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042011",
+    "kelurahan_id": "6204100420113001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29252"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100420113002",
+    "nama": "Sungailuar",
+    "nama_singkat_lain": [
+      "Sungai Luar"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "14.04.11.2002",
+    "kode_bps": "1403080004",
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042011",
+    "kelurahan_id": "6204100420113002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29252"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100420113003",
+    "nama": "Sungaidusun",
+    "nama_singkat_lain": [
+      "Sungai Dusun"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "14.04.11.2003",
+    "kode_bps": "1403080005",
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042011",
+    "kelurahan_id": "6204100420113003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29252"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100420113004",
+    "nama": "Sungaijunjangan",
+    "nama_singkat_lain": [
+      "Sungai Junjangan"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "14.04.11.2004",
+    "kode_bps": "1403080003",
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042011",
+    "kelurahan_id": "6204100420113004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29252"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100420113005",
+    "nama": "Sungairaya",
+    "nama_singkat_lain": [
+      "Sungai Raya"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "14.04.11.2005",
+    "kode_bps": "1403080002",
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042011",
+    "kelurahan_id": "6204100420113005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29252"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100420113006",
+    "nama": "Kuala Sebatu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "14.04.11.2006",
+    "kode_bps": "1403080001",
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042011",
+    "kelurahan_id": "6204100420113006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29252"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100420113007",
+    "nama": "Tanjungsiantar",
+    "nama_singkat_lain": [
+      "Tanjung Siantar"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "14.04.11.2007",
+    "kode_bps": "1403080007",
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042011",
+    "kelurahan_id": "6204100420113007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29252"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100420113008",
+    "nama": "Sungairawa",
+    "nama_singkat_lain": [
+      "Sungai Rawa"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "14.04.11.2008",
+    "kode_bps": "1403080008",
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042011",
+    "kelurahan_id": "6204100420113008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29252"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100420113009",
+    "nama": "Sialang Jaya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "14.04.11.2009",
+    "kode_bps": "1403080009",
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042011",
+    "kelurahan_id": "6204100420113009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29252"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100420113010",
+    "nama": "Gemilang Jaya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "14.04.11.2010",
+    "kode_bps": "1403080010",
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042011",
+    "kelurahan_id": "6204100420113010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29252"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100420113011",
+    "nama": "Tasik Raya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "14.04.11.2011",
+    "kode_bps": "1403080011",
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042011",
+    "kelurahan_id": "6204100420113011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29252"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100420113012",
+    "nama": "Pasir Emas",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "14.04.11.2012",
+    "kode_bps": "1403080012",
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042011",
+    "kelurahan_id": "6204100420113012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29252"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100420113013",
+    "nama": "Simpang Jaya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3013",
+    "kode_kemendagri": "14.04.11.2013",
+    "kode_bps": "1403080013",
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041004",
+    "kecamatan_id": "620410042011",
+    "kelurahan_id": "6204100420113013",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29252"
+    ],
+    "rukun_warga": null
+  }
+]

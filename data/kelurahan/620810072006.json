@@ -1,0 +1,430 @@
+[
+  {
+    "id": "6208100720063001",
+    "nama": "Banarjoyo",
+    "nama_singkat_lain": [
+      "Banar Joyo"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "18.07.06.2001",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081007",
+    "kecamatan_id": "620810072006",
+    "kelurahan_id": "6208100720063001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34381"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100720063002",
+    "nama": "Buana Sakti",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "18.07.06.2002",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081007",
+    "kecamatan_id": "620810072006",
+    "kelurahan_id": "6208100720063002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34381"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100720063003",
+    "nama": "Balekencono",
+    "nama_singkat_lain": [
+      "Balai Kencono"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "18.07.06.2003",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081007",
+    "kecamatan_id": "620810072006",
+    "kelurahan_id": "6208100720063003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34381"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100720063004",
+    "nama": "Rejo Agung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "18.07.06.2004",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081007",
+    "kecamatan_id": "620810072006",
+    "kelurahan_id": "6208100720063004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34381"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100720063005",
+    "nama": "Adiwarno",
+    "nama_singkat_lain": [
+      "Adi Warno"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "18.07.06.2005",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081007",
+    "kecamatan_id": "620810072006",
+    "kelurahan_id": "6208100720063005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34381"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100720063006",
+    "nama": "Telogorejo",
+    "nama_singkat_lain": [
+      "Telogo Rejo"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "18.07.06.2006",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081007",
+    "kecamatan_id": "620810072006",
+    "kelurahan_id": "6208100720063006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34381"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100720063007",
+    "nama": "Nampirejo",
+    "nama_singkat_lain": [
+      "Nampi Rejo"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "18.07.06.2007",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081007",
+    "kecamatan_id": "620810072006",
+    "kelurahan_id": "6208100720063007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34381"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100720063008",
+    "nama": "Sumberejo",
+    "nama_singkat_lain": [
+      "Sumber Rejo"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "18.07.06.2008",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081007",
+    "kecamatan_id": "620810072006",
+    "kelurahan_id": "6208100720063008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34381"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100720063009",
+    "nama": "Banjarejo",
+    "nama_singkat_lain": [
+      "Banjar Rejo"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "18.07.06.2009",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081007",
+    "kecamatan_id": "620810072006",
+    "kelurahan_id": "6208100720063009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34381"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100720063010",
+    "nama": "Balerejo",
+    "nama_singkat_lain": [
+      "Bale Rejo"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "18.07.06.2010",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081007",
+    "kecamatan_id": "620810072006",
+    "kelurahan_id": "6208100720063010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34381"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100720063011",
+    "nama": "Batangharjo",
+    "nama_singkat_lain": [
+      "Batang Harjo"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "18.07.06.2011",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081007",
+    "kecamatan_id": "620810072006",
+    "kelurahan_id": "6208100720063011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34381"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100720063012",
+    "nama": "Bumi Harjo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "18.07.06.2012",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081007",
+    "kecamatan_id": "620810072006",
+    "kelurahan_id": "6208100720063012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34381"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100720063013",
+    "nama": "Bumi Mas",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3013",
+    "kode_kemendagri": "18.07.06.2013",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081007",
+    "kecamatan_id": "620810072006",
+    "kelurahan_id": "6208100720063013",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34381"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100720063014",
+    "nama": "Selorejo",
+    "nama_singkat_lain": [
+      "Selo Rejo"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3014",
+    "kode_kemendagri": "18.07.06.2014",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081007",
+    "kecamatan_id": "620810072006",
+    "kelurahan_id": "6208100720063014",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34381"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100720063015",
+    "nama": "Sri Basuki",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3015",
+    "kode_kemendagri": "18.07.06.2015",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081007",
+    "kecamatan_id": "620810072006",
+    "kelurahan_id": "6208100720063015",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34381"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100720063016",
+    "nama": "Sumber Agung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3016",
+    "kode_kemendagri": "18.07.06.2016",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081007",
+    "kecamatan_id": "620810072006",
+    "kelurahan_id": "6208100720063016",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34381"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100720063017",
+    "nama": "Purwodadi Mekar",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3017",
+    "kode_kemendagri": "18.07.06.2017",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081007",
+    "kecamatan_id": "620810072006",
+    "kelurahan_id": "6208100720063017",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34381"
+    ],
+    "rukun_warga": null
+  }
+]

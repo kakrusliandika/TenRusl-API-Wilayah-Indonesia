@@ -1,0 +1,124 @@
+[
+  {
+    "id": "6203100720113001",
+    "nama": "Jopang Manganti",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "13.07.11.2001",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031007",
+    "kecamatan_id": "620310072011",
+    "kelurahan_id": "6203100720113001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "26254"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100720113002",
+    "nama": "Simpang Kapuak",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "13.07.11.2002",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031007",
+    "kecamatan_id": "620310072011",
+    "kelurahan_id": "6203100720113002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "26254"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100720113003",
+    "nama": "Mungka",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "13.07.11.2003",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031007",
+    "kecamatan_id": "620310072011",
+    "kelurahan_id": "6203100720113003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "26254"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100720113004",
+    "nama": "Talang Maur",
+    "nama_singkat_lain": [
+      "Talang Maua"
+    ],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "13.07.11.2004",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031007",
+    "kecamatan_id": "620310072011",
+    "kelurahan_id": "6203100720113004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "26254"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100720113005",
+    "nama": "Sungai Antuan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "13.07.11.2005",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031007",
+    "kecamatan_id": "620310072011",
+    "kelurahan_id": "6203100720113005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "26254"
+    ],
+    "rukun_warga": null
+  }
+]

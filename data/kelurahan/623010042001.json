@@ -1,0 +1,172 @@
+[
+  {
+    "id": "6230100420013001",
+    "nama": "Lirung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "71.04.01.1005",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301004",
+    "kecamatan_id": "623010042001",
+    "kelurahan_id": "6230100420013001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95875"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230100420013002",
+    "nama": "Lirung Satu",
+    "nama_singkat_lain": [
+      "Lirung I"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "71.04.01.1011",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301004",
+    "kecamatan_id": "623010042001",
+    "kelurahan_id": "6230100420013002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95875"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230100420013003",
+    "nama": "Lirung Matane",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "71.04.01.1024",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301004",
+    "kecamatan_id": "623010042001",
+    "kelurahan_id": "6230100420013003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95875"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230100420013004",
+    "nama": "Sereh",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "71.04.01.2006",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301004",
+    "kecamatan_id": "623010042001",
+    "kelurahan_id": "6230100420013004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95875"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230100420013005",
+    "nama": "Musi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "71.04.01.2007",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301004",
+    "kecamatan_id": "623010042001",
+    "kelurahan_id": "6230100420013005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95875"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230100420013006",
+    "nama": "Talolang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "71.04.01.2015",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301004",
+    "kecamatan_id": "623010042001",
+    "kelurahan_id": "6230100420013006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95875"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230100420013007",
+    "nama": "Sereh I",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "71.04.01.2017",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301004",
+    "kecamatan_id": "623010042001",
+    "kelurahan_id": "6230100420013007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95875"
+    ],
+    "rukun_warga": null
+  }
+]

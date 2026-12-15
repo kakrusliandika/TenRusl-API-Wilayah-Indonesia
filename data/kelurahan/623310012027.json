@@ -1,0 +1,172 @@
+[
+  {
+    "id": "6233100120273001",
+    "nama": "Hobard",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "96.01.27.2001",
+    "kode_bps": null,
+    "provinsi_id": "6233",
+    "kabupaten_id": "62331001",
+    "kecamatan_id": "623310012027",
+    "kelurahan_id": "6233100120273001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98435"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6233100120273002",
+    "nama": "Brianlo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "96.01.27.2002",
+    "kode_bps": null,
+    "provinsi_id": "6233",
+    "kabupaten_id": "62331001",
+    "kecamatan_id": "623310012027",
+    "kelurahan_id": "6233100120273002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98435"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6233100120273003",
+    "nama": "Floyi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "96.01.27.2003",
+    "kode_bps": null,
+    "provinsi_id": "6233",
+    "kabupaten_id": "62331001",
+    "kecamatan_id": "623310012027",
+    "kelurahan_id": "6233100120273003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98435"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6233100120273004",
+    "nama": "Klazelt",
+    "nama_singkat_lain": [
+      "Klazelth"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "96.01.27.2004",
+    "kode_bps": null,
+    "provinsi_id": "6233",
+    "kabupaten_id": "62331001",
+    "kecamatan_id": "623310012027",
+    "kelurahan_id": "6233100120273004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98435"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6233100120273005",
+    "nama": "Sfadon",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "96.01.27.2005",
+    "kode_bps": null,
+    "provinsi_id": "6233",
+    "kabupaten_id": "62331001",
+    "kecamatan_id": "623310012027",
+    "kelurahan_id": "6233100120273005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98435"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6233100120273006",
+    "nama": "Selol",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "96.01.27.2006",
+    "kode_bps": null,
+    "provinsi_id": "6233",
+    "kabupaten_id": "62331001",
+    "kecamatan_id": "623310012027",
+    "kelurahan_id": "6233100120273006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98435"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6233100120273007",
+    "nama": "Dais",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "96.01.27.2007",
+    "kode_bps": null,
+    "provinsi_id": "6233",
+    "kabupaten_id": "62331001",
+    "kecamatan_id": "623310012027",
+    "kelurahan_id": "6233100120273007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98435"
+    ],
+    "rukun_warga": null
+  }
+]

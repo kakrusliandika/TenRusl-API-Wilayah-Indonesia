@@ -1,0 +1,174 @@
+[
+  {
+    "id": "6237100120023001",
+    "nama": "Nolokla",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "91.03.02.2001",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371001",
+    "kecamatan_id": "623710012002",
+    "kelurahan_id": "6237100120023001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99359"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100120023002",
+    "nama": "Puay",
+    "nama_singkat_lain": [
+      "Puai"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "91.03.02.2002",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371001",
+    "kecamatan_id": "623710012002",
+    "kelurahan_id": "6237100120023002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99359"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100120023003",
+    "nama": "Ayapo",
+    "nama_singkat_lain": [
+      "Itakiwa"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "91.03.02.2003",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371001",
+    "kecamatan_id": "623710012002",
+    "kelurahan_id": "6237100120023003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99359"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100120023004",
+    "nama": "Asei Besar",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "91.03.02.2004",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371001",
+    "kecamatan_id": "623710012002",
+    "kelurahan_id": "6237100120023004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99359"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100120023005",
+    "nama": "Asei Kecil",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "91.03.02.2005",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371001",
+    "kecamatan_id": "623710012002",
+    "kelurahan_id": "6237100120023005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99359"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100120023006",
+    "nama": "Nendali",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "91.03.02.2006",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371001",
+    "kecamatan_id": "623710012002",
+    "kelurahan_id": "6237100120023006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99359"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100120023007",
+    "nama": "Yokiwa",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "91.03.02.2007",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371001",
+    "kecamatan_id": "623710012002",
+    "kelurahan_id": "6237100120023007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99359"
+    ],
+    "rukun_warga": null
+  }
+]

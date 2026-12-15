@@ -1,0 +1,152 @@
+[
+  {
+    "id": "6234100120023001",
+    "nama": "Prafi Mulya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "92.02.04.2001",
+    "kode_bps": null,
+    "provinsi_id": "6234",
+    "kabupaten_id": "62341001",
+    "kecamatan_id": "623410012002",
+    "kelurahan_id": "6234100120023001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98316"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6234100120023002",
+    "nama": "Umbuy",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "92.02.04.2002",
+    "kode_bps": null,
+    "provinsi_id": "6234",
+    "kabupaten_id": "62341001",
+    "kecamatan_id": "623410012002",
+    "kelurahan_id": "6234100120023002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98316"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6234100120023003",
+    "nama": "Desay",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "92.02.04.2003",
+    "kode_bps": null,
+    "provinsi_id": "6234",
+    "kabupaten_id": "62341001",
+    "kecamatan_id": "623410012002",
+    "kelurahan_id": "6234100120023003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98316"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6234100120023004",
+    "nama": "Ingkwoisi",
+    "nama_singkat_lain": [
+      "Inguisi"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "92.02.04.2008",
+    "kode_bps": null,
+    "provinsi_id": "6234",
+    "kabupaten_id": "62341001",
+    "kecamatan_id": "623410012002",
+    "kelurahan_id": "6234100120023004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98316"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6234100120023005",
+    "nama": "Somi",
+    "nama_singkat_lain": [
+      "Semi"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "92.02.04.2010",
+    "kode_bps": null,
+    "provinsi_id": "6234",
+    "kabupaten_id": "62341001",
+    "kecamatan_id": "623410012002",
+    "kelurahan_id": "6234100120023005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98316"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6234100120023006",
+    "nama": "Mebji",
+    "nama_singkat_lain": [
+      "Mebiji"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "92.02.04.2016",
+    "kode_bps": null,
+    "provinsi_id": "6234",
+    "kabupaten_id": "62341001",
+    "kecamatan_id": "623410012002",
+    "kelurahan_id": "6234100120023006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98316"
+    ],
+    "rukun_warga": null
+  }
+]

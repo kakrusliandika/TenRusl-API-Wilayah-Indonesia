@@ -1,0 +1,322 @@
+[
+  {
+    "id": "6231101020013001",
+    "nama": "Nusaniwe",
+    "nama_singkat_lain": [
+      "Kelurahan Nusaniwe"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "81.71.01.1006",
+    "kode_bps": null,
+    "provinsi_id": "6231",
+    "kabupaten_id": "62311010",
+    "kecamatan_id": "623110102001",
+    "kelurahan_id": "6231101020013001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97117"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6231101020013002",
+    "nama": "Wainitu",
+    "nama_singkat_lain": [
+      "Wainatu"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "81.71.01.1007",
+    "kode_bps": null,
+    "provinsi_id": "6231",
+    "kabupaten_id": "62311010",
+    "kecamatan_id": "623110102001",
+    "kelurahan_id": "6231101020013002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97115"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6231101020013003",
+    "nama": "Benteng",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "81.71.01.1008",
+    "kode_bps": null,
+    "provinsi_id": "6231",
+    "kabupaten_id": "62311010",
+    "kecamatan_id": "623110102001",
+    "kelurahan_id": "6231101020013003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97117"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6231101020013004",
+    "nama": "Kudamati",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "81.71.01.1009",
+    "kode_bps": null,
+    "provinsi_id": "6231",
+    "kabupaten_id": "62311010",
+    "kecamatan_id": "623110102001",
+    "kelurahan_id": "6231101020013004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97116"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6231101020013005",
+    "nama": "Mangga Dua",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "81.71.01.1010",
+    "kode_bps": null,
+    "provinsi_id": "6231",
+    "kabupaten_id": "62311010",
+    "kecamatan_id": "623110102001",
+    "kelurahan_id": "6231101020013005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97114"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6231101020013006",
+    "nama": "Urimessing",
+    "nama_singkat_lain": [
+      "Urimesing"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "81.71.01.1011",
+    "kode_bps": null,
+    "provinsi_id": "6231",
+    "kabupaten_id": "62311010",
+    "kecamatan_id": "623110102001",
+    "kelurahan_id": "6231101020013006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97113"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6231101020013007",
+    "nama": "Waihaong",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "81.71.01.1012",
+    "kode_bps": null,
+    "provinsi_id": "6231",
+    "kabupaten_id": "62311010",
+    "kecamatan_id": "623110102001",
+    "kelurahan_id": "6231101020013007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97112"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6231101020013008",
+    "nama": "Silale",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "81.71.01.1013",
+    "kode_bps": null,
+    "provinsi_id": "6231",
+    "kabupaten_id": "62311010",
+    "kecamatan_id": "623110102001",
+    "kelurahan_id": "6231101020013008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97111"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6231101020013009",
+    "nama": "Latuhalat",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "81.71.01.2001",
+    "kode_bps": null,
+    "provinsi_id": "6231",
+    "kabupaten_id": "62311010",
+    "kecamatan_id": "623110102001",
+    "kelurahan_id": "6231101020013009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97118"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6231101020013010",
+    "nama": "Seilale",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "81.71.01.2002",
+    "kode_bps": null,
+    "provinsi_id": "6231",
+    "kabupaten_id": "62311010",
+    "kecamatan_id": "623110102001",
+    "kelurahan_id": "6231101020013010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97118"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6231101020013011",
+    "nama": "Nusaniwe",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "81.71.01.2003",
+    "kode_bps": null,
+    "provinsi_id": "6231",
+    "kabupaten_id": "62311010",
+    "kecamatan_id": "623110102001",
+    "kelurahan_id": "6231101020013011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97117"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6231101020013012",
+    "nama": "Amahusu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "81.71.01.2004",
+    "kode_bps": null,
+    "provinsi_id": "6231",
+    "kabupaten_id": "62311010",
+    "kecamatan_id": "623110102001",
+    "kelurahan_id": "6231101020013012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97117"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6231101020013013",
+    "nama": "Urimessing",
+    "nama_singkat_lain": [
+      "Urimesing"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3013",
+    "kode_kemendagri": "81.71.01.2005",
+    "kode_bps": null,
+    "provinsi_id": "6231",
+    "kabupaten_id": "62311010",
+    "kecamatan_id": "623110102001",
+    "kelurahan_id": "6231101020013013",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97113"
+    ],
+    "rukun_warga": null
+  }
+]

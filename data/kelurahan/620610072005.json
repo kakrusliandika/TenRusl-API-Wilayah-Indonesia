@@ -1,0 +1,298 @@
+[
+  {
+    "id": "6206100720053001",
+    "nama": "Betung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "16.07.05.1017",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072005",
+    "kelurahan_id": "6206100720053001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30958"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720053002",
+    "nama": "Rimba Asam",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "16.07.05.1021",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072005",
+    "kelurahan_id": "6206100720053002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30958"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720053003",
+    "nama": "Betung Selatan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "16.07.05.1022",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072005",
+    "kelurahan_id": "6206100720053003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30958"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720053004",
+    "nama": "Pulau Rajak",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "16.07.05.2002",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072005",
+    "kelurahan_id": "6206100720053004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30958"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720053005",
+    "nama": "Bukit",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "16.07.05.2003",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072005",
+    "kelurahan_id": "6206100720053005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30958"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720053006",
+    "nama": "Sri Kembang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "16.07.05.2004",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072005",
+    "kelurahan_id": "6206100720053006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30958"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720053007",
+    "nama": "Lubuk Karet",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "16.07.05.2005",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072005",
+    "kelurahan_id": "6206100720053007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30958"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720053008",
+    "nama": "Taja Mulya",
+    "nama_singkat_lain": [
+      "Talang Jaya Mulya"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "16.07.05.2014",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072005",
+    "kelurahan_id": "6206100720053008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30958"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720053009",
+    "nama": "Taja Raya I",
+    "nama_singkat_lain": [
+      "Talang Jaya Raya 1"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "16.07.05.2015",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072005",
+    "kelurahan_id": "6206100720053009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30958"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720053010",
+    "nama": "Taja Indah",
+    "nama_singkat_lain": [
+      "Talang Jaya Indah"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "16.07.05.2016",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072005",
+    "kelurahan_id": "6206100720053010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30958"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720053011",
+    "nama": "Taja Raya II",
+    "nama_singkat_lain": [
+      "Talang Jaya Raya II"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "16.07.05.2018",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072005",
+    "kelurahan_id": "6206100720053011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30958"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206100720053012",
+    "nama": "Suka Mulya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "16.07.05.2020",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061007",
+    "kecamatan_id": "620610072005",
+    "kelurahan_id": "6206100720053012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30958"
+    ],
+    "rukun_warga": null
+  }
+]

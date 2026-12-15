@@ -1,0 +1,430 @@
+[
+  {
+    "id": "6203101920023001",
+    "nama": "Ampalu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "13.77.02.2005",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031019",
+    "kecamatan_id": "620310192002",
+    "kelurahan_id": "6203101920023001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25522"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203101920023002",
+    "nama": "Apar",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "13.77.02.2006",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031019",
+    "kecamatan_id": "620310192002",
+    "kelurahan_id": "6203101920023002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25522"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203101920023003",
+    "nama": "Tanjung Sabar",
+    "nama_singkat_lain": [
+      "Tanjuang Sabar"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "13.77.02.2007",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031019",
+    "kecamatan_id": "620310192002",
+    "kelurahan_id": "6203101920023003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25523"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203101920023004",
+    "nama": "Cubadak Air Selatan",
+    "nama_singkat_lain": [
+      "Cubadak Aia Selatan"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "13.77.02.2008",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031019",
+    "kecamatan_id": "620310192002",
+    "kelurahan_id": "6203101920023004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25524"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203101920023005",
+    "nama": "Sikapak Barat",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "13.77.02.2009",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031019",
+    "kecamatan_id": "620310192002",
+    "kelurahan_id": "6203101920023005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25526"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203101920023006",
+    "nama": "Sikapak Timur",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "13.77.02.2010",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031019",
+    "kecamatan_id": "620310192002",
+    "kelurahan_id": "6203101920023006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25526"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203101920023007",
+    "nama": "Manggung",
+    "nama_singkat_lain": [
+      "Mangguang"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "13.77.02.2011",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031019",
+    "kecamatan_id": "620310192002",
+    "kelurahan_id": "6203101920023007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25522"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203101920023008",
+    "nama": "Cubadak Air Utara",
+    "nama_singkat_lain": [
+      "Cubadak Aia Utara"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "13.77.02.2012",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031019",
+    "kecamatan_id": "620310192002",
+    "kelurahan_id": "6203101920023008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25524"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203101920023009",
+    "nama": "Tungkal Selatan",
+    "nama_singkat_lain": [
+      "Tungka Selatan"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "13.77.02.2013",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031019",
+    "kecamatan_id": "620310192002",
+    "kelurahan_id": "6203101920023009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25521"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203101920023010",
+    "nama": "Naras Hilir",
+    "nama_singkat_lain": [
+      "Nareh Hilia"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "13.77.02.2014",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031019",
+    "kecamatan_id": "620310192002",
+    "kelurahan_id": "6203101920023010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25522"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203101920023011",
+    "nama": "Naras I",
+    "nama_singkat_lain": [
+      "Nareh I"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "13.77.02.2015",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031019",
+    "kecamatan_id": "620310192002",
+    "kelurahan_id": "6203101920023011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25521"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203101920023012",
+    "nama": "Balai Naras/Nareh",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "13.77.02.2016",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031019",
+    "kecamatan_id": "620310192002",
+    "kelurahan_id": "6203101920023012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25521"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203101920023013",
+    "nama": "Padang Birik-Birik",
+    "nama_singkat_lain": [
+      "Biriak-Biriak"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3013",
+    "kode_kemendagri": "13.77.02.2017",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031019",
+    "kecamatan_id": "620310192002",
+    "kelurahan_id": "6203101920023013",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25521"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203101920023014",
+    "nama": "Sintuk",
+    "nama_singkat_lain": [
+      "Sintuak"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3014",
+    "kode_kemendagri": "13.77.02.2018",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031019",
+    "kecamatan_id": "620310192002",
+    "kelurahan_id": "6203101920023014",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25521"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203101920023015",
+    "nama": "Sungai Rambai",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3015",
+    "kode_kemendagri": "13.77.02.2019",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031019",
+    "kecamatan_id": "620310192002",
+    "kelurahan_id": "6203101920023015",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25529"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203101920023016",
+    "nama": "Tungkal Utara",
+    "nama_singkat_lain": [
+      "Tungka Utara"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3016",
+    "kode_kemendagri": "13.77.02.2020",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031019",
+    "kecamatan_id": "620310192002",
+    "kelurahan_id": "6203101920023016",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25521"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203101920023017",
+    "nama": "Cubadak Air/Aia",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3017",
+    "kode_kemendagri": "13.77.02.2021",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031019",
+    "kecamatan_id": "620310192002",
+    "kelurahan_id": "6203101920023017",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25524"
+    ],
+    "rukun_warga": null
+  }
+]

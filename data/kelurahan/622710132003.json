@@ -1,0 +1,122 @@
+[
+  {
+    "id": "6227101320033001",
+    "nama": "Tatura Utara",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "72.71.03.1001",
+    "kode_bps": null,
+    "provinsi_id": "6227",
+    "kabupaten_id": "62271013",
+    "kecamatan_id": "622710132003",
+    "kelurahan_id": "6227101320033001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "94236"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6227101320033002",
+    "nama": "Birobuli Utara",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "72.71.03.1002",
+    "kode_bps": null,
+    "provinsi_id": "6227",
+    "kabupaten_id": "62271013",
+    "kecamatan_id": "622710132003",
+    "kelurahan_id": "6227101320033002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "94231"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6227101320033003",
+    "nama": "Petobo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "72.71.03.1003",
+    "kode_bps": null,
+    "provinsi_id": "6227",
+    "kabupaten_id": "62271013",
+    "kecamatan_id": "622710132003",
+    "kelurahan_id": "6227101320033003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "94232"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6227101320033004",
+    "nama": "Birobuli Selatan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "72.71.03.1011",
+    "kode_bps": null,
+    "provinsi_id": "6227",
+    "kabupaten_id": "62271013",
+    "kecamatan_id": "622710132003",
+    "kelurahan_id": "6227101320033004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "94231"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6227101320033005",
+    "nama": "Tatura Selatan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "72.71.03.1012",
+    "kode_bps": null,
+    "provinsi_id": "6227",
+    "kabupaten_id": "62271013",
+    "kecamatan_id": "622710132003",
+    "kelurahan_id": "6227101320033005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "94236"
+    ],
+    "rukun_warga": null
+  }
+]

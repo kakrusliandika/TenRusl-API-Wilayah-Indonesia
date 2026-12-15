@@ -1,0 +1,35 @@
+{
+  "route": "/404.html",
+  "locales": {
+    "id": {
+      "title": "Halaman tidak ditemukan",
+      "description": "404 — Alamat yang Anda buka tidak tersedia.",
+      "sections": [
+        {
+          "heading": "Kembali menjelajah",
+          "body": "Periksa alamat atau gunakan navigasi menuju beranda dan dokumentasi. URL web yang tidak ditemukan tetap berstatus HTTP 404; URL API yang tidak ditemukan mengembalikan JSON 404."
+        }
+      ]
+    },
+    "en": {
+      "title": "Page not found",
+      "description": "404 — The requested address is unavailable.",
+      "sections": [
+        {
+          "heading": "Continue exploring",
+          "body": "Check the address or navigate to the home page and documentation. Missing web URLs retain HTTP 404; missing API URLs return JSON 404."
+        }
+      ]
+    },
+    "ar": {
+      "title": "الصفحة غير موجودة",
+      "description": "404 — العنوان المطلوب غير متاح.",
+      "sections": [
+        {
+          "heading": "تابع الاستكشاف",
+          "body": "تحقق من العنوان أو انتقل إلى الصفحة الرئيسية والوثائق. تحتفظ مسارات الويب المفقودة بحالة HTTP 404 وتعيد مسارات API المفقودة JSON 404."
+        }
+      ]
+    }
+  }
+}

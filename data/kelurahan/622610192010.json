@@ -1,0 +1,372 @@
+[
+  {
+    "id": "6226101920103001",
+    "nama": "Mappedeceng",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "73.22.10.2001",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261019",
+    "kecamatan_id": "622610192010",
+    "kelurahan_id": "6226101920103001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92917"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101920103002",
+    "nama": "Cendana Putih",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "73.22.10.2002",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261019",
+    "kecamatan_id": "622610192010",
+    "kelurahan_id": "6226101920103002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92917"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101920103003",
+    "nama": "Hasana",
+    "nama_singkat_lain": [
+      "Hasanah"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "73.22.10.2003",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261019",
+    "kecamatan_id": "622610192010",
+    "kelurahan_id": "6226101920103003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92917"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101920103004",
+    "nama": "Kapidi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "73.22.10.2004",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261019",
+    "kecamatan_id": "622610192010",
+    "kelurahan_id": "6226101920103004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92917"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101920103005",
+    "nama": "Uraso",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "73.22.10.2005",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261019",
+    "kecamatan_id": "622610192010",
+    "kelurahan_id": "6226101920103005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92917"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101920103006",
+    "nama": "Benteng",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "73.22.10.2006",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261019",
+    "kecamatan_id": "622610192010",
+    "kelurahan_id": "6226101920103006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92917"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101920103007",
+    "nama": "Ujung Mattajang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "73.22.10.2007",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261019",
+    "kecamatan_id": "622610192010",
+    "kelurahan_id": "6226101920103007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92917"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101920103008",
+    "nama": "Cendana Putih I",
+    "nama_singkat_lain": [
+      "Cendana Putih Satu"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "73.22.10.2009",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261019",
+    "kecamatan_id": "622610192010",
+    "kelurahan_id": "6226101920103008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92917"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101920103009",
+    "nama": "Sumber Wangi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "73.22.10.2010",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261019",
+    "kecamatan_id": "622610192010",
+    "kelurahan_id": "6226101920103009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92917"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101920103010",
+    "nama": "Mangalle",
+    "nama_singkat_lain": [
+      "Mangale"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "73.22.10.2011",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261019",
+    "kecamatan_id": "622610192010",
+    "kelurahan_id": "6226101920103010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92917"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101920103011",
+    "nama": "Mekar Jaya Tondok",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "73.22.10.2012",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261019",
+    "kecamatan_id": "622610192010",
+    "kelurahan_id": "6226101920103011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92917"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101920103012",
+    "nama": "Cendana Putih II",
+    "nama_singkat_lain": [
+      "Cendana Putih Dua"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "73.22.10.2013",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261019",
+    "kecamatan_id": "622610192010",
+    "kelurahan_id": "6226101920103012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92917"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101920103013",
+    "nama": "Sumber Harum",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3013",
+    "kode_kemendagri": "73.22.10.2014",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261019",
+    "kecamatan_id": "622610192010",
+    "kelurahan_id": "6226101920103013",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92917"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101920103014",
+    "nama": "Tarak Tallu",
+    "nama_singkat_lain": [
+      "Tarra Tallu"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3014",
+    "kode_kemendagri": "73.22.10.2015",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261019",
+    "kecamatan_id": "622610192010",
+    "kelurahan_id": "6226101920103014",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92917"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101920103015",
+    "nama": "Harapan/Kampung Baru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3015",
+    "kode_kemendagri": "73.22.10.2016",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261019",
+    "kecamatan_id": "622610192010",
+    "kelurahan_id": "6226101920103015",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92917"
+    ],
+    "rukun_warga": null
+  }
+]

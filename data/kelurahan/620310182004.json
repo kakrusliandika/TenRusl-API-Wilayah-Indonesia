@@ -1,0 +1,150 @@
+[
+  {
+    "id": "6203101820043001",
+    "nama": "Sei/Sungai Durian",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "13.76.04.1001",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031018",
+    "kecamatan_id": "620310182004",
+    "kelurahan_id": "6203101820043001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "26219"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203101820043002",
+    "nama": "Parik Muko Aie",
+    "nama_singkat_lain": [
+      "Parit Muka Air"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "13.76.04.1002",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031018",
+    "kecamatan_id": "620310182004",
+    "kelurahan_id": "6203101820043002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "26219"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203101820043003",
+    "nama": "Parambahan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "13.76.04.1003",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031018",
+    "kecamatan_id": "620310182004",
+    "kelurahan_id": "6203101820043003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "26219"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203101820043004",
+    "nama": "Padang Sikabu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "13.76.04.1004",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031018",
+    "kecamatan_id": "620310182004",
+    "kelurahan_id": "6203101820043004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "26219"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203101820043005",
+    "nama": "Koto Panjang Padang",
+    "nama_singkat_lain": [
+      "Koto Panjang"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "13.76.04.1005",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031018",
+    "kecamatan_id": "620310182004",
+    "kelurahan_id": "6203101820043005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "26219"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203101820043006",
+    "nama": "Koto Panjang Dalam",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "13.76.04.1006",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031018",
+    "kecamatan_id": "620310182004",
+    "kelurahan_id": "6203101820043006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "26219"
+    ],
+    "rukun_warga": null
+  }
+]

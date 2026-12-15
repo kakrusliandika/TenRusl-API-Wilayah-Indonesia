@@ -1,0 +1,150 @@
+[
+  {
+    "id": "6228100320103001",
+    "nama": "Liabalano",
+    "nama_singkat_lain": [
+      "Labalano"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "74.03.20.2001",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281003",
+    "kecamatan_id": "622810032010",
+    "kelurahan_id": "6228100320103001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93625"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100320103002",
+    "nama": "Lapodidi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "74.03.20.2002",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281003",
+    "kecamatan_id": "622810032010",
+    "kelurahan_id": "6228100320103002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93625"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100320103003",
+    "nama": "Bungi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "74.03.20.2003",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281003",
+    "kecamatan_id": "622810032010",
+    "kelurahan_id": "6228100320103003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93625"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100320103004",
+    "nama": "Kontunaga",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "74.03.20.2004",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281003",
+    "kecamatan_id": "622810032010",
+    "kelurahan_id": "6228100320103004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93625"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100320103005",
+    "nama": "Maabhodo",
+    "nama_singkat_lain": [
+      "Mabodo"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "74.03.20.2005",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281003",
+    "kecamatan_id": "622810032010",
+    "kelurahan_id": "6228100320103005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93625"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100320103006",
+    "nama": "Masalili",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "74.03.20.2006",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281003",
+    "kecamatan_id": "622810032010",
+    "kelurahan_id": "6228100320103006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93625"
+    ],
+    "rukun_warga": null
+  }
+]

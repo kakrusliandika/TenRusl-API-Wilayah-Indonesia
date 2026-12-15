@@ -1,0 +1,64 @@
+{
+  "route": "/downloads/",
+  "locales": {
+    "id": {
+      "title": "Pusat unduhan",
+      "description": "Pilih JSON, CSV atau NDJSON dari release API aktif dan verifikasi file yang selesai ditransfer.",
+      "sections": [
+        {
+          "heading": "Pilih format",
+          "body": "JSON untuk integrasi aplikasi, CSV untuk spreadsheet/analisis dan NDJSON untuk pemrosesan baris per baris. Daftar format membaca ukuran byte dari /meta; tombol tersedia setelah metadata format valid. Periksa status versi sebelum dan setelah transfer; jangan mencampur metadata antar-release."
+        },
+        {
+          "heading": "Digest dan trust",
+          "body": "Periksa HEAD untuk Repr-Digest; SHA-256 hex diturunkan dari nilai base64 tersebut. HEAD tanpa body tidak memiliki Content-Digest. /versions hanya menunjukkan pin yang dikonfigurasi runtime; pin tersedia bukan bukti approval independen atau verifikasi resmi. Bandingkan hash dan ukuran dengan katalog release tepercaya yang sudah ditinjau."
+        },
+        {
+          "heading": "Unduh dan verifikasi",
+          "body": "Simpan transfer ke file .part, cek status proses, X-TenRusl-Data-Version, byte file dan SHA-256. HTTP 200 awal tidak menjamin stream selesai; jangan pakai file parsial atau digest mismatch. Ubah nama file setelah semua verifikasi lulus. Jika metadata gagal, ulangi pemeriksaan; 429/503 bukan data kosong."
+        }
+      ]
+    },
+    "en": {
+      "title": "Download center",
+      "description": "Choose JSON, CSV or NDJSON from the active API release and verify completed transfers.",
+      "sections": [
+        {
+          "heading": "Choose a format",
+          "body": "JSON for application integration, CSV for spreadsheets/analysis and NDJSON for line-by-line processing. The list reads byte sizes from /meta; controls become available after valid format metadata. Check the version before and after transfer; do not mix metadata across releases."
+        },
+        {
+          "heading": "Digest and trust",
+          "body": "Use HEAD to inspect Repr-Digest; the displayed SHA-256 hex is derived from its base64 value. HEAD without a body has no Content-Digest. /versions only reports the configured runtime pin; a pin is not independent approval or official verification. Compare hashes and sizes against an independently reviewed trusted release catalog."
+        },
+        {
+          "heading": "Download and verify",
+          "body": "Save the transfer to a .part file, check process status, X-TenRusl-Data-Version, file bytes and SHA-256. Initial HTTP 200 does not guarantee a complete stream; reject partial files and digest mismatches. Rename only after all checks pass. If metadata fails, retry the check; 429/503 are not empty data."
+        }
+      ]
+    },
+    "ar": {
+      "title": "مركز التنزيل",
+      "description": "اختر JSON أو CSV أو NDJSON من إصدار الواجهة النشط وتحقق من الملفات المكتملة.",
+      "sections": [
+        {
+          "heading": "اختر صيغة",
+          "body": "JSON لتكامل التطبيقات وCSV للجداول والتحليل وNDJSON للمعالجة سطرًا بسطر. تقرأ القائمة أحجام البايتات من /meta وتتاح الأزرار بعد توفر بيانات الصيغة الصحيحة. افحص الإصدار قبل النقل وبعده ولا تخلط بيانات الإصدارات."
+        },
+        {
+          "heading": "البصمة والثقة",
+          "body": "استخدم HEAD لفحص Repr-Digest؛ تُشتق قيمة SHA-256 السداسية من base64. لا يحتوي HEAD بلا جسم على Content-Digest. يعرض /versions البصمة المهيأة للتشغيل فقط؛ وجودها ليس اعتمادًا مستقلًا أو تحققًا رسميًا. قارن البصمات والأحجام بفهرس إصدار موثوق مراجع مستقلًا."
+        },
+        {
+          "heading": "التنزيل والتحقق",
+          "body": "احفظ النقل في ملف .part وافحص حالة العملية وX-TenRusl-Data-Version وبايتات الملف وSHA-256. لا يضمن HTTP 200 الأولي اكتمال التدفق؛ ارفض الملفات الجزئية أو البصمات غير المطابقة. أعد التسمية بعد نجاح الفحوص فقط. عند فشل البيانات الوصفية أعد الفحص؛ 429/503 لا تعني بيانات فارغة."
+        }
+      ]
+    }
+  },
+  "feature": "downloads",
+  "examples": [
+    "# PowerShell\ncurl.exe --fail --silent --show-error -D wilayah.headers -o wilayah.csv.part \"http://localhost:3000/api/v1/download/csv\"\nif ($LASTEXITCODE -ne 0) { throw \"Download failed; do not use partial file\" }\nGet-Content wilayah.headers\n(Get-Item wilayah.csv.part).Length\nGet-FileHash wilayah.csv.part -Algorithm SHA256\n# Compare version, bytes and SHA-256 with independently approved release before renaming.",
+    "# Bash\ncurl --fail --silent --show-error -D wilayah.headers -o wilayah.csv.part \"http://localhost:3000/api/v1/download/csv\" &&\n  cat wilayah.headers && wc -c < wilayah.csv.part && sha256sum wilayah.csv.part\n# Compare version, bytes and SHA-256 with independently approved release before renaming."
+  ]
+}

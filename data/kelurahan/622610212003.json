@@ -1,0 +1,226 @@
+[
+  {
+    "id": "6226102120033001",
+    "nama": "Nanggala Sanpiak Salu",
+    "nama_singkat_lain": [
+      "Nanggala Sangpiak Salu"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "73.26.03.1004",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261021",
+    "kecamatan_id": "622610212003",
+    "kelurahan_id": "6226102120033001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91856"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102120033002",
+    "nama": "Nanggala",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "lembang",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "73.26.03.2001",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261021",
+    "kecamatan_id": "622610212003",
+    "kelurahan_id": "6226102120033002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91856"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102120033003",
+    "nama": "Tandung Nanggala",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "lembang",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "73.26.03.2002",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261021",
+    "kecamatan_id": "622610212003",
+    "kelurahan_id": "6226102120033003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91856"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102120033004",
+    "nama": "Lili'kira'",
+    "nama_singkat_lain": [
+      "Lilikira"
+    ],
+    "level": "kelurahan",
+    "jenis": "lembang",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "73.26.03.2003",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261021",
+    "kecamatan_id": "622610212003",
+    "kelurahan_id": "6226102120033004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91856"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102120033005",
+    "nama": "Karre Limbong",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "lembang",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "73.26.03.2005",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261021",
+    "kecamatan_id": "622610212003",
+    "kelurahan_id": "6226102120033005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91856"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102120033006",
+    "nama": "Rante",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "lembang",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "73.26.03.2006",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261021",
+    "kecamatan_id": "622610212003",
+    "kelurahan_id": "6226102120033006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91856"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102120033007",
+    "nama": "Basokan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "lembang",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "73.26.03.2007",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261021",
+    "kecamatan_id": "622610212003",
+    "kelurahan_id": "6226102120033007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91856"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102120033008",
+    "nama": "Nanna' Nanggala",
+    "nama_singkat_lain": [
+      "Nanna Nanggala"
+    ],
+    "level": "kelurahan",
+    "jenis": "lembang",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "73.26.03.2008",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261021",
+    "kecamatan_id": "622610212003",
+    "kelurahan_id": "6226102120033008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91856"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102120033009",
+    "nama": "Karre Pananian",
+    "nama_singkat_lain": [
+      "Karre Penanian"
+    ],
+    "level": "kelurahan",
+    "jenis": "lembang",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "73.26.03.2009",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261021",
+    "kecamatan_id": "622610212003",
+    "kelurahan_id": "6226102120033009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91856"
+    ],
+    "rukun_warga": null
+  }
+]

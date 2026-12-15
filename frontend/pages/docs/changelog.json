@@ -1,0 +1,60 @@
+{
+  "route": "/docs/changelog/",
+  "locales": {
+    "id": {
+      "title": "Riwayat perubahan",
+      "description": "Riwayat canonical dan status pekerjaan yang belum dirilis.",
+      "sections": [
+        {
+          "heading": "Remediation belum dirilis",
+          "body": "Source saat ini menyediakan portal 28 route ID/EN/AR, generator frontend, shared API, lookup terpin dan distribusi JSON/CSV/NDJSON. Patch refactoring memisahkan source frontend dari output build serta memperkuat konfigurasi release. Ini adalah perubahan implementasi, bukan pernyataan bahwa seluruh acceptance gate atau deployment telah lulus."
+        },
+        {
+          "heading": "Kompatibilitas",
+          "body": "Application 1.0.1, REST API v1, schema 2 dan versi dataset adalah identitas berbeda. Consumer schema lama perlu meninjau ID string dan field; application host tidak menyajikan raw /data/. Periksa /meta untuk versi aktif, bukan entri kandidat historis. Snapshot immutable tidak ditimpa."
+        },
+        {
+          "heading": "Sumber dan status release",
+          "body": "Salinan CHANGELOG.md di bawah berasal dari root repository saat build. Entri Unreleased dan riwayat kandidat dipertahankan sebagai catatan historis, bukan status live atau approval. Native acceptance, rekonsiliasi resmi dan production promotion harus dicatat hanya setelah ada bukti."
+        }
+      ]
+    },
+    "en": {
+      "title": "Changelog",
+      "description": "Canonical history and unreleased work status.",
+      "sections": [
+        {
+          "heading": "Unreleased remediation",
+          "body": "Current source provides a 28-route ID/EN/AR portal, frontend generator, shared API, pinned lookups and JSON/CSV/NDJSON distribution. Refactoring separates frontend source from build output and hardens release configuration. These are implementation changes, not claims that all acceptance gates or deployments passed."
+        },
+        {
+          "heading": "Compatibility",
+          "body": "Application 1.0.1, REST API v1, schema 2 and dataset versions are distinct identities. Legacy schema consumers must review string IDs and fields; the application host does not serve raw /data/. Inspect /meta for the active version rather than historical candidate entries. Immutable snapshots are not overwritten."
+        },
+        {
+          "heading": "Source and release status",
+          "body": "The CHANGELOG.md copy below comes from the repository root at build time. Unreleased entries and candidate history are retained as historical notes, not live status or approval. Native acceptance, official reconciliation and production promotion must be recorded only after evidence exists."
+        }
+      ]
+    },
+    "ar": {
+      "title": "سجل التغييرات",
+      "description": "السجل الأصلي وحالة الأعمال غير المنشورة.",
+      "sections": [
+        {
+          "heading": "إصلاحات غير منشورة",
+          "body": "يوفر المصدر الحالي بوابة 28 مسارًا بثلاث لغات ومولد الواجهة وواجهة مشتركة واستعلامات مثبتة البصمة وتوزيع JSON/CSV/NDJSON. تفصل إعادة الهيكلة مصدر الواجهة عن مخرجات البناء وتعزز إعداد الإصدار. هذه تغييرات تنفيذية لا ادعاء بنجاح جميع بوابات القبول أو النشر."
+        },
+        {
+          "heading": "التوافق",
+          "body": "إصدار التطبيق 1.0.1 وREST API v1 والمخطط 2 وإصدارات البيانات هويات منفصلة. يجب على مستخدمي المخطط القديم مراجعة المعرفات النصية والحقول؛ لا يقدم مضيف التطبيق /data/ الخام. افحص /meta للإصدار النشط بدل إدخالات المرشحين التاريخية. لا تستبدل اللقطات الثابتة."
+        },
+        {
+          "heading": "المصدر وحالة الإصدار",
+          "body": "تأتي نسخة CHANGELOG.md أدناه من جذر المستودع عند البناء. تبقى إدخالات Unreleased وسجل المرشحين ملاحظات تاريخية لا حالة حية أو اعتمادًا. لا تسجّل القبول الأصلي والمطابقة الرسمية والترقية للإنتاج إلا بعد توفر الأدلة."
+        }
+      ]
+    }
+  },
+  "feature": "changelog"
+}

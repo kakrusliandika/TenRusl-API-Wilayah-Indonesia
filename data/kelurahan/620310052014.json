@@ -1,0 +1,98 @@
+[
+  {
+    "id": "6203100520143001",
+    "nama": "Kudu Gantiang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "13.05.14.2001",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031005",
+    "kecamatan_id": "620310052014",
+    "kelurahan_id": "6203100520143001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25575"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100520143002",
+    "nama": "Limau Puruik",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "13.05.14.2002",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031005",
+    "kecamatan_id": "620310052014",
+    "kelurahan_id": "6203100520143002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25575"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100520143003",
+    "nama": "Gunung Padang Alai",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "13.05.14.2003",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031005",
+    "kecamatan_id": "620310052014",
+    "kelurahan_id": "6203100520143003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25575"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100520143004",
+    "nama": "Kudu Gantiang Barat",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "13.05.14.2004",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031005",
+    "kecamatan_id": "620310052014",
+    "kelurahan_id": "6203100520143004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25575"
+    ],
+    "rukun_warga": null
+  }
+]

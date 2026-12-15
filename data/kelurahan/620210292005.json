@@ -1,0 +1,122 @@
+[
+  {
+    "id": "6202102920053001",
+    "nama": "Gading",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "12.74.05.1003",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021029",
+    "kecamatan_id": "620210292005",
+    "kelurahan_id": "6202102920053001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21362"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102920053002",
+    "nama": "Sirantau",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "12.74.05.1004",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021029",
+    "kecamatan_id": "620210292005",
+    "kelurahan_id": "6202102920053002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21368"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102920053003",
+    "nama": "Sijambi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "12.74.05.1005",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021029",
+    "kecamatan_id": "620210292005",
+    "kelurahan_id": "6202102920053003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21361"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102920053004",
+    "nama": "Pahang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "12.74.05.1006",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021029",
+    "kecamatan_id": "620210292005",
+    "kelurahan_id": "6202102920053004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21369"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102920053005",
+    "nama": "Pantai Johor",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "12.74.05.1010",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021029",
+    "kecamatan_id": "620210292005",
+    "kelurahan_id": "6202102920053005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21368"
+    ],
+    "rukun_warga": null
+  }
+]

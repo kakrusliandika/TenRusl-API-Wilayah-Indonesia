@@ -1,0 +1,198 @@
+[
+  {
+    "id": "6219100620173001",
+    "nama": "Sagu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "53.06.17.2001",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191006",
+    "kecamatan_id": "621910062017",
+    "kelurahan_id": "6219100620173001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "86262"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100620173002",
+    "nama": "Kolimasang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "53.06.17.2002",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191006",
+    "kecamatan_id": "621910062017",
+    "kelurahan_id": "6219100620173002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "86262"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100620173003",
+    "nama": "Kolilanang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "53.06.17.2003",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191006",
+    "kecamatan_id": "621910062017",
+    "kelurahan_id": "6219100620173003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "86262"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100620173004",
+    "nama": "Tikatukan",
+    "nama_singkat_lain": [
+      "Tikatukang"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "53.06.17.2004",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191006",
+    "kecamatan_id": "621910062017",
+    "kelurahan_id": "6219100620173004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "86262"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100620173005",
+    "nama": "Nisa Nulan",
+    "nama_singkat_lain": [
+      "Nisanulan"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "53.06.17.2005",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191006",
+    "kecamatan_id": "621910062017",
+    "kelurahan_id": "6219100620173005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "86262"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100620173006",
+    "nama": "Lamahoda",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "53.06.17.2006",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191006",
+    "kecamatan_id": "621910062017",
+    "kelurahan_id": "6219100620173006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "86262"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100620173007",
+    "nama": "Adonara",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "53.06.17.2007",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191006",
+    "kecamatan_id": "621910062017",
+    "kelurahan_id": "6219100620173007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "86262"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100620173008",
+    "nama": "Kolipetung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "53.06.17.2008",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191006",
+    "kecamatan_id": "621910062017",
+    "kelurahan_id": "6219100620173008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "86262"
+    ],
+    "rukun_warga": null
+  }
+]

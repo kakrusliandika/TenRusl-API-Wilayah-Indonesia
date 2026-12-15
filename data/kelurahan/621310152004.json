@@ -1,0 +1,172 @@
+[
+  {
+    "id": "6213101520043001",
+    "nama": "Kutapohaci",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "32.15.04.2001",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131015",
+    "kecamatan_id": "621310152004",
+    "kelurahan_id": "6213101520043001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "41363"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101520043002",
+    "nama": "Parungmulya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "32.15.04.2003",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131015",
+    "kecamatan_id": "621310152004",
+    "kelurahan_id": "6213101520043002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "41363"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101520043003",
+    "nama": "Kutamekar",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "32.15.04.2004",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131015",
+    "kecamatan_id": "621310152004",
+    "kelurahan_id": "6213101520043003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "41363"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101520043004",
+    "nama": "Kutanegara",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "32.15.04.2005",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131015",
+    "kecamatan_id": "621310152004",
+    "kelurahan_id": "6213101520043004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "41363"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101520043005",
+    "nama": "Mulyasari",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "32.15.04.2006",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131015",
+    "kecamatan_id": "621310152004",
+    "kelurahan_id": "6213101520043005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "41363"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101520043006",
+    "nama": "Mulyasejati",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "32.15.04.2007",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131015",
+    "kecamatan_id": "621310152004",
+    "kelurahan_id": "6213101520043006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "41363"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101520043007",
+    "nama": "Tegallega",
+    "nama_singkat_lain": [
+      "Tegalega"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "32.15.04.2008",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131015",
+    "kecamatan_id": "621310152004",
+    "kelurahan_id": "6213101520043007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "41363"
+    ],
+    "rukun_warga": null
+  }
+]

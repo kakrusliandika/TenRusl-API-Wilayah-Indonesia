@@ -1,0 +1,328 @@
+[
+  {
+    "id": "6205100620033001",
+    "nama": "Teluknilau",
+    "nama_singkat_lain": [
+      "Teluk Nilau"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "15.06.03.1001",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051006",
+    "kecamatan_id": "620510062003",
+    "kelurahan_id": "6205100620033001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "36553"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205100620033002",
+    "nama": "Parit Pudin",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "15.06.03.2006",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051006",
+    "kecamatan_id": "620510062003",
+    "kelurahan_id": "6205100620033002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "36553"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205100620033003",
+    "nama": "Sungaiserindit",
+    "nama_singkat_lain": [
+      "Sei / Sungai Serindit"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "15.06.03.2007",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051006",
+    "kecamatan_id": "620510062003",
+    "kelurahan_id": "6205100620033003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "36553"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205100620033004",
+    "nama": "Mekar Jati",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "15.06.03.2008",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051006",
+    "kecamatan_id": "620510062003",
+    "kelurahan_id": "6205100620033004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "36553"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205100620033005",
+    "nama": "Sungaipampang",
+    "nama_singkat_lain": [
+      "Sungai Pampang"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "15.06.03.2012",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051006",
+    "kecamatan_id": "620510062003",
+    "kelurahan_id": "6205100620033005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "36553"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205100620033006",
+    "nama": "Parit Sidang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "15.06.03.2013",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051006",
+    "kecamatan_id": "620510062003",
+    "kelurahan_id": "6205100620033006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "36553"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205100620033007",
+    "nama": "Sungaijering",
+    "nama_singkat_lain": [
+      "Sungai Jering"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "15.06.03.2014",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051006",
+    "kecamatan_id": "620510062003",
+    "kelurahan_id": "6205100620033007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "36553"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205100620033008",
+    "nama": "Parit Bilal",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "15.06.03.2015",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051006",
+    "kecamatan_id": "620510062003",
+    "kelurahan_id": "6205100620033008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "36553"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205100620033009",
+    "nama": "SuakSamin",
+    "nama_singkat_lain": [
+      "Suak Samin"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "15.06.03.2016",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051006",
+    "kecamatan_id": "620510062003",
+    "kelurahan_id": "6205100620033009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "36553"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205100620033010",
+    "nama": "Sungaibaung",
+    "nama_singkat_lain": [
+      "Sungai Baung"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "15.06.03.2017",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051006",
+    "kecamatan_id": "620510062003",
+    "kelurahan_id": "6205100620033010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "36553"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205100620033011",
+    "nama": "Karya Maju",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "15.06.03.2018",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051006",
+    "kecamatan_id": "620510062003",
+    "kelurahan_id": "6205100620033011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "36553"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205100620033012",
+    "nama": "Sungairaya",
+    "nama_singkat_lain": [
+      "Sungai Raya"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "15.06.03.2019",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051006",
+    "kecamatan_id": "620510062003",
+    "kelurahan_id": "6205100620033012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "36553"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205100620033013",
+    "nama": "Pasar Senin",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3013",
+    "kode_kemendagri": "15.06.03.2020",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051006",
+    "kecamatan_id": "620510062003",
+    "kelurahan_id": "6205100620033013",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "36553"
+    ],
+    "rukun_warga": null
+  }
+]

@@ -1,0 +1,256 @@
+[
+  {
+    "id": "6202102520043001",
+    "nama": "Hiliwaloo II",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "12.25.04.2001",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021025",
+    "kecamatan_id": "620210252004",
+    "kelurahan_id": "6202102520043001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22862"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102520043002",
+    "nama": "Gunungbaru",
+    "nama_singkat_lain": [
+      "Gunung Baru"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "12.25.04.2002",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021025",
+    "kecamatan_id": "620210252004",
+    "kelurahan_id": "6202102520043002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22862"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102520043003",
+    "nama": "Hilisoromi",
+    "nama_singkat_lain": [
+      "Hili Soromi"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "12.25.04.2003",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021025",
+    "kecamatan_id": "620210252004",
+    "kelurahan_id": "6202102520043003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22862"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102520043004",
+    "nama": "Siduahili",
+    "nama_singkat_lain": [
+      "Sidua Hili"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "12.25.04.2004",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021025",
+    "kecamatan_id": "620210252004",
+    "kelurahan_id": "6202102520043004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22862"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102520043005",
+    "nama": "Sitolubanua Fadoro",
+    "nama_singkat_lain": [
+      "Sitolu Banua Fadoro"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "12.25.04.2005",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021025",
+    "kecamatan_id": "620210252004",
+    "kelurahan_id": "6202102520043005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22862"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102520043006",
+    "nama": "Halifadolo",
+    "nama_singkat_lain": [
+      "Hilifadolo"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "12.25.04.2006",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021025",
+    "kecamatan_id": "620210252004",
+    "kelurahan_id": "6202102520043006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22862"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102520043007",
+    "nama": "Lasara Bahili",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "12.25.04.2007",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021025",
+    "kecamatan_id": "620210252004",
+    "kelurahan_id": "6202102520043007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22862"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102520043008",
+    "nama": "Hiliwaele",
+    "nama_singkat_lain": [
+      "Hili Waele"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "12.25.04.2008",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021025",
+    "kecamatan_id": "620210252004",
+    "kelurahan_id": "6202102520043008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22862"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102520043009",
+    "nama": "Sitoluewali",
+    "nama_singkat_lain": [
+      "Sitolu Ewali"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "12.25.04.2009",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021025",
+    "kecamatan_id": "620210252004",
+    "kelurahan_id": "6202102520043009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22862"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102520043010",
+    "nama": "Onozalukhu You",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "12.25.04.2010",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021025",
+    "kecamatan_id": "620210252004",
+    "kelurahan_id": "6202102520043010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22862"
+    ],
+    "rukun_warga": null
+  }
+]

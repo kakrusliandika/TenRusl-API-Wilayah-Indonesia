@@ -1,0 +1,298 @@
+[
+  {
+    "id": "6208100720043001",
+    "nama": "Pekalongan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "18.07.04.2001",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081007",
+    "kecamatan_id": "620810072004",
+    "kelurahan_id": "6208100720043001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34391"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100720043002",
+    "nama": "Adirejo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "18.07.04.2002",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081007",
+    "kecamatan_id": "620810072004",
+    "kelurahan_id": "6208100720043002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34391"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100720043003",
+    "nama": "Sidodadi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "18.07.04.2003",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081007",
+    "kecamatan_id": "620810072004",
+    "kelurahan_id": "6208100720043003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34391"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100720043004",
+    "nama": "Gondangrejo",
+    "nama_singkat_lain": [
+      "Gondang Rejo"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "18.07.04.2004",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081007",
+    "kecamatan_id": "620810072004",
+    "kelurahan_id": "6208100720043004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34391"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100720043005",
+    "nama": "Siraman",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "18.07.04.2005",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081007",
+    "kecamatan_id": "620810072004",
+    "kelurahan_id": "6208100720043005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34391"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100720043006",
+    "nama": "Tulusrejo",
+    "nama_singkat_lain": [
+      "Tulus Rejo"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "18.07.04.2006",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081007",
+    "kecamatan_id": "620810072004",
+    "kelurahan_id": "6208100720043006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34391"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100720043007",
+    "nama": "Jojog",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "18.07.04.2007",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081007",
+    "kecamatan_id": "620810072004",
+    "kelurahan_id": "6208100720043007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34391"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100720043008",
+    "nama": "Ganti Warno",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "18.07.04.2008",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081007",
+    "kecamatan_id": "620810072004",
+    "kelurahan_id": "6208100720043008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34391"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100720043009",
+    "nama": "Kalibening",
+    "nama_singkat_lain": [
+      "Kali Bening"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "18.07.04.2009",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081007",
+    "kecamatan_id": "620810072004",
+    "kelurahan_id": "6208100720043009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34391"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100720043010",
+    "nama": "Wonosari",
+    "nama_singkat_lain": [
+      "Wono Sari"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "18.07.04.2010",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081007",
+    "kecamatan_id": "620810072004",
+    "kelurahan_id": "6208100720043010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34391"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100720043011",
+    "nama": "Gantimulyo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "18.07.04.2011",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081007",
+    "kecamatan_id": "620810072004",
+    "kelurahan_id": "6208100720043011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34391"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100720043012",
+    "nama": "Adijaya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "18.07.04.2012",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081007",
+    "kecamatan_id": "620810072004",
+    "kelurahan_id": "6208100720043012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34391"
+    ],
+    "rukun_warga": null
+  }
+]

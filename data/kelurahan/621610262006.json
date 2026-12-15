@@ -1,0 +1,326 @@
+[
+  {
+    "id": "6216102620063001",
+    "nama": "Kombangan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "35.26.06.2001",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161026",
+    "kecamatan_id": "621610262006",
+    "kelurahan_id": "6216102620063001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "69152"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102620063002",
+    "nama": "Banyoneng Laok",
+    "nama_singkat_lain": [
+      "Bayoneng"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "35.26.06.2002",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161026",
+    "kecamatan_id": "621610262006",
+    "kelurahan_id": "6216102620063002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "69152"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102620063003",
+    "nama": "Katol Barat",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "35.26.06.2003",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161026",
+    "kecamatan_id": "621610262006",
+    "kelurahan_id": "6216102620063003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "69152"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102620063004",
+    "nama": "Dabung",
+    "nama_singkat_lain": [
+      "Debung"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "35.26.06.2004",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161026",
+    "kecamatan_id": "621610262006",
+    "kelurahan_id": "6216102620063004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "69152"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102620063005",
+    "nama": "Lerpak",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "35.26.06.2005",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161026",
+    "kecamatan_id": "621610262006",
+    "kelurahan_id": "6216102620063005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "69152"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102620063006",
+    "nama": "Geger",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "35.26.06.2006",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161026",
+    "kecamatan_id": "621610262006",
+    "kelurahan_id": "6216102620063006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "69152"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102620063007",
+    "nama": "Tagubang",
+    "nama_singkat_lain": [
+      "Togubang"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "35.26.06.2007",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161026",
+    "kecamatan_id": "621610262006",
+    "kelurahan_id": "6216102620063007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "69152"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102620063008",
+    "nama": "Batobella",
+    "nama_singkat_lain": [
+      "Batobelle"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "35.26.06.2008",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161026",
+    "kecamatan_id": "621610262006",
+    "kelurahan_id": "6216102620063008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "69152"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102620063009",
+    "nama": "Kampak",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "35.26.06.2009",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161026",
+    "kecamatan_id": "621610262006",
+    "kelurahan_id": "6216102620063009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "69152"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102620063010",
+    "nama": "Campor",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "35.26.06.2010",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161026",
+    "kecamatan_id": "621610262006",
+    "kelurahan_id": "6216102620063010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "69152"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102620063011",
+    "nama": "Kompol",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "35.26.06.2011",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161026",
+    "kecamatan_id": "621610262006",
+    "kelurahan_id": "6216102620063011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "69152"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102620063012",
+    "nama": "Tegar Priyah",
+    "nama_singkat_lain": [
+      "Tegerpriyah / Tegarpriyah"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "35.26.06.2012",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161026",
+    "kecamatan_id": "621610262006",
+    "kelurahan_id": "6216102620063012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "69152"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102620063013",
+    "nama": "Banyoneng Dajah",
+    "nama_singkat_lain": [
+      "Bayoneng"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3013",
+    "kode_kemendagri": "35.26.06.2013",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161026",
+    "kecamatan_id": "621610262006",
+    "kelurahan_id": "6216102620063013",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "69152"
+    ],
+    "rukun_warga": null
+  }
+]

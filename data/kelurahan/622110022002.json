@@ -1,0 +1,198 @@
+[
+  {
+    "id": "6221100220023001",
+    "nama": "Rubung Buyung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "62.02.02.2004",
+    "kode_bps": null,
+    "provinsi_id": "6221",
+    "kabupaten_id": "62211002",
+    "kecamatan_id": "622110022002",
+    "kelurahan_id": "6221100220023001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "74354"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6221100220023002",
+    "nama": "Patai",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "62.02.02.2005",
+    "kode_bps": null,
+    "provinsi_id": "6221",
+    "kabupaten_id": "62211002",
+    "kecamatan_id": "622110022002",
+    "kelurahan_id": "6221100220023002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "74354"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6221100220023003",
+    "nama": "Luwuk Ranggan",
+    "nama_singkat_lain": [
+      "Lubuk Ranggan"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "62.02.02.2006",
+    "kode_bps": null,
+    "provinsi_id": "6221",
+    "kabupaten_id": "62211002",
+    "kecamatan_id": "622110022002",
+    "kelurahan_id": "6221100220023003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "74354"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6221100220023004",
+    "nama": "Jemaras",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "62.02.02.2007",
+    "kode_bps": null,
+    "provinsi_id": "6221",
+    "kabupaten_id": "62211002",
+    "kecamatan_id": "622110022002",
+    "kelurahan_id": "6221100220023004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "74354"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6221100220023005",
+    "nama": "Cempaka Mulia Timur",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "62.02.02.2008",
+    "kode_bps": null,
+    "provinsi_id": "6221",
+    "kabupaten_id": "62211002",
+    "kecamatan_id": "622110022002",
+    "kelurahan_id": "6221100220023005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "74354"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6221100220023006",
+    "nama": "Cempaka Mulia Barat",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "62.02.02.2009",
+    "kode_bps": null,
+    "provinsi_id": "6221",
+    "kabupaten_id": "62211002",
+    "kecamatan_id": "622110022002",
+    "kelurahan_id": "6221100220023006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "74354"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6221100220023007",
+    "nama": "Luwuk Bunter",
+    "nama_singkat_lain": [
+      "Lubuk Bunter"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "62.02.02.2010",
+    "kode_bps": null,
+    "provinsi_id": "6221",
+    "kabupaten_id": "62211002",
+    "kecamatan_id": "622110022002",
+    "kelurahan_id": "6221100220023007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "74354"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6221100220023008",
+    "nama": "Sei/Sungai Paring",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "62.02.02.2011",
+    "kode_bps": null,
+    "provinsi_id": "6221",
+    "kabupaten_id": "62211002",
+    "kecamatan_id": "622110022002",
+    "kelurahan_id": "6221100220023008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "74354"
+    ],
+    "rukun_warga": null
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "6236100520043001",
+    "nama": "Megambilis",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "95.05.04.2001",
+    "kode_bps": null,
+    "provinsi_id": "6236",
+    "kabupaten_id": "62361005",
+    "kecamatan_id": "623610052004",
+    "kelurahan_id": "6236100520043001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99075"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6236100520043002",
+    "nama": "Tariko",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "95.05.04.2002",
+    "kode_bps": null,
+    "provinsi_id": "6236",
+    "kabupaten_id": "62361005",
+    "kecamatan_id": "623610052004",
+    "kelurahan_id": "6236100520043002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99075"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6236100520043003",
+    "nama": "Homasan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "95.05.04.2003",
+    "kode_bps": null,
+    "provinsi_id": "6236",
+    "kabupaten_id": "62361005",
+    "kecamatan_id": "623610052004",
+    "kelurahan_id": "6236100520043003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99075"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6236100520043004",
+    "nama": "Higisyam",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "95.05.04.2004",
+    "kode_bps": null,
+    "provinsi_id": "6236",
+    "kabupaten_id": "62361005",
+    "kecamatan_id": "623610052004",
+    "kelurahan_id": "6236100520043004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99075"
+    ],
+    "rukun_warga": null
+  }
+]

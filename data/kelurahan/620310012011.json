@@ -1,0 +1,248 @@
+[
+  {
+    "id": "6203100120113001",
+    "nama": "Tapan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "13.01.11.2001",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031001",
+    "kecamatan_id": "620310012011",
+    "kelurahan_id": "6203100120113001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25672"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100120113002",
+    "nama": "Pasar Tapan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "13.01.11.2002",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031001",
+    "kecamatan_id": "620310012011",
+    "kelurahan_id": "6203100120113002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25672"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100120113003",
+    "nama": "Batang Arah Tapan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "13.01.11.2007",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031001",
+    "kecamatan_id": "620310012011",
+    "kelurahan_id": "6203100120113003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25672"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100120113004",
+    "nama": "Ampang Tulak Tapan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "13.01.11.2008",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031001",
+    "kecamatan_id": "620310012011",
+    "kelurahan_id": "6203100120113004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25672"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100120113005",
+    "nama": "Tanjung Pondok Tapan",
+    "nama_singkat_lain": [
+      "Tanjungpondok Tapan"
+    ],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "13.01.11.2009",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031001",
+    "kecamatan_id": "620310012011",
+    "kelurahan_id": "6203100120113005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25672"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100120113006",
+    "nama": "Batang Betung Tapan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "13.01.11.2010",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031001",
+    "kecamatan_id": "620310012011",
+    "kelurahan_id": "6203100120113006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25672"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100120113007",
+    "nama": "Bukit Buai Tapan",
+    "nama_singkat_lain": [
+      "Bukitbuai Tapan"
+    ],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "13.01.11.2016",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031001",
+    "kecamatan_id": "620310012011",
+    "kelurahan_id": "6203100120113007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25672"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100120113008",
+    "nama": "Riak Danau Tapan",
+    "nama_singkat_lain": [
+      "Riakdanau Tapan"
+    ],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "13.01.11.2017",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031001",
+    "kecamatan_id": "620310012011",
+    "kelurahan_id": "6203100120113008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25672"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100120113009",
+    "nama": "Koto Anau Tapan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "13.01.11.2018",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031001",
+    "kecamatan_id": "620310012011",
+    "kelurahan_id": "6203100120113009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25672"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100120113010",
+    "nama": "Dusun Baru Tapan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "13.01.11.2019",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031001",
+    "kecamatan_id": "620310012011",
+    "kelurahan_id": "6203100120113010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25672"
+    ],
+    "rukun_warga": null
+  }
+]

@@ -1,0 +1,82 @@
+{
+  "route": "/docs/api/kecamatan/",
+  "locales": {
+    "id": {
+      "title": "API Kecamatan / Distrik",
+      "description": "Telusuri kecamatan berdasarkan provinsi dan kabupaten/kota.",
+      "sections": [
+        {
+          "heading": "Parameter daftar",
+          "body": "GET /kecamatan memerlukan provinsi_id (4 digit) dan kabupaten_id (8 digit), keduanya wajib dan konsisten. GET /kecamatan/{id} memakai ID string 12 digit; kedua parameter induk opsional pada detail tetapi harus cocok. Alias /districts menerima province_id dan regency_id."
+        },
+        {
+          "heading": "Contoh relasi aktual",
+          "body": "Snapshot canonical.4: Bakongan, id=\"620110012001\", provinsi_id=\"6201\", kabupaten_id=\"62011001\", jenis=\"kecamatan\". Ambil ID dari respons induk, bukan dari hasil menebak atau menggabungkan kode resmi."
+        },
+        {
+          "heading": "Nomenklatur dan metadata",
+          "body": "Level kecamatan mencakup jenis kecamatan, distrik, kapanewon dan kemantren. Pertahankan nama dan jenis canonical; tampilkan label sesuai bahasa. Metadata seperti luas, kode BPS atau tahun resmi dapat null dan tidak otomatis terverifikasi."
+        },
+        {
+          "heading": "Validasi dan navigasi",
+          "body": "Parent yang hilang, tidak cocok, atau ID pendek seperti 62011001 pada detail kecamatan menghasilkan 400. ID valid yang tidak ada menghasilkan 404. Gunakan ketiga ID dari hasil detail untuk daftar kelurahan."
+        }
+      ]
+    },
+    "en": {
+      "title": "Districts API",
+      "description": "Browse districts by province and regency or city.",
+      "sections": [
+        {
+          "heading": "List parameters",
+          "body": "GET /kecamatan requires both provinsi_id (4 digits) and kabupaten_id (8 digits), with consistent ancestry. GET /kecamatan/{id} uses a 12-digit string; both parent parameters are optional on detail but must match. /districts accepts province_id and regency_id."
+        },
+        {
+          "heading": "Actual hierarchy example",
+          "body": "Snapshot canonical.4: Bakongan, id=\"620110012001\", provinsi_id=\"6201\", kabupaten_id=\"62011001\", jenis=\"kecamatan\". Obtain IDs from parent responses rather than guessing or combining official codes."
+        },
+        {
+          "heading": "Names and metadata",
+          "body": "The kecamatan level supports kecamatan, distrik, kapanewon and kemantren types. Preserve canonical name and type; localize the display label. Area, BPS code or establishment year may be null and are not automatically verified."
+        },
+        {
+          "heading": "Validation and navigation",
+          "body": "Missing or mismatched parents, or a short ID such as 62011001 on district detail, returns 400. A valid absent ID returns 404. Use all three IDs from detail for the village list."
+        }
+      ]
+    },
+    "ar": {
+      "title": "واجهة النواحي",
+      "description": "استعرض النواحي حسب المحافظة والمقاطعة أو المدينة.",
+      "sections": [
+        {
+          "heading": "معاملات القائمة",
+          "body": "يتطلب GET /kecamatan كلا من provinsi_id (أربعة أرقام) وkabupaten_id (ثمانية أرقام) مع توافق التسلسل. يستخدم GET /kecamatan/{id} سلسلة من 12 رقمًا؛ معاملا الأب اختياريان في التفاصيل ويجب تطابقهما. يقبل /districts المعاملين province_id وregency_id."
+        },
+        {
+          "heading": "مثال فعلي للتسلسل",
+          "body": "في canonical.4: Bakongan بمعرف \"620110012001\" وprovinsi_id=\"6201\" وkabupaten_id=\"62011001\" وjenis=\"kecamatan\". خذ المعرفات من استجابات الأب ولا تخمنها أو تركبها من الرموز الرسمية."
+        },
+        {
+          "heading": "المسميات والبيانات الوصفية",
+          "body": "يشمل مستوى kecamatan الأنواع kecamatan وdistrik وkapanewon وkemantren. احتفظ بالاسم والنوع الأصليين وترجم تسمية العرض. قد تكون المساحة أو رمز BPS أو سنة التأسيس null ولا تعد متحققة تلقائيًا."
+        },
+        {
+          "heading": "التحقق والتنقل",
+          "body": "يعيد الأب المفقود أو غير المتطابق أو المعرف القصير مثل 62011001 في تفاصيل الناحية 400. يعيد المعرف الصحيح غير الموجود 404. استخدم المعرفات الثلاثة من التفاصيل لقائمة القرى."
+        }
+      ]
+    }
+  },
+  "examples": [
+    "curl.exe \"http://localhost:3000/api/v1/kecamatan?provinsi_id=6201&kabupaten_id=62011001\"",
+    "curl.exe \"http://localhost:3000/api/v1/kecamatan/620110012001?lang=id\"",
+    "curl.exe \"http://localhost:3000/api/v1/districts?province_id=6201&regency_id=62011001&lang=en\"",
+    "curl.exe -i \"http://localhost:3000/api/v1/kecamatan/62011001\""
+  ],
+  "feature": "api",
+  "apiPrefixes": [
+    "/kecamatan",
+    "/districts"
+  ]
+}

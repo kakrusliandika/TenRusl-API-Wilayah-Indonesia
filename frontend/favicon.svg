@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-labelledby="title">
+  <title id="title">TenRusl Region API</title>
+  <rect x="2" y="2" width="44" height="44" rx="12" fill="#102338"/>
+  <path d="M24 7.5c-8 0-14 6.1-14 13.7 0 9.4 14 19.3 14 19.3s14-9.9 14-19.3C38 13.6 32 7.5 24 7.5Z" fill="#F8FAFC"/>
+  <path d="M24 7.5c-8 0-14 6.1-14 13.7h28C38 13.6 32 7.5 24 7.5Z" fill="#DC2638"/>
+  <path d="M17 21.2 24 16l7 5.2M24 16v12.5" fill="none" stroke="#102338" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="24" cy="16" r="2.5" fill="#F8FAFC" stroke="#102338" stroke-width="1.6"/>
+  <circle cx="17" cy="21.2" r="2.4" fill="#102338"/>
+  <circle cx="31" cy="21.2" r="2.4" fill="#102338"/>
+  <circle cx="24" cy="28.5" r="2.7" fill="#DC2638"/>
+</svg>

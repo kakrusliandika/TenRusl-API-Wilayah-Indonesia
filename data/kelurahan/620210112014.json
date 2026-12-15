@@ -1,0 +1,122 @@
+[
+  {
+    "id": "6202101120143001",
+    "nama": "Silalahi II",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "12.11.14.2001",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021011",
+    "kecamatan_id": "620210112014",
+    "kelurahan_id": "6202101120143001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22280"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202101120143002",
+    "nama": "Silalahi I",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "12.11.14.2002",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021011",
+    "kecamatan_id": "620210112014",
+    "kelurahan_id": "6202101120143002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22280"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202101120143003",
+    "nama": "Paropo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "12.11.14.2003",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021011",
+    "kecamatan_id": "620210112014",
+    "kelurahan_id": "6202101120143003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22280"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202101120143004",
+    "nama": "Silalahi III",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "12.11.14.2004",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021011",
+    "kecamatan_id": "620210112014",
+    "kelurahan_id": "6202101120143004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22280"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202101120143005",
+    "nama": "Paropo I",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "12.11.14.2005",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021011",
+    "kecamatan_id": "620210112014",
+    "kelurahan_id": "6202101120143005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22280"
+    ],
+    "rukun_warga": null
+  }
+]

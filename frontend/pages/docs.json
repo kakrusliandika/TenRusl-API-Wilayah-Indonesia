@@ -1,0 +1,60 @@
+{
+  "route": "/docs/",
+  "locales": {
+    "id": {
+      "title": "Dokumentasi developer",
+      "description": "Panduan terpadu dari permintaan pertama, instalasi dan konfigurasi hingga referensi API dan deployment.",
+      "sections": [
+        {
+          "heading": "Mulai dari dasar",
+          "body": "Ikuti Mulai cepat untuk request pertama. Gunakan Instalasi untuk menyiapkan source checkout dan Konfigurasi untuk membedakan kandidat development dari release production yang disetujui."
+        },
+        {
+          "heading": "Pilih referensi yang tepat",
+          "body": "Referensi API mencakup hierarki wilayah, pencarian, unduhan dan extension. Gunakan pencarian sidebar untuk menemukan topik, serta daftar isi untuk berpindah antarbagian."
+        },
+        {
+          "heading": "Periksa kualitas dan kesiapan",
+          "body": "Baca Data Quality, Security, Deployment dan Testing sebelum release. Kelengkapan struktur tidak membuktikan akurasi seluruh data resmi; status 503 pada extension berarti layanan belum tersedia."
+        }
+      ]
+    },
+    "en": {
+      "title": "Developer documentation",
+      "description": "A unified guide from your first request and installation to API reference and deployment.",
+      "sections": [
+        {
+          "heading": "Start with the essentials",
+          "body": "Follow Quick start for your first request. Use Installation to prepare a source checkout and Configuration to distinguish development candidates from approved production releases."
+        },
+        {
+          "heading": "Choose the right reference",
+          "body": "API reference covers region hierarchy, search, downloads and extensions. Use the sidebar search to find a topic and the table of contents to navigate sections."
+        },
+        {
+          "heading": "Check quality and readiness",
+          "body": "Read Data Quality, Security, Deployment and Testing before release. Structural completeness does not prove official accuracy; a 503 from an extension means the service is unavailable."
+        }
+      ]
+    },
+    "ar": {
+      "title": "وثائق المطورين",
+      "description": "دليل موحد من الطلب الأول والتثبيت والإعداد إلى مرجع الواجهة والنشر.",
+      "sections": [
+        {
+          "heading": "ابدأ بالأساسيات",
+          "body": "اتبع البدء السريع لإرسال الطلب الأول. استخدم التثبيت لإعداد الشيفرة المصدرية والإعداد للتمييز بين مرشح التطوير وإصدار الإنتاج المعتمد."
+        },
+        {
+          "heading": "اختر المرجع المناسب",
+          "body": "يغطي مرجع الواجهة التسلسل الهرمي والبحث والتنزيلات والامتدادات. استخدم بحث الشريط الجانبي للعثور على موضوع وفهرس المحتويات للتنقل بين الأقسام."
+        },
+        {
+          "heading": "تحقق من الجودة والجاهزية",
+          "body": "راجع جودة البيانات والأمان والنشر والاختبار قبل الإصدار. اكتمال البنية لا يثبت الدقة الرسمية؛ وتعني استجابة 503 من الامتداد أن الخدمة غير متاحة."
+        }
+      ]
+    }
+  },
+  "feature": "directory"
+}

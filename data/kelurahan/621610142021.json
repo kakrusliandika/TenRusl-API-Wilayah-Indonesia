@@ -1,0 +1,372 @@
+[
+  {
+    "id": "6216101420213001",
+    "nama": "Sanganom",
+    "nama_singkat_lain": [
+      "Sang Anom"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "35.14.21.2001",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161014",
+    "kecamatan_id": "621610142021",
+    "kelurahan_id": "6216101420213001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67185"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101420213002",
+    "nama": "Sebalong",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "35.14.21.2002",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161014",
+    "kecamatan_id": "621610142021",
+    "kelurahan_id": "6216101420213002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67185"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101420213003",
+    "nama": "Wotgalih",
+    "nama_singkat_lain": [
+      "Wot Galih"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "35.14.21.2003",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161014",
+    "kecamatan_id": "621610142021",
+    "kelurahan_id": "6216101420213003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67185"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101420213004",
+    "nama": "Watestani",
+    "nama_singkat_lain": [
+      "Wates Tani"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "35.14.21.2004",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161014",
+    "kecamatan_id": "621610142021",
+    "kelurahan_id": "6216101420213004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67185"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101420213005",
+    "nama": "Nguling",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "35.14.21.2005",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161014",
+    "kecamatan_id": "621610142021",
+    "kelurahan_id": "6216101420213005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67185"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101420213006",
+    "nama": "Sedarum",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "35.14.21.2006",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161014",
+    "kecamatan_id": "621610142021",
+    "kelurahan_id": "6216101420213006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67185"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101420213007",
+    "nama": "Dandanggendis",
+    "nama_singkat_lain": [
+      "Dandang Gendis"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "35.14.21.2007",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161014",
+    "kecamatan_id": "621610142021",
+    "kelurahan_id": "6216101420213007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67185"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101420213008",
+    "nama": "Sumberanyar",
+    "nama_singkat_lain": [
+      "Sumber Anyar"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "35.14.21.2008",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161014",
+    "kecamatan_id": "621610142021",
+    "kelurahan_id": "6216101420213008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67185"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101420213009",
+    "nama": "Sudimulyo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "35.14.21.2009",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161014",
+    "kecamatan_id": "621610142021",
+    "kelurahan_id": "6216101420213009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67185"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101420213010",
+    "nama": "Penunggul",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "35.14.21.2010",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161014",
+    "kecamatan_id": "621610142021",
+    "kelurahan_id": "6216101420213010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67185"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101420213011",
+    "nama": "Mlaten",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "35.14.21.2011",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161014",
+    "kecamatan_id": "621610142021",
+    "kelurahan_id": "6216101420213011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67185"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101420213012",
+    "nama": "Kedawang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "35.14.21.2012",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161014",
+    "kecamatan_id": "621610142021",
+    "kelurahan_id": "6216101420213012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67185"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101420213013",
+    "nama": "Randuati",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3013",
+    "kode_kemendagri": "35.14.21.2013",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161014",
+    "kecamatan_id": "621610142021",
+    "kelurahan_id": "6216101420213013",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67185"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101420213014",
+    "nama": "Kapasan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3014",
+    "kode_kemendagri": "35.14.21.2014",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161014",
+    "kecamatan_id": "621610142021",
+    "kelurahan_id": "6216101420213014",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67185"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216101420213015",
+    "nama": "Watuprapat",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3015",
+    "kode_kemendagri": "35.14.21.2015",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161014",
+    "kecamatan_id": "621610142021",
+    "kelurahan_id": "6216101420213015",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67185"
+    ],
+    "rukun_warga": null
+  }
+]

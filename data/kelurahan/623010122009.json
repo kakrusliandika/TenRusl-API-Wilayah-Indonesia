@@ -1,0 +1,222 @@
+[
+  {
+    "id": "6230101220093001",
+    "nama": "Malalayang Satu",
+    "nama_singkat_lain": [
+      "I"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "71.71.09.1001",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301012",
+    "kecamatan_id": "623010122009",
+    "kelurahan_id": "6230101220093001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95162"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230101220093002",
+    "nama": "Bahu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "71.71.09.1002",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301012",
+    "kecamatan_id": "623010122009",
+    "kelurahan_id": "6230101220093002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95115"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230101220093003",
+    "nama": "Kleak",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "71.71.09.1003",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301012",
+    "kecamatan_id": "623010122009",
+    "kelurahan_id": "6230101220093003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95115"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230101220093004",
+    "nama": "Batu Kota",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "71.71.09.1004",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301012",
+    "kecamatan_id": "623010122009",
+    "kelurahan_id": "6230101220093004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95163"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230101220093005",
+    "nama": "Malalayang Satu Timur",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "71.71.09.1005",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301012",
+    "kecamatan_id": "623010122009",
+    "kelurahan_id": "6230101220093005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95163"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230101220093006",
+    "nama": "Malalayang Satu Barat",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "71.71.09.1006",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301012",
+    "kecamatan_id": "623010122009",
+    "kelurahan_id": "6230101220093006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95163"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230101220093007",
+    "nama": "Malalayang Dua",
+    "nama_singkat_lain": [
+      "II"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "71.71.09.1007",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301012",
+    "kecamatan_id": "623010122009",
+    "kelurahan_id": "6230101220093007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95163"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230101220093008",
+    "nama": "Winangun Satu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "71.71.09.1008",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301012",
+    "kecamatan_id": "623010122009",
+    "kelurahan_id": "6230101220093008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95161"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230101220093009",
+    "nama": "Winangun Dua",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "71.71.09.1009",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301012",
+    "kecamatan_id": "623010122009",
+    "kelurahan_id": "6230101220093009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95161"
+    ],
+    "rukun_warga": null
+  }
+]

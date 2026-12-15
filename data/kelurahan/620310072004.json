@@ -1,0 +1,98 @@
+[
+  {
+    "id": "6203100720043001",
+    "nama": "Tj. Haro Sikabu-kabu Pd. Panjang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "13.07.04.2001",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031007",
+    "kecamatan_id": "620310072004",
+    "kelurahan_id": "6203100720043001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "26261"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100720043002",
+    "nama": "Mungo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "13.07.04.2002",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031007",
+    "kecamatan_id": "620310072004",
+    "kelurahan_id": "6203100720043002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "26261"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100720043003",
+    "nama": "Sungai Kamuyang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "13.07.04.2003",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031007",
+    "kecamatan_id": "620310072004",
+    "kelurahan_id": "6203100720043003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "26261"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100720043004",
+    "nama": "Andaleh",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "13.07.04.2004",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031007",
+    "kecamatan_id": "620310072004",
+    "kelurahan_id": "6203100720043004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "26261"
+    ],
+    "rukun_warga": null
+  }
+]

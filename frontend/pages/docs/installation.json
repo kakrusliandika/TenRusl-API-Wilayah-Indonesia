@@ -1,0 +1,81 @@
+{
+  "route": "/docs/installation/",
+  "locales": {
+    "id": {
+      "title": "Instalasi",
+      "description": "Setup reproducible dari source checkout, tanpa public/ atau dist/ yang sudah dibangun.",
+      "sections": [
+        {
+          "heading": "1. Persyaratan",
+          "body": "Gunakan Git, Node.js >=24.0.0 <25 dan npm >=11.0.0 <13. Install dependency dari package-lock.json tanpa force. Pastikan ruang disk cukup untuk snapshot dan staging."
+        },
+        {
+          "heading": "2. Clone dan environment",
+          "body": "Clone repository dan jalankan npm ci. Salin template hanya jika .env belum ada; konfigurasi development, bukan production. Variabel environment shell yang sudah terisi mengalahkan nilai .env."
+        },
+        {
+          "heading": "3. Generate frontend dan kandidat lokal",
+          "body": "Validasi canonical data/ lalu generate public/ dari frontend/. Jalankan publikasi lokal kandidat hanya jika direktori versi belum ada; versi immutable tidak boleh ditimpa. Opsi allow-local-checksum hanya untuk development/test, bukan approval production. Bila versi sudah ada, langsung validasi; mismatch harus diinvestigasi."
+        },
+        {
+          "heading": "4. Jalankan dan validasi",
+          "body": "Setelah kandidat valid, jalankan npm run dev dan cek /api/v1/health. npm run build membangun frontend dan output TypeScript Node/Worker; npm run start menggunakan output Node. Jalankan lint, typecheck dan test sebelum release."
+        }
+      ]
+    },
+    "en": {
+      "title": "Installation",
+      "description": "Reproducible setup from a source checkout, without prebuilt public/ or dist/.",
+      "sections": [
+        {
+          "heading": "1. Requirements",
+          "body": "Use Git, Node.js >=24.0.0 <25 and npm >=11.0.0 <13. Install dependencies from package-lock.json without force. Reserve disk space for the snapshot and staging."
+        },
+        {
+          "heading": "2. Clone and environment",
+          "body": "Clone the repository and run npm ci. Copy the template only if .env does not exist; configure development, not production. Existing shell environment variables take precedence over .env."
+        },
+        {
+          "heading": "3. Generate frontend and local candidate",
+          "body": "Validate canonical data/ and generate public/ from frontend/. Publish a local candidate only when its version directory does not exist; immutable versions must not be overwritten. The allow-local-checksum option is for development/test, not production approval. Validate an existing version; investigate any mismatch."
+        },
+        {
+          "heading": "4. Run and validate",
+          "body": "After candidate validation, run npm run dev and check /api/v1/health. npm run build builds the frontend and Node/Worker TypeScript outputs; npm run start uses the Node output. Run lint, typecheck and tests before release."
+        }
+      ]
+    },
+    "ar": {
+      "title": "التثبيت",
+      "description": "إعداد قابل لإعادة الإنتاج من الشيفرة المصدرية دون public/ أو dist/ مسبقة البناء.",
+      "sections": [
+        {
+          "heading": "١. المتطلبات",
+          "body": "استخدم Git وNode.js >=24.0.0 <25 وnpm >=11.0.0 <13. ثبّت التبعيات من package-lock.json دون فرض، ووفّر مساحة للنسخة وملفات التجهيز."
+        },
+        {
+          "heading": "٢. الاستنساخ والبيئة",
+          "body": "استنسخ المستودع وشغّل npm ci. انسخ القالب فقط إذا لم يوجد .env، واضبط التطوير لا الإنتاج. تتقدم متغيرات بيئة الطرفية على قيم .env."
+        },
+        {
+          "heading": "٣. أنشئ الواجهة والمرشح المحلي",
+          "body": "تحقق من data/ الأصلية ثم أنشئ public/ من frontend/. انشر المرشح المحلي فقط إذا لم يوجد مجلد الإصدار؛ لا يجوز الكتابة فوق الإصدارات الثابتة. خيار allow-local-checksum للتطوير والاختبار فقط وليس موافقة إنتاج. تحقق من الإصدار الموجود وافحص أي عدم تطابق."
+        },
+        {
+          "heading": "٤. التشغيل والتحقق",
+          "body": "بعد التحقق من المرشح، شغّل npm run dev وافحص /api/v1/health. يبني npm run build الواجهة ومخرجات TypeScript لـ Node وWorker؛ ويستخدم npm run start مخرجات Node. شغّل الفحص وفحص الأنواع والاختبارات قبل الإصدار."
+        }
+      ]
+    }
+  },
+  "examples": [
+    "git clone https://github.com/kakrusliandika/TenRusl-API-Wilayah-Indonesia.git\ncd TenRusl-API-Wilayah-Indonesia\nnode -v\nnpm -v\nnpm ci --include=dev --strict-peer-deps --engine-strict --strict-allow-scripts --legacy-peer-deps=false --force=false",
+    "# Bash (fresh checkout)\n[ -f .env ] || cp .env.example .env\nexport NODE_ENV=development\nexport TENRUSL_DATA_VERSION=v1.0.1-canonical.5\nunset TENRUSL_RELEASE_CHECKSUM_SHA256",
+    "# PowerShell (fresh checkout)\nif (-not (Test-Path .env)) { Copy-Item .env.example .env }\n$env:NODE_ENV = \"development\"\n$env:TENRUSL_DATA_VERSION = \"v1.0.1-canonical.5\"\nRemove-Item Env:TENRUSL_RELEASE_CHECKSUM_SHA256 -ErrorAction SilentlyContinue",
+    "npm run validate:canonical\nnpm run frontend:build",
+    "# Bash (development only)\nif [ ! -e public/data/v1.0.1-canonical.5 ]; then\n  npm run data:publish -- --version v1.0.1-canonical.5 --compatibility-verified --allow-local-checksum\nfi\nnpm run data:validate-shards -- --version v1.0.1-canonical.5",
+    "# PowerShell (development only)\nif (-not (Test-Path public/data/v1.0.1-canonical.5)) {\n  npm run data:publish -- --version v1.0.1-canonical.5 --compatibility-verified --allow-local-checksum\n  if ($LASTEXITCODE -ne 0) { throw \"Candidate build failed\" }\n}\nnpm run data:validate-shards -- --version v1.0.1-canonical.5",
+    "npm run dev",
+    "npm run lint\nnpm run typecheck\nnpm run build\nnpm run test"
+  ]
+}

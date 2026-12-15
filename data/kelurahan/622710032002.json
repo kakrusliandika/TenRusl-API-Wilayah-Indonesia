@@ -1,0 +1,324 @@
+[
+  {
+    "id": "6227100320023001",
+    "nama": "Kembayang",
+    "nama_singkat_lain": [
+      "Kambayang"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "72.03.06.2001",
+    "kode_bps": null,
+    "provinsi_id": "6227",
+    "kabupaten_id": "62271003",
+    "kecamatan_id": "622710032002",
+    "kelurahan_id": "6227100320023001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "94356"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6227100320023002",
+    "nama": "Talaga",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "72.03.06.2002",
+    "kode_bps": null,
+    "provinsi_id": "6227",
+    "kabupaten_id": "62271003",
+    "kecamatan_id": "622710032002",
+    "kelurahan_id": "6227100320023002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "94356"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6227100320023003",
+    "nama": "Sabang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "72.03.06.2003",
+    "kode_bps": null,
+    "provinsi_id": "6227",
+    "kabupaten_id": "62271003",
+    "kecamatan_id": "622710032002",
+    "kelurahan_id": "6227100320023003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "94356"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6227100320023004",
+    "nama": "Sioyong",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "72.03.06.2004",
+    "kode_bps": null,
+    "provinsi_id": "6227",
+    "kabupaten_id": "62271003",
+    "kecamatan_id": "622710032002",
+    "kelurahan_id": "6227100320023004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "94356"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6227100320023005",
+    "nama": "Pani'i",
+    "nama_singkat_lain": [
+      "Panii"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "72.03.06.2005",
+    "kode_bps": null,
+    "provinsi_id": "6227",
+    "kabupaten_id": "62271003",
+    "kecamatan_id": "622710032002",
+    "kelurahan_id": "6227100320023005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "94356"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6227100320023006",
+    "nama": "Ponggerang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "72.03.06.2006",
+    "kode_bps": null,
+    "provinsi_id": "6227",
+    "kabupaten_id": "62271003",
+    "kecamatan_id": "622710032002",
+    "kelurahan_id": "6227100320023006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "94356"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6227100320023007",
+    "nama": "Rerang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "72.03.06.2007",
+    "kode_bps": null,
+    "provinsi_id": "6227",
+    "kabupaten_id": "62271003",
+    "kecamatan_id": "622710032002",
+    "kelurahan_id": "6227100320023007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "94356"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6227100320023008",
+    "nama": "Budi Mukti",
+    "nama_singkat_lain": [
+      "Budimukti"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "72.03.06.2009",
+    "kode_bps": null,
+    "provinsi_id": "6227",
+    "kabupaten_id": "62271003",
+    "kecamatan_id": "622710032002",
+    "kelurahan_id": "6227100320023008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "94356"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6227100320023009",
+    "nama": "Lembah Mukti",
+    "nama_singkat_lain": [
+      "Lemba Mukti"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "72.03.06.2010",
+    "kode_bps": null,
+    "provinsi_id": "6227",
+    "kabupaten_id": "62271003",
+    "kecamatan_id": "622710032002",
+    "kelurahan_id": "6227100320023009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "94356"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6227100320023010",
+    "nama": "Malonas",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "72.03.06.2011",
+    "kode_bps": null,
+    "provinsi_id": "6227",
+    "kabupaten_id": "62271003",
+    "kecamatan_id": "622710032002",
+    "kelurahan_id": "6227100320023010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "94356"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6227100320023011",
+    "nama": "Parisan Agung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "72.03.06.2013",
+    "kode_bps": null,
+    "provinsi_id": "6227",
+    "kabupaten_id": "62271003",
+    "kecamatan_id": "622710032002",
+    "kelurahan_id": "6227100320023011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "94356"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6227100320023012",
+    "nama": "Karya Mukti",
+    "nama_singkat_lain": [
+      "Karyamukti"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "72.03.06.2014",
+    "kode_bps": null,
+    "provinsi_id": "6227",
+    "kabupaten_id": "62271003",
+    "kecamatan_id": "622710032002",
+    "kelurahan_id": "6227100320023012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "94356"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6227100320023013",
+    "nama": "Long",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3013",
+    "kode_kemendagri": "72.03.06.2015",
+    "kode_bps": null,
+    "provinsi_id": "6227",
+    "kabupaten_id": "62271003",
+    "kecamatan_id": "622710032002",
+    "kelurahan_id": "6227100320023013",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "94356"
+    ],
+    "rukun_warga": null
+  }
+]

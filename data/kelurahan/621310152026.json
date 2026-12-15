@@ -1,0 +1,198 @@
+[
+  {
+    "id": "6213101520263001",
+    "nama": "Karawang Wetan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "32.15.26.1001",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131015",
+    "kecamatan_id": "621310152026",
+    "kelurahan_id": "6213101520263001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "41314"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101520263002",
+    "nama": "Adiarsa Timur",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "32.15.26.1002",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131015",
+    "kecamatan_id": "621310152026",
+    "kelurahan_id": "6213101520263002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "41314"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101520263003",
+    "nama": "Palumbonsari",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "32.15.26.1003",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131015",
+    "kecamatan_id": "621310152026",
+    "kelurahan_id": "6213101520263003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "41314"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101520263004",
+    "nama": "Plawad",
+    "nama_singkat_lain": [
+      "Palawad"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "32.15.26.1004",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131015",
+    "kecamatan_id": "621310152026",
+    "kelurahan_id": "6213101520263004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "41314"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101520263005",
+    "nama": "Margasari",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "32.15.26.2005",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131015",
+    "kecamatan_id": "621310152026",
+    "kelurahan_id": "6213101520263005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "41313"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101520263006",
+    "nama": "Warungbambu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "32.15.26.2006",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131015",
+    "kecamatan_id": "621310152026",
+    "kelurahan_id": "6213101520263006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "41313"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101520263007",
+    "nama": "Kondangjaya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "32.15.26.2007",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131015",
+    "kecamatan_id": "621310152026",
+    "kelurahan_id": "6213101520263007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "41313"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101520263008",
+    "nama": "Tegal Sawah",
+    "nama_singkat_lain": [
+      "Tegalsawah"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "32.15.26.2008",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131015",
+    "kecamatan_id": "621310152026",
+    "kelurahan_id": "6213101520263008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "41314"
+    ],
+    "rukun_warga": null
+  }
+]

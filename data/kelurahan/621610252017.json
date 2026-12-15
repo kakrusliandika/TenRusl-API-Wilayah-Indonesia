@@ -1,0 +1,424 @@
+[
+  {
+    "id": "6216102520173001",
+    "nama": "Dekatagung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "35.25.17.2001",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161025",
+    "kecamatan_id": "621610252017",
+    "kelurahan_id": "6216102520173001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "61181"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102520173002",
+    "nama": "Kumalasa",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "35.25.17.2002",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161025",
+    "kecamatan_id": "621610252017",
+    "kelurahan_id": "6216102520173002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "61181"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102520173003",
+    "nama": "Suwari",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "35.25.17.2003",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161025",
+    "kecamatan_id": "621610252017",
+    "kelurahan_id": "6216102520173003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "61181"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102520173004",
+    "nama": "Pudakitbarat",
+    "nama_singkat_lain": [
+      "Pudakit Barat"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "35.25.17.2004",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161025",
+    "kecamatan_id": "621610252017",
+    "kelurahan_id": "6216102520173004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "61181"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102520173005",
+    "nama": "Pudakittimur",
+    "nama_singkat_lain": [
+      "Pudakit Timur"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "35.25.17.2005",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161025",
+    "kecamatan_id": "621610252017",
+    "kelurahan_id": "6216102520173005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "61181"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102520173006",
+    "nama": "Lebak",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "35.25.17.2006",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161025",
+    "kecamatan_id": "621610252017",
+    "kelurahan_id": "6216102520173006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "61181"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102520173007",
+    "nama": "Bululanjang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "35.25.17.2007",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161025",
+    "kecamatan_id": "621610252017",
+    "kelurahan_id": "6216102520173007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "61181"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102520173008",
+    "nama": "Patarselamat",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "35.25.17.2008",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161025",
+    "kecamatan_id": "621610252017",
+    "kelurahan_id": "6216102520173008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "61181"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102520173009",
+    "nama": "Kotakusuma",
+    "nama_singkat_lain": [
+      "Kota Kusuma"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "35.25.17.2009",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161025",
+    "kecamatan_id": "621610252017",
+    "kelurahan_id": "6216102520173009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "61181"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102520173010",
+    "nama": "Sungaiteluk",
+    "nama_singkat_lain": [
+      "Sungai Teluk"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "35.25.17.2010",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161025",
+    "kecamatan_id": "621610252017",
+    "kelurahan_id": "6216102520173010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "61181"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102520173011",
+    "nama": "Gunungteguh",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "35.25.17.2011",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161025",
+    "kecamatan_id": "621610252017",
+    "kelurahan_id": "6216102520173011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "61181"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102520173012",
+    "nama": "Sawahmulya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "35.25.17.2012",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161025",
+    "kecamatan_id": "621610252017",
+    "kelurahan_id": "6216102520173012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "61181"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102520173013",
+    "nama": "Sungairujing",
+    "nama_singkat_lain": [
+      "Sungai Rujing"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3013",
+    "kode_kemendagri": "35.25.17.2013",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161025",
+    "kecamatan_id": "621610252017",
+    "kelurahan_id": "6216102520173013",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "61181"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102520173014",
+    "nama": "Balikterus",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3014",
+    "kode_kemendagri": "35.25.17.2014",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161025",
+    "kecamatan_id": "621610252017",
+    "kelurahan_id": "6216102520173014",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "61181"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102520173015",
+    "nama": "Kebontelukdalam",
+    "nama_singkat_lain": [
+      "Kebon Teluk Dalam"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3015",
+    "kode_kemendagri": "35.25.17.2015",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161025",
+    "kecamatan_id": "621610252017",
+    "kelurahan_id": "6216102520173015",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "61181"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102520173016",
+    "nama": "Sidogedungbatu",
+    "nama_singkat_lain": [
+      "Sidogedung Batu"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3016",
+    "kode_kemendagri": "35.25.17.2016",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161025",
+    "kecamatan_id": "621610252017",
+    "kelurahan_id": "6216102520173016",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "61181"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102520173017",
+    "nama": "Daun",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3017",
+    "kode_kemendagri": "35.25.17.2017",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161025",
+    "kecamatan_id": "621610252017",
+    "kelurahan_id": "6216102520173017",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "61181"
+    ],
+    "rukun_warga": null
+  }
+]

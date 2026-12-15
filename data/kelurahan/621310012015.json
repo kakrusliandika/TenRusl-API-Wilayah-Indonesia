@@ -1,0 +1,324 @@
+[
+  {
+    "id": "6213100120153001",
+    "nama": "Ciampea",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "32.01.15.2001",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131001",
+    "kecamatan_id": "621310012015",
+    "kelurahan_id": "6213100120153001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16620"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100120153002",
+    "nama": "Cinangka",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "32.01.15.2002",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131001",
+    "kecamatan_id": "621310012015",
+    "kelurahan_id": "6213100120153002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16620"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100120153003",
+    "nama": "Cihideungudik",
+    "nama_singkat_lain": [
+      "Cihideung Udik"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "32.01.15.2003",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131001",
+    "kecamatan_id": "621310012015",
+    "kelurahan_id": "6213100120153003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16620"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100120153004",
+    "nama": "Bojongjengkol",
+    "nama_singkat_lain": [
+      "Bojong Jengkol"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "32.01.15.2004",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131001",
+    "kecamatan_id": "621310012015",
+    "kelurahan_id": "6213100120153004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16620"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100120153005",
+    "nama": "Tegalwaru",
+    "nama_singkat_lain": [
+      "Tegal Waru"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "32.01.15.2005",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131001",
+    "kecamatan_id": "621310012015",
+    "kelurahan_id": "6213100120153005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16620"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100120153006",
+    "nama": "Cibuntu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "32.01.15.2006",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131001",
+    "kecamatan_id": "621310012015",
+    "kelurahan_id": "6213100120153006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16620"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100120153007",
+    "nama": "Cicadas",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "32.01.15.2007",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131001",
+    "kecamatan_id": "621310012015",
+    "kelurahan_id": "6213100120153007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16620"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100120153008",
+    "nama": "Cibadak",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "32.01.15.2008",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131001",
+    "kecamatan_id": "621310012015",
+    "kelurahan_id": "6213100120153008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16620"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100120153009",
+    "nama": "Bojongrangkas",
+    "nama_singkat_lain": [
+      "Bojong Rangkas"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "32.01.15.2009",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131001",
+    "kecamatan_id": "621310012015",
+    "kelurahan_id": "6213100120153009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16620"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100120153010",
+    "nama": "Cihideunghilir",
+    "nama_singkat_lain": [
+      "Cihideung Ilir"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "32.01.15.2010",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131001",
+    "kecamatan_id": "621310012015",
+    "kelurahan_id": "6213100120153010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16620"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100120153011",
+    "nama": "Cibanteng",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "32.01.15.2011",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131001",
+    "kecamatan_id": "621310012015",
+    "kelurahan_id": "6213100120153011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16620"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100120153012",
+    "nama": "Benteng",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "32.01.15.2012",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131001",
+    "kecamatan_id": "621310012015",
+    "kelurahan_id": "6213100120153012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16620"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100120153013",
+    "nama": "Ciampea Udik",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3013",
+    "kode_kemendagri": "32.01.15.2013",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131001",
+    "kecamatan_id": "621310012015",
+    "kelurahan_id": "6213100120153013",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "16620"
+    ],
+    "rukun_warga": null
+  }
+]

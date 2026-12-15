@@ -1,0 +1,172 @@
+[
+  {
+    "id": "6203101220063001",
+    "nama": "Muaro Kiawai",
+    "nama_singkat_lain": [
+      "Muaro Kiawi"
+    ],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "13.12.06.2001",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031012",
+    "kecamatan_id": "620310122006",
+    "kelurahan_id": "6203101220063001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "26571"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203101220063002",
+    "nama": "Rabi Jonggor",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "13.12.06.2002",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031012",
+    "kecamatan_id": "620310122006",
+    "kelurahan_id": "6203101220063002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "26571"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203101220063003",
+    "nama": "Seberang Kenaikan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "13.12.06.2003",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031012",
+    "kecamatan_id": "620310122006",
+    "kelurahan_id": "6203101220063003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "26571"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203101220063004",
+    "nama": "Bahoras",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "13.12.06.2004",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031012",
+    "kecamatan_id": "620310122006",
+    "kelurahan_id": "6203101220063004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "26571"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203101220063005",
+    "nama": "Ranah Sungai Magelang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "13.12.06.2005",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031012",
+    "kecamatan_id": "620310122006",
+    "kelurahan_id": "6203101220063005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "26571"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203101220063006",
+    "nama": "Muaro Kiawai Barat",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "13.12.06.2006",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031012",
+    "kecamatan_id": "620310122006",
+    "kelurahan_id": "6203101220063006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "26571"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203101220063007",
+    "nama": "Muaro Kiawai Hilir",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "13.12.06.2007",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031012",
+    "kecamatan_id": "620310122006",
+    "kelurahan_id": "6203101220063007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "26571"
+    ],
+    "rukun_warga": null
+  }
+]

@@ -1,0 +1,90 @@
+{
+  "route": "/docs/testing/",
+  "locales": {
+    "id": {
+      "title": "Pengujian",
+      "description": "Pisahkan gate lokal, browser, performa dan deployment; laporkan hasil berdasarkan bukti.",
+      "sections": [
+        {
+          "heading": "Toolchain dan clean build",
+          "body": "Gunakan Node 24 dan npm 11–12 sesuai engines, npm ci dengan lockfile dan tanpa bypass. Bangun frontend dari source, jalankan frontend:check yang read-only, lint dan typecheck. npm run build mengompilasi Node dan Worker. Validasi ulang ID, kode, relasi dan shard pada versi yang sedang diuji."
+        },
+        {
+          "heading": "Unit dan integration",
+          "body": "npm run test menjalankan Vitest; test:api, test:headers, test:security, test:cache, test:data, test:shards dan test:i18n memfokuskan kontrak. Uji malformed input, parent mismatch, CSP, CORS, ETag/304, rate limit, symlink, digest dan cancellation. test:coverage mengukur cakupan; bandingkan laporan dengan threshold vitest.config.ts, jangan menebak persentase."
+        },
+        {
+          "heading": "Browser dan accessibility",
+          "body": "test:browser menggunakan Python Playwright dengan Chromium, Firefox dan WebKit. Pasang requirements dari playwright==1.57.0 dan browser yang sesuai; atur TENRUSL_BROWSER_PYTHON bila perlu. Uji semua 28 route, ID/EN/AR, RTL, tema light/dark/system, viewport kecil hingga desktop, keyboard, focus, dropdown, overflow, unduhan dan 404. Simulasi DOM bukan pengganti native browser."
+        },
+        {
+          "heading": "Performance dan native",
+          "body": "test:load menguji target loopback atau staging yang diizinkan dengan --origin, --version dan --authorize-load untuk target remote; ukur p50/p95/p99, error, 429 dan transfer integrity bila --downloads digunakan. verify:native mencakup gate runtime/provider yang tersedia; jangan melakukan stress test tanpa izin. Metrik CPU/RSS client benchmark bukan penggunaan memori server."
+        },
+        {
+          "heading": "Acceptance dan evidence",
+          "body": "PASS hanya jika gate benar-benar berhasil; FAIL jika eksekusi gagal; BLOCKED jika tool, credential, browser atau evidence tidak tersedia. Pada quality gate, exit 0/1/2 berarti PASS/FAIL/BLOCKED. Catat versi toolchain, release/pin, scope, waktu dan laporan; hasil lokal tidak mengesahkan live deployment atau akurasi resmi dataset."
+        }
+      ]
+    },
+    "en": {
+      "title": "Testing",
+      "description": "Separate local, browser, performance and deployment gates; report evidence-based results.",
+      "sections": [
+        {
+          "heading": "Toolchain and clean build",
+          "body": "Use Node 24 and npm 11–12 per engines, npm ci with the lockfile and no bypass. Build frontend from source, run read-only frontend:check, lint and typecheck. npm run build compiles Node and Worker. Revalidate IDs, codes, relations and shards for the tested version."
+        },
+        {
+          "heading": "Unit and integration",
+          "body": "npm run test runs Vitest; test:api, test:headers, test:security, test:cache, test:data, test:shards and test:i18n focus on contracts. Test malformed input, parent mismatch, CSP, CORS, ETag/304, rate limits, symlinks, digests and cancellation. test:coverage measures coverage; compare the report with thresholds in vitest.config.ts, never guess percentages."
+        },
+        {
+          "heading": "Browser and accessibility",
+          "body": "test:browser uses Python Playwright with Chromium, Firefox and WebKit. Install requirements from playwright==1.57.0 and matching browsers; configure TENRUSL_BROWSER_PYTHON if needed. Test all 28 routes, ID/EN/AR, RTL, light/dark/system, small to desktop viewports, keyboard, focus, dropdowns, overflow, downloads and 404. DOM simulation is not native browser testing."
+        },
+        {
+          "heading": "Performance and native",
+          "body": "test:load exercises a loopback or authorized staging target using --origin, --version and --authorize-load for remote targets; measure p50/p95/p99, errors, 429 and transfer integrity when --downloads is enabled. verify:native covers available runtime/provider gates; never stress test without permission. Benchmark client CPU/RSS is not server memory usage."
+        },
+        {
+          "heading": "Acceptance and evidence",
+          "body": "PASS only when a gate succeeds; FAIL when execution fails; BLOCKED when tools, credentials, browsers or evidence are unavailable. Quality gate exits 0/1/2 mean PASS/FAIL/BLOCKED. Record toolchain versions, release/pin, scope, time and reports; local results do not approve live deployment or official dataset accuracy."
+        }
+      ]
+    },
+    "ar": {
+      "title": "الاختبارات",
+      "description": "افصل بوابات الاختبار المحلي والمتصفح والأداء والنشر وأبلغ بالنتائج المدعومة بالأدلة.",
+      "sections": [
+        {
+          "heading": "سلسلة الأدوات والبناء النظيف",
+          "body": "استخدم Node 24 وnpm 11–12 حسب engines وnpm ci مع ملف القفل دون تجاوز. ابنِ الواجهة من المصدر وشغّل frontend:check للقراءة فقط ثم lint وtypecheck. يترجم npm run build لـ Node وWorker. أعد التحقق من المعرّفات والرموز والعلاقات والأجزاء للإصدار المختبَر."
+        },
+        {
+          "heading": "الوحدات والتكامل",
+          "body": "يشغّل npm run test أداة Vitest وتركز test:api وtest:headers وtest:security وtest:cache وtest:data وtest:shards وtest:i18n على العقود. اختبر المدخلات الخاطئة والأصل غير المطابق وCSP وCORS وETag/304 والحدود والروابط الرمزية والبصمات والإلغاء. يقيس test:coverage التغطية؛ قارن التقرير بالحدود في vitest.config.ts ولا تخمّن النسب."
+        },
+        {
+          "heading": "المتصفح وإمكانية الوصول",
+          "body": "يستخدم test:browser برنامج Python Playwright مع Chromium وFirefox وWebKit. ثبّت متطلبات playwright==1.57.0 والمتصفحات المطابقة واضبط TENRUSL_BROWSER_PYTHON عند الحاجة. اختبر المسارات 28 واللغات ID/EN/AR وRTL والسمات وأحجام العرض ولوحة المفاتيح والتركيز والقوائم والتجاوز والتنزيلات و404. محاكاة DOM لا تحل محل المتصفح الأصلي."
+        },
+        {
+          "heading": "الأداء والبيئات الأصلية",
+          "body": "يختبر test:load هدفًا محليًا أو تجهيزًا مصرحًا به باستخدام --origin و--version و--authorize-load للأهداف البعيدة؛ قس p50/p95/p99 والأخطاء و429 وسلامة النقل عند تفعيل --downloads. يغطي verify:native بوابات البيئات والمزودين المتاحة؛ لا تختبر الضغط دون إذن. CPU/RSS لعميل القياس ليس ذاكرة الخادم."
+        },
+        {
+          "heading": "القبول والأدلة",
+          "body": "تستخدم PASS عند نجاح البوابة فعليًا وFAIL عند فشل التنفيذ وBLOCKED عند غياب الأدوات أو الاعتماد أو المتصفح أو الأدلة. رموز الخروج 0/1/2 لبوابة الجودة تعني PASS/FAIL/BLOCKED. سجّل نسخ الأدوات والإصدار والبصمة والنطاق والوقت والتقارير؛ لا تعتمد النتائج المحلية النشر الحي أو الدقة الرسمية."
+        }
+      ]
+    }
+  },
+  "examples": [
+    "npm run frontend:build\nnpm run frontend:check\nnpm run lint\nnpm run typecheck\nnpm run build",
+    "npm run validate:canonical\nnpm run data:validate-shards\nnode --test scripts/publish-release-safe.selftest.mjs",
+    "npm run test\nnpm run test:coverage",
+    "python -m pip install playwright==1.57.0\npython -m playwright install chromium firefox webkit\nnpm run test:browser",
+    "npm run check:secrets\nnpm run check:dependencies\nnpm run check:filesize\nnpm run check:deployment\nnpm run quality-gate\nnpm run verify:native"
+  ]
+}

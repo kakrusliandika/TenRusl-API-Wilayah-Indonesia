@@ -1,0 +1,250 @@
+[
+  {
+    "id": "6213101420013001",
+    "nama": "Nagri Kidul",
+    "nama_singkat_lain": [
+      "Nagrikidul"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "32.14.01.1001",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131014",
+    "kecamatan_id": "621310142001",
+    "kelurahan_id": "6213101420013001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "41111"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101420013002",
+    "nama": "Nagri Kaler",
+    "nama_singkat_lain": [
+      "Nagrikaler"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "32.14.01.1002",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131014",
+    "kecamatan_id": "621310142001",
+    "kelurahan_id": "6213101420013002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "41115"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101420013003",
+    "nama": "Nagri Tengah",
+    "nama_singkat_lain": [
+      "Nagritengah"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "32.14.01.1003",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131014",
+    "kecamatan_id": "621310142001",
+    "kelurahan_id": "6213101420013003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "41114"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101420013004",
+    "nama": "Sindangkasih",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "32.14.01.1004",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131014",
+    "kecamatan_id": "621310142001",
+    "kelurahan_id": "6213101420013004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "41112"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101420013005",
+    "nama": "Cipaisan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "32.14.01.1005",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131014",
+    "kecamatan_id": "621310142001",
+    "kelurahan_id": "6213101420013005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "41113"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101420013006",
+    "nama": "Purwamekar",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "32.14.01.1006",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131014",
+    "kecamatan_id": "621310142001",
+    "kelurahan_id": "6213101420013006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "41119"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101420013007",
+    "nama": "Ciseureuh",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "32.14.01.1007",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131014",
+    "kecamatan_id": "621310142001",
+    "kelurahan_id": "6213101420013007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "41118"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101420013008",
+    "nama": "Tegalmuncul",
+    "nama_singkat_lain": [
+      "Tegalmunjul"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "32.14.01.1008",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131014",
+    "kecamatan_id": "621310142001",
+    "kelurahan_id": "6213101420013008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "41116"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101420013009",
+    "nama": "Munjuljaya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "32.14.01.1009",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131014",
+    "kecamatan_id": "621310142001",
+    "kelurahan_id": "6213101420013009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "41117"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101420013010",
+    "nama": "Citalang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "32.14.01.2010",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131014",
+    "kecamatan_id": "621310142001",
+    "kelurahan_id": "6213101420013010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "41111"
+    ],
+    "rukun_warga": null
+  }
+]

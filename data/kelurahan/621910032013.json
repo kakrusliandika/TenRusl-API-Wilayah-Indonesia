@@ -1,0 +1,98 @@
+[
+  {
+    "id": "6219100320133001",
+    "nama": "Tasinifu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "53.03.13.2001",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191003",
+    "kecamatan_id": "621910032013",
+    "kelurahan_id": "6219100320133001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85663"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100320133002",
+    "nama": "Naekake A",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "53.03.13.2002",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191003",
+    "kecamatan_id": "621910032013",
+    "kelurahan_id": "6219100320133002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85663"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100320133003",
+    "nama": "Naekake B",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "53.03.13.2003",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191003",
+    "kecamatan_id": "621910032013",
+    "kelurahan_id": "6219100320133003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85663"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100320133004",
+    "nama": "Noelelo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "53.03.13.2004",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191003",
+    "kecamatan_id": "621910032013",
+    "kelurahan_id": "6219100320133004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85663"
+    ],
+    "rukun_warga": null
+  }
+]

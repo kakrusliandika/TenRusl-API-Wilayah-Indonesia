@@ -1,0 +1,148 @@
+[
+  {
+    "id": "6226101420063001",
+    "nama": "Rijang Panua",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "73.14.06.2001",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261014",
+    "kecamatan_id": "622610142006",
+    "kelurahan_id": "6226101420063001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91653"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101420063002",
+    "nama": "Kulo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "73.14.06.2002",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261014",
+    "kecamatan_id": "622610142006",
+    "kelurahan_id": "6226101420063002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91653"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101420063003",
+    "nama": "Maddenra",
+    "nama_singkat_lain": [
+      "Madenra"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "73.14.06.2003",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261014",
+    "kecamatan_id": "622610142006",
+    "kelurahan_id": "6226101420063003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91653"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101420063004",
+    "nama": "Mario",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "73.14.06.2004",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261014",
+    "kecamatan_id": "622610142006",
+    "kelurahan_id": "6226101420063004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91653"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101420063005",
+    "nama": "Bina Baru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "73.14.06.2005",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261014",
+    "kecamatan_id": "622610142006",
+    "kelurahan_id": "6226101420063005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91653"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101420063006",
+    "nama": "Abbokongeng",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "73.14.06.2006",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261014",
+    "kecamatan_id": "622610142006",
+    "kelurahan_id": "6226101420063006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91653"
+    ],
+    "rukun_warga": null
+  }
+]

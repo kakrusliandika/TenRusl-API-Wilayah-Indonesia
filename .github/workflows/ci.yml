@@ -1,0 +1,155 @@
+name: TenRusl candidate quality gates
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      verify_edge:
+        description: Verify already configured immutable Cloudflare staging origin (no deploy)
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: tenrusl-ci-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  candidate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      TENRUSL_DATA_VERSION: v1.0.1-canonical.5
+      TENRUSL_BROWSER_PYTHON: python
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.22.3'
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify clean source checkout
+        run: |
+          set -euo pipefail
+          test ! -e public && test ! -e dist && test ! -e .env
+          test ! -e src/core/frontend-inventory.ts
+          test -z "$(git ls-files -- public dist .env src/core/frontend-inventory.ts)"
+      - name: Strict clean dependency installation
+        run: |
+          set -euo pipefail
+          npm install --global npm@12.0.1
+          node --version
+          npm --version
+          npm ci --include=dev --strict-peer-deps --engine-strict --strict-allow-scripts --legacy-peer-deps=false --force=false
+      - name: Browser tooling (test only)
+        run: |
+          python -m pip install playwright==1.57.0
+          python -m playwright install --with-deps chromium firefox webkit
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: '1.3.5'
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: 'v2.6.0'
+      - name: Compile and assemble private candidate
+        run: |
+          set -euo pipefail
+          mkdir -p .staging/ci-evidence
+          npm run frontend:build
+          npm run build
+          node --input-type=module -e "import fs from 'node:fs'; import {tenruslBuildRelease} from './scripts/generate-json-shards.mjs'; const s=await tenruslBuildRelease({version:process.env.TENRUSL_DATA_VERSION,'stage-only':true}); fs.mkdirSync('public/data',{recursive:true}); const dest='public/data/'+s.version; try { if(fs.existsSync(dest))throw Error('candidate destination already exists'); fs.renameSync(s.release,dest); } finally { fs.rmSync(s.root,{recursive:true,force:true}); }"
+          pin=$(sha256sum "public/data/$TENRUSL_DATA_VERSION/checksum.json" | cut -d' ' -f1)
+          echo "TENRUSL_RELEASE_CHECKSUM_SHA256=$pin" >> "$GITHUB_ENV"
+          printf '%s\n' "$pin" > .staging/ci-evidence/candidate-checksum.txt
+      - name: Candidate gate (native regression, coverage and Docker)
+        run: |
+          set -euo pipefail
+          npm run quality-gate -- --ci-candidate --native-docker --native-runtimes | tee .staging/ci-evidence/quality-gate.txt
+      - name: Verify candidate evidence identity
+        run: |
+          set -euo pipefail
+          node --input-type=module <<'JS'
+          import { readFileSync } from 'node:fs';
+          import assert from 'node:assert/strict';
+          const report=JSON.parse(readFileSync('.staging/ci-evidence/gate-results.json','utf8'));
+          assert.equal(report.schema,1);
+          assert.equal(report.mode,'candidate');
+          assert.equal(report.exit_code,0);
+          assert.equal(report.commit,process.env.GITHUB_SHA);
+          assert.equal(report.version,process.env.TENRUSL_DATA_VERSION);
+          assert.equal(report.checksum_sha256,process.env.TENRUSL_RELEASE_CHECKSUM_SHA256);
+          assert.match(report.node,/^24\./);
+          assert.match(report.npm,/^(11|12)\./);
+          assert.equal(report.official_approval,'not_attested');
+          assert.equal(report.summary.FAIL,0);
+          const required=['Node runtime','npm runtime','native Vitest','native V8 coverage thresholds','V8 coverage report','native browser','browser visual artifacts','Docker native image/runtime contract','Node native HTTP contract','Bun native HTTP contract','Deno native HTTP contract'];
+          for(const name of required){const gates=report.results.filter(row=>row.name===name);assert.equal(gates.length,1,name);assert.equal(gates[0].status,'PASS',name);}
+          console.log('Candidate evidence identity verified; official and production approval remain external.');
+          JS
+      - name: Upload candidate evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: tenrusl-candidate-evidence
+          path: |
+            .staging/ci-evidence/
+            .staging/source-release/*.zip
+          if-no-files-found: error
+          include-hidden-files: true
+          retention-days: 14
+  edge:
+    if: github.event_name == 'workflow_dispatch' && inputs.verify_edge && github.ref == 'refs/heads/main'
+    needs: candidate
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    environment: staging
+    env:
+      TENRUSL_DATA_VERSION: ${{ vars.TENRUSL_STAGING_DATA_VERSION }}
+      TENRUSL_ASSET_ORIGIN: ${{ vars.TENRUSL_ASSET_ORIGIN }}
+      TENRUSL_RELEASE_CHECKSUM_SHA256: ${{ vars.TENRUSL_STAGING_CHECKSUM_SHA256 }}
+      TENRUSL_EDGE_ORIGIN: ${{ vars.TENRUSL_EDGE_ORIGIN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.22.3'
+          cache: npm
+      - name: Strict clean dependency installation
+        run: |
+          npm install --global npm@12.0.1
+          npm ci --include=dev --strict-peer-deps --engine-strict --strict-allow-scripts --legacy-peer-deps=false --force=false
+      - name: Validate reviewed staging inputs
+        run: |
+          set -euo pipefail
+          test -n "$TENRUSL_DATA_VERSION" && test -n "$TENRUSL_ASSET_ORIGIN" && test -n "$TENRUSL_EDGE_ORIGIN" && test -n "$TENRUSL_RELEASE_CHECKSUM_SHA256"
+          mkdir -p .staging/ci-evidence
+          npm run build
+          node --input-type=module -e "import fs from 'node:fs'; import {tenruslBuildRelease} from './scripts/generate-json-shards.mjs'; const s=await tenruslBuildRelease({version:process.env.TENRUSL_DATA_VERSION,'stage-only':true}); fs.mkdirSync('public/data',{recursive:true}); const dest='public/data/'+s.version; try { if(fs.existsSync(dest))throw Error('candidate destination already exists'); fs.renameSync(s.release,dest); } finally { fs.rmSync(s.root,{recursive:true,force:true}); }"
+          npm run data:validate-shards -- --sha256 "$TENRUSL_RELEASE_CHECKSUM_SHA256"
+      - name: Native Cloudflare packaging and dry-run (no deployment)
+        run: |
+          set -euo pipefail
+          node scripts/build-deployment.mjs worker
+          node scripts/build-deployment.mjs pages
+          npm run typecheck:cloudflare
+          npm run deploy:cloudflare:dry-run -- --env staging --var "TENRUSL_DATA_VERSION:$TENRUSL_DATA_VERSION" --var "TENRUSL_RELEASE_CHECKSUM_SHA256:$TENRUSL_RELEASE_CHECKSUM_SHA256" --var "TENRUSL_ASSET_ORIGIN:$TENRUSL_ASSET_ORIGIN"
+      - name: Verify already deployed staging endpoint
+        run: |
+          set -euo pipefail
+          node --input-type=module -e "import {tenruslSmokeOrigin,tenruslVerifyDistributionOrigin} from './scripts/validate-deployment.mts'; for(const result of [await tenruslVerifyDistributionOrigin(process.env.TENRUSL_ASSET_ORIGIN),await tenruslSmokeOrigin(process.env.TENRUSL_EDGE_ORIGIN)]){console.log(result);if(result.status!=='PASS')process.exitCode=1;}" | tee .staging/ci-evidence/edge-smoke.txt
+      - name: Upload edge verification evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: tenrusl-edge-evidence
+          path: .staging/ci-evidence/
+          if-no-files-found: warn
+          include-hidden-files: true
+          retention-days: 14
+# The workflow never deploys or approves production. The candidate pin is test-only.

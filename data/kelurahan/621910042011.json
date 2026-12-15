@@ -1,0 +1,98 @@
+[
+  {
+    "id": "6219100420113001",
+    "nama": "Manuaman",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "53.04.22.1001",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191004",
+    "kecamatan_id": "621910042011",
+    "kelurahan_id": "6219100420113001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85718"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100420113002",
+    "nama": "Rinbesi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "53.04.22.1002",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191004",
+    "kecamatan_id": "621910042011",
+    "kelurahan_id": "6219100420113002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85718"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100420113003",
+    "nama": "Lidak",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "53.04.22.1003",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191004",
+    "kecamatan_id": "621910042011",
+    "kelurahan_id": "6219100420113003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85716"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100420113004",
+    "nama": "Fatukbot",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "53.04.22.1004",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191004",
+    "kecamatan_id": "621910042011",
+    "kelurahan_id": "6219100420113004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85717"
+    ],
+    "rukun_warga": null
+  }
+]

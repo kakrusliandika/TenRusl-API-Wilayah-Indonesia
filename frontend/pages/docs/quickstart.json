@@ -1,0 +1,77 @@
+{
+  "route": "/docs/quickstart/",
+  "locales": {
+    "id": {
+      "title": "Mulai cepat",
+      "description": "Jalankan TenRusl secara lokal dan kirim request pertama tanpa API key.",
+      "sections": [
+        {
+          "heading": "1. Siapkan source",
+          "body": "Ikuti Instalasi: Node.js 24, npm 11–12, npm ci, salin .env.example ke .env, build frontend dan siapkan snapshot kandidat canonical.5. Pastikan NODE_ENV=development dan pin production tidak diatur."
+        },
+        {
+          "heading": "2. Jalankan dan periksa health",
+          "body": "Jalankan npm run dev dari root project. Gunakan terminal kedua untuk request ke localhost:3000. HTTP 200 pada health berarti pemeriksaan readiness saat itu berhasil; 503 berarti ada masalah kesiapan."
+        },
+        {
+          "heading": "3. Jelajahi hierarki",
+          "body": "Ambil daftar provinsi dan gunakan ID string yang dikembalikan pada query provinsi_id. Untuk kecamatan, sertakan provinsi_id dan kabupaten_id; untuk kelurahan, sertakan ketiga ID induk. Jangan menebak ID berdasarkan nama."
+        },
+        {
+          "heading": "4. Tangani respons",
+          "body": "Periksa status HTTP dan success sebelum memakai data. Envelope sukses berisi meta, total dan data; respons error biasa memiliki success=false dan error. Gunakan host deployment yang telah diverifikasi untuk production."
+        }
+      ]
+    },
+    "en": {
+      "title": "Quick start",
+      "description": "Run TenRusl locally and send your first request without an API key.",
+      "sections": [
+        {
+          "heading": "1. Prepare the source",
+          "body": "Follow Installation: Node.js 24, npm 11–12, npm ci, copy .env.example to .env, build the frontend and prepare the canonical.5 candidate. Ensure NODE_ENV=development and no production pin is set."
+        },
+        {
+          "heading": "2. Start and check health",
+          "body": "Run npm run dev from the project root. Use a second terminal to request localhost:3000. HTTP 200 on health means the current readiness checks passed; 503 means readiness failed."
+        },
+        {
+          "heading": "3. Explore the hierarchy",
+          "body": "List provinces and use a returned string ID as provinsi_id. District lists require provinsi_id and kabupaten_id; village lists require all three parent IDs. Do not infer IDs from names."
+        },
+        {
+          "heading": "4. Handle the response",
+          "body": "Check HTTP status and success before using data. Success envelopes contain meta, total and data; ordinary error responses contain success=false and error. Use a verified deployment host for production."
+        }
+      ]
+    },
+    "ar": {
+      "title": "البدء السريع",
+      "description": "شغّل TenRusl محليًا وأرسل طلبك الأول دون مفتاح API.",
+      "sections": [
+        {
+          "heading": "١. جهّز المصدر",
+          "body": "اتبع التثبيت: Node.js 24 وnpm 11–12 وnpm ci، وانسخ .env.example إلى .env، وابنِ الواجهة وجهّز مرشح canonical.5. تأكد من NODE_ENV=development وعدم ضبط بصمة الإنتاج."
+        },
+        {
+          "heading": "٢. شغّل الخادم وافحص الصحة",
+          "body": "شغّل npm run dev من جذر المشروع. استخدم طرفية ثانية لإرسال الطلبات إلى localhost:3000. تعني HTTP 200 في فحص الصحة نجاح فحوص الجاهزية الحالية، وتعني 503 وجود مشكلة."
+        },
+        {
+          "heading": "٣. استكشف التسلسل الهرمي",
+          "body": "اعرض المحافظات واستخدم المعرف النصي الناتج في provinsi_id. تتطلب قائمة النواحي provinsi_id وkabupaten_id، وتتطلب القرى معرفات الآباء الثلاثة. لا تخمّن المعرفات من الأسماء."
+        },
+        {
+          "heading": "٤. تعامل مع الاستجابة",
+          "body": "تحقق من حالة HTTP وsuccess قبل استخدام data. يحتوي غلاف النجاح على meta وtotal وdata؛ وتحتوي الأخطاء المعتادة على success=false وerror. استخدم مضيف نشر متحققًا منه للإنتاج."
+        }
+      ]
+    }
+  },
+  "examples": [
+    "npm run dev",
+    "curl -i http://localhost:3000/api/v1/health\ncurl -fS http://localhost:3000/api/v1/provinsi\ncurl -fS \"http://localhost:3000/api/v1/kabupaten?provinsi_id=6213&lang=id\"",
+    "curl.exe -i http://localhost:3000/api/v1/health\n$r = Invoke-RestMethod -Uri \"http://localhost:3000/api/v1/provinsi?lang=id\"\n$r.data | Select-Object id,nama",
+    "const r = await fetch(\"/api/v1/provinsi?lang=en\");\nif (!r.ok) throw new Error(`HTTP ${r.status}`);\nconst result = await r.json();\nif (!result.success) throw new Error(\"API error\");\nconsole.log(result.data);"
+  ]
+}

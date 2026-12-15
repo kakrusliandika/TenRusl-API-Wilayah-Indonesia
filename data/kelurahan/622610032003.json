@@ -1,0 +1,222 @@
+[
+  {
+    "id": "6226100320033001",
+    "nama": "Ulu Galung",
+    "nama_singkat_lain": [
+      "Ulugalung"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "73.03.03.2001",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261003",
+    "kecamatan_id": "622610032003",
+    "kelurahan_id": "6226100320033001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92414"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100320033002",
+    "nama": "Lonrong",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "73.03.03.2002",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261003",
+    "kecamatan_id": "622610032003",
+    "kelurahan_id": "6226100320033002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92415"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100320033003",
+    "nama": "Barua",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "73.03.03.2003",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261003",
+    "kecamatan_id": "622610032003",
+    "kelurahan_id": "6226100320033003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92415"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100320033004",
+    "nama": "Kampala",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "73.03.03.2004",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261003",
+    "kecamatan_id": "622610032003",
+    "kelurahan_id": "6226100320033004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92415"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100320033005",
+    "nama": "Pa'bentengan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "73.03.03.2005",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261003",
+    "kecamatan_id": "622610032003",
+    "kelurahan_id": "6226100320033005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92415"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100320033006",
+    "nama": "Mappilawing",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "73.03.03.2006",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261003",
+    "kecamatan_id": "622610032003",
+    "kelurahan_id": "6226100320033006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92415"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100320033007",
+    "nama": "Pa'bumbungang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "73.03.03.2007",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261003",
+    "kecamatan_id": "622610032003",
+    "kelurahan_id": "6226100320033007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92415"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100320033008",
+    "nama": "Mamampang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "73.03.03.2008",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261003",
+    "kecamatan_id": "622610032003",
+    "kelurahan_id": "6226100320033008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92415"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100320033009",
+    "nama": "Parang Loe",
+    "nama_singkat_lain": [
+      "Parangloe"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "73.03.03.2009",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261003",
+    "kecamatan_id": "622610032003",
+    "kelurahan_id": "6226100320033009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92415"
+    ],
+    "rukun_warga": null
+  }
+]

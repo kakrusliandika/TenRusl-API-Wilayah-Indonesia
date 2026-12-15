@@ -1,0 +1,374 @@
+[
+  {
+    "id": "6202100220153001",
+    "nama": "Hutanagodang",
+    "nama_singkat_lain": [
+      "Huta Nagodang"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "12.02.15.2001",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021002",
+    "kecamatan_id": "620210022015",
+    "kelurahan_id": "6202100220153001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22476"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100220153002",
+    "nama": "Unte Mungkur",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "12.02.15.2002",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021002",
+    "kecamatan_id": "620210022015",
+    "kelurahan_id": "6202100220153002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22476"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100220153003",
+    "nama": "Hutalontung",
+    "nama_singkat_lain": [
+      "Huta Lontung"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "12.02.15.2003",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021002",
+    "kecamatan_id": "620210022015",
+    "kelurahan_id": "6202100220153003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22476"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100220153004",
+    "nama": "Hutaginjang",
+    "nama_singkat_lain": [
+      "Huta Ginjang"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "12.02.15.2004",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021002",
+    "kecamatan_id": "620210022015",
+    "kelurahan_id": "6202100220153004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22476"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100220153005",
+    "nama": "Dolok Matumbur",
+    "nama_singkat_lain": [
+      "Dolok Martumbur"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "12.02.15.2005",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021002",
+    "kecamatan_id": "620210022015",
+    "kelurahan_id": "6202100220153005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22476"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100220153006",
+    "nama": "Mariba Ni Aek",
+    "nama_singkat_lain": [
+      "Bariba Niaek"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "12.02.15.2006",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021002",
+    "kecamatan_id": "620210022015",
+    "kelurahan_id": "6202100220153006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22476"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100220153007",
+    "nama": "Sampuran",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "12.02.15.2007",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021002",
+    "kecamatan_id": "620210022015",
+    "kelurahan_id": "6202100220153007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22476"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100220153008",
+    "nama": "Silando",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "12.02.15.2008",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021002",
+    "kecamatan_id": "620210022015",
+    "kelurahan_id": "6202100220153008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22476"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100220153009",
+    "nama": "Sibandang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "12.02.15.2009",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021002",
+    "kecamatan_id": "620210022015",
+    "kelurahan_id": "6202100220153009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22476"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100220153010",
+    "nama": "Simatupang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "12.02.15.2010",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021002",
+    "kecamatan_id": "620210022015",
+    "kelurahan_id": "6202100220153010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22476"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100220153011",
+    "nama": "Silali Toruan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "12.02.15.2011",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021002",
+    "kecamatan_id": "620210022015",
+    "kelurahan_id": "6202100220153011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22476"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100220153012",
+    "nama": "Batubinumbun",
+    "nama_singkat_lain": [
+      "Batu Binumbun"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "12.02.15.2012",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021002",
+    "kecamatan_id": "620210022015",
+    "kelurahan_id": "6202100220153012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22476"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100220153013",
+    "nama": "Sitanggor",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3013",
+    "kode_kemendagri": "12.02.15.2013",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021002",
+    "kecamatan_id": "620210022015",
+    "kelurahan_id": "6202100220153013",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22476"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100220153014",
+    "nama": "Papande",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3014",
+    "kode_kemendagri": "12.02.15.2014",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021002",
+    "kecamatan_id": "620210022015",
+    "kelurahan_id": "6202100220153014",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22476"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100220153015",
+    "nama": "Aritonang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3015",
+    "kode_kemendagri": "12.02.15.2015",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021002",
+    "kecamatan_id": "620210022015",
+    "kelurahan_id": "6202100220153015",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22476"
+    ],
+    "rukun_warga": null
+  }
+]

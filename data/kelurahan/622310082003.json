@@ -1,0 +1,152 @@
+[
+  {
+    "id": "6223100820033001",
+    "nama": "Batu Ampar",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "64.71.03.1001",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231008",
+    "kecamatan_id": "622310082003",
+    "kelurahan_id": "6223100820033001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "76136"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100820033002",
+    "nama": "Gunungsamarinda",
+    "nama_singkat_lain": [
+      "Gunung Samarinda"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "64.71.03.1002",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231008",
+    "kecamatan_id": "622310082003",
+    "kelurahan_id": "6223100820033002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "76125"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100820033003",
+    "nama": "Karang Joang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "64.71.03.1003",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231008",
+    "kecamatan_id": "622310082003",
+    "kelurahan_id": "6223100820033003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "76127"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100820033004",
+    "nama": "Muararapak",
+    "nama_singkat_lain": [
+      "Muara Rapak"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "64.71.03.1004",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231008",
+    "kecamatan_id": "622310082003",
+    "kelurahan_id": "6223100820033004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "76125"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100820033005",
+    "nama": "Gunungsamarinda Baru",
+    "nama_singkat_lain": [
+      "Gunung Samarinda Baru"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "64.71.03.1005",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231008",
+    "kecamatan_id": "622310082003",
+    "kelurahan_id": "6223100820033005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "76128"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100820033006",
+    "nama": "Graha Indah",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "64.71.03.1006",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231008",
+    "kecamatan_id": "622310082003",
+    "kelurahan_id": "6223100820033006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "76129"
+    ],
+    "rukun_warga": null
+  }
+]

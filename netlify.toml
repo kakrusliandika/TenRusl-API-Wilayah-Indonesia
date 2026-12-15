@@ -1,64 +1,26 @@
+# TenRusl — edge function route declaration lives in adapters/netlify/index.ts.
+# Set TENRUSL_DATA_VERSION, TENRUSL_RELEASE_CHECKSUM_SHA256 and TENRUSL_ASSET_ORIGIN
+# in Netlify UI for Builds + Edge Functions, using the same approved release.
+# Use a separate validated HTTPS dataset origin; never point back at this site.
 [build]
-  # Build command
-  command = "npm run build"
-  
-  # Publish directory untuk static files
-  publish = "public"
-  
-  # Functions directory
-  functions = "netlify/functions"
+  command = "node scripts/build-deployment.mjs netlify"
+  publish = ".staging/netlify-public"
+  edge_functions = "adapters/netlify"
 
 [build.environment]
-  NODE_VERSION = "20"
-  NPM_VERSION = "10"
-  TENRUSL_VERSION = "1.0.1"
-  TENRUSL_DATA_VERSION = "v1.0.1"
-  TENRUSL_DATA_DIR = "./public/data/v1.0.1"
-  TENRUSL_CACHE_ENABLED = "true"
-  TENRUSL_CACHE_TTL = "3600"
+  NODE_VERSION = "24.22.3"
+  NPM_VERSION = "12.0.1"
+  NPM_FLAGS = "--include=dev --strict-peer-deps --engine-strict --strict-allow-scripts --legacy-peer-deps=false --force=false"
+  TENRUSL_DEPLOY_BUILD_RELEASE = "1"
+  TENRUSL_RATE_LIMIT_ENABLED = "true"
+  TENRUSL_CACHE_TTL = "300"
+  TENRUSL_CACHE_MAX_BYTES = "16777216"
 
-# Edge Functions
-[[edge_functions]]
-  path = "/api/*"
-  function = "api"
-
-# Headers untuk API
-[[headers]]
-  for = "/api/*"
-  [headers.values]
-    Access-Control-Allow-Origin = "*"
-    Access-Control-Allow-Methods = "GET, HEAD, OPTIONS"
-    Access-Control-Allow-Headers = "Content-Type, Authorization"
-    Cache-Control = "public, max-age=3600, s-maxage=3600"
-
-# Headers untuk data files
-[[headers]]
-  for = "/data/*"
-  [headers.values]
-    Cache-Control = "public, max-age=3600, s-maxage=3600"
-
-# Headers keamanan
-[[headers]]
-  for = "/*"
-  [headers.values]
-    X-Frame-Options = "DENY"
-    X-Content-Type-Options = "nosniff"
-    Referrer-Policy = "strict-origin-when-cross-origin"
-
-# Plugins
+# Don't rewrite/minify HTML after its CSP hashes have been generated.
 [build.processing]
-  skip_processing = false
+  skip_processing = true
 
-[build.processing.html]
-  pretty_urls = true
-
-[build.processing.css]
-  bundle = true
-  minify = true
-
-[build.processing.js]
-  bundle = true
-  minify = true
-
-[build.processing.images]
-  compress = true
+# API headers remain owned by the shared edge handler.
+# Native Netlify directory index and 404.html fallback; generated _headers cover each page.
+# No catch-all redirects and no legacy public/data directory publication.
+# Keep active release/pin unchanged until separately approved; extensions may return 503.

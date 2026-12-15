@@ -1,0 +1,172 @@
+[
+  {
+    "id": "6213100420233001",
+    "nama": "Rancakasumba",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "32.04.34.2001",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131004",
+    "kecamatan_id": "621310042023",
+    "kelurahan_id": "6213100420233001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "40375"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100420233002",
+    "nama": "Solokanjeruk",
+    "nama_singkat_lain": [
+      "Solokan Jeruk"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "32.04.34.2002",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131004",
+    "kecamatan_id": "621310042023",
+    "kelurahan_id": "6213100420233002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "40375"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100420233003",
+    "nama": "Cibodas",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "32.04.34.2003",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131004",
+    "kecamatan_id": "621310042023",
+    "kelurahan_id": "6213100420233003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "40375"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100420233004",
+    "nama": "Panyadap",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "32.04.34.2004",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131004",
+    "kecamatan_id": "621310042023",
+    "kelurahan_id": "6213100420233004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "40375"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100420233005",
+    "nama": "Bojongemas",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "32.04.34.2005",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131004",
+    "kecamatan_id": "621310042023",
+    "kelurahan_id": "6213100420233005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "40375"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100420233006",
+    "nama": "Padamukti",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "32.04.34.2006",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131004",
+    "kecamatan_id": "621310042023",
+    "kelurahan_id": "6213100420233006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "40375"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100420233007",
+    "nama": "Langensari",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "32.04.34.2007",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131004",
+    "kecamatan_id": "621310042023",
+    "kelurahan_id": "6213100420233007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "40375"
+    ],
+    "rukun_warga": null
+  }
+]

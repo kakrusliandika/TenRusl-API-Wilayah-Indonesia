@@ -1,0 +1,172 @@
+[
+  {
+    "id": "6213101820043001",
+    "nama": "Cigugur",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "32.18.04.2001",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131018",
+    "kecamatan_id": "621310182004",
+    "kelurahan_id": "6213101820043001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "46392"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101820043002",
+    "nama": "Cimindi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "32.18.04.2002",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131018",
+    "kecamatan_id": "621310182004",
+    "kelurahan_id": "6213101820043002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "46392"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101820043003",
+    "nama": "Pagerbumi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "32.18.04.2003",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131018",
+    "kecamatan_id": "621310182004",
+    "kelurahan_id": "6213101820043003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "46392"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101820043004",
+    "nama": "Kertajaya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "32.18.04.2004",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131018",
+    "kecamatan_id": "621310182004",
+    "kelurahan_id": "6213101820043004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "46392"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101820043005",
+    "nama": "Bunisari",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "32.18.04.2005",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131018",
+    "kecamatan_id": "621310182004",
+    "kelurahan_id": "6213101820043005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "46392"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101820043006",
+    "nama": "Campaka",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "32.18.04.2006",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131018",
+    "kecamatan_id": "621310182004",
+    "kelurahan_id": "6213101820043006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "46392"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101820043007",
+    "nama": "Harumandala",
+    "nama_singkat_lain": [
+      "Harum Mandala"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "32.18.04.2007",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131018",
+    "kecamatan_id": "621310182004",
+    "kelurahan_id": "6213101820043007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "46392"
+    ],
+    "rukun_warga": null
+  }
+]

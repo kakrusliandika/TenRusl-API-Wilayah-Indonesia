@@ -1,0 +1,178 @@
+[
+  {
+    "id": "6235100620083001",
+    "nama": "Ugapuga",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "94.06.08.2001",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351006",
+    "kecamatan_id": "623510062008",
+    "kelurahan_id": "6235100620083001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98884"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6235100620083002",
+    "nama": "Deiyapa",
+    "nama_singkat_lain": [
+      "Deiyepa"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "94.06.08.2002",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351006",
+    "kecamatan_id": "623510062008",
+    "kelurahan_id": "6235100620083002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98884"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6235100620083003",
+    "nama": "Boduda",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "94.06.08.2003",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351006",
+    "kecamatan_id": "623510062008",
+    "kelurahan_id": "6235100620083003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98884"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6235100620083004",
+    "nama": "Yotapuga",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "94.06.08.2004",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351006",
+    "kecamatan_id": "623510062008",
+    "kelurahan_id": "6235100620083004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98884"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6235100620083005",
+    "nama": "Bokaibutu",
+    "nama_singkat_lain": [
+      "Bukaibuto"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "94.06.08.2005",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351006",
+    "kecamatan_id": "623510062008",
+    "kelurahan_id": "6235100620083005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98884"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6235100620083006",
+    "nama": "Bonauwo",
+    "nama_singkat_lain": [
+      "Bunauwo"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "94.06.08.2006",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351006",
+    "kecamatan_id": "623510062008",
+    "kelurahan_id": "6235100620083006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98884"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6235100620083007",
+    "nama": "Nuwa",
+    "nama_singkat_lain": [
+      "Nua"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "94.06.08.2007",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351006",
+    "kecamatan_id": "623510062008",
+    "kelurahan_id": "6235100620083007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98884"
+    ],
+    "rukun_warga": null
+  }
+]

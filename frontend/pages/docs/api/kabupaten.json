@@ -1,0 +1,82 @@
+{
+  "route": "/docs/api/kabupaten/",
+  "locales": {
+    "id": {
+      "title": "API Kabupaten / Kota",
+      "description": "Bedakan wilayah bernama sama melalui ID, jenis dan relasi provinsi.",
+      "sections": [
+        {
+          "heading": "Daftar, detail dan alias",
+          "body": "GET /kabupaten membutuhkan provinsi_id (4 digit). GET /kabupaten/{id} menggunakan ID string 8 digit; provinsi_id opsional untuk detail dan harus cocok jika disertakan. Alias /regencies menerima province_id; jangan kirim alias bersama nama parameter canonical."
+        },
+        {
+          "heading": "Empat jenis administratif",
+          "body": "Field level selalu kabupaten pada level ini. Field jenis membedakan kabupaten (Regency), kota (City), kabupaten_administrasi (Administrative Regency), dan kota_administrasi (Administrative City). Gunakan jenis untuk label/optgroup; tidak ada endpoint kota terpisah."
+        },
+        {
+          "heading": "Contoh aktual: Bogor",
+          "body": "Dalam canonical.4, Kabupaten Bogor memiliki id=\"62131001\" dan jenis=\"kabupaten\"; Kota Bogor memiliki id=\"62131019\" dan jenis=\"kota\". Keduanya nama=\"Bogor\", provinsi_id=\"6213\". Nama sama bukan duplikat. Simpan ID sebagai value dan bentuk label lokal dari jenis + nama tanpa mengubah nama canonical."
+        },
+        {
+          "heading": "Relasi dan validasi",
+          "body": "Gunakan provinsi_id dan kabupaten_id dari record untuk daftar kecamatan. ID induk tidak cocok atau format salah menghasilkan 400; record yang tidak ada menghasilkan 404. lang=id/en/ar mengubah metadata/pesan, bukan identitas record."
+        }
+      ]
+    },
+    "en": {
+      "title": "Regencies / Cities API",
+      "description": "Distinguish same-named regions by ID, type and province.",
+      "sections": [
+        {
+          "heading": "List, detail and alias",
+          "body": "GET /kabupaten requires provinsi_id (4 digits). GET /kabupaten/{id} uses an eight-digit string; provinsi_id is optional for detail and must match when supplied. /regencies accepts province_id; do not send both alias and canonical parameter."
+        },
+        {
+          "heading": "Four administrative types",
+          "body": "The level field is kabupaten here. The jenis field distinguishes kabupaten (Regency), kota (City), kabupaten_administrasi (Administrative Regency), and kota_administrasi (Administrative City). Use jenis for labels and option groups; there is no separate city endpoint."
+        },
+        {
+          "heading": "Actual example: Bogor",
+          "body": "In canonical.4, Bogor Regency has id=\"62131001\" and jenis=\"kabupaten\"; Bogor City has id=\"62131019\" and jenis=\"kota\". Both have nama=\"Bogor\" and provinsi_id=\"6213\". Equal names are not duplicates. Store the ID as the value and derive a localized label from jenis + nama without modifying the canonical name."
+        },
+        {
+          "heading": "Relations and validation",
+          "body": "Use provinsi_id and kabupaten_id from the record for district lists. Parent mismatch or invalid format returns 400; an absent record returns 404. lang=id/en/ar changes metadata/messages, not record identity."
+        }
+      ]
+    },
+    "ar": {
+      "title": "واجهة المقاطعات والمدن",
+      "description": "ميّز المناطق ذات الأسماء المتطابقة بالمعرف والنوع والمحافظة.",
+      "sections": [
+        {
+          "heading": "القائمة والتفاصيل والأسماء المستعارة",
+          "body": "يتطلب GET /kabupaten المعامل provinsi_id من أربعة أرقام. يستخدم GET /kabupaten/{id} سلسلة من ثمانية أرقام؛ provinsi_id اختياري في التفاصيل ويجب أن يتطابق عند إرساله. يقبل /regencies المعامل province_id؛ لا ترسل الاسم المستعار والأصلي معًا."
+        },
+        {
+          "heading": "الأنواع الإدارية الأربعة",
+          "body": "قيمة level هنا هي kabupaten. يميز jenis بين kabupaten (مقاطعة) وkota (مدينة) وkabupaten_administrasi (مقاطعة إدارية) وkota_administrasi (مدينة إدارية). استخدم jenis للتسميات ومجموعات الخيارات؛ لا توجد واجهة مستقلة للمدن."
+        },
+        {
+          "heading": "مثال فعلي: Bogor",
+          "body": "في canonical.4 تحمل مقاطعة Bogor المعرف \"62131001\" والنوع \"kabupaten\"؛ وتحمل مدينة Bogor المعرف \"62131019\" والنوع \"kota\". الاسم nama=\"Bogor\" والمحافظة provinsi_id=\"6213\" في الحالتين. تطابق الاسم لا يعني التكرار. احفظ المعرف كقيمة وأنشئ التسمية المحلية من النوع والاسم دون تعديل الاسم الأصلي."
+        },
+        {
+          "heading": "العلاقات والتحقق",
+          "body": "استخدم provinsi_id وkabupaten_id من السجل لقوائم النواحي. يعيد عدم تطابق الأب أو التنسيق غير الصالح 400؛ والسجل غير الموجود 404. يغير lang=id/en/ar البيانات الوصفية والرسائل لا هوية السجل."
+        }
+      ]
+    }
+  },
+  "examples": [
+    "curl.exe \"http://localhost:3000/api/v1/kabupaten?provinsi_id=6213&lang=id\"",
+    "curl.exe \"http://localhost:3000/api/v1/kabupaten/62131001\"",
+    "curl.exe \"http://localhost:3000/api/v1/regencies/62131019?province_id=6213&lang=en\"",
+    "curl.exe -i \"http://localhost:3000/api/v1/kabupaten/62131019?provinsi_id=6201\""
+  ],
+  "feature": "api",
+  "apiPrefixes": [
+    "/kabupaten",
+    "/regencies"
+  ]
+}

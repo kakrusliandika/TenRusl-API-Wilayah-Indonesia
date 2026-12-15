@@ -1,0 +1,148 @@
+[
+  {
+    "id": "6228100320023001",
+    "nama": "Langkoroni",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "74.03.07.2001",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281003",
+    "kecamatan_id": "622810032002",
+    "kelurahan_id": "6228100320023001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93683"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100320023002",
+    "nama": "Latompa",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "74.03.07.2002",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281003",
+    "kecamatan_id": "622810032002",
+    "kelurahan_id": "6228100320023002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93683"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100320023003",
+    "nama": "Raimuna",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "74.03.07.2003",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281003",
+    "kecamatan_id": "622810032002",
+    "kelurahan_id": "6228100320023003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93683"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100320023004",
+    "nama": "Maligano",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "74.03.07.2004",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281003",
+    "kecamatan_id": "622810032002",
+    "kelurahan_id": "6228100320023004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93683"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100320023005",
+    "nama": "Lapole",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "74.03.07.2005",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281003",
+    "kecamatan_id": "622810032002",
+    "kelurahan_id": "6228100320023005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93683"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100320023006",
+    "nama": "Poharua",
+    "nama_singkat_lain": [
+      "Pohorua"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "74.03.07.2007",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281003",
+    "kecamatan_id": "622810032002",
+    "kelurahan_id": "6228100320023006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93683"
+    ],
+    "rukun_warga": null
+  }
+]

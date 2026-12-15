@@ -1,0 +1,172 @@
+[
+  {
+    "id": "6211100820023001",
+    "nama": "Pakulonan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "36.74.02.1001",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111008",
+    "kecamatan_id": "621110082002",
+    "kelurahan_id": "6211100820023001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "15325"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100820023002",
+    "nama": "Pakualam",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "36.74.02.1002",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111008",
+    "kecamatan_id": "621110082002",
+    "kelurahan_id": "6211100820023002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "15320"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100820023003",
+    "nama": "Pakujaya",
+    "nama_singkat_lain": [
+      "Paku Jaya"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "36.74.02.1003",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111008",
+    "kecamatan_id": "621110082002",
+    "kelurahan_id": "6211100820023003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "15324"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100820023004",
+    "nama": "Pondok Jagung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "36.74.02.1004",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111008",
+    "kecamatan_id": "621110082002",
+    "kelurahan_id": "6211100820023004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "15326"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100820023005",
+    "nama": "Pondok Jagung Timur",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "36.74.02.1005",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111008",
+    "kecamatan_id": "621110082002",
+    "kelurahan_id": "6211100820023005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "15326"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100820023006",
+    "nama": "Jelupang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "36.74.02.1006",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111008",
+    "kecamatan_id": "621110082002",
+    "kelurahan_id": "6211100820023006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "15323"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100820023007",
+    "nama": "Lengkong Karya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "36.74.02.1007",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111008",
+    "kecamatan_id": "621110082002",
+    "kelurahan_id": "6211100820023007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "15320"
+    ],
+    "rukun_warga": null
+  }
+]

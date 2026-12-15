@@ -1,0 +1,265 @@
+[
+  {
+    "id": "6237100920023001",
+    "nama": "Argapura",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "91.71.02.1001",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371009",
+    "kecamatan_id": "623710092002",
+    "kelurahan_id": "6237100920023001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99222"
+    ],
+    "rukun_warga": [
+      {
+        "id": "6237100920023001:rw:01",
+        "kelurahan_id": "6237100920023001",
+        "nomor": "01",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-d7001-d7285-91-71-02-1001-historical",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6237100920023001:rw:02",
+        "kelurahan_id": "6237100920023001",
+        "nomor": "02",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-d7001-d7285-91-71-02-1001-historical",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6237100920023001:rw:03",
+        "kelurahan_id": "6237100920023001",
+        "nomor": "03",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-d7001-d7285-91-71-02-1001-historical",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6237100920023001:rw:04",
+        "kelurahan_id": "6237100920023001",
+        "nomor": "04",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-d7001-d7285-91-71-02-1001-historical",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6237100920023001:rw:05",
+        "kelurahan_id": "6237100920023001",
+        "nomor": "05",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-d7001-d7285-91-71-02-1001-historical",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6237100920023001:rw:06",
+        "kelurahan_id": "6237100920023001",
+        "nomor": "06",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-d7001-d7285-91-71-02-1001-historical",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6237100920023001:rw:07",
+        "kelurahan_id": "6237100920023001",
+        "nomor": "07",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-d7001-d7285-91-71-02-1001-historical",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6237100920023001:rw:08",
+        "kelurahan_id": "6237100920023001",
+        "nomor": "08",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-d7001-d7285-91-71-02-1001-historical",
+        "rukun_tetangga": null
+      }
+    ]
+  },
+  {
+    "id": "6237100920023002",
+    "nama": "Ardipura",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "91.71.02.1002",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371009",
+    "kecamatan_id": "623710092002",
+    "kelurahan_id": "6237100920023002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99223"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100920023003",
+    "nama": "Numbai",
+    "nama_singkat_lain": [
+      "Numbay"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "91.71.02.1003",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371009",
+    "kecamatan_id": "623710092002",
+    "kelurahan_id": "6237100920023003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99227"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100920023004",
+    "nama": "Entrop",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "91.71.02.1005",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371009",
+    "kecamatan_id": "623710092002",
+    "kelurahan_id": "6237100920023004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99224"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100920023005",
+    "nama": "Hamadi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "91.71.02.1006",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371009",
+    "kecamatan_id": "623710092002",
+    "kelurahan_id": "6237100920023005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99220"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100920023006",
+    "nama": "Tahima Sorama",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "91.71.02.2007",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371009",
+    "kecamatan_id": "623710092002",
+    "kelurahan_id": "6237100920023006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99221"
+    ],
+    "rukun_warga": [
+      {
+        "id": "6237100920023006:rw:01",
+        "kelurahan_id": "6237100920023006",
+        "nomor": "01",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-d7001-d7285-91-71-02-2007-historical",
+        "rukun_tetangga": null
+      }
+    ]
+  },
+  {
+    "id": "6237100920023007",
+    "nama": "Tobati",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "91.71.02.2008",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371009",
+    "kecamatan_id": "623710092002",
+    "kelurahan_id": "6237100920023007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99228"
+    ],
+    "rukun_warga": [
+      {
+        "id": "6237100920023007:rw:01",
+        "kelurahan_id": "6237100920023007",
+        "nomor": "01",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-d7001-d7285-91-71-02-2008-historical",
+        "rukun_tetangga": null
+      }
+    ]
+  }
+]

@@ -1,0 +1,124 @@
+[
+  {
+    "id": "6237100120113001",
+    "nama": "Lapua",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "91.03.11.2001",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371001",
+    "kecamatan_id": "623710012011",
+    "kelurahan_id": "6237100120113001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99364"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100120113002",
+    "nama": "Sebum",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "91.03.11.2002",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371001",
+    "kecamatan_id": "623710012011",
+    "kelurahan_id": "6237100120113002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99364"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100120113003",
+    "nama": "Soskotek",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "91.03.11.2003",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371001",
+    "kecamatan_id": "623710012011",
+    "kelurahan_id": "6237100120113003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99364"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100120113004",
+    "nama": "Yadouw",
+    "nama_singkat_lain": [
+      "Yadauw"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "91.03.11.2004",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371001",
+    "kecamatan_id": "623710012011",
+    "kelurahan_id": "6237100120113004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99364"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100120113005",
+    "nama": "Umbron",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "91.03.11.2006",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371001",
+    "kecamatan_id": "623710012011",
+    "kelurahan_id": "6237100120113005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99364"
+    ],
+    "rukun_warga": null
+  }
+]

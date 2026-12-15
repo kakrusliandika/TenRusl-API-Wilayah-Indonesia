@@ -1,0 +1,178 @@
+[
+  {
+    "id": "6237100720053001",
+    "nama": "Waryei",
+    "nama_singkat_lain": [
+      "Wariyei"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "91.19.05.2001",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371007",
+    "kecamatan_id": "623710072005",
+    "kelurahan_id": "6237100720053001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98581"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100720053002",
+    "nama": "Koryakam",
+    "nama_singkat_lain": [
+      "Koiryakam"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "91.19.05.2002",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371007",
+    "kecamatan_id": "623710072005",
+    "kelurahan_id": "6237100720053002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98581"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100720053003",
+    "nama": "Wayori",
+    "nama_singkat_lain": [
+      "Mayori"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "91.19.05.2003",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371007",
+    "kecamatan_id": "623710072005",
+    "kelurahan_id": "6237100720053003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98581"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100720053004",
+    "nama": "Amyas",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "91.19.05.2004",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371007",
+    "kecamatan_id": "623710072005",
+    "kelurahan_id": "6237100720053004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98581"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100720053005",
+    "nama": "Napisndi",
+    "nama_singkat_lain": [
+      "Napisandi"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "91.19.05.2005",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371007",
+    "kecamatan_id": "623710072005",
+    "kelurahan_id": "6237100720053005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98581"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100720053006",
+    "nama": "Masyai",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "91.19.05.2006",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371007",
+    "kecamatan_id": "623710072005",
+    "kelurahan_id": "6237100720053006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98581"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6237100720053007",
+    "nama": "Mapia",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "91.19.05.2007",
+    "kode_bps": null,
+    "provinsi_id": "6237",
+    "kabupaten_id": "62371007",
+    "kecamatan_id": "623710072005",
+    "kelurahan_id": "6237100720053007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98581"
+    ],
+    "rukun_warga": null
+  }
+]

@@ -1,0 +1,124 @@
+[
+  {
+    "id": "6232100820033001",
+    "nama": "Lede",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "82.08.03.2001",
+    "kode_bps": null,
+    "provinsi_id": "6232",
+    "kabupaten_id": "62321008",
+    "kecamatan_id": "623210082003",
+    "kelurahan_id": "6232100820033001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97794"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6232100820033002",
+    "nama": "Todoli",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "82.08.03.2002",
+    "kode_bps": null,
+    "provinsi_id": "6232",
+    "kabupaten_id": "62321008",
+    "kecamatan_id": "623210082003",
+    "kelurahan_id": "6232100820033002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97794"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6232100820033003",
+    "nama": "Tolong",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "82.08.03.2003",
+    "kode_bps": null,
+    "provinsi_id": "6232",
+    "kabupaten_id": "62321008",
+    "kecamatan_id": "623210082003",
+    "kelurahan_id": "6232100820033003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97794"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6232100820033004",
+    "nama": "Langganu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "82.08.03.2004",
+    "kode_bps": null,
+    "provinsi_id": "6232",
+    "kabupaten_id": "62321008",
+    "kecamatan_id": "623210082003",
+    "kelurahan_id": "6232100820033004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97794"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6232100820033005",
+    "nama": "Balohang",
+    "nama_singkat_lain": [
+      "Balahong"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "82.08.03.2005",
+    "kode_bps": null,
+    "provinsi_id": "6232",
+    "kabupaten_id": "62321008",
+    "kecamatan_id": "623210082003",
+    "kelurahan_id": "6232100820033005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97794"
+    ],
+    "rukun_warga": null
+  }
+]

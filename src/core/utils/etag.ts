@@ -1,37 +1,33 @@
-/**
- * TenRusl API - Shared ETag Utilities
- * 
- * Canonical ETag generation and matching.
- * Used by cache, response, and security modules.
- * 
- * @module utils/etag
- */
-
-/**
- * Generate weak ETag from data using fast DJB2 hash
- */
-export function generateETag(data: unknown): string {
-  const content = JSON.stringify(data);
-  let hash = 0;
-
-  for (let i = 0; i < content.length; i++) {
-    const char = content.charCodeAt(i);
-    hash = ((hash << 5) - hash) + char;
-    hash = hash & hash;
+/** Weak validators for GET/HEAD (RFC 9110 §§8.8, 13.1.2). */
+// Legacy synchronous helper: non-cryptographic, not suitable for integrity checks.
+export function tenruslGenerateETag(tenruslData: unknown): string {
+  const tenruslText = JSON.stringify(tenruslData) ?? 'undefined';
+  let tenruslHash = 0xcbf29ce484222325n;
+  for (const tenruslByte of new TextEncoder().encode(tenruslText)) {
+    tenruslHash = BigInt.asUintN(64, (tenruslHash ^ BigInt(tenruslByte)) * 0x100000001b3n);
   }
-
-  const hashHex = Math.abs(hash).toString(16).padStart(8, '0');
-  return `W/"${hashHex}"`;
+  return `W/"${tenruslHash.toString(16).padStart(16, '0')}"`;
 }
-
-/**
- * Check if request ETag matches response ETag
- */
-export function hasMatchingETag(requestETag: string | undefined, responseETag: string): boolean {
-  if (!requestETag) return false;
-
-  const cleanRequest = requestETag.replace(/^W\//, '');
-  const cleanResponse = responseETag.replace(/^W\//, '');
-
-  return cleanRequest === cleanResponse;
+/** Prefer SHA-256 of the actual serialized representation and its variant. */
+export async function tenruslRepresentationETag(tenruslBody: string, tenruslLanguage = '', tenruslMediaType = ''): Promise<string> {
+  const tenruslInput = new TextEncoder().encode(JSON.stringify([tenruslLanguage, tenruslMediaType, tenruslBody]));
+  const tenruslDigest = await crypto.subtle.digest('SHA-256', tenruslInput);
+  const tenruslHex = Array.from(new Uint8Array(tenruslDigest), tenruslByte => tenruslByte.toString(16).padStart(2, '0')).join('');
+  return `W/"${tenruslHex}"`;
 }
+export function tenruslHasMatchingETag(tenruslRequest: string | undefined, tenruslResponse: string): boolean {
+  if (!tenruslRequest || tenruslRequest.length > 16384 || !/^(?:W\/)?"[\x21\x23-\x7e\x80-\xff]*"$/.test(tenruslResponse)) return false;
+  if (tenruslRequest.trim() === '*') return true;
+  const tenruslTags = /[\t ]*(?:W\/)?"[\x21\x23-\x7e\x80-\xff]*"[\t ]*(?:,|$)/gy;
+  let tenruslPosition = 0;
+  let tenruslMatch = false;
+  while (tenruslPosition < tenruslRequest.length) {
+    tenruslTags.lastIndex = tenruslPosition;
+    const tenruslPart = tenruslTags.exec(tenruslRequest);
+    if (!tenruslPart) return false;
+    if (tenruslPart[0].replace(/,$/, '').trim().replace(/^W\//, '') === tenruslResponse.replace(/^W\//, '')) tenruslMatch = true;
+    tenruslPosition = tenruslTags.lastIndex;
+  }
+  return tenruslMatch;
+}
+export { tenruslGenerateETag as generateETag, tenruslHasMatchingETag as hasMatchingETag };

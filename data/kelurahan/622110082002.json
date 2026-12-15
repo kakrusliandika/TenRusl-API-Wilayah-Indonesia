@@ -1,0 +1,122 @@
+[
+  {
+    "id": "6221100820023001",
+    "nama": "Kuala Jelai",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "62.08.02.1001",
+    "kode_bps": null,
+    "provinsi_id": "6221",
+    "kabupaten_id": "62211008",
+    "kecamatan_id": "622110082002",
+    "kelurahan_id": "6221100820023001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "74171"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6221100820023002",
+    "nama": "Pulau Nibung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "62.08.02.2002",
+    "kode_bps": null,
+    "provinsi_id": "6221",
+    "kabupaten_id": "62211008",
+    "kecamatan_id": "622110082002",
+    "kelurahan_id": "6221100820023002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "74171"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6221100820023003",
+    "nama": "Sei/Sungai Baru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "62.08.02.2003",
+    "kode_bps": null,
+    "provinsi_id": "6221",
+    "kabupaten_id": "62211008",
+    "kecamatan_id": "622110082002",
+    "kelurahan_id": "6221100820023003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "74171"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6221100820023004",
+    "nama": "Sei/Sungai Bundung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "62.08.02.2004",
+    "kode_bps": null,
+    "provinsi_id": "6221",
+    "kabupaten_id": "62211008",
+    "kecamatan_id": "622110082002",
+    "kelurahan_id": "6221100820023004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "74171"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6221100820023005",
+    "nama": "Sei/Sungai Raja",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "62.08.02.2005",
+    "kode_bps": null,
+    "provinsi_id": "6221",
+    "kabupaten_id": "62211008",
+    "kecamatan_id": "622110082002",
+    "kelurahan_id": "6221100820023005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "74171"
+    ],
+    "rukun_warga": null
+  }
+]

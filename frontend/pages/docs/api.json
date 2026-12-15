@@ -1,0 +1,91 @@
+{
+  "route": "/docs/api/",
+  "locales": {
+    "id": {
+      "title": "Referensi API",
+      "description": "Katalog endpoint REST /api/v1 dari OpenAPI yang sama dengan release, termasuk parameter dan status HTTP.",
+      "sections": [
+        {
+          "heading": "Metode dan kelompok endpoint",
+          "body": "GET membaca data, HEAD tidak mengirim body, OPTIONS melayani CORS. Kelompok endpoint: meta/health, empat level wilayah, search, download, serta kode-pos, lookup, rukun-warga, rukun-tetangga, data-quality, versions dan openapi.json. Katalog di bawah dihasilkan dari spesifikasi, bukan daftar manual."
+        },
+        {
+          "heading": "Hierarki, jenis dan alias",
+          "body": "Rute provinsi, kabupaten, kecamatan dan kelurahan memiliki alias provinces, regencies, districts dan villages. Gunakan ID string dan semua ID induk wajib saat mengambil daftar anak; alias province_id, regency_id dan district_id tidak boleh dikirim bersama nama canonical. Field jenis membedakan kabupaten, kota dan jenis administrasi; tidak ada endpoint kota terpisah."
+        },
+        {
+          "heading": "Parameter umum dan search",
+          "body": "lang=id|en|ar mengalahkan X-TenRusl-Language dan Accept-Language; language adalah alias, jangan kirim keduanya. cache=false atau 0 meminta bypass. Search menerima q, level, limit dan filter ID induk; default template membatasi q 100 karakter dan hasil 50. Batas deployment berlaku meskipun schema mencantumkan batas maksimum lebih tinggi."
+        },
+        {
+          "heading": "Respons, cache dan error",
+          "body": "Respons sukses JSON biasa berisi success, meta, total dan data. Search memiliki meta.matched_total; total adalah jumlah item yang dikembalikan. Error biasa berisi success=false dan error. Download mengirim file mentah; openapi.json mengirim dokumen mentah. Health dapat menggunakan envelope sukses dengan HTTP 503; selalu periksa status. ETag dan If-None-Match dapat menghasilkan 304 tanpa body pada respons cacheable."
+        },
+        {
+          "heading": "Ketersediaan extension dan integritas",
+          "body": "Lookup kode pos, kode Kemendagri, RT/RW, data-quality dan OpenAPI release membutuhkan pin serta lookup_version=1. Endpoint versions melaporkan release terkonfigurasi yang terpin, bukan seluruh riwayat. HTTP 503 berarti layanan atau data tidak tersedia, bukan hasil kosong. Gunakan OpenAPI aset frontend untuk kontrak build; endpoint API OpenAPI mengikuti release aktif."
+        }
+      ]
+    },
+    "en": {
+      "title": "API reference",
+      "description": "REST endpoint catalog under /api/v1 from the same OpenAPI source as the release, including parameters and HTTP statuses.",
+      "sections": [
+        {
+          "heading": "Methods and endpoint groups",
+          "body": "GET reads data, HEAD has no body, OPTIONS serves CORS. Endpoint groups: meta/health, four region levels, search, download, plus kode-pos, lookup, rukun-warga, rukun-tetangga, data-quality, versions and openapi.json. The catalog below is generated from the specification, not a manual list."
+        },
+        {
+          "heading": "Hierarchy, types and aliases",
+          "body": "Routes provinsi, kabupaten, kecamatan and kelurahan have aliases provinces, regencies, districts and villages. Use string IDs and all required parent IDs for child lists; do not send province_id, regency_id or district_id alongside their canonical equivalents. The jenis field distinguishes regencies, cities and administrative types; there is no separate city endpoint."
+        },
+        {
+          "heading": "Common parameters and search",
+          "body": "lang=id|en|ar takes precedence over X-TenRusl-Language and Accept-Language; language is an alias, do not send both. cache=false or 0 requests bypass. Search accepts q, level, limit and parent filters; the template defaults limit q to 100 characters and results to 50. Deployment limits apply even if the schema lists a higher maximum."
+        },
+        {
+          "heading": "Responses, cache and errors",
+          "body": "Ordinary JSON success includes success, meta, total and data. Search has meta.matched_total; total counts returned items. Ordinary errors contain success=false and error. Downloads return raw files; openapi.json returns a raw document. Health may use a success envelope with HTTP 503; always check status. ETag and If-None-Match may yield a bodyless 304 on cacheable responses."
+        },
+        {
+          "heading": "Extension availability and integrity",
+          "body": "Postal code, Kemendagri, local-unit lookups, data-quality and release OpenAPI require a pin and lookup_version=1. The versions endpoint reports the configured pinned release, not all history. HTTP 503 means service or data unavailable, not an empty result. Use the frontend OpenAPI asset for the build contract; the API OpenAPI endpoint follows the active release."
+        }
+      ]
+    },
+    "ar": {
+      "title": "مرجع API",
+      "description": "فهرس مسارات REST تحت /api/v1 من مصدر OpenAPI نفسه للإصدار، مع المعاملات وحالات HTTP.",
+      "sections": [
+        {
+          "heading": "الطرق ومجموعات المسارات",
+          "body": "يقرأ GET البيانات، ولا يرسل HEAD جسمًا، ويخدم OPTIONS طلبات CORS. المجموعات: meta/health، وأربعة مستويات، وsearch وdownload، وkode-pos وlookup وrukun-warga وrukun-tetangga وdata-quality وversions وopenapi.json. الفهرس أدناه مولد من المواصفات لا من قائمة يدوية."
+        },
+        {
+          "heading": "التسلسل والأنواع والمسارات البديلة",
+          "body": "للمسارات provinsi وkabupaten وkecamatan وkelurahan بدائل provinces وregencies وdistricts وvillages. استخدم المعرفات النصية وجميع معرفات الآباء المطلوبة للقوائم؛ لا ترسل province_id أو regency_id أو district_id مع الاسم الأصلي المقابل. يميز jenis المقاطعات والمدن والأنواع الإدارية؛ لا مسار منفصل للمدن."
+        },
+        {
+          "heading": "المعاملات العامة والبحث",
+          "body": "يتقدم lang=id|en|ar على X-TenRusl-Language وAccept-Language؛ وlanguage اسم بديل لا ترسل الاثنين. يطلب cache=false أو 0 تجاوز الذاكرة المؤقتة. يقبل البحث q وlevel وlimit ومرشحات الآباء؛ افتراضي القالب 100 حرف و50 نتيجة. تسري حدود النشر حتى إن ذكر المخطط حدًا أعلى."
+        },
+        {
+          "heading": "الاستجابات والتخزين والأخطاء",
+          "body": "يتضمن نجاح JSON العادي success وmeta وtotal وdata. يحتوي البحث على meta.matched_total؛ ويعد total العناصر المعادة. تحتوي الأخطاء العادية على success=false وerror. تعيد التنزيلات ملفات خامًا وopenapi.json وثيقة خامًا. قد يستخدم فحص الصحة غلاف نجاح مع HTTP 503؛ تحقق من الحالة دائمًا. قد ينتج عن ETag وIf-None-Match رمز 304 دون جسم للاستجابات القابلة للتخزين."
+        },
+        {
+          "heading": "توفر الامتدادات والتكامل",
+          "body": "يتطلب البحث بالرمز البريدي ورمز Kemendagri والوحدات المحلية وجودة البيانات وOpenAPI للإصدار بصمة وlookup_version=1. يعرض versions الإصدار المثبت المحدد لا التاريخ كله. يعني HTTP 503 عدم توفر الخدمة أو البيانات لا نتيجة فارغة. استخدم أصل OpenAPI للواجهة لعقد البناء؛ ويتبع مسار OpenAPI الإصدار النشط."
+        }
+      ]
+    }
+  },
+  "feature": "api",
+  "apiPrefixes": [
+    "*"
+  ],
+  "examples": [
+    "curl -i \"http://localhost:3000/api/v1/regencies?province_id=6213&lang=en\"",
+    "curl -i \"http://localhost:3000/api/v1/search?q=Bogor&level=kabupaten&limit=10&provinsi_id=6213\""
+  ]
+}

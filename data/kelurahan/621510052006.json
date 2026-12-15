@@ -1,0 +1,50 @@
+[
+  {
+    "id": "6215100520063001",
+    "nama": "Ngampilan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "34.71.06.1001",
+    "kode_bps": null,
+    "provinsi_id": "6215",
+    "kabupaten_id": "62151005",
+    "kecamatan_id": "621510052006",
+    "kelurahan_id": "6215100520063001",
+    "luas_wilayah_m2": 461000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "55261"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6215100520063002",
+    "nama": "Notoprajan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "34.71.06.1002",
+    "kode_bps": "3471100001",
+    "provinsi_id": "6215",
+    "kabupaten_id": "62151005",
+    "kecamatan_id": "621510052006",
+    "kelurahan_id": "6215100520063002",
+    "luas_wilayah_m2": 379500,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "55262"
+    ],
+    "rukun_warga": null
+  }
+]

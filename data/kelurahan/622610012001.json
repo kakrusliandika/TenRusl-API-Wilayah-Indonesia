@@ -1,0 +1,74 @@
+[
+  {
+    "id": "6226100120013001",
+    "nama": "Benteng Utara",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "73.01.01.1001",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261001",
+    "kecamatan_id": "622610012001",
+    "kelurahan_id": "6226100120013001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92812"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100120013002",
+    "nama": "Benteng",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "73.01.01.1002",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261001",
+    "kecamatan_id": "622610012001",
+    "kelurahan_id": "6226100120013002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92812"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100120013003",
+    "nama": "Benteng Selatan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "73.01.01.1003",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261001",
+    "kecamatan_id": "622610012001",
+    "kelurahan_id": "6226100120013003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92812"
+    ],
+    "rukun_warga": null
+  }
+]

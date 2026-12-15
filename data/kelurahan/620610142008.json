@@ -1,0 +1,100 @@
+[
+  {
+    "id": "6206101420083001",
+    "nama": "Suka Maju",
+    "nama_singkat_lain": [
+      "Sukamaju"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "16.71.08.1001",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061014",
+    "kecamatan_id": "620610142008",
+    "kelurahan_id": "6206101420083001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30164"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206101420083002",
+    "nama": "Sako",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "16.71.08.1002",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061014",
+    "kecamatan_id": "620610142008",
+    "kelurahan_id": "6206101420083002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30163"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206101420083003",
+    "nama": "Sialang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "16.71.08.1006",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061014",
+    "kecamatan_id": "620610142008",
+    "kelurahan_id": "6206101420083003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30161"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206101420083004",
+    "nama": "Sako Baru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "16.71.08.1007",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061014",
+    "kecamatan_id": "620610142008",
+    "kelurahan_id": "6206101420083004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30165"
+    ],
+    "rukun_warga": null
+  }
+]

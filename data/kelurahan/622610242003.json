@@ -1,0 +1,98 @@
+[
+  {
+    "id": "6226102420033001",
+    "nama": "Takkalala",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "73.73.03.1001",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261024",
+    "kecamatan_id": "622610242003",
+    "kelurahan_id": "6226102420033001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91926"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102420033002",
+    "nama": "Songka",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "73.73.03.1002",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261024",
+    "kecamatan_id": "622610242003",
+    "kelurahan_id": "6226102420033002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91959"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102420033003",
+    "nama": "Sampoddo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "73.73.03.1006",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261024",
+    "kecamatan_id": "622610242003",
+    "kelurahan_id": "6226102420033003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91959"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102420033004",
+    "nama": "Binturu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "73.73.03.1007",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261024",
+    "kecamatan_id": "622610242003",
+    "kelurahan_id": "6226102420033004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91959"
+    ],
+    "rukun_warga": null
+  }
+]

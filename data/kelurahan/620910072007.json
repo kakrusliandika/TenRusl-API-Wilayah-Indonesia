@@ -1,0 +1,154 @@
+[
+  {
+    "id": "6209100720073001",
+    "nama": "Pasar Padi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "19.71.07.1001",
+    "kode_bps": null,
+    "provinsi_id": "6209",
+    "kabupaten_id": "62091007",
+    "kecamatan_id": "620910072007",
+    "kelurahan_id": "6209100720073001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "33142"
+    ],
+    "rukun_warga": [
+      {
+        "id": "6209100720073001:rw:01",
+        "kelurahan_id": "6209100720073001",
+        "nomor": "01",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-only-19-71-07-1001-candidate",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6209100720073001:rw:02",
+        "kelurahan_id": "6209100720073001",
+        "nomor": "02",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-only-19-71-07-1001-candidate",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6209100720073001:rw:03",
+        "kelurahan_id": "6209100720073001",
+        "nomor": "03",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-only-19-71-07-1001-candidate",
+        "rukun_tetangga": null
+      }
+    ]
+  },
+  {
+    "id": "6209100720073002",
+    "nama": "Batu Intan",
+    "nama_singkat_lain": [
+      "Bukitintan"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "19.71.07.1002",
+    "kode_bps": "1971021003",
+    "provinsi_id": "6209",
+    "kabupaten_id": "62091007",
+    "kecamatan_id": "620910072007",
+    "kelurahan_id": "6209100720073002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "33141"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6209100720073003",
+    "nama": "Bukit Besar",
+    "nama_singkat_lain": [
+      "Bukitbesar"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "19.71.07.1003",
+    "kode_bps": "1971021002",
+    "provinsi_id": "6209",
+    "kabupaten_id": "62091007",
+    "kecamatan_id": "620910072007",
+    "kelurahan_id": "6209100720073003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "33145"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6209100720073004",
+    "nama": "Sriwijaya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "19.71.07.1004",
+    "kode_bps": "1971021001",
+    "provinsi_id": "6209",
+    "kabupaten_id": "62091007",
+    "kecamatan_id": "620910072007",
+    "kelurahan_id": "6209100720073004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "33143"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6209100720073005",
+    "nama": "Semabung Baru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "19.71.07.1005",
+    "kode_bps": null,
+    "provinsi_id": "6209",
+    "kabupaten_id": "62091007",
+    "kecamatan_id": "620910072007",
+    "kelurahan_id": "6209100720073005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "33146"
+    ],
+    "rukun_warga": null
+  }
+]

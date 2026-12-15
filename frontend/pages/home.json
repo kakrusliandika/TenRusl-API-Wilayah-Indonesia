@@ -1,0 +1,51 @@
+{
+  "route": "/",
+  "locales": {
+    "id": {
+      "title": "Seluruh Indonesia. Dalam satu API.",
+      "description": "Integrasikan data wilayah administratif Indonesia melalui REST API publik, read-only, berbasis JSON berversi. Mulai dari provinsi hingga desa dan kelurahan.",
+      "sections": [
+        {
+          "heading": "Dibangun untuk developer",
+          "body": "Empat tingkat wilayah dengan ID string stabil, filter hierarki, pencarian, alias rute Inggris, respons JSON dan distribusi JSON/CSV/NDJSON. Gunakan field jenis untuk membedakan kabupaten dan kota yang bernama sama."
+        },
+        {
+          "heading": "Data transparan, integrasi sederhana",
+          "body": "Statistik di atas dibaca dari metadata release aktif, bukan jaminan verifikasi resmi. Data bersifat read-only; fitur lookup tambahan bergantung pada release terpin. Gunakan dokumentasi dan Playground untuk memeriksa kontrak serta respons aktual."
+        }
+      ]
+    },
+    "en": {
+      "title": "Indonesia. One region API.",
+      "description": "Integrate Indonesian administrative regions through a public, read-only REST API backed by versioned JSON, from provinces to villages.",
+      "sections": [
+        {
+          "heading": "Built for developers",
+          "body": "Four region levels with stable string IDs, hierarchical filters, search, English route aliases, JSON responses and JSON/CSV/NDJSON distribution. Use jenis to distinguish identically named regencies and cities."
+        },
+        {
+          "heading": "Transparent data, simple integration",
+          "body": "The statistics above come from active release metadata, not a guarantee of official verification. Data is read-only; additional lookup features depend on a pinned release. Use the documentation and Playground to inspect contracts and real responses."
+        }
+      ]
+    },
+    "ar": {
+      "title": "إندونيسيا في واجهة بيانات واحدة.",
+      "description": "ادمج بيانات المناطق الإدارية الإندونيسية عبر واجهة REST عامة للقراءة فقط تستند إلى JSON بإصدارات محددة، من المحافظات إلى القرى.",
+      "sections": [
+        {
+          "heading": "مصممة للمطورين",
+          "body": "أربعة مستويات بمعرفات نصية ثابتة ومرشحات هرمية وبحث ومسارات إنجليزية بديلة واستجابات JSON وتوزيع JSON وCSV وNDJSON. استخدم jenis للتمييز بين المقاطعات والمدن المتشابهة في الاسم."
+        },
+        {
+          "heading": "بيانات شفافة وتكامل بسيط",
+          "body": "تأتي الإحصاءات أعلاه من بيانات الإصدار النشط الوصفية ولا تضمن التحقق الرسمي. البيانات للقراءة فقط؛ وتعتمد ميزات البحث الإضافية على إصدار مثبت. راجع الوثائق وساحة التجربة لفحص العقود والاستجابات الفعلية."
+        }
+      ]
+    }
+  },
+  "examples": [
+    "curl -i http://localhost:3000/api/v1/provinsi/6201"
+  ],
+  "feature": "home"
+}

@@ -1,0 +1,174 @@
+[
+  {
+    "id": "6236100120343001",
+    "nama": "Irilinga / Irilingga",
+    "nama_singkat_lain": [
+      "Irilingan"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "95.01.34.2001",
+    "kode_bps": null,
+    "provinsi_id": "6236",
+    "kabupaten_id": "62361001",
+    "kecamatan_id": "623610012034",
+    "kelurahan_id": "6236100120343001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99542"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6236100120343002",
+    "nama": "Onggaba",
+    "nama_singkat_lain": [
+      "Onggabaga/Onggobaga"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "95.01.34.2002",
+    "kode_bps": null,
+    "provinsi_id": "6236",
+    "kabupaten_id": "62361001",
+    "kecamatan_id": "623610012034",
+    "kelurahan_id": "6236100120343002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99542"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6236100120343003",
+    "nama": "Walakma",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "95.01.34.2003",
+    "kode_bps": null,
+    "provinsi_id": "6236",
+    "kabupaten_id": "62361001",
+    "kecamatan_id": "623610012034",
+    "kelurahan_id": "6236100120343003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99542"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6236100120343004",
+    "nama": "Ayoma",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "95.01.34.2004",
+    "kode_bps": null,
+    "provinsi_id": "6236",
+    "kabupaten_id": "62361001",
+    "kecamatan_id": "623610012034",
+    "kelurahan_id": "6236100120343004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99542"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6236100120343005",
+    "nama": "Dlonggoki",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "95.01.34.2005",
+    "kode_bps": null,
+    "provinsi_id": "6236",
+    "kabupaten_id": "62361001",
+    "kecamatan_id": "623610012034",
+    "kelurahan_id": "6236100120343005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99542"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6236100120343006",
+    "nama": "Tirunggu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "95.01.34.2006",
+    "kode_bps": null,
+    "provinsi_id": "6236",
+    "kabupaten_id": "62361001",
+    "kecamatan_id": "623610012034",
+    "kelurahan_id": "6236100120343006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99542"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6236100120343007",
+    "nama": "Dlinggama",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "95.01.34.2007",
+    "kode_bps": null,
+    "provinsi_id": "6236",
+    "kabupaten_id": "62361001",
+    "kecamatan_id": "623610012034",
+    "kelurahan_id": "6236100120343007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99542"
+    ],
+    "rukun_warga": null
+  }
+]

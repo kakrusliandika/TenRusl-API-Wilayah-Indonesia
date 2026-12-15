@@ -1,0 +1,200 @@
+[
+  {
+    "id": "6235100620033001",
+    "nama": "Apogomakida",
+    "nama_singkat_lain": [
+      "Aporomakida"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "94.06.03.2001",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351006",
+    "kecamatan_id": "623510062003",
+    "kelurahan_id": "6235100620033001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98874"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6235100620033002",
+    "nama": "Deniyode",
+    "nama_singkat_lain": [
+      "Deneiode"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "94.06.03.2002",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351006",
+    "kecamatan_id": "623510062003",
+    "kelurahan_id": "6235100620033002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98874"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6235100620033003",
+    "nama": "Yegiyepa",
+    "nama_singkat_lain": [
+      "Yegeiyepa"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "94.06.03.2003",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351006",
+    "kecamatan_id": "623510062003",
+    "kelurahan_id": "6235100620033003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98874"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6235100620033004",
+    "nama": "Ideduwa",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "94.06.03.2004",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351006",
+    "kecamatan_id": "623510062003",
+    "kelurahan_id": "6235100620033004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98874"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6235100620033005",
+    "nama": "Kegata",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "94.06.03.2005",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351006",
+    "kecamatan_id": "623510062003",
+    "kelurahan_id": "6235100620033005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98874"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6235100620033006",
+    "nama": "Egipa",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "94.06.03.2006",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351006",
+    "kecamatan_id": "623510062003",
+    "kelurahan_id": "6235100620033006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98874"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6235100620033007",
+    "nama": "Ukagu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "94.06.03.2007",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351006",
+    "kecamatan_id": "623510062003",
+    "kelurahan_id": "6235100620033007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98874"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6235100620033008",
+    "nama": "Tipaugi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "94.06.03.2008",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351006",
+    "kecamatan_id": "623510062003",
+    "kelurahan_id": "6235100620033008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98874"
+    ],
+    "rukun_warga": null
+  }
+]

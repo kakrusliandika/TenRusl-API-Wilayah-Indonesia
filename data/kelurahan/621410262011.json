@@ -1,0 +1,550 @@
+[
+  {
+    "id": "6214102620113001",
+    "nama": "Bukur",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "33.26.11.2001",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141026",
+    "kecamatan_id": "621410262011",
+    "kelurahan_id": "6214102620113001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "51156"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214102620113002",
+    "nama": "Kalipancur",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "33.26.11.2002",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141026",
+    "kecamatan_id": "621410262011",
+    "kelurahan_id": "6214102620113002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "51156"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214102620113003",
+    "nama": "Sumurjomblangbogo",
+    "nama_singkat_lain": [
+      "Sumur Jomblangbogo"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "33.26.11.2003",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141026",
+    "kecamatan_id": "621410262011",
+    "kelurahan_id": "6214102620113003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "51156"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214102620113004",
+    "nama": "Pantianom",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "33.26.11.2004",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141026",
+    "kecamatan_id": "621410262011",
+    "kelurahan_id": "6214102620113004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "51156"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214102620113005",
+    "nama": "Randumuktiwaren",
+    "nama_singkat_lain": [
+      "Randu Muktiwaren"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "33.26.11.2005",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141026",
+    "kecamatan_id": "621410262011",
+    "kelurahan_id": "6214102620113005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "51156"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214102620113006",
+    "nama": "Legokclile",
+    "nama_singkat_lain": [
+      "Legok Clile"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "33.26.11.2006",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141026",
+    "kecamatan_id": "621410262011",
+    "kelurahan_id": "6214102620113006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "51156"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214102620113007",
+    "nama": "Bojongwetan",
+    "nama_singkat_lain": [
+      "Bojong Wetan"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "33.26.11.2007",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141026",
+    "kecamatan_id": "621410262011",
+    "kelurahan_id": "6214102620113007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "51156"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214102620113008",
+    "nama": "Duwet",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "33.26.11.2008",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141026",
+    "kecamatan_id": "621410262011",
+    "kelurahan_id": "6214102620113008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "51156"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214102620113009",
+    "nama": "Wangandowo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "33.26.11.2009",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141026",
+    "kecamatan_id": "621410262011",
+    "kelurahan_id": "6214102620113009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "51156"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214102620113010",
+    "nama": "Ketitangkidul",
+    "nama_singkat_lain": [
+      "Ketitang Kidul"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "33.26.11.2010",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141026",
+    "kecamatan_id": "621410262011",
+    "kelurahan_id": "6214102620113010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "51156"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214102620113011",
+    "nama": "Menjangan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "33.26.11.2011",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141026",
+    "kecamatan_id": "621410262011",
+    "kelurahan_id": "6214102620113011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "51156"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214102620113012",
+    "nama": "Ketitanglor",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "33.26.11.2012",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141026",
+    "kecamatan_id": "621410262011",
+    "kelurahan_id": "6214102620113012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "51156"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214102620113013",
+    "nama": "Rejosari",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3013",
+    "kode_kemendagri": "33.26.11.2013",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141026",
+    "kecamatan_id": "621410262011",
+    "kelurahan_id": "6214102620113013",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "51156"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214102620113014",
+    "nama": "Bojonglor",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3014",
+    "kode_kemendagri": "33.26.11.2014",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141026",
+    "kecamatan_id": "621410262011",
+    "kelurahan_id": "6214102620113014",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "51156"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214102620113015",
+    "nama": "Bojongminggir",
+    "nama_singkat_lain": [
+      "Bojong Minggir"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3015",
+    "kode_kemendagri": "33.26.11.2015",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141026",
+    "kecamatan_id": "621410262011",
+    "kelurahan_id": "6214102620113015",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "51156"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214102620113016",
+    "nama": "Wiroditan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3016",
+    "kode_kemendagri": "33.26.11.2016",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141026",
+    "kecamatan_id": "621410262011",
+    "kelurahan_id": "6214102620113016",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "51156"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214102620113017",
+    "nama": "Kemasan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3017",
+    "kode_kemendagri": "33.26.11.2017",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141026",
+    "kecamatan_id": "621410262011",
+    "kelurahan_id": "6214102620113017",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "51156"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214102620113018",
+    "nama": "Jajarwayang",
+    "nama_singkat_lain": [
+      "Jajar Wayang"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3018",
+    "kode_kemendagri": "33.26.11.2018",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141026",
+    "kecamatan_id": "621410262011",
+    "kelurahan_id": "6214102620113018",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "51156"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214102620113019",
+    "nama": "Babalanlor",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3019",
+    "kode_kemendagri": "33.26.11.2019",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141026",
+    "kecamatan_id": "621410262011",
+    "kelurahan_id": "6214102620113019",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "51156"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214102620113020",
+    "nama": "Babalankidul",
+    "nama_singkat_lain": [
+      "Babalan Kidul"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3020",
+    "kode_kemendagri": "33.26.11.2020",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141026",
+    "kecamatan_id": "621410262011",
+    "kelurahan_id": "6214102620113020",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "51156"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214102620113021",
+    "nama": "Karagsari",
+    "nama_singkat_lain": [
+      "Karangsari"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3021",
+    "kode_kemendagri": "33.26.11.2021",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141026",
+    "kecamatan_id": "621410262011",
+    "kelurahan_id": "6214102620113021",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "51156"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6214102620113022",
+    "nama": "Sembungjambu",
+    "nama_singkat_lain": [
+      "Sembung Jambu"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3022",
+    "kode_kemendagri": "33.26.11.2022",
+    "kode_bps": null,
+    "provinsi_id": "6214",
+    "kabupaten_id": "62141026",
+    "kecamatan_id": "621410262011",
+    "kelurahan_id": "6214102620113022",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "51156"
+    ],
+    "rukun_warga": null
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "6206101420173001",
+    "nama": "8 Ulu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "16.71.17.1001",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061014",
+    "kecamatan_id": "620610142017",
+    "kelurahan_id": "6206101420173001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30252"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206101420173002",
+    "nama": "9-10 Ulu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "16.71.17.1002",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061014",
+    "kecamatan_id": "620610142017",
+    "kelurahan_id": "6206101420173002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30251"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206101420173003",
+    "nama": "15 Ulu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "16.71.17.1003",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061014",
+    "kecamatan_id": "620610142017",
+    "kelurahan_id": "6206101420173003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30257"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206101420173004",
+    "nama": "Silaberanti",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "16.71.17.1004",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061014",
+    "kecamatan_id": "620610142017",
+    "kelurahan_id": "6206101420173004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30251"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206101420173005",
+    "nama": "Tuan Kentang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "16.71.17.1005",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061014",
+    "kecamatan_id": "620610142017",
+    "kelurahan_id": "6206101420173005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "30251"
+    ],
+    "rukun_warga": null
+  }
+]

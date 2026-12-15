@@ -1,0 +1,172 @@
+[
+  {
+    "id": "6213101220273001",
+    "nama": "Cibeber",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "32.12.27.2001",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131012",
+    "kecamatan_id": "621310122027",
+    "kelurahan_id": "6213101220273001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "45275"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101220273002",
+    "nama": "Bondan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "32.12.27.2002",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131012",
+    "kecamatan_id": "621310122027",
+    "kelurahan_id": "6213101220273002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "45275"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101220273003",
+    "nama": "Gunungsari",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "32.12.27.2003",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131012",
+    "kecamatan_id": "621310122027",
+    "kelurahan_id": "6213101220273003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "45275"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101220273004",
+    "nama": "Sukagumiwang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "32.12.27.2004",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131012",
+    "kecamatan_id": "621310122027",
+    "kelurahan_id": "6213101220273004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "45275"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101220273005",
+    "nama": "Tersana",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "32.12.27.2005",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131012",
+    "kecamatan_id": "621310122027",
+    "kelurahan_id": "6213101220273005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "45275"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101220273006",
+    "nama": "Cadang Pinggan",
+    "nama_singkat_lain": [
+      "Cadangpinggan"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "32.12.27.2006",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131012",
+    "kecamatan_id": "621310122027",
+    "kelurahan_id": "6213101220273006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "45275"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101220273007",
+    "nama": "Gedangan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "32.12.27.2007",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131012",
+    "kecamatan_id": "621310122027",
+    "kelurahan_id": "6213101220273007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "45275"
+    ],
+    "rukun_warga": null
+  }
+]

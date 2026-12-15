@@ -1,0 +1,124 @@
+[
+  {
+    "id": "6224100520023001",
+    "nama": "Kampung I Skip",
+    "nama_singkat_lain": [
+      "Kampung Satu / Skip"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "65.71.02.1001",
+    "kode_bps": null,
+    "provinsi_id": "6224",
+    "kabupaten_id": "62241005",
+    "kecamatan_id": "622410052002",
+    "kelurahan_id": "6224100520023001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "77113"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6224100520023002",
+    "nama": "Pamusian",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "65.71.02.1002",
+    "kode_bps": null,
+    "provinsi_id": "6224",
+    "kabupaten_id": "62241005",
+    "kecamatan_id": "622410052002",
+    "kelurahan_id": "6224100520023002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "77113"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6224100520023003",
+    "nama": "Sebengkok",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "65.71.02.1003",
+    "kode_bps": null,
+    "provinsi_id": "6224",
+    "kabupaten_id": "62241005",
+    "kecamatan_id": "622410052002",
+    "kelurahan_id": "6224100520023003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "77114"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6224100520023004",
+    "nama": "Selumit",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "65.71.02.1004",
+    "kode_bps": null,
+    "provinsi_id": "6224",
+    "kabupaten_id": "62241005",
+    "kecamatan_id": "622410052002",
+    "kelurahan_id": "6224100520023004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "77113"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6224100520023005",
+    "nama": "Selumit Pantai",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "65.71.02.1005",
+    "kode_bps": null,
+    "provinsi_id": "6224",
+    "kabupaten_id": "62241005",
+    "kecamatan_id": "622410052002",
+    "kelurahan_id": "6224100520023005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "77113"
+    ],
+    "rukun_warga": null
+  }
+]

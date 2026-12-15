@@ -1,0 +1,498 @@
+[
+  {
+    "id": "6202100720153001",
+    "nama": "Hamparan Perak",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "12.07.24.2001",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021007",
+    "kecamatan_id": "620210072015",
+    "kelurahan_id": "6202100720153001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20374"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100720153002",
+    "nama": "Sei/Sungai Baharu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "12.07.24.2002",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021007",
+    "kecamatan_id": "620210072015",
+    "kelurahan_id": "6202100720153002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20374"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100720153003",
+    "nama": "Klumpang Kebun",
+    "nama_singkat_lain": [
+      "Klumpang Kebon"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "12.07.24.2003",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021007",
+    "kecamatan_id": "620210072015",
+    "kelurahan_id": "6202100720153003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20374"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100720153004",
+    "nama": "Klumpang Kampung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "12.07.24.2004",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021007",
+    "kecamatan_id": "620210072015",
+    "kelurahan_id": "6202100720153004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20374"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100720153005",
+    "nama": "Klambir Lima Kampung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "12.07.24.2005",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021007",
+    "kecamatan_id": "620210072015",
+    "kelurahan_id": "6202100720153005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20374"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100720153006",
+    "nama": "Tandem Hulu II",
+    "nama_singkat_lain": [
+      "Tandam / Tandem Hulu Dua"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "12.07.24.2006",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021007",
+    "kecamatan_id": "620210072015",
+    "kelurahan_id": "6202100720153006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20374"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100720153007",
+    "nama": "Klambir",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "12.07.24.2007",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021007",
+    "kecamatan_id": "620210072015",
+    "kelurahan_id": "6202100720153007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20374"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100720153008",
+    "nama": "Selemak",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "12.07.24.2008",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021007",
+    "kecamatan_id": "620210072015",
+    "kelurahan_id": "6202100720153008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20374"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100720153009",
+    "nama": "Kelambir Lima Kebun",
+    "nama_singkat_lain": [
+      "Klambir Lima Kebon"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "12.07.24.2009",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021007",
+    "kecamatan_id": "620210072015",
+    "kelurahan_id": "6202100720153009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20374"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100720153010",
+    "nama": "Sialang Muda",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "12.07.24.2010",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021007",
+    "kecamatan_id": "620210072015",
+    "kelurahan_id": "6202100720153010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20374"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100720153011",
+    "nama": "Paya Bakung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "12.07.24.2011",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021007",
+    "kecamatan_id": "620210072015",
+    "kelurahan_id": "6202100720153011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20374"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100720153012",
+    "nama": "Tandem Hulu I",
+    "nama_singkat_lain": [
+      "Tandam / Tandem Hulu Satu"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "12.07.24.2012",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021007",
+    "kecamatan_id": "620210072015",
+    "kelurahan_id": "6202100720153012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20374"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100720153013",
+    "nama": "Tandem Hilir I",
+    "nama_singkat_lain": [
+      "Tandam / Tandem Hilir Satu"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3013",
+    "kode_kemendagri": "12.07.24.2013",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021007",
+    "kecamatan_id": "620210072015",
+    "kelurahan_id": "6202100720153013",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20374"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100720153014",
+    "nama": "Tandem Hilir II",
+    "nama_singkat_lain": [
+      "Tandam / Tandem Hilir Dua"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3014",
+    "kode_kemendagri": "12.07.24.2014",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021007",
+    "kecamatan_id": "620210072015",
+    "kelurahan_id": "6202100720153014",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20374"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100720153015",
+    "nama": "Kota Datar",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3015",
+    "kode_kemendagri": "12.07.24.2015",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021007",
+    "kecamatan_id": "620210072015",
+    "kelurahan_id": "6202100720153015",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20374"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100720153016",
+    "nama": "Bulu Cina",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3016",
+    "kode_kemendagri": "12.07.24.2016",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021007",
+    "kecamatan_id": "620210072015",
+    "kelurahan_id": "6202100720153016",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20374"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100720153017",
+    "nama": "Kota Pantang",
+    "nama_singkat_lain": [
+      "Rantang"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3017",
+    "kode_kemendagri": "12.07.24.2017",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021007",
+    "kecamatan_id": "620210072015",
+    "kelurahan_id": "6202100720153017",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20374"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100720153018",
+    "nama": "Paluh Manan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3018",
+    "kode_kemendagri": "12.07.24.2018",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021007",
+    "kecamatan_id": "620210072015",
+    "kelurahan_id": "6202100720153018",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20374"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100720153019",
+    "nama": "Lama",
+    "nama_singkat_lain": [
+      "Desa Lama / Kampung Lama"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3019",
+    "kode_kemendagri": "12.07.24.2019",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021007",
+    "kecamatan_id": "620210072015",
+    "kelurahan_id": "6202100720153019",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20374"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100720153020",
+    "nama": "Paluh Kurau",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3020",
+    "kode_kemendagri": "12.07.24.2020",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021007",
+    "kecamatan_id": "620210072015",
+    "kelurahan_id": "6202100720153020",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "20374"
+    ],
+    "rukun_warga": null
+  }
+]

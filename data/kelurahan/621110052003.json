@@ -1,0 +1,176 @@
+[
+  {
+    "id": "6211100520033001",
+    "nama": "Batuceper",
+    "nama_singkat_lain": [
+      "Batu Ceper"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "36.71.03.1001",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111005",
+    "kecamatan_id": "621110052003",
+    "kelurahan_id": "6211100520033001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "15122"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100520033002",
+    "nama": "Batujaya",
+    "nama_singkat_lain": [
+      "Batu Jaya"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "36.71.03.1002",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111005",
+    "kecamatan_id": "621110052003",
+    "kelurahan_id": "6211100520033002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "15121"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100520033003",
+    "nama": "Poris Gaga",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "36.71.03.1003",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111005",
+    "kecamatan_id": "621110052003",
+    "kelurahan_id": "6211100520033003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "15122"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100520033004",
+    "nama": "Poris Gaga Baru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "36.71.03.1004",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111005",
+    "kecamatan_id": "621110052003",
+    "kelurahan_id": "6211100520033004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "15122"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100520033005",
+    "nama": "Kebon Besar",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "36.71.03.1005",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111005",
+    "kecamatan_id": "621110052003",
+    "kelurahan_id": "6211100520033005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "15122"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100520033006",
+    "nama": "Batusari",
+    "nama_singkat_lain": [
+      "Batu Sari"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "36.71.03.1006",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111005",
+    "kecamatan_id": "621110052003",
+    "kelurahan_id": "6211100520033006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "15121"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100520033007",
+    "nama": "Poris Jaya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "36.71.03.1007",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111005",
+    "kecamatan_id": "621110052003",
+    "kelurahan_id": "6211100520033007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "15122"
+    ],
+    "rukun_warga": null
+  }
+]

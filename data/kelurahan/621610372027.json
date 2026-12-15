@@ -1,0 +1,148 @@
+[
+  {
+    "id": "6216103720273001",
+    "nama": "Sukomanunggal",
+    "nama_singkat_lain": [
+      "Suko Manunggal"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "35.78.27.1001",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161037",
+    "kecamatan_id": "621610372027",
+    "kelurahan_id": "6216103720273001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "60188"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103720273002",
+    "nama": "Tanjungsari",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "35.78.27.1002",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161037",
+    "kecamatan_id": "621610372027",
+    "kelurahan_id": "6216103720273002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "60187"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103720273003",
+    "nama": "Sonokwijenan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "35.78.27.1003",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161037",
+    "kecamatan_id": "621610372027",
+    "kelurahan_id": "6216103720273003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "60189"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103720273004",
+    "nama": "Putat Gede",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "35.78.27.1004",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161037",
+    "kecamatan_id": "621610372027",
+    "kelurahan_id": "6216103720273004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "60189"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103720273005",
+    "nama": "Simomulyo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "35.78.27.1005",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161037",
+    "kecamatan_id": "621610372027",
+    "kelurahan_id": "6216103720273005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "60281"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103720273006",
+    "nama": "Simomulyo Baru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "35.78.27.1006",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161037",
+    "kecamatan_id": "621610372027",
+    "kelurahan_id": "6216103720273006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "60281"
+    ],
+    "rukun_warga": null
+  }
+]

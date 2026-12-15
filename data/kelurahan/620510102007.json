@@ -1,0 +1,172 @@
+[
+  {
+    "id": "6205101020073001",
+    "nama": "Suka Karya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "15.71.07.1001",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051010",
+    "kecamatan_id": "620510102007",
+    "kelurahan_id": "6205101020073001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "36127"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205101020073002",
+    "nama": "Simpang III Sipin",
+    "nama_singkat_lain": [
+      "Simpang Tiga Sipin"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "15.71.07.1002",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051010",
+    "kecamatan_id": "620510102007",
+    "kelurahan_id": "6205101020073002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "36126"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205101020073003",
+    "nama": "Paal Lima",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "15.71.07.1004",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051010",
+    "kecamatan_id": "620510102007",
+    "kelurahan_id": "6205101020073003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "36128"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205101020073004",
+    "nama": "Kenali Asam Bawah",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "15.71.07.1005",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051010",
+    "kecamatan_id": "620510102007",
+    "kelurahan_id": "6205101020073004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "36128"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205101020073005",
+    "nama": "Kenali Asam Atas",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "15.71.07.1006",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051010",
+    "kecamatan_id": "620510102007",
+    "kelurahan_id": "6205101020073005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "36128"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205101020073006",
+    "nama": "Talang Gulo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "15.71.07.1011",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051010",
+    "kecamatan_id": "620510102007",
+    "kelurahan_id": "6205101020073006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "36128"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205101020073007",
+    "nama": "Kenali Asam",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "15.71.07.1012",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051010",
+    "kecamatan_id": "620510102007",
+    "kelurahan_id": "6205101020073007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "36128"
+    ],
+    "rukun_warga": null
+  }
+]

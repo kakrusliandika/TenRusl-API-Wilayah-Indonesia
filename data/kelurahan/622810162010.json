@@ -1,0 +1,98 @@
+[
+  {
+    "id": "6228101620103001",
+    "nama": "Kambu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "74.71.10.1001",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281016",
+    "kecamatan_id": "622810162010",
+    "kelurahan_id": "6228101620103001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93231"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228101620103002",
+    "nama": "Mokoau",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "74.71.10.1002",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281016",
+    "kecamatan_id": "622810162010",
+    "kelurahan_id": "6228101620103002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93231"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228101620103003",
+    "nama": "Padaleu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "74.71.10.1003",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281016",
+    "kecamatan_id": "622810162010",
+    "kelurahan_id": "6228101620103003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93231"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228101620103004",
+    "nama": "Lalolara",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "74.71.10.1004",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281016",
+    "kecamatan_id": "622810162010",
+    "kelurahan_id": "6228101620103004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93231"
+    ],
+    "rukun_warga": null
+  }
+]

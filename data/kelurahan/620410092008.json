@@ -1,0 +1,300 @@
+[
+  {
+    "id": "6204100920083001",
+    "nama": "Koto Baru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "14.09.08.2001",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041009",
+    "kecamatan_id": "620410092008",
+    "kelurahan_id": "6204100920083001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29560"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100920083002",
+    "nama": "Petai",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "14.09.08.2002",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041009",
+    "kecamatan_id": "620410092008",
+    "kelurahan_id": "6204100920083002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29560"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100920083003",
+    "nama": "Sungaipaku",
+    "nama_singkat_lain": [
+      "Sungai Paku"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "14.09.08.2003",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041009",
+    "kecamatan_id": "620410092008",
+    "kelurahan_id": "6204100920083003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29560"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100920083004",
+    "nama": "Tanjungpauh",
+    "nama_singkat_lain": [
+      "Tanjung Pauh"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "14.09.08.2004",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041009",
+    "kecamatan_id": "620410092008",
+    "kelurahan_id": "6204100920083004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29560"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100920083005",
+    "nama": "Simpang Raya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "14.09.08.2005",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041009",
+    "kecamatan_id": "620410092008",
+    "kelurahan_id": "6204100920083005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29560"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100920083006",
+    "nama": "Sungaibuluh",
+    "nama_singkat_lain": [
+      "Sungai Buluh"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "14.09.08.2006",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041009",
+    "kecamatan_id": "620410092008",
+    "kelurahan_id": "6204100920083006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29560"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100920083007",
+    "nama": "Suka Damai",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "14.09.08.2007",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041009",
+    "kecamatan_id": "620410092008",
+    "kelurahan_id": "6204100920083007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29560"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100920083008",
+    "nama": "Sumber Jaya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "14.09.08.2008",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041009",
+    "kecamatan_id": "620410092008",
+    "kelurahan_id": "6204100920083008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29560"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100920083009",
+    "nama": "Muara Bahan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "14.09.08.2009",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041009",
+    "kecamatan_id": "620410092008",
+    "kelurahan_id": "6204100920083009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29560"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100920083010",
+    "nama": "Bukitraya",
+    "nama_singkat_lain": [
+      "Bukit Raya"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "14.09.08.2010",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041009",
+    "kecamatan_id": "620410092008",
+    "kelurahan_id": "6204100920083010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29560"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100920083011",
+    "nama": "Beringin Jaya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "14.09.08.2011",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041009",
+    "kecamatan_id": "620410092008",
+    "kelurahan_id": "6204100920083011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29560"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204100920083012",
+    "nama": "Suka Maju",
+    "nama_singkat_lain": [
+      "Sukamaju"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "14.09.08.2012",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041009",
+    "kecamatan_id": "620410092008",
+    "kelurahan_id": "6204100920083012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "29560"
+    ],
+    "rukun_warga": null
+  }
+]

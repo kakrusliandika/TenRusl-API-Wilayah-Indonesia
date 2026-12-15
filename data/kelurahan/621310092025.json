@@ -1,0 +1,226 @@
+[
+  {
+    "id": "6213100920253001",
+    "nama": "Kalianyar",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "32.09.25.2001",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131009",
+    "kecamatan_id": "621310092025",
+    "kelurahan_id": "6213100920253001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "45163"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100920253002",
+    "nama": "Pangurangan Kulon",
+    "nama_singkat_lain": [
+      "Panguragan Kulon"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "32.09.25.2002",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131009",
+    "kecamatan_id": "621310092025",
+    "kelurahan_id": "6213100920253002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "45163"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100920253003",
+    "nama": "Pangurangan Wetan",
+    "nama_singkat_lain": [
+      "Panguragan Wetan"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "32.09.25.2003",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131009",
+    "kecamatan_id": "621310092025",
+    "kelurahan_id": "6213100920253003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "45163"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100920253004",
+    "nama": "Pangurangan Lor",
+    "nama_singkat_lain": [
+      "Panguragan Lor"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "32.09.25.2004",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131009",
+    "kecamatan_id": "621310092025",
+    "kelurahan_id": "6213100920253004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "45163"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100920253005",
+    "nama": "Pangurangan",
+    "nama_singkat_lain": [
+      "Panguragan"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "32.09.25.2005",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131009",
+    "kecamatan_id": "621310092025",
+    "kelurahan_id": "6213100920253005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "45163"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100920253006",
+    "nama": "Gujeg",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "32.09.25.2006",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131009",
+    "kecamatan_id": "621310092025",
+    "kelurahan_id": "6213100920253006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "45163"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100920253007",
+    "nama": "Lemahtamba",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "32.09.25.2007",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131009",
+    "kecamatan_id": "621310092025",
+    "kelurahan_id": "6213100920253007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "45163"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100920253008",
+    "nama": "Karanganyar",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "32.09.25.2008",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131009",
+    "kecamatan_id": "621310092025",
+    "kelurahan_id": "6213100920253008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "45163"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213100920253009",
+    "nama": "Kroya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "32.09.25.2009",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131009",
+    "kecamatan_id": "621310092025",
+    "kelurahan_id": "6213100920253009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "45163"
+    ],
+    "rukun_warga": null
+  }
+]

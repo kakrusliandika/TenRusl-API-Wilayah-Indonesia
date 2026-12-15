@@ -1,0 +1,102 @@
+[
+  {
+    "id": "6226102120143001",
+    "nama": "Baruppu Selatan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "73.26.14.1002",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261021",
+    "kecamatan_id": "622610212014",
+    "kelurahan_id": "6226102120143001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91846"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102120143002",
+    "nama": "Baruupu Utara",
+    "nama_singkat_lain": [
+      "Baruppu Utara"
+    ],
+    "level": "kelurahan",
+    "jenis": "lembang",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "73.26.14.2001",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261021",
+    "kecamatan_id": "622610212014",
+    "kelurahan_id": "6226102120143002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91846"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102120143003",
+    "nama": "Baruppu Benteng Batu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "lembang",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "73.26.14.2003",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261021",
+    "kecamatan_id": "622610212014",
+    "kelurahan_id": "6226102120143003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91846"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102120143004",
+    "nama": "Baruppu Baropo",
+    "nama_singkat_lain": [
+      "Baruppu Parodo"
+    ],
+    "level": "kelurahan",
+    "jenis": "lembang",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "73.26.14.2004",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261021",
+    "kecamatan_id": "622610212014",
+    "kelurahan_id": "6226102120143004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91846"
+    ],
+    "rukun_warga": null
+  }
+]

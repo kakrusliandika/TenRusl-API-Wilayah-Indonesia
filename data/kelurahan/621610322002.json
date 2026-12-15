@@ -1,0 +1,272 @@
+[
+  {
+    "id": "6216103220023001",
+    "nama": "Klojen",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "35.73.02.1001",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161032",
+    "kecamatan_id": "621610322002",
+    "kelurahan_id": "6216103220023001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "65111"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103220023002",
+    "nama": "Rampalcelaket",
+    "nama_singkat_lain": [
+      "Rampal Celaket"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "35.73.02.1002",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161032",
+    "kecamatan_id": "621610322002",
+    "kelurahan_id": "6216103220023002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "65111"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103220023003",
+    "nama": "Samaan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "35.73.02.1003",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161032",
+    "kecamatan_id": "621610322002",
+    "kelurahan_id": "6216103220023003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "65112"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103220023004",
+    "nama": "Kiduldalem",
+    "nama_singkat_lain": [
+      "Kidul Dalem"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "35.73.02.1004",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161032",
+    "kecamatan_id": "621610322002",
+    "kelurahan_id": "6216103220023004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "65119"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103220023005",
+    "nama": "Sukoharjo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "35.73.02.1005",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161032",
+    "kecamatan_id": "621610322002",
+    "kelurahan_id": "6216103220023005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "65118"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103220023006",
+    "nama": "Kasin",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "35.73.02.1006",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161032",
+    "kecamatan_id": "621610322002",
+    "kelurahan_id": "6216103220023006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "65117"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103220023007",
+    "nama": "Kauman",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "35.73.02.1007",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161032",
+    "kecamatan_id": "621610322002",
+    "kelurahan_id": "6216103220023007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "65119"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103220023008",
+    "nama": "Oro Oro Dowo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "35.73.02.1008",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161032",
+    "kecamatan_id": "621610322002",
+    "kelurahan_id": "6216103220023008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "65119"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103220023009",
+    "nama": "Bareng",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "35.73.02.1009",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161032",
+    "kecamatan_id": "621610322002",
+    "kelurahan_id": "6216103220023009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "65116"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103220023010",
+    "nama": "Gading Kasri",
+    "nama_singkat_lain": [
+      "Gadingkasri"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "35.73.02.1010",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161032",
+    "kecamatan_id": "621610322002",
+    "kelurahan_id": "6216103220023010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "65115"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103220023011",
+    "nama": "Penanggungan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "35.73.02.1011",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161032",
+    "kecamatan_id": "621610322002",
+    "kelurahan_id": "6216103220023011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "65113"
+    ],
+    "rukun_warga": null
+  }
+]

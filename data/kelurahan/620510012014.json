@@ -1,0 +1,422 @@
+[
+  {
+    "id": "6205100120143001",
+    "nama": "Batu Hampar",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "15.01.19.2001",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051001",
+    "kecamatan_id": "620510012014",
+    "kelurahan_id": "6205100120143001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "37165"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205100120143002",
+    "nama": "Sungairenah",
+    "nama_singkat_lain": [
+      "Sungai Renah"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "15.01.19.2002",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051001",
+    "kecamatan_id": "620510012014",
+    "kelurahan_id": "6205100120143002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "37165"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205100120143003",
+    "nama": "Bedeng Delapan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "15.01.19.2003",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051001",
+    "kecamatan_id": "620510012014",
+    "kelurahan_id": "6205100120143003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "37165"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205100120143004",
+    "nama": "Bedeng Dua",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "15.01.19.2004",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051001",
+    "kecamatan_id": "620510012014",
+    "kelurahan_id": "6205100120143004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "37165"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205100120143005",
+    "nama": "Sako Duo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "15.01.19.2005",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051001",
+    "kecamatan_id": "620510012014",
+    "kelurahan_id": "6205100120143005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "37165"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205100120143006",
+    "nama": "Sungailintang",
+    "nama_singkat_lain": [
+      "Sungai Lintang"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "15.01.19.2006",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051001",
+    "kecamatan_id": "620510012014",
+    "kelurahan_id": "6205100120143006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "37165"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205100120143007",
+    "nama": "Kebun Baru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "15.01.19.2007",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051001",
+    "kecamatan_id": "620510012014",
+    "kelurahan_id": "6205100120143007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "37165"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205100120143008",
+    "nama": "Patok Empat",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "15.01.19.2008",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051001",
+    "kecamatan_id": "620510012014",
+    "kelurahan_id": "6205100120143008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "37165"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205100120143009",
+    "nama": "Sungaijambu",
+    "nama_singkat_lain": [
+      "Sungai Jambu"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "15.01.19.2009",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051001",
+    "kecamatan_id": "620510012014",
+    "kelurahan_id": "6205100120143009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "37165"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205100120143010",
+    "nama": "Sungaikering",
+    "nama_singkat_lain": [
+      "Sungai Kering"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "15.01.19.2010",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051001",
+    "kecamatan_id": "620510012014",
+    "kelurahan_id": "6205100120143010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "37165"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205100120143011",
+    "nama": "Giri Mulyo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "15.01.19.2011",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051001",
+    "kecamatan_id": "620510012014",
+    "kelurahan_id": "6205100120143011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "37165"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205100120143012",
+    "nama": "Gununglabu",
+    "nama_singkat_lain": [
+      "Gunung Labu"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "15.01.19.2012",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051001",
+    "kecamatan_id": "620510012014",
+    "kelurahan_id": "6205100120143012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "37165"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205100120143013",
+    "nama": "Bento",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3013",
+    "kode_kemendagri": "15.01.19.2013",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051001",
+    "kecamatan_id": "620510012014",
+    "kelurahan_id": "6205100120143013",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "37165"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205100120143014",
+    "nama": "Kampung Baru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3014",
+    "kode_kemendagri": "15.01.19.2014",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051001",
+    "kecamatan_id": "620510012014",
+    "kelurahan_id": "6205100120143014",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "37165"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205100120143015",
+    "nama": "Sungaiasam",
+    "nama_singkat_lain": [
+      "Sungai Asam"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3015",
+    "kode_kemendagri": "15.01.19.2015",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051001",
+    "kecamatan_id": "620510012014",
+    "kelurahan_id": "6205100120143015",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "37165"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205100120143016",
+    "nama": "Pasar Minggu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3016",
+    "kode_kemendagri": "15.01.19.2016",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051001",
+    "kecamatan_id": "620510012014",
+    "kelurahan_id": "6205100120143016",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "37165"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205100120143017",
+    "nama": "Ensatu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3017",
+    "kode_kemendagri": "15.01.19.2017",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051001",
+    "kecamatan_id": "620510012014",
+    "kelurahan_id": "6205100120143017",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "37165"
+    ],
+    "rukun_warga": null
+  }
+]

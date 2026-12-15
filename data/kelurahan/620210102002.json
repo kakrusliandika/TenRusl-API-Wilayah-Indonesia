@@ -1,0 +1,224 @@
+[
+  {
+    "id": "6202101020023001",
+    "nama": "Bakaran Batu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "12.10.02.1001",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021010",
+    "kecamatan_id": "620210102002",
+    "kelurahan_id": "6202101020023001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21421"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202101020023002",
+    "nama": "Sioldengan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "12.10.02.1002",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021010",
+    "kecamatan_id": "620210102002",
+    "kelurahan_id": "6202101020023002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21428"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202101020023003",
+    "nama": "Urung Kompas",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "12.10.02.1003",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021010",
+    "kecamatan_id": "620210102002",
+    "kelurahan_id": "6202101020023003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21429"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202101020023004",
+    "nama": "Ujung Bandar",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "12.10.02.1004",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021010",
+    "kecamatan_id": "620210102002",
+    "kelurahan_id": "6202101020023004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21422"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202101020023005",
+    "nama": "Sigambal",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "12.10.02.1005",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021010",
+    "kecamatan_id": "620210102002",
+    "kelurahan_id": "6202101020023005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21425"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202101020023006",
+    "nama": "Lobusona",
+    "nama_singkat_lain": [
+      "Lobu Sona"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "12.10.02.1006",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021010",
+    "kecamatan_id": "620210102002",
+    "kelurahan_id": "6202101020023006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21423"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202101020023007",
+    "nama": "Pardamean",
+    "nama_singkat_lain": [
+      "Perdamean"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "12.10.02.1007",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021010",
+    "kecamatan_id": "620210102002",
+    "kelurahan_id": "6202101020023007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21426"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202101020023008",
+    "nama": "Danau Bale",
+    "nama_singkat_lain": [
+      "Danobale"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "12.10.02.1008",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021010",
+    "kecamatan_id": "620210102002",
+    "kelurahan_id": "6202101020023008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21427"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202101020023009",
+    "nama": "Sidorejo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "12.10.02.1009",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021010",
+    "kecamatan_id": "620210102002",
+    "kelurahan_id": "6202101020023009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21424"
+    ],
+    "rukun_warga": null
+  }
+]

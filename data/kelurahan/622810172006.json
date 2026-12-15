@@ -1,0 +1,122 @@
+[
+  {
+    "id": "6228101720063001",
+    "nama": "Wajo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "74.72.06.1007",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281017",
+    "kecamatan_id": "622810172006",
+    "kelurahan_id": "6228101720063001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93726"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228101720063002",
+    "nama": "Lamangga",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "74.72.06.1008",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281017",
+    "kecamatan_id": "622810172006",
+    "kelurahan_id": "6228101720063002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93725"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228101720063003",
+    "nama": "Melai",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "74.72.06.1009",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281017",
+    "kecamatan_id": "622810172006",
+    "kelurahan_id": "6228101720063003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93727"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228101720063004",
+    "nama": "Baadia",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "74.72.06.1010",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281017",
+    "kecamatan_id": "622810172006",
+    "kelurahan_id": "6228101720063004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93727"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228101720063005",
+    "nama": "Tanganapada",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "74.72.06.1011",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281017",
+    "kecamatan_id": "622810172006",
+    "kelurahan_id": "6228101720063005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93721"
+    ],
+    "rukun_warga": null
+  }
+]

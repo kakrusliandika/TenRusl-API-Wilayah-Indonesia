@@ -1,0 +1,122 @@
+[
+  {
+    "id": "6216103320033001",
+    "nama": "Mayangan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "35.74.03.1001",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161033",
+    "kecamatan_id": "621610332003",
+    "kelurahan_id": "6216103320033001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67218"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103320033002",
+    "nama": "Mangunharjo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "35.74.03.1002",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161033",
+    "kecamatan_id": "621610332003",
+    "kelurahan_id": "6216103320033002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67217"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103320033003",
+    "nama": "Jati",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "35.74.03.1004",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161033",
+    "kecamatan_id": "621610332003",
+    "kelurahan_id": "6216103320033003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67217"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103320033004",
+    "nama": "Sukabumi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "35.74.03.1007",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161033",
+    "kecamatan_id": "621610332003",
+    "kelurahan_id": "6216103320033004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67219"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103320033005",
+    "nama": "Wiroborang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "35.74.03.1010",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161033",
+    "kecamatan_id": "621610332003",
+    "kelurahan_id": "6216103320033005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "67216"
+    ],
+    "rukun_warga": null
+  }
+]

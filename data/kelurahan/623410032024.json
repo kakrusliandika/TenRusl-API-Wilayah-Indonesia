@@ -1,0 +1,76 @@
+[
+  {
+    "id": "6234100320243001",
+    "nama": "Igomu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "92.06.24.2001",
+    "kode_bps": null,
+    "provinsi_id": "6234",
+    "kabupaten_id": "62341003",
+    "kecamatan_id": "623410032024",
+    "kelurahan_id": "6234100320243001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98164"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6234100320243002",
+    "nama": "Mesna",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "92.06.24.2002",
+    "kode_bps": null,
+    "provinsi_id": "6234",
+    "kabupaten_id": "62341003",
+    "kecamatan_id": "623410032024",
+    "kelurahan_id": "6234100320243002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98164"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6234100320243003",
+    "nama": "Sumuy",
+    "nama_singkat_lain": [
+      "Sumui"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "92.06.24.2003",
+    "kode_bps": null,
+    "provinsi_id": "6234",
+    "kabupaten_id": "62341003",
+    "kecamatan_id": "623410032024",
+    "kelurahan_id": "6234100320243003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98164"
+    ],
+    "rukun_warga": null
+  }
+]

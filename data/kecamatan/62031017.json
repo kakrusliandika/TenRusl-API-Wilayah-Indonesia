@@ -1,0 +1,61 @@
+[
+  {
+    "id": "620310172001",
+    "nama": "Guguak Panjang",
+    "nama_singkat_lain": [
+      "Guguk Panjang"
+    ],
+    "level": "kecamatan",
+    "jenis": "kecamatan",
+    "kode_lokal": "2001",
+    "kode_kemendagri": "13.75.01",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031017",
+    "kecamatan_id": "620310172001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null
+  },
+  {
+    "id": "620310172002",
+    "nama": "Mandiangin Koto Selayan",
+    "nama_singkat_lain": [],
+    "level": "kecamatan",
+    "jenis": "kecamatan",
+    "kode_lokal": "2002",
+    "kode_kemendagri": "13.75.02",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031017",
+    "kecamatan_id": "620310172002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null
+  },
+  {
+    "id": "620310172003",
+    "nama": "Aur Birugo Tigo Baleh",
+    "nama_singkat_lain": [],
+    "level": "kecamatan",
+    "jenis": "kecamatan",
+    "kode_lokal": "2003",
+    "kode_kemendagri": "13.75.03",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031017",
+    "kecamatan_id": "620310172003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null
+  }
+]

@@ -1,0 +1,176 @@
+[
+  {
+    "id": "6231101120053001",
+    "nama": "Kanara",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "81.72.05.2001",
+    "kode_bps": null,
+    "provinsi_id": "6231",
+    "kabupaten_id": "62311011",
+    "kecamatan_id": "623110112005",
+    "kelurahan_id": "6231101120053001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97614"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6231101120053002",
+    "nama": "Warkar",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "81.72.05.2002",
+    "kode_bps": null,
+    "provinsi_id": "6231",
+    "kabupaten_id": "62311011",
+    "kecamatan_id": "623110112005",
+    "kelurahan_id": "6231101120053002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97614"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6231101120053003",
+    "nama": "Yapas",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "81.72.05.2003",
+    "kode_bps": null,
+    "provinsi_id": "6231",
+    "kabupaten_id": "62311011",
+    "kecamatan_id": "623110112005",
+    "kelurahan_id": "6231101120053003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97614"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6231101120053004",
+    "nama": "Rumoin",
+    "nama_singkat_lain": [
+      "Romoin"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "81.72.05.2004",
+    "kode_bps": null,
+    "provinsi_id": "6231",
+    "kabupaten_id": "62311011",
+    "kecamatan_id": "623110112005",
+    "kelurahan_id": "6231101120053004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97614"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6231101120053005",
+    "nama": "Hirit",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "81.72.05.2005",
+    "kode_bps": null,
+    "provinsi_id": "6231",
+    "kabupaten_id": "62311011",
+    "kecamatan_id": "623110112005",
+    "kelurahan_id": "6231101120053005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97614"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6231101120053006",
+    "nama": "Tiflen",
+    "nama_singkat_lain": [
+      "Tiflean"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "81.72.05.2006",
+    "kode_bps": null,
+    "provinsi_id": "6231",
+    "kabupaten_id": "62311011",
+    "kecamatan_id": "623110112005",
+    "kelurahan_id": "6231101120053006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97614"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6231101120053007",
+    "nama": "Niela",
+    "nama_singkat_lain": [
+      "Mangur Niela"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "81.72.05.2007",
+    "kode_bps": null,
+    "provinsi_id": "6231",
+    "kabupaten_id": "62311011",
+    "kecamatan_id": "623110112005",
+    "kelurahan_id": "6231101120053007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97614"
+    ],
+    "rukun_warga": null
+  }
+]

@@ -1,8 +1,62 @@
+# TenRusl — local dependencies and build artifacts
 node_modules/
-dist/
+/dist/
+/public/
+/src/core/frontend-inventory.ts
+/coverage/
+/.cache/
+/.wrangler/
+/.vercel/
+/.netlify/
+/.deno/
+*.tsbuildinfo
+/worker-configuration.d.ts
+
+# Test outputs
+/test-results/
+/playwright-report/
+/playwright/.cache/
+/.vitest/
+/vitest-err.json
 *.log
+npm-debug.log*
+
+# Secrets and local environment overrides
 .env
-.env.local
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Data generation: staging and temporary output.
+# Keep canonical data/ and data/registry/ tracked. Release outputs are generated;
+# never ignore the source dataset or registry; public/ is generated.
+/.staging/
+/.tmp/
+/.tenrusl-deployment/
+/data/.staging/
+/data/.tmp/
+**/*.staging
+**/*.rollback
+**/*.tmp
+**/*.bak
+**/*.backup
+**/*.old
+
+# OS and editor-local files
 .DS_Store
 Thumbs.db
-plans/
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Python browser harness bytecode (generated)
+/tests/browser/__pycache__/

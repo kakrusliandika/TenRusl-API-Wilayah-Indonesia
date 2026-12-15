@@ -1,59 +1,15 @@
-# TenRusl API - Railway Deployment
+# TenRusl — Railway deployment
 
-Deploy TenRusl API ke Railway menggunakan Docker atau Node.js.
+[README](../../README.md) · [Deployment](../../docs/DEPLOYMENT.md) · [Security](../../SECURITY.md)
 
-## Deploy via Git
+## Deployment contract
 
-1. Push repository ke GitHub/GitLab
-2. Login ke Railway dashboard
-3. Click "New Project" > "Deploy from GitHub repo"
-4. Select repository ini
-5. Railway akan otomatis detect Dockerfile
+[railway.json](../../railway.json) specifies DOCKERFILE builder, health path, 120-second health timeout and restart-on-failure. Use root Dockerfile rather than an obsolete Nixpacks or npm-only build. Review port injection and build-argument support; configure a staging service before production.
 
-## Deploy via CLI
+## Required build and runtime inputs
 
-```bash
-# Install Railway CLI
-npm install -g @railway/cli
+Set `TENRUSL_DATA_VERSION` and `TENRUSL_RELEASE_CHECKSUM_SHA256` to independently approved version and checksum in both Docker build arguments and runtime environment. Configure `NODE_ENV=production`, `TENRUSL_RATE_LIMIT_ENABLED=true`, and the actual runtime port (container default 3000). Do not use local-only checksum opt-in. Supply credentials through provider secret management, not Docker build args or repository files. The pin is a digest, not a credential. If the provider cannot inject build args, build the image in an authorized CI environment and use an independently verified image artifact if supported; do not weaken the Dockerfile validation. Review the actual provider plan, limits and deployment interface before provisioning.
 
-# Login
-railway login
+## Staging acceptance and rollback
 
-# Init project
-railway init
-
-# Set environment variables
-railway variables set PORT=3000
-
-# Deploy
-railway up
-```
-
-## Environment Variables
-
-| Variable | Default | Description |
-|----------|---------|-------------|
-| `PORT` | `3000` | Server port |
-| `TENRUSL_DATA_DIR` | `./public/data/v1.0.1` | Data directory |
-| `TENRUSL_CACHE_ENABLED` | `true` | Enable cache |
-| `TENRUSL_CACHE_TTL` | `3600` | Cache TTL in seconds |
-
-## Custom Domain
-
-1. Go to Railway dashboard
-2. Select your project
-3. Go to "Settings" > "Networking"
-4. Click "Custom Domain"
-5. Add your domain and configure DNS
-
-## Logs
-
-```bash
-railway logs
-```
-
-## Troubleshooting
-
-- Pastikan Dockerfile ada di root repository
-- Pastikan port sesuai dengan environment variable PORT
-- Cek logs jika ada error
+The [Dockerfile](../../Dockerfile) rebuilds from source and validates exact immutable snapshot bytes; the runtime image does not need a remote data origin for its local snapshot. Health path `/api/v1/health` must return HTTP 200; check `/api/v1/meta` for version, test static routes, JSON 404, headers and download digests. Health is sampled readiness, not full integrity. Configure TLS, trusted ingress, traffic and resource protection; per-instance rate limit is not global. Run native Docker verification and authorized staging checks per [Development](../../docs/DEVELOPMENT.md) and [Deployment](../../docs/DEPLOYMENT.md). No live deploy or native provider acceptance is asserted. Roll back to matching previously approved image/version/pin, never edit snapshot bytes.

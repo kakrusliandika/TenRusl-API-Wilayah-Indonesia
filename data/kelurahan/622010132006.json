@@ -1,0 +1,98 @@
+[
+  {
+    "id": "6220101320063001",
+    "nama": "Bansir Laut",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "61.71.06.1001",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201013",
+    "kecamatan_id": "622010132006",
+    "kelurahan_id": "6220101320063001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "78124"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6220101320063002",
+    "nama": "Bansir Darat",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "61.71.06.1002",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201013",
+    "kecamatan_id": "622010132006",
+    "kelurahan_id": "6220101320063002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "78124"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6220101320063003",
+    "nama": "Bangka Belitung Laut",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "61.71.06.1003",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201013",
+    "kecamatan_id": "622010132006",
+    "kelurahan_id": "6220101320063003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "78124"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6220101320063004",
+    "nama": "Bangka Belitung Darat",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "61.71.06.1004",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201013",
+    "kecamatan_id": "622010132006",
+    "kelurahan_id": "6220101320063004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "78124"
+    ],
+    "rukun_warga": null
+  }
+]

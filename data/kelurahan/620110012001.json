@@ -1,0 +1,180 @@
+[
+  {
+    "id": "6201100120013001",
+    "nama": "Keude Bakongan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "11.01.01.2001",
+    "kode_bps": "1103020002",
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011001",
+    "kecamatan_id": "620110012001",
+    "kelurahan_id": "6201100120013001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "23773"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100120013002",
+    "nama": "Ujong Mangki",
+    "nama_singkat_lain": [
+      "Ujung Mangki"
+    ],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "11.01.01.2002",
+    "kode_bps": "1103020001",
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011001",
+    "kecamatan_id": "620110012001",
+    "kelurahan_id": "6201100120013002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "23773"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100120013003",
+    "nama": "Ujong Padang",
+    "nama_singkat_lain": [
+      "Ujung Padang"
+    ],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "11.01.01.2003",
+    "kode_bps": "1103020014",
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011001",
+    "kecamatan_id": "620110012001",
+    "kelurahan_id": "6201100120013003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "23773"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100120013004",
+    "nama": "Gampong Drien",
+    "nama_singkat_lain": [
+      "Kampung Drien"
+    ],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "11.01.01.2004",
+    "kode_bps": "1103020015",
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011001",
+    "kecamatan_id": "620110012001",
+    "kelurahan_id": "6201100120013004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "23773"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100120013005",
+    "nama": "Darul Ikhsan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "11.01.01.2015",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011001",
+    "kecamatan_id": "620110012001",
+    "kelurahan_id": "6201100120013005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "23773"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100120013006",
+    "nama": "Padang Beurahan",
+    "nama_singkat_lain": [
+      "Padang Berahan"
+    ],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "11.01.01.2016",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011001",
+    "kecamatan_id": "620110012001",
+    "kelurahan_id": "6201100120013006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "23773"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100120013007",
+    "nama": "Gampong Baro",
+    "nama_singkat_lain": [
+      "Kampung Baru"
+    ],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "11.01.01.2017",
+    "kode_bps": "1103020003",
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011001",
+    "kecamatan_id": "620110012001",
+    "kelurahan_id": "6201100120013007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "23773"
+    ],
+    "rukun_warga": null
+  }
+]

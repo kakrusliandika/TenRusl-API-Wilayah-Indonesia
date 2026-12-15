@@ -1,0 +1,82 @@
+{
+  "route": "/docs/api/download/",
+  "locales": {
+    "id": {
+      "title": "API Unduhan Dataset",
+      "description": "Unduh distribusi JSON, CSV atau NDJSON dari release aktif dengan pemeriksaan integritas byte.",
+      "sections": [
+        {
+          "heading": "Format dan response",
+          "body": "GET /download/json, /download/csv dan /download/ndjson menghasilkan stream file nasional, bukan envelope JSON success. Gunakan JSON untuk objek/array data, CSV untuk tabel dan NDJSON untuk pemrosesan per baris. Header Content-Type, Content-Disposition dan Content-Digest menjelaskan representasi file."
+        },
+        {
+          "heading": "Versi dan ukuran aktual",
+          "body": "Baca /meta untuk data.version dan data.distribution[].bytes, cocokkan path download/all.min.json, download/all.csv atau download/all.ndjson. Periksa X-TenRusl-Data-Version pada response file. Jangan mengasumsikan ukuran atau checksum dari versi lain; /versions membutuhkan pin release. Raw /data/ bukan URL publik API host."
+        },
+        {
+          "heading": "Verifikasi setelah unduh",
+          "body": "Content-Digest memakai sha-256=:BASE64:; Get-FileHash atau sha256sum menghasilkan hex. Bandingkan SHA-256 file dengan entry yang cocok pada checksum.json dari artifact release yang disetujui secara independen, setelah memverifikasi pin checksum.json. Selesaikan transfer, cocokkan ukuran, dan jangan gunakan file parsial; digest dari server saja bukan approval."
+        },
+        {
+          "heading": "Streaming dan kegagalan",
+          "body": "Server memverifikasi file sebelum stream dan memeriksa blok saat transfer. Kegagalan di tengah stream dapat memutus koneksi meskipun header awal 200. File besar memerlukan distribution origin yang sesuai pada edge. Hormati 429/503 dan retry terbatas; gunakan file sementara lalu rename setelah verifikasi. HEAD mengembalikan header tanpa body. HEAD dan 304 menghapus Content-Digest karena tidak memiliki body; Repr-Digest tetap mengidentifikasi representasi file."
+        }
+      ]
+    },
+    "en": {
+      "title": "Dataset Download API",
+      "description": "Download JSON, CSV or NDJSON from the active release with byte-level integrity checks.",
+      "sections": [
+        {
+          "heading": "Formats and response",
+          "body": "GET /download/json, /download/csv and /download/ndjson stream national data files, not a JSON success envelope. Use JSON for structured data, CSV for tables and NDJSON for line-oriented processing. Content-Type, Content-Disposition and Content-Digest describe the file representation."
+        },
+        {
+          "heading": "Live version and size",
+          "body": "Read /meta for data.version and data.distribution[].bytes, matching download/all.min.json, download/all.csv or download/all.ndjson. Inspect X-TenRusl-Data-Version on the file response. Do not assume another version’s size or checksum; /versions requires a release pin. Raw /data/ is not a public API host URL."
+        },
+        {
+          "heading": "Verify after download",
+          "body": "Content-Digest uses sha-256=:BASE64:; Get-FileHash or sha256sum produces hex. Compare file SHA-256 to the corresponding entry in checksum.json from the independently approved release artifact, after verifying the checksum.json pin. Complete the transfer, check size, and never use partial files; a server digest alone is not approval."
+        },
+        {
+          "heading": "Streaming and failures",
+          "body": "The server verifies the file before streaming and checks blocks during transfer. Mid-stream failures can terminate a connection despite initial 200 headers. Large edge files require a suitable distribution origin. Respect 429/503 with bounded retries; write a temporary file and rename after verification. HEAD returns headers without a body. HEAD and 304 omit Content-Digest because they have no body; Repr-Digest still identifies the file representation."
+        }
+      ]
+    },
+    "ar": {
+      "title": "واجهة تنزيل مجموعة البيانات",
+      "description": "نزّل JSON أو CSV أو NDJSON من الإصدار النشط مع التحقق من سلامة البايتات.",
+      "sections": [
+        {
+          "heading": "الصيغ والاستجابة",
+          "body": "يبث GET /download/json و/download/csv و/download/ndjson ملفات البيانات الوطنية وليس غلاف نجاح JSON. استخدم JSON للبيانات المنظمة وCSV للجداول وNDJSON للمعالجة سطرًا بسطر. تصف Content-Type وContent-Disposition وContent-Digest تمثيل الملف."
+        },
+        {
+          "heading": "الإصدار والحجم الفعلي",
+          "body": "اقرأ /meta لمعرفة data.version وdata.distribution[].bytes وطابق المسار download/all.min.json أو download/all.csv أو download/all.ndjson. افحص X-TenRusl-Data-Version في استجابة الملف. لا تفترض حجم أو بصمة إصدار آخر؛ يتطلب /versions بصمة إصدار. المسار الخام /data/ ليس عنوانًا عامًا على مضيف API."
+        },
+        {
+          "heading": "التحقق بعد التنزيل",
+          "body": "تستخدم Content-Digest الصيغة sha-256=:BASE64: بينما ينتج Get-FileHash أو sha256sum قيمة hex. قارن SHA-256 للملف بالإدخال المقابل في checksum.json للإصدار المعتمد بصورة مستقلة بعد التحقق من بصمة checksum.json. أكمل النقل وافحص الحجم ولا تستخدم الملفات الجزئية؛ بصمة الخادم وحدها ليست اعتمادًا."
+        },
+        {
+          "heading": "البث والأخطاء",
+          "body": "يتحقق الخادم من الملف قبل البث ويفحص الكتل أثناء النقل. قد ينقطع الاتصال رغم ترويسات 200 الأولية. تحتاج الملفات الكبيرة على الحافة إلى أصل توزيع مناسب. احترم 429 و503 مع إعادة محاولات محدودة؛ استخدم ملفًا مؤقتًا وأعد تسميته بعد التحقق. يعيد HEAD الترويسات دون جسم. يحذف HEAD و304 الترويسة Content-Digest لعدم وجود جسم؛ وتظل Repr-Digest تعرف تمثيل الملف."
+        }
+      ]
+    }
+  },
+  "examples": [
+    "curl.exe \"http://localhost:3000/api/v1/meta\"",
+    "curl.exe -I \"http://localhost:3000/api/v1/download/json\"",
+    "curl.exe -I \"http://localhost:3000/api/v1/download/ndjson\"",
+    "# PowerShell\ncurl.exe --fail --silent --show-error -D wilayah.headers -o wilayah.csv.part \"http://localhost:3000/api/v1/download/csv\"\nif ($LASTEXITCODE -ne 0) { throw \"Download failed\" }\nGet-FileHash wilayah.csv.part -Algorithm SHA256\nGet-Content wilayah.headers\n# Compare size and hash to independently approved release before renaming.",
+    "# Bash\ncurl --fail --silent --show-error -D wilayah.headers -o wilayah.csv.part \"http://localhost:3000/api/v1/download/csv\" && sha256sum wilayah.csv.part\n# Compare size and hash to independently approved release before renaming."
+  ],
+  "feature": "api",
+  "apiPrefixes": [
+    "/download"
+  ]
+}

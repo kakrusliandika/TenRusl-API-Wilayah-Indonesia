@@ -1,0 +1,148 @@
+[
+  {
+    "id": "6226101820033001",
+    "nama": "Ratte Buttu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "73.18.03.1007",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261018",
+    "kecamatan_id": "622610182003",
+    "kelurahan_id": "6226101820033001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91872"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101820033002",
+    "nama": "Bau",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "lembang",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "73.18.03.2001",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261018",
+    "kecamatan_id": "622610182003",
+    "kelurahan_id": "6226101820033002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91872"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101820033003",
+    "nama": "Buakayu",
+    "nama_singkat_lain": [
+      "Bua Kayu"
+    ],
+    "level": "kelurahan",
+    "jenis": "lembang",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "73.18.03.2002",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261018",
+    "kecamatan_id": "622610182003",
+    "kelurahan_id": "6226101820033003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91872"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101820033004",
+    "nama": "Mappa'",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "lembang",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "73.18.03.2004",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261018",
+    "kecamatan_id": "622610182003",
+    "kelurahan_id": "6226101820033004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91872"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101820033005",
+    "nama": "Poton",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "lembang",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "73.18.03.2006",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261018",
+    "kecamatan_id": "622610182003",
+    "kelurahan_id": "6226101820033005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91872"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101820033006",
+    "nama": "Bau Selatan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "lembang",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "73.18.03.2008",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261018",
+    "kecamatan_id": "622610182003",
+    "kelurahan_id": "6226101820033006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91872"
+    ],
+    "rukun_warga": null
+  }
+]

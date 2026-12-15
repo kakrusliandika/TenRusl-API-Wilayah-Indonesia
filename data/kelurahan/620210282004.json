@@ -1,0 +1,98 @@
+[
+  {
+    "id": "6202102820043001",
+    "nama": "Pancuran Kerambil",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "12.73.04.1001",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021028",
+    "kecamatan_id": "620210282004",
+    "kelurahan_id": "6202102820043001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22531"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102820043002",
+    "nama": "Pancuran Dewa",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "12.73.04.1002",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021028",
+    "kecamatan_id": "620210282004",
+    "kelurahan_id": "6202102820043002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22532"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102820043003",
+    "nama": "Pancuran Pinang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "12.73.04.1003",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021028",
+    "kecamatan_id": "620210282004",
+    "kelurahan_id": "6202102820043003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22534"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202102820043004",
+    "nama": "Pancuran Bambu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "12.73.04.1004",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021028",
+    "kecamatan_id": "620210282004",
+    "kelurahan_id": "6202102820043004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22535"
+    ],
+    "rukun_warga": null
+  }
+]

@@ -1,0 +1,348 @@
+[
+  {
+    "id": "6219100820213001",
+    "nama": "Nggumbelaka",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "53.08.21.2001",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191008",
+    "kecamatan_id": "621910082021",
+    "kelurahan_id": "6219100820213001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "86376"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100820213002",
+    "nama": "Mukureku",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "53.08.21.2002",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191008",
+    "kecamatan_id": "621910082021",
+    "kelurahan_id": "6219100820213002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "86376"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100820213003",
+    "nama": "Wologai Timur",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "53.08.21.2003",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191008",
+    "kecamatan_id": "621910082021",
+    "kelurahan_id": "6219100820213003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "86376"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100820213004",
+    "nama": "Kuru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "53.08.21.2004",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191008",
+    "kecamatan_id": "621910082021",
+    "kelurahan_id": "6219100820213004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "86375"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100820213005",
+    "nama": "Ndenggarongge",
+    "nama_singkat_lain": [
+      "Ndengga Rongge"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "53.08.21.2005",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191008",
+    "kecamatan_id": "621910082021",
+    "kelurahan_id": "6219100820213005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "86375"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100820213006",
+    "nama": "Ndikosapu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "53.08.21.2006",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191008",
+    "kecamatan_id": "621910082021",
+    "kelurahan_id": "6219100820213006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "86378"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100820213007",
+    "nama": "Taniwoda",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "53.08.21.2007",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191008",
+    "kecamatan_id": "621910082021",
+    "kelurahan_id": "6219100820213007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "86374"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100820213008",
+    "nama": "Tanalangi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "53.08.21.2008",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191008",
+    "kecamatan_id": "621910082021",
+    "kelurahan_id": "6219100820213008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "86374"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100820213009",
+    "nama": "Detuara",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "53.08.21.2009",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191008",
+    "kecamatan_id": "621910082021",
+    "kelurahan_id": "6219100820213009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "86374"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100820213010",
+    "nama": "Tiwusora",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "53.08.21.2010",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191008",
+    "kecamatan_id": "621910082021",
+    "kelurahan_id": "6219100820213010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "86374"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100820213011",
+    "nama": "Lisekuru",
+    "nama_singkat_lain": [
+      "Lise Kuru"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "53.08.21.2011",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191008",
+    "kecamatan_id": "621910082021",
+    "kelurahan_id": "6219100820213011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "86379"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100820213012",
+    "nama": "Rutujeja",
+    "nama_singkat_lain": [
+      "Rutu Jeja"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "53.08.21.2012",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191008",
+    "kecamatan_id": "621910082021",
+    "kelurahan_id": "6219100820213012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "86377"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100820213013",
+    "nama": "Mukureku Sa'ate",
+    "nama_singkat_lain": [
+      "Mukureku Sa Ate"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3013",
+    "kode_kemendagri": "53.08.21.2013",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191008",
+    "kecamatan_id": "621910082021",
+    "kelurahan_id": "6219100820213013",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "86376"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100820213014",
+    "nama": "Kurusare",
+    "nama_singkat_lain": [
+      "Kuru Sare"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3014",
+    "kode_kemendagri": "53.08.21.2014",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191008",
+    "kecamatan_id": "621910082021",
+    "kelurahan_id": "6219100820213014",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "86375"
+    ],
+    "rukun_warga": null
+  }
+]

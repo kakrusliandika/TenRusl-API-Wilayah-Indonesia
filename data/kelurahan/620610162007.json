@@ -1,0 +1,222 @@
+[
+  {
+    "id": "6206101620073001",
+    "nama": "Tanah Periuk",
+    "nama_singkat_lain": [
+      "Tanah Priuk"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "16.73.07.1001",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061016",
+    "kecamatan_id": "620610162007",
+    "kelurahan_id": "6206101620073001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "31627"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206101620073002",
+    "nama": "Simpang Periuk",
+    "nama_singkat_lain": [
+      "Simpang Priuk"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "16.73.07.1002",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061016",
+    "kecamatan_id": "620610162007",
+    "kelurahan_id": "6206101620073002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "31627"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206101620073003",
+    "nama": "Karang Ketuan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "16.73.07.1003",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061016",
+    "kecamatan_id": "620610162007",
+    "kelurahan_id": "6206101620073003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "31627"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206101620073004",
+    "nama": "Siring Agung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "16.73.07.1004",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061016",
+    "kecamatan_id": "620610162007",
+    "kelurahan_id": "6206101620073004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "31627"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206101620073005",
+    "nama": "Eka Marga",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "16.73.07.1005",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061016",
+    "kecamatan_id": "620610162007",
+    "kelurahan_id": "6206101620073005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "31627"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206101620073006",
+    "nama": "Marga Mulya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "16.73.07.1006",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061016",
+    "kecamatan_id": "620610162007",
+    "kelurahan_id": "6206101620073006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "31627"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206101620073007",
+    "nama": "Marga Rahayu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "16.73.07.1007",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061016",
+    "kecamatan_id": "620610162007",
+    "kelurahan_id": "6206101620073007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "31627"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206101620073008",
+    "nama": "Taba Pingin",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "16.73.07.1008",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061016",
+    "kecamatan_id": "620610162007",
+    "kelurahan_id": "6206101620073008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "31627"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6206101620073009",
+    "nama": "Moneng Sepati",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "16.73.07.1009",
+    "kode_bps": null,
+    "provinsi_id": "6206",
+    "kabupaten_id": "62061016",
+    "kecamatan_id": "620610162007",
+    "kelurahan_id": "6206101620073009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "31627"
+    ],
+    "rukun_warga": null
+  }
+]

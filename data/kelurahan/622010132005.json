@@ -1,0 +1,130 @@
+[
+  {
+    "id": "6220101320053001",
+    "nama": "Sungai Bangkong",
+    "nama_singkat_lain": [
+      "Sei / Sungai Bangkong",
+      "Sungaibangkong"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "61.71.05.1001",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201013",
+    "kecamatan_id": "622010132005",
+    "kelurahan_id": "6220101320053001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "78116"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6220101320053002",
+    "nama": "Daratsekip",
+    "nama_singkat_lain": [
+      "Darat Sekip"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "61.71.05.1002",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201013",
+    "kecamatan_id": "622010132005",
+    "kelurahan_id": "6220101320053002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "78117"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6220101320053003",
+    "nama": "Tengah",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "61.71.05.1003",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201013",
+    "kecamatan_id": "622010132005",
+    "kelurahan_id": "6220101320053003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "78111"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6220101320053004",
+    "nama": "Mariana",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "61.71.05.1004",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201013",
+    "kecamatan_id": "622010132005",
+    "kelurahan_id": "6220101320053004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "78112"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6220101320053005",
+    "nama": "Sungai Jawi",
+    "nama_singkat_lain": [
+      "Sei / Sungai Jawi",
+      "Sungaijawi"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "61.71.05.1005",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201013",
+    "kecamatan_id": "622010132005",
+    "kelurahan_id": "6220101320053005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "78113"
+    ],
+    "rukun_warga": null
+  }
+]

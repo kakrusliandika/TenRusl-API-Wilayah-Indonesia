@@ -1,0 +1,122 @@
+[
+  {
+    "id": "6211100620023001",
+    "nama": "Bagendung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "36.72.02.1001",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111006",
+    "kecamatan_id": "621110062002",
+    "kelurahan_id": "6211100620023001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42419"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100620023002",
+    "nama": "Ciwedus",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "36.72.02.1002",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111006",
+    "kecamatan_id": "621110062002",
+    "kelurahan_id": "6211100620023002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42418"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100620023003",
+    "nama": "Bendungan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "36.72.02.1003",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111006",
+    "kecamatan_id": "621110062002",
+    "kelurahan_id": "6211100620023003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42417"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100620023004",
+    "nama": "Ketileng",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "36.72.02.1004",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111006",
+    "kecamatan_id": "621110062002",
+    "kelurahan_id": "6211100620023004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42416"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100620023005",
+    "nama": "Ciwaduk",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "36.72.02.1005",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111006",
+    "kecamatan_id": "621110062002",
+    "kelurahan_id": "6211100620023005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42415"
+    ],
+    "rukun_warga": null
+  }
+]

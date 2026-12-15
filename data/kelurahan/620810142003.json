@@ -1,0 +1,174 @@
+[
+  {
+    "id": "6208101420033001",
+    "nama": "Gedong Air",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "18.71.03.1001",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081014",
+    "kecamatan_id": "620810142003",
+    "kelurahan_id": "6208101420033001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "35151"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208101420033002",
+    "nama": "Sukajawa",
+    "nama_singkat_lain": [
+      "Suka Jawa"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "18.71.03.1002",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081014",
+    "kecamatan_id": "620810142003",
+    "kelurahan_id": "6208101420033002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "35151"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208101420033003",
+    "nama": "Susunan Baru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "18.71.03.1004",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081014",
+    "kecamatan_id": "620810142003",
+    "kelurahan_id": "6208101420033003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "35155"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208101420033004",
+    "nama": "Sukadana Ham",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "18.71.03.1006",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081014",
+    "kecamatan_id": "620810142003",
+    "kelurahan_id": "6208101420033004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "35156"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208101420033005",
+    "nama": "Kelapa Tiga Permai",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "18.71.03.1008",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081014",
+    "kecamatan_id": "620810142003",
+    "kelurahan_id": "6208101420033005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "35159"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208101420033006",
+    "nama": "Sukajawa Baru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "18.71.03.1010",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081014",
+    "kecamatan_id": "620810142003",
+    "kelurahan_id": "6208101420033006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "35151"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208101420033007",
+    "nama": "Segalamider",
+    "nama_singkat_lain": [
+      "Segala Mider"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "18.71.03.1011",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081014",
+    "kecamatan_id": "620810142003",
+    "kelurahan_id": "6208101420033007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "35152"
+    ],
+    "rukun_warga": null
+  }
+]

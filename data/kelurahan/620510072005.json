@@ -1,0 +1,222 @@
+[
+  {
+    "id": "6205100720053001",
+    "nama": "Sungailokan",
+    "nama_singkat_lain": [
+      "Sungai Lokan"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "15.07.05.1005",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051007",
+    "kecamatan_id": "620510072005",
+    "kelurahan_id": "6205100720053001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "36773"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205100720053002",
+    "nama": "Sungai Sayang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "15.07.05.2001",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051007",
+    "kecamatan_id": "620510072005",
+    "kelurahan_id": "6205100720053002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "36773"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205100720053003",
+    "nama": "Air Hitam Laut",
+    "nama_singkat_lain": [
+      "Air Hitam / Laut"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "15.07.05.2002",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051007",
+    "kecamatan_id": "620510072005",
+    "kelurahan_id": "6205100720053003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "36773"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205100720053004",
+    "nama": "Sungai Jambat",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "15.07.05.2003",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051007",
+    "kecamatan_id": "620510072005",
+    "kelurahan_id": "6205100720053004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "36773"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205100720053005",
+    "nama": "Sungai Itik",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "15.07.05.2004",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051007",
+    "kecamatan_id": "620510072005",
+    "kelurahan_id": "6205100720053005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "36773"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205100720053006",
+    "nama": "Sungai Benuh",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "15.07.05.2006",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051007",
+    "kecamatan_id": "620510072005",
+    "kelurahan_id": "6205100720053006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "36773"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205100720053007",
+    "nama": "Sungai Cemara",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "15.07.05.2007",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051007",
+    "kecamatan_id": "620510072005",
+    "kelurahan_id": "6205100720053007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "36773"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205100720053008",
+    "nama": "Remau Baku Tuo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "15.07.05.2008",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051007",
+    "kecamatan_id": "620510072005",
+    "kelurahan_id": "6205100720053008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "36773"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6205100720053009",
+    "nama": "Labuhan Pering",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "15.07.05.2009",
+    "kode_bps": null,
+    "provinsi_id": "6205",
+    "kabupaten_id": "62051007",
+    "kecamatan_id": "620510072005",
+    "kelurahan_id": "6205100720053009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "36773"
+    ],
+    "rukun_warga": null
+  }
+]

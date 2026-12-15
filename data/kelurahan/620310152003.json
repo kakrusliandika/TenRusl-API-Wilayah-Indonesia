@@ -1,0 +1,122 @@
+[
+  {
+    "id": "6203101520033001",
+    "nama": "Silungkang Duo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "13.73.03.2001",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031015",
+    "kecamatan_id": "620310152003",
+    "kelurahan_id": "6203101520033001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "27432"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203101520033002",
+    "nama": "Silungkang Oso",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "13.73.03.2002",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031015",
+    "kecamatan_id": "620310152003",
+    "kelurahan_id": "6203101520033002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "27433"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203101520033003",
+    "nama": "Silungkang Tigo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "13.73.03.2003",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031015",
+    "kecamatan_id": "620310152003",
+    "kelurahan_id": "6203101520033003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "27431"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203101520033004",
+    "nama": "Muaro Kalaban",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "13.73.03.2004",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031015",
+    "kecamatan_id": "620310152003",
+    "kelurahan_id": "6203101520033004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "27435"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203101520033005",
+    "nama": "Taratak Bancah/Boncah",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "13.73.03.2005",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031015",
+    "kecamatan_id": "620310152003",
+    "kelurahan_id": "6203101520033005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "27434"
+    ],
+    "rukun_warga": null
+  }
+]

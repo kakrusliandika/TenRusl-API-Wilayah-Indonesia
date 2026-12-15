@@ -1,0 +1,174 @@
+[
+  {
+    "id": "6226100620123001",
+    "nama": "Benteng Somba Opu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "73.06.12.1001",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261006",
+    "kecamatan_id": "622610062012",
+    "kelurahan_id": "6226100620123001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90225"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100620123002",
+    "nama": "Lembang Parang",
+    "nama_singkat_lain": [
+      "Lembangparang"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "73.06.12.1005",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261006",
+    "kecamatan_id": "622610062012",
+    "kelurahan_id": "6226100620123002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90225"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100620123003",
+    "nama": "Kanjilo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "73.06.12.2002",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261006",
+    "kecamatan_id": "622610062012",
+    "kelurahan_id": "6226100620123003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90225"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100620123004",
+    "nama": "Moncobalang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "73.06.12.2003",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261006",
+    "kecamatan_id": "622610062012",
+    "kelurahan_id": "6226100620123004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90225"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100620123005",
+    "nama": "Tinggimae",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "73.06.12.2004",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261006",
+    "kecamatan_id": "622610062012",
+    "kelurahan_id": "6226100620123005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90225"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100620123006",
+    "nama": "Biringala",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "73.06.12.2006",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261006",
+    "kecamatan_id": "622610062012",
+    "kelurahan_id": "6226100620123006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90225"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100620123007",
+    "nama": "Tamanyeleng",
+    "nama_singkat_lain": [
+      "Tamannyeleng"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "73.06.12.2007",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261006",
+    "kecamatan_id": "622610062012",
+    "kelurahan_id": "6226100620123007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90225"
+    ],
+    "rukun_warga": null
+  }
+]

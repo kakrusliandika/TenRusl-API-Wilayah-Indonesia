@@ -1,0 +1,74 @@
+[
+  {
+    "id": "6216103720283001",
+    "nama": "Asem Rowo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "35.78.28.1001",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161037",
+    "kecamatan_id": "621610372028",
+    "kelurahan_id": "6216103720283001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "60182"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103720283002",
+    "nama": "Genting Kalianak",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "35.78.28.1002",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161037",
+    "kecamatan_id": "621610372028",
+    "kelurahan_id": "6216103720283002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "60183"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103720283003",
+    "nama": "Tambak Sarioso",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "35.78.28.1005",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161037",
+    "kecamatan_id": "621610372028",
+    "kelurahan_id": "6216103720283003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "60184"
+    ],
+    "rukun_warga": null
+  }
+]

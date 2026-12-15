@@ -1,0 +1,174 @@
+[
+  {
+    "id": "6219101120113001",
+    "nama": "Wulla",
+    "nama_singkat_lain": [
+      "Wula"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "53.11.11.2001",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191011",
+    "kecamatan_id": "621910112011",
+    "kelurahan_id": "6219101120113001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "87183"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219101120113002",
+    "nama": "Hadakamali",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "53.11.11.2002",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191011",
+    "kecamatan_id": "621910112011",
+    "kelurahan_id": "6219101120113002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "87183"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219101120113003",
+    "nama": "Lumbu Manggit",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "53.11.11.2003",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191011",
+    "kecamatan_id": "621910112011",
+    "kelurahan_id": "6219101120113003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "87183"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219101120113004",
+    "nama": "Latena",
+    "nama_singkat_lain": [
+      "La Tena"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "53.11.11.2004",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191011",
+    "kecamatan_id": "621910112011",
+    "kelurahan_id": "6219101120113004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "87183"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219101120113005",
+    "nama": "Lainjanji",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "53.11.11.2005",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191011",
+    "kecamatan_id": "621910112011",
+    "kelurahan_id": "6219101120113005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "87183"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219101120113006",
+    "nama": "Laipandak",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "53.11.11.2006",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191011",
+    "kecamatan_id": "621910112011",
+    "kelurahan_id": "6219101120113006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "87183"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219101120113007",
+    "nama": "Paranda",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "53.11.11.2008",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191011",
+    "kecamatan_id": "621910112011",
+    "kelurahan_id": "6219101120113007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "87183"
+    ],
+    "rukun_warga": null
+  }
+]

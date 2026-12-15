@@ -1,10 +1,5 @@
-# ============================================
-# TenRusl API - Render Configuration
-# ============================================
-# Deploy menggunakan: render deploy
-# Atau connect ke GitHub repository
-# ============================================
-
+# TenRusl — Render Docker service. Review plan availability and costs before creating.
+# No persistent disk: data is the immutable image artifact.
 services:
   - type: web
     name: tenrusl-api
@@ -12,32 +7,19 @@ services:
     plan: free
     dockerfilePath: ./Dockerfile
     dockerContext: .
-    env: docker
-    envVars:
-      - key: NODE_ENV
-        value: production
-      - key: PORT
-        value: 3000
-      - key: TENRUSL_VERSION
-        value: 1.0.1
-      - key: TENRUSL_DATA_VERSION
-        value: v1.0.1
-      - key: TENRUSL_DATA_DIR
-        value: ./public/data/v1.0.1
-      - key: TENRUSL_CACHE_ENABLED
-        value: "true"
-      - key: TENRUSL_CACHE_TTL
-        value: "3600"
+    autoDeployTrigger: off
     healthCheckPath: /api/v1/health
-    healthCheckPolicy:
-      interval: 30
-      timeout: 5
-      threshold: 3
-      gracePeriod: 10
-    autoDeploy: true
-    branch: main
-    region: oregon
-    disk:
-      name: tenrusl-data
-      mountPath: /app/public/data
-      sizeGB: 1
+    envVars:
+      - key: TENRUSL_DATA_VERSION
+        sync: false
+      - key: TENRUSL_RELEASE_CHECKSUM_SHA256
+        sync: false
+      - key: NODE_ENV
+        value: 'production'
+      - key: TENRUSL_RATE_LIMIT_ENABLED
+        value: 'true'
+      - key: TENRUSL_CACHE_MAX_BYTES
+        value: '33554432'
+    # Non-secret release version and digest must also be available as Docker build args.
+    # PORT is supplied by Render. Docker CMD is inherited.
+    # Configure trusted ingress CIDRs only if independently verified.

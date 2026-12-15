@@ -1,0 +1,148 @@
+[
+  {
+    "id": "6238100120193001",
+    "nama": "Konorau",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "93.01.19.2001",
+    "kode_bps": null,
+    "provinsi_id": "6238",
+    "kabupaten_id": "62381001",
+    "kecamatan_id": "623810012019",
+    "kelurahan_id": "6238100120193001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99643"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6238100120193002",
+    "nama": "Waan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "93.01.19.2002",
+    "kode_bps": null,
+    "provinsi_id": "6238",
+    "kabupaten_id": "62381001",
+    "kecamatan_id": "623810012019",
+    "kelurahan_id": "6238100120193002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99643"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6238100120193003",
+    "nama": "Toor",
+    "nama_singkat_lain": [
+      "Tor"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "93.01.19.2003",
+    "kode_bps": null,
+    "provinsi_id": "6238",
+    "kabupaten_id": "62381001",
+    "kecamatan_id": "623810012019",
+    "kelurahan_id": "6238100120193003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99643"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6238100120193004",
+    "nama": "Kladar",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "93.01.19.2004",
+    "kode_bps": null,
+    "provinsi_id": "6238",
+    "kabupaten_id": "62381001",
+    "kecamatan_id": "623810012019",
+    "kelurahan_id": "6238100120193004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99643"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6238100120193005",
+    "nama": "Sabon",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "93.01.19.2005",
+    "kode_bps": null,
+    "provinsi_id": "6238",
+    "kabupaten_id": "62381001",
+    "kecamatan_id": "623810012019",
+    "kelurahan_id": "6238100120193005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99643"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6238100120193006",
+    "nama": "Dafnawanga",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "93.01.19.2006",
+    "kode_bps": null,
+    "provinsi_id": "6238",
+    "kabupaten_id": "62381001",
+    "kecamatan_id": "623810012019",
+    "kelurahan_id": "6238100120193006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99643"
+    ],
+    "rukun_warga": null
+  }
+]

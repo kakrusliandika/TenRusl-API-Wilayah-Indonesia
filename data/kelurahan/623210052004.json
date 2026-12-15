@@ -1,0 +1,172 @@
+[
+  {
+    "id": "6232100520043001",
+    "nama": "Dofa",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "82.05.06.2001",
+    "kode_bps": null,
+    "provinsi_id": "6232",
+    "kabupaten_id": "62321005",
+    "kecamatan_id": "623210052004",
+    "kelurahan_id": "6232100520043001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97793"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6232100520043002",
+    "nama": "Lekokadai",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "82.05.06.2002",
+    "kode_bps": null,
+    "provinsi_id": "6232",
+    "kabupaten_id": "62321005",
+    "kecamatan_id": "623210052004",
+    "kelurahan_id": "6232100520043002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97793"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6232100520043003",
+    "nama": "Lekosula",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "82.05.06.2003",
+    "kode_bps": null,
+    "provinsi_id": "6232",
+    "kabupaten_id": "62321005",
+    "kecamatan_id": "623210052004",
+    "kelurahan_id": "6232100520043003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97793"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6232100520043004",
+    "nama": "Pas Ipa",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "82.05.06.2009",
+    "kode_bps": null,
+    "provinsi_id": "6232",
+    "kabupaten_id": "62321005",
+    "kecamatan_id": "623210052004",
+    "kelurahan_id": "6232100520043004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97793"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6232100520043005",
+    "nama": "Pelita",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "82.05.06.2014",
+    "kode_bps": null,
+    "provinsi_id": "6232",
+    "kabupaten_id": "62321005",
+    "kecamatan_id": "623210052004",
+    "kelurahan_id": "6232100520043005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97793"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6232100520043006",
+    "nama": "Johor",
+    "nama_singkat_lain": [
+      "Johor Perda"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "82.05.06.2017",
+    "kode_bps": null,
+    "provinsi_id": "6232",
+    "kabupaten_id": "62321005",
+    "kecamatan_id": "623210052004",
+    "kelurahan_id": "6232100520043006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97793"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6232100520043007",
+    "nama": "Lelyaba",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "82.05.06.2018",
+    "kode_bps": null,
+    "provinsi_id": "6232",
+    "kabupaten_id": "62321005",
+    "kecamatan_id": "623210052004",
+    "kelurahan_id": "6232100520043007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "97793"
+    ],
+    "rukun_warga": null
+  }
+]

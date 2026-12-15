@@ -1,0 +1,172 @@
+[
+  {
+    "id": "6202100120083001",
+    "nama": "Sibabangun",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "12.01.08.1002",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021001",
+    "kecamatan_id": "620210012008",
+    "kelurahan_id": "6202100120083001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22655"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100120083002",
+    "nama": "Mombang Boru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "12.01.08.2005",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021001",
+    "kecamatan_id": "620210012008",
+    "kelurahan_id": "6202100120083002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22655"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100120083003",
+    "nama": "Anggoli",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "12.01.08.2006",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021001",
+    "kecamatan_id": "620210012008",
+    "kelurahan_id": "6202100120083003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22655"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100120083004",
+    "nama": "Muara Sibuntuon",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "12.01.08.2007",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021001",
+    "kecamatan_id": "620210012008",
+    "kelurahan_id": "6202100120083004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22655"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100120083005",
+    "nama": "Sibio Bio",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "12.01.08.2008",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021001",
+    "kecamatan_id": "620210012008",
+    "kelurahan_id": "6202100120083005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22655"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100120083006",
+    "nama": "Simanosor",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "12.01.08.2010",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021001",
+    "kecamatan_id": "620210012008",
+    "kelurahan_id": "6202100120083006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22655"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100120083007",
+    "nama": "Hutagur-gur",
+    "nama_singkat_lain": [
+      "Hutagurgur"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "12.01.08.2011",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021001",
+    "kecamatan_id": "620210012008",
+    "kelurahan_id": "6202100120083007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22655"
+    ],
+    "rukun_warga": null
+  }
+]

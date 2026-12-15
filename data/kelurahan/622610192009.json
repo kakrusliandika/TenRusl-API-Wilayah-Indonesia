@@ -1,0 +1,148 @@
+[
+  {
+    "id": "6226101920093001",
+    "nama": "Rampi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "73.22.09.2001",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261019",
+    "kecamatan_id": "622610192009",
+    "kelurahan_id": "6226101920093001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92964"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101920093002",
+    "nama": "Onondowa",
+    "nama_singkat_lain": [
+      "Onondoa"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "73.22.09.2002",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261019",
+    "kecamatan_id": "622610192009",
+    "kelurahan_id": "6226101920093002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92964"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101920093003",
+    "nama": "Leboni",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "73.22.09.2003",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261019",
+    "kecamatan_id": "622610192009",
+    "kelurahan_id": "6226101920093003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92964"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101920093004",
+    "nama": "Dodolo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "73.22.09.2004",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261019",
+    "kecamatan_id": "622610192009",
+    "kelurahan_id": "6226101920093004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92964"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101920093005",
+    "nama": "Sulaku",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "73.22.09.2005",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261019",
+    "kecamatan_id": "622610192009",
+    "kelurahan_id": "6226101920093005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92964"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101920093006",
+    "nama": "Tedeboe",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "73.22.09.2006",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261019",
+    "kecamatan_id": "622610192009",
+    "kelurahan_id": "6226101920093006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92964"
+    ],
+    "rukun_warga": null
+  }
+]

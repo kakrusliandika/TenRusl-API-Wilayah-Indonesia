@@ -1,0 +1,61 @@
+[
+  {
+    "id": "621610352001",
+    "nama": "Prajuritkulon",
+    "nama_singkat_lain": [
+      "Prajurit Kulon"
+    ],
+    "level": "kecamatan",
+    "jenis": "kecamatan",
+    "kode_lokal": "2001",
+    "kode_kemendagri": "35.76.01",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161035",
+    "kecamatan_id": "621610352001",
+    "luas_wilayah_m2": 7120000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null
+  },
+  {
+    "id": "621610352002",
+    "nama": "Magersari",
+    "nama_singkat_lain": [],
+    "level": "kecamatan",
+    "jenis": "kecamatan",
+    "kode_lokal": "2002",
+    "kode_kemendagri": "35.76.02",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161035",
+    "kecamatan_id": "621610352002",
+    "luas_wilayah_m2": 8200000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null
+  },
+  {
+    "id": "621610352003",
+    "nama": "Kranggan",
+    "nama_singkat_lain": [],
+    "level": "kecamatan",
+    "jenis": "kecamatan",
+    "kode_lokal": "2003",
+    "kode_kemendagri": "35.76.03",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161035",
+    "kecamatan_id": "621610352003",
+    "luas_wilayah_m2": 4590000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null
+  }
+]

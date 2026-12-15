@@ -1,0 +1,148 @@
+[
+  {
+    "id": "6238100420143001",
+    "nama": "Yamkap",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "93.04.14.2001",
+    "kode_bps": null,
+    "provinsi_id": "6238",
+    "kabupaten_id": "62381004",
+    "kecamatan_id": "623810042014",
+    "kelurahan_id": "6238100420143001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99771"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6238100420143002",
+    "nama": "Amkum",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "93.04.14.2002",
+    "kode_bps": null,
+    "provinsi_id": "6238",
+    "kabupaten_id": "62381004",
+    "kecamatan_id": "623810042014",
+    "kelurahan_id": "6238100420143002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99771"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6238100420143003",
+    "nama": "Amaru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "93.04.14.2003",
+    "kode_bps": null,
+    "provinsi_id": "6238",
+    "kabupaten_id": "62381004",
+    "kecamatan_id": "623810042014",
+    "kelurahan_id": "6238100420143003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99771"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6238100420143004",
+    "nama": "Amkai",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "93.04.14.2004",
+    "kode_bps": null,
+    "provinsi_id": "6238",
+    "kabupaten_id": "62381004",
+    "kecamatan_id": "623810042014",
+    "kelurahan_id": "6238100420143004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99771"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6238100420143005",
+    "nama": "Amagais",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "93.04.14.2005",
+    "kode_bps": null,
+    "provinsi_id": "6238",
+    "kabupaten_id": "62381004",
+    "kecamatan_id": "623810042014",
+    "kelurahan_id": "6238100420143005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99771"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6238100420143006",
+    "nama": "Erosaman",
+    "nama_singkat_lain": [
+      "Ero Saman"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "93.04.14.2006",
+    "kode_bps": null,
+    "provinsi_id": "6238",
+    "kabupaten_id": "62381004",
+    "kecamatan_id": "623810042014",
+    "kelurahan_id": "6238100420143006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99771"
+    ],
+    "rukun_warga": null
+  }
+]

@@ -1,0 +1,274 @@
+[
+  {
+    "id": "6213101620093001",
+    "nama": "Cikarangkota",
+    "nama_singkat_lain": [
+      "Cikarang Kota"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "32.16.09.2001",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131016",
+    "kecamatan_id": "621310162009",
+    "kelurahan_id": "6213101620093001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "17534"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101620093002",
+    "nama": "Karangbaru",
+    "nama_singkat_lain": [
+      "Karang Baru"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "32.16.09.2002",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131016",
+    "kecamatan_id": "621310162009",
+    "kelurahan_id": "6213101620093002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "17534"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101620093003",
+    "nama": "Karangasih",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "32.16.09.2003",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131016",
+    "kecamatan_id": "621310162009",
+    "kelurahan_id": "6213101620093003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "17534"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101620093004",
+    "nama": "Waluya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "32.16.09.2004",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131016",
+    "kecamatan_id": "621310162009",
+    "kelurahan_id": "6213101620093004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "17534"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101620093005",
+    "nama": "Karangraharja",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "32.16.09.2005",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131016",
+    "kecamatan_id": "621310162009",
+    "kelurahan_id": "6213101620093005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "17534"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101620093006",
+    "nama": "Pasirgombong",
+    "nama_singkat_lain": [
+      "Pasir Gombong"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "32.16.09.2006",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131016",
+    "kecamatan_id": "621310162009",
+    "kelurahan_id": "6213101620093006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "17534"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101620093007",
+    "nama": "Simpangan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "32.16.09.2007",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131016",
+    "kecamatan_id": "621310162009",
+    "kelurahan_id": "6213101620093007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "17534"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101620093008",
+    "nama": "Tanjungsari",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "32.16.09.2008",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131016",
+    "kecamatan_id": "621310162009",
+    "kelurahan_id": "6213101620093008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "17534"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101620093009",
+    "nama": "Hajarmekar",
+    "nama_singkat_lain": [
+      "Harja Mekar"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "32.16.09.2009",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131016",
+    "kecamatan_id": "621310162009",
+    "kelurahan_id": "6213101620093009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "17534"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101620093010",
+    "nama": "Mekarmukti",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "32.16.09.2010",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131016",
+    "kecamatan_id": "621310162009",
+    "kelurahan_id": "6213101620093010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "17534"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101620093011",
+    "nama": "Wangunharja",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "32.16.09.2011",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131016",
+    "kecamatan_id": "621310162009",
+    "kelurahan_id": "6213101620093011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "17534"
+    ],
+    "rukun_warga": null
+  }
+]

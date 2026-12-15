@@ -1,0 +1,322 @@
+[
+  {
+    "id": "6216102620013001",
+    "nama": "Mlajah",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "35.26.01.1001",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161026",
+    "kecamatan_id": "621610262001",
+    "kelurahan_id": "6216102620013001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "69116"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102620013002",
+    "nama": "Kemayoran",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "35.26.01.1002",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161026",
+    "kecamatan_id": "621610262001",
+    "kelurahan_id": "6216102620013002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "69116"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102620013003",
+    "nama": "Pangeranan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "35.26.01.1003",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161026",
+    "kecamatan_id": "621610262001",
+    "kelurahan_id": "6216102620013003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "69115"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102620013004",
+    "nama": "Demangan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "35.26.01.1004",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161026",
+    "kecamatan_id": "621610262001",
+    "kelurahan_id": "6216102620013004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "69115"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102620013005",
+    "nama": "Kraton",
+    "nama_singkat_lain": [
+      "Keraton"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "35.26.01.1005",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161026",
+    "kecamatan_id": "621610262001",
+    "kelurahan_id": "6216102620013005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "69119"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102620013006",
+    "nama": "Pejagan",
+    "nama_singkat_lain": [
+      "Pajagan"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "35.26.01.1006",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161026",
+    "kecamatan_id": "621610262001",
+    "kelurahan_id": "6216102620013006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "69112"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102620013007",
+    "nama": "Bancaran",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "35.26.01.1007",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161026",
+    "kecamatan_id": "621610262001",
+    "kelurahan_id": "6216102620013007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "69112"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102620013008",
+    "nama": "Sembilangan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "35.26.01.2008",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161026",
+    "kecamatan_id": "621610262001",
+    "kelurahan_id": "6216102620013008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "69118"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102620013009",
+    "nama": "Ujung Piring",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "35.26.01.2009",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161026",
+    "kecamatan_id": "621610262001",
+    "kelurahan_id": "6216102620013009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "69118"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102620013010",
+    "nama": "Kramat",
+    "nama_singkat_lain": [
+      "Keramat"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "35.26.01.2010",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161026",
+    "kecamatan_id": "621610262001",
+    "kelurahan_id": "6216102620013010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "69119"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102620013011",
+    "nama": "Mertajasah",
+    "nama_singkat_lain": [
+      "Martajasah"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "35.26.01.2011",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161026",
+    "kecamatan_id": "621610262001",
+    "kelurahan_id": "6216102620013011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "69119"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102620013012",
+    "nama": "Sabiyan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "35.26.01.2012",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161026",
+    "kecamatan_id": "621610262001",
+    "kelurahan_id": "6216102620013012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "69113"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102620013013",
+    "nama": "Gebang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3013",
+    "kode_kemendagri": "35.26.01.2013",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161026",
+    "kecamatan_id": "621610262001",
+    "kelurahan_id": "6216102620013013",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "69114"
+    ],
+    "rukun_warga": null
+  }
+]

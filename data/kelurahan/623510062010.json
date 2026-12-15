@@ -1,0 +1,228 @@
+[
+  {
+    "id": "6235100620103001",
+    "nama": "Dogimani",
+    "nama_singkat_lain": [
+      "Abgoigi"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "94.06.10.2001",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351006",
+    "kecamatan_id": "623510062010",
+    "kelurahan_id": "6235100620103001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98881"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6235100620103002",
+    "nama": "Kegemani",
+    "nama_singkat_lain": [
+      "Kigamani"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "94.06.10.2002",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351006",
+    "kecamatan_id": "623510062010",
+    "kelurahan_id": "6235100620103002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98881"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6235100620103003",
+    "nama": "Idadagi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "94.06.10.2003",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351006",
+    "kecamatan_id": "623510062010",
+    "kelurahan_id": "6235100620103003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98881"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6235100620103004",
+    "nama": "Denemani",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "94.06.10.2004",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351006",
+    "kecamatan_id": "623510062010",
+    "kelurahan_id": "6235100620103004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98881"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6235100620103005",
+    "nama": "Makidimi",
+    "nama_singkat_lain": [
+      "Makidini"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "94.06.10.2005",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351006",
+    "kecamatan_id": "623510062010",
+    "kelurahan_id": "6235100620103005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98881"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6235100620103006",
+    "nama": "Egebutu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "94.06.10.2006",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351006",
+    "kecamatan_id": "623510062010",
+    "kelurahan_id": "6235100620103006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98881"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6235100620103007",
+    "nama": "Motito",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "94.06.10.2007",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351006",
+    "kecamatan_id": "623510062010",
+    "kelurahan_id": "6235100620103007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98881"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6235100620103008",
+    "nama": "Bobobutu",
+    "nama_singkat_lain": [
+      "Bobubutu"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "94.06.10.2008",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351006",
+    "kecamatan_id": "623510062010",
+    "kelurahan_id": "6235100620103008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98881"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6235100620103009",
+    "nama": "Pona",
+    "nama_singkat_lain": [
+      "Sukamaju"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "94.06.10.2009",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351006",
+    "kecamatan_id": "623510062010",
+    "kelurahan_id": "6235100620103009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98881"
+    ],
+    "rukun_warga": null
+  }
+]

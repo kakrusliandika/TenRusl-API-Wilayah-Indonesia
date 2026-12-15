@@ -1,0 +1,174 @@
+[
+  {
+    "id": "6226102120113001",
+    "nama": "Tallunglipu Matalo",
+    "nama_singkat_lain": [
+      "Tallunglipu Matallo"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "73.26.11.1001",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261021",
+    "kecamatan_id": "622610212011",
+    "kelurahan_id": "6226102120113001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91832"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102120113002",
+    "nama": "Tallunglipu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "73.26.11.1002",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261021",
+    "kecamatan_id": "622610212011",
+    "kelurahan_id": "6226102120113002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91832"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102120113003",
+    "nama": "Tampo Tallunglipu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "73.26.11.1003",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261021",
+    "kecamatan_id": "622610212011",
+    "kelurahan_id": "6226102120113003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91832"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102120113004",
+    "nama": "Tagari Tallunglipu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "73.26.11.1004",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261021",
+    "kecamatan_id": "622610212011",
+    "kelurahan_id": "6226102120113004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91832"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102120113005",
+    "nama": "Tantanan Tallunglipu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "73.26.11.1005",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261021",
+    "kecamatan_id": "622610212011",
+    "kelurahan_id": "6226102120113005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91832"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102120113006",
+    "nama": "Rante PakuTallunglipu",
+    "nama_singkat_lain": [
+      "Rantepaku Tallunglipu"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "73.26.11.1007",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261021",
+    "kecamatan_id": "622610212011",
+    "kelurahan_id": "6226102120113006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91832"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226102120113007",
+    "nama": "Buntu Tallunglipu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "lembang",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "73.26.11.2006",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261021",
+    "kecamatan_id": "622610212011",
+    "kelurahan_id": "6226102120113007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91832"
+    ],
+    "rukun_warga": null
+  }
+]

@@ -1,0 +1,222 @@
+[
+  {
+    "id": "6226101720203001",
+    "nama": "Bonelemo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "73.17.20.2001",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261017",
+    "kecamatan_id": "622610172020",
+    "kelurahan_id": "6226101720203001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91996"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101720203002",
+    "nama": "Sampeang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "73.17.20.2002",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261017",
+    "kecamatan_id": "622610172020",
+    "kelurahan_id": "6226101720203002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91996"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101720203003",
+    "nama": "Marinding",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "73.17.20.2003",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261017",
+    "kecamatan_id": "622610172020",
+    "kelurahan_id": "6226101720203003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91996"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101720203004",
+    "nama": "Saronda",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "73.17.20.2004",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261017",
+    "kecamatan_id": "622610172020",
+    "kelurahan_id": "6226101720203004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91996"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101720203005",
+    "nama": "Kadong-Kadong",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "73.17.20.2005",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261017",
+    "kecamatan_id": "622610172020",
+    "kelurahan_id": "6226101720203005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91996"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101720203006",
+    "nama": "Tumbubara",
+    "nama_singkat_lain": [
+      "Tumbu Barak"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "73.17.20.2006",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261017",
+    "kecamatan_id": "622610172020",
+    "kelurahan_id": "6226101720203006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91996"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101720203007",
+    "nama": "Tettekang",
+    "nama_singkat_lain": [
+      "Tetekang"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "73.17.20.2007",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261017",
+    "kecamatan_id": "622610172020",
+    "kelurahan_id": "6226101720203007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91996"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101720203008",
+    "nama": "Bonelemo Utara",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "73.17.20.2008",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261017",
+    "kecamatan_id": "622610172020",
+    "kelurahan_id": "6226101720203008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91996"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101720203009",
+    "nama": "Bonelemo Barat",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "73.17.20.2009",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261017",
+    "kecamatan_id": "622610172020",
+    "kelurahan_id": "6226101720203009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91996"
+    ],
+    "rukun_warga": null
+  }
+]

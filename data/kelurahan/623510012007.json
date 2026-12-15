@@ -1,0 +1,148 @@
+[
+  {
+    "id": "6235100120073001",
+    "nama": "Makimi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "94.01.07.2001",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351001",
+    "kecamatan_id": "623510012007",
+    "kelurahan_id": "6235100120073001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98863"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6235100120073002",
+    "nama": "Nifasi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "94.01.07.2002",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351001",
+    "kecamatan_id": "623510012007",
+    "kelurahan_id": "6235100120073002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98863"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6235100120073003",
+    "nama": "Biha",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "94.01.07.2003",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351001",
+    "kecamatan_id": "623510012007",
+    "kelurahan_id": "6235100120073003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98863"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6235100120073004",
+    "nama": "Lagari Jaya",
+    "nama_singkat_lain": [
+      "Legari Jaya"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "94.01.07.2004",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351001",
+    "kecamatan_id": "623510012007",
+    "kelurahan_id": "6235100120073004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98863"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6235100120073005",
+    "nama": "Maidei",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "94.01.07.2005",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351001",
+    "kecamatan_id": "623510012007",
+    "kelurahan_id": "6235100120073005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98863"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6235100120073006",
+    "nama": "Manunggal Jaya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "94.01.07.2006",
+    "kode_bps": null,
+    "provinsi_id": "6235",
+    "kabupaten_id": "62351001",
+    "kecamatan_id": "623510012007",
+    "kelurahan_id": "6235100120073006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98863"
+    ],
+    "rukun_warga": null
+  }
+]

@@ -1,0 +1,124 @@
+[
+  {
+    "id": "6202101120133001",
+    "nama": "Sambaliang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "12.11.13.2001",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021011",
+    "kecamatan_id": "620210112013",
+    "kelurahan_id": "6202101120133001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22251"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202101120133002",
+    "nama": "Pasi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "12.11.13.2002",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021011",
+    "kecamatan_id": "620210112013",
+    "kelurahan_id": "6202101120133002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22251"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202101120133003",
+    "nama": "Banjar Toba",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "12.11.13.2003",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021011",
+    "kecamatan_id": "620210112013",
+    "kelurahan_id": "6202101120133003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22251"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202101120133004",
+    "nama": "Berampu",
+    "nama_singkat_lain": [
+      "Brampu"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "12.11.13.2004",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021011",
+    "kecamatan_id": "620210112013",
+    "kelurahan_id": "6202101120133004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22251"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202101120133005",
+    "nama": "Karing",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "12.11.13.2005",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021011",
+    "kecamatan_id": "620210112013",
+    "kelurahan_id": "6202101120133005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22251"
+    ],
+    "rukun_warga": null
+  }
+]

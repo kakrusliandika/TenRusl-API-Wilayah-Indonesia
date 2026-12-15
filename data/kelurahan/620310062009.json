@@ -1,0 +1,76 @@
+[
+  {
+    "id": "6203100620093001",
+    "nama": "Koto Tangah",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "13.06.09.2001",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031006",
+    "kecamatan_id": "620310062009",
+    "kelurahan_id": "6203100620093001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "26153"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100620093002",
+    "nama": "Gadut",
+    "nama_singkat_lain": [
+      "Gaduk"
+    ],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "13.06.09.2003",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031006",
+    "kecamatan_id": "620310062009",
+    "kelurahan_id": "6203100620093002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "26153"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100620093003",
+    "nama": "Kapau",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "13.06.09.2004",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031006",
+    "kecamatan_id": "620310062009",
+    "kelurahan_id": "6203100620093003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "26153"
+    ],
+    "rukun_warga": null
+  }
+]

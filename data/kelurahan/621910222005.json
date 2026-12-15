@@ -1,0 +1,200 @@
+[
+  {
+    "id": "6219102220053001",
+    "nama": "Bakunase",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "53.71.05.1001",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191022",
+    "kecamatan_id": "621910222005",
+    "kelurahan_id": "6219102220053001",
+    "luas_wilayah_m2": 730000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85116"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219102220053002",
+    "nama": "Bakunase Dua",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "53.71.05.1002",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191022",
+    "kecamatan_id": "621910222005",
+    "kelurahan_id": "6219102220053002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85116"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219102220053003",
+    "nama": "Airnona",
+    "nama_singkat_lain": [
+      "Air Nona"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "53.71.05.1003",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191022",
+    "kecamatan_id": "621910222005",
+    "kelurahan_id": "6219102220053003",
+    "luas_wilayah_m2": 820000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85119"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219102220053004",
+    "nama": "Naikoten I",
+    "nama_singkat_lain": [
+      "Satu"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "53.71.05.1004",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191022",
+    "kecamatan_id": "621910222005",
+    "kelurahan_id": "6219102220053004",
+    "luas_wilayah_m2": 1080000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85118"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219102220053005",
+    "nama": "Naikoten II",
+    "nama_singkat_lain": [
+      "Dua"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "53.71.05.1005",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191022",
+    "kecamatan_id": "621910222005",
+    "kelurahan_id": "6219102220053005",
+    "luas_wilayah_m2": 970000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85118"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219102220053006",
+    "nama": "Kuanino",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "53.71.05.1006",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191022",
+    "kecamatan_id": "621910222005",
+    "kelurahan_id": "6219102220053006",
+    "luas_wilayah_m2": 660000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85119"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219102220053007",
+    "nama": "Nunleu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "53.71.05.1007",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191022",
+    "kecamatan_id": "621910222005",
+    "kelurahan_id": "6219102220053007",
+    "luas_wilayah_m2": 510000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85119"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219102220053008",
+    "nama": "Fontein",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "53.71.05.1008",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191022",
+    "kecamatan_id": "621910222005",
+    "kelurahan_id": "6219102220053008",
+    "luas_wilayah_m2": 330000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85112"
+    ],
+    "rukun_warga": null
+  }
+]

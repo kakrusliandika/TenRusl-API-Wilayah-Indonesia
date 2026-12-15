@@ -1,0 +1,202 @@
+[
+  {
+    "id": "6226101820133001",
+    "nama": "Tiromanda",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "73.18.29.1001",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261018",
+    "kecamatan_id": "622610182013",
+    "kelurahan_id": "6226101820133001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91815"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101820133002",
+    "nama": "Sandabilik",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "73.18.29.1002",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261018",
+    "kecamatan_id": "622610182013",
+    "kelurahan_id": "6226101820133002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91815"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101820133003",
+    "nama": "Tosapan",
+    "nama_singkat_lain": [
+      "To' Sapan"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "73.18.29.1003",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261018",
+    "kecamatan_id": "622610182013",
+    "kelurahan_id": "6226101820133003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91815"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101820133004",
+    "nama": "Pasang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "73.18.29.1004",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261018",
+    "kecamatan_id": "622610182013",
+    "kelurahan_id": "6226101820133004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91815"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101820133005",
+    "nama": "Randan Batu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "lembang",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "73.18.29.2005",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261018",
+    "kecamatan_id": "622610182013",
+    "kelurahan_id": "6226101820133005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91815"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101820133006",
+    "nama": "Patekke",
+    "nama_singkat_lain": [
+      "Pateke"
+    ],
+    "level": "kelurahan",
+    "jenis": "lembang",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "73.18.29.2006",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261018",
+    "kecamatan_id": "622610182013",
+    "kelurahan_id": "6226101820133006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91815"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101820133007",
+    "nama": "Pa'buaran",
+    "nama_singkat_lain": [
+      "Pabuaran"
+    ],
+    "level": "kelurahan",
+    "jenis": "lembang",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "73.18.29.2007",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261018",
+    "kecamatan_id": "622610182013",
+    "kelurahan_id": "6226101820133007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91815"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101820133008",
+    "nama": "Bo'ne Buntu Sisong",
+    "nama_singkat_lain": [
+      "Bone Buntu Sisong"
+    ],
+    "level": "kelurahan",
+    "jenis": "lembang",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "73.18.29.2008",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261018",
+    "kecamatan_id": "622610182013",
+    "kelurahan_id": "6226101820133008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "91815"
+    ],
+    "rukun_warga": null
+  }
+]

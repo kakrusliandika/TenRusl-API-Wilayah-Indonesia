@@ -1,0 +1,226 @@
+[
+  {
+    "id": "6202100820123001",
+    "nama": "Buttu Bayu",
+    "nama_singkat_lain": [
+      "Buntu Bayu"
+    ],
+    "level": "kelurahan",
+    "jenis": "nagori",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "12.08.12.2001",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021008",
+    "kecamatan_id": "620210082012",
+    "kelurahan_id": "6202100820123001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21178"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100820123002",
+    "nama": "Bosar Nauli",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagori",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "12.08.12.2002",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021008",
+    "kecamatan_id": "620210082012",
+    "kelurahan_id": "6202100820123002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21178"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100820123003",
+    "nama": "Tangga Batu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagori",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "12.08.12.2003",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021008",
+    "kecamatan_id": "620210082012",
+    "kelurahan_id": "6202100820123003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21178"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100820123004",
+    "nama": "Buttu Turunan",
+    "nama_singkat_lain": [
+      "Buntu Turunan"
+    ],
+    "level": "kelurahan",
+    "jenis": "nagori",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "12.08.12.2004",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021008",
+    "kecamatan_id": "620210082012",
+    "kelurahan_id": "6202100820123004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21178"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100820123005",
+    "nama": "Saribu Asih",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagori",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "12.08.12.2005",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021008",
+    "kecamatan_id": "620210082012",
+    "kelurahan_id": "6202100820123005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21178"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100820123006",
+    "nama": "Jawa Tonga",
+    "nama_singkat_lain": [
+      "Jawa Tongah"
+    ],
+    "level": "kelurahan",
+    "jenis": "nagori",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "12.08.12.2006",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021008",
+    "kecamatan_id": "620210082012",
+    "kelurahan_id": "6202100820123006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21178"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100820123007",
+    "nama": "Tonduhan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagori",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "12.08.12.2007",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021008",
+    "kecamatan_id": "620210082012",
+    "kelurahan_id": "6202100820123007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21178"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100820123008",
+    "nama": "Parhundalian Jw.Dipar",
+    "nama_singkat_lain": [
+      "Parhundalian Jawadipar"
+    ],
+    "level": "kelurahan",
+    "jenis": "nagori",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "12.08.12.2008",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021008",
+    "kecamatan_id": "620210082012",
+    "kelurahan_id": "6202100820123008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21178"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100820123009",
+    "nama": "Jawa Tongah II",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagori",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "12.08.12.2009",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021008",
+    "kecamatan_id": "620210082012",
+    "kelurahan_id": "6202100820123009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21178"
+    ],
+    "rukun_warga": null
+  }
+]

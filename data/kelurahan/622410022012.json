@@ -1,0 +1,256 @@
+[
+  {
+    "id": "6224100220123001",
+    "nama": "Lung Fala",
+    "nama_singkat_lain": [
+      "Long Pala"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "65.02.12.2001",
+    "kode_bps": null,
+    "provinsi_id": "6224",
+    "kabupaten_id": "62241002",
+    "kecamatan_id": "622410022012",
+    "kelurahan_id": "6224100220123001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "77155"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6224100220123002",
+    "nama": "Lung Kebinu",
+    "nama_singkat_lain": [
+      "Long Kebinu"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "65.02.12.2002",
+    "kode_bps": null,
+    "provinsi_id": "6224",
+    "kabupaten_id": "62241002",
+    "kecamatan_id": "622410022012",
+    "kelurahan_id": "6224100220123002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "77155"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6224100220123003",
+    "nama": "Lung Mekatip",
+    "nama_singkat_lain": [
+      "Long Mekatif"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "65.02.12.2003",
+    "kode_bps": null,
+    "provinsi_id": "6224",
+    "kabupaten_id": "62241002",
+    "kecamatan_id": "622410022012",
+    "kelurahan_id": "6224100220123003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "77155"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6224100220123004",
+    "nama": "Lung Simau",
+    "nama_singkat_lain": [
+      "Long Simau"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "65.02.12.2004",
+    "kode_bps": null,
+    "provinsi_id": "6224",
+    "kabupaten_id": "62241002",
+    "kecamatan_id": "622410022012",
+    "kelurahan_id": "6224100220123004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "77155"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6224100220123005",
+    "nama": "Lung Barang",
+    "nama_singkat_lain": [
+      "Long Berang"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "65.02.12.2005",
+    "kode_bps": null,
+    "provinsi_id": "6224",
+    "kabupaten_id": "62241002",
+    "kecamatan_id": "622410022012",
+    "kelurahan_id": "6224100220123005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "77155"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6224100220123006",
+    "nama": "Lung Sulit",
+    "nama_singkat_lain": [
+      "Long Sulit"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "65.02.12.2006",
+    "kode_bps": null,
+    "provinsi_id": "6224",
+    "kabupaten_id": "62241002",
+    "kecamatan_id": "622410022012",
+    "kelurahan_id": "6224100220123006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "77155"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6224100220123007",
+    "nama": "Lung Semamu",
+    "nama_singkat_lain": [
+      "Long Semamu"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "65.02.12.2007",
+    "kode_bps": null,
+    "provinsi_id": "6224",
+    "kabupaten_id": "62241002",
+    "kecamatan_id": "622410022012",
+    "kelurahan_id": "6224100220123007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "77155"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6224100220123008",
+    "nama": "Long Gafid",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "65.02.12.2008",
+    "kode_bps": null,
+    "provinsi_id": "6224",
+    "kabupaten_id": "62241002",
+    "kecamatan_id": "622410022012",
+    "kelurahan_id": "6224100220123008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "77555"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6224100220123009",
+    "nama": "Temalang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "65.02.12.2009",
+    "kode_bps": null,
+    "provinsi_id": "6224",
+    "kabupaten_id": "62241002",
+    "kecamatan_id": "622410022012",
+    "kelurahan_id": "6224100220123009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "77555"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6224100220123010",
+    "nama": "Long Liku",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "65.02.12.2010",
+    "kode_bps": null,
+    "provinsi_id": "6224",
+    "kabupaten_id": "62241002",
+    "kecamatan_id": "622410022012",
+    "kelurahan_id": "6224100220123010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "77555"
+    ],
+    "rukun_warga": null
+  }
+]

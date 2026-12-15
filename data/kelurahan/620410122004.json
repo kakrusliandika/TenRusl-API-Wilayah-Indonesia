@@ -1,0 +1,148 @@
+[
+  {
+    "id": "6204101220043001",
+    "nama": "Lubuk Gaung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "14.72.04.1001",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041012",
+    "kecamatan_id": "620410122004",
+    "kelurahan_id": "6204101220043001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "28826"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204101220043002",
+    "nama": "Tanjung Penyebal",
+    "nama_singkat_lain": [
+      "Tanjung Penyembal"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "14.72.04.1002",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041012",
+    "kecamatan_id": "620410122004",
+    "kelurahan_id": "6204101220043002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "28826"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204101220043003",
+    "nama": "Bangsal Aceh",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "14.72.04.1003",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041012",
+    "kecamatan_id": "620410122004",
+    "kelurahan_id": "6204101220043003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "28826"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204101220043004",
+    "nama": "Basilam Baru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "14.72.04.1004",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041012",
+    "kecamatan_id": "620410122004",
+    "kelurahan_id": "6204101220043004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "28826"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204101220043005",
+    "nama": "Batu Teritip",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "14.72.04.1005",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041012",
+    "kecamatan_id": "620410122004",
+    "kelurahan_id": "6204101220043005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "28826"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6204101220043006",
+    "nama": "Sungai Geniot",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "14.72.04.1006",
+    "kode_bps": null,
+    "provinsi_id": "6204",
+    "kabupaten_id": "62041012",
+    "kecamatan_id": "620410122004",
+    "kelurahan_id": "6204101220043006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "28826"
+    ],
+    "rukun_warga": null
+  }
+]

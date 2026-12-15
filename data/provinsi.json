@@ -1,192 +1,671 @@
 [
-    {
-        "id": 1,
-        "name": "Aceh (NAD)",
-        "code": "11"
-    },
-    {
-        "id": 2,
-        "name": "Bali",
-        "code": "51"
-    },
-    {
-        "id": 3,
-        "name": "Banten",
-        "code": "36"
-    },
-    {
-        "id": 4,
-        "name": "Bengkulu",
-        "code": "17"
-    },
-    {
-        "id": 5,
-        "name": "DI Yogyakarta",
-        "code": "34"
-    },
-    {
-        "id": 6,
-        "name": "DKI Jakarta",
-        "code": "31"
-    },
-    {
-        "id": 7,
-        "name": "Gorontalo",
-        "code": "75"
-    },
-    {
-        "id": 8,
-        "name": "Jambi",
-        "code": "15"
-    },
-    {
-        "id": 9,
-        "name": "Jawa Barat",
-        "code": "32"
-    },
-    {
-        "id": 10,
-        "name": "Jawa Tengah",
-        "code": "33"
-    },
-    {
-        "id": 11,
-        "name": "Jawa Timur",
-        "code": "35"
-    },
-    {
-        "id": 12,
-        "name": "Kalimantan Barat",
-        "code": "61"
-    },
-    {
-        "id": 13,
-        "name": "Kalimantan Selatan",
-        "code": "63"
-    },
-    {
-        "id": 14,
-        "name": "Kalimantan Tengah",
-        "code": "62"
-    },
-    {
-        "id": 15,
-        "name": "Kalimantan Timur",
-        "code": "64"
-    },
-    {
-        "id": 16,
-        "name": "Kalimantan Utara",
-        "code": "65"
-    },
-    {
-        "id": 17,
-        "name": "Kepulauan Bangka Belitung",
-        "code": "19"
-    },
-    {
-        "id": 18,
-        "name": "Kepulauan Riau",
-        "code": "21"
-    },
-    {
-        "id": 19,
-        "name": "Lampung",
-        "code": "18"
-    },
-    {
-        "id": 20,
-        "name": "Maluku",
-        "code": "81"
-    },
-    {
-        "id": 21,
-        "name": "Maluku Utara",
-        "code": "82"
-    },
-    {
-        "id": 22,
-        "name": "Nusa Tenggara Barat (NTB)",
-        "code": "52"
-    },
-    {
-        "id": 23,
-        "name": "Nusa Tenggara Timur (NTT)",
-        "code": "53"
-    },
-    {
-        "id": 24,
-        "name": "Papua",
-        "code": "91"
-    },
-    {
-        "id": 25,
-        "name": "Papua Barat",
-        "code": "92"
-    },
-    {
-        "id": 26,
-        "name": "Papua Barat Daya",
-        "code": "92"
-    },
-    {
-        "id": 27,
-        "name": "Papua Pegunungan",
-        "code": "95"
-    },
-    {
-        "id": 28,
-        "name": "Papua Selatan",
-        "code": "93"
-    },
-    {
-        "id": 29,
-        "name": "Papua Tengah",
-        "code": "94"
-    },
-    {
-        "id": 30,
-        "name": "Riau",
-        "code": "14"
-    },
-    {
-        "id": 31,
-        "name": "Sulawesi Barat",
-        "code": "76"
-    },
-    {
-        "id": 32,
-        "name": "Sulawesi Selatan",
-        "code": "73"
-    },
-    {
-        "id": 33,
-        "name": "Sulawesi Tengah",
-        "code": "72"
-    },
-    {
-        "id": 34,
-        "name": "Sulawesi Tenggara",
-        "code": "74"
-    },
-    {
-        "id": 35,
-        "name": "Sulawesi Utara",
-        "code": "71"
-    },
-    {
-        "id": 36,
-        "name": "Sumatera Barat",
-        "code": "13"
-    },
-    {
-        "id": 37,
-        "name": "Sumatera Selatan",
-        "code": "16"
-    },
-    {
-        "id": 38,
-        "name": "Sumatera Utara",
-        "code": "12"
-    }
+  {
+    "id": "6201",
+    "nama": "Aceh",
+    "nama_singkat_lain": [
+      "Nanggroe Aceh Darussalam",
+      "NAD",
+      "Daerah Istimewa Aceh"
+    ],
+    "level": "provinsi",
+    "kode_lokal": "01",
+    "kode_kemendagri": "11",
+    "kode_bps": "11",
+    "provinsi_id": "6201",
+    "luas_wilayah_m2": 56835020000,
+    "ibu_kota": "Banda Aceh",
+    "logo": null,
+    "tahun_berdiri": 1956,
+    "tahun_resmi": 1956,
+    "dasar_hukum": "UU Nomor 24 Tahun 1956"
+  },
+  {
+    "id": "6202",
+    "nama": "Sumatera Utara",
+    "nama_singkat_lain": [
+      "Sumut"
+    ],
+    "level": "provinsi",
+    "kode_lokal": "02",
+    "kode_kemendagri": "12",
+    "kode_bps": "12",
+    "provinsi_id": "6202",
+    "luas_wilayah_m2": 72437760000,
+    "ibu_kota": "Medan",
+    "logo": null,
+    "tahun_berdiri": 1948,
+    "tahun_resmi": 1948,
+    "dasar_hukum": "UU Nomor 10 Tahun 1948"
+  },
+  {
+    "id": "6203",
+    "nama": "Sumatera Barat",
+    "nama_singkat_lain": [
+      "Sumbar"
+    ],
+    "level": "provinsi",
+    "kode_lokal": "03",
+    "kode_kemendagri": "13",
+    "kode_bps": "13",
+    "provinsi_id": "6203",
+    "luas_wilayah_m2": 42107670000,
+    "ibu_kota": "Padang",
+    "logo": null,
+    "tahun_berdiri": 1957,
+    "tahun_resmi": 1957,
+    "dasar_hukum": "UU Darurat Nomor 19 Tahun 1957"
+  },
+  {
+    "id": "6204",
+    "nama": "Riau",
+    "nama_singkat_lain": [],
+    "level": "provinsi",
+    "kode_lokal": "04",
+    "kode_kemendagri": "14",
+    "kode_bps": "14",
+    "provinsi_id": "6204",
+    "luas_wilayah_m2": 89900780000,
+    "ibu_kota": "Pekanbaru",
+    "logo": null,
+    "tahun_berdiri": 1957,
+    "tahun_resmi": 1957,
+    "dasar_hukum": "UU Darurat Nomor 19 Tahun 1957"
+  },
+  {
+    "id": "6205",
+    "nama": "Jambi",
+    "nama_singkat_lain": [],
+    "level": "provinsi",
+    "kode_lokal": "05",
+    "kode_kemendagri": "15",
+    "kode_bps": "15",
+    "provinsi_id": "6205",
+    "luas_wilayah_m2": 49023040000,
+    "ibu_kota": "Jambi",
+    "logo": null,
+    "tahun_berdiri": 1957,
+    "tahun_resmi": 1957,
+    "dasar_hukum": "UU Darurat Nomor 19 Tahun 1957"
+  },
+  {
+    "id": "6206",
+    "nama": "Sumatera Selatan",
+    "nama_singkat_lain": [
+      "Sumsel"
+    ],
+    "level": "provinsi",
+    "kode_lokal": "06",
+    "kode_kemendagri": "16",
+    "kode_bps": "16",
+    "provinsi_id": "6206",
+    "luas_wilayah_m2": 86771920000,
+    "ibu_kota": "Palembang",
+    "logo": null,
+    "tahun_berdiri": 1950,
+    "tahun_resmi": 1950,
+    "dasar_hukum": "Perppu Nomor 3 Tahun 1950"
+  },
+  {
+    "id": "6207",
+    "nama": "Bengkulu",
+    "nama_singkat_lain": [],
+    "level": "provinsi",
+    "kode_lokal": "07",
+    "kode_kemendagri": "17",
+    "kode_bps": "17",
+    "provinsi_id": "6207",
+    "luas_wilayah_m2": 20122210000,
+    "ibu_kota": "Bengkulu",
+    "logo": null,
+    "tahun_berdiri": 1967,
+    "tahun_resmi": 1967,
+    "dasar_hukum": "UU Nomor 9 Tahun 1967"
+  },
+  {
+    "id": "6208",
+    "nama": "Lampung",
+    "nama_singkat_lain": [],
+    "level": "provinsi",
+    "kode_lokal": "08",
+    "kode_kemendagri": "18",
+    "kode_bps": "18",
+    "provinsi_id": "6208",
+    "luas_wilayah_m2": 33570760000,
+    "ibu_kota": "Bandar Lampung",
+    "logo": null,
+    "tahun_berdiri": 1964,
+    "tahun_resmi": 1964,
+    "dasar_hukum": "UU Nomor 14 Tahun 1964"
+  },
+  {
+    "id": "6209",
+    "nama": "Kepulauan Bangka Belitung",
+    "nama_singkat_lain": [
+      "Bangka Belitung",
+      "Babel"
+    ],
+    "level": "provinsi",
+    "kode_lokal": "09",
+    "kode_kemendagri": "19",
+    "kode_bps": "19",
+    "provinsi_id": "6209",
+    "luas_wilayah_m2": 16670230000,
+    "ibu_kota": "Pangkalpinang",
+    "logo": null,
+    "tahun_berdiri": 2000,
+    "tahun_resmi": 2000,
+    "dasar_hukum": "UU Nomor 27 Tahun 2000"
+  },
+  {
+    "id": "6210",
+    "nama": "Kepulauan Riau",
+    "nama_singkat_lain": [
+      "Kepri"
+    ],
+    "level": "provinsi",
+    "kode_lokal": "10",
+    "kode_kemendagri": "21",
+    "kode_bps": "21",
+    "provinsi_id": "6210",
+    "luas_wilayah_m2": 8170380000,
+    "ibu_kota": "Tanjungpinang",
+    "logo": null,
+    "tahun_berdiri": 2002,
+    "tahun_resmi": 2002,
+    "dasar_hukum": "UU Nomor 25 Tahun 2002"
+  },
+  {
+    "id": "6211",
+    "nama": "Banten",
+    "nama_singkat_lain": [],
+    "level": "provinsi",
+    "kode_lokal": "11",
+    "kode_kemendagri": "36",
+    "kode_bps": "36",
+    "provinsi_id": "6211",
+    "luas_wilayah_m2": 9355760000,
+    "ibu_kota": "Serang",
+    "logo": null,
+    "tahun_berdiri": 2000,
+    "tahun_resmi": 2000,
+    "dasar_hukum": "UU Nomor 23 Tahun 2000"
+  },
+  {
+    "id": "6212",
+    "nama": "Daerah Khusus Ibukota Jakarta",
+    "nama_singkat_lain": [
+      "DKI Jakarta",
+      "Jakarta"
+    ],
+    "level": "provinsi",
+    "kode_lokal": "12",
+    "kode_kemendagri": "31",
+    "kode_bps": "31",
+    "provinsi_id": "6212",
+    "luas_wilayah_m2": 661530000,
+    "ibu_kota": "Jakarta",
+    "logo": null,
+    "tahun_berdiri": 1961,
+    "tahun_resmi": 1961,
+    "dasar_hukum": "UU Nomor 2 Pnps Tahun 1961"
+  },
+  {
+    "id": "6213",
+    "nama": "Jawa Barat",
+    "nama_singkat_lain": [
+      "Jabar"
+    ],
+    "level": "provinsi",
+    "kode_lokal": "13",
+    "kode_kemendagri": "32",
+    "kode_bps": "32",
+    "provinsi_id": "6213",
+    "luas_wilayah_m2": 37053330000,
+    "ibu_kota": "Bandung",
+    "logo": null,
+    "tahun_berdiri": 1950,
+    "tahun_resmi": 1950,
+    "dasar_hukum": "UU Nomor 11 Tahun 1950"
+  },
+  {
+    "id": "6214",
+    "nama": "Jawa Tengah",
+    "nama_singkat_lain": [
+      "Jateng"
+    ],
+    "level": "provinsi",
+    "kode_lokal": "14",
+    "kode_kemendagri": "33",
+    "kode_bps": "33",
+    "provinsi_id": "6214",
+    "luas_wilayah_m2": 34347430000,
+    "ibu_kota": "Semarang",
+    "logo": null,
+    "tahun_berdiri": 1950,
+    "tahun_resmi": 1950,
+    "dasar_hukum": "UU Nomor 10 Tahun 1950"
+  },
+  {
+    "id": "6215",
+    "nama": "Daerah Istimewa Yogyakarta",
+    "nama_singkat_lain": [
+      "DI Yogyakarta",
+      "DIY",
+      "Jogja"
+    ],
+    "level": "provinsi",
+    "kode_lokal": "15",
+    "kode_kemendagri": "34",
+    "kode_bps": "34",
+    "provinsi_id": "6215",
+    "luas_wilayah_m2": 3170360000,
+    "ibu_kota": "Yogyakarta",
+    "logo": null,
+    "tahun_berdiri": 1950,
+    "tahun_resmi": 1950,
+    "dasar_hukum": "UU Nomor 3 Tahun 1950"
+  },
+  {
+    "id": "6216",
+    "nama": "Jawa Timur",
+    "nama_singkat_lain": [
+      "Jatim"
+    ],
+    "level": "provinsi",
+    "kode_lokal": "16",
+    "kode_kemendagri": "35",
+    "kode_bps": "35",
+    "provinsi_id": "6216",
+    "luas_wilayah_m2": 48055880000,
+    "ibu_kota": "Surabaya",
+    "logo": null,
+    "tahun_berdiri": 1950,
+    "tahun_resmi": 1950,
+    "dasar_hukum": "UU Nomor 2 Tahun 1950"
+  },
+  {
+    "id": "6217",
+    "nama": "Bali",
+    "nama_singkat_lain": [],
+    "level": "provinsi",
+    "kode_lokal": "17",
+    "kode_kemendagri": "51",
+    "kode_bps": "51",
+    "provinsi_id": "6217",
+    "luas_wilayah_m2": 5582830000,
+    "ibu_kota": "Denpasar",
+    "logo": null,
+    "tahun_berdiri": 1958,
+    "tahun_resmi": 1958,
+    "dasar_hukum": "UU Nomor 64 Tahun 1958"
+  },
+  {
+    "id": "6218",
+    "nama": "Nusa Tenggara Barat",
+    "nama_singkat_lain": [
+      "NTB"
+    ],
+    "level": "provinsi",
+    "kode_lokal": "18",
+    "kode_kemendagri": "52",
+    "kode_bps": "52",
+    "provinsi_id": "6218",
+    "luas_wilayah_m2": 19631990000,
+    "ibu_kota": "Mataram",
+    "logo": null,
+    "tahun_berdiri": 1958,
+    "tahun_resmi": 1958,
+    "dasar_hukum": "UU Nomor 64 Tahun 1958"
+  },
+  {
+    "id": "6219",
+    "nama": "Nusa Tenggara Timur",
+    "nama_singkat_lain": [
+      "NTT"
+    ],
+    "level": "provinsi",
+    "kode_lokal": "19",
+    "kode_kemendagri": "53",
+    "kode_bps": "53",
+    "provinsi_id": "6219",
+    "luas_wilayah_m2": 46378110000,
+    "ibu_kota": "Kupang",
+    "logo": null,
+    "tahun_berdiri": 1958,
+    "tahun_resmi": 1958,
+    "dasar_hukum": "UU Nomor 64 Tahun 1958"
+  },
+  {
+    "id": "6220",
+    "nama": "Kalimantan Barat",
+    "nama_singkat_lain": [
+      "Kalbar"
+    ],
+    "level": "provinsi",
+    "kode_lokal": "20",
+    "kode_kemendagri": "61",
+    "kode_bps": "61",
+    "provinsi_id": "6220",
+    "luas_wilayah_m2": 147018060000,
+    "ibu_kota": "Pontianak",
+    "logo": null,
+    "tahun_berdiri": 1956,
+    "tahun_resmi": 1956,
+    "dasar_hukum": "UU Nomor 25 Tahun 1956"
+  },
+  {
+    "id": "6221",
+    "nama": "Kalimantan Tengah",
+    "nama_singkat_lain": [
+      "Kalteng"
+    ],
+    "level": "provinsi",
+    "kode_lokal": "21",
+    "kode_kemendagri": "62",
+    "kode_bps": "62",
+    "provinsi_id": "6221",
+    "luas_wilayah_m2": 153430360000,
+    "ibu_kota": "Palangka Raya",
+    "logo": null,
+    "tahun_berdiri": 1957,
+    "tahun_resmi": 1957,
+    "dasar_hukum": "UU Darurat Nomor 10 Tahun 1957"
+  },
+  {
+    "id": "6222",
+    "nama": "Kalimantan Selatan",
+    "nama_singkat_lain": [
+      "Kalsel"
+    ],
+    "level": "provinsi",
+    "kode_lokal": "22",
+    "kode_kemendagri": "63",
+    "kode_bps": "63",
+    "provinsi_id": "6222",
+    "luas_wilayah_m2": 37125430000,
+    "ibu_kota": "Banjarbaru",
+    "logo": null,
+    "tahun_berdiri": 1956,
+    "tahun_resmi": 1956,
+    "dasar_hukum": "UU Nomor 25 Tahun 1956"
+  },
+  {
+    "id": "6223",
+    "nama": "Kalimantan Timur",
+    "nama_singkat_lain": [
+      "Kaltim"
+    ],
+    "level": "provinsi",
+    "kode_lokal": "23",
+    "kode_kemendagri": "64",
+    "kode_bps": "64",
+    "provinsi_id": "6223",
+    "luas_wilayah_m2": 126951760000,
+    "ibu_kota": "Samarinda",
+    "logo": null,
+    "tahun_berdiri": 1956,
+    "tahun_resmi": 1956,
+    "dasar_hukum": "UU Nomor 25 Tahun 1956"
+  },
+  {
+    "id": "6224",
+    "nama": "Kalimantan Utara",
+    "nama_singkat_lain": [
+      "Kaltara"
+    ],
+    "level": "provinsi",
+    "kode_lokal": "24",
+    "kode_kemendagri": "65",
+    "kode_bps": "65",
+    "provinsi_id": "6224",
+    "luas_wilayah_m2": 69900890000,
+    "ibu_kota": "Tanjung Selor",
+    "logo": null,
+    "tahun_berdiri": 2012,
+    "tahun_resmi": 2012,
+    "dasar_hukum": "UU Nomor 20 Tahun 2012"
+  },
+  {
+    "id": "6225",
+    "nama": "Sulawesi Barat",
+    "nama_singkat_lain": [
+      "Sulbar"
+    ],
+    "level": "provinsi",
+    "kode_lokal": "25",
+    "kode_kemendagri": "76",
+    "kode_bps": "76",
+    "provinsi_id": "6225",
+    "luas_wilayah_m2": 16590670000,
+    "ibu_kota": "Mamuju",
+    "logo": null,
+    "tahun_berdiri": 2004,
+    "tahun_resmi": 2004,
+    "dasar_hukum": "UU Nomor 26 Tahun 2004"
+  },
+  {
+    "id": "6226",
+    "nama": "Sulawesi Selatan",
+    "nama_singkat_lain": [
+      "Sulsel"
+    ],
+    "level": "provinsi",
+    "kode_lokal": "26",
+    "kode_kemendagri": "73",
+    "kode_bps": "73",
+    "provinsi_id": "6226",
+    "luas_wilayah_m2": 45323980000,
+    "ibu_kota": "Makassar",
+    "logo": null,
+    "tahun_berdiri": 1964,
+    "tahun_resmi": 1964,
+    "dasar_hukum": "UU Nomor 13 Tahun 1964"
+  },
+  {
+    "id": "6227",
+    "nama": "Sulawesi Tengah",
+    "nama_singkat_lain": [
+      "Sulteng"
+    ],
+    "level": "provinsi",
+    "kode_lokal": "27",
+    "kode_kemendagri": "72",
+    "kode_bps": "72",
+    "provinsi_id": "6227",
+    "luas_wilayah_m2": 61496980000,
+    "ibu_kota": "Palu",
+    "logo": null,
+    "tahun_berdiri": 1964,
+    "tahun_resmi": 1964,
+    "dasar_hukum": "UU Nomor 13 Tahun 1964"
+  },
+  {
+    "id": "6228",
+    "nama": "Sulawesi Tenggara",
+    "nama_singkat_lain": [
+      "Sultra"
+    ],
+    "level": "provinsi",
+    "kode_lokal": "28",
+    "kode_kemendagri": "74",
+    "kode_bps": "74",
+    "provinsi_id": "6228",
+    "luas_wilayah_m2": 36139300000,
+    "ibu_kota": "Kendari",
+    "logo": null,
+    "tahun_berdiri": 1964,
+    "tahun_resmi": 1964,
+    "dasar_hukum": "UU Nomor 13 Tahun 1964"
+  },
+  {
+    "id": "6229",
+    "nama": "Gorontalo",
+    "nama_singkat_lain": [],
+    "level": "provinsi",
+    "kode_lokal": "29",
+    "kode_kemendagri": "75",
+    "kode_bps": "75",
+    "provinsi_id": "6229",
+    "luas_wilayah_m2": 12024980000,
+    "ibu_kota": "Gorontalo",
+    "logo": null,
+    "tahun_berdiri": 2000,
+    "tahun_resmi": 2000,
+    "dasar_hukum": "UU Nomor 38 Tahun 2000"
+  },
+  {
+    "id": "6230",
+    "nama": "Sulawesi Utara",
+    "nama_singkat_lain": [
+      "Sulut"
+    ],
+    "level": "provinsi",
+    "kode_lokal": "30",
+    "kode_kemendagri": "71",
+    "kode_bps": "71",
+    "provinsi_id": "6230",
+    "luas_wilayah_m2": 14488430000,
+    "ibu_kota": "Manado",
+    "logo": null,
+    "tahun_berdiri": 1964,
+    "tahun_resmi": 1964,
+    "dasar_hukum": "UU Nomor 13 Tahun 1964"
+  },
+  {
+    "id": "6231",
+    "nama": "Maluku",
+    "nama_singkat_lain": [],
+    "level": "provinsi",
+    "kode_lokal": "31",
+    "kode_kemendagri": "81",
+    "kode_bps": "81",
+    "provinsi_id": "6231",
+    "luas_wilayah_m2": 46133830000,
+    "ibu_kota": "Ambon",
+    "logo": null,
+    "tahun_berdiri": 1958,
+    "tahun_resmi": 1958,
+    "dasar_hukum": "UU Nomor 20 Tahun 1958"
+  },
+  {
+    "id": "6232",
+    "nama": "Maluku Utara",
+    "nama_singkat_lain": [
+      "Malut"
+    ],
+    "level": "provinsi",
+    "kode_lokal": "32",
+    "kode_kemendagri": "82",
+    "kode_bps": "82",
+    "provinsi_id": "6232",
+    "luas_wilayah_m2": 31465980000,
+    "ibu_kota": "Sofifi",
+    "logo": null,
+    "tahun_berdiri": 1999,
+    "tahun_resmi": 1999,
+    "dasar_hukum": "UU Nomor 46 Tahun 1999"
+  },
+  {
+    "id": "6233",
+    "nama": "Papua Barat Daya",
+    "nama_singkat_lain": [
+      "PBD"
+    ],
+    "level": "provinsi",
+    "kode_lokal": "33",
+    "kode_kemendagri": "96",
+    "kode_bps": "92",
+    "provinsi_id": "6233",
+    "luas_wilayah_m2": 39103060000,
+    "ibu_kota": "Sorong",
+    "logo": null,
+    "tahun_berdiri": 2022,
+    "tahun_resmi": 2022,
+    "dasar_hukum": "UU Nomor 29 Tahun 2022"
+  },
+  {
+    "id": "6234",
+    "nama": "Papua Barat",
+    "nama_singkat_lain": [
+      "Irian Jaya Barat"
+    ],
+    "level": "provinsi",
+    "kode_lokal": "34",
+    "kode_kemendagri": "92",
+    "kode_bps": "91",
+    "provinsi_id": "6234",
+    "luas_wilayah_m2": 60308590000,
+    "ibu_kota": "Manokwari",
+    "logo": null,
+    "tahun_berdiri": 1999,
+    "tahun_resmi": 1999,
+    "dasar_hukum": "UU Nomor 45 Tahun 1999"
+  },
+  {
+    "id": "6235",
+    "nama": "Papua Tengah",
+    "nama_singkat_lain": [],
+    "level": "provinsi",
+    "kode_lokal": "35",
+    "kode_kemendagri": "94",
+    "kode_bps": "96",
+    "provinsi_id": "6235",
+    "luas_wilayah_m2": 61079590000,
+    "ibu_kota": "Nabire",
+    "logo": null,
+    "tahun_berdiri": 2022,
+    "tahun_resmi": 2022,
+    "dasar_hukum": "UU Nomor 15 Tahun 2022"
+  },
+  {
+    "id": "6236",
+    "nama": "Papua Pegunungan",
+    "nama_singkat_lain": [],
+    "level": "provinsi",
+    "kode_lokal": "36",
+    "kode_kemendagri": "95",
+    "kode_bps": "97",
+    "provinsi_id": "6236",
+    "luas_wilayah_m2": 52508660000,
+    "ibu_kota": "Kabupaten Jayawijaya",
+    "logo": null,
+    "tahun_berdiri": 2022,
+    "tahun_resmi": 2022,
+    "dasar_hukum": "UU Nomor 16 Tahun 2022"
+  },
+  {
+    "id": "6237",
+    "nama": "Papua",
+    "nama_singkat_lain": [
+      "Irian Jaya",
+      "Irian Barat"
+    ],
+    "level": "provinsi",
+    "kode_lokal": "37",
+    "kode_kemendagri": "91",
+    "kode_bps": "94",
+    "provinsi_id": "6237",
+    "luas_wilayah_m2": 81383320000,
+    "ibu_kota": "Jayapura",
+    "logo": null,
+    "tahun_berdiri": 1969,
+    "tahun_resmi": 1969,
+    "dasar_hukum": "UU Nomor 12 Tahun 1969"
+  },
+  {
+    "id": "6238",
+    "nama": "Papua Selatan",
+    "nama_singkat_lain": [],
+    "level": "provinsi",
+    "kode_lokal": "38",
+    "kode_kemendagri": "93",
+    "kode_bps": "95",
+    "provinsi_id": "6238",
+    "luas_wilayah_m2": 117858970000,
+    "ibu_kota": "Merauke",
+    "logo": null,
+    "tahun_berdiri": 2022,
+    "tahun_resmi": 2022,
+    "dasar_hukum": "UU Nomor 14 Tahun 2022"
+  }
 ]

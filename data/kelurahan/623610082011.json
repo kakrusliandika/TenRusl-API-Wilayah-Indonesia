@@ -1,0 +1,122 @@
+[
+  {
+    "id": "6236100820113001",
+    "nama": "Paro",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "95.08.11.2001",
+    "kode_bps": null,
+    "provinsi_id": "6236",
+    "kabupaten_id": "62361008",
+    "kecamatan_id": "623610082011",
+    "kelurahan_id": "6236100820113001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99916"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6236100820113002",
+    "nama": "Lombrik",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "95.08.11.2002",
+    "kode_bps": null,
+    "provinsi_id": "6236",
+    "kabupaten_id": "62361008",
+    "kecamatan_id": "623610082011",
+    "kelurahan_id": "6236100820113002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99916"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6236100820113003",
+    "nama": "Animarem",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "95.08.11.2003",
+    "kode_bps": null,
+    "provinsi_id": "6236",
+    "kabupaten_id": "62361008",
+    "kecamatan_id": "623610082011",
+    "kelurahan_id": "6236100820113003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99916"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6236100820113004",
+    "nama": "Tawelma",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "95.08.11.2004",
+    "kode_bps": null,
+    "provinsi_id": "6236",
+    "kabupaten_id": "62361008",
+    "kecamatan_id": "623610082011",
+    "kelurahan_id": "6236100820113004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99916"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6236100820113005",
+    "nama": "Loaraba",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "95.08.11.2005",
+    "kode_bps": null,
+    "provinsi_id": "6236",
+    "kabupaten_id": "62361008",
+    "kecamatan_id": "623610082011",
+    "kelurahan_id": "6236100820113005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99916"
+    ],
+    "rukun_warga": null
+  }
+]

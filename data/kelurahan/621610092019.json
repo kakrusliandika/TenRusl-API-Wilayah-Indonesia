@@ -1,0 +1,176 @@
+[
+  {
+    "id": "6216100920193001",
+    "nama": "Mangli",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "35.09.19.1001",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161009",
+    "kecamatan_id": "621610092019",
+    "kelurahan_id": "6216100920193001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "68136"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216100920193002",
+    "nama": "Sempusari",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "35.09.19.1002",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161009",
+    "kecamatan_id": "621610092019",
+    "kelurahan_id": "6216100920193002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "68135"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216100920193003",
+    "nama": "Kebonagung",
+    "nama_singkat_lain": [
+      "Kebon Agung"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "35.09.19.1003",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161009",
+    "kecamatan_id": "621610092019",
+    "kelurahan_id": "6216100920193003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "68137"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216100920193004",
+    "nama": "Kaliwates",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "35.09.19.1004",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161009",
+    "kecamatan_id": "621610092019",
+    "kelurahan_id": "6216100920193004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "68133"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216100920193005",
+    "nama": "Jemberkidul",
+    "nama_singkat_lain": [
+      "Jember Kidul"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "35.09.19.1005",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161009",
+    "kecamatan_id": "621610092019",
+    "kelurahan_id": "6216100920193005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "68131"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216100920193006",
+    "nama": "Kepatihan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "35.09.19.1006",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161009",
+    "kecamatan_id": "621610092019",
+    "kelurahan_id": "6216100920193006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "68137"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216100920193007",
+    "nama": "Tegalbesar",
+    "nama_singkat_lain": [
+      "Tegal Besar"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "35.09.19.1007",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161009",
+    "kecamatan_id": "621610092019",
+    "kelurahan_id": "6216100920193007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "68132"
+    ],
+    "rukun_warga": null
+  }
+]

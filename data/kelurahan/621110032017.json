@@ -1,0 +1,174 @@
+[
+  {
+    "id": "6211100320173001",
+    "nama": "Curug Kulon",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "36.03.17.1001",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111003",
+    "kecamatan_id": "621110032017",
+    "kelurahan_id": "6211100320173001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "15810"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100320173002",
+    "nama": "Sukabakti",
+    "nama_singkat_lain": [
+      "Suka Bakti"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "36.03.17.1005",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111003",
+    "kecamatan_id": "621110032017",
+    "kelurahan_id": "6211100320173002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "15810"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100320173003",
+    "nama": "Binong",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "36.03.17.1006",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111003",
+    "kecamatan_id": "621110032017",
+    "kelurahan_id": "6211100320173003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "15810"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100320173004",
+    "nama": "Curug Wetan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "36.03.17.2002",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111003",
+    "kecamatan_id": "621110032017",
+    "kelurahan_id": "6211100320173004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "15810"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100320173005",
+    "nama": "Kadu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "36.03.17.2003",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111003",
+    "kecamatan_id": "621110032017",
+    "kelurahan_id": "6211100320173005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "15810"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100320173006",
+    "nama": "Kadu Jaya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "36.03.17.2004",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111003",
+    "kecamatan_id": "621110032017",
+    "kelurahan_id": "6211100320173006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "15810"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100320173007",
+    "nama": "Cukanggalih",
+    "nama_singkat_lain": [
+      "Cukang Galih"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "36.03.17.2010",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111003",
+    "kecamatan_id": "621110032017",
+    "kelurahan_id": "6211100320173007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "15810"
+    ],
+    "rukun_warga": null
+  }
+]

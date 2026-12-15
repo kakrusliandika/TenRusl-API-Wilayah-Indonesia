@@ -1,0 +1,122 @@
+[
+  {
+    "id": "6213102020043001",
+    "nama": "Warudoyong",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "32.72.04.1001",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131020",
+    "kecamatan_id": "621310202004",
+    "kelurahan_id": "6213102020043001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "43133"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213102020043002",
+    "nama": "Nyomplong",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "32.72.04.1002",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131020",
+    "kecamatan_id": "621310202004",
+    "kelurahan_id": "6213102020043002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "43131"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213102020043003",
+    "nama": "Dayeuhluhur",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "32.72.04.1003",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131020",
+    "kecamatan_id": "621310202004",
+    "kelurahan_id": "6213102020043003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "43134"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213102020043004",
+    "nama": "Sukakarya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "32.72.04.1004",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131020",
+    "kecamatan_id": "621310202004",
+    "kelurahan_id": "6213102020043004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "43135"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213102020043005",
+    "nama": "Benteng",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "32.72.04.1005",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131020",
+    "kecamatan_id": "621310202004",
+    "kelurahan_id": "6213102020043005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "43132"
+    ],
+    "rukun_warga": null
+  }
+]

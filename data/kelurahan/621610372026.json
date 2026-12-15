@@ -1,0 +1,148 @@
+[
+  {
+    "id": "6216103720263001",
+    "nama": "Mulyorejo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "35.78.26.1001",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161037",
+    "kecamatan_id": "621610372026",
+    "kelurahan_id": "6216103720263001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "60115"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103720263002",
+    "nama": "Manyar Sabrangan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "35.78.26.1002",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161037",
+    "kecamatan_id": "621610372026",
+    "kelurahan_id": "6216103720263002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "60116"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103720263003",
+    "nama": "Kejawaan Putih Tambak",
+    "nama_singkat_lain": [
+      "Kejawen Putih Tambak"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "35.78.26.1003",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161037",
+    "kecamatan_id": "621610372026",
+    "kelurahan_id": "6216103720263003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "60112"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103720263004",
+    "nama": "Kalisari",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "35.78.26.1004",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161037",
+    "kecamatan_id": "621610372026",
+    "kelurahan_id": "6216103720263004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "60112"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103720263005",
+    "nama": "Dukuh Sutorejo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "35.78.26.1005",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161037",
+    "kecamatan_id": "621610372026",
+    "kelurahan_id": "6216103720263005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "60113"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216103720263006",
+    "nama": "Kalijudan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "35.78.26.1006",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161037",
+    "kecamatan_id": "621610372026",
+    "kelurahan_id": "6216103720263006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "60114"
+    ],
+    "rukun_warga": null
+  }
+]

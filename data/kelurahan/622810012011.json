@@ -1,0 +1,172 @@
+[
+  {
+    "id": "6228100120113001",
+    "nama": "Polinggona",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "74.01.25.1001",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281001",
+    "kecamatan_id": "622810012011",
+    "kelurahan_id": "6228100120113001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93563"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100120113002",
+    "nama": "Puudongi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "74.01.25.2002",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281001",
+    "kecamatan_id": "622810012011",
+    "kelurahan_id": "6228100120113002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93563"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100120113003",
+    "nama": "Plasma Jaya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "74.01.25.2003",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281001",
+    "kecamatan_id": "622810012011",
+    "kelurahan_id": "6228100120113003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93563"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100120113004",
+    "nama": "Tanggeau",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "74.01.25.2004",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281001",
+    "kecamatan_id": "622810012011",
+    "kelurahan_id": "6228100120113004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93563"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100120113005",
+    "nama": "Wulonggere",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "74.01.25.2005",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281001",
+    "kecamatan_id": "622810012011",
+    "kelurahan_id": "6228100120113005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93563"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100120113006",
+    "nama": "Pondowae",
+    "nama_singkat_lain": [
+      "Pondouwaee"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "74.01.25.2006",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281001",
+    "kecamatan_id": "622810012011",
+    "kelurahan_id": "6228100120113006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93563"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100120113007",
+    "nama": "Lamondape",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "74.01.25.2007",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281001",
+    "kecamatan_id": "622810012011",
+    "kelurahan_id": "6228100120113007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93563"
+    ],
+    "rukun_warga": null
+  }
+]

@@ -1,0 +1,198 @@
+[
+  {
+    "id": "6223100220143001",
+    "nama": "Muara Jawa Ilir",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "64.02.14.1001",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231002",
+    "kecamatan_id": "622310022014",
+    "kelurahan_id": "6223100220143001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75263"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100220143002",
+    "nama": "Muara Jawa Tengah",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "64.02.14.1002",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231002",
+    "kecamatan_id": "622310022014",
+    "kelurahan_id": "6223100220143002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75264"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100220143003",
+    "nama": "Muara Jawa Ulu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "64.02.14.1003",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231002",
+    "kecamatan_id": "622310022014",
+    "kelurahan_id": "6223100220143003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75261"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100220143004",
+    "nama": "Teluk Dalam",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "64.02.14.1004",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231002",
+    "kecamatan_id": "622310022014",
+    "kelurahan_id": "6223100220143004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75262"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100220143005",
+    "nama": "Dondang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "64.02.14.1005",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231002",
+    "kecamatan_id": "622310022014",
+    "kelurahan_id": "6223100220143005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75265"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100220143006",
+    "nama": "Tama Pole",
+    "nama_singkat_lain": [
+      "Tamapole"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "64.02.14.1006",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231002",
+    "kecamatan_id": "622310022014",
+    "kelurahan_id": "6223100220143006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75266"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100220143007",
+    "nama": "Muara Kembang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "64.02.14.1007",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231002",
+    "kecamatan_id": "622310022014",
+    "kelurahan_id": "6223100220143007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75267"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100220143008",
+    "nama": "Muara Jawa",
+    "nama_singkat_lain": [
+      "Muara Jawa Pesisir"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "64.02.14.1008",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231002",
+    "kecamatan_id": "622310022014",
+    "kelurahan_id": "6223100220143008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75263"
+    ],
+    "rukun_warga": null
+  }
+]

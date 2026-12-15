@@ -1,0 +1,122 @@
+[
+  {
+    "id": "6234100220013001",
+    "nama": "Fak Fak Selatan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "92.03.01.1001",
+    "kode_bps": null,
+    "provinsi_id": "6234",
+    "kabupaten_id": "62341002",
+    "kecamatan_id": "623410022001",
+    "kelurahan_id": "6234100220013001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98011"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6234100220013002",
+    "nama": "Fak Fak Utara",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "92.03.01.1002",
+    "kode_bps": null,
+    "provinsi_id": "6234",
+    "kabupaten_id": "62341002",
+    "kecamatan_id": "623410022001",
+    "kelurahan_id": "6234100220013002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98011"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6234100220013003",
+    "nama": "Gewerpe",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "92.03.01.2007",
+    "kode_bps": null,
+    "provinsi_id": "6234",
+    "kabupaten_id": "62341002",
+    "kecamatan_id": "623410022001",
+    "kelurahan_id": "6234100220013003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98011"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6234100220013004",
+    "nama": "Lusi Peri",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "92.03.01.2011",
+    "kode_bps": null,
+    "provinsi_id": "6234",
+    "kabupaten_id": "62341002",
+    "kecamatan_id": "623410022001",
+    "kelurahan_id": "6234100220013004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98011"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6234100220013005",
+    "nama": "Wrikapal",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "92.03.01.2012",
+    "kode_bps": null,
+    "provinsi_id": "6234",
+    "kabupaten_id": "62341002",
+    "kecamatan_id": "623410022001",
+    "kelurahan_id": "6234100220013005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98011"
+    ],
+    "rukun_warga": null
+  }
+]

@@ -1,0 +1,148 @@
+[
+  {
+    "id": "6230100420023001",
+    "nama": "Beo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "71.04.02.1005",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301004",
+    "kecamatan_id": "623010042002",
+    "kelurahan_id": "6230100420023001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95876"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230100420023002",
+    "nama": "Beo Timur",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "71.04.02.1017",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301004",
+    "kecamatan_id": "623010042002",
+    "kelurahan_id": "6230100420023002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95876"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230100420023003",
+    "nama": "Beo Barat",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "71.04.02.1018",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301004",
+    "kecamatan_id": "623010042002",
+    "kelurahan_id": "6230100420023003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95876"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230100420023004",
+    "nama": "Bantik",
+    "nama_singkat_lain": [
+      "Beo Bantik"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "71.04.02.2011",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301004",
+    "kecamatan_id": "623010042002",
+    "kelurahan_id": "6230100420023004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95876"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230100420023005",
+    "nama": "Bengel",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "71.04.02.2019",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301004",
+    "kecamatan_id": "623010042002",
+    "kelurahan_id": "6230100420023005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95876"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6230100420023006",
+    "nama": "Bantik Lama",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "71.04.02.2020",
+    "kode_bps": null,
+    "provinsi_id": "6230",
+    "kabupaten_id": "62301004",
+    "kecamatan_id": "623010042002",
+    "kelurahan_id": "6230100420023006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "95876"
+    ],
+    "rukun_warga": null
+  }
+]

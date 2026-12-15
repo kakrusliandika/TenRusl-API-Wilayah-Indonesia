@@ -1,68 +1,45 @@
-# ============================================
-# TenRusl API - Fly.io Configuration
-# ============================================
-# Deploy menggunakan: fly deploy
-# ============================================
-
+# TenRusl — Fly.io. Change app name to your existing unique application.
+# Build with --build-arg TENRUSL_DATA_VERSION=<approved-version> and
+# --build-arg TENRUSL_RELEASE_CHECKSUM_SHA256=<approved-digest>, or deploy a
+# separately verified immutable image. Supply the matching digest at runtime.
 app = "tenrusl-api"
 primary_region = "sin"
 kill_signal = "SIGTERM"
-kill_timeout = "5s"
+kill_timeout = "15s"
 
 [build]
   dockerfile = "Dockerfile"
-  target = "production"
 
 [env]
   PORT = "3000"
-  TENRUSL_VERSION = "1.0.1"
-  TENRUSL_DATA_VERSION = "v1.0.1"
-  TENRUSL_DATA_DIR = "./public/data/v1.0.1"
-  TENRUSL_CACHE_ENABLED = "true"
-  TENRUSL_CACHE_TTL = "3600"
+  NODE_ENV = "production"
+  TENRUSL_CACHE_MAX_BYTES = "33554432"
+  TENRUSL_RATE_LIMIT_ENABLED = "true"
 
 [http_service]
   internal_port = 3000
   force_https = true
-  auto_stop_machines = true
+  auto_stop_machines = "stop"
   auto_start_machines = true
   min_machines_running = 0
 
   [http_service.concurrency]
-    type = "connections"
-    hard_limit = 250
-    soft_limit = 200
+    type = "requests"
+    soft_limit = 20
+    hard_limit = 40
 
+  [[http_service.checks]]
+    method = "GET"
+    path = "/api/v1/health"
+    interval = "30s"
+    timeout = "5s"
+    grace_period = "30s"
+
+# Initial allocation, not a measured production memory requirement.
 [[vm]]
   cpu_kind = "shared"
   cpus = 1
-  memory_mb = 256
-
-[[services]]
-  internal_port = 3000
-  protocol = "tcp"
-
-  [services.concurrency]
-    type = "connections"
-    hard_limit = 250
-    soft_limit = 200
-
-  [[services.ports]]
-    handlers = ["http"]
-    port = 80
-    force_https = true
-
-  [[services.ports]]
-    handlers = ["tls", "http"]
-    port = 443
-
-[checks]
-  [checks.api]
-    grace_period = "5s"
-    interval = "10s"
-    method = "GET"
-    timeout = "2s"
-    path = "/api/v1/health"
+  memory = "512mb"
 
 [deploy]
   strategy = "rolling"

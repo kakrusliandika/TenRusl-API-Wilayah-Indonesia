@@ -1,0 +1,148 @@
+[
+  {
+    "id": "6209100720063001",
+    "nama": "Selindung",
+    "nama_singkat_lain": [
+      "Selindung Lama"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "19.71.06.1001",
+    "kode_bps": null,
+    "provinsi_id": "6209",
+    "kabupaten_id": "62091007",
+    "kecamatan_id": "620910072006",
+    "kelurahan_id": "6209100720063001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "33117"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6209100720063002",
+    "nama": "Selindung Baru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "19.71.06.1002",
+    "kode_bps": null,
+    "provinsi_id": "6209",
+    "kabupaten_id": "62091007",
+    "kecamatan_id": "620910072006",
+    "kelurahan_id": "6209100720063002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "33117"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6209100720063003",
+    "nama": "Gabek Satu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "19.71.06.1003",
+    "kode_bps": null,
+    "provinsi_id": "6209",
+    "kabupaten_id": "62091007",
+    "kecamatan_id": "620910072006",
+    "kelurahan_id": "6209100720063003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "33118"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6209100720063004",
+    "nama": "Gabek Dua",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "19.71.06.1004",
+    "kode_bps": null,
+    "provinsi_id": "6209",
+    "kabupaten_id": "62091007",
+    "kecamatan_id": "620910072006",
+    "kelurahan_id": "6209100720063004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "33116"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6209100720063005",
+    "nama": "Air Salemba",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "19.71.06.1005",
+    "kode_bps": null,
+    "provinsi_id": "6209",
+    "kabupaten_id": "62091007",
+    "kecamatan_id": "620910072006",
+    "kelurahan_id": "6209100720063005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "33111"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6209100720063006",
+    "nama": "Jerambah Gantung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "19.71.06.1006",
+    "kode_bps": null,
+    "provinsi_id": "6209",
+    "kabupaten_id": "62091007",
+    "kecamatan_id": "620910072006",
+    "kelurahan_id": "6209100720063006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "33119"
+    ],
+    "rukun_warga": null
+  }
+]

@@ -1,0 +1,372 @@
+[
+  {
+    "id": "6207100320133001",
+    "nama": "Kota Lekat",
+    "nama_singkat_lain": [
+      "Kota Lekat Ilir"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "17.03.19.2001",
+    "kode_bps": null,
+    "provinsi_id": "6207",
+    "kabupaten_id": "62071003",
+    "kecamatan_id": "620710032013",
+    "kelurahan_id": "6207100320133001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "38374"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6207100320133002",
+    "nama": "Padang Bendar",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "17.03.19.2002",
+    "kode_bps": null,
+    "provinsi_id": "6207",
+    "kabupaten_id": "62071003",
+    "kecamatan_id": "620710032013",
+    "kelurahan_id": "6207100320133002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "38374"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6207100320133003",
+    "nama": "Taba Padang Rejang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "17.03.19.2003",
+    "kode_bps": null,
+    "provinsi_id": "6207",
+    "kabupaten_id": "62071003",
+    "kecamatan_id": "620710032013",
+    "kelurahan_id": "6207100320133003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "38374"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6207100320133004",
+    "nama": "Taba Padang Kol",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "17.03.19.2004",
+    "kode_bps": null,
+    "provinsi_id": "6207",
+    "kabupaten_id": "62071003",
+    "kecamatan_id": "620710032013",
+    "kelurahan_id": "6207100320133004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "38374"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6207100320133005",
+    "nama": "Air Banai",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "17.03.19.2005",
+    "kode_bps": null,
+    "provinsi_id": "6207",
+    "kabupaten_id": "62071003",
+    "kecamatan_id": "620710032013",
+    "kelurahan_id": "6207100320133005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "38374"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6207100320133006",
+    "nama": "Batu Raja Rejang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "17.03.19.2006",
+    "kode_bps": null,
+    "provinsi_id": "6207",
+    "kabupaten_id": "62071003",
+    "kecamatan_id": "620710032013",
+    "kelurahan_id": "6207100320133006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "38374"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6207100320133007",
+    "nama": "Batu Raja Kol",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "17.03.19.2007",
+    "kode_bps": null,
+    "provinsi_id": "6207",
+    "kabupaten_id": "62071003",
+    "kecamatan_id": "620710032013",
+    "kelurahan_id": "6207100320133007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "38374"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6207100320133008",
+    "nama": "Batu Layang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "17.03.19.2008",
+    "kode_bps": null,
+    "provinsi_id": "6207",
+    "kabupaten_id": "62071003",
+    "kecamatan_id": "620710032013",
+    "kelurahan_id": "6207100320133008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "38374"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6207100320133009",
+    "nama": "Batu Roto",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "17.03.19.2009",
+    "kode_bps": null,
+    "provinsi_id": "6207",
+    "kabupaten_id": "62071003",
+    "kecamatan_id": "620710032013",
+    "kelurahan_id": "6207100320133009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "38374"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6207100320133010",
+    "nama": "Air Ba'us I",
+    "nama_singkat_lain": [
+      "Air Baus I"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "17.03.19.2010",
+    "kode_bps": null,
+    "provinsi_id": "6207",
+    "kabupaten_id": "62071003",
+    "kecamatan_id": "620710032013",
+    "kelurahan_id": "6207100320133010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "38374"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6207100320133011",
+    "nama": "Air Ba'us II",
+    "nama_singkat_lain": [
+      "Air Baus II"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "17.03.19.2011",
+    "kode_bps": null,
+    "provinsi_id": "6207",
+    "kabupaten_id": "62071003",
+    "kecamatan_id": "620710032013",
+    "kelurahan_id": "6207100320133011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "38374"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6207100320133012",
+    "nama": "Pematang Balam",
+    "nama_singkat_lain": [
+      "Pematang Dalam"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "17.03.19.2012",
+    "kode_bps": null,
+    "provinsi_id": "6207",
+    "kabupaten_id": "62071003",
+    "kecamatan_id": "620710032013",
+    "kelurahan_id": "6207100320133012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "38374"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6207100320133013",
+    "nama": "Talang Rendah",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3013",
+    "kode_kemendagri": "17.03.19.2013",
+    "kode_bps": null,
+    "provinsi_id": "6207",
+    "kabupaten_id": "62071003",
+    "kecamatan_id": "620710032013",
+    "kelurahan_id": "6207100320133013",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "38374"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6207100320133014",
+    "nama": "Sumber Rejo",
+    "nama_singkat_lain": [
+      "Sumberejo"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3014",
+    "kode_kemendagri": "17.03.19.2014",
+    "kode_bps": null,
+    "provinsi_id": "6207",
+    "kabupaten_id": "62071003",
+    "kecamatan_id": "620710032013",
+    "kelurahan_id": "6207100320133014",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "38374"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6207100320133015",
+    "nama": "Kota Lekat Mudik",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3015",
+    "kode_kemendagri": "17.03.19.2015",
+    "kode_bps": null,
+    "provinsi_id": "6207",
+    "kabupaten_id": "62071003",
+    "kecamatan_id": "620710032013",
+    "kelurahan_id": "6207100320133015",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "38374"
+    ],
+    "rukun_warga": null
+  }
+]

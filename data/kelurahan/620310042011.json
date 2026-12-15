@@ -1,0 +1,50 @@
+[
+  {
+    "id": "6203100420113001",
+    "nama": "Atar",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "13.04.11.2001",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031004",
+    "kecamatan_id": "620310042011",
+    "kelurahan_id": "6203100420113001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "27282"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100420113002",
+    "nama": "Padang Ganting",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "nagari",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "13.04.11.2002",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031004",
+    "kecamatan_id": "620310042011",
+    "kelurahan_id": "6203100420113002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "27282"
+    ],
+    "rukun_warga": null
+  }
+]

@@ -1,0 +1,387 @@
+[
+  {
+    "id": "6215100420153001",
+    "nama": "Bangunkerto",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kalurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "34.04.15.2001",
+    "kode_bps": null,
+    "provinsi_id": "6215",
+    "kabupaten_id": "62151004",
+    "kecamatan_id": "621510042015",
+    "kelurahan_id": "6215100420153001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "55551"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6215100420153002",
+    "nama": "Donokerto",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kalurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "34.04.15.2002",
+    "kode_bps": "3404150002",
+    "provinsi_id": "6215",
+    "kabupaten_id": "62151004",
+    "kecamatan_id": "621510042015",
+    "kelurahan_id": "6215100420153002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "55551"
+    ],
+    "rukun_warga": [
+      {
+        "id": "6215100420153002:rw:01",
+        "kelurahan_id": "6215100420153002",
+        "nomor": "01",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-only-34-04-15-2002-candidate",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6215100420153002:rw:02",
+        "kelurahan_id": "6215100420153002",
+        "nomor": "02",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-only-34-04-15-2002-candidate",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6215100420153002:rw:03",
+        "kelurahan_id": "6215100420153002",
+        "nomor": "03",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-only-34-04-15-2002-candidate",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6215100420153002:rw:05",
+        "kelurahan_id": "6215100420153002",
+        "nomor": "05",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-only-34-04-15-2002-candidate",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6215100420153002:rw:06",
+        "kelurahan_id": "6215100420153002",
+        "nomor": "06",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-only-34-04-15-2002-candidate",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6215100420153002:rw:07",
+        "kelurahan_id": "6215100420153002",
+        "nomor": "07",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-only-34-04-15-2002-candidate",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6215100420153002:rw:08",
+        "kelurahan_id": "6215100420153002",
+        "nomor": "08",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-only-34-04-15-2002-candidate",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6215100420153002:rw:10",
+        "kelurahan_id": "6215100420153002",
+        "nomor": "10",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-only-34-04-15-2002-candidate",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6215100420153002:rw:11",
+        "kelurahan_id": "6215100420153002",
+        "nomor": "11",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-only-34-04-15-2002-candidate",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6215100420153002:rw:12",
+        "kelurahan_id": "6215100420153002",
+        "nomor": "12",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-only-34-04-15-2002-candidate",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6215100420153002:rw:13",
+        "kelurahan_id": "6215100420153002",
+        "nomor": "13",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-only-34-04-15-2002-candidate",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6215100420153002:rw:14",
+        "kelurahan_id": "6215100420153002",
+        "nomor": "14",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-only-34-04-15-2002-candidate",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6215100420153002:rw:15",
+        "kelurahan_id": "6215100420153002",
+        "nomor": "15",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-only-34-04-15-2002-candidate",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6215100420153002:rw:16",
+        "kelurahan_id": "6215100420153002",
+        "nomor": "16",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-only-34-04-15-2002-candidate",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6215100420153002:rw:17",
+        "kelurahan_id": "6215100420153002",
+        "nomor": "17",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-only-34-04-15-2002-candidate",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6215100420153002:rw:18",
+        "kelurahan_id": "6215100420153002",
+        "nomor": "18",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-only-34-04-15-2002-candidate",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6215100420153002:rw:19",
+        "kelurahan_id": "6215100420153002",
+        "nomor": "19",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-only-34-04-15-2002-candidate",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6215100420153002:rw:20",
+        "kelurahan_id": "6215100420153002",
+        "nomor": "20",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-only-34-04-15-2002-candidate",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6215100420153002:rw:21",
+        "kelurahan_id": "6215100420153002",
+        "nomor": "21",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-only-34-04-15-2002-candidate",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6215100420153002:rw:22",
+        "kelurahan_id": "6215100420153002",
+        "nomor": "22",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-only-34-04-15-2002-candidate",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6215100420153002:rw:23",
+        "kelurahan_id": "6215100420153002",
+        "nomor": "23",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-only-34-04-15-2002-candidate",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6215100420153002:rw:24",
+        "kelurahan_id": "6215100420153002",
+        "nomor": "24",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-only-34-04-15-2002-candidate",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6215100420153002:rw:25",
+        "kelurahan_id": "6215100420153002",
+        "nomor": "25",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-only-34-04-15-2002-candidate",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6215100420153002:rw:26",
+        "kelurahan_id": "6215100420153002",
+        "nomor": "26",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-only-34-04-15-2002-candidate",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6215100420153002:rw:27",
+        "kelurahan_id": "6215100420153002",
+        "nomor": "27",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-only-34-04-15-2002-candidate",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6215100420153002:rw:28",
+        "kelurahan_id": "6215100420153002",
+        "nomor": "28",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-only-34-04-15-2002-candidate",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6215100420153002:rw:29",
+        "kelurahan_id": "6215100420153002",
+        "nomor": "29",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-only-34-04-15-2002-candidate",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6215100420153002:rw:30",
+        "kelurahan_id": "6215100420153002",
+        "nomor": "30",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-only-34-04-15-2002-candidate",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6215100420153002:rw:31",
+        "kelurahan_id": "6215100420153002",
+        "nomor": "31",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-only-34-04-15-2002-candidate",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6215100420153002:rw:32",
+        "kelurahan_id": "6215100420153002",
+        "nomor": "32",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-only-34-04-15-2002-candidate",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6215100420153002:rw:33",
+        "kelurahan_id": "6215100420153002",
+        "nomor": "33",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-only-34-04-15-2002-candidate",
+        "rukun_tetangga": null
+      },
+      {
+        "id": "6215100420153002:rw:34",
+        "kelurahan_id": "6215100420153002",
+        "nomor": "34",
+        "jenis": "rw",
+        "nama": null,
+        "source_id": "rw-only-34-04-15-2002-candidate",
+        "rukun_tetangga": null
+      }
+    ]
+  },
+  {
+    "id": "6215100420153003",
+    "nama": "Girikerto",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kalurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "34.04.15.2003",
+    "kode_bps": null,
+    "provinsi_id": "6215",
+    "kabupaten_id": "62151004",
+    "kecamatan_id": "621510042015",
+    "kelurahan_id": "6215100420153003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "55551"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6215100420153004",
+    "nama": "Wonokerto",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kalurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "34.04.15.2004",
+    "kode_bps": null,
+    "provinsi_id": "6215",
+    "kabupaten_id": "62151004",
+    "kecamatan_id": "621510042015",
+    "kelurahan_id": "6215100420153004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "55551"
+    ],
+    "rukun_warga": null
+  }
+]

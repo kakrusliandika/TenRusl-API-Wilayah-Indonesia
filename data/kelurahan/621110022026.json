@@ -1,0 +1,222 @@
+[
+  {
+    "id": "6211100220263001",
+    "nama": "Panyaungan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "36.02.26.2001",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111002",
+    "kecamatan_id": "621110022026",
+    "kelurahan_id": "6211100220263001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42392"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100220263002",
+    "nama": "Cihara",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "36.02.26.2002",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111002",
+    "kecamatan_id": "621110022026",
+    "kelurahan_id": "6211100220263002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42392"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100220263003",
+    "nama": "Ciparahu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "36.02.26.2003",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111002",
+    "kecamatan_id": "621110022026",
+    "kelurahan_id": "6211100220263003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42392"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100220263004",
+    "nama": "Pondokpanjang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "36.02.26.2004",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111002",
+    "kecamatan_id": "621110022026",
+    "kelurahan_id": "6211100220263004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42392"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100220263005",
+    "nama": "Citeupuseun",
+    "nama_singkat_lain": [
+      "Citepuseun"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "36.02.26.2005",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111002",
+    "kecamatan_id": "621110022026",
+    "kelurahan_id": "6211100220263005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42392"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100220263006",
+    "nama": "Lebakpeundeuy",
+    "nama_singkat_lain": [
+      "Lebak Peundeuy"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "36.02.26.2006",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111002",
+    "kecamatan_id": "621110022026",
+    "kelurahan_id": "6211100220263006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42392"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100220263007",
+    "nama": "Mekarsari",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "36.02.26.2007",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111002",
+    "kecamatan_id": "621110022026",
+    "kelurahan_id": "6211100220263007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42392"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100220263008",
+    "nama": "Karangkamulyan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "36.02.26.2008",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111002",
+    "kecamatan_id": "621110022026",
+    "kelurahan_id": "6211100220263008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42392"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100220263009",
+    "nama": "Barunai",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "36.02.26.2009",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111002",
+    "kecamatan_id": "621110022026",
+    "kelurahan_id": "6211100220263009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42392"
+    ],
+    "rukun_warga": null
+  }
+]

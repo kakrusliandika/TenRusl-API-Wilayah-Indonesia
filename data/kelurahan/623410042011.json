@@ -1,0 +1,74 @@
+[
+  {
+    "id": "6234100420113001",
+    "nama": "Waprak",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "92.07.11.2001",
+    "kode_bps": null,
+    "provinsi_id": "6234",
+    "kabupaten_id": "62341004",
+    "kecamatan_id": "623410042011",
+    "kelurahan_id": "6234100420113001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98332"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6234100420113002",
+    "nama": "Yomber",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "92.07.11.2002",
+    "kode_bps": null,
+    "provinsi_id": "6234",
+    "kabupaten_id": "62341004",
+    "kecamatan_id": "623410042011",
+    "kelurahan_id": "6234100420113002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98332"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6234100420113003",
+    "nama": "Syeiwar",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "92.07.11.2003",
+    "kode_bps": null,
+    "provinsi_id": "6234",
+    "kabupaten_id": "62341004",
+    "kecamatan_id": "623410042011",
+    "kelurahan_id": "6234100420113003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "98332"
+    ],
+    "rukun_warga": null
+  }
+]

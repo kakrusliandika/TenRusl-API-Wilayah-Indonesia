@@ -1,0 +1,1126 @@
+[
+  {
+    "id": "6201100320013001",
+    "nama": "Alue Luddin Sa",
+    "nama_singkat_lain": [
+      "Alur Ludin I / Satu"
+    ],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "11.03.01.2001",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011003",
+    "kecamatan_id": "620110032001",
+    "kelurahan_id": "6201100320013001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24455"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100320013002",
+    "nama": "Alue Luddin Dua",
+    "nama_singkat_lain": [
+      "Alur Ludin II / Dua"
+    ],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "11.03.01.2002",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011003",
+    "kecamatan_id": "620110032001",
+    "kelurahan_id": "6201100320013002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24455"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100320013003",
+    "nama": "Alue Dalam",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "11.03.01.2003",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011003",
+    "kecamatan_id": "620110032001",
+    "kelurahan_id": "6201100320013003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24455"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100320013004",
+    "nama": "Dama Pulo Sa",
+    "nama_singkat_lain": [
+      "Dama Pulo I"
+    ],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "11.03.01.2004",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011003",
+    "kecamatan_id": "620110032001",
+    "kelurahan_id": "6201100320013004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24455"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100320013005",
+    "nama": "Dama Pulo Dua",
+    "nama_singkat_lain": [
+      "Dama Polo II"
+    ],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "11.03.01.2005",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011003",
+    "kecamatan_id": "620110032001",
+    "kelurahan_id": "6201100320013005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24455"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100320013006",
+    "nama": "Buket Kulam",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "11.03.01.2006",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011003",
+    "kecamatan_id": "620110032001",
+    "kelurahan_id": "6201100320013006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24455"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100320013007",
+    "nama": "Seuneubok Teungoh",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "11.03.01.2007",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011003",
+    "kecamatan_id": "620110032001",
+    "kelurahan_id": "6201100320013007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24455"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100320013008",
+    "nama": "Jungka Gajah",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "11.03.01.2008",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011003",
+    "kecamatan_id": "620110032001",
+    "kelurahan_id": "6201100320013008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24455"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100320013009",
+    "nama": "Seuneubok Simpang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "11.03.01.2009",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011003",
+    "kecamatan_id": "620110032001",
+    "kelurahan_id": "6201100320013009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24455"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100320013010",
+    "nama": "Matang Pineung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "11.03.01.2010",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011003",
+    "kecamatan_id": "620110032001",
+    "kelurahan_id": "6201100320013010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24455"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100320013011",
+    "nama": "Lhok Geulumpang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "11.03.01.2011",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011003",
+    "kecamatan_id": "620110032001",
+    "kelurahan_id": "6201100320013011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24455"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100320013012",
+    "nama": "Blang Buket",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "11.03.01.2012",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011003",
+    "kecamatan_id": "620110032001",
+    "kelurahan_id": "6201100320013012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24455"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100320013013",
+    "nama": "Meunasah Keutapang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3013",
+    "kode_kemendagri": "11.03.01.2013",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011003",
+    "kecamatan_id": "620110032001",
+    "kelurahan_id": "6201100320013013",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24455"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100320013014",
+    "nama": "Buket Rumia/Rumiya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3014",
+    "kode_kemendagri": "11.03.01.2014",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011003",
+    "kecamatan_id": "620110032001",
+    "kelurahan_id": "6201100320013014",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24455"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100320013015",
+    "nama": "Alue Gadeng",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3015",
+    "kode_kemendagri": "11.03.01.2015",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011003",
+    "kecamatan_id": "620110032001",
+    "kelurahan_id": "6201100320013015",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24455"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100320013016",
+    "nama": "Kapai Baro",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3016",
+    "kode_kemendagri": "11.03.01.2016",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011003",
+    "kecamatan_id": "620110032001",
+    "kelurahan_id": "6201100320013016",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24455"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100320013017",
+    "nama": "Seuneubok Tuha Sa",
+    "nama_singkat_lain": [
+      "Seuneubok Tuha I"
+    ],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3017",
+    "kode_kemendagri": "11.03.01.2017",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011003",
+    "kecamatan_id": "620110032001",
+    "kelurahan_id": "6201100320013017",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24455"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100320013018",
+    "nama": "Seuneubok Tuha Dua",
+    "nama_singkat_lain": [
+      "Seuneubok Tuha II"
+    ],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3018",
+    "kode_kemendagri": "11.03.01.2018",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011003",
+    "kecamatan_id": "620110032001",
+    "kelurahan_id": "6201100320013018",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24455"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100320013019",
+    "nama": "Seuneubok Buloh",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3019",
+    "kode_kemendagri": "11.03.01.2019",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011003",
+    "kecamatan_id": "620110032001",
+    "kelurahan_id": "6201100320013019",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24455"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100320013020",
+    "nama": "Gaseh Sayang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3020",
+    "kode_kemendagri": "11.03.01.2020",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011003",
+    "kecamatan_id": "620110032001",
+    "kelurahan_id": "6201100320013020",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24455"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100320013021",
+    "nama": "Alue Lhok",
+    "nama_singkat_lain": [
+      "Alur Lhok"
+    ],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3021",
+    "kode_kemendagri": "11.03.01.2021",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011003",
+    "kecamatan_id": "620110032001",
+    "kelurahan_id": "6201100320013021",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24455"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100320013022",
+    "nama": "Trieng Gadeng",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3022",
+    "kode_kemendagri": "11.03.01.2022",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011003",
+    "kecamatan_id": "620110032001",
+    "kelurahan_id": "6201100320013022",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24455"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100320013023",
+    "nama": "Grong-Grong",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3023",
+    "kode_kemendagri": "11.03.01.2023",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011003",
+    "kecamatan_id": "620110032001",
+    "kelurahan_id": "6201100320013023",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24455"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100320013024",
+    "nama": "Matang Geuto",
+    "nama_singkat_lain": [
+      "Matang Geutou"
+    ],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3024",
+    "kode_kemendagri": "11.03.01.2024",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011003",
+    "kecamatan_id": "620110032001",
+    "kelurahan_id": "6201100320013024",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24455"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100320013025",
+    "nama": "Alue Merbo",
+    "nama_singkat_lain": [
+      "Alur Merbo"
+    ],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3025",
+    "kode_kemendagri": "11.03.01.2025",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011003",
+    "kecamatan_id": "620110032001",
+    "kelurahan_id": "6201100320013025",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24455"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100320013026",
+    "nama": "Buket Raya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3026",
+    "kode_kemendagri": "11.03.01.2026",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011003",
+    "kecamatan_id": "620110032001",
+    "kelurahan_id": "6201100320013026",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24455"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100320013027",
+    "nama": "Gampong Keude",
+    "nama_singkat_lain": [
+      "Kampung Keude"
+    ],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3027",
+    "kode_kemendagri": "11.03.01.2027",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011003",
+    "kecamatan_id": "620110032001",
+    "kelurahan_id": "6201100320013027",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24455"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100320013028",
+    "nama": "Peukan Idi Cut",
+    "nama_singkat_lain": [
+      "Keude Idi Cut"
+    ],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3028",
+    "kode_kemendagri": "11.03.01.2028",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011003",
+    "kecamatan_id": "620110032001",
+    "kelurahan_id": "6201100320013028",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24455"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100320013029",
+    "nama": "Gampong Beunot",
+    "nama_singkat_lain": [
+      "Kampung Beunot"
+    ],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3029",
+    "kode_kemendagri": "11.03.01.2029",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011003",
+    "kecamatan_id": "620110032001",
+    "kelurahan_id": "6201100320013029",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24455"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100320013030",
+    "nama": "Seuneubok Baroh",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3030",
+    "kode_kemendagri": "11.03.01.2030",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011003",
+    "kecamatan_id": "620110032001",
+    "kelurahan_id": "6201100320013030",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24455"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100320013031",
+    "nama": "Teupin Drum",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3031",
+    "kode_kemendagri": "11.03.01.2031",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011003",
+    "kecamatan_id": "620110032001",
+    "kelurahan_id": "6201100320013031",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24455"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100320013032",
+    "nama": "Kuala Idi Cut",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3032",
+    "kode_kemendagri": "11.03.01.2032",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011003",
+    "kecamatan_id": "620110032001",
+    "kelurahan_id": "6201100320013032",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24455"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100320013033",
+    "nama": "Seuneubok Aceh",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3033",
+    "kode_kemendagri": "11.03.01.2034",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011003",
+    "kecamatan_id": "620110032001",
+    "kelurahan_id": "6201100320013033",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24455"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100320013034",
+    "nama": "Gampong Baro",
+    "nama_singkat_lain": [
+      "Kampung Baro"
+    ],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3034",
+    "kode_kemendagri": "11.03.01.2035",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011003",
+    "kecamatan_id": "620110032001",
+    "kelurahan_id": "6201100320013034",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24455"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100320013035",
+    "nama": "Bagok Panah Sa",
+    "nama_singkat_lain": [
+      "Bagok Panah I"
+    ],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3035",
+    "kode_kemendagri": "11.03.01.2036",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011003",
+    "kecamatan_id": "620110032001",
+    "kelurahan_id": "6201100320013035",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24455"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100320013036",
+    "nama": "Bagok Panah Dua",
+    "nama_singkat_lain": [
+      "Bagok Panah II"
+    ],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3036",
+    "kode_kemendagri": "11.03.01.2037",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011003",
+    "kecamatan_id": "620110032001",
+    "kelurahan_id": "6201100320013036",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24455"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100320013037",
+    "nama": "Bagok Panah Lhee",
+    "nama_singkat_lain": [
+      "Bagok Panah III"
+    ],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3037",
+    "kode_kemendagri": "11.03.01.2038",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011003",
+    "kecamatan_id": "620110032001",
+    "kelurahan_id": "6201100320013037",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24455"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100320013038",
+    "nama": "Bagok Panah Peut",
+    "nama_singkat_lain": [
+      "Bagok Panah IV"
+    ],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3038",
+    "kode_kemendagri": "11.03.01.2039",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011003",
+    "kecamatan_id": "620110032001",
+    "kelurahan_id": "6201100320013038",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24455"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100320013039",
+    "nama": "Buket Tualang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3039",
+    "kode_kemendagri": "11.03.01.2040",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011003",
+    "kecamatan_id": "620110032001",
+    "kelurahan_id": "6201100320013039",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24455"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100320013040",
+    "nama": "Keumuneng Sa",
+    "nama_singkat_lain": [
+      "Kemuning I"
+    ],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3040",
+    "kode_kemendagri": "11.03.01.2041",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011003",
+    "kecamatan_id": "620110032001",
+    "kelurahan_id": "6201100320013040",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24455"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100320013041",
+    "nama": "Keumuneng Dua",
+    "nama_singkat_lain": [
+      "Kemuning II"
+    ],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3041",
+    "kode_kemendagri": "11.03.01.2042",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011003",
+    "kecamatan_id": "620110032001",
+    "kelurahan_id": "6201100320013041",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24455"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100320013042",
+    "nama": "Keumuneng Lhee",
+    "nama_singkat_lain": [
+      "Kemuning III"
+    ],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3042",
+    "kode_kemendagri": "11.03.01.2043",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011003",
+    "kecamatan_id": "620110032001",
+    "kelurahan_id": "6201100320013042",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24455"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100320013043",
+    "nama": "Keumuneng Peut",
+    "nama_singkat_lain": [
+      "Kemuning IV"
+    ],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3043",
+    "kode_kemendagri": "11.03.01.2044",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011003",
+    "kecamatan_id": "620110032001",
+    "kelurahan_id": "6201100320013043",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24455"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100320013044",
+    "nama": "Keumuneng Limong",
+    "nama_singkat_lain": [
+      "Kemuning V"
+    ],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3044",
+    "kode_kemendagri": "11.03.01.2045",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011003",
+    "kecamatan_id": "620110032001",
+    "kelurahan_id": "6201100320013044",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24455"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6201100320013045",
+    "nama": "Meunasah Blang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "gampong",
+    "kode_lokal": "3045",
+    "kode_kemendagri": "11.03.01.2046",
+    "kode_bps": null,
+    "provinsi_id": "6201",
+    "kabupaten_id": "62011003",
+    "kecamatan_id": "620110032001",
+    "kelurahan_id": "6201100320013045",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "24455"
+    ],
+    "rukun_warga": null
+  }
+]

@@ -1,0 +1,180 @@
+[
+  {
+    "id": "6220101320023001",
+    "nama": "Paritmayor",
+    "nama_singkat_lain": [
+      "Parit Mayor"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "61.71.02.1001",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201013",
+    "kecamatan_id": "622010132002",
+    "kelurahan_id": "6220101320023001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "78231"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6220101320023002",
+    "nama": "Banjar Serasan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "61.71.02.1002",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201013",
+    "kecamatan_id": "622010132002",
+    "kelurahan_id": "6220101320023002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "78233"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6220101320023003",
+    "nama": "Saigon",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "61.71.02.1003",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201013",
+    "kecamatan_id": "622010132002",
+    "kelurahan_id": "6220101320023003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "78132"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6220101320023004",
+    "nama": "Tanjunghulu",
+    "nama_singkat_lain": [
+      "Tanjung Hulu"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "61.71.02.1004",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201013",
+    "kecamatan_id": "622010132002",
+    "kelurahan_id": "6220101320023004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "78137"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6220101320023005",
+    "nama": "Tanjunghilir",
+    "nama_singkat_lain": [
+      "Tanjung Hilir"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "61.71.02.1005",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201013",
+    "kecamatan_id": "622010132002",
+    "kelurahan_id": "6220101320023005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "78236"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6220101320023006",
+    "nama": "Dalambugis",
+    "nama_singkat_lain": [
+      "Dalam Bugis"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "61.71.02.1006",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201013",
+    "kecamatan_id": "622010132002",
+    "kelurahan_id": "6220101320023006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "78235"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6220101320023007",
+    "nama": "Tambelansampit",
+    "nama_singkat_lain": [
+      "Tambelan Sampit"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "61.71.02.1007",
+    "kode_bps": null,
+    "provinsi_id": "6220",
+    "kabupaten_id": "62201013",
+    "kecamatan_id": "622010132002",
+    "kelurahan_id": "6220101320023007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "78234"
+    ],
+    "rukun_warga": null
+  }
+]

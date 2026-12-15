@@ -1,0 +1,250 @@
+[
+  {
+    "id": "6228100520143001",
+    "nama": "Amondo",
+    "nama_singkat_lain": [
+      "Amonda"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "74.05.14.1001",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281005",
+    "kecamatan_id": "622810052014",
+    "kelurahan_id": "6228100520143001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93884"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100520143002",
+    "nama": "Lakara",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "74.05.14.2002",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281005",
+    "kecamatan_id": "622810052014",
+    "kelurahan_id": "6228100520143002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93884"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100520143003",
+    "nama": "Parasi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "74.05.14.2003",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281005",
+    "kecamatan_id": "622810052014",
+    "kelurahan_id": "6228100520143003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93884"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100520143004",
+    "nama": "Ulu Lakara",
+    "nama_singkat_lain": [
+      "Ululakara"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "74.05.14.2004",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281005",
+    "kecamatan_id": "622810052014",
+    "kelurahan_id": "6228100520143004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93884"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100520143005",
+    "nama": "Watu Mbohoti",
+    "nama_singkat_lain": [
+      "Watumbohoti"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "74.05.14.2005",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281005",
+    "kecamatan_id": "622810052014",
+    "kelurahan_id": "6228100520143005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93884"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100520143006",
+    "nama": "Wawo Wonua",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "74.05.14.2006",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281005",
+    "kecamatan_id": "622810052014",
+    "kelurahan_id": "6228100520143006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93884"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100520143007",
+    "nama": "Watu Rapa",
+    "nama_singkat_lain": [
+      "Watarapa / Waturapa"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "74.05.14.2007",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281005",
+    "kecamatan_id": "622810052014",
+    "kelurahan_id": "6228100520143007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93884"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100520143008",
+    "nama": "Koeono",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "74.05.14.2008",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281005",
+    "kecamatan_id": "622810052014",
+    "kelurahan_id": "6228100520143008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93884"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100520143009",
+    "nama": "Lalowua",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "74.05.14.2009",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281005",
+    "kecamatan_id": "622810052014",
+    "kelurahan_id": "6228100520143009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93884"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100520143010",
+    "nama": "Mondoe",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "74.05.14.2010",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281005",
+    "kecamatan_id": "622810052014",
+    "kelurahan_id": "6228100520143010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93884"
+    ],
+    "rukun_warga": null
+  }
+]

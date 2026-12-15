@@ -1,0 +1,350 @@
+[
+  {
+    "id": "6211100220133001",
+    "nama": "Tanjungsari",
+    "nama_singkat_lain": [
+      "Tanjung Sari"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "36.02.13.2005",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111002",
+    "kecamatan_id": "621110022013",
+    "kelurahan_id": "6211100220133001",
+    "luas_wilayah_m2": 6500000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42382"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100220133002",
+    "nama": "Maja",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "36.02.13.2006",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111002",
+    "kecamatan_id": "621110022013",
+    "kelurahan_id": "6211100220133002",
+    "luas_wilayah_m2": 2840000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42382"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100220133003",
+    "nama": "Sangiang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "36.02.13.2007",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111002",
+    "kecamatan_id": "621110022013",
+    "kelurahan_id": "6211100220133003",
+    "luas_wilayah_m2": 4200000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42382"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100220133004",
+    "nama": "Binong",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "36.02.13.2008",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111002",
+    "kecamatan_id": "621110022013",
+    "kelurahan_id": "6211100220133004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42382"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100220133005",
+    "nama": "Gubugan Cibeureum",
+    "nama_singkat_lain": [
+      "Gubugcibeureum"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "36.02.13.2009",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111002",
+    "kecamatan_id": "621110022013",
+    "kelurahan_id": "6211100220133005",
+    "luas_wilayah_m2": 2640000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42382"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100220133006",
+    "nama": "Mekarsari",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "36.02.13.2011",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111002",
+    "kecamatan_id": "621110022013",
+    "kelurahan_id": "6211100220133006",
+    "luas_wilayah_m2": 5810000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42382"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100220133007",
+    "nama": "Padasuka",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "36.02.13.2012",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111002",
+    "kecamatan_id": "621110022013",
+    "kelurahan_id": "6211100220133007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42382"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100220133008",
+    "nama": "Curugbadak",
+    "nama_singkat_lain": [
+      "Curug Badak"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "36.02.13.2015",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111002",
+    "kecamatan_id": "621110022013",
+    "kelurahan_id": "6211100220133008",
+    "luas_wilayah_m2": 5430000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42382"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100220133009",
+    "nama": "Sindangmulya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "36.02.13.2016",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111002",
+    "kecamatan_id": "621110022013",
+    "kelurahan_id": "6211100220133009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42382"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100220133010",
+    "nama": "Cilangkap",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "36.02.13.2018",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111002",
+    "kecamatan_id": "621110022013",
+    "kelurahan_id": "6211100220133010",
+    "luas_wilayah_m2": 5280000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42382"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100220133011",
+    "nama": "Pasirkembang",
+    "nama_singkat_lain": [
+      "Pasir Kembang"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "36.02.13.2020",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111002",
+    "kecamatan_id": "621110022013",
+    "kelurahan_id": "6211100220133011",
+    "luas_wilayah_m2": 5300000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42382"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100220133012",
+    "nama": "Pasirkecapi",
+    "nama_singkat_lain": [
+      "Pasir Kecapi"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "36.02.13.2021",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111002",
+    "kecamatan_id": "621110022013",
+    "kelurahan_id": "6211100220133012",
+    "luas_wilayah_m2": 5100000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42382"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100220133013",
+    "nama": "Buyut Mekar",
+    "nama_singkat_lain": [
+      "Buyut"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3013",
+    "kode_kemendagri": "36.02.13.2022",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111002",
+    "kecamatan_id": "621110022013",
+    "kelurahan_id": "6211100220133013",
+    "luas_wilayah_m2": 3920000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42382"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100220133014",
+    "nama": "Maja Baru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3014",
+    "kode_kemendagri": "36.02.13.2023",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111002",
+    "kecamatan_id": "621110022013",
+    "kelurahan_id": "6211100220133014",
+    "luas_wilayah_m2": 1990000,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42382"
+    ],
+    "rukun_warga": null
+  }
+]

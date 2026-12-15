@@ -1,0 +1,176 @@
+[
+  {
+    "id": "6211100620083001",
+    "nama": "Warnasari",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "36.72.08.1001",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111006",
+    "kecamatan_id": "621110062008",
+    "kelurahan_id": "6211100620083001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42443"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100620083002",
+    "nama": "Dringo",
+    "nama_singkat_lain": [
+      "Deringo"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "36.72.08.1002",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111006",
+    "kecamatan_id": "621110062008",
+    "kelurahan_id": "6211100620083002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42444"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100620083003",
+    "nama": "Lebak Denok",
+    "nama_singkat_lain": [
+      "Lebakdenok"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "36.72.08.1003",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111006",
+    "kecamatan_id": "621110062008",
+    "kelurahan_id": "6211100620083003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42442"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100620083004",
+    "nama": "Taman Baru",
+    "nama_singkat_lain": [
+      "Tamanbaru"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "36.72.08.1004",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111006",
+    "kecamatan_id": "621110062008",
+    "kelurahan_id": "6211100620083004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42441"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100620083005",
+    "nama": "Kebonsari",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "36.72.08.1005",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111006",
+    "kecamatan_id": "621110062008",
+    "kelurahan_id": "6211100620083005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42442"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100620083006",
+    "nama": "Samangraya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "36.72.08.1006",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111006",
+    "kecamatan_id": "621110062008",
+    "kelurahan_id": "6211100620083006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42443"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6211100620083007",
+    "nama": "Citangkil",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "36.72.08.1007",
+    "kode_bps": null,
+    "provinsi_id": "6211",
+    "kabupaten_id": "62111006",
+    "kecamatan_id": "621110062008",
+    "kelurahan_id": "6211100620083007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "42441"
+    ],
+    "rukun_warga": null
+  }
+]

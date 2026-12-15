@@ -1,0 +1,61 @@
+[
+  {
+    "id": "621610302001",
+    "nama": "Mojoroto",
+    "nama_singkat_lain": [],
+    "level": "kecamatan",
+    "jenis": "kecamatan",
+    "kode_lokal": "2001",
+    "kode_kemendagri": "35.71.01",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161030",
+    "kecamatan_id": "621610302001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null
+  },
+  {
+    "id": "621610302002",
+    "nama": "Kota",
+    "nama_singkat_lain": [
+      "Kediri Kota"
+    ],
+    "level": "kecamatan",
+    "jenis": "kecamatan",
+    "kode_lokal": "2002",
+    "kode_kemendagri": "35.71.02",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161030",
+    "kecamatan_id": "621610302002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null
+  },
+  {
+    "id": "621610302003",
+    "nama": "Pesantren",
+    "nama_singkat_lain": [],
+    "level": "kecamatan",
+    "jenis": "kecamatan",
+    "kode_lokal": "2003",
+    "kode_kemendagri": "35.71.03",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161030",
+    "kecamatan_id": "621610302003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null
+  }
+]

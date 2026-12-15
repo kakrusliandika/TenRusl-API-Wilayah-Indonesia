@@ -1,0 +1,248 @@
+[
+  {
+    "id": "6213101020213001",
+    "nama": "Bantaragung",
+    "nama_singkat_lain": [
+      "Bantar Agung"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "32.10.21.2001",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131010",
+    "kecamatan_id": "621310102021",
+    "kelurahan_id": "6213101020213001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "45474"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101020213002",
+    "nama": "Padaherang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "32.10.21.2002",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131010",
+    "kecamatan_id": "621310102021",
+    "kelurahan_id": "6213101020213002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "45474"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101020213003",
+    "nama": "Lengkong Kulon",
+    "nama_singkat_lain": [
+      "Lengkongkulon"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "32.10.21.2003",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131010",
+    "kecamatan_id": "621310102021",
+    "kelurahan_id": "6213101020213003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "45474"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101020213004",
+    "nama": "Jerukleueut",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "32.10.21.2004",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131010",
+    "kecamatan_id": "621310102021",
+    "kelurahan_id": "6213101020213004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "45474"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101020213005",
+    "nama": "Sindangwangi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "32.10.21.2005",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131010",
+    "kecamatan_id": "621310102021",
+    "kelurahan_id": "6213101020213005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "45474"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101020213006",
+    "nama": "Buahkapas",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "32.10.21.2006",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131010",
+    "kecamatan_id": "621310102021",
+    "kelurahan_id": "6213101020213006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "45474"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101020213007",
+    "nama": "Ujungberung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "32.10.21.2007",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131010",
+    "kecamatan_id": "621310102021",
+    "kelurahan_id": "6213101020213007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "45474"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101020213008",
+    "nama": "Balagedog",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "32.10.21.2008",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131010",
+    "kecamatan_id": "621310102021",
+    "kelurahan_id": "6213101020213008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "45474"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101020213009",
+    "nama": "Leuwilaja",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "32.10.21.2009",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131010",
+    "kecamatan_id": "621310102021",
+    "kelurahan_id": "6213101020213009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "45474"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101020213010",
+    "nama": "Lengkong Wetan",
+    "nama_singkat_lain": [
+      "Lengkongwetan"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "32.10.21.2010",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131010",
+    "kecamatan_id": "621310102021",
+    "kelurahan_id": "6213101020213010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "45474"
+    ],
+    "rukun_warga": null
+  }
+]

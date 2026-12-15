@@ -1,0 +1,63 @@
+[
+  {
+    "id": "621610312001",
+    "nama": "Kepanjenkidul",
+    "nama_singkat_lain": [
+      "Kepanjen Kidul"
+    ],
+    "level": "kecamatan",
+    "jenis": "kecamatan",
+    "kode_lokal": "2001",
+    "kode_kemendagri": "35.72.01",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161031",
+    "kecamatan_id": "621610312001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null
+  },
+  {
+    "id": "621610312002",
+    "nama": "Sukorejo",
+    "nama_singkat_lain": [],
+    "level": "kecamatan",
+    "jenis": "kecamatan",
+    "kode_lokal": "2002",
+    "kode_kemendagri": "35.72.02",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161031",
+    "kecamatan_id": "621610312002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null
+  },
+  {
+    "id": "621610312003",
+    "nama": "Sananwetan",
+    "nama_singkat_lain": [
+      "Sanan Wetan"
+    ],
+    "level": "kecamatan",
+    "jenis": "kecamatan",
+    "kode_lokal": "2003",
+    "kode_kemendagri": "35.72.03",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161031",
+    "kecamatan_id": "621610312003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null
+  }
+]

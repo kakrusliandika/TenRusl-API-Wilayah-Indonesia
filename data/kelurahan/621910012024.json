@@ -1,0 +1,98 @@
+[
+  {
+    "id": "6219100120243001",
+    "nama": "Fatumonas",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "53.01.30.2001",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191001",
+    "kecamatan_id": "621910012024",
+    "kelurahan_id": "6219100120243001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85374"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100120243002",
+    "nama": "Binafun",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "53.01.30.2002",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191001",
+    "kecamatan_id": "621910012024",
+    "kelurahan_id": "6219100120243002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85374"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100120243003",
+    "nama": "Bitobe",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "53.01.30.2003",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191001",
+    "kecamatan_id": "621910012024",
+    "kelurahan_id": "6219100120243003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85374"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100120243004",
+    "nama": "Bonmuti",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "53.01.30.2004",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191001",
+    "kecamatan_id": "621910012024",
+    "kelurahan_id": "6219100120243004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85374"
+    ],
+    "rukun_warga": null
+  }
+]

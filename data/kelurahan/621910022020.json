@@ -1,0 +1,200 @@
+[
+  {
+    "id": "6219100220203001",
+    "nama": "Kot'olin",
+    "nama_singkat_lain": [
+      "Kot Olin"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "53.02.20.2001",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191002",
+    "kecamatan_id": "621910022020",
+    "kelurahan_id": "6219100220203001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85576"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100220203002",
+    "nama": "Nunbena",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "53.02.20.2002",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191002",
+    "kecamatan_id": "621910022020",
+    "kelurahan_id": "6219100220203002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85576"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100220203003",
+    "nama": "Fatuat",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "53.02.20.2003",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191002",
+    "kecamatan_id": "621910022020",
+    "kelurahan_id": "6219100220203003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85576"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100220203004",
+    "nama": "Hoibeti",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "53.02.20.2004",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191002",
+    "kecamatan_id": "621910022020",
+    "kelurahan_id": "6219100220203004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85576"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100220203005",
+    "nama": "Nualunat",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "53.02.20.2005",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191002",
+    "kecamatan_id": "621910022020",
+    "kelurahan_id": "6219100220203005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85576"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100220203006",
+    "nama": "Binenok",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "53.02.20.2006",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191002",
+    "kecamatan_id": "621910022020",
+    "kelurahan_id": "6219100220203006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85576"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100220203007",
+    "nama": "Ponite",
+    "nama_singkat_lain": [
+      "Panite"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "53.02.20.2007",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191002",
+    "kecamatan_id": "621910022020",
+    "kelurahan_id": "6219100220203007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85576"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6219100220203008",
+    "nama": "O'obibi",
+    "nama_singkat_lain": [
+      "O Obibi"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "53.02.20.2008",
+    "kode_bps": null,
+    "provinsi_id": "6219",
+    "kabupaten_id": "62191002",
+    "kecamatan_id": "621910022020",
+    "kelurahan_id": "6219100220203008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "85576"
+    ],
+    "rukun_warga": null
+  }
+]

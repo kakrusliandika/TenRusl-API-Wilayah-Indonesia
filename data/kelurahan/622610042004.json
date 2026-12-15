@@ -1,0 +1,148 @@
+[
+  {
+    "id": "6226100420043001",
+    "nama": "Togo-Togo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "73.04.04.1001",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261004",
+    "kecamatan_id": "622610042004",
+    "kelurahan_id": "6226100420043001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92360"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100420043002",
+    "nama": "Bonto Raya",
+    "nama_singkat_lain": [
+      "Bontoraya"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "73.04.04.1002",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261004",
+    "kecamatan_id": "622610042004",
+    "kelurahan_id": "6226100420043002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92360"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100420043003",
+    "nama": "Maccinibaji",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "73.04.04.2003",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261004",
+    "kecamatan_id": "622610042004",
+    "kelurahan_id": "6226100420043003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92360"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100420043004",
+    "nama": "Camba-Camba",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "73.04.04.2008",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261004",
+    "kecamatan_id": "622610042004",
+    "kelurahan_id": "6226100420043004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92360"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100420043005",
+    "nama": "Kaluku",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "73.04.04.2009",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261004",
+    "kecamatan_id": "622610042004",
+    "kelurahan_id": "6226100420043005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92360"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100420043006",
+    "nama": "Bungeng",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "73.04.04.2014",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261004",
+    "kecamatan_id": "622610042004",
+    "kelurahan_id": "6226100420043006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "92360"
+    ],
+    "rukun_warga": null
+  }
+]

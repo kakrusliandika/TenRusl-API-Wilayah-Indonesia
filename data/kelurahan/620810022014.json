@@ -1,0 +1,258 @@
+[
+  {
+    "id": "6208100220143001",
+    "nama": "Suka Jawa",
+    "nama_singkat_lain": [
+      "Sukajawa"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "18.02.14.2001",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081002",
+    "kecamatan_id": "620810022014",
+    "kelurahan_id": "6208100220143001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34160"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100220143002",
+    "nama": "Sidokerto",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "18.02.14.2002",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081002",
+    "kecamatan_id": "620810022014",
+    "kelurahan_id": "6208100220143002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34160"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100220143003",
+    "nama": "Suka Jadi",
+    "nama_singkat_lain": [
+      "Sukajadi"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "18.02.14.2003",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081002",
+    "kecamatan_id": "620810022014",
+    "kelurahan_id": "6208100220143003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34160"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100220143004",
+    "nama": "Bumi Raharjo",
+    "nama_singkat_lain": [
+      "Bumiraharjo"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "18.02.14.2004",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081002",
+    "kecamatan_id": "620810022014",
+    "kelurahan_id": "6208100220143004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34160"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100220143005",
+    "nama": "Wates",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "18.02.14.2005",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081002",
+    "kecamatan_id": "620810022014",
+    "kelurahan_id": "6208100220143005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34160"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100220143006",
+    "nama": "Bumi Ratu",
+    "nama_singkat_lain": [
+      "Bumiratu"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "18.02.14.2006",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081002",
+    "kecamatan_id": "620810022014",
+    "kelurahan_id": "6208100220143006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34160"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100220143007",
+    "nama": "Bulu Sari",
+    "nama_singkat_lain": [
+      "Bulusari"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "18.02.14.2007",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081002",
+    "kecamatan_id": "620810022014",
+    "kelurahan_id": "6208100220143007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34160"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100220143008",
+    "nama": "Bumi Rahayu",
+    "nama_singkat_lain": [
+      "Bumirahayu"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "18.02.14.2008",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081002",
+    "kecamatan_id": "620810022014",
+    "kelurahan_id": "6208100220143008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34160"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100220143009",
+    "nama": "Sido Waras",
+    "nama_singkat_lain": [
+      "Sidowaras"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "18.02.14.2009",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081002",
+    "kecamatan_id": "620810022014",
+    "kelurahan_id": "6208100220143009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34160"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6208100220143010",
+    "nama": "Tulang Kakan",
+    "nama_singkat_lain": [
+      "Tulung Kanan"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "18.02.14.2010",
+    "kode_bps": null,
+    "provinsi_id": "6208",
+    "kabupaten_id": "62081002",
+    "kecamatan_id": "620810022014",
+    "kelurahan_id": "6208100220143010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "34160"
+    ],
+    "rukun_warga": null
+  }
+]

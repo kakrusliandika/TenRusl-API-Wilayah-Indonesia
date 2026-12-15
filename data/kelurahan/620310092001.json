@@ -1,0 +1,76 @@
+[
+  {
+    "id": "6203100920013001",
+    "nama": "Betumonga",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "13.09.01.2007",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031009",
+    "kecamatan_id": "620310092001",
+    "kelurahan_id": "6203100920013001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25390"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100920013002",
+    "nama": "Silabu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "13.09.01.2008",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031009",
+    "kecamatan_id": "620310092001",
+    "kelurahan_id": "6203100920013002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25390"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6203100920013003",
+    "nama": "Saumanganya",
+    "nama_singkat_lain": [
+      "Saumanganyak"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "13.09.01.2009",
+    "kode_bps": null,
+    "provinsi_id": "6203",
+    "kabupaten_id": "62031009",
+    "kecamatan_id": "620310092001",
+    "kelurahan_id": "6203100920013003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "25390"
+    ],
+    "rukun_warga": null
+  }
+]

@@ -1,0 +1,172 @@
+[
+  {
+    "id": "6218100720043001",
+    "nama": "Sekongkang Atas",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "52.07.04.2001",
+    "kode_bps": null,
+    "provinsi_id": "6218",
+    "kabupaten_id": "62181007",
+    "kecamatan_id": "621810072004",
+    "kelurahan_id": "6218100720043001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "84457"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6218100720043002",
+    "nama": "Sekongkang Bawah",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "52.07.04.2002",
+    "kode_bps": null,
+    "provinsi_id": "6218",
+    "kabupaten_id": "62181007",
+    "kecamatan_id": "621810072004",
+    "kelurahan_id": "6218100720043002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "84457"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6218100720043003",
+    "nama": "Tongo",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "52.07.04.2003",
+    "kode_bps": null,
+    "provinsi_id": "6218",
+    "kabupaten_id": "62181007",
+    "kecamatan_id": "621810072004",
+    "kelurahan_id": "6218100720043003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "84457"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6218100720043004",
+    "nama": "Ai Kangkung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "52.07.04.2004",
+    "kode_bps": null,
+    "provinsi_id": "6218",
+    "kabupaten_id": "62181007",
+    "kecamatan_id": "621810072004",
+    "kelurahan_id": "6218100720043004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "84457"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6218100720043005",
+    "nama": "Tatar",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "52.07.04.2005",
+    "kode_bps": null,
+    "provinsi_id": "6218",
+    "kabupaten_id": "62181007",
+    "kecamatan_id": "621810072004",
+    "kelurahan_id": "6218100720043005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "84457"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6218100720043006",
+    "nama": "Talonang Baru",
+    "nama_singkat_lain": [
+      "Talonang"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "52.07.04.2006",
+    "kode_bps": null,
+    "provinsi_id": "6218",
+    "kabupaten_id": "62181007",
+    "kecamatan_id": "621810072004",
+    "kelurahan_id": "6218100720043006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "84457"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6218100720043007",
+    "nama": "Kemuning",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "52.07.04.2007",
+    "kode_bps": null,
+    "provinsi_id": "6218",
+    "kabupaten_id": "62181007",
+    "kecamatan_id": "621810072004",
+    "kelurahan_id": "6218100720043007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "84457"
+    ],
+    "rukun_warga": null
+  }
+]

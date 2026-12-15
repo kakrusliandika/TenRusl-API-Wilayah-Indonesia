@@ -1,0 +1,148 @@
+[
+  {
+    "id": "6213101620203001",
+    "nama": "Cicau",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "32.16.20.2001",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131016",
+    "kecamatan_id": "621310162020",
+    "kelurahan_id": "6213101620203001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "17531"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101620203002",
+    "nama": "Sukamahi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "32.16.20.2002",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131016",
+    "kecamatan_id": "621310162020",
+    "kelurahan_id": "6213101620203002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "17531"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101620203003",
+    "nama": "Pasiranji",
+    "nama_singkat_lain": [
+      "Pasirpanji"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "32.16.20.2003",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131016",
+    "kecamatan_id": "621310162020",
+    "kelurahan_id": "6213101620203003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "17531"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101620203004",
+    "nama": "Hegarmukti",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "32.16.20.2004",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131016",
+    "kecamatan_id": "621310162020",
+    "kelurahan_id": "6213101620203004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "17531"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101620203005",
+    "nama": "Jayamukti",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "32.16.20.2005",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131016",
+    "kecamatan_id": "621310162020",
+    "kelurahan_id": "6213101620203005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "17531"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213101620203006",
+    "nama": "Pasirtanjung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "32.16.20.2006",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131016",
+    "kecamatan_id": "621310162020",
+    "kelurahan_id": "6213101620203006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "17531"
+    ],
+    "rukun_warga": null
+  }
+]

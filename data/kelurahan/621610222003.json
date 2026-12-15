@@ -1,0 +1,124 @@
+[
+  {
+    "id": "6216102220033001",
+    "nama": "Nglamping",
+    "nama_singkat_lain": [
+      "Nglampin"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "35.22.03.2001",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161022",
+    "kecamatan_id": "621610222003",
+    "kelurahan_id": "6216102220033001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "62167"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102220033002",
+    "nama": "Karangmangu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "35.22.03.2002",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161022",
+    "kecamatan_id": "621610222003",
+    "kelurahan_id": "6216102220033002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "62167"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102220033003",
+    "nama": "Ngambon",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "35.22.03.2003",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161022",
+    "kecamatan_id": "621610222003",
+    "kelurahan_id": "6216102220033003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "62167"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102220033004",
+    "nama": "Sengon",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "35.22.03.2004",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161022",
+    "kecamatan_id": "621610222003",
+    "kelurahan_id": "6216102220033004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "62167"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6216102220033005",
+    "nama": "Bondol",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "35.22.03.2005",
+    "kode_bps": null,
+    "provinsi_id": "6216",
+    "kabupaten_id": "62161022",
+    "kecamatan_id": "621610222003",
+    "kelurahan_id": "6216102220033005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "62167"
+    ],
+    "rukun_warga": null
+  }
+]

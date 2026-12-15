@@ -1,0 +1,248 @@
+[
+  {
+    "id": "6202101520023001",
+    "nama": "Sukaramai",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "12.15.02.2001",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021015",
+    "kecamatan_id": "620210152002",
+    "kelurahan_id": "6202101520023001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22271"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202101520023002",
+    "nama": "Kuta Saga",
+    "nama_singkat_lain": [
+      "Kutasaga"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "12.15.02.2002",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021015",
+    "kecamatan_id": "620210152002",
+    "kelurahan_id": "6202101520023002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22271"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202101520023003",
+    "nama": "Kuta Mariah/Meriah",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "12.15.02.2003",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021015",
+    "kecamatan_id": "620210152002",
+    "kelurahan_id": "6202101520023003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22271"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202101520023004",
+    "nama": "Kuta Dame",
+    "nama_singkat_lain": [
+      "Kutadame"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "12.15.02.2004",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021015",
+    "kecamatan_id": "620210152002",
+    "kelurahan_id": "6202101520023004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22271"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202101520023005",
+    "nama": "Perpulungen",
+    "nama_singkat_lain": [
+      "Parpulungan / Parpulungen"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "12.15.02.2005",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021015",
+    "kecamatan_id": "620210152002",
+    "kelurahan_id": "6202101520023005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22271"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202101520023006",
+    "nama": "Pardomuan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "12.15.02.2006",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021015",
+    "kecamatan_id": "620210152002",
+    "kelurahan_id": "6202101520023006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22271"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202101520023007",
+    "nama": "Majanggut I",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "12.15.02.2014",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021015",
+    "kecamatan_id": "620210152002",
+    "kelurahan_id": "6202101520023007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22271"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202101520023008",
+    "nama": "Majanggut II",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "12.15.02.2015",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021015",
+    "kecamatan_id": "620210152002",
+    "kelurahan_id": "6202101520023008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22271"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202101520023009",
+    "nama": "Surung Mersada",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "12.15.02.2016",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021015",
+    "kecamatan_id": "620210152002",
+    "kelurahan_id": "6202101520023009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22271"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202101520023010",
+    "nama": "Perduhapen",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "12.15.02.2021",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021015",
+    "kecamatan_id": "620210152002",
+    "kelurahan_id": "6202101520023010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "22271"
+    ],
+    "rukun_warga": null
+  }
+]

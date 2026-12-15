@@ -1,0 +1,298 @@
+[
+  {
+    "id": "6238100120023001",
+    "nama": "Muting",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "93.01.02.2001",
+    "kode_bps": null,
+    "provinsi_id": "6238",
+    "kabupaten_id": "62381001",
+    "kecamatan_id": "623810012002",
+    "kelurahan_id": "6238100120023001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99634"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6238100120023002",
+    "nama": "Boha",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "93.01.02.2002",
+    "kode_bps": null,
+    "provinsi_id": "6238",
+    "kabupaten_id": "62381001",
+    "kecamatan_id": "623810012002",
+    "kelurahan_id": "6238100120023002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99634"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6238100120023003",
+    "nama": "Wan",
+    "nama_singkat_lain": [
+      "Waan"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "93.01.02.2003",
+    "kode_bps": null,
+    "provinsi_id": "6238",
+    "kabupaten_id": "62381001",
+    "kecamatan_id": "623810012002",
+    "kelurahan_id": "6238100120023003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99634"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6238100120023004",
+    "nama": "Kolam",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "93.01.02.2004",
+    "kode_bps": null,
+    "provinsi_id": "6238",
+    "kabupaten_id": "62381001",
+    "kecamatan_id": "623810012002",
+    "kelurahan_id": "6238100120023004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99634"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6238100120023005",
+    "nama": "Selauw",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "93.01.02.2005",
+    "kode_bps": null,
+    "provinsi_id": "6238",
+    "kabupaten_id": "62381001",
+    "kecamatan_id": "623810012002",
+    "kelurahan_id": "6238100120023005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99634"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6238100120023006",
+    "nama": "Pachas",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "93.01.02.2006",
+    "kode_bps": null,
+    "provinsi_id": "6238",
+    "kabupaten_id": "62381001",
+    "kecamatan_id": "623810012002",
+    "kelurahan_id": "6238100120023006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99634"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6238100120023007",
+    "nama": "Seed Agung",
+    "nama_singkat_lain": [
+      "Sedayu Agung Prasasti"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "93.01.02.2007",
+    "kode_bps": null,
+    "provinsi_id": "6238",
+    "kabupaten_id": "62381001",
+    "kecamatan_id": "623810012002",
+    "kelurahan_id": "6238100120023007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99634"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6238100120023008",
+    "nama": "Enggol Jaya",
+    "nama_singkat_lain": [
+      "Elanggol Jaya"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "93.01.02.2008",
+    "kode_bps": null,
+    "provinsi_id": "6238",
+    "kabupaten_id": "62381001",
+    "kecamatan_id": "623810012002",
+    "kelurahan_id": "6238100120023008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99634"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6238100120023009",
+    "nama": "Manway Bop",
+    "nama_singkat_lain": [
+      "Manway Bob / Man Wai Bob"
+    ],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "93.01.02.2009",
+    "kode_bps": null,
+    "provinsi_id": "6238",
+    "kabupaten_id": "62381001",
+    "kecamatan_id": "623810012002",
+    "kelurahan_id": "6238100120023009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99634"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6238100120023010",
+    "nama": "Afkab Makmur",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "93.01.02.2010",
+    "kode_bps": null,
+    "provinsi_id": "6238",
+    "kabupaten_id": "62381001",
+    "kecamatan_id": "623810012002",
+    "kelurahan_id": "6238100120023010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99634"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6238100120023011",
+    "nama": "Sigabel Jaya",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "93.01.02.2011",
+    "kode_bps": null,
+    "provinsi_id": "6238",
+    "kabupaten_id": "62381001",
+    "kecamatan_id": "623810012002",
+    "kelurahan_id": "6238100120023011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99634"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6238100120023012",
+    "nama": "Andaito",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kampung",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "93.01.02.2012",
+    "kode_bps": null,
+    "provinsi_id": "6238",
+    "kabupaten_id": "62381001",
+    "kecamatan_id": "623810012002",
+    "kelurahan_id": "6238100120023012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "99634"
+    ],
+    "rukun_warga": null
+  }
+]

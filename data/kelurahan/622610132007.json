@@ -1,0 +1,224 @@
+[
+  {
+    "id": "6226101320073001",
+    "nama": "Macero",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "73.13.07.1001",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261013",
+    "kecamatan_id": "622610132007",
+    "kelurahan_id": "6226101320073001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90953"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101320073002",
+    "nama": "Malangke",
+    "nama_singkat_lain": [
+      "Malakke"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "73.13.07.1002",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261013",
+    "kecamatan_id": "622610132007",
+    "kelurahan_id": "6226101320073002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90953"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101320073003",
+    "nama": "Belawa",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "73.13.07.1003",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261013",
+    "kecamatan_id": "622610132007",
+    "kelurahan_id": "6226101320073003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90953"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101320073004",
+    "nama": "Ongkoe",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "73.13.07.2004",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261013",
+    "kecamatan_id": "622610132007",
+    "kelurahan_id": "6226101320073004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90953"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101320073005",
+    "nama": "Lepangeng",
+    "nama_singkat_lain": [
+      "Leppangeng"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "73.13.07.2005",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261013",
+    "kecamatan_id": "622610132007",
+    "kelurahan_id": "6226101320073005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90913"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101320073006",
+    "nama": "Wele",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "73.13.07.2006",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261013",
+    "kecamatan_id": "622610132007",
+    "kelurahan_id": "6226101320073006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90953"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101320073007",
+    "nama": "Limporilau",
+    "nama_singkat_lain": [
+      "Limpo Rilau"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "73.13.07.2007",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261013",
+    "kecamatan_id": "622610132007",
+    "kelurahan_id": "6226101320073007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90953"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101320073008",
+    "nama": "Sappa",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "73.13.07.2008",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261013",
+    "kecamatan_id": "622610132007",
+    "kelurahan_id": "6226101320073008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90953"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226101320073009",
+    "nama": "Lautang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "73.13.07.2009",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261013",
+    "kecamatan_id": "622610132007",
+    "kelurahan_id": "6226101320073009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90953"
+    ],
+    "rukun_warga": null
+  }
+]

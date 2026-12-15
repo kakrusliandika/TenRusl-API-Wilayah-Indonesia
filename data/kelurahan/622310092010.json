@@ -1,0 +1,124 @@
+[
+  {
+    "id": "6223100920103001",
+    "nama": "Simpang Tiga",
+    "nama_singkat_lain": [
+      "Loa Janan Ilir"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "64.72.10.1001",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231009",
+    "kecamatan_id": "622310092010",
+    "kelurahan_id": "6223100920103001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75131"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100920103002",
+    "nama": "Tani Aman",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "64.72.10.1002",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231009",
+    "kecamatan_id": "622310092010",
+    "kelurahan_id": "6223100920103002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75131"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100920103003",
+    "nama": "Sengkotek",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "64.72.10.1003",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231009",
+    "kecamatan_id": "622310092010",
+    "kelurahan_id": "6223100920103003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75131"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100920103004",
+    "nama": "Harapan Baru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "64.72.10.1004",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231009",
+    "kecamatan_id": "622310092010",
+    "kelurahan_id": "6223100920103004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75131"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100920103005",
+    "nama": "Rapak Dalam",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "64.72.10.1005",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231009",
+    "kecamatan_id": "622310092010",
+    "kelurahan_id": "6223100920103005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75131"
+    ],
+    "rukun_warga": null
+  }
+]

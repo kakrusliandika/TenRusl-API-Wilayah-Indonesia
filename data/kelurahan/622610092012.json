@@ -1,0 +1,150 @@
+[
+  {
+    "id": "6226100920123001",
+    "nama": "Allepolea",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "73.09.12.1001",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261009",
+    "kecamatan_id": "622610092012",
+    "kelurahan_id": "6226100920123001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90514"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100920123002",
+    "nama": "Maccini Baji",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "73.09.12.1002",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261009",
+    "kecamatan_id": "622610092012",
+    "kelurahan_id": "6226100920123002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90513"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100920123003",
+    "nama": "Soreang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "73.09.12.1003",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261009",
+    "kecamatan_id": "622610092012",
+    "kelurahan_id": "6226100920123003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90513"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100920123004",
+    "nama": "Mattirodeceng",
+    "nama_singkat_lain": [
+      "Mattiro Deceng"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "73.09.12.1004",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261009",
+    "kecamatan_id": "622610092012",
+    "kelurahan_id": "6226100920123004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90513"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100920123005",
+    "nama": "Marannu",
+    "nama_singkat_lain": [
+      "Marrannu"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "73.09.12.2005",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261009",
+    "kecamatan_id": "622610092012",
+    "kelurahan_id": "6226100920123005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90513"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6226100920123006",
+    "nama": "Bonto Marrannu",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "73.09.12.2006",
+    "kode_bps": null,
+    "provinsi_id": "6226",
+    "kabupaten_id": "62261009",
+    "kecamatan_id": "622610092012",
+    "kelurahan_id": "6226100920123006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "90513"
+    ],
+    "rukun_warga": null
+  }
+]

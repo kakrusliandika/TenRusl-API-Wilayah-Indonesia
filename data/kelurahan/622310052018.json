@@ -1,0 +1,172 @@
+[
+  {
+    "id": "6223100520183001",
+    "nama": "Sika Makmur",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "64.08.18.2001",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231005",
+    "kecamatan_id": "622310052018",
+    "kelurahan_id": "6223100520183001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75656"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100520183002",
+    "nama": "Segoy Makmur",
+    "nama_singkat_lain": [
+      "Segoi Makmur"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "64.08.18.2002",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231005",
+    "kecamatan_id": "622310052018",
+    "kelurahan_id": "6223100520183002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75656"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100520183003",
+    "nama": "Mukti Utama",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "64.08.18.2003",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231005",
+    "kecamatan_id": "622310052018",
+    "kelurahan_id": "6223100520183003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75656"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100520183004",
+    "nama": "Sumber Sari",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "64.08.18.2004",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231005",
+    "kecamatan_id": "622310052018",
+    "kelurahan_id": "6223100520183004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75656"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100520183005",
+    "nama": "Melan",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "64.08.18.2005",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231005",
+    "kecamatan_id": "622310052018",
+    "kelurahan_id": "6223100520183005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75656"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100520183006",
+    "nama": "Tanah Abang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "64.08.18.2006",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231005",
+    "kecamatan_id": "622310052018",
+    "kelurahan_id": "6223100520183006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75654"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6223100520183007",
+    "nama": "Sumber Agung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "64.08.18.2007",
+    "kode_bps": null,
+    "provinsi_id": "6223",
+    "kabupaten_id": "62231005",
+    "kecamatan_id": "622310052018",
+    "kelurahan_id": "6223100520183007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "75654"
+    ],
+    "rukun_warga": null
+  }
+]

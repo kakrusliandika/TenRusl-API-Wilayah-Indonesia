@@ -1,0 +1,248 @@
+[
+  {
+    "id": "6213102620053001",
+    "nama": "Kersamenak",
+    "nama_singkat_lain": [
+      "Karsamenak"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "32.78.05.1001",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131026",
+    "kecamatan_id": "621310262005",
+    "kelurahan_id": "6213102620053001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "46182"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213102620053002",
+    "nama": "Cilamajang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "32.78.05.1002",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131026",
+    "kecamatan_id": "621310262005",
+    "kelurahan_id": "6213102620053002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "46182"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213102620053003",
+    "nama": "Gunung Tandala",
+    "nama_singkat_lain": [
+      "Gunungtandala"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "32.78.05.1003",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131026",
+    "kecamatan_id": "621310262005",
+    "kelurahan_id": "6213102620053003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "46182"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213102620053004",
+    "nama": "Urug",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "32.78.05.1004",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131026",
+    "kecamatan_id": "621310262005",
+    "kelurahan_id": "6213102620053004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "46182"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213102620053005",
+    "nama": "Tanjung",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "32.78.05.1005",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131026",
+    "kecamatan_id": "621310262005",
+    "kelurahan_id": "6213102620053005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "46182"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213102620053006",
+    "nama": "Cibeuti",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "32.78.05.1006",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131026",
+    "kecamatan_id": "621310262005",
+    "kelurahan_id": "6213102620053006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "46182"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213102620053007",
+    "nama": "Karanganyar",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "32.78.05.1007",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131026",
+    "kecamatan_id": "621310262005",
+    "kelurahan_id": "6213102620053007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "46182"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213102620053008",
+    "nama": "Talagasari",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "32.78.05.1008",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131026",
+    "kecamatan_id": "621310262005",
+    "kelurahan_id": "6213102620053008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "46182"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213102620053009",
+    "nama": "Leuwiliang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "32.78.05.1009",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131026",
+    "kecamatan_id": "621310262005",
+    "kelurahan_id": "6213102620053009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "46182"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6213102620053010",
+    "nama": "Gunung Gede",
+    "nama_singkat_lain": [
+      "Gununggede"
+    ],
+    "level": "kelurahan",
+    "jenis": "kelurahan",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "32.78.05.1010",
+    "kode_bps": null,
+    "provinsi_id": "6213",
+    "kabupaten_id": "62131026",
+    "kecamatan_id": "621310262005",
+    "kelurahan_id": "6213102620053010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "46182"
+    ],
+    "rukun_warga": null
+  }
+]

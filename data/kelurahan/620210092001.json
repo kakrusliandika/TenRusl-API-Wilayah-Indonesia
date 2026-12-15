@@ -1,0 +1,172 @@
+[
+  {
+    "id": "6202100920013001",
+    "nama": "Meranti",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "12.09.08.2002",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021009",
+    "kecamatan_id": "620210092001",
+    "kelurahan_id": "6202100920013001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21264"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100920013002",
+    "nama": "Perkebunan Sei Balai",
+    "nama_singkat_lain": [
+      "Baleh"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "12.09.08.2004",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021009",
+    "kecamatan_id": "620210092001",
+    "kelurahan_id": "6202100920013002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21264"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100920013003",
+    "nama": "Sei Beluru",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "12.09.08.2011",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021009",
+    "kecamatan_id": "620210092001",
+    "kelurahan_id": "6202100920013003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21264"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100920013004",
+    "nama": "Serdang",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "12.09.08.2012",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021009",
+    "kecamatan_id": "620210092001",
+    "kelurahan_id": "6202100920013004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21264"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100920013005",
+    "nama": "Gajah",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "12.09.08.2019",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021009",
+    "kecamatan_id": "620210092001",
+    "kelurahan_id": "6202100920013005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21264"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100920013006",
+    "nama": "Air Putih",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "12.09.08.2021",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021009",
+    "kecamatan_id": "620210092001",
+    "kelurahan_id": "6202100920013006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21264"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6202100920013007",
+    "nama": "Sukajadi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "12.09.08.2022",
+    "kode_bps": null,
+    "provinsi_id": "6202",
+    "kabupaten_id": "62021009",
+    "kecamatan_id": "620210092001",
+    "kelurahan_id": "6202100920013007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "21264"
+    ],
+    "rukun_warga": null
+  }
+]

@@ -1,0 +1,498 @@
+[
+  {
+    "id": "6228100520153001",
+    "nama": "Kondoano",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3001",
+    "kode_kemendagri": "74.05.15.2001",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281005",
+    "kecamatan_id": "622810052015",
+    "kelurahan_id": "6228100520153001",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93879"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100520153002",
+    "nama": "Punggulahi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3002",
+    "kode_kemendagri": "74.05.15.2002",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281005",
+    "kecamatan_id": "622810052015",
+    "kelurahan_id": "6228100520153002",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93879"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100520153003",
+    "nama": "Lamelori",
+    "nama_singkat_lain": [
+      "Lamolori"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3003",
+    "kode_kemendagri": "74.05.15.2003",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281005",
+    "kecamatan_id": "622810052015",
+    "kelurahan_id": "6228100520153003",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93879"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100520153004",
+    "nama": "Toluwonua",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3004",
+    "kode_kemendagri": "74.05.15.2004",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281005",
+    "kecamatan_id": "622810052015",
+    "kelurahan_id": "6228100520153004",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93879"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100520153005",
+    "nama": "Mulyasari",
+    "nama_singkat_lain": [
+      "Mulya Sari / Muliasari"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3005",
+    "kode_kemendagri": "74.05.15.2005",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281005",
+    "kecamatan_id": "622810052015",
+    "kelurahan_id": "6228100520153005",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93879"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100520153006",
+    "nama": "Rakawuta",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3006",
+    "kode_kemendagri": "74.05.15.2006",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281005",
+    "kecamatan_id": "622810052015",
+    "kelurahan_id": "6228100520153006",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93879"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100520153007",
+    "nama": "Ranoaopa",
+    "nama_singkat_lain": [
+      "Rano Aopa"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3007",
+    "kode_kemendagri": "74.05.15.2007",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281005",
+    "kecamatan_id": "622810052015",
+    "kelurahan_id": "6228100520153007",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93879"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100520153008",
+    "nama": "Mowila",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3008",
+    "kode_kemendagri": "74.05.15.2008",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281005",
+    "kecamatan_id": "622810052015",
+    "kelurahan_id": "6228100520153008",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93879"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100520153009",
+    "nama": "Lalosingi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3009",
+    "kode_kemendagri": "74.05.15.2009",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281005",
+    "kecamatan_id": "622810052015",
+    "kelurahan_id": "6228100520153009",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93879"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100520153010",
+    "nama": "Wuura",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3010",
+    "kode_kemendagri": "74.05.15.2010",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281005",
+    "kecamatan_id": "622810052015",
+    "kelurahan_id": "6228100520153010",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93879"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100520153011",
+    "nama": "Pudahoa",
+    "nama_singkat_lain": [
+      "Pudohoa"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3011",
+    "kode_kemendagri": "74.05.15.2011",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281005",
+    "kecamatan_id": "622810052015",
+    "kelurahan_id": "6228100520153011",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93879"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100520153012",
+    "nama": "Monapa",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3012",
+    "kode_kemendagri": "74.05.15.2012",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281005",
+    "kecamatan_id": "622810052015",
+    "kelurahan_id": "6228100520153012",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93879"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100520153013",
+    "nama": "Puuwehuko",
+    "nama_singkat_lain": [
+      "Puwehuko"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3013",
+    "kode_kemendagri": "74.05.15.2013",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281005",
+    "kecamatan_id": "622810052015",
+    "kelurahan_id": "6228100520153013",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93879"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100520153014",
+    "nama": "Ranombayasa",
+    "nama_singkat_lain": [
+      "Rano Mbayasa"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3014",
+    "kode_kemendagri": "74.05.15.2014",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281005",
+    "kecamatan_id": "622810052015",
+    "kelurahan_id": "6228100520153014",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93879"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100520153015",
+    "nama": "Wanuakongga",
+    "nama_singkat_lain": [
+      "Wanua Kongga"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3015",
+    "kode_kemendagri": "74.05.15.2015",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281005",
+    "kecamatan_id": "622810052015",
+    "kelurahan_id": "6228100520153015",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93879"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100520153016",
+    "nama": "Mataiwoi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3016",
+    "kode_kemendagri": "74.05.15.2016",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281005",
+    "kecamatan_id": "622810052015",
+    "kelurahan_id": "6228100520153016",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93879"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100520153017",
+    "nama": "Lamebara",
+    "nama_singkat_lain": [
+      "Lamibara"
+    ],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3017",
+    "kode_kemendagri": "74.05.15.2017",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281005",
+    "kecamatan_id": "622810052015",
+    "kelurahan_id": "6228100520153017",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93879"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100520153018",
+    "nama": "Tetesingi",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3018",
+    "kode_kemendagri": "74.05.15.2018",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281005",
+    "kecamatan_id": "622810052015",
+    "kelurahan_id": "6228100520153018",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93879"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100520153019",
+    "nama": "Wonua Sari",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3019",
+    "kode_kemendagri": "74.05.15.2019",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281005",
+    "kecamatan_id": "622810052015",
+    "kelurahan_id": "6228100520153019",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93879"
+    ],
+    "rukun_warga": null
+  },
+  {
+    "id": "6228100520153020",
+    "nama": "Wonua Monapa",
+    "nama_singkat_lain": [],
+    "level": "kelurahan",
+    "jenis": "desa",
+    "kode_lokal": "3020",
+    "kode_kemendagri": "74.05.15.2020",
+    "kode_bps": null,
+    "provinsi_id": "6228",
+    "kabupaten_id": "62281005",
+    "kecamatan_id": "622810052015",
+    "kelurahan_id": "6228100520153020",
+    "luas_wilayah_m2": null,
+    "ibu_kota": null,
+    "logo": null,
+    "tahun_berdiri": null,
+    "tahun_resmi": null,
+    "dasar_hukum": null,
+    "kode_pos": [
+      "93879"
+    ],
+    "rukun_warga": null
+  }
+]
