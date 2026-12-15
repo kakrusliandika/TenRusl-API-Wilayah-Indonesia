@@ -17,7 +17,7 @@ concurrency:
 jobs:
   candidate:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 180
     env:
       TENRUSL_DATA_VERSION: v1.0.1-canonical.5
       TENRUSL_BROWSER_PYTHON: python
@@ -73,10 +73,15 @@ jobs:
         run: |
           set -euo pipefail
           node --input-type=module <<'JS'
-          import { readFileSync } from 'node:fs';
+          import { readFileSync, statSync } from 'node:fs';
+          import { createHash } from 'node:crypto';
           import assert from 'node:assert/strict';
           const report=JSON.parse(readFileSync('.staging/ci-evidence/gate-results.json','utf8'));
-          assert.equal(report.schema,1);
+          assert.equal(report.schema,2);
+          assert.equal(report.target,'local-candidate');
+          assert.equal(report.source_clean,true);
+          assert.equal(report.ci_run_id,process.env.GITHUB_RUN_ID);
+          assert.equal(report.ci_run_attempt,process.env.GITHUB_RUN_ATTEMPT);
           assert.equal(report.mode,'candidate');
           assert.equal(report.exit_code,0);
           assert.equal(report.commit,process.env.GITHUB_SHA);
@@ -85,10 +90,28 @@ jobs:
           assert.match(report.node,/^24\./);
           assert.match(report.npm,/^(11|12)\./);
           assert.equal(report.official_approval,'not_attested');
+          assert.equal(report.production_decision,'NO_GO');
           assert.equal(report.summary.FAIL,0);
-          const required=['Node runtime','npm runtime','native Vitest','native V8 coverage thresholds','V8 coverage report','native browser','browser visual artifacts','Docker native image/runtime contract','Node native HTTP contract','Bun native HTTP contract','Deno native HTTP contract'];
+          const required=['Node runtime','npm runtime','Excel export contract','load client fault regression','native Vitest','native V8 coverage thresholds','V8 coverage report','native browser','browser visual artifacts','browser national Excel artifacts','Docker native image/runtime contract','Node native HTTP contract','Bun native HTTP contract','Deno native HTTP contract'];
           for(const name of required){const gates=report.results.filter(row=>row.name===name);assert.equal(gates.length,1,name);assert.equal(gates[0].status,'PASS',name);}
-          console.log('Candidate evidence identity verified; official and production approval remain external.');
+          const files=['excel.json','load-faults.json','vitest.json','performance.json','coverage/coverage-final.json','browser/matrix.json','node-native.json','bun-native.json','deno-native.json','docker-native.json'];
+          for(const engine of ['chromium','firefox','webkit'])for(let i=0;i<28;i++)files.push(`browser/${engine}-${String(i).padStart(2,'0')}.png`);
+          for(const file of files)assert.ok(report.artifacts[file],file);
+          for(const [file,evidence] of Object.entries(report.artifacts)){
+            assert.ok(!file.startsWith('/')&&!file.split('/').some(part=>!part||part==='.'||part==='..')&&!file.includes('\\'),file);
+            const path='.staging/ci-evidence/'+file;
+            assert.equal(statSync(path).size,evidence.bytes,file);
+            assert.equal(createHash('sha256').update(readFileSync(path)).digest('hex'),evidence.sha256,file);
+          }
+          const excel=JSON.parse(readFileSync('.staging/ci-evidence/excel.json','utf8'));
+          assert.equal(excel.version,report.version);assert.equal(excel.pin,report.checksum_sha256);assert.equal(excel.status,'PASS');
+          const browser=JSON.parse(readFileSync('.staging/ci-evidence/browser/matrix.json','utf8'));
+          assert.equal(browser.version,report.version);assert.equal(browser.checksum_sha256,report.checksum_sha256);assert.equal(browser.count,8064);
+          for(const runtime of ['node','bun','deno','docker']){
+            const evidence=JSON.parse(readFileSync(`.staging/ci-evidence/${runtime}-native.json`,'utf8'));
+            assert.equal(evidence.version,report.version);assert.equal(evidence.pin,report.checksum_sha256);assert.equal(evidence.status,'PASS');
+          }
+          console.log('Candidate evidence identity and artifact digests verified; official and production approval remain external.');
           JS
       - name: Upload candidate evidence
         if: always()
@@ -142,7 +165,16 @@ jobs:
       - name: Verify already deployed staging endpoint
         run: |
           set -euo pipefail
-          node --input-type=module -e "import {tenruslSmokeOrigin,tenruslVerifyDistributionOrigin} from './scripts/validate-deployment.mts'; for(const result of [await tenruslVerifyDistributionOrigin(process.env.TENRUSL_ASSET_ORIGIN),await tenruslSmokeOrigin(process.env.TENRUSL_EDGE_ORIGIN)]){console.log(result);if(result.status!=='PASS')process.exitCode=1;}" | tee .staging/ci-evidence/edge-smoke.txt
+          node --input-type=module <<'JS' | tee .staging/ci-evidence/edge-smoke.txt
+          import { writeFileSync } from 'node:fs';
+          import { tenruslSmokeOrigin, tenruslVerifyDistributionOrigin } from './scripts/validate-deployment.mts';
+          const results=[await tenruslVerifyDistributionOrigin(process.env.TENRUSL_ASSET_ORIGIN),await tenruslSmokeOrigin(process.env.TENRUSL_EDGE_ORIGIN)];
+          const status=results.some(r=>r.status==='FAIL')?'FAIL':results.every(r=>r.status==='PASS')?'PASS':'BLOCKED';
+          const report={schema:2,target:'cloudflare-staging',commit:process.env.GITHUB_SHA,ci_run_id:process.env.GITHUB_RUN_ID,ci_run_attempt:process.env.GITHUB_RUN_ATTEMPT,version:process.env.TENRUSL_DATA_VERSION,checksum_sha256:process.env.TENRUSL_RELEASE_CHECKSUM_SHA256,status,official_approval:'not_attested',production_decision:'NO_GO',results};
+          writeFileSync('.staging/ci-evidence/edge-results.json',JSON.stringify(report,null,2)+'\n');
+          console.log(JSON.stringify(report,null,2));
+          process.exitCode=status==='PASS'?0:status==='BLOCKED'?2:1;
+          JS
       - name: Upload edge verification evidence
         if: always()
         uses: actions/upload-artifact@v4

@@ -27589,5 +27589,6 @@
     },
     "inherited_candidates": "preserved, not factually reverified",
     "rt_policy": "null schema2; no RT objects"
-  }
+  },
+  "release_reviews": {}
 }

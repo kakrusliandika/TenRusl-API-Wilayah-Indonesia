@@ -90,10 +90,19 @@ export function mountPlayground({ tr, getLocale, copyText, errorText }) {
   }
   function clear(i) { for (let j = i; j < levels.length; j++) { rowsByLevel[j] = []; renderLevel(j); } }
   const parents = i => Object.fromEntries(levels.slice(0, i).map((key, j) => [key + '_id', selects[j].value]));
+  let explorerVersion;
   async function loadLevel(i, ctx, selection = '') {
-    const response = await requestApi('/' + levels[i], parents(i), ctx);
+    const response = await requestApi('/' + levels[i], parents(i), { ...ctx, expectedVersion: i === 0 ? undefined : explorerVersion });
     if (!alive(ctx)) return;
-    rowsByLevel[i] = regionRows(response.data, levels[i]);
+    const rows = regionRows(response.data, levels[i]);
+    if (i === 0) {
+      const version = response.headers.get('x-tenrusl-data-version');
+      if (!version) throw Error('Missing release version');
+      explorerVersion = version;
+    } else if (rows.some(row => !row.id.startsWith(selects[i - 1].value))) {
+      throw Error('Invalid region parent');
+    }
+    rowsByLevel[i] = rows;
     renderLevel(i, selection);
     if (i === 0) renderScope();
     complete(ctx, response, rowsByLevel[i].length ? undefined : 'empty');
@@ -117,7 +126,7 @@ export function mountPlayground({ tr, getLocale, copyText, errorText }) {
     const ctx = begin('explorer', path, params);
     try {
       if (i < 3) await loadLevel(i + 1, ctx);
-      else complete(ctx, await requestApi(path, params, ctx));
+      else complete(ctx, await requestApi(path, params, { ...ctx, expectedVersion: explorerVersion }));
     } catch (error) { fail(error, ctx); } finally { finish(ctx); }
   }));
 
@@ -219,14 +228,16 @@ export function mountPlayground({ tr, getLocale, copyText, errorText }) {
     if (['ArrowDown', 'ArrowUp'].includes(event.key)) { event.preventDefault(); const next = event.key === 'ArrowDown' ? document.activeElement.nextElementSibling : document.activeElement.previousElementSibling; next?.focus(); }
   });
   void initialize();
-  return { localeChanged() {
-    // Canonical names and IDs are language-independent. Relabel in place and
-    // retain the actual response language, rather than launching a hidden fetch.
-    for (let i = 0; i < levels.length; i++) {
-      const wasDisabled = selects[i].disabled;
-      renderLevel(i, selects[i].value);
-      if (wasDisabled) selects[i].disabled = true;
+  return {
+    localeChanged() {
+      // Canonical names and IDs are language-independent. Relabel in place and
+      // retain the actual response language, rather than launching a hidden fetch.
+      for (let i = 0; i < levels.length; i++) {
+        const wasDisabled = selects[i].disabled;
+        renderLevel(i, selects[i].value);
+        if (wasDisabled) selects[i].disabled = true;
+      }
+      renderScope(); renderSearch(); translateFields(); updateUrl(); renderView();
     }
-    renderScope(); renderSearch(); translateFields(); updateUrl(); renderView();
-  } };
+  };
 }

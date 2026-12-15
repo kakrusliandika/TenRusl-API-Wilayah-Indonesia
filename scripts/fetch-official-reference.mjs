@@ -48,7 +48,7 @@ export async function tenruslReadBounded(tenruslBase, tenruslFile, tenruslLimit 
   } finally { await tenruslHandle.close(); }
 }
 export function tenruslNewAuditStage(tenruslKind) {
-  tenruslAssert(['reference','historical','comparison','report','enrichment'].includes(tenruslKind), 'invalid audit stage kind');
+  tenruslAssert(['reference', 'historical', 'comparison', 'report', 'enrichment'].includes(tenruslKind), 'invalid audit stage kind');
   tenruslEnsureDirectory(TENRUSL_STAGE_ROOT, true);
   return tenruslFs.mkdtempSync(tenruslPath.join(TENRUSL_STAGE_ROOT, `${tenruslKind}-`));
 }
@@ -60,95 +60,95 @@ export function tenruslOpenReferenceStage(tenruslInput) {
 }
 function tenruslText(tenruslValue) { return typeof tenruslValue === 'string' && tenruslValue.trim() === tenruslValue && tenruslValue.length > 0 && tenruslValue.length <= 512 && !/[\p{Cc}\p{Cf}\ufffd]/u.test(tenruslValue); }
 function tenruslDate(tenruslValue) {
-  return typeof tenruslValue === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(tenruslValue) && Number.isFinite(Date.parse(tenruslValue)) && new Date(tenruslValue).toISOString().slice(0,10) === tenruslValue && tenruslValue <= new Date().toISOString().slice(0,10);
+  return typeof tenruslValue === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(tenruslValue) && Number.isFinite(Date.parse(tenruslValue)) && new Date(tenruslValue).toISOString().slice(0, 10) === tenruslValue && tenruslValue <= new Date().toISOString().slice(0, 10);
 }
-const DOMAIN_HOSTS=Object.freeze({kemendagri:['kemendagri.go.id','peraturan.bpk.go.id'],bps:['bps.go.id','data.go.id'],postal:['posindonesia.co.id','data.go.id'],local:['go.id']});
-export const TENRUSL_REFERENCE_FIELDS=Object.freeze({kemendagri:['nama','jenis'],bps:['kode_bps'],postal:['kode_pos'],local:['rukun_warga']});
-export function tenruslReferenceInScope(manifest,code){
-  return manifest.scope==='national'||manifest.scope?.kind==='national'||manifest.scope?.codes?.some(prefix=>code===prefix||code.startsWith(prefix+'.'))===true;
+const DOMAIN_HOSTS = Object.freeze({ kemendagri: ['kemendagri.go.id', 'peraturan.bpk.go.id'], bps: ['bps.go.id', 'data.go.id'], postal: ['posindonesia.co.id', 'data.go.id'], local: ['go.id'] });
+export const TENRUSL_REFERENCE_FIELDS = Object.freeze({ kemendagri: ['nama', 'jenis'], bps: ['kode_bps'], postal: ['kode_pos'], local: ['rukun_warga'] });
+export function tenruslReferenceInScope(manifest, code) {
+  return manifest.scope === 'national' || manifest.scope?.kind === 'national' || manifest.scope?.codes?.some(prefix => code === prefix || code.startsWith(prefix + '.')) === true;
 }
-function tenruslOfficialUrl(tenruslValue, scheme='kemendagri') {
+function tenruslOfficialUrl(tenruslValue, scheme = 'kemendagri') {
   tenruslAssert(typeof tenruslValue === 'string' && tenruslValue.length <= 2048, 'invalid official URL');
   const tenruslUrl = new URL(tenruslValue);
-  tenruslAssert(tenruslUrl.protocol === 'https:' && !tenruslUrl.username && !tenruslUrl.password && !tenruslUrl.port && DOMAIN_HOSTS[scheme]?.some(host=>tenruslUrl.hostname===host||tenruslUrl.hostname.endsWith('.'+host)), 'official HTTPS provenance host required');
+  tenruslAssert(tenruslUrl.protocol === 'https:' && !tenruslUrl.username && !tenruslUrl.password && !tenruslUrl.port && DOMAIN_HOSTS[scheme]?.some(host => tenruslUrl.hostname === host || tenruslUrl.hostname.endsWith('.' + host)), 'official HTTPS provenance host required');
 }
 function tenruslValidateManifest(tenruslManifest) {
-  const legacy=tenruslManifest?.schemaVersion===1;
-  tenruslAssert(tenruslManifest?.classification==='official'&&(legacy||tenruslManifest.schemaVersion===2), 'unsupported or non-official manifest');
-  const scheme=tenruslManifest.scheme;
-  if(legacy){
-    tenruslAssert(tenruslManifest.authority==='Kemendagri'&&scheme==='kemendagri'&&tenruslManifest.scope==='national'&&['official-code-v2','canonical-v2'].includes(tenruslManifest.format),'invalid legacy manifest');
-  }else{
-    tenruslAssert(Object.hasOwn(TENRUSL_REFERENCE_FIELDS,scheme)&&tenruslManifest.format==='official-fields-v2'&&tenruslText(tenruslManifest.authority)&&tenruslText(tenruslManifest.license)&&tenruslDate(tenruslManifest.effectiveDate),'invalid domain/effective date/license');
-    const scope=tenruslManifest.scope;
-    tenruslAssert(scope&&['national','regional'].includes(scope.kind)&&Array.isArray(scope.codes)&&scope.codes.length<=10000&&new Set(scope.codes).size===scope.codes.length&&(scope.kind==='national'?scope.codes.length===0:scope.codes.length>0)&&scope.codes.every(code=>typeof code==='string'&&/^\d{2}(?:\.\d{2}){0,2}(?:\.\d{4})?$/.test(code)&&(!/\.\d{4}$/.test(code)||code.split('.').length===4)),'invalid reference scope');
-    tenruslAssert(scheme!=='local'||scope.kind==='regional','local evidence must be region scoped');
+  const legacy = tenruslManifest?.schemaVersion === 1;
+  tenruslAssert(tenruslManifest?.classification === 'official' && (legacy || tenruslManifest.schemaVersion === 2), 'unsupported or non-official manifest');
+  const scheme = tenruslManifest.scheme;
+  if (legacy) {
+    tenruslAssert(tenruslManifest.authority === 'Kemendagri' && scheme === 'kemendagri' && tenruslManifest.scope === 'national' && ['official-code-v2', 'canonical-v2'].includes(tenruslManifest.format), 'invalid legacy manifest');
+  } else {
+    tenruslAssert(Object.hasOwn(TENRUSL_REFERENCE_FIELDS, scheme) && tenruslManifest.format === 'official-fields-v2' && tenruslText(tenruslManifest.authority) && tenruslText(tenruslManifest.license) && tenruslDate(tenruslManifest.effectiveDate), 'invalid domain/effective date/license');
+    const scope = tenruslManifest.scope;
+    tenruslAssert(scope && ['national', 'regional'].includes(scope.kind) && Array.isArray(scope.codes) && scope.codes.length <= 10000 && new Set(scope.codes).size === scope.codes.length && (scope.kind === 'national' ? scope.codes.length === 0 : scope.codes.length > 0) && scope.codes.every(code => typeof code === 'string' && /^\d{2}(?:\.\d{2}){0,2}(?:\.\d{4})?$/.test(code) && (!/\.\d{4}$/.test(code) || code.split('.').length === 4)), 'invalid reference scope');
+    tenruslAssert(scheme !== 'local' || scope.kind === 'regional', 'local evidence must be region scoped');
   }
-  tenruslAssert(tenruslText(tenruslManifest.releaseId) && tenruslDate(tenruslManifest.releaseDate) && tenruslText(tenruslManifest.review?.reviewer) && tenruslDate(tenruslManifest.review?.date) && tenruslManifest.review.date >= tenruslManifest.releaseDate && (legacy||tenruslManifest.review.date>=tenruslManifest.effectiveDate), 'invalid publication/review metadata');
-  tenruslOfficialUrl(tenruslManifest.sourceUrl,scheme);
-  tenruslOfficialUrl(tenruslManifest.evidence?.url,scheme);
-  const levels=Object.keys(tenruslManifest.files??{});
-  tenruslAssert(levels.length>0&&levels.every(level=>TENRUSL_LEVELS.includes(level))&&(!legacy||levels.length===4)&&(!['postal','local'].includes(scheme)||levels.length===1&&levels[0]==='kelurahan'),'invalid reference level inventory');
+  tenruslAssert(tenruslText(tenruslManifest.releaseId) && tenruslDate(tenruslManifest.releaseDate) && tenruslText(tenruslManifest.review?.reviewer) && tenruslDate(tenruslManifest.review?.date) && tenruslManifest.review.date >= tenruslManifest.releaseDate && (legacy || tenruslManifest.review.date >= tenruslManifest.effectiveDate), 'invalid publication/review metadata');
+  tenruslOfficialUrl(tenruslManifest.sourceUrl, scheme);
+  tenruslOfficialUrl(tenruslManifest.evidence?.url, scheme);
+  const levels = Object.keys(tenruslManifest.files ?? {});
+  tenruslAssert(levels.length > 0 && levels.every(level => TENRUSL_LEVELS.includes(level)) && (!legacy || levels.length === 4) && (!['postal', 'local'].includes(scheme) || levels.length === 1 && levels[0] === 'kelurahan'), 'invalid reference level inventory');
   const tenruslNames = new Set();
-  for (const tenruslEntry of [...levels.map(tenruslLevel=>tenruslManifest.files[tenruslLevel]),tenruslManifest.evidence]) {
+  for (const tenruslEntry of [...levels.map(tenruslLevel => tenruslManifest.files[tenruslLevel]), tenruslManifest.evidence]) {
     tenruslCheckDigest(tenruslEntry?.sha256);
     tenruslAssert(typeof tenruslEntry.file === 'string' && !tenruslNames.has(tenruslEntry.file.toLowerCase()), 'missing or duplicate source file');
     tenruslNames.add(tenruslEntry.file.toLowerCase());
   }
   return tenruslManifest;
 }
-async function tenruslReadPinned(tenruslDir,tenruslName,tenruslDigest,tenruslLimit) {
+async function tenruslReadPinned(tenruslDir, tenruslName, tenruslDigest, tenruslLimit) {
   tenruslCheckDigest(tenruslDigest);
-  const tenruslBytes = await tenruslReadBounded(tenruslDir,tenruslName,tenruslLimit);
+  const tenruslBytes = await tenruslReadBounded(tenruslDir, tenruslName, tenruslLimit);
   tenruslAssert(tenruslSha256(tenruslBytes) === tenruslDigest, `checksum mismatch: ${tenruslName}`);
   return tenruslBytes;
 }
-export async function tenruslVerifyReference(tenruslInput,tenruslDigest) {
+export async function tenruslVerifyReference(tenruslInput, tenruslDigest) {
   const tenruslStage = tenruslOpenReferenceStage(tenruslInput);
-  const tenruslManifest = tenruslValidateManifest(tenruslDecodeJson(await tenruslReadPinned(tenruslStage,'manifest.json',tenruslDigest,TENRUSL_MANIFEST_BYTES)));
-  const tenruslStatus = tenruslDecodeJson(await tenruslReadBounded(tenruslStage,'provenance.json',TENRUSL_MANIFEST_BYTES));
+  const tenruslManifest = tenruslValidateManifest(tenruslDecodeJson(await tenruslReadPinned(tenruslStage, 'manifest.json', tenruslDigest, TENRUSL_MANIFEST_BYTES)));
+  const tenruslStatus = tenruslDecodeJson(await tenruslReadBounded(tenruslStage, 'provenance.json', TENRUSL_MANIFEST_BYTES));
   tenruslAssert(tenruslStatus.status === 'review-attested-integrity-verified' && tenruslStatus.manifestSha256 === tenruslDigest, 'reference not approved or incomplete');
-  await tenruslReadPinned(tenruslStage,'evidence.bin',tenruslManifest.evidence.sha256);
+  await tenruslReadPinned(tenruslStage, 'evidence.bin', tenruslManifest.evidence.sha256);
   const tenruslData = Object.create(null);
   for (const tenruslLevel of TENRUSL_LEVELS) {
-    if(!Object.hasOwn(tenruslManifest.files,tenruslLevel)){tenruslData[tenruslLevel]=[];continue;}
-    tenruslData[tenruslLevel] = tenruslDecodeJson(await tenruslReadPinned(tenruslStage,`source/${tenruslLevel}.json`,tenruslManifest.files[tenruslLevel].sha256));
+    if (!Object.hasOwn(tenruslManifest.files, tenruslLevel)) { tenruslData[tenruslLevel] = []; continue; }
+    tenruslData[tenruslLevel] = tenruslDecodeJson(await tenruslReadPinned(tenruslStage, `source/${tenruslLevel}.json`, tenruslManifest.files[tenruslLevel].sha256));
     tenruslAssert(Array.isArray(tenruslData[tenruslLevel]) && tenruslData[tenruslLevel].length > 0, `invalid source level: ${tenruslLevel}`);
   }
-  return {stage:tenruslStage,manifest:tenruslManifest,manifestSha256:tenruslDigest,data:{...tenruslData}};
+  return { stage: tenruslStage, manifest: tenruslManifest, manifestSha256: tenruslDigest, data: { ...tenruslData } };
 }
 export async function tenruslFetchOfficialReference(tenruslArgs) {
   if (!tenruslArgs.manifest) {
     tenruslAssert(!tenruslArgs.sha256 && !tenruslArgs['approve-provenance'], '--manifest required with approval');
     const tenruslStage = tenruslNewAuditStage('reference');
-    tenruslWriteJson(tenruslStage,'provenance.json',{status:'unverified',reason:'No reviewed official input supplied; no network or mock fallback.'},true);
-    return {stage:tenruslStage,status:'unverified'};
+    tenruslWriteJson(tenruslStage, 'provenance.json', { status: 'unverified', reason: 'No reviewed official input supplied; no network or mock fallback.' }, true);
+    return { stage: tenruslStage, status: 'unverified' };
   }
   tenruslAssert(tenruslArgs['approve-provenance'] === true, '--approve-provenance requires prior human review of source and evidence');
-  const tenruslSource = tenruslPath.resolve(TENRUSL_ROOT,tenruslArgs.manifest);
+  const tenruslSource = tenruslPath.resolve(TENRUSL_ROOT, tenruslArgs.manifest);
   const tenruslDir = tenruslEnsureDirectory(tenruslPath.dirname(tenruslSource));
-  const tenruslBytes = await tenruslReadPinned(tenruslDir,tenruslPath.basename(tenruslSource),tenruslArgs.sha256,TENRUSL_MANIFEST_BYTES);
+  const tenruslBytes = await tenruslReadPinned(tenruslDir, tenruslPath.basename(tenruslSource), tenruslArgs.sha256, TENRUSL_MANIFEST_BYTES);
   const tenruslManifest = tenruslValidateManifest(tenruslDecodeJson(tenruslBytes));
   const tenruslStage = tenruslNewAuditStage('reference');
   try {
-    tenruslFs.writeFileSync(tenruslSafeFile(tenruslStage,'manifest.json',true),tenruslBytes,{flag:'wx'});
-    const tenruslEvidence = await tenruslReadPinned(tenruslDir,tenruslManifest.evidence.file,tenruslManifest.evidence.sha256);
-    tenruslFs.writeFileSync(tenruslSafeFile(tenruslStage,'evidence.bin',true),tenruslEvidence,{flag:'wx'});
+    tenruslFs.writeFileSync(tenruslSafeFile(tenruslStage, 'manifest.json', true), tenruslBytes, { flag: 'wx' });
+    const tenruslEvidence = await tenruslReadPinned(tenruslDir, tenruslManifest.evidence.file, tenruslManifest.evidence.sha256);
+    tenruslFs.writeFileSync(tenruslSafeFile(tenruslStage, 'evidence.bin', true), tenruslEvidence, { flag: 'wx' });
     for (const tenruslLevel of TENRUSL_LEVELS) {
-      if(!Object.hasOwn(tenruslManifest.files,tenruslLevel))continue;
+      if (!Object.hasOwn(tenruslManifest.files, tenruslLevel)) continue;
       const tenruslEntry = tenruslManifest.files[tenruslLevel];
-      const tenruslPayload = await tenruslReadPinned(tenruslDir,tenruslEntry.file,tenruslEntry.sha256);
+      const tenruslPayload = await tenruslReadPinned(tenruslDir, tenruslEntry.file, tenruslEntry.sha256);
       const tenruslRows = tenruslDecodeJson(tenruslPayload);
       tenruslAssert(Array.isArray(tenruslRows) && tenruslRows.length > 0, `invalid source level: ${tenruslLevel}`);
-      tenruslFs.writeFileSync(tenruslSafeFile(tenruslStage,`source/${tenruslLevel}.json`,true),tenruslPayload,{flag:'wx'});
+      tenruslFs.writeFileSync(tenruslSafeFile(tenruslStage, `source/${tenruslLevel}.json`, true), tenruslPayload, { flag: 'wx' });
     }
-    tenruslWriteJson(tenruslStage,'provenance.json',{status:'review-attested-integrity-verified',manifestSha256:tenruslArgs.sha256,importedAt:new Date().toISOString(),authenticity:'human-attested-not-independently-authenticated'},true);
-    await tenruslVerifyReference(tenruslStage,tenruslArgs.sha256);
-    return {stage:tenruslStage,status:'review-attested-integrity-verified',manifestSha256:tenruslArgs.sha256};
-  } catch (tenruslError) { tenruslFs.rmSync(tenruslStage,{recursive:true,force:true}); throw tenruslError; }
+    tenruslWriteJson(tenruslStage, 'provenance.json', { status: 'review-attested-integrity-verified', manifestSha256: tenruslArgs.sha256, importedAt: new Date().toISOString(), authenticity: 'human-attested-not-independently-authenticated' }, true);
+    await tenruslVerifyReference(tenruslStage, tenruslArgs.sha256);
+    return { stage: tenruslStage, status: 'review-attested-integrity-verified', manifestSha256: tenruslArgs.sha256 };
+  } catch (tenruslError) { tenruslFs.rmSync(tenruslStage, { recursive: true, force: true }); throw tenruslError; }
 }
-if (tenruslIsMain(import.meta.url)) tenruslRunCli(async()=>{
-  const tenruslResult = await tenruslFetchOfficialReference(tenruslParseArgs(['manifest','sha256'],['approve-provenance']));
-  console.log(JSON.stringify(tenruslResult,null,2));
-  if (tenruslResult.status === 'unverified') process.exitCode=1;
+if (tenruslIsMain(import.meta.url)) tenruslRunCli(async () => {
+  const tenruslResult = await tenruslFetchOfficialReference(tenruslParseArgs(['manifest', 'sha256'], ['approve-provenance']));
+  console.log(JSON.stringify(tenruslResult, null, 2));
+  if (tenruslResult.status === 'unverified') process.exitCode = 1;
 });

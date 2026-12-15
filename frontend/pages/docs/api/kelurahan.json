@@ -11,7 +11,7 @@
         },
         {
           "heading": "Contoh aktual dan presisi ID",
-          "body": "Snapshot canonical.4: id=\"6201100120013001\", nama=\"Keude Bakongan\", jenis=\"gampong\", kecamatan_id=\"620110012001\", kabupaten_id=\"62011001\", provinsi_id=\"6201\". Simpan sebagai string di JSON, JavaScript dan spreadsheet; jangan ubah menjadi Number atau notasi ilmiah."
+          "body": "Snapshot canonical.5: id=\"6201100120013001\", nama=\"Keude Bakongan\", jenis=\"gampong\", kecamatan_id=\"620110012001\", kabupaten_id=\"62011001\", provinsi_id=\"6201\". Simpan sebagai string di JSON, JavaScript dan spreadsheet; jangan ubah menjadi Number atau notasi ilmiah."
         },
         {
           "heading": "Jenis lokal dan keterbatasan",
@@ -20,6 +20,10 @@
         {
           "heading": "Validasi dan cakupan",
           "body": "Parent hilang atau tidak konsisten menghasilkan 400, dan ID valid yang tidak ada menghasilkan 404. Gunakan /data-quality pada release terpin untuk informasi coverage; jangan menyimpulkan semua metadata resmi lengkap dari jumlah wilayah."
+        },
+        {
+          "heading": "Provenance per field",
+          "body": "kode_bps, kode_pos dan RT/RW memiliki bukti terpisah; nilai terisi belum tentu verified. Array kosong hanya berarti koleksi kosong dalam cakupan yang diketahui; null berarti nilai tidak tersedia kecuali bukti not_applicable. Gunakan lookup reviewed-only untuk kode pos dan RT/RW, bukan inferensi dari record canonical."
         }
       ]
     },
@@ -33,7 +37,7 @@
         },
         {
           "heading": "Actual example and ID precision",
-          "body": "Snapshot canonical.4: id=\"6201100120013001\", nama=\"Keude Bakongan\", jenis=\"gampong\", kecamatan_id=\"620110012001\", kabupaten_id=\"62011001\", provinsi_id=\"6201\". Keep identifiers as strings in JSON, JavaScript and spreadsheets; do not convert to Number or scientific notation."
+          "body": "Snapshot canonical.5: id=\"6201100120013001\", nama=\"Keude Bakongan\", jenis=\"gampong\", kecamatan_id=\"620110012001\", kabupaten_id=\"62011001\", provinsi_id=\"6201\". Keep identifiers as strings in JSON, JavaScript and spreadsheets; do not convert to Number or scientific notation."
         },
         {
           "heading": "Local types and limitations",
@@ -42,6 +46,10 @@
         {
           "heading": "Validation and coverage",
           "body": "Missing or inconsistent parents return 400, and a valid absent ID returns 404. Use /data-quality on a pinned release for coverage; region counts do not establish official metadata completeness."
+        },
+        {
+          "heading": "Field-level provenance",
+          "body": "kode_bps, kode_pos and RT/RW have separate evidence; filled values are not necessarily verified. An empty array means an empty collection only within a known scope; null means unavailable unless evidence says not_applicable. Use reviewed-only postcode and RT/RW lookups rather than inference from canonical records."
         }
       ]
     },
@@ -55,7 +63,7 @@
         },
         {
           "heading": "مثال فعلي ودقة المعرف",
-          "body": "في canonical.4: id=\"6201100120013001\" وnama=\"Keude Bakongan\" وjenis=\"gampong\" وkecamatan_id=\"620110012001\" وkabupaten_id=\"62011001\" وprovinsi_id=\"6201\". احفظ المعرفات كسلاسل في JSON وJavaScript والجداول؛ لا تحولها إلى Number أو صيغة علمية."
+          "body": "في canonical.5: id=\"6201100120013001\" وnama=\"Keude Bakongan\" وjenis=\"gampong\" وkecamatan_id=\"620110012001\" وkabupaten_id=\"62011001\" وprovinsi_id=\"6201\". احفظ المعرفات كسلاسل في JSON وJavaScript والجداول؛ لا تحولها إلى Number أو صيغة علمية."
         },
         {
           "heading": "الأنواع المحلية والقيود",
@@ -64,6 +72,10 @@
         {
           "heading": "التحقق والتغطية",
           "body": "يعيد الأب المفقود أو غير المتسق 400، والمعرف الصحيح غير الموجود 404. استخدم /data-quality على إصدار مثبت لمعرفة التغطية؛ عدد المناطق لا يثبت اكتمال البيانات الرسمية."
+        },
+        {
+          "heading": "مصدر كل حقل",
+          "body": "لـ kode_bps وkode_pos وRT/RW أدلة منفصلة؛ وجود قيمة لا يعني verified. المصفوفة الفارغة تعني مجموعة فارغة ضمن نطاق معلوم فقط؛ وnull تعني عدم توفر القيمة ما لم يثبت not_applicable. استخدم البحث المقيد بالأدلة المراجعة للرمز البريدي وRT/RW بدل الاستنتاج من السجلات الأساسية."
         }
       ]
     }

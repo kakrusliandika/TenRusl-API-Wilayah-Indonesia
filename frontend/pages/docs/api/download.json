@@ -20,6 +20,10 @@
         {
           "heading": "Streaming dan kegagalan",
           "body": "Server memverifikasi file sebelum stream dan memeriksa blok saat transfer. Kegagalan di tengah stream dapat memutus koneksi meskipun header awal 200. File besar memerlukan distribution origin yang sesuai pada edge. Hormati 429/503 dan retry terbatas; gunakan file sementara lalu rename setelah verifikasi. HEAD mengembalikan header tanpa body. HEAD dan 304 menghapus Content-Digest karena tidak memiliki body; Repr-Digest tetap mengidentifikasi representasi file."
+        },
+        {
+          "heading": "HEAD terpin dan Excel di browser",
+          "body": "HEAD terpin memakai metadata inventory yang terautentikasi dan pemeriksaan keberadaan objek, bukan pembacaan payload penuh. Tanpa pin, preflight tetap diperlukan; GET tetap memverifikasi payload dan blok. Excel (.xlsx) tersedia di /downloads/, bukan endpoint API: muat CSV nasional (candidate.5 sekitar 12,58 MB), pilih provinsi/kabupaten/kecamatan/desa serta level, lalu ekspor. Perlu HTTPS/localhost dan Web Crypto. Cancel bekerja pada checkpoint; perubahan versi/digest atau transfer rusak membatalkan unduhan."
         }
       ]
     },
@@ -42,6 +46,10 @@
         {
           "heading": "Streaming and failures",
           "body": "The server verifies the file before streaming and checks blocks during transfer. Mid-stream failures can terminate a connection despite initial 200 headers. Large edge files require a suitable distribution origin. Respect 429/503 with bounded retries; write a temporary file and rename after verification. HEAD returns headers without a body. HEAD and 304 omit Content-Digest because they have no body; Repr-Digest still identifies the file representation."
+        },
+        {
+          "heading": "Pinned HEAD and browser Excel",
+          "body": "Pinned HEAD uses authenticated inventory metadata and an object existence check, not a full payload read. Without a pin, preflight remains necessary; GET still verifies payload and blocks. Excel (.xlsx) is available at /downloads/, not an API endpoint: load the national CSV (candidate.5 about 12.58 MB), choose province/regency/district/village and level, then export. HTTPS/localhost and Web Crypto are required. Cancel works at checkpoints; a changed version/digest or corrupt transfer prevents download."
         }
       ]
     },
@@ -64,6 +72,10 @@
         {
           "heading": "البث والأخطاء",
           "body": "يتحقق الخادم من الملف قبل البث ويفحص الكتل أثناء النقل. قد ينقطع الاتصال رغم ترويسات 200 الأولية. تحتاج الملفات الكبيرة على الحافة إلى أصل توزيع مناسب. احترم 429 و503 مع إعادة محاولات محدودة؛ استخدم ملفًا مؤقتًا وأعد تسميته بعد التحقق. يعيد HEAD الترويسات دون جسم. يحذف HEAD و304 الترويسة Content-Digest لعدم وجود جسم؛ وتظل Repr-Digest تعرف تمثيل الملف."
+        },
+        {
+          "heading": "HEAD المثبت بالبصمة وExcel في المتصفح",
+          "body": "يستخدم HEAD المثبت بالبصمة بيانات جرد موثقة وفحص وجود الكائن، لا قراءة الحمولة كاملة. دون بصمة يبقى الفحص المسبق مطلوبًا؛ ويظل GET يتحقق من الحمولة والكتل. يتوفر Excel (.xlsx) في /downloads/ وليس نقطة API: حمّل CSV الوطني (نحو 12.58 MB في candidate.5) واختر المحافظة أو المقاطعة أو الناحية أو القرية والمستوى ثم صدّر. يلزم HTTPS/localhost وWeb Crypto. يعمل الإلغاء عند نقاط التحقق؛ تغير الإصدار أو البصمة أو تلف النقل يمنع التنزيل."
         }
       ]
     }

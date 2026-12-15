@@ -20,6 +20,10 @@
         {
           "heading": "Integrasi aman",
           "body": "Gunakan kelurahan_id dari matches untuk membuka detail wilayah. Tampilkan semua match tanpa memilih satu secara diam-diam. Contoh 23773 berasal dari field canonical Keude Bakongan, bukan klaim match terverifikasi. Jangan menggunakan pin kandidat sebagai approval produksi."
+        },
+        {
+          "heading": "Contoh candidate.5",
+          "body": "Pada candidate.5, 23773 terisi pada record canonical Keude Bakongan tetapi tidak memiliki attestation verified. Dengan pin runtime lokal yang valid, /kode-pos?kode_pos=23773 dapat mengembalikan total=0 dan matches=[]. Ini bukan bukti kode pos tidak ada. Tanpa pin yang diperlukan, 503 bukan hasil kosong."
         }
       ]
     },
@@ -42,6 +46,10 @@
         {
           "heading": "Safe integration",
           "body": "Use kelurahan_id from matches to retrieve region details. Display all matches rather than silently selecting one. Example 23773 comes from the Keude Bakongan canonical field, not a claim of a verified match. Never treat a candidate pin as production approval."
+        },
+        {
+          "heading": "Candidate.5 example",
+          "body": "In candidate.5, 23773 is populated in the canonical Keude Bakongan record but has no verified attestation. With a valid local runtime pin, /kode-pos?kode_pos=23773 can return total=0 and matches=[]. This does not establish that the postcode does not exist. Without the required pin, 503 is not an empty result."
         }
       ]
     },
@@ -64,6 +72,10 @@
         {
           "heading": "التكامل الآمن",
           "body": "استخدم kelurahan_id من النتائج لاسترجاع تفاصيل المنطقة. اعرض جميع النتائج بدل اختيار واحدة دون تنبيه. المثال 23773 مأخوذ من الحقل الأصلي لـ Keude Bakongan وليس ادعاء نتيجة متحققة. لا تعتبر بصمة الإصدار المرشح اعتمادًا للإنتاج."
+        },
+        {
+          "heading": "مثال candidate.5",
+          "body": "في candidate.5 تظهر 23773 في سجل Keude Bakongan الأساسي دون إثبات verified. مع بصمة تشغيل محلية صالحة قد يعيد /kode-pos?kode_pos=23773 القيمة total=0 وmatches=[]. لا يثبت ذلك عدم وجود الرمز البريدي. دون البصمة المطلوبة، 503 ليست نتيجة فارغة."
         }
       ]
     }

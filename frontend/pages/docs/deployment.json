@@ -24,6 +24,10 @@
         {
           "heading": "5. Staging, approval dan rollback",
           "body": "Gunakan check:deployment, quality-gate, verify:native dan smoke pada staging yang diizinkan. Periksa health, versi, header, 404 HTML/JSON, digest unduhan, rate limit, cold/warm latency dan rollback. Tool, credential atau bukti yang tidak tersedia berarti BLOCKED. Promosi production hanya setelah persetujuan operator; rollback menggunakan pasangan versi/pin lama dan artifact immutable yang masih tersedia."
+        },
+        {
+          "heading": "Matriks acceptance per target",
+          "body": "Urutan: Worker dry-run dan preview; Pages advanced mode preview; Node 24 dan Docker non-root; Bun/Deno native; Vercel/Netlify preview; Railway/Render/Fly/Koyeb/VPS staging; CDN distribusi immutable. Bandingkan byte HTML/aset termasuk modul Excel, versi, digest dan GET/HEAD/304. CDN statis bukan API runtime. Uji origin dan ingress TLS/WAF secara terpisah; ikuti docs/DEPLOYMENT.md."
         }
       ]
     },
@@ -50,6 +54,10 @@
         {
           "heading": "5. Staging, approval and rollback",
           "body": "Run check:deployment, quality-gate, verify:native and smoke tests on authorized staging. Verify health, version, headers, HTML/JSON 404, download digests, rate limits, cold/warm latency and rollback. Missing tools, credentials or evidence mean BLOCKED. Promote to production only after operator approval; roll back using the previous version/pin pair and retained immutable artifacts."
+        },
+        {
+          "heading": "Per-target acceptance matrix",
+          "body": "Order: Worker dry run and preview; Pages advanced-mode preview; Node 24 and non-root Docker; native Bun/Deno; Vercel/Netlify preview; Railway/Render/Fly/Koyeb/VPS staging; immutable distribution CDN. Compare HTML/asset bytes including the Excel module, version, digest and GET/HEAD/304. A static CDN is not an API runtime. Test origin and TLS/WAF ingress separately; follow docs/DEPLOYMENT.md."
         }
       ]
     },
@@ -76,6 +84,10 @@
         {
           "heading": "٥. التجهيز والاعتماد والتراجع",
           "body": "نفّذ check:deployment وquality-gate وverify:native واختبارات الدخان في تجهيز مصرح به. تحقق من الصحة والإصدار والترويسات و404 بصيغتي HTML وJSON وبصمات التنزيل والحدود وزمن الاستجابة البارد والدافئ والتراجع. غياب الأدوات أو الاعتماد أو الدليل يعني BLOCKED. لا ترقّ إلى الإنتاج إلا بموافقة المشغل؛ استخدم زوج الإصدار والبصمة السابق والملفات الثابتة المحفوظة للتراجع."
+        },
+        {
+          "heading": "مصفوفة القبول لكل هدف",
+          "body": "الترتيب: فحص Worker التجريبي والمعاينة؛ معاينة Pages المتقدمة؛ Node 24 وDocker دون صلاحيات root؛ Bun/Deno الأصليان؛ معاينة Vercel/Netlify؛ بيئات Railway/Render/Fly/Koyeb/VPS المرحلية؛ CDN توزيع غير قابل للتغيير. قارن بايتات HTML والأصول بما فيها وحدة Excel والإصدار والبصمة وGET/HEAD/304. CDN ثابت ليس بيئة API. اختبر الأصل وTLS/WAF عند المدخل بشكل منفصل واتبع docs/DEPLOYMENT.md."
         }
       ]
     }
@@ -85,6 +97,7 @@
     "node scripts/build-deployment.mjs origin\n# Operator: provide the verified immutable HTTPS origin before edge/remote packaging.",
     "node scripts/build-deployment.mjs worker\nnode scripts/build-deployment.mjs pages\nnpm run deploy:cloudflare:dry-run -- --env staging",
     "node scripts/build-deployment.mjs vercel\nnode scripts/build-deployment.mjs netlify",
-    "npm run check:deployment\nnpm run quality-gate\nnpm run verify:native"
+    "npm run check:deployment\nnpm run quality-gate\nnpm run verify:native",
+    "# Authorized preview only; environment variables must contain reviewed values\nnpm run verify:native -- --version \"$TENRUSL_DATA_VERSION\" --preview-target cloudflare-worker --preview-origin \"$TENRUSL_EDGE_ORIGIN\" --authorize-preview"
   ]
 }

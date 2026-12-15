@@ -14,8 +14,8 @@ export class ApiError extends Error {
 }
 export function apiUrl(endpoint, params = {}, locale = 'id') {
   if (typeof endpoint !== 'string' ||
-      !(endpoint === '/' || endpoint === '/openapi.json' || /^\/[a-z0-9-]+(?:\/[a-zA-Z0-9._-]+)*$/.test(endpoint)) ||
-      endpoint.split('/').some(x => x === '.' || x === '..')) throw new ApiError('Invalid API path');
+    !(endpoint === '/' || endpoint === '/openapi.json' || /^\/[a-z0-9-]+(?:\/[a-zA-Z0-9._-]+)*$/.test(endpoint)) ||
+    endpoint.split('/').some(x => x === '.' || x === '..')) throw new ApiError('Invalid API path');
   const url = new URL('/api/v1' + endpoint, location.origin);
   for (const [key, value] of Object.entries(params)) {
     if (!/^[a-z][a-z0-9_]*$/.test(key) || key === 'lang') throw new ApiError('Invalid query key');
@@ -26,7 +26,7 @@ export function apiUrl(endpoint, params = {}, locale = 'id') {
 }
 async function readJson(response, signal, maxBytes) {
   if (Number(response.headers.get('content-length')) > maxBytes) {
-    await response.body?.cancel().catch(() => {});
+    await response.body?.cancel().catch(() => { });
     throw new ApiError('Response too large', response.status, 'RESPONSE_TOO_LARGE');
   }
   if (!response.body) throw new ApiError('Missing response body', response.status);
@@ -34,7 +34,7 @@ async function readJson(response, signal, maxBytes) {
   const decoder = new TextDecoder('utf-8', { fatal: true });
   let text = '', bytes = 0;
   try {
-    for (;;) {
+    for (; ;) {
       signal.throwIfAborted();
       const { done, value } = await reader.read();
       if (done) break;
@@ -49,14 +49,15 @@ async function readJson(response, signal, maxBytes) {
     if (signal.aborted || error instanceof ApiError) throw error;
     throw new ApiError('Invalid JSON response', response.status, 'INVALID_RESPONSE');
   } finally {
-    await reader.cancel().catch(() => {});
+    await reader.cancel().catch(() => { });
     reader.releaseLock();
   }
 }
 export async function requestApi(endpoint, params = {}, options = {}) {
-  const { locale = 'id', signal, method = 'GET', timeout = 15000, maxBytes = 2 * 1024 * 1024, raw = false } = options;
+  const { locale = 'id', signal, method = 'GET', timeout = 15000, maxBytes = 2 * 1024 * 1024, raw = false, expectedVersion } = options;
   if (!['GET', 'HEAD'].includes(method) || !Number.isInteger(maxBytes) || maxBytes < 1 || maxBytes > 4 * 1024 * 1024 ||
-      !Number.isInteger(timeout) || timeout < 1 || timeout > 120000) throw new ApiError('Invalid request options');
+    !Number.isInteger(timeout) || timeout < 1 || timeout > 120000 ||
+    (expectedVersion !== undefined && (typeof expectedVersion !== 'string' || !expectedVersion))) throw new ApiError('Invalid request options');
   const controller = new AbortController();
   const abort = () => controller.abort(signal?.reason);
   if (signal?.aborted) abort(); else signal?.addEventListener('abort', abort, { once: true });
@@ -65,15 +66,22 @@ export async function requestApi(endpoint, params = {}, options = {}) {
   let info = {};
   const elapsed = () => Math.round(performance.now() - started);
   try {
+    controller.signal.throwIfAborted();
     const url = apiUrl(endpoint, params, locale);
     const response = await fetch(url, { method, signal: controller.signal, redirect: 'error', credentials: 'same-origin', headers: { Accept: 'application/json' } });
     info = { status: response.status, url: url.pathname + url.search, headers: response.headers };
+    if (controller.signal.aborted) { await response.body?.cancel().catch(() => { }); controller.signal.throwIfAborted(); }
+    const headerVersion = response.headers.get('x-tenrusl-data-version');
+    if (response.ok && expectedVersion !== undefined && headerVersion !== expectedVersion) {
+      await response.body?.cancel().catch(() => { });
+      throw new ApiError('Release version changed', response.status, 'INVALID_RESPONSE');
+    }
     if (method === 'HEAD') {
       if (!response.ok) throw new ApiError(`HTTP ${response.status}`, response.status);
       return { ...info, bytes: 0, durationMs: elapsed() };
     }
     if (!/^application\/(?:[\w.+-]*\+)?json\b/i.test(response.headers.get('content-type') ?? '')) {
-      await response.body?.cancel().catch(() => {});
+      await response.body?.cancel().catch(() => { });
       throw new ApiError('Non-JSON response', response.status, 'INVALID_RESPONSE');
     }
     const { body, bytes } = await readJson(response, controller.signal, maxBytes);
@@ -84,6 +92,9 @@ export async function requestApi(endpoint, params = {}, options = {}) {
     } else if (!body || typeof body !== 'object' || body.success !== true || !Object.hasOwn(body, 'data')) {
       throw new ApiError('Invalid response envelope', response.status, 'INVALID_RESPONSE', info);
     }
+    if (!raw && body.meta?.data_version !== undefined && headerVersion !== body.meta.data_version)
+      throw new ApiError('Release version mismatch', response.status, 'INVALID_RESPONSE', info);
+    controller.signal.throwIfAborted();
     return { ...info, data: raw ? body : body.data };
   } catch (error) {
     if (controller.signal.aborted) throw new ApiError('Aborted', 0, controller.signal.reason?.name === 'TimeoutError' ? 'TIMEOUT' : 'CANCELLED');
@@ -98,7 +109,7 @@ export const districtTypes = Object.freeze(['kabupaten', 'kabupaten_administrasi
 export function regionRows(data, level) {
   const length = { provinsi: 4, kabupaten: 8, kecamatan: 12, kelurahan: 16 }[level];
   if (!Array.isArray(data) || data.some(row => !row || typeof row.id !== 'string' || !/^\d{4}(?:\d{4}){0,3}$/.test(row.id) ||
-      (length && row.id.length !== length) || typeof row.nama !== 'string' || !row.nama.trim() ||
-      (level === 'kabupaten' && !districtTypes.includes(row.jenis))) || new Set(data.map(row => row.id)).size !== data.length) throw new ApiError('Invalid region list', 0, 'INVALID_RESPONSE');
+    (length && row.id.length !== length) || typeof row.nama !== 'string' || !row.nama.trim() ||
+    (level === 'kabupaten' && !districtTypes.includes(row.jenis))) || new Set(data.map(row => row.id)).size !== data.length) throw new ApiError('Invalid region list', 0, 'INVALID_RESPONSE');
   return data;
 }

@@ -3,15 +3,15 @@
   "locales": {
     "id": {
       "title": "Pusat unduhan",
-      "description": "Pilih JSON, CSV atau NDJSON dari release API aktif dan verifikasi file yang selesai ditransfer.",
+      "description": "Pilih JSON, CSV, NDJSON atau Excel (.xlsx) dari release aktif.",
       "sections": [
         {
           "heading": "Pilih format",
-          "body": "JSON untuk integrasi aplikasi, CSV untuk spreadsheet/analisis dan NDJSON untuk pemrosesan baris per baris. Daftar format membaca ukuran byte dari /meta; tombol tersedia setelah metadata format valid. Periksa status versi sebelum dan setelah transfer; jangan mencampur metadata antar-release."
+          "body": "JSON untuk integrasi aplikasi, CSV untuk spreadsheet/analisis dan NDJSON untuk pemrosesan baris per baris. Daftar format membaca ukuran byte dari /meta; tombol tersedia setelah metadata format valid. Periksa status versi sebelum dan setelah transfer; jangan mencampur metadata antar-release. Excel (.xlsx) dapat dibuat per provinsi, kabupaten/kota, kecamatan, atau kelurahan/desa. Pilih satu level atau semua level dalam cakupan terpilih; hanya wilayah terpilih dan turunannya yang diekspor. Kode wilayah dan kode pos dipertahankan sebagai teks. CSV sumber diverifikasi sebelum workbook dibuat. Excel memerlukan HTTPS atau localhost. Setiap pemuatan membaca CSV nasional (sekitar 12,58 MB pada canonical.5), meskipun cakupan hanya satu desa. Cakupan tanpa record tidak dapat diekspor. Tombol batal menghentikan transfer atau pembuatan workbook pada checkpoint; operasi kriptografi native yang sedang berjalan mungkin harus selesai terlebih dahulu. Muat ulang jika release berubah."
         },
         {
           "heading": "Digest dan trust",
-          "body": "Periksa HEAD untuk Repr-Digest; SHA-256 hex diturunkan dari nilai base64 tersebut. HEAD tanpa body tidak memiliki Content-Digest. /versions hanya menunjukkan pin yang dikonfigurasi runtime; pin tersedia bukan bukti approval independen atau verifikasi resmi. Bandingkan hash dan ukuran dengan katalog release tepercaya yang sudah ditinjau."
+          "body": "Periksa HEAD untuk Repr-Digest; SHA-256 hex diturunkan dari nilai base64 tersebut. HEAD tanpa body tidak memiliki Content-Digest. /versions hanya menunjukkan pin yang dikonfigurasi runtime; pin tersedia bukan bukti approval independen atau verifikasi resmi. Bandingkan hash dan ukuran dengan katalog release tepercaya yang sudah ditinjau. HEAD pada release terpin melaporkan digest inventory terautentikasi dan ketersediaan objek, bukan hasil pembacaan ulang seluruh payload. GET tetap memverifikasi seluruh byte dan blok. Status resmi tetap mengikuti metadata, bukan jumlah field terisi."
         },
         {
           "heading": "Unduh dan verifikasi",
@@ -21,15 +21,15 @@
     },
     "en": {
       "title": "Download center",
-      "description": "Choose JSON, CSV or NDJSON from the active API release and verify completed transfers.",
+      "description": "Choose JSON, CSV, NDJSON or Excel (.xlsx) from the active release.",
       "sections": [
         {
           "heading": "Choose a format",
-          "body": "JSON for application integration, CSV for spreadsheets/analysis and NDJSON for line-by-line processing. The list reads byte sizes from /meta; controls become available after valid format metadata. Check the version before and after transfer; do not mix metadata across releases."
+          "body": "JSON for application integration, CSV for spreadsheets/analysis and NDJSON for line-by-line processing. The list reads byte sizes from /meta; controls become available after valid format metadata. Check the version before and after transfer; do not mix metadata across releases. Excel (.xlsx) supports province, regency/city, district and village scopes. Select a single level or all levels within the selected scope; only the selected region and descendants are exported. Region and postal codes remain text. Source CSV is verified before the workbook is built. Excel requires HTTPS or localhost. Each load reads the national CSV (about 12.58 MB for canonical.5), even for one village. An empty scope cannot be exported. Cancel stops transfer or workbook creation at checkpoints; a native cryptographic operation already running may need to finish first. Reload if the release changes."
         },
         {
           "heading": "Digest and trust",
-          "body": "Use HEAD to inspect Repr-Digest; the displayed SHA-256 hex is derived from its base64 value. HEAD without a body has no Content-Digest. /versions only reports the configured runtime pin; a pin is not independent approval or official verification. Compare hashes and sizes against an independently reviewed trusted release catalog."
+          "body": "Use HEAD to inspect Repr-Digest; the displayed SHA-256 hex is derived from its base64 value. HEAD without a body has no Content-Digest. /versions only reports the configured runtime pin; a pin is not independent approval or official verification. Compare hashes and sizes against an independently reviewed trusted release catalog. For pinned releases, HEAD reports the authenticated inventory digest and object availability, not a fresh full-payload read. GET still verifies all bytes and blocks. Official status follows metadata, not field completeness."
         },
         {
           "heading": "Download and verify",
@@ -39,15 +39,15 @@
     },
     "ar": {
       "title": "مركز التنزيل",
-      "description": "اختر JSON أو CSV أو NDJSON من إصدار الواجهة النشط وتحقق من الملفات المكتملة.",
+      "description": "اختر JSON أو CSV أو NDJSON أو Excel (.xlsx) من الإصدار النشط.",
       "sections": [
         {
           "heading": "اختر صيغة",
-          "body": "JSON لتكامل التطبيقات وCSV للجداول والتحليل وNDJSON للمعالجة سطرًا بسطر. تقرأ القائمة أحجام البايتات من /meta وتتاح الأزرار بعد توفر بيانات الصيغة الصحيحة. افحص الإصدار قبل النقل وبعده ولا تخلط بيانات الإصدارات."
+          "body": "JSON لتكامل التطبيقات وCSV للجداول والتحليل وNDJSON للمعالجة سطرًا بسطر. تقرأ القائمة أحجام البايتات من /meta وتتاح الأزرار بعد توفر بيانات الصيغة الصحيحة. افحص الإصدار قبل النقل وبعده ولا تخلط بيانات الإصدارات. يدعم Excel (.xlsx) نطاقات المحافظة والمدينة والمنطقة والقرية. اختر مستوى واحدًا أو جميع المستويات ضمن النطاق المحدد؛ يتم تصدير المنطقة المحددة وتوابعها فقط. تحفظ الرموز الإدارية والبريدية كنص. يتم التحقق من CSV قبل إنشاء المصنف. يتطلب Excel اتصال HTTPS أو localhost. يقرأ كل تحميل ملف CSV الوطني (حوالي 12.58 ميغابايت في canonical.5)، حتى لقرية واحدة. لا يمكن تصدير نطاق بلا سجلات. يوقف الإلغاء النقل أو إنشاء المصنف عند نقاط التحقق؛ قد يلزم اكتمال عملية التشفير الأصلية الجارية أولًا. أعد التحميل إذا تغير الإصدار."
         },
         {
           "heading": "البصمة والثقة",
-          "body": "استخدم HEAD لفحص Repr-Digest؛ تُشتق قيمة SHA-256 السداسية من base64. لا يحتوي HEAD بلا جسم على Content-Digest. يعرض /versions البصمة المهيأة للتشغيل فقط؛ وجودها ليس اعتمادًا مستقلًا أو تحققًا رسميًا. قارن البصمات والأحجام بفهرس إصدار موثوق مراجع مستقلًا."
+          "body": "استخدم HEAD لفحص Repr-Digest؛ تُشتق قيمة SHA-256 السداسية من base64. لا يحتوي HEAD بلا جسم على Content-Digest. يعرض /versions البصمة المهيأة للتشغيل فقط؛ وجودها ليس اعتمادًا مستقلًا أو تحققًا رسميًا. قارن البصمات والأحجام بفهرس إصدار موثوق مراجع مستقلًا. للإصدارات المثبتة ببصمة، يعرض HEAD بصمة الفهرس الموثق وتوفر الملف، وليس قراءة كاملة جديدة للمحتوى. يتحقق GET من جميع البايتات والكتل. تتبع الحالة الرسمية البيانات الوصفية لا اكتمال الحقول."
         },
         {
           "heading": "التنزيل والتحقق",

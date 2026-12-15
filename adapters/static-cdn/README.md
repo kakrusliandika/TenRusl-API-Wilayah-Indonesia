@@ -1,14 +1,22 @@
-# Static CDN — immutable dataset distribution
+# 📦 CDN statis — Distribusi dataset immutable
 
-[README](../../README.md) · [Deployment](../../docs/DEPLOYMENT.md) · [Database](../../docs/DATABASE.md)
+[README](../../README.md) · [Penerapan](../../docs/DEPLOYMENT.md) · [Basis data](../../docs/DATABASE.md)
 
-This is a distribution-only adapter guide, not an API server. Only approved immutable snapshot bytes may be exposed. Supply explicit `TENRUSL_DATA_VERSION` and independently approved `TENRUSL_RELEASE_CHECKSUM_SHA256` in the shell, and ensure matching local validated snapshot exists (or enable reviewed private rebuild). From project root:
+Panduan ini hanya untuk distribusi, bukan server API. Hanya byte snapshot immutable yang telah disetujui boleh dipublikasikan. Pasok `TENRUSL_DATA_VERSION` dan `TENRUSL_RELEASE_CHECKSUM_SHA256` yang disetujui independen di shell, serta pastikan snapshot lokal yang cocok telah divalidasi (atau aktifkan rebuild privat yang ditinjau). Dari root proyek:
 
 ```bash
 npm run data:validate-shards -- --version "$TENRUSL_DATA_VERSION" --sha256 "$TENRUSL_RELEASE_CHECKSUM_SHA256"
 node scripts/build-deployment.mjs origin
 ```
 
-Output `.staging/distribution-origin/` contains `data/<version>/...`. Publish that directory only after approval, maintaining paths and exact SHA-256 bytes; no redirects or transformations. Serve JSON as application/json, CSV as text/csv, NDJSON as application/x-ndjson. Versioned objects can use immutable caching; version selection lives outside immutable content. Configure TLS, traffic quotas and bandwidth/concurrency limits independently. Never expose repository source, raw reference evidence, `.env`, or staging internals. The origin may contain runtime indexes and controls intentionally required by distribution; review their provenance and permissions before publication.
+Output `.staging/distribution-origin/` berisi `data/<version>/...`. Publikasikan direktori tersebut hanya setelah persetujuan, dengan path dan byte SHA-256 identik, tanpa redirect atau transformasi. Sajikan JSON sebagai `application/json`, CSV sebagai `text/csv`, dan NDJSON sebagai `application/x-ndjson`. Objek berversi dapat menggunakan cache immutable; pemilihan versi berada di luar konten immutable. Konfigurasikan TLS, kuota trafik, bandwidth dan concurrency secara independen. Jangan membuka kode sumber, bukti referensi mentah, `.env` atau internal staging. Origin dapat memuat indeks runtime dan kontrol yang sengaja diperlukan oleh distribusi; tinjau provenance dan izin sebelum publikasi.
 
-Layout includes `provinsi/index.json`, `kabupaten/<province-id>/index.json`, `kecamatan/<province-id>/<regency-id>/index.json`, `kelurahan/<province-id>/<regency-id>/<district-id>/index.json`, search shards/catalog, meta/manifest/checksum, tree and `download/all.min.json`, `download/all.csv`, `download/all.ndjson`. Detail lookups use parent list, not per-ID file. Application host denies `/data/`; configure the separate origin as `TENRUSL_ASSET_ORIGIN` and validate with deployment packaging and `check:deployment`. Static hosting does not implement API envelope, ranking, locale, quota or health. Preserve prior approved origin/release for rollback. Never claim hosted acceptance from a local checksum match.
+Struktur memuat `provinsi/index.json`, `kabupaten/<province-id>/index.json`, `kecamatan/<province-id>/<regency-id>/index.json`, `kelurahan/<province-id>/<regency-id>/<district-id>/index.json`, shard/catalog pencarian, meta/manifest/checksum, tree, `download/all.min.json`, `download/all.csv`, dan `download/all.ndjson`. Detail mencari daftar induk, bukan file per ID. Host aplikasi menolak `/data/`; konfigurasikan origin terpisah sebagai `TENRUSL_ASSET_ORIGIN` dan validasi dengan packaging deployment dan `check:deployment`. Hosting statis tidak mengimplementasikan struktur respons API, ranking, locale, kuota atau health. Pertahankan origin/rilis sebelumnya untuk rollback. Kecocokan checksum lokal bukan bukti penerimaan hosting.
+
+## 🔍 Pemeriksaan distribusi
+
+```bash
+npm run check:deployment -- --version "$TENRUSL_DATA_VERSION"
+```
+
+Dengan `TENRUSL_ASSET_ORIGIN` dikonfigurasi, periksa hasil origin distribusi secara terpisah dari aplikasi. Artefak atau input penyedia yang kurang dapat membuat gerbang keseluruhan BLOCKED. Verifikasi byte, digest, MIME, TLS, bandwidth dan rollback secara independen. Excel dibuat oleh portal dari `/api/v1/download/csv`; CDN statis tidak menyediakan endpoint XLSX dinamis dan tidak boleh menyajikan bukti sumber privat. Lihat [Penerapan](../../docs/DEPLOYMENT.md).

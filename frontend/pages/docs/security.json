@@ -24,6 +24,10 @@
         {
           "heading": "Responsible disclosure",
           "body": "Ikuti SECURITY.md di root repository. Laporkan secara privat melalui GitHub private vulnerability reporting jika tersedia; jika tidak, minta kanal privat maintainer. Sertakan versi aplikasi/dataset, adapter, dampak dan reproduksi minimal yang diizinkan; redaksi secret dan data pribadi. Tidak ada SLA, bug bounty atau email terverifikasi yang dijanjikan."
+        },
+        {
+          "heading": "Excel dan bukti kepercayaan",
+          "body": "Excel dibuat di browser menggunakan CSV yang diperiksa ukuran, versi dan SHA-256; gunakan HTTPS atau localhost yang mendukung Web Crypto. Kode disimpan sebagai teks, bukan formula. Integritas transport dan approval artefak independen berbeda dari review paritas administratif. Jangan menyimpulkan WAF global aktif dari limiter lokal; validasi ingress di tiap deployment."
         }
       ]
     },
@@ -50,6 +54,10 @@
         {
           "heading": "Responsible disclosure",
           "body": "Follow SECURITY.md in the repository root. Report privately through GitHub private vulnerability reporting if enabled; otherwise request a private maintainer channel. Include app/dataset versions, adapter, impact and authorized minimal reproduction; redact secrets and personal data. No SLA, bounty or verified email is promised."
+        },
+        {
+          "heading": "Excel and trust evidence",
+          "body": "Excel is built in the browser from CSV checked for size, version and SHA-256; use HTTPS or localhost with Web Crypto. Codes are stored as text, not formulas. Transport integrity and independent artifact approval differ from administrative parity review. Do not infer a global WAF from the local limiter; validate ingress per deployment."
         }
       ]
     },
@@ -76,6 +84,10 @@
         {
           "heading": "الإفصاح المسؤول",
           "body": "اتبع SECURITY.md في جذر المستودع. أبلغ سرًا عبر GitHub private vulnerability reporting إن كانت مفعلة وإلا اطلب قناة خاصة من المشرف. أرفق إصدار التطبيق والبيانات والمحول والأثر وإعادة إنتاج مصرح بها ومختصرة؛ احذف الأسرار والبيانات الشخصية. لا يوجد وعد باتفاقية خدمة أو مكافأة أو بريد موثّق."
+        },
+        {
+          "heading": "Excel وأدلة الثقة",
+          "body": "يُنشأ Excel في المتصفح من CSV بعد التحقق من الحجم والإصدار وSHA-256؛ استخدم HTTPS أو localhost مع Web Crypto. تحفظ الرموز كنص لا كصيغ. سلامة النقل واعتماد الأثر المستقل يختلفان عن مراجعة التطابق الإداري. لا تستنتج تفعيل WAF عالمي من المحدد المحلي؛ تحقق من المدخل لكل نشر."
         }
       ]
     }

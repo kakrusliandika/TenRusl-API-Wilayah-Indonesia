@@ -77,16 +77,16 @@ export function tenruslGetJenisName(
   tenruslJenis: TenRuslWilayahJenis | TenRuslLegacyWilayahJenis,
   tenruslLanguage: TenRuslSupportedLanguage = 'id'
 ): string {
-  const key=tenruslJenis.toLowerCase() as TenRuslWilayahJenis;
-  return TENRUSL_JENIS_LABELS[key]?.[tenruslLanguage==='ar'?2:tenruslLanguage==='en'?1:0] ?? tenruslJenis;
+  const key = tenruslJenis.toLowerCase() as TenRuslWilayahJenis;
+  return TENRUSL_JENIS_LABELS[key]?.[tenruslLanguage === 'ar' ? 2 : tenruslLanguage === 'en' ? 1 : 0] ?? tenruslJenis;
 }
 
 /**
  * Get all jenis names
  */
 export function tenruslGetAllJenisNames(tenruslLanguage: TenRuslSupportedLanguage = 'id'): Record<TenRuslWilayahJenis | TenRuslLegacyWilayahJenis, string> {
-  const labels=Object.fromEntries(Object.keys(TENRUSL_JENIS_LABELS).flatMap(value=>{const key=value as TenRuslWilayahJenis,label=tenruslGetJenisName(key,tenruslLanguage);return [[key,label],[key[0].toUpperCase()+key.slice(1),label]];}));
-  return labels as Record<TenRuslWilayahJenis | TenRuslLegacyWilayahJenis,string>;
+  const labels = Object.fromEntries(Object.keys(TENRUSL_JENIS_LABELS).flatMap(value => { const key = value as TenRuslWilayahJenis, label = tenruslGetJenisName(key, tenruslLanguage); return [[key, label], [key[0].toUpperCase() + key.slice(1), label]]; }));
+  return labels as Record<TenRuslWilayahJenis | TenRuslLegacyWilayahJenis, string>;
 }
 
 // ============================================================
@@ -102,16 +102,16 @@ export function tenruslGetEntityDisplayName(
   tenruslOptions: { includeLevel?: boolean; includeCode?: boolean } = {}
 ): string {
   let tenruslName = tenruslEntity.nama;
-  
+
   if (tenruslOptions.includeCode) {
     tenruslName = `${tenruslEntity.kode_kemendagri} - ${tenruslName}`;
   }
-  
+
   if (tenruslOptions.includeLevel) {
     const tenruslLevelName = tenruslGetGeoLevelName(tenruslEntity.level, tenruslLanguage);
     tenruslName = `[${tenruslLevelName}] ${tenruslName}`;
   }
-  
+
   return tenruslName;
 }
 
@@ -133,8 +133,8 @@ export function tenruslGetEntityFullPath(
   tenruslAncestors: TenRuslWilayahEntity[],
   tenruslLanguage: TenRuslSupportedLanguage = 'id'
 ): string {
-  const tenruslParts = tenruslAncestors.map(tenruslA => tenruslGetEntityDisplayName(tenruslA, tenruslLanguage, {includeLevel:true}));
-  tenruslParts.push(tenruslGetEntityDisplayName(tenruslEntity, tenruslLanguage, {includeLevel:true}));
+  const tenruslParts = tenruslAncestors.map(tenruslA => tenruslGetEntityDisplayName(tenruslA, tenruslLanguage, { includeLevel: true }));
+  tenruslParts.push(tenruslGetEntityDisplayName(tenruslEntity, tenruslLanguage, { includeLevel: true }));
   return tenruslParts.join(' > ');
 }
 
@@ -166,7 +166,7 @@ export function tenruslBuildLocalizedMeta(
 ): Record<string, unknown> {
   const tenruslLevelNames = tenruslGetAllGeoLevelNames(tenruslLanguage);
   const tenruslLevelNamesPlural = tenruslGetAllGeoLevelNamesPlural(tenruslLanguage);
-  
+
   return {
     ...tenruslBaseMeta,
     _localized: {
@@ -206,11 +206,11 @@ export function tenruslLocalizeSearchResult(
     level_name: tenruslGetGeoLevelName(tenruslEntity.level, tenruslLanguage),
     level_name_plural: tenruslGetGeoLevelNamePlural(tenruslEntity.level, tenruslLanguage),
   };
-  
+
   if (tenruslEntity.level !== 'provinsi') {
     tenruslResult.jenis_name = tenruslGetJenisName(tenruslEntity.jenis as TenRuslWilayahJenis, tenruslLanguage);
   }
-  
+
   if (tenruslAncestors) tenruslResult.full_path = tenruslGetEntityFullPath(tenruslEntity, tenruslAncestors, tenruslLanguage);
   return tenruslResult;
 }
@@ -232,16 +232,16 @@ export function tenruslGetDownloadFileInfo(
   extension: string;
 } {
   const tenruslFormats = {
-    json: {name:'JSON (Minified)', mime_type:'application/json', extension:'.json'},
-    csv: {name:'CSV', mime_type:'text/csv', extension:'.csv'},
-    ndjson: {name:'NDJSON', mime_type:'application/x-ndjson', extension:'.ndjson'},
+    json: { name: 'JSON (Minified)', mime_type: 'application/json', extension: '.json' },
+    csv: { name: 'CSV', mime_type: 'text/csv', extension: '.csv' },
+    ndjson: { name: 'NDJSON', mime_type: 'application/x-ndjson', extension: '.ndjson' },
   } as const;
   const tenruslDescriptions = {
-    id:{json:'Data lengkap dalam format JSON ringkas',csv:'Data CSV untuk spreadsheet',ndjson:'Data NDJSON untuk streaming'},
-    en:{json:'Complete data in minified JSON format',csv:'CSV data for spreadsheets',ndjson:'NDJSON data for streaming'},
-    ar:{json:'البيانات الكاملة بصيغة JSON المصغرة',csv:'بيانات CSV لجداول البيانات',ndjson:'بيانات NDJSON للبث التدريجي'},
+    id: { json: 'Data lengkap dalam format JSON ringkas', csv: 'Data CSV untuk spreadsheet', ndjson: 'Data NDJSON untuk streaming' },
+    en: { json: 'Complete data in minified JSON format', csv: 'CSV data for spreadsheets', ndjson: 'NDJSON data for streaming' },
+    ar: { json: 'البيانات الكاملة بصيغة JSON المصغرة', csv: 'بيانات CSV لجداول البيانات', ndjson: 'بيانات NDJSON للبث التدريجي' },
   } as const;
-  return {...tenruslFormats[tenruslFormat], description:(tenruslDescriptions[tenruslLanguage] ?? tenruslDescriptions.id)[tenruslFormat]};
+  return { ...tenruslFormats[tenruslFormat], description: (tenruslDescriptions[tenruslLanguage] ?? tenruslDescriptions.id)[tenruslFormat] };
 }
 
 // ============================================================
@@ -258,7 +258,7 @@ export function tenruslNegotiateLanguage(
   tenruslSupportedLanguages: TenRuslSupportedLanguage[] = ['id', 'en', 'ar'],
   tenruslDefaultLanguage: TenRuslSupportedLanguage = 'id'
 ): TenRuslSupportedLanguage {
-  return tenruslCanonicalNegotiateLanguage(tenruslAcceptLanguage,tenruslQueryLanguage,tenruslHeaderLanguage,tenruslSupportedLanguages,tenruslDefaultLanguage);
+  return tenruslCanonicalNegotiateLanguage(tenruslAcceptLanguage, tenruslQueryLanguage, tenruslHeaderLanguage, tenruslSupportedLanguages, tenruslDefaultLanguage);
 }
 
 // ============================================================

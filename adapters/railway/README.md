@@ -1,15 +1,27 @@
-# TenRusl — Railway deployment
+# ☁️ TenRusl — Penerapan Railway
 
-[README](../../README.md) · [Deployment](../../docs/DEPLOYMENT.md) · [Security](../../SECURITY.md)
+[README](../../README.md) · [Penerapan](../../docs/DEPLOYMENT.md) · [Keamanan](../../SECURITY.md)
 
-## Deployment contract
+## 📋 Kontrak penerapan
 
-[railway.json](../../railway.json) specifies DOCKERFILE builder, health path, 120-second health timeout and restart-on-failure. Use root Dockerfile rather than an obsolete Nixpacks or npm-only build. Review port injection and build-argument support; configure a staging service before production.
+[railway.json](../../railway.json) menentukan builder DOCKERFILE, path kesehatan, timeout 120 detik dan restart saat gagal. Gunakan Dockerfile root, bukan Nixpacks lama atau build npm saja. Tinjau injeksi port dan dukungan argumen build; atur layanan staging sebelum produksi.
 
-## Required build and runtime inputs
+## ⚙️ Input build dan runtime
 
-Set `TENRUSL_DATA_VERSION` and `TENRUSL_RELEASE_CHECKSUM_SHA256` to independently approved version and checksum in both Docker build arguments and runtime environment. Configure `NODE_ENV=production`, `TENRUSL_RATE_LIMIT_ENABLED=true`, and the actual runtime port (container default 3000). Do not use local-only checksum opt-in. Supply credentials through provider secret management, not Docker build args or repository files. The pin is a digest, not a credential. If the provider cannot inject build args, build the image in an authorized CI environment and use an independently verified image artifact if supported; do not weaken the Dockerfile validation. Review the actual provider plan, limits and deployment interface before provisioning.
+Atur `TENRUSL_DATA_VERSION` dan `TENRUSL_RELEASE_CHECKSUM_SHA256` ke versi serta checksum yang disetujui independen, pada argumen build Docker dan lingkungan runtime. Gunakan `NODE_ENV=production`, `TENRUSL_RATE_LIMIT_ENABLED=true`, serta port runtime aktual (default container 3000). Jangan gunakan opt-in checksum lokal. Simpan kredensial di secret manager penyedia, bukan argumen build atau repository. Pin adalah digest, bukan kredensial. Jika penyedia tidak dapat menyuntikkan argumen build, bangun image di CI berizin dan gunakan artefak image yang diverifikasi independen apabila didukung; jangan melemahkan validasi Dockerfile. Tinjau paket, batas sumber daya dan antarmuka deployment aktual sebelum penyediaan layanan.
 
-## Staging acceptance and rollback
+## 🛡️ Penerimaan staging dan pemulihan
 
-The [Dockerfile](../../Dockerfile) rebuilds from source and validates exact immutable snapshot bytes; the runtime image does not need a remote data origin for its local snapshot. Health path `/api/v1/health` must return HTTP 200; check `/api/v1/meta` for version, test static routes, JSON 404, headers and download digests. Health is sampled readiness, not full integrity. Configure TLS, trusted ingress, traffic and resource protection; per-instance rate limit is not global. Run native Docker verification and authorized staging checks per [Development](../../docs/DEVELOPMENT.md) and [Deployment](../../docs/DEPLOYMENT.md). No live deploy or native provider acceptance is asserted. Roll back to matching previously approved image/version/pin, never edit snapshot bytes.
+[Dockerfile](../../Dockerfile) membangun ulang dari sumber dan memvalidasi byte snapshot immutable; image runtime tidak membutuhkan origin data jarak jauh untuk snapshot lokalnya. `/api/v1/health` harus mengembalikan HTTP 200; periksa versi pada `/api/v1/meta`, rute statis, JSON 404, header dan digest unduhan. Health merupakan kesiapan berbasis sampel, bukan pemeriksaan integritas penuh. Konfigurasikan TLS, ingress tepercaya, proteksi trafik dan sumber daya; rate limit per instance bukan batas global. Jalankan verifikasi native Docker dan staging berizin menurut [Pengembangan](../../docs/DEVELOPMENT.md) serta [Penerapan](../../docs/DEPLOYMENT.md). Tidak ada klaim deployment live atau penerimaan native penyedia. Rollback ke image/versi/pin sebelumnya yang telah disetujui, tanpa mengedit byte snapshot.
+
+## 🚀 Penerimaan yang dapat diulang
+
+Jalankan dari root proyek setelah memasok versi dan pin yang disetujui serta menyediakan layanan staging berizin dengan image yang cocok. Atur `TENRUSL_EDGE_ORIGIN` ke URL HTTPS aktual layanan tersebut.
+
+```bash
+npm run verify:native -- --docker --version "$TENRUSL_DATA_VERSION"
+npm run check:deployment -- --version "$TENRUSL_DATA_VERSION" --live-origin "$TENRUSL_EDGE_ORIGIN"
+npm run verify:native -- --version "$TENRUSL_DATA_VERSION" --preview-target railway --preview-origin "$TENRUSL_EDGE_ORIGIN" --authorize-preview
+```
+
+Simpan identitas build/image penyedia dan laporan staging secara independen. Uji Excel di `/downloads/` melalui HTTPS, termasuk wilayah kecil dan pembatalan. Workbook dibuat di browser dari CSV terverifikasi yang sama, bukan endpoint khusus penyedia. Tinjau seluruh gerbang wajib dan persetujuan resmi independen sebelum promosi produksi. Lihat [Excel](../../README.md#download-excel) dan [bukti CI](../../docs/DEVELOPMENT.md).

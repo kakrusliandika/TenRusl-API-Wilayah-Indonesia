@@ -24,6 +24,10 @@
         {
           "heading": "CORS, proxy dan secrets",
           "body": "CORS wildcard cocok untuk API publik tanpa credential. TENRUSL_TRUSTED_PROXY_CIDRS hanya berisi CIDR ingress yang benar-benar dipercaya; biarkan kosong untuk koneksi langsung. Simpan konfigurasi approval dan credential provider di environment deployment, bukan Git atau image."
+        },
+        {
+          "heading": "Identitas release dan SEO",
+          "body": "Versi aplikasi 1.0.1, API v1, schema 2 dan dataset v1.0.1-canonical.5 adalah identitas berbeda. Jangan memakai v1.0.1 sebagai versi dataset. Salin konfigurasi lokal hanya bila belum ada; environment shell/provider menang atas .env. Domain website di frontend/site.json terpisah dari origin distribusi: isi canonicalOrigin HTTPS dan reviewed=true hanya setelah review domain aktual, lalu build ulang frontend."
         }
       ]
     },
@@ -50,6 +54,10 @@
         {
           "heading": "CORS, proxy and secrets",
           "body": "Wildcard CORS is appropriate for a public API without credentials. Set TENRUSL_TRUSTED_PROXY_CIDRS only to trusted ingress CIDRs; leave it empty for direct connections. Keep approval configuration and provider credentials in deployment environment, not Git or images."
+        },
+        {
+          "heading": "Release identity and SEO",
+          "body": "Application 1.0.1, API v1, schema 2 and dataset v1.0.1-canonical.5 are distinct identities. Do not use v1.0.1 as the dataset version. Copy local configuration only if absent; shell/provider environment overrides .env. The site domain in frontend/site.json is separate from the distribution origin: set HTTPS canonicalOrigin and reviewed=true only after reviewing the actual domain, then rebuild the frontend."
         }
       ]
     },
@@ -76,6 +84,10 @@
         {
           "heading": "CORS والوكيل والأسرار",
           "body": "يناسب CORS العام واجهة عامة بلا بيانات اعتماد. اضبط TENRUSL_TRUSTED_PROXY_CIDRS فقط لشبكات الدخول الموثوقة واتركه فارغًا للاتصال المباشر. احفظ إعدادات الموافقة وبيانات اعتماد المزود في بيئة النشر لا في Git أو الصور."
+        },
+        {
+          "heading": "هوية الإصدار وتحسين محركات البحث",
+          "body": "إصدار التطبيق 1.0.1 وAPI v1 والمخطط 2 وإصدار البيانات v1.0.1-canonical.5 هويات مختلفة. لا تستخدم v1.0.1 كإصدار للبيانات. انسخ الإعداد المحلي فقط إذا لم يكن موجودًا؛ تتقدم متغيرات البيئة على .env. نطاق الموقع في frontend/site.json مستقل عن أصل التوزيع: اضبط canonicalOrigin عبر HTTPS وreviewed=true بعد مراجعة النطاق الفعلي ثم أعد بناء الواجهة."
         }
       ]
     }

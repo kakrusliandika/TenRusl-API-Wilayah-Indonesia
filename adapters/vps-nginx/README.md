@@ -1,9 +1,21 @@
-# VPS / Nginx — Node runtime behind trusted ingress
+# ⚙️ VPS / Nginx — Runtime Node di balik ingress tepercaya
 
-[README](../../README.md) · [Setup](../../docs/SETUP.md) · [Deployment](../../docs/DEPLOYMENT.md) · [Security](../../SECURITY.md)
+[README](../../README.md) · [Persiapan](../../docs/SETUP.md) · [Penerapan](../../docs/DEPLOYMENT.md) · [Keamanan](../../SECURITY.md)
 
-Build from clean source with Node 24/npm 11–12, validated immutable release and approved version/pin. `npm run build` emits `dist/adapters/node/index.js` and shared transport/core; `npm start` uses it with the public assets and release under `public/data/<version>/`. Set NODE_ENV=production, HOST=127.0.0.1 (direct host install), PORT=3000, explicit `TENRUSL_DATA_VERSION`, `TENRUSL_RELEASE_CHECKSUM_SHA256`, rate limit enabled, and trusted proxy CIDR for the actual Nginx peer. Use a dedicated unprivileged process supervisor/service account and read-only release. Keep runtime environment private and out of Git; restart gracefully for version changes.
+Bangun dari sumber bersih menggunakan Node 24/npm 11–12, rilis immutable tervalidasi dan versi/pin yang disetujui. `npm run build` menghasilkan `dist/adapters/node/index.js` dan transport/core bersama; `npm start` menjalankannya dengan aset publik dan rilis di `public/data/<version>/`. Atur `NODE_ENV=production`, `HOST=127.0.0.1` (instalasi langsung di host), `PORT=3000`, `TENRUSL_DATA_VERSION` dan `TENRUSL_RELEASE_CHECKSUM_SHA256` eksplisit, rate limit aktif, serta CIDR proxy tepercaya untuk peer Nginx aktual. Gunakan supervisor proses/akun layanan khusus tanpa hak istimewa dan rilis read-only. Jaga lingkungan runtime privat di luar Git; restart secara graceful ketika versi berubah.
 
-For Compose, provide approved version/pin as build and runtime env; `docker compose --profile proxy up -d` uses loopback host ports, API health check and fixed trusted Nginx peer 172.29.240.3/32. Stop with `docker compose down`. See [nginx example](../../config/nginx.conf.example): intended for Compose HTTP. For VPS host install replace upstream `api:3000` with local backend, configure actual TLS certificate and hostname, fixed HTTPS redirect, and trust only the real proxy address. Restrict direct access to backend. Test using `nginx -t` before reload.
+Untuk Compose, pasok versi/pin yang disetujui sebagai env build dan runtime; `docker compose --profile proxy up -d` menggunakan port host loopback, health check API dan peer Nginx tepercaya tetap `172.29.240.3/32`. Hentikan dengan `docker compose down`. Lihat [contoh Nginx](../../config/nginx.conf.example), yang ditujukan untuk Compose HTTP. Untuk instalasi VPS, ganti upstream `api:3000` dengan backend lokal, atur sertifikat TLS dan hostname aktual, redirect HTTPS tetap, dan percayai hanya alamat proxy sebenarnya. Batasi akses langsung backend. Uji `nginx -t` sebelum reload.
 
-The example overwrites X-Forwarded-For/Proto, strips untrusted forwarding, denies raw `/data/`, disables proxy caching/buffering, and applies general/search/download/lookup request and connection budgets. Configure real provider ingress and logging policy; do not trust arbitrary forwarding chains or all IPs. Verify health, meta, 404, CSP, CORS, HEAD/GET digest and full downloads on authorized staging with `npm run check:deployment -- --live-origin "$TENRUSL_EDGE_ORIGIN"`. Native/production evidence is required; syntax is not deployment validation. Keep prior image, version, pin and origin together for rollback.
+Contoh tersebut menimpa X-Forwarded-For/Proto, menghapus forwarding tidak tepercaya, menolak `/data/` mentah, menonaktifkan proxy caching/buffering serta membatasi permintaan dan koneksi umum/search/download/lookup. Atur ingress dan kebijakan log yang nyata; jangan mempercayai rantai forwarding sembarang atau semua IP. Verifikasi health, meta, 404, CSP, CORS, digest HEAD/GET dan unduhan lengkap pada staging berizin menggunakan `npm run check:deployment -- --live-origin "$TENRUSL_EDGE_ORIGIN"`. Bukti native/produksi wajib; sintaks bukan validasi deployment. Simpan image, versi, pin dan origin sebelumnya bersama-sama untuk rollback.
+
+## 🧪 Verifikasi target
+
+Setelah TLS dan ingress tepercaya dikonfigurasi, uji origin staging aktual yang telah diizinkan (bukan host publik sembarang):
+
+```bash
+npm run verify:native -- --node --docker --version "$TENRUSL_DATA_VERSION"
+npm run check:deployment -- --version "$TENRUSL_DATA_VERSION" --live-origin "$TENRUSL_EDGE_ORIGIN"
+npm run verify:native -- --version "$TENRUSL_DATA_VERSION" --preview-target vps --preview-origin "$TENRUSL_EDGE_ORIGIN" --authorize-preview
+```
+
+Gunakan HTTPS untuk Excel di browser selain localhost. Verifikasi byte CSV dan versi rilis yang sama melalui ingress; nonaktifkan transformasi yang merusak artefak, bukan pemeriksaan integritas. Kumpulkan bukti konfigurasi Nginx/ingress dan penyedia aktual. Lihat [Excel](../../README.md#download-excel).

@@ -1,14 +1,14 @@
-# API Reference — TenRusl v1 / schema 2
+# 📡 Referensi API — TenRusl v1 / skema 2
 
-[README](../README.md) · [Architecture](ARCHITECTURE.md) · [Setup](SETUP.md)
+[README](../README.md) · [Arsitektur](ARCHITECTURE.md) · [Persiapan](SETUP.md)
 
-Local base: `http://127.0.0.1:3000/api/v1`. Application `1.0.1`, legacy dataset `v1.0.1-canonical.1`; current local candidate `v1.0.1-canonical.5` (not approved). This is the canonical contract, not an assertion of public deployment.
+URL dasar lokal: `http://127.0.0.1:3000/api/v1`. Aplikasi `1.0.1`, dataset lama `v1.0.1-canonical.1`; kandidat lokal saat ini `v1.0.1-canonical.5` (belum disetujui). Ini kontrak kanonis, bukan klaim deployment publik.
 
-## Stable endpoints (23 patterns including aliases)
+## 📋 Endpoint stabil (23 pola termasuk alias)
 
-| No | GET path relative to `/api/v1` | Required query |
+| No | Path GET relatif terhadap `/api/v1` | Kueri wajib |
 |---:|---|---|
-| 1 | `/` (also empty suffix) | — |
+| 1 | `/` (juga akhiran kosong) | — |
 | 2 | `/meta` | — |
 | 3 | `/health` | — |
 | 4 | `/provinsi` | — |
@@ -25,22 +25,22 @@ Local base: `http://127.0.0.1:3000/api/v1`. Application `1.0.1`, legacy dataset 
 | 15 | `/download/ndjson` | — |
 | 16 | `/provinces` | — |
 | 17 | `/provinces/:id` | — |
-| 18 | `/regencies` | `province_id` or `provinsi_id` |
+| 18 | `/regencies` | `province_id` atau `provinsi_id` |
 | 19 | `/regencies/:id` | — |
-| 20 | `/districts` | `province_id`, `regency_id` (or canonical equivalents) |
+| 20 | `/districts` | `province_id`, `regency_id` (atau padanan kanonis) |
 | 21 | `/districts/:id` | — |
-| 22 | `/villages` | `province_id`, `regency_id`, `district_id` (or canonical equivalents) |
+| 22 | `/villages` | `province_id`, `regency_id`, `district_id` (atau padanan kanonis) |
 | 23 | `/villages/:id` | — |
 
-HEAD has no body. OPTIONS handles CORS. Unsupported methods return 405. Root API and `/meta` return metadata. Frontend `/` is HTML and is not an API endpoint.
+HEAD tidak memiliki isi. OPTIONS menangani CORS. Metode tidak didukung mengembalikan 405. Root API dan `/meta` mengembalikan metadata. Frontend `/` adalah HTML, bukan endpoint API.
 
-## ID and parameters
+## 🆔 ID dan parameter
 
-All IDs are **strings**, not numbers. Province `62pp` (4 digits), regency `62pp1xxx` (8), district `62pp1xxx2xxx` (12), village `62pp1xxx2xxx3xxx` (16). Segments `xxx` cannot be `000`; actual existence checked independently. Do not convert `kode_kemendagri` or `kode_bps` into internal ID by stripping dots. Example chain `6201` → `62011001` → `620110012001` → `6201100120013001`. Detail accepts matching optional ancestor filters. List requires every ancestor in its hierarchy.
+Semua ID berupa **string**, bukan angka. Provinsi `62pp` (4 digit), kabupaten/kota `62pp1xxx` (8), kecamatan `62pp1xxx2xxx` (12), desa `62pp1xxx2xxx3xxx` (16). Segmen `xxx` tidak boleh `000`; keberadaan diperiksa independen. Jangan mengubah `kode_kemendagri` atau `kode_bps` menjadi ID internal dengan menghapus titik. Contoh rantai `6201` → `62011001` → `620110012001` → `6201100120013001`. Detail menerima filter induk opsional yang cocok; daftar memerlukan seluruh induk pada hierarkinya.
 
-Common options: `lang=id|en|ar` (`language` alias), `cache=false|0` for bypass (`no-cache` legacy flag). Default language ID on Indonesian routes, EN on English aliases unless explicitly selected; `Accept-Language` may influence selection. `province_id`, `regency_id`, `district_id` are aliases of `provinsi_id`, `kabupaten_id`, `kecamatan_id`. Sending both aliases or duplicate/unknown params is rejected. Query keys and ID formats are strict.
+Opsi umum: `lang=id|en|ar` (alias `language`), `cache=false|0` untuk bypass (`no-cache` flag lama). Bahasa default ID untuk rute Indonesia, EN untuk alias Inggris kecuali dipilih eksplisit; `Accept-Language` dapat memengaruhi pilihan. `province_id`, `regency_id`, `district_id` adalah alias `provinsi_id`, `kabupaten_id`, `kecamatan_id`. Mengirim kedua alias atau parameter duplikat/tak dikenal ditolak. Kunci kueri dan format ID ketat.
 
-Search accepts `q`, `level=all|provinsi|kabupaten|kecamatan|kelurahan` (English level aliases allowed), `limit` positive integer up to configured maximum (default 50), optional matching ancestor filters. `q` nonblank, maximum configured length (default 100). Searches official names, alias names, ID and official codes and postcode. List has no pagination; search limit is not pagination. Search `total` in public envelope counts returned items only; `meta.matched_total` reports the matched count for a completed search. Short/nonblank queries remain supported, but unscoped queries without a token of at least three characters can require a wide scan. Scope with `provinsi_id`, `kabupaten_id`, or `kecamatan_id` when possible. Default search resource budgets are 64 MiB, 150,000 rows and 8 seconds; exhaustion fails rather than returning partial success. Names may repeat; always use IDs and parent context.
+Search menerima `q`, `level=all|provinsi|kabupaten|kecamatan|kelurahan` (alias level Inggris diterima), `limit` bilangan bulat positif hingga maksimum konfigurasi (default 50), filter induk opsional yang cocok. `q` tidak boleh kosong dan dibatasi panjangnya (default 100). Pencarian meliputi nama resmi, alias, ID, kode resmi dan kode pos. Daftar tidak memiliki pagination; batas search bukan pagination. `total` menghitung item yang dikembalikan; `meta.matched_total` melaporkan jumlah kecocokan pencarian selesai. Kueri pendek tetap didukung, tetapi tanpa scope dan token minimal tiga karakter dapat memicu pencarian luas. Gunakan `provinsi_id`, `kabupaten_id` atau `kecamatan_id` bila mungkin. Batas pencarian default 64 MiB, 150.000 baris dan 8 detik; jika habis, permintaan gagal, bukan hasil sukses parsial. Nama dapat berulang; gunakan ID dan konteks induk.
 
 ```powershell
 $base = 'http://127.0.0.1:3000/api/v1'
@@ -51,31 +51,31 @@ curl.exe -i "$base/kelurahan/6201100120013001"
 curl.exe -i "$base/search?q=Aceh&limit=10"
 ```
 
-## JSON contract
+## 📄 Kontrak JSON
 
-Success: `success: true`, `meta` (`app`, `prefix`, `version`, `data_version`, `endpoint`, `language`, `cache`, `source`), `total`, `data`. List/search data is array; detail/meta/health data is object. `total` equals array length or one for object. `cache` is `HIT`, `MISS` or `BYPASS`. `data` of a detail is a canonical record. Metadata can include localized presentation fields. Official names are unchanged.
+Sukses: `success: true`, `meta` (`app`, `prefix`, `version`, `data_version`, `endpoint`, `language`, `cache`, `source`), `total`, `data`. Data daftar/search berupa array; detail/meta/health berupa objek. `total` sama dengan panjang array atau satu untuk objek. `cache` adalah `HIT`, `MISS` atau `BYPASS`. `data` pada detail merupakan rekaman kanonis. Metadata dapat memuat atribut presentasi terlokalisasi. Nama resmi tidak berubah.
 
-| Field | Type / applies to |
+| Atribut | Tipe / berlaku untuk |
 |---|---|
-| `id`, `nama`, `kode_lokal`, `kode_kemendagri`, `provinsi_id` | string, all levels |
-| `nama_singkat_lain` | string array, all |
-| `level` | canonical level string, all |
-| `kode_bps` | string or null, all |
-| `luas_wilayah_m2` | number or null, all |
-| `ibu_kota`, `logo`, `dasar_hukum` | string or null, all |
-| `tahun_berdiri`, `tahun_resmi` | number or null, all |
-| `jenis` | enum string, kabupaten/kecamatan/kelurahan only |
-| `kabupaten_id` | string, kabupaten and descendants |
-| `kecamatan_id` | string, kecamatan and descendants |
-| `kelurahan_id` | string, kelurahan only |
-| `kode_pos` | string array or null, kelurahan only |
-| `rukun_warga` | typed nested local-unit array or null, kelurahan only; see [Database](DATABASE.md) |
+| `id`, `nama`, `kode_lokal`, `kode_kemendagri`, `provinsi_id` | string, semua tingkatan |
+| `nama_singkat_lain` | array string, semua |
+| `level` | string level kanonis, semua |
+| `kode_bps` | string atau null, semua |
+| `luas_wilayah_m2` | number atau null, semua |
+| `ibu_kota`, `logo`, `dasar_hukum` | string atau null, semua |
+| `tahun_berdiri`, `tahun_resmi` | number atau null, semua |
+| `jenis` | string enum, hanya kabupaten/kecamatan/kelurahan |
+| `kabupaten_id` | string, kabupaten dan turunannya |
+| `kecamatan_id` | string, kecamatan dan turunannya |
+| `kelurahan_id` | string, hanya kelurahan |
+| `kode_pos` | array string atau null, hanya kelurahan |
+| `rukun_warga` | array satuan lokal bertipe dan bersarang atau null, hanya kelurahan; lihat [Basis data](DATABASE.md) |
 
-`null` means unknown/unavailable unless attested not applicable; `[]` is an empty collection, not automatically verified. Never invent unknown metadata. Record field counts: 14/16/17/20. Jenis kabupaten: `kabupaten`, `kota`, `kabupaten_administrasi`, `kota_administrasi`. Kecamatan: `kecamatan`, `distrik`, `kapanewon`, `kemantren`. Kelurahan: `desa`, `kelurahan`, `kalurahan`, `kampung`, `kampung_adat`, `gampong`, `nagari`, `pekon`, `nagori`, `kute`, `lembang`, `kepenghuluan`, `dusun`, `tiyuh`, `kampong`.
+`null` berarti tidak diketahui/tidak tersedia kecuali dibuktikan tidak berlaku; `[]` koleksi kosong, bukan otomatis terverifikasi. Jangan membuat metadata yang tidak diketahui. Jumlah atribut rekaman: 14/16/17/20. Jenis kabupaten: `kabupaten`, `kota`, `kabupaten_administrasi`, `kota_administrasi`. Kecamatan: `kecamatan`, `distrik`, `kapanewon`, `kemantren`. Kelurahan: `desa`, `kelurahan`, `kalurahan`, `kampung`, `kampung_adat`, `gampong`, `nagari`, `pekon`, `nagori`, `kute`, `lembang`, `kepenghuluan`, `dusun`, `tiyuh`, `kampong`.
 
-Search item fields: `id`, `kode_kemendagri`, `kode_bps`, `nama`, `nama_singkat_lain`, `level`, `score`, `path` (official code), `apiPath` (detail URL), `highlight` (plain text), `jenis` and parent IDs as applicable. Treat highlight as text, not HTML.
+Atribut hasil search: `id`, `kode_kemendagri`, `kode_bps`, `nama`, `nama_singkat_lain`, `level`, `score`, `path` (kode resmi), `apiPath` (URL detail), `highlight` (teks biasa), `jenis` dan ID induk jika berlaku. Perlakukan highlight sebagai teks, bukan HTML.
 
-Actual canonical record from `data/provinsi.json` (detail `data` payload):
+Rekaman kanonis aktual dari `data/provinsi.json` (payload `data` detail):
 
 ```json
 {
@@ -100,33 +100,39 @@ Actual canonical record from `data/provinsi.json` (detail `data` payload):
 }
 ```
 
-## Errors, caching and downloads
+<a name="errors-caching-and-downloads"></a>
 
-Error envelope `success: false`, `error.code`, `error.message` (may be absent on transport errors), optional validation detail. HTTP 400 invalid input, 403 denied preflight, 404 route/record missing, 405 method, 413 payload, 429 quota (`Retry-After`), 500 internal, 503 unavailable. Health degraded deliberately returns HTTP 503 with `success: true` and `data.status: degraded`; always check HTTP status. Healthy 200. Global preflight OPTIONS can return 204 even for an unknown API route; it does not prove route existence. Conditional GET 304 and HEAD responses have no body. `If-None-Match` with ETag supports revalidation; `Cache-Control: no-cache` triggers fresh application read, explicit bypass/no-store disables cache. Successful verified downloads provide SHA-256 `Content-Digest` and `Repr-Digest` in `sha-256=:<base64>:` form, with `Cache-Control` including `no-transform`. For cacheable pinned downloads, the weak ETag is derived from the approved object digest; explicit bypass or unpinned development removes it. HEAD/304 omit Content-Digest while retaining the representation digest. Do not confuse ETag with a cryptographic signature. Weighted rate limit default production budget 100 units/min per instance; search 5 (unscoped wide search 10, except province-level scope), lookup 3, download 20, other request 1. See [security](../SECURITY.md).
+## 🔒 Kesalahan, cache dan unduhan
 
-Downloads are streamed attachments, not API envelopes. JSON = object of level arrays; NDJSON = one canonical object per line; CSV = union of canonical fields, arrays encoded as JSON. Verify SHA-256 against the pinned release checksum and preserve ID/code/postcode columns as text in spreadsheets. Abort long downloads when no longer needed. Downloads are fully verified before response construction, then verified in blocks during transfer. A later storage mutation can interrupt an already started stream; discard partial output. Health is sampled readiness, not proof that every byte of every download is currently intact. Application host `/data/` and `/distribution-routing.json` are denied (404); raw distribution uses a separately configured immutable HTTPS origin. No arbitrary origin selection by query.
+Struktur error `success: false`, `error.code`, `error.message` (dapat tidak tersedia pada kesalahan transport), detail validasi opsional. HTTP 400 input tidak sah, 403 preflight ditolak, 404 rute/rekaman tidak ditemukan, 405 metode, 413 payload, 429 kuota (`Retry-After`), 500 internal, 503 tidak tersedia. Health degraded sengaja memberi HTTP 503 dengan `success: true` dan `data.status: degraded`; selalu periksa status HTTP. Healthy 200. Preflight OPTIONS global dapat merespons 204 bahkan untuk rute API tak dikenal; bukan bukti keberadaan rute. GET bersyarat 304 dan HEAD tanpa isi. `If-None-Match` dengan ETag mendukung revalidasi; `Cache-Control: no-cache` memicu pembacaan aplikasi baru, bypass/no-store menonaktifkan cache. Unduhan terverifikasi sukses memberikan SHA-256 `Content-Digest` dan `Repr-Digest` berbentuk `sha-256=:<base64>:` serta `Cache-Control` berisi `no-transform`. Pada unduhan terpin yang dapat di-cache, ETag lemah diturunkan dari digest objek yang disetujui; bypass eksplisit atau development tanpa pin menghapusnya. HEAD/304 menghilangkan Content-Digest tetapi mempertahankan digest representasi. ETag bukan tanda tangan kriptografis. Kuota default produksi berbobot 100 unit/menit per instance; search 5 (search luas tanpa scope 10, kecuali scope level provinsi), lookup 3, download 20, lainnya 1. Lihat [keamanan](../SECURITY.md).
 
-## Migration
+Unduhan adalah lampiran streaming, bukan struktur respons API. JSON = objek array level; NDJSON = satu objek kanonis per baris; CSV = gabungan atribut kanonis, array dikodekan JSON. Verifikasi SHA-256 terhadap checksum rilis terpin dan pertahankan kolom ID/kode/kode pos sebagai teks. Batalkan unduhan panjang jika tidak diperlukan. GET diperiksa penuh sebelum respons dibentuk, lalu diverifikasi per blok saat transfer. Pada rilis terpin, HEAD memeriksa berkas kontrol, digest terikat inventaris dan keberadaan objek; tidak membaca ulang payload. HEAD development tanpa pin tetap menjalankan preflight penuh. HEAD bukan bukti integritas payload saat ini; verifikasi byte GET secara independen. Mutasi storage setelahnya dapat menghentikan stream; buang hasil parsial. Health merupakan kesiapan berbasis sampel, bukan bukti setiap byte unduhan utuh. Host aplikasi menolak `/data/` dan `/distribution-routing.json` (404); distribusi mentah memakai origin HTTPS immutable terpisah. Tidak ada pemilihan origin sembarang melalui kueri.
 
-Old ID 2/4/6/10 and fields `kode`, `kode_tanpa_titik`, `nama_normal`, `pos_code` are not accepted as the canonical contract. Use `kode_kemendagri`, `kode_bps`, `kode_lokal`, `nama_singkat_lain`, `kode_pos`. Map via reviewed official codes and registry; do not prefix or pad old IDs blindly. Update clients, types, fixtures and stored references before switching. Keep old immutable version only for rollback with matching old application; no claim of old API compatibility.
+## 🔄 Migrasi
 
-## Lookup extension and release availability
+ID lama 2/4/6/10 dan atribut `kode`, `kode_tanpa_titik`, `nama_normal`, `pos_code` bukan kontrak kanonis. Gunakan `kode_kemendagri`, `kode_bps`, `kode_lokal`, `nama_singkat_lain`, `kode_pos`. Petakan lewat kode resmi dan registry yang ditinjau; jangan menambah prefix atau padding ID lama secara membabi buta. Perbarui client, tipe, fixture dan referensi tersimpan sebelum beralih. Simpan versi immutable lama untuk rollback dengan aplikasi lama yang cocok; tidak ada klaim kompatibilitas API lama.
 
-Machine-readable contract: [OpenAPI 3.1](openapi.yaml). `public/assets/openapi.json` is generated from it for the portal; `/api/v1/openapi.json` returns the pinned release artifact, not an unreviewed newer specification. A legacy release may return 503 for extension operations. Never interpret 503 as absence of a region.
+## 🔍 Ekstensi lookup dan ketersediaan rilis
 
-| GET path | Parameter | Meaning |
+Kontrak mesin: [OpenAPI 3.1](openapi.yaml). `public/assets/openapi.json` dihasilkan darinya untuk portal; `/api/v1/openapi.json` mengembalikan artefak rilis terpin, bukan spesifikasi baru yang belum ditinjau. Rilis lama dapat mengembalikan 503 untuk ekstensi; jangan tafsirkan sebagai wilayah tidak ada.
+
+| Path GET | Parameter | Arti |
 |---|---|---|
-| `/kode-pos` | `kode_pos` (five ASCII digits) | 1:N reviewed field attestations only; empty matches do not certify national absence |
-| `/lookup` | `kode_kemendagri` (dotted canonical format) | canonical identity, explicitly unverified source scope |
-| `/rukun-warga` | `kelurahan_id` | local units with coverage status; null is unknown, [] means an observed empty collection |
-| `/rukun-warga/:id` | string ID `<village-id>:rw:<nomor>` | local unit detail |
-| `/rukun-tetangga` | `rw_id` | nested RT under RW |
-| `/rukun-tetangga/:id` | `<rw-id>:rt:<nomor>` | local unit detail |
-| `/data-quality` | — | versioned coverage and provenance |
-| `/versions` | — | configured pinned release only, not historical/staging discovery |
-| `/openapi.json` | — | release OpenAPI document (raw JSON, not success envelope) |
+| `/kode-pos` | `kode_pos` (lima digit ASCII) | Hanya bukti atribut 1:N yang ditinjau; kecocokan kosong bukan bukti ketidakadaan nasional |
+| `/lookup` | `kode_kemendagri` (format kanonis bertitik) | Identitas kanonis; `unverified` untuk rilis pending, `verified` hanya pada rilis terpin dengan review manusia sah terikat versi atas identitas administratif |
+| `/rukun-warga` | `kelurahan_id` | Satuan lokal dan status cakupan; null tidak diketahui, [] koleksi teramati kosong |
+| `/rukun-warga/:id` | ID string `<village-id>:rw:<nomor>` | Detail satuan lokal |
+| `/rukun-tetangga` | `rw_id` | RT bersarang di bawah RW |
+| `/rukun-tetangga/:id` | `<rw-id>:rt:<nomor>` | Detail satuan lokal |
+| `/data-quality` | — | Cakupan dan provenance berversi |
+| `/versions` | — | Hanya rilis terpin yang dikonfigurasi, bukan penemuan riwayat/staging |
+| `/openapi.json` | — | Dokumen OpenAPI rilis (JSON mentah, bukan struktur sukses) |
 
-Examples (availability depends on the active pinned version; response data is not fabricated):
+Identitas administratif dengan review sah tidak otomatis memverifikasi atribut pengayaan (BPS, kode pos, satuan lokal). `/data-quality` dan `/meta` konsisten pada status verifikasi aktif; `official_review` hanya tersedia pada snapshot approved. Artefak lookup wajib yang hilang atau ekstensi tanpa pin adalah 503, bukan cakupan kosong. OpenAPI sumber menjelaskan kandidat pending; builder memproyeksikan skema approved hanya pada rilis baru yang ditinjau. Spesifikasi dan checksum candidate.5 terpin tidak berubah.
+
+Excel (`.xlsx`) pada `/downloads/` adalah ekspor browser dari CSV rilis terverifikasi, dengan cakupan nasional/provinsi/kabupaten/kecamatan/desa. Tidak ada endpoint `/api/v1/download/xlsx`. Gunakan HTTPS atau localhost, siapkan transfer CSV nasional awal dan periksa rilis sebelum ekspor.
+
+Contoh (ketersediaan bergantung pada versi aktif terpin; respons tidak direkayasa):
 
 ```bash
 curl --fail-with-body 'http://127.0.0.1:3000/api/v1/lookup?kode_kemendagri=11&lang=ar'
@@ -136,12 +142,11 @@ curl --fail-with-body 'http://127.0.0.1:3000/api/v1/data-quality'
 curl --fail-with-body 'http://127.0.0.1:3000/api/v1/versions'
 ```
 
-Missing/invalid input: 400. Valid but absent identity: 404. Rate quota exhaustion: 429 with Retry-After; concurrent admission saturation: 503. Missing or unverifiable release artifact: 503. Do not retry 400; honor Retry-After and backoff for 429/503. Error text may use ID, EN or AR, but codes and official region names stay stable. JSON `Content-Language` and `Vary: Accept-Language` distinguish locale variants; raw download and OpenAPI documents are not translated. See [data quality](DATA-QUALITY.md) and [security](../SECURITY.md).
+Input kurang/tidak valid: 400. Identitas valid tetapi tidak ditemukan: 404. Kuota habis: 429 dengan Retry-After; concurrency penuh: 503. Artefak rilis hilang/tidak terverifikasi: 503. Jangan retry 400; patuhi Retry-After dan backoff untuk 429/503. Teks error dapat ID, EN atau AR, tetapi kode dan nama wilayah resmi stabil. JSON `Content-Language` dan `Vary: Accept-Language` membedakan varian bahasa; unduhan mentah dan OpenAPI tidak diterjemahkan. Lihat [kualitas data](DATA-QUALITY.md) dan [keamanan](../SECURITY.md).
 
-All production examples require verification against the actual staging origin; the local fixture suite is not proof of staging availability.
+Contoh produksi harus diverifikasi terhadap origin staging aktual; fixture lokal bukan bukti staging tersedia.
 
-
-## Identity disambiguation and conditional requests
+## 🧩 Pembedaan identitas dan permintaan bersyarat
 
 ```bash
 BASE=http://127.0.0.1:3000/api/v1
@@ -152,6 +157,10 @@ curl --fail-with-body "$BASE/search?q=Bogor&level=kabupaten&provinsi_id=6213&lim
 curl -I "$BASE/download/csv"
 ```
 
-Both Bogor records have canonical name `Bogor`; the first has kind `kabupaten`, the second `kota`. Do not merge them or rewrite their canonical names. The dropdown uses type-specific labels and preserves the string IDs. Administrative variants remain under the same endpoint.
+Kedua rekaman Bogor bernama kanonis `Bogor`; pertama `kabupaten`, kedua `kota`. Jangan gabungkan atau ubah nama kanonisnya. Dropdown memakai label sesuai jenis dan mempertahankan ID string. Varian administratif tetap pada endpoint sama.
 
-For conditional GET, copy the ETag returned by the same URL/locale and send `If-None-Match` with that exact value; a matching cacheable representation returns 304 without JSON body. `Content-Digest` applies to transferred GET bytes; `Repr-Digest` is also present on HEAD. Do not parse a digest as hexadecimal directly: the header encodes SHA-256 in base64. See [download and verification](../README.md#download-dan-integritas). The 23 stable route patterns plus 9 extension patterns are described by the [OpenAPI source](openapi.yaml); runtime OpenAPI reflects the active pinned snapshot, not a newer build.
+Untuk GET bersyarat, salin ETag dari URL/bahasa yang sama dan kirim `If-None-Match` dengan nilai persis; representasi cacheable yang cocok mengembalikan 304 tanpa isi JSON. `Content-Digest` berlaku pada byte GET yang ditransfer; `Repr-Digest` juga ada pada HEAD. Jangan membaca digest langsung sebagai heksadesimal: header mengode SHA-256 dalam base64. Lihat [unduhan dan verifikasi](../README.md#download-dan-integritas). 23 pola stabil dan 9 ekstensi dijelaskan dalam [OpenAPI sumber](openapi.yaml); OpenAPI runtime mengikuti snapshot aktif terpin, bukan build lebih baru.
+
+## 📊 Kontrak ekspor Excel (portal, bukan REST)
+
+Ekspor browser adalah workbook turunan, bukan rute API tambahan. Di `/downloads/`, muat CSV terpin, pilih cakupan administratif terdalam dan level data (atau semua level), lalu unduh. Level tidak kosong menjadi worksheet; `Metadata` menyimpan versi, status resmi, SHA-256 sumber, cakupan dan level. Seluruh nilai berupa teks, termasuk isi yang menyerupai formula dan nol awal. Pilihan kosong tidak dapat diekspor. Perubahan rilis membatalkan snapshot yang dimuat; muat ulang sebelum mencoba lagi. SHA-256 memerlukan HTTPS/localhost; pembatalan pada checkpoint. Lihat [Excel README](../README.md#download-excel) dan [keamanan](../SECURITY.md). XLSX dan digest CSV yang cocok bukan bukti kelengkapan resmi.

@@ -34,13 +34,13 @@ export const TENRUSL_TRANSLATIONS_ID: TenRuslTranslationMap = {
   kabupaten: 'Kabupaten/Kota',
   kecamatan: 'Kecamatan',
   kelurahan: 'Kelurahan/Desa',
-  
+
   // English aliases
   provinces: 'Provinsi',
   regencies: 'Kabupaten/Kota',
   districts: 'Kecamatan',
   villages: 'Kelurahan/Desa',
-  
+
   // Common terms
   search: 'Cari',
   download: 'Unduh',
@@ -52,20 +52,20 @@ export const TENRUSL_TRANSLATIONS_ID: TenRuslTranslationMap = {
   parent: 'Induk',
   children: 'Anak',
   postal_code: 'Kode Pos',
-  
+
   // Actions
   list: 'Daftar',
   detail: 'Detail',
   not_found: 'Tidak ditemukan',
   error: 'Kesalahan',
   success: 'Berhasil',
-  
+
   // Messages
   no_data: 'Tidak ada data',
   loading: 'Memuat...',
   please_wait: 'Mohon tunggu...',
   try_again: 'Coba lagi',
-  
+
   // Errors
   invalid_id: 'ID tidak valid',
   missing_parameter: 'Parameter wajib tidak ditemukan',
@@ -95,13 +95,13 @@ export const TENRUSL_TRANSLATIONS_EN: TenRuslTranslationMap = {
   kabupaten: 'Regency/City',
   kecamatan: 'District',
   kelurahan: 'Village/Subdistrict',
-  
+
   // English aliases
   provinces: 'Provinces',
   regencies: 'Regencies/Cities',
   districts: 'Districts',
   villages: 'Villages/Subdistricts',
-  
+
   // Common terms
   search: 'Search',
   download: 'Download',
@@ -113,20 +113,20 @@ export const TENRUSL_TRANSLATIONS_EN: TenRuslTranslationMap = {
   parent: 'Parent',
   children: 'Children',
   postal_code: 'Postal Code',
-  
+
   // Actions
   list: 'List',
   detail: 'Detail',
   not_found: 'Not found',
   error: 'Error',
   success: 'Success',
-  
+
   // Messages
   no_data: 'No data available',
   loading: 'Loading...',
   please_wait: 'Please wait...',
   try_again: 'Try again',
-  
+
   // Errors
   invalid_id: 'Invalid ID',
   missing_parameter: 'Required parameter missing',
@@ -201,8 +201,8 @@ export function tenruslTranslate(
   tenruslKey: TenRuslTranslationKey,
   tenruslLanguage: TenRuslSupportedLanguage = 'id'
 ): string {
-  const tenruslTranslations = TENRUSL_ALL_TRANSLATIONS[tenruslLanguage] ?? TENRUSL_ALL_TRANSLATIONS.id;
-  return Object.hasOwn(tenruslTranslations,tenruslKey) ? tenruslTranslations[tenruslKey] : String(tenruslKey);
+  const tenruslTranslations = Object.hasOwn(TENRUSL_ALL_TRANSLATIONS, tenruslLanguage) ? TENRUSL_ALL_TRANSLATIONS[tenruslLanguage] : TENRUSL_ALL_TRANSLATIONS.id;
+  return Object.hasOwn(tenruslTranslations, tenruslKey) ? tenruslTranslations[tenruslKey] : String(tenruslKey);
 }
 
 /**
@@ -213,11 +213,11 @@ export function tenruslTranslateMultiple(
   tenruslLanguage: TenRuslSupportedLanguage = 'id'
 ): Record<TenRuslTranslationKey, string> {
   const tenruslResult: Record<string, string> = Object.create(null);
-  
+
   for (const tenruslKey of tenruslKeys) {
     tenruslResult[tenruslKey] = tenruslTranslate(tenruslKey, tenruslLanguage);
   }
-  
+
   return tenruslResult as Record<TenRuslTranslationKey, string>;
 }
 
@@ -225,7 +225,7 @@ export function tenruslTranslateMultiple(
  * Get all translations untuk language
  */
 export function tenruslGetAllTranslations(tenruslLanguage: TenRuslSupportedLanguage): TenRuslTranslationMap {
-  return { ...(TENRUSL_ALL_TRANSLATIONS[tenruslLanguage] ?? TENRUSL_ALL_TRANSLATIONS.id) };
+  return { ...(Object.hasOwn(TENRUSL_ALL_TRANSLATIONS, tenruslLanguage) ? TENRUSL_ALL_TRANSLATIONS[tenruslLanguage] : TENRUSL_ALL_TRANSLATIONS.id) };
 }
 
 // ============================================================
@@ -250,9 +250,9 @@ export function tenruslDetectLanguage(
     const tenruslExact = tenruslRanges.filter(tenruslRange => tenruslRange.tag === tenruslLanguage);
     const tenruslRegional = tenruslRanges.filter(tenruslRange => tenruslRange.tag.startsWith(`${tenruslLanguage}-`));
     const tenruslMatches = tenruslExact.length ? tenruslExact : tenruslRegional.length ? tenruslRegional : tenruslRanges.filter(tenruslRange => tenruslRange.tag === '*');
-    const tenruslBest = tenruslMatches.sort((tenruslA,tenruslB) => tenruslB.q-tenruslA.q || tenruslA.index-tenruslB.index)[0];
+    const tenruslBest = tenruslMatches.sort((tenruslA, tenruslB) => tenruslB.q - tenruslA.q || tenruslA.index - tenruslB.index)[0];
     return { language: tenruslLanguage, q: tenruslBest?.q ?? -1, index: tenruslBest?.index ?? Infinity };
-  }).filter(tenruslCandidate => tenruslCandidate.q > 0).sort((tenruslA,tenruslB) => tenruslB.q-tenruslA.q || tenruslA.index-tenruslB.index || Number(tenruslB.language === tenruslFallback)-Number(tenruslA.language === tenruslFallback));
+  }).filter(tenruslCandidate => tenruslCandidate.q > 0).sort((tenruslA, tenruslB) => tenruslB.q - tenruslA.q || tenruslA.index - tenruslB.index || Number(tenruslB.language === tenruslFallback) - Number(tenruslA.language === tenruslFallback));
   // If none match, serve a documented fallback rather than claim a negotiated match.
   return tenruslCandidates[0]?.language ?? tenruslFallback;
 }
@@ -271,10 +271,10 @@ export function tenruslGetSupportedLanguages(): TenRuslSupportedLanguage[] {
 /**
  * Format number sesuai locale
  */
-export function tenruslLocaleFor(language:TenRuslSupportedLanguage):string {return language==='ar'?'ar':language==='en'?'en-US':'id-ID';}
-export function tenruslDirection(language:TenRuslSupportedLanguage):'ltr'|'rtl' {return language==='ar'?'rtl':'ltr';}
+export function tenruslLocaleFor(language: TenRuslSupportedLanguage): string { return language === 'ar' ? 'ar' : language === 'en' ? 'en-US' : 'id-ID'; }
+export function tenruslDirection(language: TenRuslSupportedLanguage): 'ltr' | 'rtl' { return language === 'ar' ? 'rtl' : 'ltr'; }
 /** Arabic cardinal categories require explicit forms rather than an English suffix. */
-export function tenruslSelectPlural(count:number,forms:Partial<Record<Intl.LDMLPluralRule,string>>&{other:string},language:TenRuslSupportedLanguage='id'):string {
+export function tenruslSelectPlural(count: number, forms: Partial<Record<Intl.LDMLPluralRule, string>> & { other: string }, language: TenRuslSupportedLanguage = 'id'): string {
   return forms[new Intl.PluralRules(tenruslLocaleFor(language)).select(count)] ?? forms.other;
 }
 export function tenruslFormatNumber(
@@ -356,17 +356,17 @@ export function tenruslPluralize(
   if (new Intl.PluralRules(tenruslLocaleFor(tenruslLanguage)).select(tenruslCount) === 'one' || tenruslCount === 1) {
     return tenruslSingular;
   }
-  
+
   if (tenruslPlural) {
     return tenruslPlural;
   }
-  
+
   // Default pluralization rules
   if (tenruslLanguage === 'en') {
     // English: add 's' (simplified)
     return tenruslSingular + 's';
   }
-  
+
   // Indonesian: usually same word, but can add 'para' prefix for people
   return tenruslSingular;
 }
@@ -406,17 +406,17 @@ export const TENRUSL_MESSAGE_TEMPLATES = {
     id_not_found: '{level} with ID {id} not found',
   },
   ar: {
-  "total_items": "إجمالي {count} {item}",
-  "showing_items": "عرض {start} - {end} من {total} {item}",
-  "no_results": "لم يتم العثور على {item} للبحث «{query}»",
-  "search_results": "تم العثور على {count} {item} للبحث «{query}»",
-  "download_ready": "ملف {format} جاهز للتنزيل ({size})",
-  "cache_hit": "بيانات من ذاكرة التخزين المؤقت (العمر: {age} ثانية)",
-  "cache_miss": "بيانات من المصدر",
-  "rate_limit": "تم تجاوز حد {limit} طلبًا لكل {window} ثانية",
-  "parent_required": "يتطلب {child} المعامل {parent}",
-  "invalid_id_format": "تنسيق معرّف {level} غير صالح: {received}",
-  "id_not_found": "لم يتم العثور على {level} بالمعرّف {id}",
+    "total_items": "إجمالي {count} {item}",
+    "showing_items": "عرض {start} - {end} من {total} {item}",
+    "no_results": "لم يتم العثور على {item} للبحث «{query}»",
+    "search_results": "تم العثور على {count} {item} للبحث «{query}»",
+    "download_ready": "ملف {format} جاهز للتنزيل ({size})",
+    "cache_hit": "بيانات من ذاكرة التخزين المؤقت (العمر: {age} ثانية)",
+    "cache_miss": "بيانات من المصدر",
+    "rate_limit": "تم تجاوز حد {limit} طلبًا لكل {window} ثانية",
+    "parent_required": "يتطلب {child} المعامل {parent}",
+    "invalid_id_format": "تنسيق معرّف {level} غير صالح: {received}",
+    "id_not_found": "لم يتم العثور على {level} بالمعرّف {id}",
   },
 } as const;
 
@@ -440,13 +440,13 @@ export function tenruslGetLocalizedMessage(
   tenruslParams: Record<string, string | number>,
   tenruslLanguage: TenRuslSupportedLanguage = 'id'
 ): string {
-  const tenruslTemplates = (TENRUSL_MESSAGE_TEMPLATES[tenruslLanguage] ?? TENRUSL_MESSAGE_TEMPLATES.id);
-  const tenruslTemplate = Object.hasOwn(tenruslTemplates,tenruslKey) ? tenruslTemplates[tenruslKey] : undefined;
-  
+  const tenruslTemplates = (Object.hasOwn(TENRUSL_MESSAGE_TEMPLATES, tenruslLanguage) ? TENRUSL_MESSAGE_TEMPLATES[tenruslLanguage] : TENRUSL_MESSAGE_TEMPLATES.id);
+  const tenruslTemplate = Object.hasOwn(tenruslTemplates, tenruslKey) ? tenruslTemplates[tenruslKey] : undefined;
+
   if (!tenruslTemplate) {
     return tenruslKey;
   }
-  
+
   return tenruslFormatMessage(tenruslTemplate, tenruslParams);
 }
 
@@ -472,8 +472,8 @@ export function tenruslGetLevelNamePlural(
   tenruslLanguage: TenRuslSupportedLanguage = 'id'
 ): string {
   const tenruslPluralKey = tenruslLevel === 'provinsi' ? 'provinces' :
-                    tenruslLevel === 'kabupaten' ? 'regencies' :
-                    tenruslLevel === 'kecamatan' ? 'districts' : 'villages';
+    tenruslLevel === 'kabupaten' ? 'regencies' :
+      tenruslLevel === 'kecamatan' ? 'districts' : 'villages';
   return tenruslTranslate(tenruslPluralKey, tenruslLanguage);
 }
 
@@ -489,89 +489,97 @@ export function tenruslGetAllLevelNames(tenruslLanguage: TenRuslSupportedLanguag
   };
 }
 /** Explicit locale > saved/browser preference > Accept-Language > fallback. */
-export function tenruslNegotiateLanguage(tenruslAcceptLanguage: string | undefined, tenruslQueryLanguage: string | undefined, tenruslPreferredLanguage: string | undefined, tenruslSupportedLanguages: TenRuslSupportedLanguage[] = ['id','en','ar'], tenruslDefaultLanguage: TenRuslSupportedLanguage = 'id'): TenRuslSupportedLanguage {
+export function tenruslNegotiateLanguage(tenruslAcceptLanguage: string | undefined, tenruslQueryLanguage: string | undefined, tenruslPreferredLanguage: string | undefined, tenruslSupportedLanguages: TenRuslSupportedLanguage[] = ['id', 'en', 'ar'], tenruslDefaultLanguage: TenRuslSupportedLanguage = 'id'): TenRuslSupportedLanguage {
   for (const tenruslValue of [tenruslQueryLanguage, tenruslPreferredLanguage]) {
-    const tag=tenruslValue?.trim().toLowerCase();
+    const tag = tenruslValue?.trim().toLowerCase();
     const tenruslLocale = tag && /^[a-z]{2}(?:-[a-z0-9]{1,8})*$/.test(tag) ? tag.split('-')[0] as TenRuslSupportedLanguage : undefined;
     if (tenruslLocale && tenruslSupportedLanguages.includes(tenruslLocale)) return tenruslLocale;
   }
-  return tenruslDetectLanguage(tenruslAcceptLanguage,tenruslSupportedLanguages,tenruslDefaultLanguage);
+  return tenruslDetectLanguage(tenruslAcceptLanguage, tenruslSupportedLanguages, tenruslDefaultLanguage);
 }
 
 const TENRUSL_GEO_MESSAGES = {
-    id: {
-      PROVINSI_NOT_FOUND: 'Provinsi dengan ID {id} tidak ditemukan',
-      KABUPATEN_NOT_FOUND: 'Kabupaten/Kota dengan ID {id} tidak ditemukan',
-      KECAMATAN_NOT_FOUND: 'Kecamatan dengan ID {id} tidak ditemukan',
-      KELURAHAN_NOT_FOUND: 'Kelurahan/Desa dengan ID {id} tidak ditemukan',
-      KABUPATEN_NOT_IN_PROVINSI: 'Kabupaten/Kota {kabupaten_id} tidak berada di Provinsi {provinsi_id}',
-      KECAMATAN_NOT_IN_KABUPATEN: 'Kecamatan {kecamatan_id} tidak berada di Kabupaten/Kota {kabupaten_id}',
-      KELURAHAN_NOT_IN_KECAMATAN: 'Kelurahan/Desa {kelurahan_id} tidak berada di Kecamatan {kecamatan_id}',
-      INVALID_PROVINSI_ID: 'Format ID Provinsi tidak valid: {received} (harus 4 digit angka)',
-      INVALID_KABUPATEN_ID: 'Format ID Kabupaten/Kota tidak valid: {received} (harus 8 digit angka)',
-      INVALID_KECAMATAN_ID: 'Format ID Kecamatan tidak valid: {received} (harus 12 digit angka)',
-      INVALID_KELURAHAN_ID: 'Format ID Kelurahan/Desa tidak valid: {received} (harus 16 digit angka)',
-      PROVINSI_REQUIRED: 'Parameter provinsi_id wajib diisi untuk mengambil data Kabupaten/Kota',
-      KABUPATEN_REQUIRED: 'Parameter kabupaten_id wajib diisi untuk mengambil data Kecamatan',
-      KECAMATAN_REQUIRED: 'Parameter kecamatan_id wajib diisi untuk mengambil data Kelurahan/Desa',
-      NO_CHILDREN_FOUND: 'Tidak ada {child_level} ditemukan di {parent_level} {parent_id}',
-      SEARCH_NO_RESULTS: 'Tidak ditemukan {level} untuk pencarian "{query}"',
-      DOWNLOAD_NOT_AVAILABLE: 'Format unduh {format} tidak tersedia',
-      DATA_VERSION_MISMATCH: 'Versi data tidak cocok: expected {expected}, got {received}',
-    },
-    en: {
-      PROVINSI_NOT_FOUND: 'Province with ID {id} not found',
-      KABUPATEN_NOT_FOUND: 'Regency/City with ID {id} not found',
-      KECAMATAN_NOT_FOUND: 'District with ID {id} not found',
-      KELURAHAN_NOT_FOUND: 'Village/Subdistrict with ID {id} not found',
-      KABUPATEN_NOT_IN_PROVINSI: 'Regency/City {kabupaten_id} not found in Province {provinsi_id}',
-      KECAMATAN_NOT_IN_KABUPATEN: 'District {kecamatan_id} not found in Regency/City {kabupaten_id}',
-      KELURAHAN_NOT_IN_KECAMATAN: 'Village/Subdistrict {kelurahan_id} not found in District {kecamatan_id}',
-      INVALID_PROVINSI_ID: 'Invalid Province ID format: {received} (must be 4 digits)',
-      INVALID_KABUPATEN_ID: 'Invalid Regency/City ID format: {received} (must be 8 digits)',
-      INVALID_KECAMATAN_ID: 'Invalid District ID format: {received} (must be 12 digits)',
-      INVALID_KELURAHAN_ID: 'Invalid Village/Subdistrict ID format: {received} (must be 16 digits)',
-      PROVINSI_REQUIRED: 'provinsi_id parameter is required to fetch Regency/City data',
-      KABUPATEN_REQUIRED: 'kabupaten_id parameter is required to fetch District data',
-      KECAMATAN_REQUIRED: 'kecamatan_id parameter is required to fetch Village/Subdistrict data',
-      NO_CHILDREN_FOUND: 'No {child_level} found in {parent_level} {parent_id}',
-      SEARCH_NO_RESULTS: 'No {level} found for search "{query}"',
-      DOWNLOAD_NOT_AVAILABLE: 'Download format {format} not available',
-      DATA_VERSION_MISMATCH: 'Data version mismatch: expected {expected}, got {received}',
-    },
-    ar: {
-  "PROVINSI_NOT_FOUND": "المحافظة ذات المعرّف {id} غير موجودة",
-  "KABUPATEN_NOT_FOUND": "المقاطعة الإدارية أو المدينة ذات المعرّف {id} غير موجودة",
-  "KECAMATAN_NOT_FOUND": "الناحية ذات المعرّف {id} غير موجودة",
-  "KELURAHAN_NOT_FOUND": "القرية أو الحي الحضري ذو المعرّف {id} غير موجود",
-  "KABUPATEN_NOT_IN_PROVINSI": "المقاطعة الإدارية أو المدينة {kabupaten_id} غير تابعة للمحافظة {provinsi_id}",
-  "KECAMATAN_NOT_IN_KABUPATEN": "الناحية {kecamatan_id} غير تابعة للمقاطعة الإدارية أو المدينة {kabupaten_id}",
-  "KELURAHAN_NOT_IN_KECAMATAN": "القرية أو الحي الحضري {kelurahan_id} غير تابع للناحية {kecamatan_id}",
-  "INVALID_PROVINSI_ID": "تنسيق معرّف المحافظة غير صالح: {received} (يجب أن يكون 4 أرقام)",
-  "INVALID_KABUPATEN_ID": "تنسيق معرّف المقاطعة الإدارية أو المدينة غير صالح: {received} (يجب أن يكون 8 أرقام)",
-  "INVALID_KECAMATAN_ID": "تنسيق معرّف الناحية غير صالح: {received} (يجب أن يكون 12 رقمًا)",
-  "INVALID_KELURAHAN_ID": "تنسيق معرّف القرية أو الحي غير صالح: {received} (يجب أن يكون 16 رقمًا)",
-  "PROVINSI_REQUIRED": "المعامل provinsi_id مطلوب لجلب بيانات المقاطعات الإدارية والمدن",
-  "KABUPATEN_REQUIRED": "المعامل kabupaten_id مطلوب لجلب بيانات النواحي",
-  "KECAMATAN_REQUIRED": "المعامل kecamatan_id مطلوب لجلب بيانات القرى والأحياء الحضرية",
-  "NO_CHILDREN_FOUND": "لا يوجد {child_level} في {parent_level} {parent_id}",
-  "SEARCH_NO_RESULTS": "لم يتم العثور على {level} للبحث «{query}»",
-  "DOWNLOAD_NOT_AVAILABLE": "صيغة التنزيل {format} غير متاحة",
-  "DATA_VERSION_MISMATCH": "إصدار البيانات غير مطابق: المتوقع {expected}، المستلم {received}",
-    },
-  } as const;
-export function tenruslTranslateGeoError(tenruslCode: string, tenruslParams: Record<string,string|number> = {}, tenruslLanguage: TenRuslSupportedLanguage = 'id'): string {
-  const tenruslMessages: Readonly<Record<string,string>> = (TENRUSL_GEO_MESSAGES[tenruslLanguage] ?? TENRUSL_GEO_MESSAGES.id);
-  if (!Object.hasOwn(tenruslMessages,tenruslCode) || tenruslCode === 'DATA_VERSION_MISMATCH') return tenruslTranslate('internal_error',tenruslLanguage);
-  const tenruslSafeParams: Record<string,string|number> = Object.create(null);
-  for (const [tenruslKey,tenruslValue] of Object.entries(tenruslParams)) {
-    if (typeof tenruslValue === 'number' && Number.isSafeInteger(tenruslValue)) tenruslSafeParams[tenruslKey]=tenruslValue;
-    else if (typeof tenruslValue === 'string' && /^[\p{L}\p{N} .,_-]{1,100}$/u.test(tenruslValue) && !tenruslValue.includes('..') && !['received','expected','query'].includes(tenruslKey)) tenruslSafeParams[tenruslKey]=tenruslValue;
+  id: {
+    PROVINSI_NOT_FOUND: 'Provinsi dengan ID {id} tidak ditemukan',
+    KABUPATEN_NOT_FOUND: 'Kabupaten/Kota dengan ID {id} tidak ditemukan',
+    KECAMATAN_NOT_FOUND: 'Kecamatan dengan ID {id} tidak ditemukan',
+    KELURAHAN_NOT_FOUND: 'Kelurahan/Desa dengan ID {id} tidak ditemukan',
+    KABUPATEN_NOT_IN_PROVINSI: 'Kabupaten/Kota {kabupaten_id} tidak berada di Provinsi {provinsi_id}',
+    KECAMATAN_NOT_IN_KABUPATEN: 'Kecamatan {kecamatan_id} tidak berada di Kabupaten/Kota {kabupaten_id}',
+    KELURAHAN_NOT_IN_KECAMATAN: 'Kelurahan/Desa {kelurahan_id} tidak berada di Kecamatan {kecamatan_id}',
+    INVALID_PROVINSI_ID: 'Format ID Provinsi tidak valid: {received} (harus 4 digit angka)',
+    INVALID_KABUPATEN_ID: 'Format ID Kabupaten/Kota tidak valid: {received} (harus 8 digit angka)',
+    INVALID_KECAMATAN_ID: 'Format ID Kecamatan tidak valid: {received} (harus 12 digit angka)',
+    INVALID_KELURAHAN_ID: 'Format ID Kelurahan/Desa tidak valid: {received} (harus 16 digit angka)',
+    PROVINSI_REQUIRED: 'Parameter provinsi_id wajib diisi untuk mengambil data Kabupaten/Kota',
+    KABUPATEN_REQUIRED: 'Parameter kabupaten_id wajib diisi untuk mengambil data Kecamatan',
+    KECAMATAN_REQUIRED: 'Parameter kecamatan_id wajib diisi untuk mengambil data Kelurahan/Desa',
+    NO_CHILDREN_FOUND: 'Tidak ada {child_level} ditemukan di {parent_level} {parent_id}',
+    SEARCH_NO_RESULTS: 'Tidak ditemukan {level} untuk pencarian "{query}"',
+    DOWNLOAD_NOT_AVAILABLE: 'Format unduh {format} tidak tersedia',
+    DATA_VERSION_MISMATCH: 'Versi data tidak cocok: expected {expected}, got {received}',
+  },
+  en: {
+    PROVINSI_NOT_FOUND: 'Province with ID {id} not found',
+    KABUPATEN_NOT_FOUND: 'Regency/City with ID {id} not found',
+    KECAMATAN_NOT_FOUND: 'District with ID {id} not found',
+    KELURAHAN_NOT_FOUND: 'Village/Subdistrict with ID {id} not found',
+    KABUPATEN_NOT_IN_PROVINSI: 'Regency/City {kabupaten_id} not found in Province {provinsi_id}',
+    KECAMATAN_NOT_IN_KABUPATEN: 'District {kecamatan_id} not found in Regency/City {kabupaten_id}',
+    KELURAHAN_NOT_IN_KECAMATAN: 'Village/Subdistrict {kelurahan_id} not found in District {kecamatan_id}',
+    INVALID_PROVINSI_ID: 'Invalid Province ID format: {received} (must be 4 digits)',
+    INVALID_KABUPATEN_ID: 'Invalid Regency/City ID format: {received} (must be 8 digits)',
+    INVALID_KECAMATAN_ID: 'Invalid District ID format: {received} (must be 12 digits)',
+    INVALID_KELURAHAN_ID: 'Invalid Village/Subdistrict ID format: {received} (must be 16 digits)',
+    PROVINSI_REQUIRED: 'provinsi_id parameter is required to fetch Regency/City data',
+    KABUPATEN_REQUIRED: 'kabupaten_id parameter is required to fetch District data',
+    KECAMATAN_REQUIRED: 'kecamatan_id parameter is required to fetch Village/Subdistrict data',
+    NO_CHILDREN_FOUND: 'No {child_level} found in {parent_level} {parent_id}',
+    SEARCH_NO_RESULTS: 'No {level} found for search "{query}"',
+    DOWNLOAD_NOT_AVAILABLE: 'Download format {format} not available',
+    DATA_VERSION_MISMATCH: 'Data version mismatch: expected {expected}, got {received}',
+  },
+  ar: {
+    "PROVINSI_NOT_FOUND": "المحافظة ذات المعرّف {id} غير موجودة",
+    "KABUPATEN_NOT_FOUND": "المقاطعة الإدارية أو المدينة ذات المعرّف {id} غير موجودة",
+    "KECAMATAN_NOT_FOUND": "الناحية ذات المعرّف {id} غير موجودة",
+    "KELURAHAN_NOT_FOUND": "القرية أو الحي الحضري ذو المعرّف {id} غير موجود",
+    "KABUPATEN_NOT_IN_PROVINSI": "المقاطعة الإدارية أو المدينة {kabupaten_id} غير تابعة للمحافظة {provinsi_id}",
+    "KECAMATAN_NOT_IN_KABUPATEN": "الناحية {kecamatan_id} غير تابعة للمقاطعة الإدارية أو المدينة {kabupaten_id}",
+    "KELURAHAN_NOT_IN_KECAMATAN": "القرية أو الحي الحضري {kelurahan_id} غير تابع للناحية {kecamatan_id}",
+    "INVALID_PROVINSI_ID": "تنسيق معرّف المحافظة غير صالح: {received} (يجب أن يكون 4 أرقام)",
+    "INVALID_KABUPATEN_ID": "تنسيق معرّف المقاطعة الإدارية أو المدينة غير صالح: {received} (يجب أن يكون 8 أرقام)",
+    "INVALID_KECAMATAN_ID": "تنسيق معرّف الناحية غير صالح: {received} (يجب أن يكون 12 رقمًا)",
+    "INVALID_KELURAHAN_ID": "تنسيق معرّف القرية أو الحي غير صالح: {received} (يجب أن يكون 16 رقمًا)",
+    "PROVINSI_REQUIRED": "المعامل provinsi_id مطلوب لجلب بيانات المقاطعات الإدارية والمدن",
+    "KABUPATEN_REQUIRED": "المعامل kabupaten_id مطلوب لجلب بيانات النواحي",
+    "KECAMATAN_REQUIRED": "المعامل kecamatan_id مطلوب لجلب بيانات القرى والأحياء الحضرية",
+    "NO_CHILDREN_FOUND": "لا يوجد {child_level} في {parent_level} {parent_id}",
+    "SEARCH_NO_RESULTS": "لم يتم العثور على {level} للبحث «{query}»",
+    "DOWNLOAD_NOT_AVAILABLE": "صيغة التنزيل {format} غير متاحة",
+    "DATA_VERSION_MISMATCH": "إصدار البيانات غير مطابق: المتوقع {expected}، المستلم {received}",
+  },
+} as const;
+export function tenruslTranslateGeoError(tenruslCode: string, tenruslParams: Record<string, string | number> = {}, tenruslLanguage: TenRuslSupportedLanguage = 'id'): string {
+  const tenruslMessages: Readonly<Record<string, string>> = (Object.hasOwn(TENRUSL_GEO_MESSAGES, tenruslLanguage) ? TENRUSL_GEO_MESSAGES[tenruslLanguage] : TENRUSL_GEO_MESSAGES.id);
+  if (!Object.hasOwn(tenruslMessages, tenruslCode) || tenruslCode === 'DATA_VERSION_MISMATCH') return tenruslTranslate('internal_error', tenruslLanguage);
+  const tenruslSafeParams: Record<string, string | number> = Object.create(null);
+  for (const [tenruslKey, tenruslValue] of Object.entries(tenruslParams)) {
+    if (typeof tenruslValue === 'number' && Number.isSafeInteger(tenruslValue)) tenruslSafeParams[tenruslKey] = tenruslValue;
+    else if (typeof tenruslValue === 'string' && /^[\p{L}\p{N} .,_-]{1,100}$/u.test(tenruslValue) && !tenruslValue.includes('..') && !['received', 'expected', 'query'].includes(tenruslKey)) tenruslSafeParams[tenruslKey] = tenruslValue;
   }
-  return tenruslFormatMessage(tenruslMessages[tenruslCode],tenruslSafeParams).replace(/\{\w+\}/g,'—');
+  return tenruslFormatMessage(tenruslMessages[tenruslCode], tenruslSafeParams).replace(/\{\w+\}/g, '—');
 }
 
 const TENRUSL_UI_ID = {
+  "verification_pending": "Menunggu tinjauan resmi",
+  "verification_approved": "Paritas administratif ditinjau; bukan verifikasi semua field",
+  "excel_secure_context": "Gunakan HTTPS atau localhost untuk verifikasi SHA-256.",
+  "excel_stale_release": "Release berubah. Muat ulang data Excel sebelum mengunduh.",
+  "excel_invalid_data": "Data atau metadata release tidak valid. Muat ulang atau coba lagi nanti.",
+  "excel_incomplete": "Transfer CSV tidak lengkap. Muat ulang data Excel.",
+  "excel_integrity": "Integritas CSV tidak dapat dibuktikan. Unduhan dibatalkan.",
+  "excel_limit": "Data melebihi batas ekspor Excel.",
   "hero_tag": "⚡ Edge-Native Zero-Database API",
   "hero_h1_1": "Data Wilayah Indonesia",
   "hero_h1_2": "Akses Data Wilayah",
@@ -683,6 +691,18 @@ const TENRUSL_UI_ID = {
   "download_pin_configured": "Pin runtime tersedia; approval independen tidak ditampilkan.",
   "download_pin_unknown": "Pin runtime tidak tersedia atau tidak dapat diverifikasi.",
   "download_json_desc": "Integrasi aplikasi dan pertukaran data",
+  "excel_title": "Excel (.xlsx) per wilayah",
+  "excel_desc": "Muat CSV release aktif, pilih cakupan bertingkat dan jenis data. Semua kode disimpan sebagai teks. File Excel dibuat di browser setelah verifikasi integritas CSV; bukan bukti persetujuan resmi.",
+  "excel_load": "Muat data Excel",
+  "excel_save": "Unduh Excel (.xlsx)",
+  "excel_all": "Semua level (sheet terpisah)",
+  "excel_level": "Jenis data",
+  "excel_scope": "Cakupan: kosong berarti seluruh Indonesia",
+  "excel_loading": "Memuat dan memverifikasi CSV release…",
+  "excel_ready": "Data siap",
+  "excel_building": "Membuat workbook Excel…",
+  "excel_saved": "Unduhan Excel dimulai",
+  "excel_error": "Ekspor Excel gagal",
   "download_csv_desc": "Spreadsheet dan analisis tabular",
   "download_ndjson_desc": "Pemrosesan streaming per baris",
   "download_digest_pending": "Belum diperiksa",
@@ -720,7 +740,15 @@ const TENRUSL_UI_ID = {
 type TenRuslUiBaseKey = keyof typeof TENRUSL_UI_ID;
 type TenRuslRegionUiKey = `region_${'kabupaten' | 'kota' | 'kabupaten_administrasi' | 'kota_administrasi'}`;
 export type TenRuslUiKey = TenRuslUiBaseKey | TenRuslRegionUiKey;
-const TENRUSL_UI_EN: Record<TenRuslUiBaseKey,string> = {
+const TENRUSL_UI_EN: Record<TenRuslUiBaseKey, string> = {
+  "verification_pending": "Official review pending",
+  "verification_approved": "Administrative parity reviewed; not all fields verified",
+  "excel_secure_context": "Use HTTPS or localhost for SHA-256 verification.",
+  "excel_stale_release": "Release changed. Reload Excel data before downloading.",
+  "excel_invalid_data": "Invalid release data or metadata. Reload or try again later.",
+  "excel_incomplete": "CSV transfer incomplete. Reload Excel data.",
+  "excel_integrity": "CSV integrity could not be established. Download cancelled.",
+  "excel_limit": "Data exceeds the Excel export limit.",
   "hero_tag": "⚡ Edge-Native Zero-Database API",
   "hero_h1_1": "Indonesia Regional Data",
   "hero_h1_2": "Explore Regional Data",
@@ -832,6 +860,18 @@ const TENRUSL_UI_EN: Record<TenRuslUiBaseKey,string> = {
   "download_pin_configured": "Runtime pin available; independent approval is not shown.",
   "download_pin_unknown": "Runtime pin unavailable or could not be checked.",
   "download_json_desc": "Application integration and data exchange",
+  "excel_title": "Excel (.xlsx) by region",
+  "excel_desc": "Load the active release CSV, select a hierarchical scope and data level. All codes are stored as text. Excel is built in the browser after CSV integrity verification; this is not official approval.",
+  "excel_load": "Load Excel data",
+  "excel_save": "Download Excel (.xlsx)",
+  "excel_all": "All levels (separate sheets)",
+  "excel_level": "Data level",
+  "excel_scope": "Scope: leave empty for all Indonesia",
+  "excel_loading": "Loading and verifying release CSV…",
+  "excel_ready": "Data ready",
+  "excel_building": "Building Excel workbook…",
+  "excel_saved": "Excel download started",
+  "excel_error": "Excel export failed",
   "download_csv_desc": "Spreadsheets and tabular analysis",
   "download_ndjson_desc": "Line-by-line stream processing",
   "download_digest_pending": "Not checked yet",
@@ -866,7 +906,15 @@ const TENRUSL_UI_EN: Record<TenRuslUiBaseKey,string> = {
   "pg_request_hint": "GET from OpenAPI; language follows the global menu.",
   "pg_search_limit": "Search text: up to 100 characters."
 };
-const TENRUSL_UI_AR: Record<TenRuslUiBaseKey,string> = {
+const TENRUSL_UI_AR: Record<TenRuslUiBaseKey, string> = {
+  "verification_pending": "المراجعة الرسمية قيد الانتظار",
+  "verification_approved": "تمت مراجعة التطابق الإداري؛ لا يعني التحقق من جميع الحقول",
+  "excel_secure_context": "استخدم HTTPS أو localhost للتحقق باستخدام SHA-256.",
+  "excel_stale_release": "تغيّر الإصدار. أعد تحميل بيانات Excel قبل التنزيل.",
+  "excel_invalid_data": "بيانات الإصدار أو بياناته الوصفية غير صالحة. أعد التحميل أو حاول لاحقًا.",
+  "excel_incomplete": "نقل CSV غير مكتمل. أعد تحميل بيانات Excel.",
+  "excel_integrity": "تعذر إثبات سلامة CSV. أُلغي التنزيل.",
+  "excel_limit": "تتجاوز البيانات حد تصدير Excel.",
   "hero_tag": "⚡ واجهة برمجة تطبيقات طرفية بلا قاعدة بيانات تشغيلية",
   "hero_h1_1": "بيانات المناطق الإندونيسية",
   "hero_h1_2": "استكشف بيانات المناطق",
@@ -978,6 +1026,18 @@ const TENRUSL_UI_AR: Record<TenRuslUiBaseKey,string> = {
   "download_pin_configured": "بصمة التشغيل متاحة؛ لا يظهر اعتماد مستقل.",
   "download_pin_unknown": "بصمة التشغيل غير متاحة أو تعذر فحصها.",
   "download_json_desc": "تكامل التطبيقات وتبادل البيانات",
+  "excel_title": "Excel (.xlsx) حسب المنطقة",
+  "excel_desc": "حمّل CSV للإصدار النشط واختر النطاق الهرمي ومستوى البيانات. تحفظ جميع الرموز كنص. ينشأ ملف Excel في المتصفح بعد التحقق من سلامة CSV؛ وهذا ليس اعتمادًا رسميًا.",
+  "excel_load": "تحميل بيانات Excel",
+  "excel_save": "تنزيل Excel (.xlsx)",
+  "excel_all": "جميع المستويات (أوراق منفصلة)",
+  "excel_level": "مستوى البيانات",
+  "excel_scope": "النطاق: اتركه فارغًا لكل إندونيسيا",
+  "excel_loading": "جارٍ تحميل CSV والتحقق منه…",
+  "excel_ready": "البيانات جاهزة",
+  "excel_building": "جارٍ إنشاء ملف Excel…",
+  "excel_saved": "بدأ تنزيل Excel",
+  "excel_error": "فشل تصدير Excel",
   "download_csv_desc": "جداول البيانات والتحليل الجدولي",
   "download_ndjson_desc": "معالجة التدفق سطرًا بسطر",
   "download_digest_pending": "لم تُفحص بعد",
@@ -1012,11 +1072,11 @@ const TENRUSL_UI_AR: Record<TenRuslUiBaseKey,string> = {
   "pg_request_hint": "طلبات GET من OpenAPI؛ تتبع اللغة القائمة العامة.",
   "pg_search_limit": "نص البحث: حتى 100 حرف."
 };
-export function tenruslGetUiDictionary(): Record<TenRuslSupportedLanguage, Record<TenRuslUiKey,string>> {
-  const base = {id:TENRUSL_UI_ID,en:TENRUSL_UI_EN,ar:TENRUSL_UI_AR};
-  const dictionary = {} as Record<TenRuslSupportedLanguage, Record<TenRuslUiKey,string>>;
-  for (const [index, language] of (['id','en','ar'] as const).entries()) {
-    dictionary[language] = {...base[language], region_kabupaten:TENRUSL_JENIS_LABELS.kabupaten[index], region_kota:TENRUSL_JENIS_LABELS.kota[index], region_kabupaten_administrasi:TENRUSL_JENIS_LABELS.kabupaten_administrasi[index], region_kota_administrasi:TENRUSL_JENIS_LABELS.kota_administrasi[index]};
+export function tenruslGetUiDictionary(): Record<TenRuslSupportedLanguage, Record<TenRuslUiKey, string>> {
+  const base = { id: TENRUSL_UI_ID, en: TENRUSL_UI_EN, ar: TENRUSL_UI_AR };
+  const dictionary = {} as Record<TenRuslSupportedLanguage, Record<TenRuslUiKey, string>>;
+  for (const [index, language] of (['id', 'en', 'ar'] as const).entries()) {
+    dictionary[language] = { ...base[language], region_kabupaten: TENRUSL_JENIS_LABELS.kabupaten[index], region_kota: TENRUSL_JENIS_LABELS.kota[index], region_kabupaten_administrasi: TENRUSL_JENIS_LABELS.kabupaten_administrasi[index], region_kota_administrasi: TENRUSL_JENIS_LABELS.kota_administrasi[index] };
   }
   return dictionary;
 }
@@ -1046,5 +1106,5 @@ export { TENRUSL_MESSAGE_TEMPLATES as MESSAGE_TEMPLATES };
 
 /** Canonical administrative nomenclature. Proper names are never translated. */
 export const TENRUSL_JENIS_LABELS = Object.freeze({
- kabupaten:['Kabupaten','Regency','مقاطعة إدارية'],kota:['Kota','City','مدينة'],kabupaten_administrasi:['Kabupaten Administrasi','Administrative Regency','مقاطعة إدارية خاصة'],kota_administrasi:['Kota Administrasi','Administrative City','مدينة إدارية'],kecamatan:['Kecamatan','District','ناحية'],distrik:['Distrik','District (Distrik)','ناحية (Distrik)'],kapanewon:['Kapanewon','District (Kapanewon)','ناحية (Kapanewon)'],kemantren:['Kemantren','District (Kemantren)','ناحية (Kemantren)'],desa:['Desa','Village','قرية'],kelurahan:['Kelurahan','Urban Village','حي حضري'],kalurahan:['Kalurahan','Village (Kalurahan)','قرية (Kalurahan)'],kampung:['Kampung','Village (Kampung)','قرية (Kampung)'],kampung_adat:['Kampung Adat','Customary Village','قرية عرفية'],gampong:['Gampong','Village (Gampong)','قرية (Gampong)'],nagari:['Nagari','Village (Nagari)','قرية (Nagari)'],pekon:['Pekon','Village (Pekon)','قرية (Pekon)'],nagori:['Nagori','Village (Nagori)','قرية (Nagori)'],kute:['Kute','Village (Kute)','قرية (Kute)'],lembang:['Lembang','Village (Lembang)','قرية (Lembang)'],kepenghuluan:['Kepenghuluan','Village (Kepenghuluan)','قرية (Kepenghuluan)'],dusun:['Dusun','Hamlet','تجمع قروي'],tiyuh:['Tiyuh','Village (Tiyuh)','قرية (Tiyuh)'],kampong:['Kampong','Village (Kampong)','قرية (Kampong)']
-} as const satisfies Record<import('./types.ts').TenRuslWilayahJenis,readonly [string,string,string]>);
+  kabupaten: ['Kabupaten', 'Regency', 'مقاطعة إدارية'], kota: ['Kota', 'City', 'مدينة'], kabupaten_administrasi: ['Kabupaten Administrasi', 'Administrative Regency', 'مقاطعة إدارية خاصة'], kota_administrasi: ['Kota Administrasi', 'Administrative City', 'مدينة إدارية'], kecamatan: ['Kecamatan', 'District', 'ناحية'], distrik: ['Distrik', 'District (Distrik)', 'ناحية (Distrik)'], kapanewon: ['Kapanewon', 'District (Kapanewon)', 'ناحية (Kapanewon)'], kemantren: ['Kemantren', 'District (Kemantren)', 'ناحية (Kemantren)'], desa: ['Desa', 'Village', 'قرية'], kelurahan: ['Kelurahan', 'Urban Village', 'حي حضري'], kalurahan: ['Kalurahan', 'Village (Kalurahan)', 'قرية (Kalurahan)'], kampung: ['Kampung', 'Village (Kampung)', 'قرية (Kampung)'], kampung_adat: ['Kampung Adat', 'Customary Village', 'قرية عرفية'], gampong: ['Gampong', 'Village (Gampong)', 'قرية (Gampong)'], nagari: ['Nagari', 'Village (Nagari)', 'قرية (Nagari)'], pekon: ['Pekon', 'Village (Pekon)', 'قرية (Pekon)'], nagori: ['Nagori', 'Village (Nagori)', 'قرية (Nagori)'], kute: ['Kute', 'Village (Kute)', 'قرية (Kute)'], lembang: ['Lembang', 'Village (Lembang)', 'قرية (Lembang)'], kepenghuluan: ['Kepenghuluan', 'Village (Kepenghuluan)', 'قرية (Kepenghuluan)'], dusun: ['Dusun', 'Hamlet', 'تجمع قروي'], tiyuh: ['Tiyuh', 'Village (Tiyuh)', 'قرية (Tiyuh)'], kampong: ['Kampong', 'Village (Kampong)', 'قرية (Kampong)']
+} as const satisfies Record<import('./types.ts').TenRuslWilayahJenis, readonly [string, string, string]>);

@@ -20,6 +20,10 @@
         {
           "heading": "Prasyarat dan kegagalan",
           "body": "Extension membutuhkan release terpin dan artefak lookup valid. ID tidak valid menghasilkan 400; parent/record tidak ada atau unit tidak berlaku pada detail/RT dapat menghasilkan 404; pin atau coverage detail/RT yang belum tersedia dapat menghasilkan 503. Daftar RT verified dengan field null mengembalikan status not_available dan items=null. Jangan menganggap kegagalan sebagai daftar kosong."
+        },
+        {
+          "heading": "Cakupan candidate.5",
+          "body": "Dalam snapshot candidate.5, 429 dari 83.763 record kelurahan/desa memiliki RW terisi; tidak ada RT terisi atau attestation verified. Angka ini bukan cakupan nasional resmi. Untuk Keude Bakongan, field RW null; list reviewed-only tidak membuktikan bahwa unit lingkungan tidak ada. Tampilkan status dan source_id dari API."
         }
       ]
     },
@@ -42,6 +46,10 @@
         {
           "heading": "Prerequisites and failures",
           "body": "The extension needs a pinned release and valid lookup artifacts. Invalid IDs return 400; absent parents/records or non-applicable detail/RT units may return 404; missing pin or unavailable detail/RT coverage may return 503. A verified RT list with a null field returns not_available and items=null. Never treat failure as an empty list."
+        },
+        {
+          "heading": "Candidate.5 coverage",
+          "body": "In candidate.5, 429 of 83,763 village records have populated RW; no populated RT or verified attestation is recorded. These are not official national coverage figures. Keude Bakongan has null RW; a reviewed-only list does not prove local units are absent. Display the API status and source_id."
         }
       ]
     },
@@ -64,6 +72,10 @@
         {
           "heading": "المتطلبات والأخطاء",
           "body": "تتطلب الإضافة إصدارًا مثبتًا وفهارس صالحة. تعيد المعرفات غير الصالحة 400؛ وقد تعيد الوحدة أو الأب غير الموجود أو غير المنطبق في التفاصيل أو RT الرمز 404؛ وقد يؤدي غياب البصمة أو التغطية إلى 503. تعيد قائمة RT المتحققة ذات الحقل null الحالة not_available وitems=null. لا تعامل الفشل كقائمة فارغة."
+        },
+        {
+          "heading": "نطاق candidate.5",
+          "body": "في candidate.5 تحتوي 429 من 83763 قرية أو حيًا على قيم RW؛ لا توجد قيم RT أو إثباتات verified. هذه ليست أرقام تغطية وطنية رسمية. قيمة RW في Keude Bakongan هي null؛ القائمة المقيدة بالمراجعة لا تثبت غياب الوحدات المحلية. اعرض status وsource_id من API."
         }
       ]
     }

@@ -20,6 +20,10 @@
         {
           "heading": "Batasan dan kegagalan",
           "body": "Kode pos dan RT/RW bergantung pada bukti cakupan; hasil kosong bukan jaminan bahwa wilayah atau kode tidak ada. /data-quality memerlukan release terpin; 503 berarti laporan tidak tersedia, bukan coverage nol. Rekonsiliasi resmi harus membandingkan ID/kode, parent dan pemekaran, bukan hanya jumlah nasional."
+        },
+        {
+          "heading": "Lifecycle status release",
+          "body": "pending berarti review paritas administratif nasional belum disahkan. approved hanya berlaku untuk bukti review yang terikat versi, digest inventory canonical dan laporan perbandingan, bukan seluruh enrichment. official_review menjelaskan bukti jika tersedia. Pin checksum membuktikan byte terhadap katalog tepercaya; keputusan publikasi tetap terpisah."
         }
       ]
     },
@@ -42,6 +46,10 @@
         {
           "heading": "Limitations and failures",
           "body": "Postal and RT/RW lookup depends on coverage evidence; an empty result does not prove a region or code does not exist. /data-quality requires a pinned release; 503 means the report is unavailable, not zero coverage. Official reconciliation must compare IDs/codes, parents and boundary changes, not just national totals."
+        },
+        {
+          "heading": "Release status lifecycle",
+          "body": "pending means national administrative parity review has not been approved. approved applies only to reviewed evidence bound to the release version, canonical inventory digest and comparison report, not all enrichment. official_review describes evidence when present. The checksum pin establishes bytes against a trusted catalog; publication approval remains separate."
         }
       ]
     },
@@ -64,6 +72,10 @@
         {
           "heading": "القيود والإخفاقات",
           "body": "يعتمد البحث البريدي وRT/RW على أدلة التغطية؛ النتيجة الفارغة لا تثبت عدم وجود المنطقة أو الرمز. يتطلب /data-quality إصدارًا مثبت البصمة؛ 503 يعني عدم توفر التقرير لا تغطية صفرية. تتطلب المطابقة الرسمية مقارنة المعرّفات والرموز والأصول وتغييرات الحدود لا الإجماليات فقط."
+        },
+        {
+          "heading": "دورة حالة الإصدار",
+          "body": "تعني pending أن مراجعة التطابق الإداري الوطني لم تعتمد بعد. تنطبق approved فقط على أدلة المراجعة المرتبطة بالإصدار وبصمة جرد البيانات الأساسية وتقرير المقارنة، لا على جميع الحقول الإضافية. يوضح official_review الأدلة إن وجدت. تثبت البصمة البايتات مقابل فهرس موثوق؛ ويبقى اعتماد النشر قرارًا منفصلًا."
         }
       ]
     }

@@ -24,6 +24,10 @@
         {
           "heading": "Acceptance dan evidence",
           "body": "PASS hanya jika gate benar-benar berhasil; FAIL jika eksekusi gagal; BLOCKED jika tool, credential, browser atau evidence tidak tersedia. Pada quality gate, exit 0/1/2 berarti PASS/FAIL/BLOCKED. Catat versi toolchain, release/pin, scope, waktu dan laporan; hasil lokal tidak mengesahkan live deployment atau akurasi resmi dataset."
+        },
+        {
+          "heading": "Excel, candidate dan acceptance production",
+          "body": "test:excel menguji generator XLSX, cakupan nasional/bertingkat, kode teks, checksum, pembatalan dan fallback. test:release menyiapkan atau memvalidasi candidate lokal; jalankan test:browser untuk aksi unduh, tiga bahasa dan tiga tema. Kandidat yang lulus tidak membuktikan native/provider live, review data resmi atau approval production. Catat BLOCKED terpisah."
         }
       ]
     },
@@ -50,6 +54,10 @@
         {
           "heading": "Acceptance and evidence",
           "body": "PASS only when a gate succeeds; FAIL when execution fails; BLOCKED when tools, credentials, browsers or evidence are unavailable. Quality gate exits 0/1/2 mean PASS/FAIL/BLOCKED. Record toolchain versions, release/pin, scope, time and reports; local results do not approve live deployment or official dataset accuracy."
+        },
+        {
+          "heading": "Excel, candidate and production acceptance",
+          "body": "test:excel checks XLSX generation, national/hierarchical scopes, text codes, checksum, cancellation and fallback. test:release prepares or validates the local candidate; run test:browser for download actions, three languages and three themes. A passing candidate does not prove native/live provider behavior, official data review or production approval. Record BLOCKED separately."
         }
       ]
     },
@@ -76,6 +84,10 @@
         {
           "heading": "القبول والأدلة",
           "body": "تستخدم PASS عند نجاح البوابة فعليًا وFAIL عند فشل التنفيذ وBLOCKED عند غياب الأدوات أو الاعتماد أو المتصفح أو الأدلة. رموز الخروج 0/1/2 لبوابة الجودة تعني PASS/FAIL/BLOCKED. سجّل نسخ الأدوات والإصدار والبصمة والنطاق والوقت والتقارير؛ لا تعتمد النتائج المحلية النشر الحي أو الدقة الرسمية."
+        },
+        {
+          "heading": "Excel والإصدار المرشح وقبول الإنتاج",
+          "body": "يفحص test:excel إنشاء XLSX والنطاق الوطني والهرمي والرموز النصية والبصمة والإلغاء والمسار البديل. يجهز test:release الإصدار المحلي المرشح أو يتحقق منه؛ شغّل test:browser للتنزيل واللغات الثلاث والسمات الثلاث. نجاح الإصدار المرشح لا يثبت عمل البيئات الأصلية أو المزود الحي أو مراجعة البيانات الرسمية أو اعتماد الإنتاج. سجل BLOCKED منفصلًا."
         }
       ]
     }
@@ -84,6 +96,7 @@
     "npm run frontend:build\nnpm run frontend:check\nnpm run lint\nnpm run typecheck\nnpm run build",
     "npm run validate:canonical\nnpm run data:validate-shards\nnode --test scripts/publish-release-safe.selftest.mjs",
     "npm run test\nnpm run test:coverage",
+    "npm run test:excel\nnpm run test:i18n\nnpm run test:release",
     "python -m pip install playwright==1.57.0\npython -m playwright install chromium firefox webkit\nnpm run test:browser",
     "npm run check:secrets\nnpm run check:dependencies\nnpm run check:filesize\nnpm run check:deployment\nnpm run quality-gate\nnpm run verify:native"
   ]

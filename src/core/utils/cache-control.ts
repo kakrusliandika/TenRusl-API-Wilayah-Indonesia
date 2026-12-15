@@ -22,6 +22,6 @@ export function tenruslCacheControl(tenruslPolicy: TenRuslCachePolicy): string {
 }
 /** Compatibility signature. */
 export function tenruslGetCacheControlHeader(tenruslSeconds: number, tenruslPublic = true): string {
-  return tenruslCacheControl({kind: tenruslPublic ? 'data' : 'private', clientTtl: tenruslSeconds});
+  return tenruslCacheControl({ kind: tenruslPublic ? 'data' : 'private', clientTtl: tenruslSeconds });
 }
 export { tenruslGetCacheControlHeader as getCacheControlHeader };

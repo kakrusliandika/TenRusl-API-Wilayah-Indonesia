@@ -87,6 +87,7 @@
 !frontend/assets/js/api-client.js
 !frontend/assets/js/app.js
 !frontend/assets/js/playground.js
+!frontend/assets/js/excel.js
 !frontend/assets/flags/id.svg
 !frontend/assets/flags/en.svg
 !frontend/assets/flags/ar.svg

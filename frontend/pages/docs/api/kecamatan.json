@@ -11,7 +11,7 @@
         },
         {
           "heading": "Contoh relasi aktual",
-          "body": "Snapshot canonical.4: Bakongan, id=\"620110012001\", provinsi_id=\"6201\", kabupaten_id=\"62011001\", jenis=\"kecamatan\". Ambil ID dari respons induk, bukan dari hasil menebak atau menggabungkan kode resmi."
+          "body": "Snapshot canonical.5: Bakongan, id=\"620110012001\", provinsi_id=\"6201\", kabupaten_id=\"62011001\", jenis=\"kecamatan\". Ambil ID dari respons induk, bukan dari hasil menebak atau menggabungkan kode resmi."
         },
         {
           "heading": "Nomenklatur dan metadata",
@@ -20,6 +20,10 @@
         {
           "heading": "Validasi dan navigasi",
           "body": "Parent yang hilang, tidak cocok, atau ID pendek seperti 62011001 pada detail kecamatan menghasilkan 400. ID valid yang tidak ada menghasilkan 404. Gunakan ketiga ID dari hasil detail untuk daftar kelurahan."
+        },
+        {
+          "heading": "Kode BPS dan cakupan",
+          "body": "kode_bps dapat null; pertahankan sebagai string jika tersedia. Cakupan nasional 7.285 record candidate.5 tidak membuktikan bahwa kode statistik lengkap atau ditinjau. Filter parent memakai ID internal yang konsisten, bukan kode BPS; lihat /data-quality."
         }
       ]
     },
@@ -33,7 +37,7 @@
         },
         {
           "heading": "Actual hierarchy example",
-          "body": "Snapshot canonical.4: Bakongan, id=\"620110012001\", provinsi_id=\"6201\", kabupaten_id=\"62011001\", jenis=\"kecamatan\". Obtain IDs from parent responses rather than guessing or combining official codes."
+          "body": "Snapshot canonical.5: Bakongan, id=\"620110012001\", provinsi_id=\"6201\", kabupaten_id=\"62011001\", jenis=\"kecamatan\". Obtain IDs from parent responses rather than guessing or combining official codes."
         },
         {
           "heading": "Names and metadata",
@@ -42,6 +46,10 @@
         {
           "heading": "Validation and navigation",
           "body": "Missing or mismatched parents, or a short ID such as 62011001 on district detail, returns 400. A valid absent ID returns 404. Use all three IDs from detail for the village list."
+        },
+        {
+          "heading": "BPS codes and scope",
+          "body": "kode_bps may be null; keep it as a string when present. The 7,285 candidate.5 records do not establish complete or reviewed statistical codes. Parent filters use consistent internal IDs, not BPS codes; see /data-quality."
         }
       ]
     },
@@ -55,7 +63,7 @@
         },
         {
           "heading": "مثال فعلي للتسلسل",
-          "body": "في canonical.4: Bakongan بمعرف \"620110012001\" وprovinsi_id=\"6201\" وkabupaten_id=\"62011001\" وjenis=\"kecamatan\". خذ المعرفات من استجابات الأب ولا تخمنها أو تركبها من الرموز الرسمية."
+          "body": "في canonical.5: Bakongan بمعرف \"620110012001\" وprovinsi_id=\"6201\" وkabupaten_id=\"62011001\" وjenis=\"kecamatan\". خذ المعرفات من استجابات الأب ولا تخمنها أو تركبها من الرموز الرسمية."
         },
         {
           "heading": "المسميات والبيانات الوصفية",
@@ -64,6 +72,10 @@
         {
           "heading": "التحقق والتنقل",
           "body": "يعيد الأب المفقود أو غير المتطابق أو المعرف القصير مثل 62011001 في تفاصيل الناحية 400. يعيد المعرف الصحيح غير الموجود 404. استخدم المعرفات الثلاثة من التفاصيل لقائمة القرى."
+        },
+        {
+          "heading": "رموز BPS والنطاق",
+          "body": "قد يكون kode_bps بقيمة null؛ احتفظ به كنص عند توفره. لا تثبت سجلات candidate.5 البالغ عددها 7285 اكتمال الرموز الإحصائية أو مراجعتها. تستخدم مرشحات الأصل المعرفات الداخلية المتسقة لا رموز BPS؛ راجع /data-quality."
         }
       ]
     }

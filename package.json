@@ -43,6 +43,7 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "test:coverage": "vitest run --coverage",
+    "test:excel": "node --test --test-reporter=tap tests/unit/excel.test.mjs",
     "test:api": "vitest run tests/integration/api.test.ts",
     "test:security": "vitest run tests/unit/security.test.ts",
     "test:headers": "vitest run tests/integration/headers.test.ts",
@@ -87,7 +88,7 @@
     "data:publish": "node scripts/publish-release-safe.mjs",
     "test:secrets": "node scripts/check-secrets.mjs --self-test",
     "test:load": "node tests/performance/api-load.mjs",
-    "test:release": "node -e \"const {spawnSync}=require('node:child_process');const r=spawnSync(process.execPath,['node_modules/vitest/vitest.mjs','run','tests/integration/api.test.ts','tests/integration/shards.test.ts'],{stdio:'inherit',env:{...process.env,TENRUSL_RELEASE_TEST:'1'}});process.exit(r.status??1)\"",
+    "test:release": "node -e \"const {spawnSync}=require('node:child_process');const r=spawnSync(process.execPath,['node_modules/vitest/vitest.mjs','run','tests/integration/api.test.ts','tests/integration/shards.test.ts','tests/unit/search.test.ts','--maxWorkers=1','--testTimeout=300000'],{stdio:'inherit',env:{...process.env,TENRUSL_RELEASE_TEST:'1',TENRUSL_TEST_SUITE:'regression'}});process.exit(r.status??1)\"",
     "build:node": "tsc --target ES2022 --module NodeNext --moduleResolution NodeNext --lib ES2022,DOM,DOM.Iterable --strict --skipLibCheck --verbatimModuleSyntax --rewriteRelativeImportExtensions --erasableSyntaxOnly --types node --forceConsistentCasingInFileNames --rootDir . --outDir dist --declaration --noEmitOnError adapters/node/index.ts src/core/router.ts src/core/config.ts src/core/types.ts src/core/platform.ts",
     "build:worker": "tsc --target ES2022 --module NodeNext --moduleResolution NodeNext --lib ES2022,DOM,DOM.Iterable --strict --skipLibCheck --verbatimModuleSyntax --rewriteRelativeImportExtensions --erasableSyntaxOnly --types node --forceConsistentCasingInFileNames --rootDir . --outDir dist --declaration --noEmitOnError adapters/cloudflare-worker/index.ts",
     "predev": "npm run frontend:build",
@@ -121,7 +122,10 @@
     "prestart:deno": "npm run frontend:build",
     "prebuild:node": "npm run frontend:build",
     "prebuild:worker": "npm run frontend:build",
-    "data:prepare-candidate": "node scripts/publish-release-safe.mjs --prepare-candidate"
+    "data:prepare-candidate": "node scripts/publish-release-safe.mjs --prepare-candidate",
+    "format": "node scripts/format-source.mjs",
+    "format:check": "node scripts/format-source.mjs --check",
+    "pretest:load": "npm run frontend:build"
   },
   "engines": {
     "node": ">=24.0.0 <25",
@@ -182,6 +186,7 @@
     "public/assets/js/app.js",
     "public/assets/js/catalog.js",
     "public/assets/js/playground.js",
+    "public/assets/js/excel.js",
     "public/assets/js/theme-init.js",
     "public/assets/openapi.json",
     "public/docs/api/cache/index.html",

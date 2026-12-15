@@ -1,33 +1,37 @@
-# Database contract
+# 🗂️ Kontrak basis data
 
-[README](../README.md) · [Data quality](DATA-QUALITY.md) · [API](API-REFERENCE.md)
+[README](../README.md) · [Kualitas data](DATA-QUALITY.md) · [API](API-REFERENCE.md)
 
-The canonical source is JSON, schema version 2. The API exposes four administrative levels. Internal ID is a string independent from Kemendagri or BPS codes. Preserve leading zeros; do not derive an official identifier from an internal one. The source snapshot contains 38 provinces, 514 regencies/cities, 7,285 districts and 83,763 villages/local equivalents (91,600 total). These are structural counts, not proof of official current coverage.
+Sumber kanonis berupa JSON, skema 2. API menyediakan empat tingkatan administratif. ID internal berupa string yang terpisah dari kode Kemendagri/BPS. Pertahankan nol di depan; jangan turunkan pengenal resmi dari ID internal. Snapshot sumber memuat 38 provinsi, 514 kabupaten/kota, 7.285 kecamatan dan 83.763 desa/kelurahan atau padanan lokal (91.600 total). Ini jumlah struktural, bukan bukti cakupan resmi terkini.
 
-| Level | Canonical path | Internal ID length | Parent |
+| Tingkatan | Path kanonis | Panjang ID internal | Induk |
 |---|---|---:|---|
-| Province | `data/provinsi.json` | 4 | none |
-| Regency/city | `data/kabupaten/<province-id>.json` | 8 | province |
-| District | `data/kecamatan/<regency-id>.json` | 12 | regency |
-| Village | `data/kelurahan/<district-id>.json` | 16 | district |
+| Provinsi | `data/provinsi.json` | 4 | tidak ada |
+| Kabupaten/kota | `data/kabupaten/<province-id>.json` | 8 | provinsi |
+| Kecamatan | `data/kecamatan/<regency-id>.json` | 12 | kabupaten/kota |
+| Desa/kelurahan | `data/kelurahan/<district-id>.json` | 16 | kecamatan |
 
-Canonical fields and exact accepted types: [types.ts](../src/core/types.ts), [validator.ts](../src/core/validator.ts). `kode_kemendagri` is a dotted official code, `kode_bps` is a nullable string, `kode_pos` is a nullable array of unique five-digit strings. Official names, local kinds and aliases are preserved. `rukun_warga` is nullable, or an array of typed local units with `id`, `kelurahan_id`, string `nomor`, `jenis` (`rw`/`equivalent`), nullable `nama`, `source_id`, and nullable `rukun_tetangga`. RT has `id`, `rw_id`, `nomor`, `jenis` (`rt`/`equivalent`), `nama`, `source_id`. IDs are `<village-id>:rw:<nomor>` and `<rw-id>:rt:<nomor>`. Reject duplicate numbers under the same parent, numeric coercion, unknown fields, broken relationships and untrusted provenance. RT/RW are local units, not new Kemendagri levels.
+Atribut kanonis dan tipe yang diterima: [types.ts](../src/core/types.ts), [validator.ts](../src/core/validator.ts). `kode_kemendagri` adalah kode resmi bertitik, `kode_bps` string nullable, `kode_pos` array nullable string lima digit unik. Nama resmi, jenis lokal dan alias dipertahankan. `rukun_warga` nullable atau array satuan lokal bertipe dengan `id`, `kelurahan_id`, string `nomor`, `jenis` (`rw`/`equivalent`), `nama` nullable, `source_id` dan `rukun_tetangga` nullable. RT memiliki `id`, `rw_id`, `nomor`, `jenis` (`rt`/`equivalent`), `nama`, `source_id`. ID berbentuk `<village-id>:rw:<nomor>` dan `<rw-id>:rt:<nomor>`. Tolak nomor duplikat dalam induk sama, konversi numerik, atribut tak dikenal, relasi rusak dan provenance tidak tepercaya. RT/RW satuan lokal, bukan tingkatan Kemendagri baru.
 
-`null` means unknown/unavailable in the absence of an attestation; a reviewed not-applicable attestation is distinct. Empty array is an observed empty collection, not fabricated coverage. `data/registry/ids.json` owns stable identity; `sources.json` owns file digests and reviewed evidence; `migrations.json` records approved identity changes only. Do not create migration events for simple metadata enrichment.
+`null` berarti tidak diketahui/tidak tersedia tanpa bukti; bukti tidak berlaku yang ditinjau berbeda. Array kosong adalah koleksi teramati kosong, bukan cakupan rekaan. `data/registry/ids.json` mengelola identitas stabil; `sources.json` mengelola digest berkas dan bukti yang ditinjau; `migrations.json` mencatat perubahan identitas yang disetujui saja. Jangan membuat migrasi untuk pengayaan metadata biasa.
 
-Immutable releases are built from canonical files under private `.staging/`. Each contains `meta.json`, `manifest.json`, `checksum.json`, hierarchical indexes, search shards/catalog, distribution objects (JSON/CSV/NDJSON), and lookup extensions when present. Runtime verification uses the separately approved SHA-256 of `checksum.json`; individual objects and downloads are verified. Do not edit `public/data/<version>/` or generated `dist` by hand.
+Rilis immutable dibangun dari berkas kanonis di `.staging/` privat. Masing-masing berisi `meta.json`, `manifest.json`, `checksum.json`, indeks hierarki, shard/catalog pencarian, objek distribusi JSON/CSV/NDJSON serta ekstensi lookup jika tersedia. Verifikasi runtime memakai SHA-256 `checksum.json` yang disetujui terpisah; objek dan unduhan diperiksa. Jangan edit `public/data/<version>/` atau `dist` hasil build secara manual.
 
-Run `npm run validate:canonical`, `npm run data:report`, build a new candidate via `npm run build:data -- --stage-only --version <fresh-version>`, and validate via `npm run data:validate-shards -- --stage <actual-stage>`. Enrichment uses `scripts/enrich-canonical-data.mjs` with dry-run by default; inspect its documented CLI and reviewed evidence before applying. Back up canonical files and registry, use maintenance mode and record transaction/approval. Rollback uses the approved backup and restores matching application, version, origin and checksum pin. Never reassign existing ID to fill a missing field.
+Jalankan `npm run validate:canonical`, `npm run data:report`, bangun kandidat baru melalui `npm run build:data -- --stage-only --version <fresh-version>`, validasi dengan `npm run data:validate-shards -- --stage <actual-stage>`. Pengayaan memakai `scripts/enrich-canonical-data.mjs` (default dry-run); periksa CLI dan bukti review sebelum menerapkan. Cadangkan berkas kanonis dan registry, gunakan mode pemeliharaan dan catat transaksi/persetujuan. Rollback memakai cadangan disetujui serta memulihkan aplikasi, versi, origin dan pin checksum yang cocok. Jangan memindahtangankan ID lama untuk mengisi atribut kosong.
 
-## Administrative types and display
+## 🏷️ Jenis administratif dan tampilan
 
-| `jenis` at kabupaten level | Count in canonical input | Presentation label |
+| `jenis` pada tingkat kabupaten | Jumlah input kanonis | Label tampilan |
 |---|---:|---|
 | `kabupaten` | 415 | Kabupaten |
 | `kota` | 93 | Kota |
 | `kabupaten_administrasi` | 1 | Kabupaten Administrasi |
 | `kota_administrasi` | 5 | Kota Administrasi |
 
-Bogor is represented by `62131001` (kabupaten) and `62131019` (kota) under `6213` (Jawa Barat). Both retain `nama: "Bogor"`; name equality is not a duplicate ID. Use `jenis` to format the label and `id` as select value. The UI groups options by administrative type and preserves IDs across locales. `level: kabupaten` covers both regencies and cities. Kecamatan includes distrik, kapanewon and kemantren; local village terms are also preserved. See [types](../src/core/types.ts) for enums.
+Bogor direpresentasikan oleh `62131001` (kabupaten) dan `62131019` (kota) di bawah `6213` (Jawa Barat). Keduanya mempertahankan `nama: "Bogor"`; kesamaan nama bukan ID duplikat. Gunakan `jenis` untuk label dan `id` sebagai nilai pilihan. UI mengelompokkan opsi menurut jenis administratif dan menjaga ID lintas bahasa. `level: kabupaten` meliputi kabupaten dan kota. Kecamatan mencakup distrik, kapanewon dan kemantren; istilah lokal desa juga dipertahankan. Lihat [types](../src/core/types.ts) untuk enum.
 
-Current local candidate: `v1.0.1-canonical.5`. It is not an approved release. Preserve older immutable artifacts externally for rollback. The 7,838 canonical region JSON files plus 3 registry files remain source inputs; generated representations are intentionally different from the canonical source. Do not use SQL migration scripts or treat `dist/` as a database. See [current coverage](DATA-QUALITY.md) for measured non-null fields and the unresolved official baseline discrepancy.
+Kandidat lokal saat ini `v1.0.1-canonical.5`, belum rilis disetujui. Simpan artefak immutable sebelumnya secara eksternal untuk rollback. Sebanyak 7.838 berkas JSON wilayah kanonis dan 3 registry tetap menjadi input sumber; representasi turunan memang berbeda dari sumber kanonis. Jangan menggunakan migrasi SQL atau menganggap `dist/` sebagai basis data. Lihat [cakupan saat ini](DATA-QUALITY.md) untuk atribut non-null dan perbedaan baseline resmi yang belum selesai.
+
+## 📦 Format turunan dan status review
+
+Penyimpanan kanonis dan unduhan rilis adalah representasi berbeda. JSON/CSV/NDJSON merupakan artefak immutable hasil build. XLSX browser diturunkan dari CSV terverifikasi, berisi sel teks dan metadata rilis; tidak ditulis ke datastore. Pisahkan ID stabil dan kode resmi. Atribut yang tersedia atau dapat diekspor belum tentu terverifikasi resmi. `official_verification: pending` adalah status kandidat; `approved` membutuhkan bukti administratif yang ditinjau terikat versi/inventaris dan pin rilis tepercaya terpisah. Lihat [kualitas data](DATA-QUALITY.md) dan [Excel](../README.md#download-excel).

@@ -1,24 +1,24 @@
-# Data quality and official provenance
+# 🧭 Kualitas data dan asal-usul resmi
 
-[Database](DATABASE.md) · [API](API-REFERENCE.md) · [README](../README.md)
+[Basis data](DATABASE.md) · [API](API-REFERENCE.md) · [README](../README.md)
 
-## Current canonical inventory
+## 🗂️ Inventaris kanonis saat ini
 
-Measured from the cumulative source with `scripts/generate-data-report.mjs` on 2026-12-13. Structural validation: **PASS**; official verification: **PENDING**. This is a repository snapshot, not a statement of today's official national counts.
+Diukur dari sumber kumulatif melalui `scripts/generate-data-report.mjs` pada 13 Desember 2026. Validasi struktur: **PASS**; verifikasi resmi: **PENDING**. Ini snapshot repository, bukan pernyataan jumlah resmi nasional terkini.
 
-| Level | Records |
+| Tingkatan | Rekaman |
 |---|---:|
 | Provinsi | 38 |
 | Kabupaten/kota | 514 |
-| Kecamatan/distrik | 7,285 |
-| Desa/kelurahan | 83,763 |
-| Total | 91,600 |
+| Kecamatan/distrik | 7.285 |
+| Desa/kelurahan | 83.763 |
+| Total | 91.600 |
 
-Registry baseline note: external village count differs by one and remains unresolved. `v1.0.1-canonical.5` is a development candidate, not official publication. Includes the cumulative BPS, area and RW patches through RW Batch 04; this acceptance patch changes no canonical records.
+Catatan baseline registry: jumlah desa referensi eksternal berbeda satu dan belum terselesaikan. `v1.0.1-canonical.5` adalah kandidat pengembangan, bukan publikasi resmi. Mencakup patch kumulatif BPS, luas dan RW sampai RW Batch 04; patch implementasi Phase 01–15 tidak mengubah rekaman kanonis.
 
-## Field coverage
+## 📊 Cakupan atribut
 
-| Level | Field | Total | Filled | Empty array | Null | Verified attestation |
+| Tingkatan | Atribut | Total | Terisi | Array kosong | Null | Bukti terverifikasi |
 |---|---|---:|---:|---:|---:|---:|
 | provinsi | `kode_bps` | 38 | 38 | 0 | 0 | 0 |
 | provinsi | `luas_wilayah_m2` | 38 | 38 | 0 | 0 | 0 |
@@ -33,27 +33,29 @@ Registry baseline note: external village count differs by one and remains unreso
 | kelurahan | `rukun_tetangga` | 83,763 | 0 | 0 | 83,763 | 0 |
 | kelurahan | `luas_wilayah_m2` | 83,763 | 906 | 0 | 82,857 | 0 |
 
-All 91,600 `logo` fields are null. Filled does not mean verified. In particular, all canonical village postcode arrays are populated, but none has verified attestation in this report; the pinned postal lookup can therefore return zero matches. RW and nested RT coverage depend on evidence, not population count. `null` denotes unknown/unavailable unless an attestation says not applicable; `[]` denotes observed empty collection only when its scope is established. `verified`, `unverified`, `not_available`, `not_applicable` are distinct. Registry review attests evidence integrity; it is not independent authentication of government authorship.
+Seluruh 91.600 atribut `logo` bernilai null. Terisi bukan berarti terverifikasi. Seluruh array kode pos desa kanonis terisi, tetapi belum memiliki bukti terverifikasi dalam laporan ini; lookup kode pos terpin dapat mengembalikan nol kecocokan. Cakupan RW dan RT bersarang bergantung pada bukti, bukan jumlah penduduk. `null` berarti tidak diketahui/tidak tersedia kecuali bukti menyatakan tidak berlaku; `[]` berarti koleksi teramati kosong hanya jika cakupannya diketahui. `verified`, `unverified`, `not_available` dan `not_applicable` berbeda. Review registry membuktikan integritas bukti, bukan autentikasi independen bahwa pemerintah menerbitkannya.
 
-## Source policy
+## 📄 Kebijakan sumber
 
-| Domain | Reference for reconciliation (not a claim of completed review) |
+| Bidang | Rujukan rekonsiliasi (bukan klaim review selesai) |
 |---|---|
-| Administrative hierarchy | [Kemendagri JDIH](https://jdih.kemendagri.go.id/), [JDIH BPK](https://peraturan.bpk.go.id/) |
-| Statistical codes | [BPS](https://www.bps.go.id/) |
-| Postal mapping | [Pos Indonesia](https://kodepos.posindonesia.co.id/), [Satu Data](https://data.go.id/) |
-| Local units | Relevant official regional portals and reviewed records |
+| Hierarki administratif | [Kemendagri JDIH](https://jdih.kemendagri.go.id/), [JDIH BPK](https://peraturan.bpk.go.id/) |
+| Kode statistik | [BPS](https://www.bps.go.id/) |
+| Pemetaan kode pos | [Pos Indonesia](https://kodepos.posindonesia.co.id/), [Satu Data](https://data.go.id/) |
+| Satuan lokal | Portal resmi daerah terkait dan dokumen yang ditinjau |
 
-Collect original evidence, source URL, revision/effective date, scope, license/permission, SHA-256 and independent reviewer. Keep raw evidence private; do not ingest household/personal identifiers. Match by official code and hierarchy, not name alone. Record missing, extra, field conflict and unavailable scope separately. A matching total does not prove record parity; reconcile pemekaran and identity migration explicitly. Never fill unknown values by inference.
+Kumpulkan bukti asli, URL, revisi/tanggal efektif, cakupan, lisensi/izin, SHA-256 dan peninjau independen. Simpan bukti mentah secara privat; jangan ambil identitas rumah tangga/pribadi. Cocokkan berdasarkan kode resmi dan hierarki, bukan nama saja. Catat data hilang, tambahan, konflik atribut dan cakupan tidak tersedia secara terpisah. Jumlah sama bukan bukti kesetaraan rekaman; rekonsiliasi pemekaran dan migrasi identitas secara eksplisit. Jangan mengisi nilai tidak diketahui dengan inferensi.
 
-## Reconciliation and enrichment
+<a name="reconciliation-and-enrichment"></a>
+
+## 🧠 Rekonsiliasi dan pengayaan
 
 ```bash
 npm run validate:canonical
 npm run data:report
 ```
 
-The report writes `report.json` and `missing-records.json` under its printed private audit stage, and summarizes field, province, kind and source coverage. After human review of the reference manifest, replace the placeholders in the following commands with real reviewed inputs:
+Laporan menghasilkan `report.json` dan `missing-records.json` di staging audit privat yang dicetak, merangkum atribut, provinsi, jenis dan cakupan sumber. Setelah manifest referensi ditinjau manusia, ganti variabel berikut dengan input nyata yang ditinjau:
 
 ```bash
 npm run data:fetch-reference -- --manifest "$REFERENCE_MANIFEST" --sha256 "$REFERENCE_SHA256" --approve-provenance
@@ -61,8 +63,24 @@ npm run data:compare-reference -- --reference "$REFERENCE_STAGE" --sha256 "$REFE
 npm run data:enrich -- --reference "$REFERENCE_STAGE" --sha256 "$REFERENCE_SHA256"
 ```
 
-`REFERENCE_STAGE` is the actual printed intake stage. `--require-match` requires national scope and no observed discrepancies; an observed-field match is still not proof of all fields. Enrichment is dry-run by default. Inspect plan, minimal field diff, evidence and backups; only apply with `--apply --approve-plan` (reviewed plan SHA-256) and `--maintenance`. Preserve ID, kind and parents. See [intake](../scripts/fetch-official-reference.mjs), [comparison](../scripts/compare-official-data.mjs), [enrichment](../scripts/enrich-canonical-data.mjs) for exact implementation and rollback. No mass overwrite is required.
+`REFERENCE_STAGE` adalah stage penerimaan aktual yang dicetak. `--require-match` memerlukan cakupan nasional tanpa perbedaan teramati; kecocokan atribut teramati belum membuktikan semua atribut. Pengayaan default dry-run. Tinjau rencana, diff atribut minimal, bukti dan cadangan; terapkan hanya dengan `--apply --approve-plan` (SHA-256 rencana yang ditinjau) dan `--maintenance`. Pertahankan ID, jenis dan induk. Lihat [penerimaan](../scripts/fetch-official-reference.mjs), [perbandingan](../scripts/compare-official-data.mjs), [pengayaan](../scripts/enrich-canonical-data.mjs) untuk implementasi dan rollback. Tidak perlu overwrite massal.
 
-## Runtime data quality
+## ⚙️ Kualitas data runtime
 
-`GET /api/v1/meta` reports active dataset metadata. `GET /api/v1/data-quality` and `/api/v1/versions` require pinned supported artifacts; 503 means unavailable, not verified or empty. The portal shows actual version, provenance and coverage, and rejects mixed-version responses. Runtime checksum pin proves bytes against a trusted input, not approval. Full official reconciliation and independent authorization remain release blockers.
+`GET /api/v1/meta` melaporkan metadata dataset aktif. `GET /api/v1/data-quality` dan `/api/v1/versions` membutuhkan artefak terpin yang didukung; 503 berarti tidak tersedia, bukan terverifikasi atau kosong. Portal menampilkan versi, provenance dan cakupan aktual, serta menolak respons campuran versi. Pin checksum runtime membuktikan byte terhadap input tepercaya, bukan persetujuan. Rekonsiliasi resmi lengkap dan otorisasi independen tetap menjadi penghalang rilis.
+
+## 🛡️ Status review dan persetujuan artefak
+
+`pending` tetap status canonical.5. `approved` hanya dihasilkan untuk perbandingan identitas administratif nasional yang ditinjau manusia, terikat versi, digest inventaris kanonis, bukti sumber dan digest laporan perbandingan. Runtime memvalidasi review terhadap artefak terpin. Status ini tidak menyertifikasi seluruh BPS, kode pos, luas, RW atau RT; masing-masing mempertahankan bukti per atribut. Jangan mengedit artefak immutable untuk mengubah status; buat versi baru, dapatkan pin yang ditinjau independen dan otorisasi publikasi.
+
+Cakupan mempunyai dua dimensi independen: hitungan bentuk (`filled`, `null`, `empty_array`, `invalid` jika dilaporkan) dan status bukti (`verified`, `unverified`, `not_available`, `not_applicable`). Gunakan total atribut terkait sebagai penyebut. Jangan menjumlahkan dua dimensi. `not_available` bukan `not_applicable`. Pemeriksaan kandidat, kecocokan digest dan API berhasil bukan bukti kelengkapan resmi. Excel mempertahankan metadata rilis dan kode teks, tetapi merupakan workbook turunan, bukan sumber resmi atau artefak dengan persetujuan independen.
+
+## ✅ Daftar periksa review versi data baru
+
+1. Catat sumber resmi, tanggal efektif, cakupan, izin dan digest bukti aktual; rekonsiliasi identitas administratif dan induk.
+2. Bandingkan referensi yang ditinjau dengan inventaris kanonis. Pisahkan konflik teramati, atribut tidak tersedia dan status tidak berlaku.
+3. Terapkan pengayaan minimal yang ditinjau, pertahankan ID dan bukti rollback. Buat laporan cakupan dan validasi kanonis.
+4. Bangun kandidat immutable baru jika byte yang tercakup rilis berubah. Verifikasi laporan perbandingan dan digest inventaris; persetujuan identitas bukan persetujuan cakupan kode pos, BPS atau RT/RW.
+5. Dapatkan pin artefak dan izin publikasi independen; jalankan penerimaan native dan penyedia. Pertahankan canonical.5 tanpa perubahan.
+
+Ketersediaan referensi dan otorisasi publikasi adalah prasyarat eksternal, bukan nilai yang dapat direkayasa generator atau ditetapkan lewat dokumentasi.

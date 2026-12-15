@@ -92,3 +92,7 @@ body[data-feature=home] .hero .actions{margin-block-start:1.5rem}
 .download-actions .button,.download-actions button{white-space:normal}.download-info code{word-break:break-all;unicode-bidi:isolate}
 .download-guide summary,.quality-detail summary{justify-content:flex-start;margin-block:.5rem}.quality-detail pre,#quality-result{max-block-size:32rem;overflow:auto}
 @media(max-width:760px){.download-list .download-row{grid-template-columns:minmax(0,1fr)}.download-actions{justify-content:flex-start}.download-actions>*{flex:1 1 135px}.download-release{gap:.75rem}}
+
+.github-link{flex:none;min-inline-size:38px;min-block-size:38px;padding:6px;justify-content:center;color:var(--text)}.github-link svg{inline-size:21px;block-size:21px}.github-link:hover{color:var(--accent);border-color:var(--accent)}
+#excel-export .fields>div{min-inline-size:0}#excel-export select{max-inline-size:100%;width:100%}#excel-export .actions{margin-block-start:12px}#excel-status{overflow-wrap:anywhere}
+@media(max-width:360px){.github-link{min-inline-size:30px;min-block-size:34px;padding:4px}.github-link svg{inline-size:18px;block-size:18px}.js-ready .brand small{display:none}}

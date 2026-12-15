@@ -15,11 +15,15 @@
         },
         {
           "heading": "3. Generate frontend dan kandidat lokal",
-          "body": "Validasi canonical data/ lalu generate public/ dari frontend/. Jalankan publikasi lokal kandidat hanya jika direktori versi belum ada; versi immutable tidak boleh ditimpa. Opsi allow-local-checksum hanya untuk development/test, bukan approval production. Bila versi sudah ada, langsung validasi; mismatch harus diinvestigasi."
+          "body": "Jalankan validasi canonical, frontend:build dan data:prepare-candidate. Perintah terakhir menyiapkan candidate default hanya pada development/test tanpa pin, atau memvalidasi snapshot yang sudah ada. Jika snapshot salah, hilang pada mode terpin, atau versi lama diminta, hentikan dan pulihkan artefak yang tepat. Jangan menimpa release immutable."
         },
         {
           "heading": "4. Jalankan dan validasi",
           "body": "Setelah kandidat valid, jalankan npm run dev dan cek /api/v1/health. npm run build membangun frontend dan output TypeScript Node/Worker; npm run start menggunakan output Node. Jalankan lint, typecheck dan test sebelum release."
+        },
+        {
+          "heading": "Pemeriksaan setelah startup",
+          "body": "Buka http://localhost:3000/api/v1/health dan /api/v1/meta. Pastikan HTTP 200, versi aktif cocok, lalu buka /downloads/. Jika startup gagal karena pin atau versi, koreksi konfigurasi; jangan menonaktifkan validasi."
         }
       ]
     },
@@ -37,11 +41,15 @@
         },
         {
           "heading": "3. Generate frontend and local candidate",
-          "body": "Validate canonical data/ and generate public/ from frontend/. Publish a local candidate only when its version directory does not exist; immutable versions must not be overwritten. The allow-local-checksum option is for development/test, not production approval. Validate an existing version; investigate any mismatch."
+          "body": "Run canonical validation, frontend:build and data:prepare-candidate. The last command prepares the default candidate only in unpinned development/test, or validates an existing snapshot. If the snapshot is incorrect, missing in pinned mode, or an old version is requested, stop and restore the exact artifact. Never overwrite an immutable release."
         },
         {
           "heading": "4. Run and validate",
           "body": "After candidate validation, run npm run dev and check /api/v1/health. npm run build builds the frontend and Node/Worker TypeScript outputs; npm run start uses the Node output. Run lint, typecheck and tests before release."
+        },
+        {
+          "heading": "Post-start check",
+          "body": "Open http://localhost:3000/api/v1/health and /api/v1/meta. Check HTTP 200 and the active version, then open /downloads/. If startup fails because of the pin or version, correct configuration; do not disable validation."
         }
       ]
     },
@@ -59,11 +67,15 @@
         },
         {
           "heading": "٣. أنشئ الواجهة والمرشح المحلي",
-          "body": "تحقق من data/ الأصلية ثم أنشئ public/ من frontend/. انشر المرشح المحلي فقط إذا لم يوجد مجلد الإصدار؛ لا يجوز الكتابة فوق الإصدارات الثابتة. خيار allow-local-checksum للتطوير والاختبار فقط وليس موافقة إنتاج. تحقق من الإصدار الموجود وافحص أي عدم تطابق."
+          "body": "شغّل التحقق من البيانات الأساسية وfrontend:build وdata:prepare-candidate. ينشئ الأمر الأخير الإصدار المرشح الافتراضي في وضع التطوير أو الاختبار دون تثبيت البصمة فقط، أو يتحقق من لقطة موجودة. عند وجود اختلاف أو غياب لقطة مثبتة البصمة أو طلب إصدار قديم، توقف واستعد الأثر الصحيح. لا تستبدل إصدارًا غير قابل للتغيير."
         },
         {
           "heading": "٤. التشغيل والتحقق",
           "body": "بعد التحقق من المرشح، شغّل npm run dev وافحص /api/v1/health. يبني npm run build الواجهة ومخرجات TypeScript لـ Node وWorker؛ ويستخدم npm run start مخرجات Node. شغّل الفحص وفحص الأنواع والاختبارات قبل الإصدار."
+        },
+        {
+          "heading": "التحقق بعد التشغيل",
+          "body": "افتح http://localhost:3000/api/v1/health و/api/v1/meta. تحقق من HTTP 200 والإصدار النشط ثم افتح /downloads/. إذا فشل التشغيل بسبب البصمة أو الإصدار، صحح الإعدادات ولا تعطل التحقق."
         }
       ]
     }
@@ -73,8 +85,7 @@
     "# Bash (fresh checkout)\n[ -f .env ] || cp .env.example .env\nexport NODE_ENV=development\nexport TENRUSL_DATA_VERSION=v1.0.1-canonical.5\nunset TENRUSL_RELEASE_CHECKSUM_SHA256",
     "# PowerShell (fresh checkout)\nif (-not (Test-Path .env)) { Copy-Item .env.example .env }\n$env:NODE_ENV = \"development\"\n$env:TENRUSL_DATA_VERSION = \"v1.0.1-canonical.5\"\nRemove-Item Env:TENRUSL_RELEASE_CHECKSUM_SHA256 -ErrorAction SilentlyContinue",
     "npm run validate:canonical\nnpm run frontend:build",
-    "# Bash (development only)\nif [ ! -e public/data/v1.0.1-canonical.5 ]; then\n  npm run data:publish -- --version v1.0.1-canonical.5 --compatibility-verified --allow-local-checksum\nfi\nnpm run data:validate-shards -- --version v1.0.1-canonical.5",
-    "# PowerShell (development only)\nif (-not (Test-Path public/data/v1.0.1-canonical.5)) {\n  npm run data:publish -- --version v1.0.1-canonical.5 --compatibility-verified --allow-local-checksum\n  if ($LASTEXITCODE -ne 0) { throw \"Candidate build failed\" }\n}\nnpm run data:validate-shards -- --version v1.0.1-canonical.5",
+    "# Development only; prepare or validate the default candidate\nnpm run data:prepare-candidate\nnpm run data:validate-shards -- --version v1.0.1-canonical.5",
     "npm run dev",
     "npm run lint\nnpm run typecheck\nnpm run build\nnpm run test"
   ]

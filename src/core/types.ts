@@ -16,6 +16,49 @@ export const TENRUSL_SCHEMA_VERSION = 2 as const;
 export const TENRUSL_API_VERSION = 'v1' as const;
 export const TENRUSL_LEVELS = Object.freeze(['provinsi', 'kabupaten', 'kecamatan', 'kelurahan'] as const);
 export type TenRuslWilayahLevel = typeof TENRUSL_LEVELS[number];
+/** Human-reviewed administrative parity only; not approval of every enrichment field. */
+export type TenRuslOfficialVerification = 'pending' | 'approved';
+export interface TenRuslOfficialReview {
+  schema_version: 1;
+  scope: 'national_administrative_identity';
+  version: string;
+  canonical_inventory_sha256: string;
+  source_id: string;
+  evidence_sha256: string;
+  comparison_sha256: string;
+  reviewer: string;
+  reviewed_at: string;
+  stats: Record<TenRuslWilayahLevel | 'total', number>;
+}
+export function tenruslSameRegionStats(a: unknown, b: unknown): boolean {
+  if (!a || typeof a !== 'object' || Array.isArray(a) || !b || typeof b !== 'object' || Array.isArray(b)) return false;
+  const left = a as Record<string, unknown>, right = b as Record<string, unknown>;
+  const keys = [...TENRUSL_LEVELS, 'total'];
+  if (Object.keys(left).length !== keys.length || Object.keys(right).length !== keys.length) return false;
+  let total = 0;
+  for (const level of TENRUSL_LEVELS) {
+    const count = left[level];
+    if (typeof count !== 'number' || !Number.isSafeInteger(count) || count < 0 || count !== right[level]) return false;
+    total += count;
+  }
+  return Number.isSafeInteger(total) && left.total === total && right.total === total;
+}
+export function tenruslIsOfficialReview(value: unknown, version: string, stats: unknown): value is TenRuslOfficialReview {
+  if (!value || typeof value !== 'object' || Array.isArray(value)) return false;
+  const r = value as Record<string, unknown>;
+  const keys = ['schema_version', 'scope', 'version', 'canonical_inventory_sha256', 'source_id', 'evidence_sha256', 'comparison_sha256', 'reviewer', 'reviewed_at', 'stats'];
+  if (Object.keys(r).length !== keys.length || !keys.every(key => Object.hasOwn(r, key))) return false;
+  // Historical canonical releases retain their original pending contract and checksum.
+  if (/^v1\.0\.1-canonical\.[1-5]$/.test(version)) return false;
+  const digest = (v: unknown): boolean => typeof v === 'string' && /^[a-f0-9]{64}$/.test(v);
+  const date = r.reviewed_at;
+  return r.schema_version === 1 && r.scope === 'national_administrative_identity' && r.version === version
+    && digest(r.canonical_inventory_sha256) && typeof r.source_id === 'string' && /^official-[a-f0-9]{64}$/.test(r.source_id)
+    && digest(r.evidence_sha256) && digest(r.comparison_sha256)
+    && typeof r.reviewer === 'string' && r.reviewer.length > 0 && r.reviewer.length <= 256 && r.reviewer.trim() === r.reviewer && !/[\p{Cc}\p{Cf}]/u.test(r.reviewer)
+    && typeof date === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(date) && Number.isFinite(Date.parse(date)) && new Date(date).toISOString().slice(0, 10) === date
+    && tenruslSameRegionStats(r.stats, stats) && TENRUSL_LEVELS.every(level => Number((r.stats as Record<string, unknown>)[level]) > 0);
+}
 export const TENRUSL_ID_LENGTHS = Object.freeze({ provinsi: 4, kabupaten: 8, kecamatan: 12, kelurahan: 16 } as const);
 export const TENRUSL_PARENT_LEVEL = Object.freeze({ kabupaten: 'provinsi', kecamatan: 'kabupaten', kelurahan: 'kecamatan' } as const);
 export const TENRUSL_ID_PATTERNS = Object.freeze({
@@ -30,7 +73,7 @@ export const TENRUSL_KEMENDAGRI_PATTERNS = Object.freeze({
   kecamatan: /^[0-9]{2}\.[0-9]{2}\.[0-9]{2}$/,
   kelurahan: /^[0-9]{2}\.[0-9]{2}\.[0-9]{2}\.[0-9]{4}$/,
 } satisfies Record<TenRuslWilayahLevel, RegExp>);
-export const TENRUSL_BPS_LENGTHS = Object.freeze({provinsi: 2, kabupaten: 4, kecamatan: 7, kelurahan: 10} as const);
+export const TENRUSL_BPS_LENGTHS = Object.freeze({ provinsi: 2, kabupaten: 4, kecamatan: 7, kelurahan: 10 } as const);
 export const TENRUSL_KABUPATEN_JENIS = Object.freeze(['kabupaten', 'kota', 'kabupaten_administrasi', 'kota_administrasi'] as const);
 export const TENRUSL_KECAMATAN_JENIS = Object.freeze(['kecamatan', 'distrik', 'kapanewon', 'kemantren'] as const);
 export const TENRUSL_KELURAHAN_JENIS = Object.freeze(['desa', 'kelurahan', 'kalurahan', 'kampung', 'kampung_adat', 'gampong', 'nagari', 'pekon', 'nagori', 'kute', 'lembang', 'kepenghuluan', 'dusun', 'tiyuh', 'kampong'] as const);
@@ -111,12 +154,12 @@ export interface TenRuslKelurahan extends TenRuslWilayahBase {
   rukun_warga: TenRuslRukunWarga[] | null;
 }
 export type TenRuslWilayahEntity = TenRuslProvinsi | TenRuslKabupaten | TenRuslKecamatan | TenRuslKelurahan;
-const TENRUSL_BASE_FIELDS = Object.freeze(['id','nama','nama_singkat_lain','level','kode_lokal','kode_kemendagri','kode_bps','provinsi_id','luas_wilayah_m2','ibu_kota','logo','tahun_berdiri','tahun_resmi','dasar_hukum'] as const);
+const TENRUSL_BASE_FIELDS = Object.freeze(['id', 'nama', 'nama_singkat_lain', 'level', 'kode_lokal', 'kode_kemendagri', 'kode_bps', 'provinsi_id', 'luas_wilayah_m2', 'ibu_kota', 'logo', 'tahun_berdiri', 'tahun_resmi', 'dasar_hukum'] as const);
 export const TENRUSL_CANONICAL_FIELDS = Object.freeze({
   provinsi: TENRUSL_BASE_FIELDS,
-  kabupaten: Object.freeze([...TENRUSL_BASE_FIELDS,'jenis','kabupaten_id'] as const),
-  kecamatan: Object.freeze([...TENRUSL_BASE_FIELDS,'jenis','kabupaten_id','kecamatan_id'] as const),
-  kelurahan: Object.freeze([...TENRUSL_BASE_FIELDS,'jenis','kabupaten_id','kecamatan_id','kelurahan_id','kode_pos','rukun_warga'] as const),
+  kabupaten: Object.freeze([...TENRUSL_BASE_FIELDS, 'jenis', 'kabupaten_id'] as const),
+  kecamatan: Object.freeze([...TENRUSL_BASE_FIELDS, 'jenis', 'kabupaten_id', 'kecamatan_id'] as const),
+  kelurahan: Object.freeze([...TENRUSL_BASE_FIELDS, 'jenis', 'kabupaten_id', 'kecamatan_id', 'kelurahan_id', 'kode_pos', 'rukun_warga'] as const),
 });
 
 // ============================================================

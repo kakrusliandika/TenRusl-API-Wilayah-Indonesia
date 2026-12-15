@@ -13,7 +13,7 @@ export function tenruslNormalizeName(tenruslName) {
   if (!tenruslName.trim() || tenruslName.length > 512) throw new TypeError('TenRusl: invalid region name length');
   return tenruslName;
 }
-export function tenruslFoldName(value) { return tenruslNormalizeName(value).normalize('NFKC').toLowerCase().replace(/\s+/gu,' ').trim(); }
+export function tenruslFoldName(value) { return tenruslNormalizeName(value).normalize('NFKC').toLowerCase().replace(/\s+/gu, ' ').trim(); }
 export async function tenruslRunCli(tenruslTask) {
   try { await tenruslTask(); }
   catch (tenruslError) {
@@ -23,6 +23,6 @@ export async function tenruslRunCli(tenruslTask) {
 }
 
 if (tenruslIsMain(import.meta.url)) tenruslRunCli(async () => {
-  const {tenruslNormalizeRaw,tenruslStats}=await import('./normalize-ids.mjs');
-  console.log('TenRusl PASS: preserved names',tenruslStats(tenruslNormalizeRaw()));
+  const { tenruslNormalizeRaw, tenruslStats } = await import('./normalize-ids.mjs');
+  console.log('TenRusl PASS: preserved names', tenruslStats(tenruslNormalizeRaw()));
 });
